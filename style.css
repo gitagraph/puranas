@@ -79,3 +79,8 @@ html[lang=hi] .note .tag{text-transform:none;letter-spacing:0;font-size:13px}
 .pager{display:flex;justify-content:space-between;gap:10px;margin-top:44px}
 .pager a{display:inline-flex;align-items:center;height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--ink);color:var(--ink);font:600 14px var(--ui)}
 .pager a.next{background:var(--ink);color:var(--bg)}
+/* single verse-by-verse view */
+.sub{margin-bottom:12px}
+.v{padding:22px 0}
+.v .no{font:600 13px var(--ui);color:var(--teal);margin-bottom:4px}
+.v + .speaker, .speaker{margin-top:28px}

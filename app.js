@@ -57,40 +57,14 @@ async function chapter(kid, n) {
   const d = await j(`shiv-${kid}-${pad(n)}.json`);
   S.set('last', `/shiv/${kid}/${n}`);
   const notesAt = {}; (d.notes || []).forEach(x => (notesAt[x.after] ||= []).push(x));
-  const foldAt = {}; (d.folds || []).forEach(f => foldAt[f.from] = f);
-  let body = '';
-  if (view === 'story') {
-    let para = [], out = '';
-    const flush = () => { if (para.length) out += `<p>${para.join(' ')}</p>`; para = []; };
-    for (let i = 0; i < d.verses.length; i++) {
-      const v = d.verses[i];
-      const f = foldAt[v.n];
-      if (f) {
-        flush();
-        const inner = d.verses.filter(x => x.n >= f.from && x.n <= f.to);
-        out += `<details class="fold"><summary>${esc(T(f,'label'))} · ${inner.length} ${L().stuti}</summary><p>${inner.map(x=>`<span class="vn">${x.n}</span>${esc(x[lang])}`).join(' ')}</p></details>`;
-        inner.forEach(x => (notesAt[x.n]||[]).forEach(nn => out += noteHtml(nn)));
-        i = d.verses.findIndex(x => x.n === f.to); continue;
-      }
-      if (v.speaker_en) { flush(); out += `<span class="speaker">${esc(T(v,'speaker'))}</span>`; }
-      para.push(`<span class="vn">${v.n}</span>${esc(v[lang])}`);
-      if (para.length >= 5) flush();
-      if (notesAt[v.n]) { flush(); notesAt[v.n].forEach(nn => out += noteHtml(nn)); }
-    }
-    flush();
-    body = `<div class="story">${out}</div>`;
-  } else {
-    body = d.verses.map(v => `${v.speaker_en ? `<span class="speaker">${esc(v.speaker_sa || T(v,'speaker'))}</span>` : ''}
-      <div class="v"><div class="no">${k.num}.${n}.${v.n}</div><div class="sa">${esc(v.sa)}</div><div class="tr">${esc(v[lang])}</div></div>
+  const body = d.verses.map(v => `${v.speaker_en ? `<span class="speaker">${esc(T(v,'speaker'))}</span>` : ''}
+      <div class="v"><div class="no">${v.n}</div><div class="sa">${esc(v.sa)}</div><div class="tr">${esc(v[lang])}</div></div>
       ${(notesAt[v.n]||[]).map(noteHtml).join('')}`).join('');
-  }
   const prev = k.chapters.find(c => c.n === n - 1 && c.ready), next = k.chapters.find(c => c.n === n + 1 && c.ready);
   app.innerHTML = `<div class="crumb"><a href="#/">${esc(T(k,'title'))}</a><span>${L().ch} ${n} / ${k.chapters.length}</span></div>
     <p class="chnum">${k.num}.${n}</p><h1 class="chtitle">${esc(d.title_sa)}</h1><p class="sub">${esc(T(d,'title'))} — ${esc(T(d,'summary'))}</p>
-    <div class="tabs"><button data-v="story" class="${view==='story'?'on':''}">${L().story}</button><button data-v="verses" class="${view==='verses'?'on':''}">${L().verses}</button></div>
     ${body}
     <nav class="pager"><span>${prev ? `<a href="#/shiv/${kid}/${n-1}">${L().prev}</a>` : ''}</span><span>${next ? `<a class="next" href="#/shiv/${kid}/${n+1}">${L().next}</a>` : ''}</span></nav>`;
-  app.querySelectorAll('.tabs button').forEach(b => b.onclick = () => { view = b.dataset.v; S.set('view', view); route(); });
 }
 
 async function route() {
