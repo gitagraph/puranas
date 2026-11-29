@@ -10,9 +10,9 @@ const T = (o, k) => o[k + '_' + lang] ?? o[k + '_en'] ?? '';
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const pad = n => String(n).padStart(2, '0');
 const ui = {
-  hi: { story:'कथा', verses:'श्लोक', prev:'← पिछला अध्याय', next:'अगला अध्याय →', ch:'अध्याय', soon:'जल्द', cont:'जहाँ छोड़ा था, वहाँ से पढ़ें', stuti:'श्लोक — पढ़ने के लिए खोलें', map:'मानचित्र पर देखें',
+  hi: { story:'कथा', verses:'श्लोक', prev:'← पिछला अध्याय', next:'अगला अध्याय →', ch:'अध्याय', soon:'जल्द', cont:'जहाँ छोड़ा था, वहाँ से पढ़ें', start:'पढ़ना शुरू करें', stuti:'श्लोक — पढ़ने के लिए खोलें', map:'मानचित्र पर देखें',
         tag:{purana:'पुराण में', tradition:'व्यापक परम्परा', place:'आज वह स्थान'} },
-  en: { story:'Story', verses:'Shlokas', prev:'← Previous', next:'Next →', ch:'Adhyaya', soon:'soon', cont:'Continue where you left off', stuti:'shlokas — tap to read', map:'View on map',
+  en: { story:'Story', verses:'Shlokas', prev:'← Previous', next:'Next →', ch:'Adhyaya', soon:'soon', cont:'Continue where you left off', start:'Start reading', stuti:'shlokas — tap to read', map:'View on map',
         tag:{purana:'In the Purana', tradition:'Wider tradition', place:'The place today'} }
 };
 const L = () => ui[lang];
@@ -34,11 +34,12 @@ async function home() {
   const last = S.get('last', '');
   let h = `<p class="eyebrow">${lang==='hi'?'पुराण · मूल और अनुवाद':'Puranas · text and translation'}</p>
     <h1>${esc(T(idx,'title'))}</h1><p class="lede">${esc(T(idx,'about'))}</p>`;
-  if (last) h += `<a class="pill" href="#${last}">${L().cont} →</a>`;
+  const first = idx.khandas.flatMap(k=>k.chapters.filter(c=>c.ready).map(c=>`/shiv/${k.id}/${c.n}`))[0];
+  if (last || first) h += `<a class="pill" href="#${last||first}">${last?L().cont:L().start} →</a>`;
   for (const k of idx.khandas) {
     h += `<p class="label">${esc(T(k,'title'))}</p><div class="toc">`;
     for (const c of k.chapters) {
-      const label = `<span class="num">${c.n}</span><span class="t">${esc(c.sa)}</span>${c.ready?'<span></span>':`<span class="badge">${L().soon}</span>`}<small>${esc(T(c,'title') || '')}</small>`;
+      const label = `<span class="num">${c.n}</span><span class="t">${esc(c.sa || (L().ch+' '+c.n))}</span>${c.ready?'<span></span>':`<span class="badge">${L().soon}</span>`}<small>${esc(T(c,'title') || '')}</small>`;
       h += c.ready ? `<a href="#/shiv/${k.id}/${c.n}">${label}</a>` : `<a class="soon">${label}</a>`;
     }
     h += `</div>`;
@@ -57,7 +58,7 @@ async function chapter(kid, n) {
   const d = await j(`shiv-${kid}-${pad(n)}.json`);
   S.set('last', `/shiv/${kid}/${n}`);
   const notesAt = {}; (d.notes || []).forEach(x => (notesAt[x.after] ||= []).push(x));
-  const body = d.verses.map(v => `${v.speaker_en ? `<span class="speaker">${esc(T(v,'speaker'))}</span>` : ''}
+  const body = (notesAt[0]||[]).map(noteHtml).join('') + d.verses.map(v => `${v.speaker_en ? `<span class="speaker">${esc(T(v,'speaker'))}</span>` : ''}
       <div class="v"><div class="no">${v.n}</div><div class="sa">${esc(v.sa)}</div><div class="tr">${esc(v[lang])}</div></div>
       ${(notesAt[v.n]||[]).map(noteHtml).join('')}`).join('');
   const prev = k.chapters.find(c => c.n === n - 1 && c.ready), next = k.chapters.find(c => c.n === n + 1 && c.ready);

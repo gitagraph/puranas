@@ -1,9 +1,397 @@
 {
  "title_hi": "शिव महापुराण",
  "title_en": "Shiv Mahapurana",
- "about_hi": "रुद्रसंहिता · मूल संस्कृत, हिन्दी और अंग्रेज़ी अनुवाद के साथ",
- "about_en": "Rudra Samhita · original Sanskrit with Hindi and English",
+ "about_hi": "मूल संस्कृत, हिन्दी और अंग्रेज़ी अनुवाद के साथ — आरम्भ से",
+ "about_en": "Original Sanskrit with Hindi and English — from the beginning",
  "khandas": [
+  {
+   "id": "mahatmya",
+   "num": "0",
+   "title_hi": "शिवपुराण माहात्म्य",
+   "title_en": "Shiv Purana Mahatmya",
+   "chapters": [
+    {
+     "n": 1,
+     "sa": "तन्महिमवर्णनम्",
+     "title_hi": "शिवपुराण की महिमा",
+     "title_en": "The glory of the Shiv Purana",
+     "ready": true
+    },
+    {
+     "n": 2,
+     "sa": "देवराजमुक्तिवर्णनम्",
+     "title_hi": "देवराज की मुक्ति",
+     "title_en": "The liberation of Devaraja",
+     "ready": true
+    },
+    {
+     "n": 3,
+     "sa": "चञ्चुलावैराग्यवर्णनम्",
+     "title_hi": "चञ्चुला का वैराग्य",
+     "title_en": "Chanchula turns away from the world",
+     "ready": false
+    },
+    {
+     "n": 4,
+     "sa": "चञ्चुलासद्गतिवर्णनम्",
+     "title_hi": "चञ्चुला की सद्गति",
+     "title_en": "Chanchula's liberation",
+     "ready": false
+    },
+    {
+     "n": 5,
+     "sa": "बिन्दुगसद्गतिवर्णनम्",
+     "title_hi": "बिन्दुग की सद्गति",
+     "title_en": "Binduga's liberation",
+     "ready": false
+    },
+    {
+     "n": 6,
+     "sa": "श्रवणविधिवर्णनम्",
+     "title_hi": "कथा सुनने की विधि",
+     "title_en": "How the Purana is to be heard",
+     "ready": false
+    },
+    {
+     "n": 7,
+     "sa": "विधिनिषेधपुस्तकवक्तृपूजनवर्णनम्",
+     "title_hi": "नियम, पुस्तक और वक्ता की पूजा",
+     "title_en": "Rules, and honouring the book and the reciter",
+     "ready": false
+    }
+   ]
+  },
+  {
+   "id": "vidyeshvara",
+   "num": "1",
+   "title_hi": "विद्येश्वरसंहिता",
+   "title_en": "Vidyeshvara Samhita",
+   "chapters": [
+    {
+     "n": 1,
+     "sa": "मुनिप्रश्नोत्तरवर्णनम्",
+     "title_hi": "मुनियों के प्रश्न",
+     "title_en": "The sages' questions",
+     "ready": false
+    },
+    {
+     "n": 2,
+     "sa": "मुनिप्रश्नानामुत्तराणि",
+     "title_hi": "मुनियों के प्रश्नों के उत्तर",
+     "title_en": "Answers to the sages",
+     "ready": false
+    },
+    {
+     "n": 3,
+     "sa": "साध्यसाधनविचारः",
+     "title_hi": "साध्य और साधन",
+     "title_en": "The goal and the means",
+     "ready": false
+    },
+    {
+     "n": 4,
+     "sa": "श्रवणकीर्तमननानां श्रेष्ठत्वम्",
+     "title_hi": "श्रवण, कीर्तन और मनन",
+     "title_en": "Hearing, chanting and reflecting",
+     "ready": false
+    },
+    {
+     "n": 5,
+     "sa": "शिवल्लिङ्गमहिमवर्णनम्",
+     "title_hi": "शिवलिंग की महिमा",
+     "title_en": "The glory of the Shiva linga",
+     "ready": false
+    },
+    {
+     "n": 6,
+     "sa": "कैलासयात्रावर्णनम्",
+     "title_hi": "कैलास की यात्रा",
+     "title_en": "The journey to Kailasa",
+     "ready": false
+    },
+    {
+     "n": 7,
+     "sa": "समरे शम्भोरनलस्तम्भाविष्कारः",
+     "title_hi": "अग्नि-स्तम्भ का प्रकट होना",
+     "title_en": "The pillar of fire appears",
+     "ready": false
+    },
+    {
+     "n": 8,
+     "sa": "ब्रह्मोपरि शिवस्यानुग्रहः",
+     "title_hi": "ब्रह्मा पर शिव की कृपा",
+     "title_en": "Shiva's grace on Brahma",
+     "ready": false
+    },
+    {
+     "n": 9,
+     "sa": "शिवस्यात्मनो महेश्वराभिधानम्",
+     "title_hi": "शिव का महेश्वर रूप",
+     "title_en": "Shiva names himself Maheshvara",
+     "ready": false
+    },
+    {
+     "n": 10,
+     "sa": "ब्रह्मविष्णुभ्यां पञ्चकृत्यमोङ्कारमन्त्रं चोपदिश्य शिवस्यान्तर्धानम्",
+     "title_hi": "पंचकृत्य और ओंकार का उपदेश",
+     "title_en": "The five acts and the Omkara",
+     "ready": false
+    },
+    {
+     "n": 11,
+     "sa": "शिवलिङ्गपूजनदानप्रकाराः",
+     "title_hi": "शिवलिंग पूजा और दान",
+     "title_en": "Linga worship and giving",
+     "ready": false
+    },
+    {
+     "n": 12,
+     "sa": "शिवक्षेत्रवर्णनम्",
+     "title_hi": "शिव के क्षेत्र",
+     "title_en": "The sacred places of Shiva",
+     "ready": false
+    },
+    {
+     "n": 13,
+     "sa": "सदाचारवर्णनम्",
+     "title_hi": "सदाचार",
+     "title_en": "Right conduct",
+     "ready": false
+    },
+    {
+     "n": 14,
+     "sa": "अग्नियज्ञादिवर्णनम्",
+     "title_hi": "अग्नि-यज्ञ",
+     "title_en": "Fire rites",
+     "ready": false
+    },
+    {
+     "n": 15,
+     "sa": "देवयज्ञादिषु देशकालपात्रादिवर्णनम्",
+     "title_hi": "यज्ञ के स्थान, समय और पात्र",
+     "title_en": "Place, time and recipient",
+     "ready": false
+    },
+    {
+     "n": 16,
+     "sa": "पार्थिवपूजनप्रकारास्तत्फलानि च",
+     "title_hi": "पार्थिव पूजा और उसके फल",
+     "title_en": "Worship of the earthen linga",
+     "ready": false
+    },
+    {
+     "n": 17,
+     "sa": "प्रणवपञ्चाक्षरमन्त्रमाहात्म्यम्",
+     "title_hi": "प्रणव और पंचाक्षर मंत्र",
+     "title_en": "Om and the five-syllable mantra",
+     "ready": false
+    },
+    {
+     "n": 18,
+     "sa": "बन्धमोक्षस्वरूपं शिवलिङ्गमाहात्म्यं च",
+     "title_hi": "बंधन, मोक्ष और शिवलिंग",
+     "title_en": "Bondage, liberation and the linga",
+     "ready": false
+    },
+    {
+     "n": 19,
+     "sa": "पार्थिवपूजनमाहात्म्यं भस्मप्रकाराभिधानं च",
+     "title_hi": "पार्थिव पूजा और भस्म",
+     "title_en": "The earthen linga and sacred ash",
+     "ready": false
+    },
+    {
+     "n": 20,
+     "sa": "वैदिकः पार्थिवपूजनप्रकारः",
+     "title_hi": "वैदिक पार्थिव पूजा",
+     "title_en": "Vedic worship of the earthen linga",
+     "ready": false
+    },
+    {
+     "n": 21,
+     "sa": "कामनानुरोधेन पूजने शिवलिङ्गसङ्ख्याभिधानम्",
+     "title_hi": "कामना के अनुसार लिंग-संख्या",
+     "title_en": "Number of lingas for each wish",
+     "ready": false
+    },
+    {
+     "n": 22,
+     "sa": "शिवनैवेद्यभक्षणनिर्णयः बिल्वमाहात्म्यं च",
+     "title_hi": "शिव-नैवेद्य और बिल्व",
+     "title_en": "Shiva's offerings and the bilva",
+     "ready": false
+    },
+    {
+     "n": 23,
+     "sa": "रुद्राक्षमाहात्म्यं शिवनाममहिमा च",
+     "title_hi": "रुद्राक्ष और शिव-नाम",
+     "title_en": "Rudraksha and Shiva's name",
+     "ready": false
+    },
+    {
+     "n": 24,
+     "sa": "भस्ममाहात्मम्",
+     "title_hi": "भस्म की महिमा",
+     "title_en": "The glory of sacred ash",
+     "ready": false
+    },
+    {
+     "n": 25,
+     "sa": "रुद्राक्षमाहात्म्यम्",
+     "title_hi": "रुद्राक्ष की महिमा",
+     "title_en": "The glory of rudraksha",
+     "ready": false
+    }
+   ]
+  },
+  {
+   "id": "srishti",
+   "num": "2.1",
+   "title_hi": "रुद्रसंहिता · सृष्टिखण्ड",
+   "title_en": "Rudra Samhita · Srishti Khanda",
+   "chapters": [
+    {
+     "n": 1,
+     "sa": "मुनिप्रश्नवर्णनम्",
+     "title_hi": "मुनियों के प्रश्न",
+     "title_en": "The sages ask",
+     "ready": false
+    },
+    {
+     "n": 2,
+     "sa": "नारदतपोवर्णनम्",
+     "title_hi": "नारद का तप",
+     "title_en": "Narada's tapas",
+     "ready": false
+    },
+    {
+     "n": 3,
+     "sa": "नारदमोहनं वर्णनम्",
+     "title_hi": "नारद का मोह",
+     "title_en": "Narada deluded",
+     "ready": false
+    },
+    {
+     "n": 4,
+     "sa": "नारदय विष्णूपदेशवर्णनम्",
+     "title_hi": "नारद को विष्णु का उपदेश",
+     "title_en": "Vishnu counsels Narada",
+     "ready": false
+    },
+    {
+     "n": 5,
+     "sa": "नारदस्य काशीक्षेत्रगमनम्",
+     "title_hi": "नारद का काशी जाना",
+     "title_en": "Narada goes to Kashi",
+     "ready": false
+    },
+    {
+     "n": 6,
+     "sa": "विष्णूत्पत्तिवर्णनम्",
+     "title_hi": "विष्णु की उत्पत्ति",
+     "title_en": "The origin of Vishnu",
+     "ready": false
+    },
+    {
+     "n": 7,
+     "sa": "विष्णुब्रह्मविवादवर्णनम्",
+     "title_hi": "विष्णु-ब्रह्मा विवाद",
+     "title_en": "Vishnu and Brahma dispute",
+     "ready": false
+    },
+    {
+     "n": 8,
+     "sa": "शब्दब्रह्मतनुवर्णनम्",
+     "title_hi": "शब्दब्रह्म का स्वरूप",
+     "title_en": "Shiva as sound-Brahman",
+     "ready": false
+    },
+    {
+     "n": 9,
+     "sa": "शिवतत्त्ववर्णनम्",
+     "title_hi": "शिव-तत्त्व",
+     "title_en": "The nature of Shiva",
+     "ready": false
+    },
+    {
+     "n": 10,
+     "sa": "परमशिवतत्त्ववर्णनम्",
+     "title_hi": "परम शिव-तत्त्व",
+     "title_en": "The supreme nature of Shiva",
+     "ready": false
+    },
+    {
+     "n": 11,
+     "sa": "शिवपूजाविधिवर्णनम्",
+     "title_hi": "शिव-पूजा की विधि",
+     "title_en": "How Shiva is worshipped",
+     "ready": false
+    },
+    {
+     "n": 12,
+     "sa": "पूजाविधिवर्णने सारासारविचारवर्णनम्",
+     "title_hi": "पूजा में सार और असार",
+     "title_en": "What matters in worship",
+     "ready": false
+    },
+    {
+     "n": 13,
+     "sa": "शिवपूजनवर्णनम्",
+     "title_hi": "शिव-पूजन",
+     "title_en": "Shiva worship",
+     "ready": false
+    },
+    {
+     "n": 14,
+     "sa": "शिवपूजाविधानवर्णनम्",
+     "title_hi": "शिव-पूजा का विधान",
+     "title_en": "The rite of Shiva worship",
+     "ready": false
+    },
+    {
+     "n": 15,
+     "sa": "रुद्रावताराविर्भाववर्णनम्",
+     "title_hi": "रुद्र का प्रकट होना",
+     "title_en": "Rudra appears",
+     "ready": false
+    },
+    {
+     "n": 16,
+     "sa": "ब्रह्मनारदसंवादे सृष्टिवर्णनम्",
+     "title_hi": "सृष्टि का वर्णन",
+     "title_en": "The account of creation",
+     "ready": false
+    },
+    {
+     "n": 17,
+     "sa": "गुणनिधिचरित्रवर्णनम्",
+     "title_hi": "गुणनिधि की कथा",
+     "title_en": "The story of Gunanidhi",
+     "ready": false
+    },
+    {
+     "n": 18,
+     "sa": "कैलाशगमनोपाख्याने गुणनिधिसद्गतिवर्णनम्",
+     "title_hi": "गुणनिधि की सद्गति",
+     "title_en": "Gunanidhi's liberation",
+     "ready": false
+    },
+    {
+     "n": 19,
+     "sa": "कैलासगमनोपाख्याने कुबेरस्य शिवमित्रत्ववर्णनम्",
+     "title_hi": "कुबेर, शिव के मित्र",
+     "title_en": "Kubera becomes Shiva's friend",
+     "ready": false
+    },
+    {
+     "n": 20,
+     "sa": "कैलासोपाख्याने शिवस्य कैलासगमनम्",
+     "title_hi": "शिव का कैलास जाना",
+     "title_en": "Shiva goes to Kailasa",
+     "ready": false
+    }
+   ]
+  },
   {
    "id": "sati",
    "num": "2.2",
