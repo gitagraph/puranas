@@ -1,0 +1,530 @@
+{
+ "chapter": 3,
+ "title_sa": "कामशापानुग्रहः",
+ "title_hi": "काम को शाप और उसका निवारण",
+ "title_en": "Kama cursed, and the curse softened",
+ "summary_hi": "काम के बाणों से ब्रह्मा और ऋषि मोहित हो जाते हैं, शिव उन्हें लज्जित करते हैं, और ब्रह्मा काम को शाप देकर फिर उसके निवारण का वचन देते हैं।",
+ "summary_en": "Kama's arrows sway Brahma and the sages, Shiva shames them, and Brahma curses Kama — then promises he will get his body back.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "ततस्ते मुनयः सर्वे मदभिप्रायवेदिनः ।\nचक्रुस्तदुचितं नाम मरीचिप्रमुखाः सुताः ॥",
+   "hi": "तब मरीचि आदि मेरे सभी ऋषि पुत्रों ने मेरा अभिप्राय समझकर उस पुरुष के लिए उचित नाम निर्धारित किए।",
+   "en": "Then my sons, the sages headed by Marichi, understood my intention and settled on fitting names for that being.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 2,
+   "sa": "मुखावलोकनादेव ज्ञात्वा वृत्तान्तमन्यतः ।\nदक्षादयश्च स्रष्टारः स्थानं पत्नीं च ते ददुः ॥",
+   "hi": "दक्ष आदि प्रजापतियों ने मेरे मुख को देखकर ही सारी बात समझ ली और उसके लिए निवास स्थान तथा पत्नी की व्यवस्था की।",
+   "en": "Daksha and the other creators understood everything just from my face, and gave him his dwelling places and a wife."
+  },
+  {
+   "n": 3,
+   "sa": "ततो निश्चित्य नामानि मरीचिप्रमुखा द्विजाः ।\nऊचुः सङ्गतमेतस्मै पुरुषाय ममात्मजाः ॥",
+   "hi": "तब मरीचि आदि मेरे ब्राह्मण पुत्रों ने नाम निश्चित करके उस पुरुष से उसके अनुरूप ये बातें कहीं।",
+   "en": "Having fixed the names, my sons headed by Marichi spoke these fitting words to him."
+  },
+  {
+   "n": 4,
+   "sa": "यस्मात्प्रमथसे तत्त्वं जातोऽस्माकं यथा विधेः ।\nतस्मान्मन्मथनामा त्वं लोके ख्यातो भविष्यसि ॥",
+   "hi": "तुम जन्म लेते ही हमारे और ब्रह्मा के मन को मथने लगे हो। इसलिए संसार में तुम मन्मथ नाम से प्रसिद्ध होगे।",
+   "en": "From the moment of your birth you have churned our minds and Brahma's. So you will be known in the world as Manmatha, the churner of minds.",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The sages said"
+  },
+  {
+   "n": 5,
+   "sa": "जगत्सु कामरूपस्त्वं त्वत्समो न हि विद्यते ।\nअतस्त्वं कामनामापि ख्यातो भव मनोभव ॥",
+   "hi": "तुम संसार में कामना के साकार रूप हो और तुम्हारे समान कोई नहीं है। इसलिए हे मनोभव, तुम काम नाम से भी प्रसिद्ध होगे।",
+   "en": "You are desire itself in the worlds, and none is your equal. So, O mind-born one, you will also be known as Kama."
+  },
+  {
+   "n": 6,
+   "sa": "मदनान्मदनाख्यस्त्वं जातो दर्पात्सदर्पकः ।\nतस्मात्कन्दर्पनामापि लोके ख्यातो भविष्यसि ॥",
+   "hi": "सबको मदमत्त करने के कारण तुम्हारा नाम मदन होगा। तुम दर्प से भरे हो, इसलिए संसार में कन्दर्प नाम से भी प्रसिद्ध होगे।",
+   "en": "Because you intoxicate, you will be Madana. Born full of pride, you will also be known as Kandarpa."
+  },
+  {
+   "n": 7,
+   "sa": "त्वत्समं सर्वदेवानां यद्वीर्यं न भविष्यति ।\nततः स्थानानि सर्वाणि सर्वव्यापी भवांस्ततः ॥",
+   "hi": "सभी देवताओं में किसी का सामर्थ्य तुम्हारे समान नहीं होगा। इसलिए सभी स्थान तुम्हारे निवास होंगे और तुम सर्वव्यापी रहोगे।",
+   "en": "None of the gods will have power equal to yours. So every place will be your home, and you will pervade all."
+  },
+  {
+   "n": 8,
+   "sa": "दक्षोऽयं भवतः पत्नीं स्वयं दास्यति कामिनीम् ।\nआद्यः प्रजापतिर्यो हि यथेष्टं पुरुषोत्तमः ॥",
+   "hi": "ये दक्ष, जो प्रथम प्रजापति और श्रेष्ठ पुरुष हैं, स्वयं अपनी इच्छा से तुम्हें एक सुंदर स्त्री पत्नी के रूप में देंगे।",
+   "en": "Daksha here, the first Prajapati, will himself give you a lovely woman as your wife."
+  },
+  {
+   "n": 9,
+   "sa": "एषा च कन्यका चारुरूपा ब्रह्ममनोभवा ।\nसन्ध्या नाम्नेति विख्याता सर्वलोके भविष्यति ॥",
+   "hi": "ब्रह्मा के मन से उत्पन्न यह सुंदर कन्या सभी लोकों में सन्ध्या नाम से प्रसिद्ध होगी।",
+   "en": "And this beautiful maiden, born of Brahma's mind, will be known in all the worlds as Sandhya."
+  },
+  {
+   "n": 10,
+   "sa": "ब्रह्मणो ध्यायतो यस्मात्सम्यग्जाता वराङ्गना ।\nअतः सन्ध्येति विख्याता क्रान्ताभा तुल्यमल्लिका ॥",
+   "hi": "यह सुंदर स्त्री ब्रह्मा के ध्यान करते समय भली-भाँति उत्पन्न हुई है, इसलिए चमेली जैसी आभा वाली यह कन्या सन्ध्या नाम से प्रसिद्ध होगी।",
+   "en": "Since she arose fully formed as Brahma meditated, this maiden, radiant as jasmine, will be known as Sandhya."
+  },
+  {
+   "n": 11,
+   "sa": "कौसुमानि तथास्त्राणि पञ्चादाय मनोभवः ।\nप्रच्छन्नरूपी तत्रैव चिन्तयामास निश्चयम् ॥",
+   "hi": "तब मन से उत्पन्न काम ने फूलों के पाँच अस्त्र लिए और वहीं अपना रूप छिपाकर मन ही मन निश्चय करने लगा।",
+   "en": "Then the mind-born Kama took up his five flower-weapons and, hiding his form right there, made up his mind.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 12,
+   "sa": "हर्षणं रोचनाख्यं च मोहनं शोषणं तथा ।\nमारणं चेति प्रोक्तानि मुनेर्मोहकराण्यपि ॥",
+   "hi": "उन पाँच अस्त्रों के नाम हर्षण, रोचन, मोहन, शोषण और मारण थे। वे मुनियों को भी मोहित करने वाले थे।",
+   "en": "The five were called Harshana, Rochana, Mohana, Shoshana and Marana — able to bewilder even sages."
+  },
+  {
+   "n": 13,
+   "sa": "ब्रह्मणा मम यत्कर्म समुद्दिष्टं सनातनम् ।\nतदिहैव करिष्यामि मुनीनां सन्निधौ विधेः ॥",
+   "hi": "काम ने सोचा — ब्रह्मा ने मुझे जो सनातन कार्य सौंपा है, उसे मैं यहीं ब्रह्मा और मुनियों के सामने करूँगा।",
+   "en": "Kama thought: 'The eternal work Brahma has given me — I will do it right here, before Brahma and the sages.'"
+  },
+  {
+   "n": 14,
+   "sa": "तिष्ठन्ति मुनयश्चात्र स्वयं चापि प्रजापतिः ।\nएतेषां साक्षिभूतं मे भविष्यत्यद्य निश्चयम् ॥",
+   "hi": "यहाँ सभी मुनि और स्वयं प्रजापति उपस्थित हैं। आज ये सब निश्चय ही मेरे सामर्थ्य के साक्षी बनेंगे।",
+   "en": "'The sages are here, and the Prajapati himself. Today they will surely witness what I can do.'"
+  },
+  {
+   "n": 15,
+   "sa": "सन्ध्यापि ब्रह्मणा प्रोक्ता चेदानीं प्रेषयेद्वचः ।\nइह कर्म परीक्ष्यैव प्रयोगान्मोहयाम्यहम् ॥",
+   "hi": "ब्रह्मा ने सन्ध्या के विषय में भी कहा है, और वे अभी उसे भेज भी सकते हैं। इसलिए मैं यहीं अपने अस्त्रों का प्रयोग करके अपने कार्य की परीक्षा लूँगा और सबको मोहित करूँगा।",
+   "en": "'Brahma has spoken of Sandhya too, and may send her away now. So I will test my work right here, using my weapons to bewitch them all.'"
+  },
+  {
+   "n": 16,
+   "sa": "इति सञ्चिन्त्य मनसा निश्चित्य च मनोभवः ।\nपुष्पजं पुष्पजातैश्च योजयामास मार्गणैः ॥",
+   "hi": "इस प्रकार मन में विचार करके और निश्चय कर लेने के बाद काम ने अपने फूलों के धनुष पर फूलों के बाण चढ़ाए।",
+   "en": "Having thought this through and decided, Kama fitted his flower-arrows to his flower-bow.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 17,
+   "sa": "आलीढस्थानमासाद्य धनुराकृष्य यत्नतः ।\nचकार वलयाकारं कामो धन्विवरस्तदा ॥",
+   "hi": "तब श्रेष्ठ धनुर्धर काम ने आलीढ़ मुद्रा में खड़े होकर प्रयत्नपूर्वक धनुष खींचा और उसे गोलाकार कर दिया।",
+   "en": "Then Kama, finest of archers, took the archer's stance and drew his bow with effort until it bent into a circle."
+  },
+  {
+   "n": 18,
+   "sa": "संहिते तेन कोदण्डे मारुताश्च सुगन्धयः ।\nववुस्तत्र मुनिश्रेष्ठ सम्यगाह्लादकारिणः ॥",
+   "hi": "हे मुनिश्रेष्ठ, उसके धनुष पर बाण चढ़ाते ही वहाँ आनंद देने वाली सुगंधित हवाएँ बहने लगीं।",
+   "en": "O foremost sage, as he fitted the arrow, fragrant, delightful breezes began to blow there."
+  },
+  {
+   "n": 19,
+   "sa": "ततस्तानपि धात्रादीन् सर्वानेव च मानसान् ।\nपृथक् पुष्पशरैस्तीक्ष्णैर्मोहयामास मोहनः ॥",
+   "hi": "तब सबको मोहित करने वाले काम ने ब्रह्मा और उनके सभी मानस पुत्रों को अलग-अलग तीक्ष्ण पुष्पबाणों से मोहित कर दिया।",
+   "en": "Then Kama the enchanter struck Brahma and each of his mind-born sons with sharp flower-arrows and bewitched them all."
+  },
+  {
+   "n": 20,
+   "sa": "ततस्ते मुनयः सर्वे मोहिताश्चाप्यहं मुने ।\nसंहितो मनसा किञ्चिद्विकारं प्रापुरादितः ॥",
+   "hi": "हे मुनि, तब सभी ऋषि और मैं भी मोहित हो गए। आरंभ में हम सबके मन में थोड़ा विकार उत्पन्न हुआ।",
+   "en": "O sage, all the sages and I were bewitched. At first a slight stirring arose in our minds."
+  },
+  {
+   "n": 21,
+   "sa": "सन्ध्यां सर्वे निरीक्षन्तः सविकारं मुहुर्मुहुः ।\nआसन् प्रवृद्धमदनाः स्त्री यस्मान्मदनैधिनी ॥",
+   "hi": "हम सभी विकार से भरकर बार-बार सन्ध्या को देखने लगे। हमारी कामना बढ़ती गई, क्योंकि स्त्री कामना को बढ़ाने वाली होती है।",
+   "en": "Stirred, we all kept looking at Sandhya again and again, and our desire grew — for a woman kindles desire."
+  },
+  {
+   "n": 22,
+   "sa": "ततः सर्वान्स मदनो मोहयित्वा पुनः पुनः ।\nयथेन्द्रियविकारं ते प्रापुस्तानकरोत्तथा ॥",
+   "hi": "तब काम ने बार-बार सबको मोहित करके उनकी ऐसी अवस्था कर दी कि उनकी इंद्रियाँ भी विचलित हो गईं।",
+   "en": "Kama bewitched them again and again until their very senses were disturbed."
+  },
+  {
+   "n": 23,
+   "sa": "उदीरितेन्द्रियो धाता वीक्ष्याहं स यदा च ताम् ।\nतदैव चोनपञ्चाशद्भावा जाताः शरीरतः ॥",
+   "hi": "जब मैंने, ब्रह्मा ने, उत्तेजित इंद्रियों से सन्ध्या को देखा, तभी मेरे शरीर से उनचास भाव प्रकट हुए।",
+   "en": "When I, Brahma, looked at Sandhya with my senses aroused, forty-nine bhavas arose from my body."
+  },
+  {
+   "n": 24,
+   "sa": "सापि तैर्वीक्ष्यमाणाथ कन्दर्पशरपातनात् ।\nचक्रे मुहुर्मुहुर्भावान् कटाक्षावरणादिकान् ॥",
+   "hi": "उन सबके द्वारा देखे जाने पर और काम के बाणों से प्रभावित होकर सन्ध्या भी बार-बार तिरछी चितवन और मुख ढकने जैसी चेष्टाएँ करने लगी।",
+   "en": "Watched by them all and struck by Kama's arrows, Sandhya too made gesture after gesture — sidelong glances, veiling her face."
+  },
+  {
+   "n": 25,
+   "sa": "निसर्गसुन्दरी सन्ध्या तान्भावान् मानसोद्भवान् ।\nकुर्वन्त्यतितरां रेजे स्वर्णदीव तनूर्मिभिः ॥",
+   "hi": "स्वभाव से ही सुंदर सन्ध्या मन से उत्पन्न उन भावों को प्रकट करती हुई ऐसी शोभा पाने लगी, जैसे छोटी-छोटी लहरों वाली स्वर्ग-नदी हो।",
+   "en": "Beautiful by nature, Sandhya, expressing those feelings, shone like the heavenly river rippling with small waves."
+  },
+  {
+   "n": 26,
+   "sa": "अथ भावयुतां सन्ध्यां वीक्ष्याकार्षं प्रजापतिः ।\nधर्माभिपूरिततनुरभिलाषमहं मुने ॥",
+   "hi": "हे मुनि, धर्म से भरे शरीर वाला प्रजापति होते हुए भी, भावों से भरी सन्ध्या को देखकर मेरे मन में कामना उत्पन्न हुई।",
+   "en": "O sage, though I was the Prajapati, my body full of dharma, desire rose in me on seeing Sandhya so expressive."
+  },
+  {
+   "n": 27,
+   "sa": "ततस्ते मुनयः सर्वे मरीच्यत्रिमुखा अपि ।\nदक्षाद्याश्च द्विजश्रेष्ठ प्रापुर्वैकारिकेन्द्रियम् ॥",
+   "hi": "हे द्विजश्रेष्ठ, तब मरीचि, अत्रि आदि सभी ऋषियों और दक्ष आदि की इंद्रियाँ भी विचलित हो गईं।",
+   "en": "O best of the twice-born, then the senses of all the sages — Marichi, Atri and the rest — and of Daksha and the others were also stirred."
+  },
+  {
+   "n": 28,
+   "sa": "दृष्ट्वा तथाविधान् दक्षमरीचिप्रमुखांश्च माम् ।\nसन्ध्यां च कर्मणि निजे श्रद्दधे मदनस्तदा ॥",
+   "hi": "दक्ष, मरीचि आदि ऋषियों, मुझे और सन्ध्या को ऐसी अवस्था में देखकर काम को अपने कार्य पर विश्वास हो गया।",
+   "en": "Seeing Daksha, Marichi and the others, and me, and Sandhya in such a state, Kama gained faith in his own work."
+  },
+  {
+   "n": 29,
+   "sa": "यदिदं ब्रह्मणा कर्म ममोद्दिष्टं मयापि तत् ।\nकर्तुं शक्यमिति ह्यद्धा भावितं स्वभुवा तदा ॥",
+   "hi": "तब काम को निश्चय हो गया कि ब्रह्मा ने उसे जो कार्य सौंपा है, वह वास्तव में उसे करने में समर्थ है।",
+   "en": "Kama was now certain that he truly could do the work Brahma had given him."
+  },
+  {
+   "n": 30,
+   "sa": "इत्थं पापगतिं वीक्ष्य भ्रातृणां च पितुस्तथा ।\nधर्मः सस्मार शम्भुं वै तदा धर्मावनं प्रभुम् ॥",
+   "hi": "अपने भाइयों और पिता को इस प्रकार पाप की ओर बढ़ते देखकर धर्म ने धर्म की रक्षा करने वाले प्रभु शिव का स्मरण किया।",
+   "en": "Seeing his brothers and father heading towards sin, Dharma called to mind Lord Shiva, the protector of dharma."
+  },
+  {
+   "n": 31,
+   "sa": "संस्मरन्मनसा धर्मः शङ्करं धर्मपालकम् ।\nतुष्टाव विविधैर्वाक्यैर्दीनो भूत्वाजसम्भवः ॥",
+   "hi": "ब्रह्मा से उत्पन्न धर्म ने मन में धर्मपालक शिव का स्मरण किया और व्याकुल होकर अनेक वचनों से उनकी स्तुति की।",
+   "en": "Dharma, Brahma's son, remembered Shiva, guardian of dharma, and in distress praised him with many words."
+  },
+  {
+   "n": 32,
+   "sa": "देवदेव महादेव धर्मपाल नमोऽस्तु ते ।\nसृष्टिस्थितिविनाशानां कर्ता शम्भो त्वमेव हि ॥",
+   "hi": "हे देवों के देव, हे महादेव, हे धर्मपालक, आपको नमस्कार है। हे शम्भु, आप ही सृष्टि, पालन और संहार करने वाले हैं।",
+   "en": "O God of gods, O Mahadeva, protector of dharma, I bow to you. O Shambhu, you alone create, sustain and destroy.",
+   "speaker_sa": "धर्म उवाच",
+   "speaker_hi": "धर्म ने कहा",
+   "speaker_en": "Dharma said"
+  },
+  {
+   "n": 33,
+   "sa": "सृष्टौ ब्रह्मा स्थितौ विष्णुः प्रलये हररूपधृक् ।\nरजःसत्त्वतमोभिश्च त्रिगुणैरगुणः प्रभो ॥",
+   "hi": "हे प्रभु, सृष्टि में आप ब्रह्मा, पालन में विष्णु और प्रलय में हर का रूप धारण करते हैं। रज, सत्त्व और तम — तीनों गुणों से कार्य करते हुए भी आप गुणों से परे हैं।",
+   "en": "O Lord, in creation you take Brahma's form, in preservation Vishnu's, in dissolution Hara's. Working through rajas, sattva and tamas, you are yourself beyond the gunas."
+  },
+  {
+   "n": 34,
+   "sa": "निस्त्रैगुण्यः शिवः साक्षात्तुर्यश्च प्रकृतेः परः ।\nनिर्गुणो निर्विकारी त्वं नानालीलाविशारदः ॥",
+   "hi": "आप स्वयं शिव हैं, तीनों गुणों से परे, तुरीय और प्रकृति से भी परे। आप निर्गुण, विकाररहित और अनेक लीलाओं में निपुण हैं।",
+   "en": "You are Shiva himself, beyond the three gunas, the fourth state, beyond Prakriti — attributeless, changeless, master of countless lilas."
+  },
+  {
+   "n": 35,
+   "sa": "रक्ष रक्ष महादेव पापान्मां दुस्तरादितः ।\nमत्पितायं तथा चेमे भ्रातरः पापबुद्धयः ॥",
+   "hi": "हे महादेव, इस कठिन पाप से मेरी रक्षा कीजिए, रक्षा कीजिए! मेरे पिता और ये सभी भाई पापपूर्ण विचारों से ग्रस्त हो गए हैं।",
+   "en": "Save me, save me, O Mahadeva, from this sin so hard to escape! My father and these brothers of mine have turned their minds to sin."
+  },
+  {
+   "n": 36,
+   "sa": "इति स्तुतो महेशानो धर्मेणैव परः प्रभुः ।\nतत्राजगाम शीघ्रं वै रक्षितुं धर्ममात्मभूः ॥",
+   "hi": "धर्म की इस स्तुति को सुनकर स्वयंभू परमेश्वर शिव धर्म की रक्षा करने के लिए शीघ्र ही वहाँ आ गए।",
+   "en": "Thus praised by Dharma, the self-born Supreme Lord came there swiftly to protect Dharma.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 37,
+   "sa": "जातो वियद्गतः शम्भुर्विधिं दृष्ट्वा तथाविधम् ।\nमां दक्षाद्यांश्च मनसा जहासोपजहास च ॥",
+   "hi": "आकाश में प्रकट हुए शिव ने मुझे, ब्रह्मा को, तथा दक्ष आदि को ऐसी अवस्था में देखकर मन ही मन हँसी की और हमारा उपहास किया।",
+   "en": "Appearing in the sky and seeing me, Brahma, and Daksha and the others in such a state, Shambhu laughed inwardly and mocked us."
+  },
+  {
+   "n": 38,
+   "sa": "स साधुवादं तान् सर्वान् विहस्य च पुनः पुनः ।\nउवाचेदं मुनिश्रेष्ठ लज्जयन् वृषभध्वजः ॥",
+   "hi": "हे मुनिश्रेष्ठ, वृषभध्वज शिव ने व्यंग्य से सबको 'वाह, बहुत अच्छे' कहा और बार-बार हँसते हुए उन्हें लज्जित करने वाले ये वचन कहे।",
+   "en": "O foremost sage, Shiva of the bull-banner said 'well done!' to them all in mockery, and laughing again and again, spoke these words to shame them."
+  },
+  {
+   "n": 39,
+   "sa": "अहो ब्रह्मंस्तव कथं कामभावः समुद्गतः ।\nदृष्ट्वा च तनयां नैव योग्यं वेदानुसारिणाम् ॥",
+   "hi": "अरे ब्रह्मा! अपनी पुत्री को देखकर तुम्हारे मन में कामभाव कैसे उत्पन्न हो गया? वेदों के मार्ग पर चलने वालों के लिए यह बिल्कुल उचित नहीं है।",
+   "en": "Oh, Brahma! How did desire arise in you on seeing your own daughter? This is not fitting at all for those who follow the Vedas.",
+   "speaker_sa": "शिव उवाच",
+   "speaker_hi": "शिव ने कहा",
+   "speaker_en": "Shiva said"
+  },
+  {
+   "n": 40,
+   "sa": "यथा माता च भगिनी भ्रातृपत्नी तथा सुता ।\nएताः कुदृष्ट्या द्रष्टव्या न कदापि विपश्चिता ॥",
+   "hi": "माता, बहन, भाई की पत्नी और पुत्री — इन्हें किसी विवेकशील पुरुष को कभी भी बुरी दृष्टि से नहीं देखना चाहिए।",
+   "en": "Mother, sister, brother's wife and daughter — a wise man must never look on these with a wrong eye."
+  },
+  {
+   "n": 41,
+   "sa": "एष वै वेदमार्गस्य निश्चयस्त्वन्मुखे स्थितः ।\nकथं तु काममात्रेण स ते विस्मारितो विधे ॥",
+   "hi": "वेदों के मार्ग का यह निश्चित नियम तुम्हारे अपने मुख से निकला है। हे ब्रह्मा, केवल काम के कारण तुम इसे कैसे भूल गए?",
+   "en": "This settled rule of the Vedic path came from your own mouth. O Brahma, how did mere desire make you forget it?"
+  },
+  {
+   "n": 42,
+   "sa": "धैर्यं जागरितं चित्ते न कथं चतुरानन ।\nयेन क्षुद्रेण कामेन रन्तुं विघटितं विधे ॥",
+   "hi": "हे चतुरानन, तुम्हारे मन में धैर्य क्यों नहीं जागा, जिससे इस तुच्छ काम ने तुम्हें भोग की ओर विचलित कर दिया?",
+   "en": "O four-faced one, why did firmness not wake in your mind, that this petty desire could pull you toward pleasure?"
+  },
+  {
+   "n": 43,
+   "sa": "एकान्तयोगिनस्तस्मात्सर्वदादित्यदर्शिनः ।\nकथं दक्षमरीच्याद्या लोलुपाः स्त्रीषु मानसाः ॥",
+   "hi": "दक्ष, मरीचि आदि तो एकांत में योग करने वाले और निरंतर सूर्य का दर्शन करने वाले हैं। फिर ये मानस पुत्र स्त्रियों के प्रति इतने लालायित कैसे हो गए?",
+   "en": "Daksha, Marichi and the rest are solitary yogis who ever gaze on the sun. How did these mind-born sons become so eager for women?"
+  },
+  {
+   "n": 44,
+   "sa": "कथं कामोऽपि मन्दात्मा प्राबल्यात्सोऽधुनैव हि ।\nविकृतान् कृतवान् बाणैरकालज्ञोऽल्पचेतनः ॥",
+   "hi": "और इस मंदबुद्धि काम ने अपने बल के घमंड में, समय का विचार किए बिना, अभी से अपने बाणों द्वारा इन सबको विचलित कैसे कर दिया?",
+   "en": "And how did this dull-witted Kama, proud of his strength and blind to the right time, already unsettle them all with his arrows?"
+  },
+  {
+   "n": 45,
+   "sa": "धिक् तं श्रुतं सदा तस्य यस्य कान्ता मनोऽहरत् ।\nधैर्यादाकृष्य लौल्येषु मज्जयत्यपि मानसम् ॥",
+   "hi": "उस व्यक्ति के शास्त्रज्ञान को धिक्कार है, जिसका मन कोई स्त्री हर लेती है और उसे धैर्य से हटाकर लालसा में डुबो देती है।",
+   "en": "Shame on the learning of one whose mind a woman steals away, pulling it from firmness and drowning it in craving."
+  },
+  {
+   "n": 46,
+   "sa": "इति तस्य वचः श्रुत्वा लोके सोऽहं शिवस्य च ।\nव्रीडया द्विगुणीभूतः स्वेदार्द्रस्त्वभवं क्षणात् ॥",
+   "hi": "शिव के ऐसे वचन सुनकर मैं दुगुना लज्जित हो गया और क्षण भर में पसीने से भीग गया।",
+   "en": "Hearing these words of Shiva, I was doubly ashamed and in an instant was drenched in sweat.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 47,
+   "sa": "ततः कामविकारं हि निगृह्य चात्यजं मुने ।\nजिघृक्षुरपि तद्भीत्या तां सन्ध्यां कामरूपिणीम् ॥",
+   "hi": "हे मुनि, यद्यपि मैं कामरूपिणी सन्ध्या को ग्रहण करना चाहता था, फिर भी शिव के भय से मैंने अपने काम-विकार को दबाकर त्याग दिया।",
+   "en": "O sage, though I wished to seize Sandhya, desire incarnate, out of fear of Shiva I held back the stirring of desire and let it go."
+  },
+  {
+   "n": 48,
+   "sa": "मच्छरीरात्तु घर्माम्भो यत्पपात द्विजोत्तम ।\nअग्निष्वात्ताः पितृगणा जाताः पितृगणास्ततः ॥",
+   "hi": "हे द्विजश्रेष्ठ, मेरे शरीर से पसीने की जो बूँदें गिरीं, उनसे अग्निष्वात्त नाम के पितरों के गण उत्पन्न हुए।",
+   "en": "O best of the twice-born, from the sweat that fell from my body arose the hosts of ancestors called the Agnishvattas."
+  },
+  {
+   "n": 49,
+   "sa": "भिन्नाञ्जननिभाः सर्वे फुल्लराजीवलोचनाः ।\nनितान्तयतयः पुण्याः संसारविमुखाः परे ॥",
+   "hi": "वे सभी घिसे हुए काजल के समान काले और खिले कमल जैसे नेत्रों वाले थे। वे अत्यंत संयमी, पुण्यात्मा, संसार से विमुख और श्रेष्ठ थे।",
+   "en": "They were all dark as ground collyrium, with eyes like open lotuses — deeply disciplined, pure, turned away from worldly life, exalted."
+  },
+  {
+   "n": 50,
+   "sa": "सहस्राणां चतुःषष्टिरग्निष्वात्ताः प्रकीर्तिताः ।\nषडशीतिसहस्राणि तथा बर्हिषदो मुने ॥",
+   "hi": "हे मुनि, अग्निष्वात्त पितरों की संख्या चौंसठ हज़ार और बर्हिषद पितरों की संख्या छियासी हज़ार बताई गई है।",
+   "en": "O sage, the Agnishvattas are said to number sixty-four thousand, and the Barhishads eighty-six thousand."
+  },
+  {
+   "n": 51,
+   "sa": "घर्माम्भः पतितं भूमौ तदा दक्षशरीरतः ।\nसमस्तगुणसम्पन्ना तस्माज्जाता वराङ्गना ॥",
+   "hi": "उस समय दक्ष के शरीर से भी पसीना पृथ्वी पर गिरा। उससे सभी गुणों से संपन्न एक अत्यंत सुंदर स्त्री उत्पन्न हुई।",
+   "en": "At that time sweat from Daksha's body also fell to the ground, and from it arose a beautiful woman endowed with every grace."
+  },
+  {
+   "n": 52,
+   "sa": "तन्वङ्गी सममध्या च तनुरोमावली श्रुता ।\nमृद्वङ्गी चारुदशना नवकाञ्चनसुप्रभा ॥",
+   "hi": "उसका शरीर छरहरा, कमर सुडौल और रोम-पंक्ति महीन थी। उसके अंग कोमल, दाँत सुंदर और आभा नए सोने के समान थी।",
+   "en": "She was slender, with a shapely waist and a fine line of hair; soft-limbed, lovely-toothed, glowing like new gold."
+  },
+  {
+   "n": 53,
+   "sa": "सर्वावयवरम्या च पूर्णचन्द्राननाम्बुजा ।\nनाम्ना रतिरिति ख्याता मुनीनामपि मोहिनी ॥",
+   "hi": "उसके सभी अंग सुंदर थे और उसका कमल जैसा मुख पूर्ण चंद्रमा के समान था। वह रति नाम से प्रसिद्ध हुई और मुनियों को भी मोहित करने वाली थी।",
+   "en": "Every limb was lovely, her lotus face like the full moon. She became known as Rati, able to enchant even sages."
+  },
+  {
+   "n": 54,
+   "sa": "मरीचिप्रमुखाः षड् वै निगृहीतेन्द्रियक्रियाः ।\nऋते क्रतुं वसिष्ठं च पुलस्त्याङ्गिरसौ तथा ॥",
+   "hi": "मरीचि आदि छह ऋषियों ने अपनी इंद्रियों को रोक लिया — पर क्रतु, वसिष्ठ, पुलस्त्य और अंगिरा नहीं रोक सके।",
+   "en": "Six sages headed by Marichi held their senses in check — all except Kratu, Vasishtha, Pulastya and Angiras."
+  },
+  {
+   "n": 55,
+   "sa": "क्रत्वादीनां चतुर्णां च बीजं भूमौ पपात च ।\nतेभ्यः पितृगणा जाता अपरे मुनिसत्तम ॥",
+   "hi": "हे मुनिश्रेष्ठ, क्रतु आदि उन चार ऋषियों का वीर्य पृथ्वी पर गिरा। उससे पितरों के अन्य गण उत्पन्न हुए।",
+   "en": "O foremost sage, the seed of those four, Kratu and the others, fell to the earth, and from it arose other hosts of ancestors."
+  },
+  {
+   "n": 56,
+   "sa": "सोमपा आज्यपा नाम्ना तथैवान्ये सुकालिनः ।\nहविष्मन्तः सुताः सर्वे कव्यवाहाः प्रकीर्तिताः ॥",
+   "hi": "वे सोमप, आज्यप, कालिन और हविष्मान नाम से प्रसिद्ध हुए। ये सभी पुत्र कव्यवाह — पितरों को अर्पित हवि ले जाने वाले — कहलाए।",
+   "en": "They were the Somapas, Ajyapas, Kalins and Havishmats — all known as Kavyavahas, bearers of the offerings to the ancestors."
+  },
+  {
+   "n": 57,
+   "sa": "क्रतोस्तु सोमपाः पुत्रा वसिष्ठात्कालिनस्तथा ।\nआज्यपाख्याः पुलस्त्यस्य हविष्मन्तोऽङ्गिरः सुताः ॥",
+   "hi": "सोमप क्रतु के पुत्र थे, कालिन वसिष्ठ से उत्पन्न हुए, आज्यप पुलस्त्य के पुत्र थे और हविष्मान अंगिरा के पुत्र थे।",
+   "en": "The Somapas were Kratu's sons, the Kalins came from Vasishtha, the Ajyapas from Pulastya, and the Havishmats were sons of Angiras."
+  },
+  {
+   "n": 58,
+   "sa": "जातेषु तेषु विप्रेन्द्र अग्निष्वात्तादिकेष्वथ ।\nलोकानां पितृवर्गेषु कव्यवाट् स समन्ततः ॥",
+   "hi": "हे विप्रश्रेष्ठ, इस प्रकार अग्निष्वात्त आदि पितरों के उत्पन्न होने पर, लोकों के सभी पितृगणों में कव्यवाहन अग्नि सब ओर व्याप्त हो गई।",
+   "en": "O best of Brahmins, once the Agnishvattas and the others had come into being, the fire that carries offerings to the ancestors spread among all the ancestral hosts of the worlds."
+  },
+  {
+   "n": 59,
+   "sa": "सन्ध्या पितृप्रसूर्भूत्वा तदुद्देशयुताभवत् ।\nनिर्दोषा शम्भुसन्दृष्टा धर्मकर्मपरायणा ॥",
+   "hi": "सन्ध्या पितरों की जननी बनी और उन्हीं के उद्देश्य से जुड़ गई। शिव की दृष्टि पड़ने से वह दोषरहित होकर धर्म-कर्म में तत्पर रहने लगी।",
+   "en": "Sandhya became the mother of the ancestors and was bound to their purpose. Seen by Shiva, she was freed of fault and devoted herself to dharma."
+  },
+  {
+   "n": 60,
+   "sa": "एतस्मिन्नन्तरे शम्भुरनुगृह्याखिलान्द्विजान् ।\nधर्मं संरक्ष्य विधिवदन्तर्धानं गतो द्रुतम् ॥",
+   "hi": "इसी बीच शिव ने सभी द्विजों पर कृपा की, धर्म की उचित रूप से रक्षा की और शीघ्र ही अंतर्धान हो गए।",
+   "en": "Meanwhile Shambhu blessed all the twice-born, duly protected Dharma, and swiftly vanished."
+  },
+  {
+   "n": 61,
+   "sa": "अथ शङ्करवाक्येन लज्जितोऽहं पितामहः ।\nकन्दर्पायाकोपिषं हि भ्रुकुटीकुटिलाननः ॥",
+   "hi": "तब शिव के वचनों से लज्जित होकर मैं, पितामह ब्रह्मा, कन्दर्प पर क्रोधित हुआ। क्रोध से मेरी भौंहें तन गईं।",
+   "en": "Then, shamed by Shankara's words, I, the grandsire, grew angry with Kandarpa, my face twisted in a frown."
+  },
+  {
+   "n": 62,
+   "sa": "दृष्ट्वा मुखमभिप्रायं विदित्वा सोऽपि मन्मथः ।\nस्वबाणान्सञ्जहाराशु भीतः पशुपतेर्मुने ॥",
+   "hi": "हे मुनि, मन्मथ ने मेरा मुख देखकर मेरा अभिप्राय समझ लिया और पशुपति के भय से तुरंत अपने बाण समेट लिए।",
+   "en": "O sage, Manmatha read my face, understood my intent, and fearing Pashupati, quickly drew back his arrows."
+  },
+  {
+   "n": 63,
+   "sa": "ततः कोपसमायुक्तः पद्मयोनिरहं मुने ।\nअज्वलं चातिबलवान् दिधक्षुरिव पावकः ॥",
+   "hi": "हे मुनि, तब कमल से उत्पन्न मैं ब्रह्मा अत्यंत क्रोधित होकर ऐसी अग्नि के समान प्रज्वलित हो उठा, जो सब कुछ जला देना चाहती हो।",
+   "en": "O sage, I, the lotus-born, filled with rage, blazed like a fire about to burn everything."
+  },
+  {
+   "n": 64,
+   "sa": "भवनेत्राग्निनिर्दग्धः कन्दर्पो दर्पमोहितः ।\nभविष्यति महादेवे कृत्वा कर्म सुदुष्करम् ॥",
+   "hi": "'अपने दर्प से मोहित यह कन्दर्प महादेव के प्रति अत्यंत दुष्कर कार्य करने पर शिव के नेत्र की अग्नि से भस्म हो जाएगा।'",
+   "en": "'This Kandarpa, deluded by his own pride, will attempt a deed most rash against Mahadeva, and will be burned to ash by the fire of Shiva's eye.'"
+  },
+  {
+   "n": 65,
+   "sa": "इति वेधास्त्वहं काममक्षयं द्विजसत्तम ।\nसमक्षं पितृसङ्घस्य मुनीनां च यतात्मनाम् ॥",
+   "hi": "हे द्विजश्रेष्ठ, इस प्रकार मैंने, ब्रह्मा ने, पितरों के गणों और संयमी मुनियों के सामने काम को शाप दिया।",
+   "en": "O best of the twice-born, thus I, Brahma, cursed Kama before the hosts of ancestors and the self-controlled sages."
+  },
+  {
+   "n": 66,
+   "sa": "इति भीतो रतिपतिस्तत्क्षणात्त्यक्तमार्गणः ।\nप्रादुर्बभूव प्रत्यक्षं शापं श्रुत्वातिदारुणम् ॥",
+   "hi": "इस अत्यंत भयंकर शाप को सुनकर रति के पति काम भयभीत हो गए। उसी क्षण उन्होंने अपने बाण छोड़ दिए और प्रत्यक्ष रूप से सामने आ गए।",
+   "en": "Hearing this terrible curse, Rati's husband was afraid. At once he laid down his arrows and appeared before me in person."
+  },
+  {
+   "n": 67,
+   "sa": "ब्रह्माणं मामुवाचेदं सदक्षादिसुतं मुने ।\nशृण्वतां पितृसङ्घानां सन्ध्यायाश्च विगर्वधीः ॥",
+   "hi": "हे मुनि, गर्वरहित होकर काम ने दक्ष आदि मेरे पुत्रों, पितरों के गणों और सन्ध्या के सुनते हुए मुझ ब्रह्मा से ये वचन कहे।",
+   "en": "O sage, his pride gone, Kama spoke these words to me, Brahma, as Daksha and my sons, the ancestors and Sandhya listened."
+  },
+  {
+   "n": 68,
+   "sa": "किमर्थं भवता ब्रह्मन् शप्तोऽहमिति दारुणम् ।\nअनागास्तव लोकेश न्याय्यमार्गानुसारिणः ॥",
+   "hi": "हे ब्रह्मा, हे लोकेश, मैं तो न्याय के मार्ग पर चलने वाला हूँ और मैंने आपका कोई अपराध नहीं किया। फिर आपने मुझे ऐसा भयंकर शाप क्यों दिया?",
+   "en": "O Brahma, Lord of the worlds, I walk the path of what is right and have done you no wrong. Why have you laid such a terrible curse on me?",
+   "speaker_sa": "काम उवाच",
+   "speaker_hi": "काम ने कहा",
+   "speaker_en": "Kama said"
+  },
+  {
+   "n": 69,
+   "sa": "त्वया चोक्तं नु मत्कर्म यत्तद् ब्रह्मन् कृतं मया ।\nतत्र योग्यो न शापो मे यतो नान्यत्कृतं मया ॥",
+   "hi": "हे ब्रह्मा, आपने मुझे जो कार्य बताया था, मैंने वही किया है। मैंने उसके अतिरिक्त कुछ नहीं किया, इसलिए मैं इस शाप के योग्य नहीं हूँ।",
+   "en": "O Brahma, I did only the work you told me to do, nothing else. I do not deserve this curse."
+  },
+  {
+   "n": 70,
+   "sa": "अहं विष्णुस्तथा शम्भुः सर्वे त्वच्छरगोचराः ।\nइति यद्भवता प्रोक्तं तन्मयापि परीक्षितम् ॥",
+   "hi": "आपने ही कहा था कि आप, विष्णु और शम्भु — सब मेरे बाणों के लक्ष्य होंगे। मैंने केवल उसी बात की परीक्षा की है।",
+   "en": "You yourself said that you, Vishnu and Shambhu would all be within reach of my arrows. I only put that to the test."
+  },
+  {
+   "n": 71,
+   "sa": "नापराधो ममाप्यत्र ब्रह्मन् मयि निरागसि ।\nदारुणः समयश्चैष शापो देव जगत्पते ॥",
+   "hi": "हे ब्रह्मा, इसमें मेरा कोई अपराध नहीं है। हे देव, हे जगत्पति, मुझ निर्दोष पर यह शाप अत्यंत कठोर है।",
+   "en": "O Brahma, I am guiltless in this. O Lord of the world, this curse is cruel to one who has done no wrong."
+  },
+  {
+   "n": 72,
+   "sa": "इति तस्य वचः श्रुत्वा ब्रह्माहं जगतां पतिः ।\nप्रत्यवोचं यतात्मानं मदनं दमयन्मुहुः ॥",
+   "hi": "काम के ये वचन सुनकर मैंने, जगत के स्वामी ब्रह्मा ने, अब संयत हो चुके मदन को बार-बार समझाते हुए उत्तर दिया।",
+   "en": "Hearing these words, I, Brahma, lord of the worlds, answered Madana, now subdued, calming him again and again.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 73,
+   "sa": "आत्मजा मम सन्ध्येयं यस्मादेतत्सकामतः ।\nलक्ष्यीकृतोऽहं भवता ततः शापो मया कृतः ॥",
+   "hi": "यह सन्ध्या मेरी अपनी पुत्री है। तुमने कामभाव जगाने के लिए मुझे अपने बाणों का लक्ष्य बनाया, इसलिए मैंने तुम्हें शाप दिया।",
+   "en": "This Sandhya is my own daughter. Because you made me your target to stir desire for her, I cursed you.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 74,
+   "sa": "अधुना शान्तरोषोऽहं त्वां वदामि मनोभव ।\nशृणुष्व गतसन्देहः सुखी भव भयं त्यज ॥",
+   "hi": "हे मनोभव, अब मेरा क्रोध शांत हो गया है। मैं तुमसे जो कहता हूँ, उसे संदेह छोड़कर सुनो। सुखी रहो और अपना भय त्याग दो।",
+   "en": "O mind-born, my anger has now cooled. Listen to what I say without doubt; be at ease and let go of your fear."
+  },
+  {
+   "n": 75,
+   "sa": "त्वं भस्म भूत्वा मदन भर्गलोचनवह्निना ।\nतथैवाशु समं पश्चाच्छरीरं प्रापयिष्यसि ॥",
+   "hi": "हे मदन, भर्ग (शिव) के नेत्र की अग्नि से भस्म हो जाने के बाद तुम शीघ्र ही फिर से वैसा ही शरीर प्राप्त करोगे।",
+   "en": "O Madana, after you are burned to ash by the fire of Bharga's eye, you will soon have a body just like this again."
+  },
+  {
+   "n": 76,
+   "sa": "यदा करिष्यति हरोऽञ्जसा दारपरिग्रहम् ।\nतदा स एव भवतः शरीरं प्रापयिष्यति ॥",
+   "hi": "जब हर विवाह करके पत्नी को स्वीकार करेंगे, तब वे स्वयं तुम्हें तुम्हारा शरीर वापस प्रदान करेंगे।",
+   "en": "When Hara takes a wife, he himself will give your body back to you."
+  },
+  {
+   "n": 77,
+   "sa": "एवमुक्त्वाथ मदनमहं लोकपितामहः ।\nअन्तर्गतो मुनीन्द्राणां मानसानां प्रपश्यताम् ॥",
+   "hi": "काम से ऐसा कहकर मैं, लोकों का पितामह ब्रह्मा, अपने श्रेष्ठ मानस पुत्रों के देखते-देखते अंतर्धान हो गया।",
+   "en": "Having said this to Kama, I, grandsire of the worlds, vanished as my great mind-born sons looked on."
+  },
+  {
+   "n": 78,
+   "sa": "इत्येवं मे वचः श्रुत्वा मदनस्तेऽपि मानसाः ।\nसम्बभूवुः सुताः सर्वे सुखिनोऽरं गृहं गताः ॥",
+   "hi": "इस प्रकार मेरे वचन सुनकर काम और मेरे सभी मानस पुत्र प्रसन्न हो गए और शीघ्र ही अपने-अपने घर चले गए।",
+   "en": "Hearing my words, Kama and all my mind-born sons were at ease, and soon went to their homes."
+  }
+ ],
+ "notes": [
+  {
+   "after": 12,
+   "tag": "purana",
+   "title_hi": "काम के पाँच बाण",
+   "title_en": "Kama's five arrows",
+   "text_hi": "यहाँ पुराण काम के पाँच बाणों के नाम देता है — हर्षण (आनंद जगाने वाला), रोचन (आकर्षित करने वाला), मोहन (मोहित करने वाला), शोषण (सुखा देने वाला) और मारण (मार देने वाला)।",
+   "text_en": "The Purana names Kama's five arrows here — Harshana (that delights), Rochana (that attracts), Mohana (that bewitches), Shoshana (that withers) and Marana (that kills)."
+  },
+  {
+   "after": 64,
+   "tag": "purana",
+   "title_hi": "यह शाप आगे चलकर पूरा होता है",
+   "title_en": "This curse comes true later",
+   "text_hi": "ब्रह्मा का यह शाप पार्वती-खण्ड में पूरा होता है, जब काम तपस्या में लीन शिव पर बाण चलाता है और उनके तीसरे नेत्र की अग्नि से भस्म हो जाता है।",
+   "text_en": "Brahma's curse is fulfilled in the Parvati Khanda, when Kama shoots at Shiva absorbed in tapas and is burned to ash by the fire of his third eye."
+  }
+ ],
+ "folds": []
+}

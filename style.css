@@ -1,0 +1,81 @@
+/* Mirrors gitagraph.com: Mukta UI, Literata reading serif, Tiro Devanagari Sanskrit verses,
+   navy ink on warm paper, teal accent, saffron eyebrows, pill buttons. */
+:root{
+  --bg:#faf8f4; --ink:#1b1838; --mute:#5a596b; --line:#e2e0d6; --card:#ffffff;
+  --teal:#0b6b70; --saffron:#a84a08; --note:#e2eae7; --hdr:rgba(250,248,244,.88);
+  --ui:"Mukta",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --serif:"Literata",Georgia,"Times New Roman",serif;
+  --sa:"Tiro Devanagari Sanskrit","Noto Serif Devanagari","Kohinoor Devanagari",serif;
+}
+[data-theme=dark]{
+  --bg:#111020; --ink:#efede6; --mute:#a9a7ba; --line:#2f2d48; --card:#18172b;
+  --teal:#5fb8bc; --saffron:#e08a4a; --note:#172230; --hdr:rgba(17,16,32,.88);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--ui)}
+a{color:var(--teal);text-decoration:none}
+
+/* header — same 56px translucent bar as Gitagraph */
+.top{position:sticky;top:0;z-index:5;height:56px;display:flex;align-items:center;justify-content:space-between;
+  padding:0 16px;background:var(--hdr);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:9px;color:var(--ink);font-weight:700;font-size:17px}
+.mark{width:30px;height:30px;border-radius:8px;background:var(--ink);color:var(--bg);display:grid;place-items:center;
+  font-family:var(--sa);font-size:17px;line-height:1;padding-top:3px}
+.ctrl{display:flex;gap:8px}
+.ctrl button{width:34px;height:34px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);
+  font:600 13px var(--ui);cursor:pointer;display:grid;place-items:center}
+.ctrl svg{width:16px;height:16px}
+
+main{max-width:720px;margin:0 auto;padding:36px 20px 96px}
+
+/* home */
+.eyebrow{font:600 13px var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--saffron);margin:0 0 10px}
+h1{font:500 clamp(34px,6vw,50px)/1.1 var(--serif);margin:0 0 12px;letter-spacing:-.01em}
+.lede{font:400 17px/1.6 var(--serif);color:var(--mute);margin:0 0 22px}
+.pill{display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 20px;border-radius:999px;background:var(--ink);color:var(--bg);font:600 15px var(--ui)}
+.label{font:600 12.5px var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:40px 0 6px}
+.toc a{display:grid;grid-template-columns:40px 1fr auto;gap:4px 10px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line);color:var(--ink)}
+.toc .num{font:600 15px var(--ui);color:var(--teal)}
+.toc .t{font:400 19px/1.4 var(--sa)}
+.toc small{grid-column:2;font:400 14px/1.45 var(--ui);color:var(--mute)}
+.toc .soon{pointer-events:none;opacity:.55}
+.toc .soon .num{color:var(--mute)}
+.toc .badge{font:600 11px var(--ui);text-transform:uppercase;letter-spacing:.05em;color:var(--mute)}
+
+/* chapter page — follows Gitagraph's verse reader */
+.crumb{display:flex;justify-content:space-between;gap:12px;font:400 14px var(--ui);color:var(--mute);margin-bottom:18px}
+.crumb a{color:var(--teal)}
+.chnum{font:600 17px var(--ui);margin:0}
+.chtitle{font:400 clamp(28px,5vw,36px)/1.35 var(--sa);margin:2px 0 8px}
+.sub{font:400 17px/1.6 var(--serif);color:var(--mute);margin:0}
+.tabs{display:flex;gap:8px;margin:22px 0 8px}
+.tabs button{height:38px;padding:0 18px;border-radius:999px;border:1px solid var(--ink);background:transparent;color:var(--ink);font:600 14px var(--ui);cursor:pointer}
+.tabs button.on{background:var(--ink);color:var(--bg)}
+
+.story{font:400 19px/1.75 var(--serif)}
+html[lang=hi] .story{font:400 19px/1.85 var(--ui)}
+.story p{margin:0 0 1.05em}
+.speaker{display:block;font:600 12.5px var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:1.8em 0 .5em}
+html[lang=hi] .speaker{text-transform:none;letter-spacing:0;font-size:14px}
+.vn{font:600 11px var(--ui);color:var(--teal);vertical-align:super;margin-right:3px}
+
+.v{padding:26px 0;border-bottom:1px solid var(--line)}
+.v .no{font:600 15px var(--ui);color:var(--mute);margin-bottom:6px}
+.v .sa{font:400 clamp(21px,3.6vw,26px)/1.75 var(--sa);white-space:pre-line}
+.v .tr{font:400 19px/1.6 var(--serif);margin-top:10px}
+html[lang=hi] .v .tr{font:400 19px/1.75 var(--ui)}
+.v .speaker{margin-top:0}
+
+.note{background:var(--note);border-radius:12px;padding:16px 18px;margin:20px 0 26px;font:400 16px/1.6 var(--serif)}
+html[lang=hi] .note{font:400 16.5px/1.7 var(--ui)}
+.note .tag{font:600 12px var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+html[lang=hi] .note .tag{text-transform:none;letter-spacing:0;font-size:13px}
+.note b{display:block;font:600 17px/1.4 var(--ui);margin:4px 0 6px}
+.note a{font:600 14px var(--ui);display:inline-block;margin-top:8px}
+
+.fold{margin:1em 0}
+.fold summary{cursor:pointer;color:var(--teal);font:600 15px var(--ui)}
+.pager{display:flex;justify-content:space-between;gap:10px;margin-top:44px}
+.pager a{display:inline-flex;align-items:center;height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--ink);color:var(--ink);font:600 14px var(--ui)}
+.pager a.next{background:var(--ink);color:var(--bg)}
