@@ -1,0 +1,354 @@
+{
+ "chapter": 21,
+ "title_sa": "कामनानुरोधेन पूजने शिवलिङ्गसङ्ख्याभिधानम्",
+ "title_hi": "कामना के अनुसार पार्थिव शिवलिंगों की संख्या",
+ "title_en": "The Number of Shiva Lingas According to One's Desire",
+ "summary_hi": "ऋषि सूत से पूछते हैं कि अलग-अलग कामनाओं के लिए कितने पार्थिव शिवलिंगों की पूजा करनी चाहिए। सूत प्रत्येक कामना के लिए संख्या, नित्य विधि और दूसरे मुनियों का मत बताते हैं, फिर लिंग-पूजन की श्रेष्ठता, लिंग के तीन माप, पूजा के अधिकारी और वैदिक मार्ग का वर्णन करते हैं। अंत में अष्टमूर्ति और शिव-परिवार की पूजा, जप, प्रदक्षिणा, विसर्जन, पूजा की दिशा तथा भस्म, रुद्राक्ष और बिल्वपत्र की अनिवार्यता कही गई है।",
+ "summary_en": "The sages ask Suta how many earthen Shiva lingas are to be worshipped for each kind of desire. Suta gives the number for each desire, the daily rule and the differing view of other sages, and then describes the supremacy of linga worship, the three sizes of the linga, who is entitled to worship, and the Vedic path. The chapter ends with the worship of the eight forms and of Shiva's retinue, the recitations, circumambulation and dismissal, the direction to face, and the requirement of ash, rudraksha and bilva leaf.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "सूत सूत महाभाग व्यासशिष्य नमोऽस्तु ते ।\nसम्यगुक्तं त्वया तात पार्थिवार्चाविधानकम् ॥",
+   "hi": "हे सूत, हे सूत, हे महाभाग, व्यास के शिष्य, आपको नमस्कार है। हे तात, आपने पार्थिव पूजन का विधान भली-भाँति कहा।",
+   "en": "O Suta, Suta, most fortunate one, disciple of Vyasa, salutations to you. Dear one, you have described well the procedure for worshipping the earthen image.",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The sages said"
+  },
+  {
+   "n": 2,
+   "sa": "कामनाभेदमाश्रित्य सङ्ख्यां ब्रूहि विधानतः ।\nशिवपार्थिवलिङ्गानां कृपया दीनवत्सल ॥",
+   "hi": "हे दीनवत्सल, अब कृपा करके कामनाओं के भेद के अनुसार शिव के पार्थिव लिंगों की संख्या विधिपूर्वक बताइए।",
+   "en": "O you who are kind to the distressed, be gracious and tell us, according to rule, the number of earthen Shiva lingas for each different desire."
+  },
+  {
+   "n": 3,
+   "sa": "श‍ृणुध्वमृषयः सर्वे पार्थिवार्चाविधानकम् ।\nयस्यानुष्ठानमात्रेण कृतकृत्यो भवेन्नरः ॥",
+   "hi": "हे ऋषियो, आप सब पार्थिव पूजन का वह विधान सुनिए, जिसके अनुष्ठान मात्र से मनुष्य कृतकृत्य हो जाता है।",
+   "en": "Listen, all you sages, to the procedure of earthen worship, by the mere performance of which a man becomes one who has fulfilled his purpose.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 4,
+   "sa": "अकृत्वा पार्थिवं लिङ्गं योऽन्यदेवं प्रपूजयेत् ।\nवृथा भवति सा पूजा दमदानादिकं वृथा ॥",
+   "hi": "जो पार्थिव लिंग बनाए बिना किसी अन्य देवता की पूजा करता है, उसकी वह पूजा व्यर्थ होती है; उसका संयम, दान आदि भी व्यर्थ है।",
+   "en": "If one worships another deity without making an earthen linga, that worship is in vain; his self-restraint, charity and the like are in vain as well."
+  },
+  {
+   "n": 5,
+   "sa": "सङ्ख्या पार्थिवलिङ्गानां यथाकामं निगद्यते ।\nसङ्ख्या सद्यो मुनिश्रेष्ठ निश्चयेन फलप्रदा ॥",
+   "hi": "पार्थिव लिंगों की संख्या कामना के अनुसार कही जाती है। हे मुनिश्रेष्ठ, वह संख्या निश्चय ही तुरंत फल देने वाली है।",
+   "en": "The number of earthen lingas is stated according to the desire. That number, O best of sages, certainly yields its fruit at once."
+  },
+  {
+   "n": 6,
+   "sa": "प्रथमावाहनं तत्र प्रतिष्ठा पूजनं पृथक् ।\nलिङ्गाकारं समं तत्र सर्वं ज्ञेयं पृथक्पृथक् ॥",
+   "hi": "वहाँ पहले आवाहन, फिर प्रतिष्ठा और पूजन अलग-अलग होते हैं। लिंग का आकार समान रहता है; बाकी सब प्रत्येक के लिए अलग-अलग समझना चाहिए।",
+   "en": "There, first the invocation, then the installation and the worship are each done separately. The shape of the linga is the same; everything else is to be understood as separate for each one."
+  },
+  {
+   "n": 7,
+   "sa": "विद्यार्थी पुरुषः प्रीत्या सहस्रमितपार्थिवम् ।\nपूजयेच्छिवलिङ्गं हि निश्चयात्तत्फलप्रदम् ॥",
+   "hi": "विद्या चाहने वाला पुरुष प्रेमपूर्वक एक हजार पार्थिव शिवलिंगों की पूजा करे; यह निश्चय ही वह फल देने वाला है।",
+   "en": "A man who seeks learning should lovingly worship a thousand earthen Shiva lingas; this certainly grants that fruit."
+  },
+  {
+   "n": 8,
+   "sa": "नरः पार्थिवलिङ्गानां धनार्थी च तदर्धकम् ।\nपुत्रार्थी सार्धसाहस्रं वस्त्रार्थी शतपञ्चकम् ॥",
+   "hi": "धन चाहने वाला मनुष्य उसके आधे पार्थिव लिंगों की, पुत्र चाहने वाला डेढ़ हजार की और वस्त्र चाहने वाला पाँच सौ की पूजा करे।",
+   "en": "A man who seeks wealth should worship half that number of earthen lingas; one who seeks a son, fifteen hundred; one who seeks clothing, five hundred."
+  },
+  {
+   "n": 9,
+   "sa": "मोक्षार्थी कोटिगुणितं भूकामश्च सहस्रकम् ।\nदयार्थी च त्रिसाहस्रं तीर्थार्थी द्विसहस्रकम् ॥",
+   "hi": "मोक्ष चाहने वाला एक करोड़, भूमि चाहने वाला एक हजार, दया चाहने वाला तीन हजार और तीर्थ चाहने वाला दो हजार की पूजा करे।",
+   "en": "One who seeks liberation, a crore; one who desires land, a thousand; one who seeks compassion, three thousand; one who seeks pilgrimage, two thousand."
+  },
+  {
+   "n": 10,
+   "sa": "सुहृत्कामी त्रिसाहस्रं वश्यार्थी शतमष्टकम् ।\nमारणार्थी सप्तशतं मोहनार्थी शताष्टकम् ॥",
+   "hi": "मित्र चाहने वाला तीन हजार, वशीकरण चाहने वाला आठ सौ, मारण चाहने वाला सात सौ और मोहन चाहने वाला आठ सौ की पूजा करे।",
+   "en": "One who desires friends, three thousand; one who seeks to subjugate, eight hundred; one who seeks to kill, seven hundred; one who seeks to bewitch, eight hundred."
+  },
+  {
+   "n": 11,
+   "sa": "उच्चाटनपरश्चैव सहस्रं च यथोक्ततः ।\nस्तम्भनार्थी सहस्रं तु द्वेषणार्थी तदर्धकम् ॥",
+   "hi": "उच्चाटन में लगा हुआ जैसा कहा गया है वैसे एक हजार, स्तंभन चाहने वाला एक हजार और द्वेष उत्पन्न करना चाहने वाला उसके आधे की पूजा करे।",
+   "en": "One intent on driving another away, a thousand, as stated; one who seeks to immobilize, a thousand; one who seeks to cause enmity, half of that."
+  },
+  {
+   "n": 12,
+   "sa": "निगडान्मुक्तिकामस्तु सहस्रं सार्धमुत्तमम् ।\nमहाराजभये पञ्चशतं ज्ञेयं विचक्षणैः ॥",
+   "hi": "बेड़ियों से छूटने की इच्छा वाले के लिए डेढ़ हजार उत्तम है। महाराज के भय में पाँच सौ, ऐसा बुद्धिमानों को जानना चाहिए।",
+   "en": "For one who desires release from fetters, fifteen hundred is best. In fear of a great king, five hundred; so the wise should know."
+  },
+  {
+   "n": 13,
+   "sa": "चौरादिसङ्कटे ज्ञेयं पार्थिवानां शतद्वयम् ।\nडाकिन्यादिभये पञ्चशतमुक्तं च पार्थिवम् ॥",
+   "hi": "चोर आदि के संकट में दो सौ पार्थिव लिंग जानने चाहिए। डाकिनी आदि के भय में पाँच सौ पार्थिव लिंग कहे गए हैं।",
+   "en": "In danger from thieves and the like, two hundred earthen lingas are to be known. In fear of dakinis and the like, five hundred earthen lingas are prescribed."
+  },
+  {
+   "n": 14,
+   "sa": "दारिद्र्ये पञ्चसाहस्रमयुतं सर्वकामदम् ।\nअथ नित्यविधिं वक्ष्ये श‍ृणुध्वं मुनिसत्तमाः ॥",
+   "hi": "दरिद्रता में पाँच हजार; और दस हजार सब कामनाएँ देने वाले हैं। हे मुनिश्रेष्ठो, अब मैं नित्य की विधि कहूँगा, सुनिए।",
+   "en": "In poverty, five thousand; and ten thousand grant every desire. Now I shall tell the daily rule; listen, O best of sages."
+  },
+  {
+   "n": 15,
+   "sa": "एकं पापहरं प्रोक्तं द्विलिङ्गं चार्थसिद्धिदम् ।\nत्रिलिङ्गं सर्वकामानां कारणं परमीरितम् ॥",
+   "hi": "एक लिंग पाप हरने वाला कहा गया है, दो लिंग अर्थ की सिद्धि देने वाले हैं, और तीन लिंग सब कामनाओं का परम कारण कहे गए हैं।",
+   "en": "One linga is said to remove sin; two lingas grant the attainment of wealth; three lingas are declared the supreme cause of all desires."
+  },
+  {
+   "n": 16,
+   "sa": "उत्तरोत्तरमेवं स्यात्पूर्वोक्तगणनावधि ।\nमतान्तरमथो वक्ष्ये सङ्ख्यायां मुनिभेदतः ॥",
+   "hi": "इसी प्रकार पहले बताई गई गणना तक उत्तरोत्तर फल होता है। अब मैं मुनियों के भेद के अनुसार संख्या के विषय में दूसरा मत कहूँगा।",
+   "en": "In this way the fruit increases step by step up to the numbers stated earlier. Now I shall tell another view about the number, according to the differing opinions of the sages."
+  },
+  {
+   "n": 17,
+   "sa": "लिङ्गानामयुतं कृत्वा पार्थिवानां सुबुद्धिमान् ।\nनिर्भयो हि भवेन्नूनं महाराजभयं हरेत् ॥",
+   "hi": "बुद्धिमान मनुष्य दस हजार पार्थिव लिंग बनाकर निश्चय ही निर्भय हो जाता है; यह महाराज के भय को दूर करता है।",
+   "en": "A wise man who makes ten thousand earthen lingas surely becomes fearless; this removes the fear of a great king."
+  },
+  {
+   "n": 18,
+   "sa": "कारागृहादिमुक्त्यर्थमयुतं कारयेद् बुधः ।\nडाकिन्यादिभये सप्तसहस्रं कारयेत्तथा ॥",
+   "hi": "कारागार आदि से मुक्ति के लिए बुद्धिमान दस हजार बनवाए, और डाकिनी आदि के भय में सात हजार बनवाए।",
+   "en": "For release from prison and the like, the wise man should have ten thousand made; and in fear of dakinis and the like, seven thousand."
+  },
+  {
+   "n": 19,
+   "sa": "अपुत्रः पञ्चपञ्चाशत् सहस्राणि प्रकारयेत् ।\nलिङ्गानामयुतेनैव कन्यकासन्ततिं लभेत् ॥",
+   "hi": "पुत्रहीन मनुष्य पचपन हजार बनवाए। दस हजार लिंगों से ही कन्या संतान प्राप्त होती है।",
+   "en": "A man without a son should have fifty-five thousand made. By ten thousand lingas alone one obtains a daughter."
+  },
+  {
+   "n": 20,
+   "sa": "लिङ्गानामयुतेनैव विष्ण्वाद्यैश्वर्यमाप्नुयात् ।\nलिङ्गानां प्रयुतेनैव ह्यतुलां श्रियमाप्नुयात् ॥",
+   "hi": "दस हजार लिंगों से ही विष्णु आदि का ऐश्वर्य प्राप्त होता है। दस लाख लिंगों से अतुल संपत्ति प्राप्त होती है।",
+   "en": "By ten thousand lingas alone one attains the lordly power of Vishnu and the others. By a million lingas one attains incomparable prosperity."
+  },
+  {
+   "n": 21,
+   "sa": "कोटिमेकां तु लिङ्गानां यः करोति नरो भुवि ।\nशिव एव भवेत्सोऽपि नात्र कार्या विचारणा ॥",
+   "hi": "जो मनुष्य पृथ्वी पर एक करोड़ लिंग बनाता है, वह स्वयं शिव ही हो जाता है; इसमें विचार करने की आवश्यकता नहीं।",
+   "en": "The man on earth who makes one crore lingas becomes Shiva himself; there is no need to deliberate on this."
+  },
+  {
+   "n": 22,
+   "sa": "अर्चा पार्थिवलिङ्गानां कोटियज्ञफलप्रदा ।\nभुक्तिदा मुक्तिदा नित्यं ततः कामार्थिनां नृणाम् ॥",
+   "hi": "पार्थिव लिंगों की पूजा करोड़ यज्ञों का फल देने वाली है। इसलिए वह कामना रखने वाले मनुष्यों को सदा भोग और मोक्ष देती है।",
+   "en": "The worship of earthen lingas gives the fruit of a crore sacrifices. Hence it always grants enjoyment and liberation to men who seek their desires."
+  },
+  {
+   "n": 23,
+   "sa": "विना लिङ्गार्चनं यस्य कालो गच्छति नित्यशः ।\nमहाहानिर्भवेत्तस्य दुर्वृत्तस्य दुरात्मनः ॥",
+   "hi": "जिसका समय प्रतिदिन लिंग-पूजन के बिना बीतता है, उस दुराचारी, दुरात्मा की बड़ी हानि होती है।",
+   "en": "He whose time passes day after day without worship of the linga, that ill-conducted, wicked-souled man suffers great loss."
+  },
+  {
+   "n": 24,
+   "sa": "एकतः सर्वदानानि व्रतानि विविधानि च ।\nतीर्थानि नियमा यज्ञा लिङ्गार्चा चैकतः स्मृता ॥",
+   "hi": "एक ओर सब दान, अनेक प्रकार के व्रत, तीर्थ, नियम और यज्ञ हैं, और दूसरी ओर लिंग-पूजन माना गया है।",
+   "en": "On one side are all gifts, the various vows, pilgrimages, observances and sacrifices; on the other side is held the worship of the linga."
+  },
+  {
+   "n": 25,
+   "sa": "कलौ लिङ्गार्चनं श्रेष्ठं यथा लोके प्रदृश्यते ।\nतथान्यन्नास्ति शास्त्राणामेष सिद्धान्तनिश्चयः ॥",
+   "hi": "कलियुग में लिंग-पूजन श्रेष्ठ है, जैसा लोक में दिखाई देता है। वैसा दूसरा कुछ नहीं है; यही शास्त्रों का निश्चित सिद्धांत है।",
+   "en": "In the Kali age the worship of the linga is the best, as is seen in the world. There is nothing else like it; this is the settled conclusion of the scriptures."
+  },
+  {
+   "n": 26,
+   "sa": "भुक्तिमुक्तिप्रदं लिङ्गं विविधापन्निवारणम् ।\nपूजयित्वा नरो नित्यं शिवसायुज्यमाप्नुयात् ॥",
+   "hi": "लिंग भोग और मोक्ष देने वाला तथा अनेक विपत्तियों को दूर करने वाला है। उसकी नित्य पूजा करके मनुष्य शिव का सायुज्य प्राप्त करता है।",
+   "en": "The linga grants enjoyment and liberation and wards off many kinds of calamity. By worshipping it daily a man attains union with Shiva."
+  },
+  {
+   "n": 27,
+   "sa": "शिवनाममयं लिङ्गं नित्यं पूज्यं महर्षिभिः ।\nयतश्च सर्वलिङ्गेषु तस्मात्पूज्यं विधानतः ॥",
+   "hi": "शिव के नाम से युक्त लिंग महर्षियों द्वारा नित्य पूजनीय है। और क्योंकि सब लिंगों में ऐसा ही है, इसलिए उसकी विधिपूर्वक पूजा करनी चाहिए।",
+   "en": "The linga, which consists of Shiva's name, is to be worshipped daily by the great sages. And since this is so in all lingas, it should be worshipped according to rule."
+  },
+  {
+   "n": 28,
+   "sa": "उत्तमं मध्यमं नीचं त्रिविधं लिङ्गमीरितम् ।\nमानतो मुनिशार्दूलास्तच्छृणुध्वं वदाम्यहम् ॥",
+   "hi": "माप के अनुसार लिंग तीन प्रकार का कहा गया है: उत्तम, मध्यम और निम्न। हे मुनिश्रेष्ठो, उसे सुनिए, मैं बताता हूँ।",
+   "en": "By its measure the linga is said to be of three kinds: superior, middling and inferior. O tigers among sages, listen; I shall tell it."
+  },
+  {
+   "n": 29,
+   "sa": "चतुरङ्गुलमुच्छ्रायं रम्यं वेदिकया युतम् ।\nउत्तमं लिङ्गमाख्यातं मुनिभिः शास्त्रकोविदैः ॥",
+   "hi": "चार अंगुल ऊँचा, सुंदर और वेदिका से युक्त लिंग को शास्त्रों के ज्ञाता मुनियों ने उत्तम कहा है।",
+   "en": "A linga four finger-breadths high, beautiful and furnished with a pedestal, is declared superior by sages versed in the scriptures."
+  },
+  {
+   "n": 30,
+   "sa": "तदर्द्धं मध्यमं प्रोक्तं तदर्द्धमधमं स्मृतम् ।\nइत्थं त्रिविधमाख्यातमुत्तरोत्तरतः परम् ॥",
+   "hi": "उसका आधा मध्यम कहा गया है, और उसका भी आधा अधम माना गया है। इस प्रकार तीन प्रकार का लिंग कहा गया, जो उत्तरोत्तर श्रेष्ठ है।",
+   "en": "Half of that is called middling, and half of that again is held to be inferior. Thus the three kinds are declared, each successively superior."
+  },
+  {
+   "n": 31,
+   "sa": "अनेकलिङ्गं यो नित्यं भक्तिश्रद्धासमन्वितः ।\nपूजयेत्स लभेत्कामान्मनसा मानसेप्सितान् ॥",
+   "hi": "जो भक्ति और श्रद्धा से युक्त होकर प्रतिदिन अनेक लिंगों की पूजा करता है, वह मन से चाही हुई कामनाओं को प्राप्त करता है।",
+   "en": "He who, filled with devotion and faith, worships many lingas every day obtains the desires his mind longs for."
+  },
+  {
+   "n": 32,
+   "sa": "न लिङ्गाराधनादन्यत्पुण्यं वेदचतुष्टये ।\nविद्यते सर्वशास्त्राणामेष एव विनिश्चयः ॥",
+   "hi": "चारों वेदों में लिंग की आराधना से बढ़कर दूसरा कोई पुण्य नहीं है; यही सब शास्त्रों का निश्चय है।",
+   "en": "In the four Vedas there is no merit other than the worship of the linga; this alone is the verdict of all the scriptures."
+  },
+  {
+   "n": 33,
+   "sa": "सर्वमेतत्परित्यज्य कर्मजालमशेषतः ।\nभक्त्या परमया विद्वाँल्लिङ्गमेकं प्रपूजयेत् ॥",
+   "hi": "इस समस्त कर्मजाल को पूरी तरह छोड़कर विद्वान परम भक्ति से एक लिंग की ही पूजा करे।",
+   "en": "Abandoning this whole net of rites entirely, the wise man should worship the linga alone with supreme devotion."
+  },
+  {
+   "n": 34,
+   "sa": "लिङ्गेऽर्चितेऽर्चितं सर्वं जगत्स्थावरजङ्गमम् ।\nसंसाराम्बुधिमग्नानां नान्यत्तरणसाधनम् ॥",
+   "hi": "लिंग की पूजा होने पर स्थावर और जंगम सहित सारा जगत पूजित हो जाता है। संसार-सागर में डूबे हुओं के लिए पार उतरने का दूसरा कोई साधन नहीं है।",
+   "en": "When the linga is worshipped, the whole world, moving and unmoving, is worshipped. For those sunk in the ocean of worldly existence there is no other means of crossing over."
+  },
+  {
+   "n": 35,
+   "sa": "अज्ञानतिमिरान्धानां विषयासक्तचेतसाम् ।\nप्लवो नान्योऽस्ति जगति लिङ्गाराधनमन्तरा ॥",
+   "hi": "अज्ञान के अंधकार से अंधे और विषयों में आसक्त चित्त वालों के लिए जगत में लिंग की आराधना के सिवा दूसरी कोई नौका नहीं है।",
+   "en": "For those blinded by the darkness of ignorance, whose minds cling to the objects of the senses, there is no other raft in the world apart from the worship of the linga."
+  },
+  {
+   "n": 36,
+   "sa": "हरिब्रह्मादयो देवा मुनयो यक्षराक्षसाः ।\nगन्धर्वाश्चारणाः सिद्धा दैतेया दानवास्तथा ॥",
+   "hi": "हरि, ब्रह्मा आदि देवता, मुनि, यक्ष, राक्षस, गंधर्व, चारण, सिद्ध, दैत्य और दानव,",
+   "en": "Hari, Brahma and the other gods, the sages, yakshas, rakshasas, gandharvas, charanas, siddhas, daityas and danavas,"
+  },
+  {
+   "n": 37,
+   "sa": "नागाः शेषप्रभृतयो गरुडाद्याः खगास्तथा ।\nसप्रजापतयश्चान्ये मनवः किन्नरा नराः ॥",
+   "hi": "शेष आदि नाग, गरुड़ आदि पक्षी, प्रजापतियों सहित अन्य, मनु, किन्नर और मनुष्य,",
+   "en": "the nagas beginning with Shesha, the birds beginning with Garuda, the others together with the Prajapatis, the Manus, kinnaras and men,"
+  },
+  {
+   "n": 38,
+   "sa": "पूजयित्वा महाभक्त्या लिङ्गं सर्वार्थसिद्धिदम् ।\nप्राप्ताः कामानभीष्टांश्च तांस्तान्सर्वान्हृदि स्थितान् ॥",
+   "hi": "इन सबने सब अर्थों की सिद्धि देने वाले लिंग की महान भक्ति से पूजा करके अपने हृदय में स्थित उन-उन सभी अभीष्ट कामनाओं को प्राप्त किया।",
+   "en": "having worshipped with great devotion the linga that grants the fulfilment of every aim, obtained all the various cherished desires that lay in their hearts."
+  },
+  {
+   "n": 39,
+   "sa": "ब्राह्मणः क्षत्रियो वैश्यः शूद्रो वा प्रतिलोमजः ।\nपूजयेत्सततं लिङ्गं तत्तन्मन्त्रेण सादरम् ॥",
+   "hi": "ब्राह्मण, क्षत्रिय, वैश्य, शूद्र अथवा प्रतिलोम से उत्पन्न व्यक्ति अपने-अपने मंत्र से आदरपूर्वक निरंतर लिंग की पूजा करे।",
+   "en": "A Brahmin, Kshatriya, Vaishya, Shudra, or one born of a reverse-order union should constantly and respectfully worship the linga, each with his own mantra."
+  },
+  {
+   "n": 40,
+   "sa": "किं बहूक्तेन मुनयः स्त्रीणामपि तथान्यतः ।\nअधिकारोऽस्ति सर्वेषां शिवलिङ्गार्चने द्विजाः ॥",
+   "hi": "हे मुनियो, अधिक कहने से क्या? स्त्रियों का भी और उसी प्रकार दूसरों का भी, हे द्विजो, शिवलिंग के पूजन में सबका अधिकार है।",
+   "en": "What need is there to say more, O sages? Women too, and others likewise; all have the right to worship the Shiva linga, O twice-born."
+  },
+  {
+   "n": 41,
+   "sa": "द्विजानां वैदिकेनापि मार्गेणाराधनं वरम् ।\nअन्येषामपि जन्तूनां वैदिकेन न सम्मतम् ॥",
+   "hi": "द्विजों के लिए वैदिक मार्ग से आराधना श्रेष्ठ है। अन्य प्राणियों के लिए वैदिक मार्ग से आराधना मान्य नहीं है।",
+   "en": "For the twice-born, worship by the Vedic path is best. For other beings, worship by the Vedic path is not approved."
+  },
+  {
+   "n": 42,
+   "sa": "वैदिकानां द्विजानां च पूजा वैदिकमार्गतः ।\nकर्तव्या नान्यमार्गेण इत्याह भगवान् शिवः ॥",
+   "hi": "वैदिक द्विजों को पूजा वैदिक मार्ग से ही करनी चाहिए, किसी दूसरे मार्ग से नहीं; ऐसा भगवान शिव ने कहा है।",
+   "en": "The Vedic twice-born must perform worship by the Vedic path and by no other path; so Lord Shiva has said."
+  },
+  {
+   "n": 43,
+   "sa": "दधीचिगौतमादीनां शापेनादग्धचेतसाम् ।\nद्विजानां जायते श्रद्धा नैव वैदिककर्मणि ॥",
+   "hi": "दधीचि, गौतम आदि के शाप से जिनका चित्त जल गया है, उन द्विजों की वैदिक कर्म में श्रद्धा उत्पन्न ही नहीं होती।",
+   "en": "Among the twice-born whose minds have been scorched by the curse of Dadhichi, Gautama and others, faith in Vedic rites does not arise at all."
+  },
+  {
+   "n": 44,
+   "sa": "यो वैदिकमनादृत्य कर्म स्मार्तमथापि वा ।\nअन्यत्समाचरेन्मर्त्यो न सङ्कल्पफलं लभेत् ॥",
+   "hi": "जो मनुष्य वैदिक अथवा स्मार्त कर्म का अनादर करके कोई दूसरा कर्म करता है, वह अपने संकल्प का फल नहीं पाता।",
+   "en": "The mortal who disregards the Vedic rite, or the Smarta one, and performs some other does not obtain the fruit of his resolve."
+  },
+  {
+   "n": 45,
+   "sa": "इत्थं कृत्वार्चनं शम्भोर्नैवेद्यान्तं विधानतः ।\nपूजयेदष्टमूर्तीश्च तत्रैव त्रिजगन्मयीः ॥",
+   "hi": "इस प्रकार नैवेद्य तक विधिपूर्वक शंभु का पूजन करके वहीं तीनों लोकों से युक्त आठ मूर्तियों की भी पूजा करे।",
+   "en": "Having thus worshipped Shambhu according to rule up to the food offering, one should worship right there the eight forms, which comprise the three worlds."
+  },
+  {
+   "n": 46,
+   "sa": "क्षितिरापोऽनलो वायुराकाशः सूर्यसोमकौ ।\nयजमान इति त्वष्टौ मूर्तयः परिकीर्तिताः ॥",
+   "hi": "पृथ्वी, जल, अग्नि, वायु, आकाश, सूर्य, चंद्रमा और यजमान, ये आठ मूर्तियाँ कही गई हैं।",
+   "en": "Earth, water, fire, wind, ether, the sun, the moon and the sacrificer: these are declared to be the eight forms."
+  },
+  {
+   "n": 47,
+   "sa": "शर्वो भवश्च रुद्रश्च उग्रो भीम इतीश्वरः ।\nमहादेवः पशुपतिरेतान्मूर्तिभिरर्चयेत् ॥",
+   "hi": "शर्व, भव, रुद्र, उग्र, भीम, ईश्वर, महादेव और पशुपति, इनकी इन मूर्तियों के साथ पूजा करे।",
+   "en": "Sharva, Bhava, Rudra, Ugra, Bhima, Ishvara, Mahadeva and Pashupati: these one should worship together with the forms."
+  },
+  {
+   "n": 48,
+   "sa": "पूजयेत्परिवारं च ततः शम्भोः सुभक्तितः ।\nईशानादिक्रमात्तत्र चन्दनाक्षतपत्रकैः ॥",
+   "hi": "इसके बाद उत्तम भक्ति से शंभु के परिवार की पूजा करे, वहाँ ईशान से आरंभ करके क्रम से चंदन, अक्षत और पत्तों द्वारा।",
+   "en": "Then, with true devotion, one should worship Shambhu's retinue there, in order beginning from Ishana, with sandal paste, unbroken rice and leaves."
+  },
+  {
+   "n": 49,
+   "sa": "ईशानं नन्दिनं चण्डं महाकालं च भृङ्गिणम् ।\nवृषं स्कन्दं कपर्दीशं सोमं शुक्रं च तत्क्रमात् ॥",
+   "hi": "ईशान, नंदी, चंड, महाकाल, भृंगी, वृष, स्कंद, कपर्दीश, सोम और शुक्र की उसी क्रम से पूजा करे।",
+   "en": "Ishana, Nandin, Chanda, Mahakala, Bhringin, Vrisha, Skanda, Kapardisha, Soma and Shukra, in that order."
+  },
+  {
+   "n": 50,
+   "sa": "अग्रतो वीरभद्रं च पृष्ठे कीर्तिमुखं तथा ।\nतत एकादशान् रुद्रान्पूजयेद्विधिना ततः ॥",
+   "hi": "आगे वीरभद्र की और पीछे कीर्तिमुख की पूजा करे। उसके बाद विधिपूर्वक ग्यारह रुद्रों की पूजा करे।",
+   "en": "Virabhadra in front, and Kirtimukha at the back. After that one should worship the eleven Rudras according to rule."
+  },
+  {
+   "n": 51,
+   "sa": "ततः पञ्चाक्षरं जप्त्वा शतरुद्रियमेव च ।\nस्तुतीर्नानाविधाः कृत्वा पञ्चाङ्गपठनं तथा ॥",
+   "hi": "फिर पंचाक्षर मंत्र और शतरुद्रिय का जप करके, अनेक प्रकार की स्तुतियाँ करके तथा पंचांग का पाठ करके,",
+   "en": "Then, having repeated the five-syllable mantra and the Shatarudriya, having offered hymns of praise of many kinds, and likewise having recited the Panchanga,"
+  },
+  {
+   "n": 52,
+   "sa": "ततः प्रदक्षिणां कृत्वा नत्वा लिङ्गं विसर्जयेत् ।\nइति प्रोक्तमशेषं च शिवपूजनमादरात् ॥",
+   "hi": "फिर प्रदक्षिणा और नमस्कार करके लिंग का विसर्जन करे। इस प्रकार संपूर्ण शिव-पूजन आदरपूर्वक कह दिया गया।",
+   "en": "then, having circumambulated and bowed, one should dismiss the linga. Thus the whole of Shiva's worship has been told with reverence."
+  },
+  {
+   "n": 53,
+   "sa": "रात्रावुदङ्मुखः कुर्याद् देवकार्यं सदैव हि ।\nशिवार्चनं सदाप्येवं शुचिः कुर्यादुदङ्मुखः ॥",
+   "hi": "रात में देवकार्य सदा उत्तर की ओर मुख करके करना चाहिए। इसी प्रकार शिव का पूजन भी सदा पवित्र होकर उत्तर की ओर मुख करके करे।",
+   "en": "At night one should always perform the rites of the gods facing north. In the same way one should always perform the worship of Shiva in a state of purity, facing north."
+  },
+  {
+   "n": 54,
+   "sa": "न प्राचीमग्रतः शम्भोर्नोदीचीं शक्तिसंहिताम् ।\nन प्रतीचीं यतः पृष्ठमतो ग्राह्यं समाश्रयेत् ॥",
+   "hi": "पूर्व दिशा नहीं, क्योंकि वह शंभु का अग्रभाग है; उत्तर नहीं, क्योंकि वह शक्ति से युक्त है; पश्चिम नहीं, क्योंकि वह पृष्ठभाग है। इसलिए जो दिशा ग्रहण करने योग्य है उसी का आश्रय ले।",
+   "en": "Not the east, for that is Shambhu's front; not the north, for that is joined with Shakti; not the west, since that is the back. Therefore one should take up the position that is acceptable."
+  },
+  {
+   "n": 55,
+   "sa": "विना भस्मत्रिपुण्ड्रेण विना रुद्राक्षमालया ।\nबिल्वपत्रं विना नैव पूजयेच्छङ्करं बुधः ॥",
+   "hi": "भस्म के त्रिपुंड्र के बिना, रुद्राक्ष की माला के बिना और बिल्वपत्र के बिना बुद्धिमान मनुष्य शंकर की पूजा कदापि न करे।",
+   "en": "Without the three lines of ash, without a rosary of rudraksha, and without a bilva leaf, a wise man should never worship Shankara."
+  },
+  {
+   "n": 56,
+   "sa": "भस्माप्राप्तौ मुनिश्रेष्ठाः प्रवृत्ते शिवपूजने ।\nतस्मान्मृदापि कर्तव्यं ललाटे च त्रिपुण्ड्रकम् ॥",
+   "hi": "हे मुनिश्रेष्ठो, शिव-पूजन आरंभ हो जाने पर यदि भस्म न मिले, तो मिट्टी से भी ललाट पर त्रिपुंड्र लगा लेना चाहिए।",
+   "en": "O best of sages, if ash is not to be had once the worship of Shiva has begun, then the three lines on the forehead should be made even with clay."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

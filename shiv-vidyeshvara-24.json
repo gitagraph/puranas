@@ -1,0 +1,720 @@
+{
+ "chapter": 24,
+ "title_sa": "भस्ममाहात्मम्",
+ "title_hi": "भस्म माहात्म्य",
+ "title_en": "The Greatness of Bhasma",
+ "summary_hi": "सूत भस्म के प्रकार, उसकी सामग्री और धारण के मन्त्र बताते हैं, फिर त्रिपुण्ड्र और उद्धूलन की महिमा, उन्हें न धारण करने और उनकी निन्दा करने का फल तथा धारण करने वाले को मिलने वाले लोकों का वर्णन करते हैं। अन्त में त्रिपुण्ड्र की तीन रेखाओं के देवता, शरीर पर उसके बत्तीस, सोलह, आठ और पाँच स्थान तथा लगाते समय बोले जाने वाले मन्त्र बताए गए हैं।",
+ "summary_en": "Suta describes the kinds of bhasma, its materials and the mantras for wearing it, then the greatness of the Tripundra and of smearing the body with ash, the consequences of neglecting or reviling them, and the worlds attained by the wearer. The chapter closes with the deities of the three lines of the Tripundra, its thirty-two, sixteen, eight and five places on the body, and the mantras spoken while applying it.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "द्विविधं भस्म सम्प्रोक्तं सर्वमङ्गलदं परम् ।\nतत्प्रकारमहं वक्ष्ये सावधानतया श‍ृणु ॥",
+   "hi": "भस्म दो प्रकार की कही गई है, जो परम श्रेष्ठ और सब मंगल देने वाली है। मैं उसके प्रकार बताता हूँ, सावधान होकर सुनो।",
+   "en": "Bhasma is said to be of two kinds; it is supreme and bestows all auspiciousness. I shall describe its kinds; listen attentively.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 2,
+   "sa": "एकं ज्ञेयं महाभस्म द्वितीयं स्वल्पसंज्ञकम् ।\nमहाभस्म इति प्रोक्तं भस्म नानाविधं परम् ॥",
+   "hi": "एक को महाभस्म जानना चाहिए और दूसरी को स्वल्प नाम वाली। जो महाभस्म कही गई है, वह श्रेष्ठ भस्म अनेक प्रकार की है।",
+   "en": "One is to be known as Mahabhasma, and the second is called Svalpa. The bhasma called Mahabhasma is supreme and of many kinds."
+  },
+  {
+   "n": 3,
+   "sa": "तद्भस्म त्रिविधं प्रोक्तं श्रौतं स्मार्तं च लौकिकम् ।\nभस्मैव स्वल्पसंज्ञं हि बहुधा परिकीर्तितम् ॥",
+   "hi": "वह भस्म तीन प्रकार की कही गई है: श्रौत, स्मार्त और लौकिक। स्वल्प नाम वाली भस्म भी अनेक प्रकार की बताई गई है।",
+   "en": "That bhasma is said to be threefold: Shrauta, Smarta and Laukika. The bhasma called Svalpa is also declared to be of many kinds."
+  },
+  {
+   "n": 4,
+   "sa": "श्रौतं भस्म तथा स्मार्तं द्विजानामेव कीर्तितम् ।\nअन्येषामपि सर्वेषामपरं भस्म लौकिकम् ॥",
+   "hi": "श्रौत और स्मार्त भस्म केवल द्विजों के लिए कही गई है। अन्य सभी के लिए दूसरी, लौकिक भस्म है।",
+   "en": "Shrauta and Smarta bhasma are declared for the twice-born alone. For all others there is the other, Laukika bhasma."
+  },
+  {
+   "n": 5,
+   "sa": "धारणं मन्त्रतः प्रोक्तं द्विजानां मुनिपुङ्गवैः ।\nकेवलं धारणं ज्ञेयमन्येषां मन्त्रवर्जितम् ॥",
+   "hi": "श्रेष्ठ मुनियों ने द्विजों के लिए मन्त्र सहित धारण करना बताया है। अन्य लोगों के लिए बिना मन्त्र के केवल धारण करना जानना चाहिए।",
+   "en": "The foremost sages have said that the twice-born should wear it with mantras. For others, simply wearing it without mantras is to be understood."
+  },
+  {
+   "n": 6,
+   "sa": "आग्नेयमुच्यते भस्म दग्धगोमयसम्भवम् ।\nतदपि द्रव्यमित्युक्तं त्रिपुण्ड्रस्य महामुने ॥",
+   "hi": "जले हुए गोबर से बनी भस्म आग्नेय कहलाती है। हे महामुने, वह भी त्रिपुण्ड्र की सामग्री कही गई है।",
+   "en": "The ash produced from burnt cow dung is called Agneya. That too, O great sage, is said to be material for the Tripundra."
+  },
+  {
+   "n": 7,
+   "sa": "अग्निहोत्रोत्थितं भस्म सङ्ग्राह्यं वा मनीषिभिः ।\nअन्ययज्ञोत्थितं वापि त्रिपुण्ड्रस्य च धारणे ॥",
+   "hi": "अथवा बुद्धिमानों को त्रिपुण्ड्र धारण करने के लिए अग्निहोत्र से निकली भस्म, या किसी अन्य यज्ञ से निकली भस्म भी, एकत्र करनी चाहिए।",
+   "en": "Or the wise should collect the ash arising from the Agnihotra, or the ash arising from another sacrifice, for wearing the Tripundra."
+  },
+  {
+   "n": 8,
+   "sa": "अग्निरित्यादिभिर्मन्त्रैर्जाबालोपनिषद्गतैः ।\nसप्तभिर्धूलनं कार्यं भस्मना सजलेन च ॥",
+   "hi": "जाबाल उपनिषद् में आए 'अग्नि' इत्यादि सात मन्त्रों से जल मिली भस्म द्वारा शरीर पर लेपन करना चाहिए।",
+   "en": "With the seven mantras beginning with 'Agni' found in the Jabala Upanishad, the body should be smeared with ash mixed with water."
+  },
+  {
+   "n": 9,
+   "sa": "वर्णानामाश्रमाणां च मन्त्रतोऽमन्त्रतोऽपि च ।\nत्रिपुण्ड्रोद्धूलनं प्रोक्तं जाबालैरादरेण च ॥",
+   "hi": "सभी वर्णों और आश्रमों के लिए, मन्त्र से या बिना मन्त्र के भी, त्रिपुण्ड्र और उद्धूलन जाबालों ने आदरपूर्वक बताया है।",
+   "en": "For the varnas and the ashramas, with mantras or even without them, the Tripundra and the smearing of ash have been reverently declared by the Jabalas."
+  },
+  {
+   "n": 10,
+   "sa": "भस्मनोद्धूलनं चैव धृतं तिर्यक् त्रिपुण्ड्रकम् ।\nप्रमादादपि मोक्षार्थी न त्यजेदिति वै श्रुतिः ॥",
+   "hi": "भस्म का उद्धूलन और धारण किया हुआ तिरछा त्रिपुण्ड्र, इन्हें मोक्ष चाहने वाला प्रमाद से भी न छोड़े; ऐसा श्रुति कहती है।",
+   "en": "The smearing with ash and the Tripundra worn across the forehead should not be given up by a seeker of liberation even through negligence; so says the Shruti."
+  },
+  {
+   "n": 11,
+   "sa": "शिवेन विष्णुना चैव धृतं तिर्यक् त्रिपुण्ड्रकम् ।\nउमादेव्या च लक्ष्म्या च स्तुतमन्यैश्च नित्यशः ॥",
+   "hi": "शिव और विष्णु ने तिरछा त्रिपुण्ड्र धारण किया है। उमा देवी, लक्ष्मी और अन्य लोग भी नित्य इसकी स्तुति करते हैं।",
+   "en": "The horizontal Tripundra has been worn by Shiva and by Vishnu. It is constantly praised by goddess Uma, by Lakshmi and by others."
+  },
+  {
+   "n": 12,
+   "sa": "ब्राह्मणैः क्षत्रियैर्वैश्यैः शूद्रैरपि च सङ्करैः ।\nअपभ्रंशैर्धृतं भस्म त्रिपुण्ड्रोद्धूलनात्मना ॥",
+   "hi": "ब्राह्मणों, क्षत्रियों, वैश्यों, शूद्रों, संकर जातियों और अपभ्रंशों ने भी त्रिपुण्ड्र और उद्धूलन के रूप में भस्म धारण की है।",
+   "en": "Brahmins, Kshatriyas, Vaishyas, Shudras, those of mixed castes and the degraded have also worn ash in the form of the Tripundra and smearing."
+  },
+  {
+   "n": 13,
+   "sa": "उद्धूलनं त्रिपुण्ड्रं च श्रद्धया नाचरन्ति ये ।\nतेषां नास्ति समाचारो वर्णाश्रमसमन्वितः ॥",
+   "hi": "जो श्रद्धा से उद्धूलन और त्रिपुण्ड्र नहीं करते, उनका वर्ण और आश्रम के अनुरूप कोई सदाचार नहीं है।",
+   "en": "Those who do not practise the smearing and the Tripundra with faith have no right conduct befitting varna and ashrama."
+  },
+  {
+   "n": 14,
+   "sa": "उद्धूलनं त्रिपुण्ड्रं च श्रद्धया नाचरन्ति ये ।\nतेषां नास्ति विनिर्मुक्तिः संसाराज्जन्मकोटिभिः ॥",
+   "hi": "जो श्रद्धा से उद्धूलन और त्रिपुण्ड्र नहीं करते, उनकी करोड़ों जन्मों में भी संसार से मुक्ति नहीं होती।",
+   "en": "Those who do not practise the smearing and the Tripundra with faith gain no release from samsara even in crores of births."
+  },
+  {
+   "n": 15,
+   "sa": "उद्धूलनं त्रिपुण्ड्रञ्च श्रद्धया नाचरन्ति ये ।\nतेषां नास्ति शिवज्ञानं कल्पकोटिशतैरपि ॥",
+   "hi": "जो श्रद्धा से उद्धूलन और त्रिपुण्ड्र नहीं करते, उन्हें सैकड़ों करोड़ कल्पों में भी शिव का ज्ञान नहीं होता।",
+   "en": "Those who do not practise the smearing and the Tripundra with faith gain no knowledge of Shiva even in hundreds of crores of kalpas."
+  },
+  {
+   "n": 16,
+   "sa": "उद्धूलनं त्रिपुण्ड्रं च श्रद्धया नाचरन्ति ये ।\nते महापातकैर्युक्ता इति शास्त्रीयनिर्णयः ॥",
+   "hi": "जो श्रद्धा से उद्धूलन और त्रिपुण्ड्र नहीं करते, वे महापातकों से युक्त हैं; यह शास्त्र का निर्णय है।",
+   "en": "Those who do not practise the smearing and the Tripundra with faith are tainted with great sins; this is the verdict of the scriptures."
+  },
+  {
+   "n": 17,
+   "sa": "उद्धूलनं त्रिपुण्ड्रं च श्रद्धया नाचरन्ति ये ।\nतेषामाचरितं सर्वं विपरीतफलाय हि ॥",
+   "hi": "जो श्रद्धा से उद्धूलन और त्रिपुण्ड्र नहीं करते, उनका किया हुआ सब कुछ उलटा फल देने वाला होता है।",
+   "en": "Those who do not practise the smearing and the Tripundra with faith find that everything they do bears the opposite fruit."
+  },
+  {
+   "n": 18,
+   "sa": "महापातकयुक्तानां जन्तूनां सर्वविद्विषाम् ।\nत्रिपुण्ड्रोद्धूलनद्वेषो जायते सुदृढं मुने ॥",
+   "hi": "हे मुने, महापातकों से युक्त और सबसे द्वेष करने वाले प्राणियों में त्रिपुण्ड्र और उद्धूलन के प्रति बहुत दृढ़ द्वेष उत्पन्न होता है।",
+   "en": "O sage, in creatures tainted with great sins, who hate everyone, a very firm hatred of the Tripundra and the smearing arises."
+  },
+  {
+   "n": 19,
+   "sa": "शिवाग्निकार्यं यः कृत्वा कुर्यात्त्रियायुषात्मवित् ।\nमुच्यते सर्वपापैस्तु स्पृष्टेन भस्मना नरः ॥",
+   "hi": "जो आत्मज्ञानी मनुष्य शिवाग्नि का कार्य करके 'त्र्यायुष' मन्त्र से भस्म लगाता है, वह भस्म के स्पर्श से ही सब पापों से छूट जाता है।",
+   "en": "The man who knows the Self and, having performed the rite of the Shiva fire, applies ash with the 'Tryayusha' mantra is freed from all sins by the touch of the ash."
+  },
+  {
+   "n": 20,
+   "sa": "सितेन भस्मना कुर्यात्त्रिसन्ध्यं यस्त्रिपुण्ड्रकम् ।\nसर्वपापविनिर्मुक्तः शिवेन सह मोदते ॥",
+   "hi": "जो तीनों सन्ध्याओं में श्वेत भस्म से त्रिपुण्ड्र लगाता है, वह सब पापों से मुक्त होकर शिव के साथ आनन्द करता है।",
+   "en": "He who makes the Tripundra with white ash at the three sandhyas is freed from all sins and rejoices with Shiva."
+  },
+  {
+   "n": 21,
+   "sa": "सितेन भस्मना कुर्याल्ललाटे तु त्रिपुण्ड्रकम् ।\nयोऽसावनादिभूतान्हि लोकानाप्तोऽमृतो भवेत् ॥",
+   "hi": "जो श्वेत भस्म से ललाट पर त्रिपुण्ड्र लगाता है, वह अनादि लोकों को प्राप्त करके अमर हो जाता है।",
+   "en": "He who makes the Tripundra on his forehead with white ash attains the beginningless worlds and becomes immortal."
+  },
+  {
+   "n": 22,
+   "sa": "अकृत्वा भस्मना स्नानं न जपेद्वै षडक्षरम् ।\nत्रिपुण्ड्रं च रचित्वा तु विधिना भस्मना जपेत् ॥",
+   "hi": "भस्म से स्नान किए बिना षडक्षर मन्त्र का जप न करे। विधिपूर्वक भस्म से त्रिपुण्ड्र बनाकर ही जप करे।",
+   "en": "One should not recite the six-syllabled mantra without having bathed in ash. Having made the Tripundra with ash according to rule, one should then recite it."
+  },
+  {
+   "n": 23,
+   "sa": "अदयो वाधमो वापि सर्वपापान्वितोऽपि वा ।\nउपपापान्वितो वापि मूर्खो वा पतितोऽपि वा ॥",
+   "hi": "चाहे वह निर्दय हो या अधम, सब पापों से युक्त हो या उपपापों से युक्त, मूर्ख हो या पतित,",
+   "en": "Be he merciless or base, laden with all sins or with minor sins, a fool or a fallen man,"
+  },
+  {
+   "n": 24,
+   "sa": "यस्मिन्देशे वसेन्नित्यं भूतिशासनसंयुतः ।\nसर्वतीर्थैश्च क्रतुभिः सान्निध्यं क्रियते सदा ॥",
+   "hi": "भस्म के विधान से युक्त वह व्यक्ति जिस देश में नित्य निवास करता है, वहाँ सब तीर्थ और यज्ञ सदा उपस्थित रहते हैं।",
+   "en": "in whatever place he constantly dwells, observing the ordinance of the sacred ash, all the tirthas and sacrifices are ever present there."
+  },
+  {
+   "n": 25,
+   "sa": "त्रिपुण्ड्रसहितो जीवः पूज्यः सर्वैः सुरासुरैः ।\nपापान्वितोऽपि शुद्धात्मा किं पुनः श्रद्धया युतः ॥",
+   "hi": "त्रिपुण्ड्र धारण करने वाला जीव सब देवताओं और असुरों का पूज्य है। पापी होने पर भी वह शुद्ध आत्मा वाला है; फिर श्रद्धा से युक्त व्यक्ति का तो कहना ही क्या।",
+   "en": "A being who bears the Tripundra is worthy of worship by all gods and asuras. Even if sinful he is pure of soul; how much more so one who has faith."
+  },
+  {
+   "n": 26,
+   "sa": "यस्मिन्देशे शिवज्ञानी भूतिशासनसंयुतः ।\nगतो यदृच्छयाद्यापि तस्मिंस्तीर्थाः समागताः ॥",
+   "hi": "भस्म के विधान से युक्त शिवज्ञानी जिस देश में संयोग से भी गया है, वहाँ आज भी तीर्थ एकत्र हैं।",
+   "en": "In whatever place a knower of Shiva, observing the ordinance of the sacred ash, has gone even by chance, there the tirthas are gathered even today."
+  },
+  {
+   "n": 27,
+   "sa": "बहुनात्र किमुक्तेन धार्यं भस्म सदा बुधैः ।\nलिङ्गार्चनं सदा कार्यं जप्यो मन्त्रः षडक्षरः ॥",
+   "hi": "यहाँ बहुत कहने से क्या लाभ? बुद्धिमानों को सदा भस्म धारण करनी चाहिए, सदा लिंग की पूजा करनी चाहिए और षडक्षर मन्त्र का जप करना चाहिए।",
+   "en": "What is the use of saying much here? The wise should always wear ash, always worship the linga, and recite the six-syllabled mantra."
+  },
+  {
+   "n": 28,
+   "sa": "ब्रह्मणा विष्णुना वापि रुद्रेण मुनिभिः सुरैः ।\nभस्मधारणमाहात्म्यं न शक्यं परिभाषितुम् ॥",
+   "hi": "ब्रह्मा, विष्णु, रुद्र, मुनि और देवता भी भस्म धारण की महिमा का वर्णन नहीं कर सकते।",
+   "en": "The greatness of wearing ash cannot be described even by Brahma, Vishnu, Rudra, the sages or the gods."
+  },
+  {
+   "n": 29,
+   "sa": "इति वर्णाश्रमाचारो लुप्तवर्णक्रियोऽपि च ।\nपापात्सकृत्त्रिपुण्ड्रस्य धारणात्सोऽपि मुच्यते ॥",
+   "hi": "जो वर्ण और आश्रम के आचार से हट गया है और जिसके वर्ण के कर्म लुप्त हो गए हैं, वह भी एक बार त्रिपुण्ड्र धारण करने से पाप से छूट जाता है।",
+   "en": "Even one who has fallen away from the conduct of varna and ashrama, and whose rites of varna have lapsed, is freed from sin by wearing the Tripundra even once."
+  },
+  {
+   "n": 30,
+   "sa": "ये भस्मधारिणं त्यक्त्वा कर्म कुर्वन्ति मानवाः ।\nतेषां नास्ति विनिर्मोक्षः संसाराज्जन्मकोटिभिः ॥",
+   "hi": "जो मनुष्य भस्म धारण करने वाले को छोड़कर कर्म करते हैं, उनकी करोड़ों जन्मों में भी संसार से मुक्ति नहीं होती।",
+   "en": "Those men who perform rites leaving aside the wearer of ash gain no release from samsara even in crores of births."
+  },
+  {
+   "n": 31,
+   "sa": "तेनाधीतं गुरोः सर्वं तेन सर्वमनुष्ठितम् ।\nयेन विप्रेण शिरसि त्रिपुण्ड्रं भस्मना कृतम् ॥",
+   "hi": "जिस ब्राह्मण ने सिर पर भस्म से त्रिपुण्ड्र लगाया है, उसने गुरु से सब कुछ पढ़ लिया और उसने सब अनुष्ठान कर लिए।",
+   "en": "The Brahmin who has made the Tripundra with ash on his head has learnt everything from his guru and has performed every rite."
+  },
+  {
+   "n": 32,
+   "sa": "ये भस्मधारिणं दृष्ट्वा नराः कुर्वन्ति ताडनम् ।\nतेषां चण्डालतो जन्म ब्रह्मन्नूह्यं विपश्चिता ॥",
+   "hi": "हे ब्रह्मन्, जो लोग भस्म धारण करने वाले को देखकर उसे मारते हैं, विद्वान को समझना चाहिए कि उनका जन्म चाण्डाल से हुआ है।",
+   "en": "O Brahmin, the wise should infer that those men who strike a wearer of ash on seeing him are born of a Chandala."
+  },
+  {
+   "n": 33,
+   "sa": "मानस्तोकेन मन्त्रेण मन्त्रितं भस्म धारयेत् ।\nब्राह्मणः क्षत्रियश्चैव प्रोक्तेष्वङ्गेषु भक्तिमान् ॥",
+   "hi": "भक्तिमान ब्राह्मण और क्षत्रिय 'मा नस्तोके' मन्त्र से अभिमन्त्रित भस्म को बताए हुए अंगों पर धारण करें।",
+   "en": "A devout Brahmin and a Kshatriya should wear ash consecrated with the 'Ma nastoke' mantra on the prescribed limbs."
+  },
+  {
+   "n": 34,
+   "sa": "वैश्यस्त्रियम्बकेनैव शूद्रः पञ्चाक्षरेण तु ।\nअन्यासां विधवास्त्रीणां विधिः प्रोक्तश्च शूद्रवत् ॥",
+   "hi": "वैश्य त्र्यम्बक मन्त्र से और शूद्र पंचाक्षर मन्त्र से धारण करे। अन्य स्त्रियों और विधवाओं के लिए विधि शूद्र के समान कही गई है।",
+   "en": "A Vaishya should wear it with the Tryambaka mantra and a Shudra with the five-syllabled mantra. For other women and for widows the rule is said to be the same as for a Shudra."
+  },
+  {
+   "n": 35,
+   "sa": "पञ्चब्रह्मादिमनुभिर्गृहस्थस्य विधीयते ।\nत्रियम्बकेन मनुना विधिर्वै ब्रह्मचारिणः ॥",
+   "hi": "गृहस्थ के लिए पंचब्रह्म आदि मन्त्रों से धारण करने का विधान है। ब्रह्मचारी के लिए त्र्यम्बक मन्त्र से धारण करने की विधि है।",
+   "en": "For a householder it is prescribed with the mantras beginning with the Pancha-Brahma. For a brahmachari the rule is to wear it with the Tryambaka mantra."
+  },
+  {
+   "n": 36,
+   "sa": "अघोरेणाथ मनुना विपिनस्थविधिः स्मृतः ।\nयतिस्तु प्रणवेनैव त्रिपुण्ड्रादीनि कारयेत् ॥",
+   "hi": "वन में रहने वाले के लिए अघोर मन्त्र से धारण करने की विधि मानी गई है। यति केवल प्रणव से ही त्रिपुण्ड्र आदि लगाए।",
+   "en": "For the forest-dweller the rule is to wear it with the Aghora mantra. The ascetic should make the Tripundra and the rest with the Pranava alone."
+  },
+  {
+   "n": 37,
+   "sa": "अतिवर्णाश्रमी नित्यं शिवोऽहं भावनात्परात् ।\nशिवयोगी च नियतमीशानेनापि धारयेत् ॥",
+   "hi": "जो वर्ण और आश्रम से परे है, वह सदा 'मैं शिव हूँ' इस परम भावना से, और शिवयोगी भी, नियमपूर्वक ईशान मन्त्र से धारण करे।",
+   "en": "One who is beyond varna and ashrama, ever in the supreme contemplation 'I am Shiva', and the Shiva-yogi too, should regularly wear it with the Ishana mantra."
+  },
+  {
+   "n": 38,
+   "sa": "न त्याज्यं सर्ववर्णैश्च भस्मधारणमुत्तमम् ।\nअन्यैरपि यथा जीवैः सदेति शिवशासनम् ॥",
+   "hi": "उत्तम भस्म धारण को कोई भी वर्ण न छोड़े, और अन्य जीव भी कभी न छोड़ें; यह शिव की आज्ञा है।",
+   "en": "The excellent practice of wearing ash should never be given up by any of the varnas, nor by other beings; this is the command of Shiva."
+  },
+  {
+   "n": 39,
+   "sa": "भस्मस्नानेन यावन्तः कणाः स्वाङ्गे प्रतिष्ठिताः ।\nतावन्ति शिवलिङ्गानि तनौ धत्ते हि धारकः ॥",
+   "hi": "भस्म स्नान से जितने कण अपने शरीर पर टिके रहते हैं, धारण करने वाला अपने शरीर पर उतने ही शिवलिंग धारण करता है।",
+   "en": "As many particles as remain on one's body from the bath of ash, so many Shiva lingas does the wearer bear upon his body."
+  },
+  {
+   "n": 40,
+   "sa": "ब्राह्मणाः क्षत्रिया वैश्याः शूद्राश्चापि च सङ्कराः ।\nस्त्रियोऽथ विधवा बालाः प्राप्ता पाखण्डिकास्तथा ॥",
+   "hi": "ब्राह्मण, क्षत्रिय, वैश्य, शूद्र, संकर जाति के लोग, स्त्रियाँ, विधवाएँ, बालक और इसी प्रकार आए हुए पाखण्डी,",
+   "en": "Brahmins, Kshatriyas, Vaishyas, Shudras, those of mixed castes, women, widows, children, and likewise heretics who have come to it,"
+  },
+  {
+   "n": 41,
+   "sa": "ब्रह्मचारी गृही वन्यः संन्यासी वा व्रती तथा ।\nनार्यो भस्मत्रिपुण्ड्राङ्का मुक्ता एव न संशयः ॥",
+   "hi": "ब्रह्मचारी, गृहस्थ, वनवासी, संन्यासी अथवा व्रतधारी और स्त्रियाँ, जो भस्म के त्रिपुण्ड्र से अंकित हैं, वे मुक्त ही हैं; इसमें संशय नहीं।",
+   "en": "the brahmachari, the householder, the forest-dweller, the sannyasi or one under a vow, and women, when marked with the Tripundra of ash, are indeed liberated; of this there is no doubt."
+  },
+  {
+   "n": 42,
+   "sa": "ज्ञानाज्ञानधृतो वापि वह्निदाहसमो यथा ।\nज्ञानाज्ञानधृतं भस्म पावयेत्सकलं नरम् ॥",
+   "hi": "जैसे अग्नि जानकर या अनजाने में छूने पर समान रूप से जलाती है, वैसे ही जानकर या अनजाने में धारण की हुई भस्म पूरे मनुष्य को पवित्र कर देती है।",
+   "en": "Just as fire burns alike whether touched knowingly or unknowingly, so ash worn knowingly or unknowingly purifies the whole man."
+  },
+  {
+   "n": 43,
+   "sa": "नाश्नीयाज्जलमन्नमल्पमपि वा भस्माक्षधृत्या विना\nभुक्त्वा वाथ गृही वनीपतियतिर्वर्णी तथा सङ्करः ।\nएनोभुङ् नरकं प्रयाति स तदा गायत्रिजापेन तद्\nवर्णानां तु यतेस्तु मुख्यप्रणवाजापेन मुक्तिर्भवेत् ॥",
+   "hi": "भस्म और रुद्राक्ष धारण किए बिना जल या अन्न थोड़ा भी न खाए-पिए। यदि गृहस्थ, वानप्रस्थ, यति, ब्रह्मचारी या संकर जाति का व्यक्ति ऐसे खा लेता है, तो वह पाप खाता है और नरक में जाता है। तब वर्णों के लोगों की गायत्री के जप से और यति की मुख्य प्रणव के जप से उससे मुक्ति होती है।",
+   "en": "One should not take water or food, even a little, without wearing ash and rudraksha. If a householder, a forest-dweller, an ascetic, a brahmachari or one of mixed caste eats in that way, he eats sin and goes to hell. Then those of the varnas are released from it by reciting the Gayatri, and the ascetic by reciting the chief Pranava."
+  },
+  {
+   "n": 44,
+   "sa": "त्रिपुण्ड्रं ये विनिन्दन्ति निन्दन्ति शिवमेव ते ।\nधारयन्ति च ये भक्त्या धारयन्ति तमेव ते ॥",
+   "hi": "जो त्रिपुण्ड्र की निन्दा करते हैं, वे शिव की ही निन्दा करते हैं। जो इसे भक्ति से धारण करते हैं, वे शिव को ही धारण करते हैं।",
+   "en": "Those who revile the Tripundra revile Shiva himself. Those who wear it with devotion bear Shiva himself."
+  },
+  {
+   "n": 45,
+   "sa": "धिग्भस्मरहितं भालं धिग्ग्राममशिवालयम् ।\nधिगनीशार्चनं जन्म धिग्विद्यामशिवाश्रयाम् ॥",
+   "hi": "भस्म से रहित ललाट को धिक्कार है, शिवालय से रहित गाँव को धिक्कार है। ईश की पूजा से रहित जन्म को धिक्कार है, और जो विद्या शिव के आश्रित नहीं, उसे धिक्कार है।",
+   "en": "Fie on a forehead without ash, and fie on a village without a temple of Shiva. Fie on a life without worship of the Lord, and fie on learning that does not rest on Shiva."
+  },
+  {
+   "n": 46,
+   "sa": "ये निन्दन्ति महेश्वरं त्रिजगतामाधारभूतं हरं\nये निन्दन्ति त्रिपुण्ड्रधारणकरं दोषस्तु तद्दर्शने ।\nते वै सङ्करसूकरासुरखरश्वक्रोष्टुकीटोपमा\nजाता एव भवन्ति पापपरमास्ते नारकाः केवलम् ॥",
+   "hi": "जो तीनों लोकों के आधार महेश्वर हर की निन्दा करते हैं और जो त्रिपुण्ड्र धारण करने वाले की निन्दा करते हैं, उन्हें देखने में भी दोष है। वे संकर, सूअर, असुर, गधे, कुत्ते, सियार और कीड़े के समान हैं। वे जन्म से ही परम पापी होते हैं और केवल नरक के भागी हैं।",
+   "en": "Those who revile Maheshvara, Hara, the support of the three worlds, and those who revile the wearer of the Tripundra: there is fault in even seeing them. They are like mongrels, swine, demons, donkeys, dogs, jackals and worms. They are supremely sinful from their very birth and are fit only for hell."
+  },
+  {
+   "n": 47,
+   "sa": "ते दृष्ट्वा शशिभास्करौ निशि दिने स्वप्नेऽपि नो केवलं\nपश्यन्तु श्रुतिरुद्रसूक्तजपतो मुच्येत तेनादृताः ।\nतत्सम्भाषणतो भदेद्धि नरकं निस्तारवानास्थितं\nये भस्मादिविधारणं हि पुरुषं निन्दन्ति मन्दा हि ते ॥",
+   "hi": "वे रात और दिन में चन्द्रमा और सूर्य को न देखें, स्वप्न में भी न देखें। जो उनका आदर कर बैठे, वह वेद के रुद्रसूक्त के जप से छूटता है। उनसे बातचीत करने से ऐसा नरक मिलता है जिससे निकलना नहीं होता। जो लोग भस्म आदि धारण करने वाले पुरुष की निन्दा करते हैं, वे सचमुच मन्दबुद्धि हैं।",
+   "en": "Let them not see the moon and the sun by night and by day, nor even in a dream. One who has shown them regard is released by reciting the Vedic Rudra-sukta. By conversing with them one comes to a hell from which there is no deliverance. Those who revile a man who wears ash and the like are dull-witted indeed."
+  },
+  {
+   "n": 48,
+   "sa": "न तान्त्रिकस्त्वधिकृतो नोर्ध्वपुण्ड्रधरो मुने ।\nसन्तप्तचक्रचिह्नोऽत्र शिवयज्ञे बहिष्कृतः ॥",
+   "hi": "हे मुने, यहाँ शिवयज्ञ में न तान्त्रिक का अधिकार है और न ऊर्ध्वपुण्ड्र धारण करने वाले का। तपे हुए चक्र के चिह्न वाला व्यक्ति इससे बहिष्कृत है।",
+   "en": "O sage, the Tantrika has no eligibility here, nor does the wearer of the Urdhvapundra. One branded with the mark of the heated discus is excluded from the sacrifice of Shiva."
+  },
+  {
+   "n": 49,
+   "sa": "तत्रैते बहवो लोका बृहज्जाबालचोदिताः ।\nते विचार्याः प्रयत्नेन ततो भस्मरतो भवेत् ॥",
+   "hi": "इस विषय में बृहज्जाबाल में कहे गए बहुत से लोक हैं। उन पर प्रयत्नपूर्वक विचार करना चाहिए और फिर भस्म में रत हो जाना चाहिए।",
+   "en": "On this matter there are many worlds declared by the Brihajjabala. They should be considered with care, and then one should be devoted to ash."
+  },
+  {
+   "n": 50,
+   "sa": "यच्चन्दनैश्चन्दनकेऽपि मिश्रं\nधार्यं हि भस्मैव त्रिपुण्ड्रभस्मना ।\nविभूतिभालोपरि किञ्चनापि\nधार्यं सदा नो यदि सन्ति बुद्धयः ॥",
+   "hi": "जैसे चन्दन पर चन्दन मिलाया जाता है, वैसे ही त्रिपुण्ड्र की भस्म के साथ भस्म ही धारण करनी चाहिए। यदि बुद्धि है, तो विभूति लगे ललाट के ऊपर और कुछ भी कभी धारण नहीं करना चाहिए।",
+   "en": "As sandal paste is blended with sandal paste, so ash alone is to be worn with the ash of the Tripundra. If one has any sense, nothing else whatever should ever be worn upon a forehead bearing the sacred ash."
+  },
+  {
+   "n": 51,
+   "sa": "स्त्रीभिस्त्रिपुण्ड्रमलकावधि धारणीयं\nभस्म द्विजादिभिरथो विधवाभिरेवम् ।\nतद्वत्सदाश्रमवतां विशदा विभूति-\nर्धार्यापवर्गफलदा सकलाघहन्त्री ॥",
+   "hi": "स्त्रियों को त्रिपुण्ड्र केशों की लटों तक धारण करना चाहिए। द्विज आदि और विधवाएँ भी इसी प्रकार भस्म धारण करें। उसी तरह आश्रम में रहने वालों को सदा उज्ज्वल विभूति धारण करनी चाहिए, जो मोक्ष का फल देती है और सब पापों का नाश करती है।",
+   "en": "Women should wear the Tripundra as far as the locks of the hair. The twice-born and others, and widows too, should wear ash in the same way. Likewise those living in the ashramas should always wear the bright sacred ash, which gives the fruit of liberation and destroys all sins."
+  },
+  {
+   "n": 52,
+   "sa": "त्रिपुण्ड्रं कुरुते यस्तु भस्मना विधिपूर्वकम् ।\nमहापातकसङ्घातैर्मुच्यते चोपपातकैः ॥",
+   "hi": "जो विधिपूर्वक भस्म से त्रिपुण्ड्र लगाता है, वह महापातकों के समूह से और उपपातकों से भी छूट जाता है।",
+   "en": "He who makes the Tripundra with ash according to rule is freed from heaps of great sins and from minor sins as well."
+  },
+  {
+   "n": 53,
+   "sa": "ब्रह्मचारी गृहस्थो वा वानप्रस्थोऽथवा यतिः ।\nब्रह्मक्षत्राश्च विट्शूद्रास्तथान्ये पतिताधमाः ॥",
+   "hi": "ब्रह्मचारी, गृहस्थ, वानप्रस्थ अथवा यति; ब्राह्मण, क्षत्रिय, वैश्य और शूद्र तथा अन्य पतित और अधम,",
+   "en": "The brahmachari, the householder, the forest-dweller or the ascetic; Brahmins, Kshatriyas, Vaishyas and Shudras, and others who are fallen and base,"
+  },
+  {
+   "n": 54,
+   "sa": "उद्धूलनं त्रिपुण्ड्रं च धृत्वा शुद्धा भवन्ति च ।\nभस्मनो विधिना सम्यक् पापराशिं विहाय च ॥",
+   "hi": "भस्म की विधि से ठीक प्रकार उद्धूलन और त्रिपुण्ड्र धारण करके पापों का ढेर छोड़ देते हैं और शुद्ध हो जाते हैं।",
+   "en": "on wearing the smearing and the Tripundra properly, by the rule of the ash, cast off their heap of sins and become pure."
+  },
+  {
+   "n": 55,
+   "sa": "भस्मधारी विशेषेण स्त्रीगोहत्यादिपातकैः ।\nवीरहत्याश्वहत्याभ्यां मुच्यते नात्र संशयः ॥",
+   "hi": "भस्म धारण करने वाला विशेष रूप से स्त्री-हत्या, गो-हत्या आदि पापों से तथा वीर-हत्या और अश्व-हत्या से छूट जाता है; इसमें संशय नहीं।",
+   "en": "The wearer of ash in particular is freed from sins such as the killing of women and cows, and from the killing of a hero and the killing of a horse; of this there is no doubt."
+  },
+  {
+   "n": 56,
+   "sa": "परद्रव्यापहरणं परदाराभिमर्शनम् ।\nपरनिन्दां परक्षेत्रहरणं परपीडनम् ॥",
+   "hi": "दूसरे के धन का हरण, दूसरे की स्त्री से दुराचार, दूसरे की निन्दा, दूसरे के खेत का हरण, दूसरे को पीड़ा देना,",
+   "en": "Stealing another's wealth, violating another's wife, slandering others, seizing another's field, tormenting others,"
+  },
+  {
+   "n": 57,
+   "sa": "सस्यारामादिहरणं गृहदाहादिकर्म च ।\nगोहिरण्यमहिष्यादितिलकम्बलवाससाम् ॥",
+   "hi": "खेती, बगीचे आदि का हरण, घर जलाने आदि के कर्म; गाय, सोना, भैंस आदि, तिल, कम्बल, वस्त्र,",
+   "en": "stealing crops, gardens and the like, deeds such as burning houses; cows, gold, buffaloes and the like, sesame, blankets, garments,"
+  },
+  {
+   "n": 58,
+   "sa": "अन्नधान्यजलादीनां नीचेभ्यश्च परिग्रहः ।\nदाशवेश्यामतङ्गीषु वृषलीषु नटीषु च ॥",
+   "hi": "अन्न, धान्य, जल आदि का नीच लोगों से ग्रहण करना; मछुआरिन, वेश्या, मातंगी, शूद्रा, नटी,",
+   "en": "food, grain, water and the like, accepted from the low; with fisherwomen, prostitutes, Matanga women, Shudra women, actresses,"
+  },
+  {
+   "n": 59,
+   "sa": "रजस्वलासु कन्यासु विधवासु च मैथुनम् ।\nमांसचर्मरसादीनां लवणस्य च विक्रयः ॥",
+   "hi": "रजस्वला स्त्री, कन्या और विधवा के साथ मैथुन; मांस, चमड़े, रस आदि और नमक की बिक्री,",
+   "en": "menstruating women, maidens and widows, sexual union; the sale of meat, hides, juices and the like, and of salt,"
+  },
+  {
+   "n": 60,
+   "sa": "पैशुन्यं कूटवादश्च साक्षिमिथ्याभिलाषिणाम् ।\nएवमादीन्यसङ्ख्यानि पापानि विविधानि च ।\nसद्य एव विनश्यन्ति त्रिपुण्ड्रस्य च धारणात् ॥",
+   "hi": "चुगली, कपट भरी बात और झूठी गवाही चाहने वालों का पाप, ऐसे और भी असंख्य तथा अनेक प्रकार के पाप त्रिपुण्ड्र धारण करने से तुरन्त नष्ट हो जाते हैं।",
+   "en": "backbiting, deceitful speech and the sin of those who seek false testimony: these and countless other sins of various kinds perish at once through wearing the Tripundra."
+  },
+  {
+   "n": 61,
+   "sa": "शिवद्रव्यापहरणं शिवनिन्दा च कुत्रचित् ।\nनिन्दा च शिवभक्तानां प्रायश्चित्तैर्न शुद्ध्यति ॥",
+   "hi": "शिव के द्रव्य का हरण, कहीं भी की गई शिव की निन्दा और शिवभक्तों की निन्दा, ये प्रायश्चित्तों से शुद्ध नहीं होते।",
+   "en": "Stealing the property of Shiva, reviling Shiva anywhere, and reviling the devotees of Shiva are not cleansed by expiations."
+  },
+  {
+   "n": 62,
+   "sa": "रुद्राक्षं यस्य गात्रेषु ललाटे तु त्रिपुण्ड्रकम् ।\nस चाण्डालोऽपि सम्पूज्यः सर्ववर्णोत्तमोत्तमः ॥",
+   "hi": "जिसके अंगों पर रुद्राक्ष और ललाट पर त्रिपुण्ड्र है, वह चाण्डाल भी हो तो पूजनीय है और सब वर्णों में उत्तम से भी उत्तम है।",
+   "en": "He on whose limbs there is rudraksha and on whose forehead the Tripundra is worthy of worship even if he is a Chandala; he is the best of the best among all varnas."
+  },
+  {
+   "n": 63,
+   "sa": "यानि तीर्थानि लोकेऽस्मिन् गङ्गाद्याः सरितश्च याः ।\nस्नातो भवति सर्वत्र ललाटे तु यस्त्रिपुण्ड्रकम् ॥",
+   "hi": "इस लोक में जितने तीर्थ हैं और गंगा आदि जितनी नदियाँ हैं, जिसके ललाट पर त्रिपुण्ड्र है, वह उन सबमें स्नान किया हुआ होता है।",
+   "en": "Whatever tirthas there are in this world, and whatever rivers such as the Ganga, he who has the Tripundra on his forehead has bathed in them all."
+  },
+  {
+   "n": 64,
+   "sa": "सप्तकोटिमहामन्त्राः पञ्चाक्षरपुरस्सराः ।\nतथान्ये कोटिशो मन्त्राः शैवकैवल्यहेतवः ॥",
+   "hi": "पंचाक्षर से आरम्भ होने वाले सात करोड़ महामन्त्र तथा अन्य करोड़ों मन्त्र, जो शैव कैवल्य के कारण हैं,",
+   "en": "The seven crore great mantras headed by the five-syllabled one, and crores of other mantras that lead to Shaiva liberation,"
+  },
+  {
+   "n": 65,
+   "sa": "अन्ये मन्त्राश्च देवानां सर्वसौख्यकरा मुने ।\nते सर्वे तस्य वश्याः स्युर्यो बिभर्ति त्रिपुण्ड्रकम् ॥",
+   "hi": "और हे मुने, देवताओं के अन्य मन्त्र, जो सब सुख देने वाले हैं, वे सब उसके वश में हो जाते हैं जो त्रिपुण्ड्र धारण करता है।",
+   "en": "and the other mantras of the gods that bring every happiness, O sage, all come under the control of him who bears the Tripundra."
+  },
+  {
+   "n": 66,
+   "sa": "सहस्रं पूर्वजातानां सहस्रं जनयिष्यताम् ।\nस्ववंशजानां ज्ञातीनामुद्धरेद्यस्त्रिपुण्ड्रकृत् ॥",
+   "hi": "जो त्रिपुण्ड्र लगाता है, वह अपने वंश और कुटुम्ब के पहले जन्मे हज़ार लोगों का और आगे जन्म लेने वाले हज़ार लोगों का उद्धार करता है।",
+   "en": "He who makes the Tripundra uplifts a thousand of those born before him and a thousand of those yet to be born among his own lineage and kin."
+  },
+  {
+   "n": 67,
+   "sa": "इह भुक्त्वाखिलान्भोगान्दीर्घायुर्व्याधिवर्जितः ।\nजीवितान्ते च मरणं सुखेनैव प्रपद्यते ॥",
+   "hi": "वह यहाँ सब भोग भोगकर, दीर्घायु और रोग रहित रहकर, जीवन के अन्त में सुख से ही मृत्यु को प्राप्त होता है।",
+   "en": "Having enjoyed all pleasures here, long-lived and free from disease, at the end of his life he meets death with ease."
+  },
+  {
+   "n": 68,
+   "sa": "अष्टैश्वर्यगुणोपेतं प्राप्य दिव्यवपुः शिवम् ।\nदिव्यं विमानमारुह्य दिव्यत्रिदशसेवितम् ॥",
+   "hi": "आठ ऐश्वर्यों के गुणों से युक्त कल्याणमय दिव्य शरीर पाकर और दिव्य देवताओं से सेवित दिव्य विमान पर चढ़कर,",
+   "en": "Obtaining an auspicious divine body endowed with the eight powers, and mounting a divine aerial car attended by the celestial gods,"
+  },
+  {
+   "n": 69,
+   "sa": "विद्याधराणां सर्वेषां गन्धर्वाणां महौजसाम् ।\nइन्द्रादिलोकपालानां लोकेषु च यथाक्रमम् ॥",
+   "hi": "सब विद्याधरों, महातेजस्वी गन्धर्वों और इन्द्र आदि लोकपालों के लोकों में क्रम से,",
+   "en": "in the worlds of all the Vidyadharas, of the mighty Gandharvas, and of Indra and the other guardians of the worlds, in due order,"
+  },
+  {
+   "n": 70,
+   "sa": "भुक्त्वा भोगान्सुविपुलान्प्रजेशानां पदेषु च ।\nब्रह्मणः पदमासाद्य तत्र कन्याशतं रमेत् ॥",
+   "hi": "और प्रजापतियों के पदों में भी बहुत विशाल भोग भोगकर, वह ब्रह्मा के पद को पाकर वहाँ सौ कन्याओं के साथ रमण करता है।",
+   "en": "and in the abodes of the Prajapatis, having enjoyed very abundant pleasures, he reaches the abode of Brahma and there takes delight with a hundred maidens."
+  },
+  {
+   "n": 71,
+   "sa": "तत्र ब्रह्मायुषो मानं भुक्त्वा भोगाननेकशः ।\nविष्णोर्लोके लभेद्भोगं यावद् ब्रह्मशतात्ययः ॥",
+   "hi": "वहाँ ब्रह्मा की आयु के बराबर समय तक अनेक भोग भोगकर, वह विष्णु के लोक में तब तक भोग पाता है जब तक सौ ब्रह्मा बीत नहीं जाते।",
+   "en": "Having enjoyed many pleasures there for the span of Brahma's life, he obtains enjoyment in the world of Vishnu until a hundred Brahmas have passed away."
+  },
+  {
+   "n": 72,
+   "sa": "शिवलोकं ततः प्राप्य लब्ध्वेष्टं काममक्षयम् ।\nशिवसायुज्यमाप्नोति संशयो नात्र जायते ॥",
+   "hi": "उसके बाद शिवलोक को प्राप्त कर और मनचाही अक्षय कामना पाकर वह शिव का सायुज्य प्राप्त करता है; इसमें कोई संशय नहीं होता।",
+   "en": "Then, reaching the world of Shiva and gaining the imperishable object of his desire, he attains union with Shiva; no doubt arises about this."
+  },
+  {
+   "n": 73,
+   "sa": "सर्वोपनिषदां सारं समालोक्य मुहुर्मुहुः ।\nइदमेव हि निर्णीतं परं श्रेयस्त्रिपुण्ड्रकम् ॥",
+   "hi": "सब उपनिषदों के सार को बार-बार देखकर यही निश्चय किया गया है कि त्रिपुण्ड्र ही परम कल्याण है।",
+   "en": "Having examined the essence of all the Upanishads again and again, this alone has been determined: the Tripundra is the highest good."
+  },
+  {
+   "n": 74,
+   "sa": "विभूतिं निन्दते यो वै ब्राह्मणः सोऽन्यजातकः ।\nप्रयाति नरके घोरे यावद् ब्रह्मा चतुर्मुखः ॥",
+   "hi": "जो ब्राह्मण विभूति की निन्दा करता है, वह दूसरी जाति का है। वह घोर नरक में जाता है और चार मुख वाले ब्रह्मा के रहने तक वहीं रहता है।",
+   "en": "The Brahmin who reviles the sacred ash is of another birth. He goes to a terrible hell for as long as four-faced Brahma endures."
+  },
+  {
+   "n": 75,
+   "sa": "श्राद्धे यज्ञे जपे होमे वैश्वदेवे सुरार्चने ।\nधृतत्रिपुण्ड्रः पूतात्मा मृत्युं जयति मानवः ॥",
+   "hi": "श्राद्ध, यज्ञ, जप, होम, वैश्वदेव और देवपूजा में त्रिपुण्ड्र धारण करने वाला पवित्र आत्मा वाला मनुष्य मृत्यु को जीत लेता है।",
+   "en": "In the shraddha, in sacrifice, in japa, in homa, in the Vaishvadeva offering and in worship of the gods, the man who wears the Tripundra is pure of soul and conquers death."
+  },
+  {
+   "n": 76,
+   "sa": "जलस्नानं मलत्यागे भस्मस्नानं सदा शुचिः ।\nमन्त्रस्नानं हरेत्पापं ज्ञानस्नाने परं पदम् ॥",
+   "hi": "जल का स्नान मैल छुड़ाने के लिए है; भस्म के स्नान से मनुष्य सदा पवित्र रहता है। मन्त्र का स्नान पाप हरता है, और ज्ञान के स्नान में परम पद है।",
+   "en": "The bath in water is for removing dirt; through the bath in ash one is ever pure. The bath of mantra takes away sin, and in the bath of knowledge lies the supreme state."
+  },
+  {
+   "n": 77,
+   "sa": "सर्वतीर्थेषु यत्पुण्यं सर्वतीर्थेषु यत्फलम् ।\nतत्फलं समवाप्नोति भस्मस्नानकरो नरः ॥",
+   "hi": "सब तीर्थों में जो पुण्य है और सब तीर्थों में जो फल है, भस्म स्नान करने वाला मनुष्य वही फल प्राप्त करता है।",
+   "en": "Whatever merit there is in all the tirthas and whatever fruit there is in all the tirthas, the man who bathes in ash obtains that fruit."
+  },
+  {
+   "n": 78,
+   "sa": "भस्मस्नानं परं तीर्थं गङ्गास्नानं दिने दिने ।\nभस्मरूपी शिवः साक्षाद्भस्म त्रैलोक्यपावनम् ॥",
+   "hi": "भस्म स्नान परम तीर्थ है, वह प्रतिदिन का गंगा स्नान है। भस्म के रूप में साक्षात् शिव हैं, और भस्म तीनों लोकों को पवित्र करने वाली है।",
+   "en": "The bath in ash is the supreme tirtha; it is a bath in the Ganga day after day. Shiva himself is present in the form of ash, and ash purifies the three worlds."
+  },
+  {
+   "n": 79,
+   "sa": "न तत्स्नानं न तद्ध्यानं न तद्दानं जपो न सः ।\nत्रिपुण्ड्रेण विना येन विप्रेण यदनुष्ठितम् ॥",
+   "hi": "जिस ब्राह्मण ने त्रिपुण्ड्र के बिना जो कुछ किया, वह न स्नान है, न ध्यान है, न दान है और न जप है।",
+   "en": "Whatever a Brahmin performs without the Tripundra is no bath, no meditation, no gift and no japa."
+  },
+  {
+   "n": 80,
+   "sa": "वानप्रस्थस्य कन्यानां दीक्षाहीननृणां तथा ।\nमध्याह्नात्प्राग्जलैर्युक्तं परतो जलवर्जितम् ॥",
+   "hi": "वानप्रस्थ, कन्याओं और दीक्षा रहित मनुष्यों के लिए भस्म दोपहर से पहले जल के साथ और उसके बाद बिना जल के है।",
+   "en": "For the forest-dweller, for maidens and for men without initiation, the ash is to be mixed with water before midday and used without water afterwards."
+  },
+  {
+   "n": 81,
+   "sa": "एवं त्रिपुण्ड्रं यः कुर्यान्नित्यं नियतमानसः ।\nशिवभक्तः स विज्ञेयो भुक्तिं मुक्तिं च विन्दति ॥",
+   "hi": "जो संयत मन से इस प्रकार नित्य त्रिपुण्ड्र लगाता है, उसे शिवभक्त जानना चाहिए; वह भोग और मोक्ष दोनों पाता है।",
+   "en": "He who makes the Tripundra in this way every day with a disciplined mind is to be known as a devotee of Shiva; he gains both enjoyment and liberation."
+  },
+  {
+   "n": 82,
+   "sa": "यस्याङ्गे नैव रुद्राक्ष एकोऽपि बहुपुण्यदः ।\nतस्य जन्म निरर्थं स्यात्त्रिपुण्ड्ररहितो यदि ॥",
+   "hi": "जिसके अंग पर बहुत पुण्य देने वाला एक भी रुद्राक्ष नहीं है, वह यदि त्रिपुण्ड्र से भी रहित है तो उसका जन्म निरर्थक है।",
+   "en": "He on whose body there is not even one rudraksha, giver of much merit, has a futile birth if he is also without the Tripundra."
+  },
+  {
+   "n": 83,
+   "sa": "एवं त्रिपुण्ड्रमाहात्म्यं समासात् कथितं मया ।\nरहस्यं सर्वजन्तूनां गोपनीयमिदं त्वया ॥",
+   "hi": "इस प्रकार मैंने त्रिपुण्ड्र की महिमा संक्षेप में कही। यह सब प्राणियों से रहस्य है; तुम्हें इसे गुप्त रखना चाहिए।",
+   "en": "Thus I have told the greatness of the Tripundra in brief. It is a secret from all beings and is to be guarded by you."
+  },
+  {
+   "n": 84,
+   "sa": "तिस्रो रेखा भवन्त्येव स्थानेषु मुनिपुङ्गवाः ।\nललाटादिषु सर्वेषु यथोक्तेषु बुधैर्मुने ॥",
+   "hi": "हे श्रेष्ठ मुनियो, हे मुने, विद्वानों द्वारा बताए गए ललाट आदि सब स्थानों पर तीन रेखाएँ ही होती हैं।",
+   "en": "O foremost sages, there are three lines on the places, on the forehead and all the others, as stated by the wise, O sage."
+  },
+  {
+   "n": 85,
+   "sa": "भ्रुवोर्मध्यं समारभ्य यावदन्तो भवेद् भ्रुवोः ।\nतावत्प्रमाणं सन्धार्यं ललाटे च त्रिपुण्ड्रकम् ॥",
+   "hi": "भौंहों के बीच से आरम्भ करके जहाँ तक भौंहों का अन्त है, उतने परिमाण का त्रिपुण्ड्र ललाट पर धारण करना चाहिए।",
+   "en": "Beginning from the middle of the eyebrows and reaching as far as the ends of the eyebrows: the Tripundra on the forehead should be worn to that measure."
+  },
+  {
+   "n": 86,
+   "sa": "मध्यमानामिकाङ्गुल्या मध्ये तु प्रतिलोमतः ।\nअङ्गुष्ठेन कृता रेखा त्रिपुण्ड्राख्याभिधीयते ॥",
+   "hi": "मध्यमा और अनामिका उँगली से, और बीच में अँगूठे से उलटी दिशा में खींची गई रेखा त्रिपुण्ड्र कहलाती है।",
+   "en": "The lines drawn with the middle and ring fingers, and in the middle with the thumb in the reverse direction, are called the Tripundra."
+  },
+  {
+   "n": 87,
+   "sa": "मध्येऽङ्गुलिभिरादाय तिसृभिर्भस्म यत्नतः ।\nत्रिपुण्ड्रं धारयेद्भक्त्या भुक्तिमुक्तिप्रदं परम् ॥",
+   "hi": "अथवा बीच की तीन उँगलियों से सावधानी से भस्म लेकर भक्तिपूर्वक त्रिपुण्ड्र धारण करे, जो परम श्रेष्ठ है और भोग तथा मोक्ष देने वाला है।",
+   "en": "Or, carefully taking ash with the three middle fingers, one should wear with devotion the Tripundra, which is supreme and grants enjoyment and liberation."
+  },
+  {
+   "n": 88,
+   "sa": "तिसृणामपि रेखानां प्रत्येकं नवदेवताः ।\nसर्वत्राङ्गेषु ता वक्ष्ये सावधानतया श‍ृणु ॥",
+   "hi": "तीनों रेखाओं में से हर एक के नौ देवता हैं, जो सब अंगों पर हैं। मैं उन्हें बताता हूँ, सावधान होकर सुनो।",
+   "en": "Each of the three lines has nine deities, on all the limbs. I shall name them; listen attentively."
+  },
+  {
+   "n": 89,
+   "sa": "अकारो गार्हपत्याग्निर्भूर्धर्मश्च रजोगुणः ।\nऋग्वेदश्च क्रियाशक्तिः प्रातःसवनमेव च ॥",
+   "hi": "अकार, गार्हपत्य अग्नि, भू, धर्म, रजोगुण, ऋग्वेद, क्रियाशक्ति और प्रातःसवन,",
+   "en": "The syllable A, the Garhapatya fire, the earth, dharma, the quality of rajas, the Rigveda, the power of action and the morning pressing,"
+  },
+  {
+   "n": 90,
+   "sa": "महादेवश्च रेखायाः प्रथमायाश्च देवता ।\nविज्ञेया मुनिशार्दूलाः शिवदीक्षापरायणैः ॥",
+   "hi": "और महादेव, ये पहली रेखा के देवता हैं। हे मुनिश्रेष्ठो, शिवदीक्षा में लगे लोगों को इन्हें जानना चाहिए।",
+   "en": "and Mahadeva: these are the deities of the first line. O tigers among sages, they are to be known by those devoted to the initiation of Shiva."
+  },
+  {
+   "n": 91,
+   "sa": "उकारो दक्षिणाग्निश्च नभस्तत्त्वं यजुस्तथा ।\nमध्यन्दिनं च सवनमिच्छाशक्त्यन्तरात्मकौ ॥",
+   "hi": "उकार, दक्षिणाग्नि, आकाश तत्त्व, यजुर्वेद, मध्याह्न का सवन, इच्छाशक्ति और अन्तरात्मा,",
+   "en": "The syllable U, the Dakshina fire, the principle of sky, the Yajurveda, the midday pressing, the power of will and the inner Self,"
+  },
+  {
+   "n": 92,
+   "sa": "महेश्वरश्च रेखाया द्वितीयायाश्च देवता ।\nविज्ञेया मुनिशार्दूल शिवदीक्षापरायणैः ॥",
+   "hi": "और महेश्वर, ये दूसरी रेखा के देवता हैं। हे मुनिश्रेष्ठ, शिवदीक्षा में लगे लोगों को इन्हें जानना चाहिए।",
+   "en": "and Maheshvara: these are the deities of the second line. O tiger among sages, they are to be known by those devoted to the initiation of Shiva."
+  },
+  {
+   "n": 93,
+   "sa": "मकाराहवनीयौ च परमात्मा तमो दिवौ ।\nज्ञानशक्तिः सामवेदस्तृतीयं सवनं तथा ॥",
+   "hi": "मकार, आहवनीय अग्नि, परमात्मा, तमोगुण, द्युलोक, ज्ञानशक्ति, सामवेद और तीसरा सवन,",
+   "en": "The syllable M, the Ahavaniya fire, the supreme Self, the quality of tamas, heaven, the power of knowledge, the Samaveda and the third pressing,"
+  },
+  {
+   "n": 94,
+   "sa": "शिवश्चैव च रेखायास्तृतीयायाश्च देवता ।\nविज्ञेया मुनिशार्दूल शिवदीक्षापरायणैः ॥",
+   "hi": "और शिव, ये तीसरी रेखा के देवता हैं। हे मुनिश्रेष्ठ, शिवदीक्षा में लगे लोगों को इन्हें जानना चाहिए।",
+   "en": "and Shiva: these are the deities of the third line. O tiger among sages, they are to be known by those devoted to the initiation of Shiva."
+  },
+  {
+   "n": 95,
+   "sa": "एवं नित्यं नमस्कृत्य सद्भक्त्या स्थानदेवताः ।\nत्रिपुण्ड्रं धारयेच्छुद्धो भुक्तिं मुक्तिं च विन्दति ॥",
+   "hi": "इस प्रकार नित्य सच्ची भक्ति से स्थानों के देवताओं को नमस्कार करके शुद्ध होकर त्रिपुण्ड्र धारण करे; वह भोग और मोक्ष पाता है।",
+   "en": "Bowing in this way every day with true devotion to the deities of the places, one who is pure should wear the Tripundra; he gains enjoyment and liberation."
+  },
+  {
+   "n": 96,
+   "sa": "इत्युक्ताः स्थानदेवाश्च सर्वाङ्गेषु मुनिश्वराः ।\nतेषां सम्बन्धिनो भक्त्या स्थानानि श‍ृणु साम्प्रतम् ॥",
+   "hi": "हे मुनीश्वरो, इस प्रकार सब अंगों के स्थान-देवता बताए गए। अब उनसे सम्बन्धित स्थानों को भक्तिपूर्वक सुनो।",
+   "en": "O lords among sages, the deities of the places on all the limbs have thus been told. Now hear with devotion the places that belong to them."
+  },
+  {
+   "n": 97,
+   "sa": "द्वात्रिंशत्स्थानके वार्धषोडशस्थानकेऽपि च ।\nअष्टस्थाने तथा चैव पञ्चस्थानेऽपि नान्यसेत् ॥",
+   "hi": "बत्तीस स्थानों पर, या उसके आधे सोलह स्थानों पर, या आठ स्थानों पर, या पाँच स्थानों पर भी भस्म लगाए।",
+   "en": "One should apply it on thirty-two places, or on half that, sixteen places, or on eight places, or on five places."
+  },
+  {
+   "n": 98,
+   "sa": "उत्तमाङ्गे ललाटे च कर्णयोर्नेत्रयोस्तथा ।\nनासावक्त्रगलेष्वेवं हस्तयोरुभयोस्ततः ॥",
+   "hi": "सिर पर, ललाट पर, दोनों कानों पर, दोनों आँखों पर, नाक, मुख और गले पर, फिर दोनों हाथों पर,",
+   "en": "On the head, on the forehead, on the two ears, on the two eyes, on the nose, mouth and neck, then on both hands,"
+  },
+  {
+   "n": 99,
+   "sa": "कूर्परे मणिबन्धे च हृदये पार्श्वयोर्द्वयोः ।\nनाभौ मुष्कद्वये चैवमूर्वोर्गुल्फे च जानुनि ॥",
+   "hi": "कोहनियों पर, कलाइयों पर, हृदय पर, दोनों पार्श्वों पर, नाभि पर, दोनों अण्डकोषों पर, जाँघों पर, टखनों पर और घुटनों पर,",
+   "en": "on the elbows, on the wrists, on the heart, on the two sides, on the navel, on the two testicles, on the thighs, on the ankles and on the knees,"
+  },
+  {
+   "n": 100,
+   "sa": "जङ्घाद्वये पदद्वन्द्वे द्वात्रिंशत्स्थानमुत्तमम् ।\nअग्न्यब्भूवायुदिग्देशदिक्पालान् वसुभिः सह ॥",
+   "hi": "दोनों पिण्डलियों पर और दोनों पैरों पर, ये उत्तम बत्तीस स्थान हैं। अग्नि, जल, पृथ्वी, वायु, दिशाएँ, देश और दिक्पाल, वसुओं के साथ, इनके देवता हैं।",
+   "en": "on the two shanks and on the two feet: these are the excellent thirty-two places. Fire, water, earth, wind, the directions, the regions and the guardians of the directions, together with the Vasus, are their deities."
+  },
+  {
+   "n": 101,
+   "sa": "धरा ध्रुवश्च सोमश्च आपश्चैवानिलोऽनलः ।\nप्रत्यूषश्च प्रभातश्च वसवोऽष्ट प्रकीर्तिताः ॥",
+   "hi": "धरा, ध्रुव, सोम, आप, अनिल, अनल, प्रत्यूष और प्रभात, ये आठ वसु कहे गए हैं।",
+   "en": "Dhara, Dhruva, Soma, Apa, Anila, Anala, Pratyusha and Prabhata are declared to be the eight Vasus."
+  },
+  {
+   "n": 102,
+   "sa": "एतेषां नाममात्रेण त्रिपुण्ड्रं धारयेद् बुधाः ।\nकुर्याद्वा षोडशस्थाने त्रिपुण्ड्रं तु समाहितः ॥",
+   "hi": "हे विद्वानो, इनके नाम मात्र से त्रिपुण्ड्र धारण करे। अथवा एकाग्र होकर सोलह स्थानों पर त्रिपुण्ड्र लगाए।",
+   "en": "O wise ones, one should wear the Tripundra simply with their names. Or, with a composed mind, one should make the Tripundra on sixteen places."
+  },
+  {
+   "n": 103,
+   "sa": "शीर्षके च ललाटे च कण्ठे चांसद्वये भुजे ।\nकूर्परे मणिबन्धे च हृदये नाभिपार्श्वके ॥",
+   "hi": "सिर पर, ललाट पर, कण्ठ पर, दोनों कन्धों पर, भुजाओं पर, कोहनियों पर, कलाइयों पर, हृदय पर, नाभि पर और पार्श्वों पर,",
+   "en": "On the head, on the forehead, on the throat, on the two shoulders, on the arms, on the elbows, on the wrists, on the heart, on the navel and on the sides,"
+  },
+  {
+   "n": 104,
+   "sa": "पृष्ठे चैवं प्रतिष्ठाप्य यजेत्तत्राश्विदैवते ।\nशिवं शक्तिं तथा रुद्रमीशं नारदमेव च ॥",
+   "hi": "और पीठ पर इस प्रकार लगाकर वहाँ अश्विनी देवताओं, शिव, शक्ति, रुद्र, ईश और नारद की,",
+   "en": "and on the back: having placed it thus, one should worship there the Ashvin deities, Shiva, Shakti, Rudra, Isha and Narada,"
+  },
+  {
+   "n": 105,
+   "sa": "वामादिनवशक्तीश्च एता षोडश देवताः ।\nनासत्यौ दस्रकश्चैव अश्विनौ द्वौ प्रकीर्तितौ ॥",
+   "hi": "और वामा आदि नौ शक्तियों की पूजा करे; ये सोलह देवता हैं। नासत्य और दस्र, ये दो अश्विनीकुमार कहे गए हैं।",
+   "en": "and the nine Shaktis beginning with Vama; these are the sixteen deities. Nasatya and Dasra are declared to be the two Ashvins."
+  },
+  {
+   "n": 106,
+   "sa": "अथवा मूर्ध्नि केशे च कर्णयोर्वदने तथा ।\nबाहुद्वये च हृदये नाभ्यामूरुयुगे तथा ॥",
+   "hi": "अथवा मस्तक पर, केशों पर, दोनों कानों पर, मुख पर, दोनों बाँहों पर, हृदय पर, नाभि पर और दोनों जाँघों पर,",
+   "en": "Or on the crown of the head, on the hair, on the two ears, on the face, on the two arms, on the heart, on the navel and on the two thighs,"
+  },
+  {
+   "n": 107,
+   "sa": "जानुद्वये च पदयोः पृष्ठभागे च षोडश ।\nशिवश्चन्द्रश्च रुद्रः को विघ्नेशो विष्णुरेव वा ॥",
+   "hi": "दोनों घुटनों पर, दोनों पैरों पर और पीठ पर, ये सोलह हैं। शिव, चन्द्र, रुद्र, ब्रह्मा, विघ्नेश और विष्णु,",
+   "en": "on the two knees, on the two feet and on the back: these are the sixteen. Shiva, Chandra, Rudra, Brahma, Vighnesha and Vishnu,"
+  },
+  {
+   "n": 108,
+   "sa": "श्रीश्चैव हृदये शम्भुस्तथा नाभौ प्रजापतिः ।\nनागश्च नागकन्याश्च उभयोरृषिकन्यकाः ॥",
+   "hi": "और श्री; हृदय में शम्भु और नाभि में प्रजापति; नाग और नागकन्याएँ, तथा दोनों पर ऋषिकन्याएँ,",
+   "en": "and Shri; Shambhu at the heart and Prajapati at the navel; the Naga and the Naga maidens, and on both the daughters of the Rishis,"
+  },
+  {
+   "n": 109,
+   "sa": "पादयोश्च समुद्राश्च तीर्थाः पृष्ठे विशालतः ।\nइत्येवं षोडशस्थानमष्टस्थानमथोच्यते ॥",
+   "hi": "दोनों पैरों में समुद्र और चौड़ी पीठ पर तीर्थ। इस प्रकार सोलह स्थान हुए; अब आठ स्थान बताए जाते हैं।",
+   "en": "the oceans at the feet, and the tirthas across the broad back. Such are the sixteen places; now the eight places are told."
+  },
+  {
+   "n": 110,
+   "sa": "गुह्यस्थानं ललाटश्च कर्णद्वयमनुत्तमम् ।\nअंसयुग्मं च हृदयं नाभिरित्येवमष्टकम् ॥",
+   "hi": "गुह्य स्थान, ललाट, उत्तम दोनों कान, दोनों कन्धे, हृदय और नाभि, इस प्रकार ये आठ हैं।",
+   "en": "The private part, the forehead, the excellent pair of ears, the pair of shoulders, the heart and the navel: such are the eight."
+  },
+  {
+   "n": 111,
+   "sa": "ब्रह्मा च ऋषयः सप्त देवताश्च प्रकीर्तिताः ।\nइत्येवं तु समुद्दिष्टं भस्मविद्भिर्मुनीश्वराः ॥",
+   "hi": "ब्रह्मा और सात ऋषि इनके देवता कहे गए हैं। हे मुनीश्वरो, भस्म को जानने वालों ने ऐसा बताया है।",
+   "en": "Brahma and the seven Rishis are declared to be their deities. O lords among sages, so it has been set out by the knowers of ash."
+  },
+  {
+   "n": 112,
+   "sa": "अथवा मस्तकं बाहू हृदयं नाभिरेव च ।\nपञ्चस्थानान्यमून्याहुर्धारणे भस्मविज्जनाः ॥",
+   "hi": "अथवा मस्तक, दोनों बाँहें, हृदय और नाभि, भस्म को जानने वाले लोग धारण के लिए इन पाँच स्थानों को बताते हैं।",
+   "en": "Or the head, the two arms, the heart and the navel: the knowers of ash name these as the five places for wearing it."
+  },
+  {
+   "n": 113,
+   "sa": "यथासम्भवनं कुर्याद्देशकालाद्यपेक्षया ।\nउद्धूलनेऽप्यशक्तिश्चेत्त्रिपुण्ड्रादीनि कारयेत् ॥",
+   "hi": "देश, काल आदि को देखते हुए जितना सम्भव हो उतना करे। यदि उद्धूलन करने की शक्ति न हो, तो त्रिपुण्ड्र आदि ही लगाए।",
+   "en": "One should do as much as is possible, having regard to place, time and the like. If one is unable to do the smearing, one should make the Tripundra and the rest."
+  },
+  {
+   "n": 114,
+   "sa": "त्रिनेत्रं त्रिगुणाधारं त्रिदेवजनकं शिवम् ।\nस्मरन्नमः शिवायेति ललाटे तु त्रिपुण्ड्रकम् ॥",
+   "hi": "तीन नेत्रों वाले, तीन गुणों के आधार और तीन देवों के जनक शिव का स्मरण करते हुए 'नमः शिवाय' कहकर ललाट पर त्रिपुण्ड्र लगाए।",
+   "en": "Remembering Shiva, the three-eyed, the support of the three gunas, the begetter of the three gods, and saying 'Namah Shivaya', one should make the Tripundra on the forehead."
+  },
+  {
+   "n": 115,
+   "sa": "ईशाभ्यां नम इत्युक्त्वा पार्श्वयोश्च त्रिपुण्ड्रकम् ।\nबीजाभ्यां नम इत्युक्त्वा धारयेत्तु प्रकोष्ठयोः ॥",
+   "hi": "'ईशाभ्यां नमः' कहकर दोनों पार्श्वों पर त्रिपुण्ड्र लगाए। 'बीजाभ्यां नमः' कहकर दोनों कलाइयों के ऊपर के भाग पर धारण करे।",
+   "en": "Saying 'Ishabhyam namah', one should make the Tripundra on the two sides. Saying 'Bijabhyam namah', one should wear it on the two forearms."
+  },
+  {
+   "n": 116,
+   "sa": "कुर्यादधः पितृभ्यां च उमेशाभ्यां तथोपरि ।\nभीमायेति ततः पृष्ठे शिरसः पश्चिमे तथा ॥",
+   "hi": "नीचे 'पितृभ्यां' कहकर और ऊपर 'उमेशाभ्यां' कहकर लगाए। फिर 'भीमाय' कहकर पीठ पर और सिर के पिछले भाग पर लगाए।",
+   "en": "Below one should apply it with 'Pitribhyam', and above with 'Umeshabhyam'. Then with 'Bhimaya' one should apply it on the back and on the back of the head."
+  }
+ ],
+ "notes": [
+  {
+   "after": 0,
+   "tag": "tradition",
+   "title_hi": "त्रिपुंड",
+   "title_en": "Tripundra",
+   "text_hi": "भस्म से माथे पर खींची तीन आड़ी रेखाएँ त्रिपुंड कहलाती हैं — शैवों का पहचान-चिह्न।",
+   "text_en": "The three horizontal lines of sacred ash drawn across the forehead are the tripundra, the mark of Shaivas."
+  }
+ ],
+ "folds": []
+}

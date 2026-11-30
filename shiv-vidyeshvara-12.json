@@ -1,0 +1,282 @@
+{
+ "chapter": 12,
+ "title_sa": "शिवक्षेत्रवर्णनम्",
+ "title_hi": "शिवक्षेत्रों का वर्णन",
+ "title_en": "Description of the Sacred Regions of Shiva",
+ "summary_hi": "सूत ऋषियों को मोक्ष देने वाले शिवक्षेत्रों, पवित्र नदियों, उनके तटों पर निवास और विशेष समय पर स्नान के फलों का वर्णन करते हैं। अंत में वे पुण्यक्षेत्र में किए गए पुण्य और पाप के परिणाम तथा पाप के नाश के उपाय बताते हैं।",
+ "summary_en": "Suta describes to the sages the liberation-granting sacred regions of Shiva, the holy rivers, and the fruits of dwelling on their banks and bathing in them at particular times. He ends by explaining the consequences of merit and sin committed in a holy place and the means by which sin is destroyed.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "श‍ृणुध्वमृषयः प्राज्ञाः शिवक्षेत्रं विमुक्तिदम् ।\nतदागमांस्ततो वक्ष्ये लोकरक्षार्थमेव हि ॥",
+   "hi": "हे बुद्धिमान ऋषियो, मोक्ष देने वाले शिवक्षेत्र का वर्णन सुनो। उसके बाद मैं लोकों की रक्षा के लिए ही उसके आगमों का वर्णन करूँगा।",
+   "en": "O wise sages, hear of the sacred region of Shiva that grants liberation. After that I shall tell of its traditions, solely for the protection of the worlds.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 2,
+   "sa": "पञ्चाशत्कोटिविस्तीर्णा सशैलवनकानना ।\nशिवाज्ञया हि पृथिवी लोकं धृत्वा च तिष्ठति ॥",
+   "hi": "पर्वतों, वनों और काननों सहित पचास करोड़ योजन विस्तार वाली पृथ्वी शिव की आज्ञा से ही लोक को धारण करके स्थित है।",
+   "en": "The earth, fifty crore yojanas in extent, with its mountains, forests and groves, stands bearing the world by Shiva's command alone."
+  },
+  {
+   "n": 3,
+   "sa": "तत्र तत्र शिवक्षेत्रं तत्र तत्र निवासिनाम् ।\nमोक्षार्थं कृपया देवः क्षेत्रं कल्पितवान्प्रभुः ॥",
+   "hi": "उस पर जगह-जगह शिवक्षेत्र हैं। प्रभु देव ने वहाँ-वहाँ रहने वालों के मोक्ष के लिए कृपा करके इन क्षेत्रों की रचना की है।",
+   "en": "Here and there upon it are sacred regions of Shiva. The Lord, out of compassion, established these regions for the liberation of those who dwell in each place."
+  },
+  {
+   "n": 4,
+   "sa": "परिग्रहाद् ॠषीणां च देवानां च परिग्रहात् ।\nस्वयम्भूतान्यथान्यानि लोकरक्षार्थमेव हि ॥",
+   "hi": "कुछ क्षेत्र ऋषियों के स्वीकार करने से और कुछ देवताओं के स्वीकार करने से बने हैं, तथा अन्य स्वयं प्रकट हुए हैं; ये सब लोकों की रक्षा के लिए ही हैं।",
+   "en": "Some became sacred through their adoption by the sages and some through their adoption by the gods, while others are self-manifested; all are solely for the protection of the worlds."
+  },
+  {
+   "n": 5,
+   "sa": "तीर्थे क्षेत्रे सदा कार्यं स्नानदानजपादिकम् ।\nअन्यथा रोगदारिद्र्यमूकत्वाद्याप्नुयान्नरः ॥",
+   "hi": "तीर्थ और क्षेत्र में सदा स्नान, दान, जप आदि करना चाहिए; नहीं तो मनुष्य रोग, दरिद्रता, गूँगेपन आदि को प्राप्त होता है।",
+   "en": "At a holy ford and in a sacred region one should always perform bathing, giving, recitation and the like; otherwise a man incurs disease, poverty, dumbness and other such ills."
+  },
+  {
+   "n": 6,
+   "sa": "अथास्मिन्भारते वर्षे प्राप्नोति मरणं नरः ।\nस्वयम्भूस्थानवासेन पुनर्मानुष्यमाप्नुयात् ॥",
+   "hi": "जो मनुष्य इस भारतवर्ष में मृत्यु को प्राप्त होता है, वह स्वयंभू स्थान में निवास करने के कारण फिर से मनुष्य-जन्म पाता है।",
+   "en": "A man who meets death in this land of Bharata attains human birth again by virtue of having dwelt in a self-manifested holy place."
+  },
+  {
+   "n": 7,
+   "sa": "क्षेत्रे पापस्य करणं दृढं भवति भूसुराः ।\nपुण्यक्षेत्रे निवासे हि पापमण्वपि नाचरेत् ॥",
+   "hi": "हे ब्राह्मणो, क्षेत्र में किया हुआ पाप दृढ़ हो जाता है। इसलिए पुण्यक्षेत्र में रहते हुए अणुमात्र भी पाप नहीं करना चाहिए।",
+   "en": "O Brahmins, a sin committed in a sacred region becomes firmly fixed. Therefore, while living in a holy region, one should not commit even the slightest sin."
+  },
+  {
+   "n": 8,
+   "sa": "येन केनाप्युपायेन पुण्यक्षेत्रे वसेन्नरः ।\nसिन्धोः शतनदीतीरे सन्ति क्षेत्राण्यनेकशः ॥",
+   "hi": "मनुष्य को जिस किसी भी उपाय से पुण्यक्षेत्र में निवास करना चाहिए। सिन्धु और शतनदी (शतद्रु) के तट पर अनेक क्षेत्र हैं।",
+   "en": "By whatever means, a man should dwell in a holy region. On the banks of the Sindhu and the Shatanadi (Shatadru) there are many sacred regions."
+  },
+  {
+   "n": 9,
+   "sa": "सरस्वती नदी पुण्या प्रोक्ता षष्टिमुखा तथा ।\nतत्तत्तीरे वसेत्प्राज्ञः क्रमाद् ब्रह्मपदं लभेत् ॥",
+   "hi": "पवित्र सरस्वती नदी साठ मुखों वाली कही गई है। बुद्धिमान मनुष्य उसके तटों पर निवास करे; वह क्रम से ब्रह्मपद को प्राप्त कर लेता है।",
+   "en": "The holy river Sarasvati is said to have sixty mouths. A wise man should dwell on its banks; in due course he attains the abode of Brahma."
+  },
+  {
+   "n": 10,
+   "sa": "हिमवद्गिरिजा गङ्गा पुण्या शतमुखा नदी ।\nतत्तीरे चैव काश्यादिपुण्यक्षेत्राण्यनेकशः ॥",
+   "hi": "हिमालय पर्वत से उत्पन्न गंगा सौ मुखों वाली पवित्र नदी है। उसके तट पर काशी आदि अनेक पुण्यक्षेत्र हैं।",
+   "en": "The Ganga, born of the Himalaya mountain, is a holy river with a hundred mouths. On its banks are many holy regions, Kashi and others."
+  },
+  {
+   "n": 11,
+   "sa": "तत्र तीरं प्रशस्तं हि मृगे मृगबृहस्पतौ ।\nशोणभद्रो दशमुखः पुण्योऽभीष्टफलप्रदः ॥",
+   "hi": "मकर में सूर्य और मकर में बृहस्पति होने पर उसका तट विशेष प्रशंसित है। दस मुखों वाला शोणभद्र पवित्र है और अभीष्ट फल देने वाला है।",
+   "en": "Its bank is especially praised when the Sun is in Capricorn and Jupiter is in Capricorn. The Shonabhadra, with ten mouths, is holy and grants the desired fruits."
+  },
+  {
+   "n": 12,
+   "sa": "तत्र स्नानोपवासेन पदं वैनायकं लभेत् ।\nचतुर्वींशमुखा पुण्या नर्मदा च महानदी ॥",
+   "hi": "वहाँ स्नान और उपवास करने से गणेश का पद प्राप्त होता है। महानदी नर्मदा चौबीस मुखों वाली और पवित्र है।",
+   "en": "By bathing and fasting there one attains the abode of Ganesha. The great river Narmada is holy and has twenty-four mouths."
+  },
+  {
+   "n": 13,
+   "sa": "तस्यां स्नानेन वासेन पदं वैष्णवमाप्नुयात् ।\nतमसा द्वादशमुखा रेवा दशमुखा नदी ॥",
+   "hi": "उसमें स्नान करने और उसके तट पर रहने से वैष्णव पद प्राप्त होता है। तमसा बारह मुखों वाली और रेवा दस मुखों वाली नदी है।",
+   "en": "By bathing in it and dwelling beside it one attains the abode of Vishnu. The Tamasa has twelve mouths and the river Reva has ten."
+  },
+  {
+   "n": 14,
+   "sa": "गोदावरी महापुण्या ब्रह्मगोवधनाशिनी ।\nएकविंशमुखा प्रोक्ता रुद्रलोकप्रदायिनी ॥",
+   "hi": "गोदावरी महापुण्यमयी है, ब्रह्महत्या और गोहत्या के पाप का नाश करने वाली है। वह इक्कीस मुखों वाली कही गई है और रुद्रलोक देने वाली है।",
+   "en": "The Godavari is supremely holy and destroys the sins of killing a Brahmin and killing a cow. It is said to have twenty-one mouths and grants the world of Rudra."
+  },
+  {
+   "n": 15,
+   "sa": "कृष्ण वेणी पुण्यनदी सर्वपापक्षयावहा ।\nसाष्टादशमुखा प्रोक्ता विष्णुलोकप्रदायिनी ॥",
+   "hi": "कृष्णवेणी पवित्र नदी है, सब पापों का क्षय करने वाली है। वह अठारह मुखों वाली कही गई है और विष्णुलोक देने वाली है।",
+   "en": "The Krishnaveni is a holy river that brings about the destruction of all sins. It is said to have eighteen mouths and grants the world of Vishnu."
+  },
+  {
+   "n": 16,
+   "sa": "तुङ्गभद्रा दशमुखा ब्रह्मलोकप्रदायिनी ।\nसुवर्णमुखरी पुण्या प्रोक्ता नवमुखा तथा ॥",
+   "hi": "तुंगभद्रा दस मुखों वाली है और ब्रह्मलोक देने वाली है। पवित्र सुवर्णमुखरी नौ मुखों वाली कही गई है।",
+   "en": "The Tungabhadra has ten mouths and grants the world of Brahma. The holy Suvarnamukhari is said to have nine mouths."
+  },
+  {
+   "n": 17,
+   "sa": "तत्रैव सुप्रजायन्ते ब्रह्मलोकच्युतास्तथा ।\nसरस्वती च पम्पा च कन्या श्वेतनदी शुभा ॥",
+   "hi": "ब्रह्मलोक से गिरे हुए जीव वहीं जन्म लेते हैं। सरस्वती, पम्पा, कन्या और शुभ श्वेतनदी —",
+   "en": "Those who have fallen from the world of Brahma are born there. The Sarasvati, the Pampa, the Kanya and the auspicious Shvetanadi —"
+  },
+  {
+   "n": 18,
+   "sa": "एतासां तीरवासेन इन्द्रलोकमवाप्नुयात् ।\nसह्याद्रिजा महापुण्या कावेरीति महानदी ॥",
+   "hi": "इनके तट पर निवास करने से इन्द्रलोक प्राप्त होता है। सह्याद्रि से उत्पन्न कावेरी नाम की महानदी महापुण्यमयी है।",
+   "en": "by dwelling on the banks of these one attains the world of Indra. The great river named Kaveri, born of the Sahya mountain, is supremely holy."
+  },
+  {
+   "n": 19,
+   "sa": "सप्तविंशमुखा प्रोक्ता सर्वाभीष्टप्रदायिनी ।\nतत्तीराः स्वर्गदाश्चैव ब्रह्मविष्णुपदप्रदाः ॥",
+   "hi": "वह सत्ताईस मुखों वाली कही गई है और सब अभीष्ट देने वाली है। उसके तट स्वर्ग देने वाले तथा ब्रह्मा और विष्णु का पद देने वाले हैं।",
+   "en": "It is said to have twenty-seven mouths and grants all that is desired. Its banks grant heaven and the abodes of Brahma and Vishnu."
+  },
+  {
+   "n": 20,
+   "sa": "शिवलोकप्रदाः शैवास्तथाभीष्टफलप्रदाः ।\nनैमिषे बदरे स्नायान्मेषगे च गुरौ रवौ ॥",
+   "hi": "उसके शैव तट शिवलोक देने वाले और अभीष्ट फल देने वाले हैं। जब बृहस्पति और सूर्य मेष राशि में हों, तब नैमिष और बदर में स्नान करना चाहिए।",
+   "en": "Its Shaiva banks grant the world of Shiva and the desired fruits. One should bathe at Naimisha and at Badara when Jupiter and the Sun are in Aries."
+  },
+  {
+   "n": 21,
+   "sa": "ब्रह्मलोकप्रदं विद्यात्ततः पूजादिकं तथा ।\nसिन्धुनद्यां तथा स्नानं सिंहे कर्कटगे रवौ ॥",
+   "hi": "उसे ब्रह्मलोक देने वाला जानना चाहिए, और उसके बाद किए गए पूजन आदि को भी। इसी प्रकार सूर्य के सिंह और कर्क राशि में होने पर सिन्धु नदी में स्नान,",
+   "en": "That should be known to grant the world of Brahma, as does the worship and the rest performed thereafter. Likewise, bathing in the river Sindhu when the Sun is in Leo and in Cancer,"
+  },
+  {
+   "n": 22,
+   "sa": "केदारोदकपानं च स्नानं च ज्ञानदं विदुः ।\nगोदावर्यां सिंहमासे स्नायात्सिंहबृहस्पतौ ॥",
+   "hi": "तथा केदार के जल का पान और वहाँ स्नान ज्ञान देने वाला माना गया है। सिंह मास में, जब बृहस्पति सिंह राशि में हों, गोदावरी में स्नान करना चाहिए।",
+   "en": "and drinking the water of Kedara and bathing there, are known to bestow knowledge. One should bathe in the Godavari in the month of Leo, when Jupiter is in Leo."
+  },
+  {
+   "n": 23,
+   "sa": "शिवलोकप्रदमिति शिवेनोक्तं तथा पुरा ।\nयमुनाशोणयोः स्नायाद् गुरौ कन्यागते रवौ ॥",
+   "hi": "'यह शिवलोक देने वाला है' — ऐसा शिव ने पहले कहा था। जब बृहस्पति और सूर्य कन्या राशि में हों, तब यमुना और शोण में स्नान करना चाहिए।",
+   "en": "'It grants the world of Shiva' — so Shiva declared of old. One should bathe in the Yamuna and the Shona when Jupiter and the Sun have entered Virgo."
+  },
+  {
+   "n": 24,
+   "sa": "धर्मलोके दन्तिलोके महाभोगप्रदं विदुः ।\nकावेर्यां च तथा स्नायात्तुलागे तु रवौ गुरौ ॥",
+   "hi": "वह धर्मलोक और गणेशलोक में महान भोग देने वाला माना गया है। इसी प्रकार जब सूर्य और बृहस्पति तुला राशि में हों, तब कावेरी में स्नान करना चाहिए।",
+   "en": "That is known to grant great enjoyments in the world of Dharma and the world of Ganesha. Likewise one should bathe in the Kaveri when the Sun and Jupiter are in Libra."
+  },
+  {
+   "n": 25,
+   "sa": "विष्णोर्वचनमाहात्म्यात्सर्वाभीष्टप्रदं विदुः ।\nवृश्चिके मासि सम्प्राप्ते तथार्के गुरुवृश्चिके ॥",
+   "hi": "विष्णु के वचन की महिमा से वह सब अभीष्ट देने वाला माना गया है। वृश्चिक मास आने पर, जब सूर्य और बृहस्पति वृश्चिक राशि में हों,",
+   "en": "By the greatness of Vishnu's word, that is known to grant all that is desired. When the month of Scorpio has arrived, with the Sun and Jupiter in Scorpio,"
+  },
+  {
+   "n": 26,
+   "sa": "नर्मदायां नदीस्नानाद्विष्णुलोकमवाप्नुयात् ।\nसुवर्णमुखरीस्नानां चापगे च गुरौ रवौ ॥",
+   "hi": "तब नर्मदा नदी में स्नान करने से विष्णुलोक प्राप्त होता है। जब बृहस्पति और सूर्य धनु राशि में हों, तब सुवर्णमुखरी में स्नान",
+   "en": "by bathing in the river Narmada one attains the world of Vishnu. Bathing in the Suvarnamukhari when Jupiter and the Sun are in Sagittarius"
+  },
+  {
+   "n": 27,
+   "sa": "शिवलोकप्रदमिति ब्रह्मणो वचनं यथा ।\nमृगमासि तथा स्नायाज्जाह्नव्यां मृगगे गुरौ ॥",
+   "hi": "शिवलोक देने वाला है — ऐसा ब्रह्मा का वचन है। इसी प्रकार मकर मास में, जब बृहस्पति मकर राशि में हों, गंगा में स्नान करना चाहिए।",
+   "en": "grants the world of Shiva — such is the word of Brahma. Likewise one should bathe in the Ganga in the month of Capricorn, when Jupiter is in Capricorn."
+  },
+  {
+   "n": 28,
+   "sa": "शिवलोकप्रदमिति ब्रह्मणो वचनं यथा ।\nब्रह्मविष्ण्वोः पदे भुक्त्वा तदन्ते ज्ञानमाप्नुयात् ॥",
+   "hi": "वह शिवलोक देने वाला है — ऐसा ब्रह्मा का वचन है। ब्रह्मा और विष्णु के पद में भोग भोगकर उसके अंत में मनुष्य ज्ञान प्राप्त करता है।",
+   "en": "That grants the world of Shiva — such is the word of Brahma. Having enjoyed the abodes of Brahma and Vishnu, one attains knowledge at the end of that."
+  },
+  {
+   "n": 29,
+   "sa": "गङ्गायां माघमासे तु तथा कुम्भगते रवौ ।\nश्राद्धं वा पिण्डदानं वा तिलोदकमथापि वा ॥",
+   "hi": "माघ मास में, जब सूर्य कुम्भ राशि में हों, गंगा में किया गया श्राद्ध, पिण्डदान अथवा तिलोदक",
+   "en": "In the month of Magha, when the Sun has entered Aquarius, a shraddha, an offering of rice-balls, or an offering of sesame water made at the Ganga"
+  },
+  {
+   "n": 30,
+   "sa": "वंशद्वयपितॄणां च कुलकोट्युद्धरं विदुः ।\nकृष्णवेण्यां प्रशंसन्ति मीनगे च गुरौ रवौ ॥",
+   "hi": "दोनों वंशों के पितरों का और कुल की करोड़ों पीढ़ियों का उद्धार करने वाला माना गया है। जब बृहस्पति और सूर्य मीन राशि में हों, तब कृष्णवेणी में स्नान की प्रशंसा की जाती है।",
+   "en": "is known to uplift the ancestors of both lineages and crores of generations of the family. Bathing in the Krishnaveni is praised when Jupiter and the Sun are in Pisces."
+  },
+  {
+   "n": 31,
+   "sa": "तत्तत्तीर्थे च तन्मासि स्नानमिन्द्रपदप्रदम् ।\nगङ्गां वा सह्यजां वापि समाश्रित्य वसेद् बुधः ॥",
+   "hi": "उस-उस तीर्थ में उस-उस मास में किया गया स्नान इन्द्रपद देने वाला है। बुद्धिमान मनुष्य गंगा अथवा कावेरी का आश्रय लेकर निवास करे।",
+   "en": "Bathing at each of these holy places in its own month grants the abode of Indra. A wise man should dwell taking refuge on the Ganga or the Kaveri."
+  },
+  {
+   "n": 32,
+   "sa": "तत्कालकृतपापस्य क्षयो भवति निश्चितम् ।\nरुद्रलोकप्रदान्येव सन्ति क्षेत्राण्यनेकशः ॥",
+   "hi": "उस समय किए गए पाप का क्षय निश्चित रूप से हो जाता है। रुद्रलोक देने वाले क्षेत्र भी अनेक हैं।",
+   "en": "The sin committed at that time is certainly destroyed. There are also many sacred regions that grant the world of Rudra."
+  },
+  {
+   "n": 33,
+   "sa": "ताम्रपर्णी वेगवती ब्रह्मलोकफलप्रदे ।\nतयोस्तीरे हि सन्त्येव क्षेत्राणि स्वर्गदानि च ॥",
+   "hi": "ताम्रपर्णी और वेगवती — ये दोनों ब्रह्मलोक का फल देने वाली हैं। इन दोनों के तट पर स्वर्ग देने वाले क्षेत्र भी हैं।",
+   "en": "The Tamraparni and the Vegavati both grant the fruit of the world of Brahma. On their banks there are also sacred regions that grant heaven."
+  },
+  {
+   "n": 34,
+   "sa": "सन्ति क्षेत्राणि तन्मध्ये पुण्यदानि च भूरिशः ।\nतत्र तत्र वसन्प्राज्ञस्तादृशं च फलं लभेत् ॥",
+   "hi": "इनके बीच में भी पुण्य देने वाले बहुत से क्षेत्र हैं। उन-उन स्थानों में रहने वाला बुद्धिमान मनुष्य वैसा ही फल प्राप्त करता है।",
+   "en": "Between them too there are a great many regions that bestow merit. The wise man who dwells in each such place obtains the corresponding fruit."
+  },
+  {
+   "n": 35,
+   "sa": "सदाचारेण सद्वृत्त्या सदा भावनयापि च ।\nवसेद्दयालुः प्राज्ञो वै नान्यथा तत्फलं लभेत् ॥",
+   "hi": "बुद्धिमान और दयालु मनुष्य को सदाचार, उत्तम वृत्ति और सदा सद्भावना के साथ वहाँ रहना चाहिए; अन्यथा उसे वह फल नहीं मिलता।",
+   "en": "A wise and compassionate man should dwell there with good conduct, a right way of living and ever-pure thought; otherwise he does not obtain that fruit."
+  },
+  {
+   "n": 36,
+   "sa": "पुण्यक्षेत्रे कृतं पुण्यं बहुधा ऋद्धिमृच्छति ।\nपुण्यक्षेत्रे कृतं पापं महदण्वापि जायते ॥",
+   "hi": "पुण्यक्षेत्र में किया हुआ पुण्य अनेक प्रकार से बढ़ता है। पुण्यक्षेत्र में किया हुआ पाप छोटा होने पर भी बड़ा हो जाता है।",
+   "en": "Merit performed in a holy region increases manifold. Sin committed in a holy region, even if tiny, becomes great."
+  },
+  {
+   "n": 37,
+   "sa": "तत्कालं जीवनार्थश्चेत्पुण्येन क्षयमेष्यति ।\nपुण्यमैश्वर्यदं प्राहुः कायिकं वाचिकं तथा ॥",
+   "hi": "यदि वह उस समय केवल जीवन-निर्वाह के लिए किया गया हो, तो पुण्य से नष्ट हो जाएगा। पुण्य को ऐश्वर्य देने वाला कहा गया है। शारीरिक, वाचिक",
+   "en": "If it was done at that time only for the sake of livelihood, it will be destroyed by merit. Merit is said to bestow prosperity. Sin of body, of speech"
+  },
+  {
+   "n": 38,
+   "sa": "मानसं च तथा पापं तादृशं नाशयेद् द्विजाः ।\nमानसं वज्रलेपं तु कल्पकल्पानुगं तथा ॥",
+   "hi": "और मानसिक — ऐसे पाप को वह नष्ट कर देता है, हे द्विजो। किंतु मानसिक पाप वज्रलेप के समान है और कल्प-कल्प तक साथ चलता है।",
+   "en": "and of mind — such sin it destroys, O twice-born ones. But sin of the mind is like an adamantine coating and follows one through age after age."
+  },
+  {
+   "n": 39,
+   "sa": "ध्यानादेव हि तन्नश्येन्नान्यथा नाशमृच्छति ।\nवाचिकं जपजालेन कायिकं कायशोषणात् ॥",
+   "hi": "वह केवल ध्यान से ही नष्ट होता है, अन्य किसी प्रकार से नष्ट नहीं होता। वाचिक पाप जप के समूह से और शारीरिक पाप शरीर को सुखाने से नष्ट होता है।",
+   "en": "It perishes only through meditation; in no other way does it come to an end. Sin of speech perishes through abundant recitation, and sin of body through mortification of the body."
+  },
+  {
+   "n": 40,
+   "sa": "दानाद्धनकृतं नश्येन्नान्यथा कल्पकोटिभिः ।\nक्वचित्पापेन पुण्यं च वृद्धिपूर्वेण नश्यति ॥",
+   "hi": "धन से किया हुआ पाप दान से नष्ट होता है; अन्यथा करोड़ों कल्पों में भी नहीं। कभी-कभी बढ़े हुए पाप से पुण्य भी नष्ट हो जाता है।",
+   "en": "Sin committed through wealth perishes through giving; otherwise it does not, even in crores of ages. Sometimes merit too is destroyed by sin that has grown."
+  },
+  {
+   "n": 41,
+   "sa": "बीजांशश्चैव वृद्ध्यंशो भोगांशः पुण्यपापयोः ।\nज्ञाननाश्यो हि बीजांशो वृद्धिरुक्तप्रकारतः ॥",
+   "hi": "पुण्य और पाप के तीन अंश हैं — बीज का अंश, वृद्धि का अंश और भोग का अंश। बीज का अंश ज्ञान से नष्ट होता है और वृद्धि का अंश ऊपर कहे गए प्रकार से।",
+   "en": "Merit and sin each have a seed portion, a growth portion and a portion to be experienced. The seed portion is destroyed by knowledge, and the growth portion in the manner already stated."
+  },
+  {
+   "n": 42,
+   "sa": "भोगांशो भोगनाश्यस्तु नान्यथा पुण्यकोटिभिः ।\nबीजप्ररोहे नष्टे तु शेषो भोगाय कल्पते ॥",
+   "hi": "भोग का अंश भोगने से ही नष्ट होता है, अन्यथा करोड़ों पुण्यों से भी नहीं। बीज का अंकुरण नष्ट हो जाने पर जो शेष रहता है, वह भोग के लिए होता है।",
+   "en": "The portion to be experienced is destroyed only by experiencing it, and not otherwise, even by crores of merits. When the sprouting of the seed has been destroyed, what remains is left to be experienced."
+  },
+  {
+   "n": 43,
+   "sa": "देवानां पूजया चैव ब्रह्मणानां च दानतः ।\nतपोधिक्याच्च कालेन भोगः सह्यो भवेन्नृणाम् ।\nतस्मात्पापमकृत्वैव वस्तव्यं सुखमिच्छता ॥",
+   "hi": "देवताओं की पूजा से, ब्राह्मणों को दान देने से और तप की अधिकता से समय आने पर वह भोग मनुष्यों के लिए सहने योग्य हो जाता है। इसलिए सुख चाहने वाले को पाप किए बिना ही निवास करना चाहिए।",
+   "en": "Through worship of the gods, through gifts to Brahmins and through abundance of austerity, that experience in time becomes bearable for men. Therefore one who desires happiness should dwell without committing sin."
+  }
+ ],
+ "notes": [
+  {
+   "after": 18,
+   "tag": "place",
+   "title_hi": "नदियाँ जो आज भी तीर्थ हैं",
+   "title_en": "Rivers that are still tirthas",
+   "text_hi": "इस अध्याय में गिनाई गई नदियाँ — सरस्वती, गंगा, शोणभद्र (सोन), नर्मदा, गोदावरी, तुंगभद्रा, कावेरी, सिंधु, यमुना, ताम्रपर्णी — आज भी पवित्र स्नान-स्थल हैं। ताम्रपर्णी तमिलनाडु की थामिरभरणी है; सरस्वती को परंपरा प्रयाग में अदृश्य मानती है।",
+   "text_en": "The rivers named in this chapter (Sarasvati, Ganga, Shona (the Son), Narmada, Godavari, Tungabhadra, Kaveri, Sindhu, Yamuna, Tamraparni) are still bathing tirthas. The Tamraparni is Tamil Nadu's Thamirabarani; tradition holds the Sarasvati flows unseen at Prayag."
+  }
+ ],
+ "folds": []
+}

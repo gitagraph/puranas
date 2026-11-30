@@ -1,0 +1,243 @@
+{
+ "chapter": 22,
+ "title_sa": "शिवनैवेद्यभक्षणनिर्णयः बिल्वमाहात्म्यं च",
+ "title_hi": "शिव-नैवेद्य भक्षण का निर्णय और बिल्व का माहात्म्य",
+ "title_en": "The Ruling on Eating Shiva's Naivedya and the Greatness of Bilva",
+ "summary_hi": "ऋषियों के पूछने पर सूत बताते हैं कि शिव का नैवेद्य किसे, किन लिंगों का और किन स्थितियों में ग्रहण करना चाहिए तथा चण्ड के अधिकार का नियम क्या है। इसके बाद वे बिल्व वृक्ष की महिमा, बिल्वमूल में पूजन, दीपदान और भोजन कराने के फल, तथा प्रवृत्त और निवृत्त जनों के लिए शिवलिंग-पूजन के दो प्रकार कहते हैं।",
+ "summary_en": "Asked by the sages, Suta explains who may eat Shiva's naivedya, of which lingas and under what conditions, and the rule concerning Chanda's authority. He then describes the greatness of the bilva tree, the fruits of worship, lamp-offering and feeding devotees at its root, and the two modes of Shiva linga worship for those engaged in worldly life and for renunciants.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "अग्राह्यं शिवनैवेद्यमिति पूर्वं श्रुतं वचः ।\nब्रूहि तन्निर्णयं बिल्वमाहात्म्यमपि सन्मुने ॥",
+   "hi": "हे श्रेष्ठ मुनि, हमने पहले यह वचन सुना है कि शिव का नैवेद्य ग्रहण करने योग्य नहीं है। उसका निर्णय और बिल्व का माहात्म्य भी हमें बताइए।",
+   "en": "O noble sage, we have earlier heard the statement that Shiva's naivedya is not to be accepted. Tell us the ruling on that, and also the greatness of the bilva.",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The sages said"
+  },
+  {
+   "n": 2,
+   "sa": "श‍ृणुध्वं मुनयःसर्वे सावधानतयाधुना ।\nसर्वं वदामि सम्प्रीत्या धन्या यूयं शिवव्रताः ॥",
+   "hi": "हे मुनियो, अब आप सब सावधान होकर सुनिए। मैं प्रेमपूर्वक सब कुछ कहता हूँ। शिव-व्रत धारण करने वाले आप लोग धन्य हैं।",
+   "en": "O sages, listen now, all of you, with full attention. I shall tell you everything with affection. Blessed are you who keep the vows of Shiva.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 3,
+   "sa": "शिवभक्तः शुचिः शुद्धः सद्व्रती दृढनिश्चयः ।\nभक्षयेच्छिवनैवेद्यं त्यजेदग्राह्यभावनाम् ॥",
+   "hi": "जो शिवभक्त पवित्र, शुद्ध, उत्तम व्रत वाला और दृढ़ निश्चय वाला हो, वह शिव का नैवेद्य खाए और उसे अग्राह्य मानने की भावना त्याग दे।",
+   "en": "A devotee of Shiva who is clean, pure, of good vows and firm resolve should eat Shiva's naivedya and give up the notion that it is not to be accepted."
+  },
+  {
+   "n": 4,
+   "sa": "दृष्ट्वापि शिवनैवेद्यं यान्ति पापानि दूरतः ।\nभुक्ते तु शिवनैवेद्ये पुण्यान्यायान्ति कोटिशः ॥",
+   "hi": "शिव के नैवेद्य को देखने मात्र से पाप दूर भाग जाते हैं, और शिव का नैवेद्य खा लेने पर तो करोड़ों पुण्य आ जाते हैं।",
+   "en": "Merely on seeing Shiva's naivedya, sins flee far away; and when Shiva's naivedya is eaten, merits arrive by the crores."
+  },
+  {
+   "n": 5,
+   "sa": "अलं यागसहस्रेणाप्यलं यागार्बुदैरपि ।\nभक्षिते शिवनैवेद्ये शिवसायुज्यमाप्नुयात् ॥",
+   "hi": "हजार यज्ञों की क्या आवश्यकता, अरबों यज्ञों की भी क्या आवश्यकता! शिव का नैवेद्य खा लेने पर मनुष्य शिव-सायुज्य प्राप्त कर लेता है।",
+   "en": "Enough of a thousand sacrifices, enough even of hundreds of millions of sacrifices! When Shiva's naivedya is eaten, one attains union with Shiva."
+  },
+  {
+   "n": 6,
+   "sa": "यद्गृहे शिवनैवेद्यप्रचारोऽपि प्रजायते ।\nतद्गृहं पावनं सर्वमन्यपावनकारणम् ॥",
+   "hi": "जिस घर में शिव के नैवेद्य का प्रचार भी होता है, वह सारा घर पवित्र है और दूसरों को भी पवित्र करने का कारण बनता है।",
+   "en": "The house in which Shiva's naivedya is even circulated is wholly pure, and becomes a cause of purifying others as well."
+  },
+  {
+   "n": 7,
+   "sa": "आगतं शिवनैवेद्यं गृहीत्वा शिरसा मुदा ।\nभक्षणीयं प्रयत्नेन शिवस्मरणपूर्वकम् ॥",
+   "hi": "आए हुए शिव-नैवेद्य को प्रसन्नता से सिर झुकाकर ग्रहण करके, शिव का स्मरण करते हुए यत्नपूर्वक खाना चाहिए।",
+   "en": "Shiva's naivedya that has come to one should be received joyfully with bowed head and eaten with care, after first remembering Shiva."
+  },
+  {
+   "n": 8,
+   "sa": "आगतं शिवनैवेद्यमन्यदा ग्राह्यमित्यपि ।\nविलम्बे पापसम्बन्धो भवत्येव हि मानवः ॥",
+   "hi": "आए हुए शिव-नैवेद्य के विषय में 'इसे किसी और समय ग्रहण कर लूँगा' ऐसा सोचकर विलम्ब करने पर मनुष्य निश्चय ही पाप से जुड़ जाता है।",
+   "en": "If one thinks of Shiva's naivedya that has come, 'I shall take it at some other time,' then by that delay a person surely becomes tied to sin."
+  },
+  {
+   "n": 9,
+   "sa": "न यस्य शिवनैवेद्य ग्रहणेच्छा प्रजायते ।\nस पापिष्ठः गरिष्ठः स्यान्नरकं यात्यपि ध्रुवम् ॥",
+   "hi": "जिसके मन में शिव का नैवेद्य ग्रहण करने की इच्छा उत्पन्न नहीं होती, वह महापापी और पापियों में सबसे भारी है, और निश्चय ही नरक को जाता है।",
+   "en": "He in whom no desire arises to accept Shiva's naivedya is the most sinful, the gravest of sinners, and he certainly goes to hell."
+  },
+  {
+   "n": 10,
+   "sa": "हृदये चन्द्रकान्ते च स्वर्णरूप्यादिनिर्मिते ।\nशिवदीक्षावता भक्तेनेदं भक्ष्यमितीर्यते ॥",
+   "hi": "हृदय में स्थित लिंग, चन्द्रकान्त मणि के लिंग और सोने, चाँदी आदि से बने लिंग का नैवेद्य शिव-दीक्षा वाले भक्त को खाना चाहिए, ऐसा कहा गया है।",
+   "en": "The naivedya of the linga in the heart, of a linga of moonstone, and of one made of gold, silver and the like is to be eaten by a devotee who has received Shiva initiation; so it is declared."
+  },
+  {
+   "n": 11,
+   "sa": "शिवदीक्षान्वितो भक्तो महाप्रसादसंज्ञकम् ।\nसर्वेषामपि लिङ्गानां नैवेद्यं भक्षयेच्छुभम् ॥",
+   "hi": "शिव-दीक्षा से युक्त भक्त सभी लिंगों के शुभ नैवेद्य को खाए, जिसे 'महाप्रसाद' कहा जाता है।",
+   "en": "A devotee endowed with Shiva initiation should eat the auspicious naivedya of all lingas, which is known as 'mahaprasada.'"
+  },
+  {
+   "n": 12,
+   "sa": "अन्यदीक्षायुजां नॄणां शिवभक्तिरतात्मनाम् ।\nश‍ृणुध्वं निर्णयं प्रीत्या शिवनैवेद्यभक्षणे ॥",
+   "hi": "जो लोग अन्य दीक्षा से युक्त हैं पर जिनका मन शिवभक्ति में रमा है, उनके लिए शिव-नैवेद्य खाने के विषय में निर्णय प्रेमपूर्वक सुनिए।",
+   "en": "Now hear with affection the ruling on eating Shiva's naivedya for those who hold other initiations yet whose hearts delight in devotion to Shiva."
+  },
+  {
+   "n": 13,
+   "sa": "शालग्रामोद्भवे लिङ्गे रसलिङ्गे तथा द्विजाः ।\nपाषाणे राजते स्वर्णे सुरसिद्धप्रतिष्ठिते ॥",
+   "hi": "हे द्विजो, शालग्राम से उत्पन्न लिंग, रसलिंग (पारद लिंग), पत्थर, चाँदी और सोने के लिंग, देवताओं और सिद्धों द्वारा प्रतिष्ठित लिंग,",
+   "en": "O twice-born ones, in the case of a linga arisen from Shalagrama, a mercury linga, a linga of stone, of silver or of gold, one installed by gods or siddhas,"
+  },
+  {
+   "n": 14,
+   "sa": "काश्मीरे स्फाटिके रात्ने ज्योतिर्लिङ्गेषु सर्वशः ।\nचान्द्रायणसमं प्रोक्तं शम्भोर्नैवेद्यभक्षणम् ॥",
+   "hi": "केसर के लिंग, स्फटिक के लिंग, रत्न के लिंग और सभी ज्योतिर्लिंगों के विषय में शम्भु के नैवेद्य का भक्षण चान्द्रायण व्रत के समान कहा गया है।",
+   "en": "a linga of saffron, of crystal, of gems, and all the Jyotirlingas, the eating of Shambhu's naivedya is declared equal to the Chandrayana vow."
+  },
+  {
+   "n": 15,
+   "sa": "ब्रह्महापि शुचिर्भूत्वा निर्माल्यं यस्तु धारयेत् ।\nभक्षयित्वा द्रुतं तस्य सर्वपापं प्रणश्यति ॥",
+   "hi": "ब्रह्महत्या करने वाला भी यदि पवित्र होकर निर्माल्य को धारण करे और उसे खा ले, तो उसका सारा पाप शीघ्र नष्ट हो जाता है।",
+   "en": "Even a slayer of a brahmin who, having become clean, bears the nirmalya and eats it has all his sin swiftly destroyed."
+  },
+  {
+   "n": 16,
+   "sa": "चण्डाधिकारो यत्रास्ति तद्भोक्तव्यं न मानवैः ।\nचण्डाधिकारो नो यत्र भोक्तव्यं तच्च भक्तितः ॥",
+   "hi": "जहाँ चण्ड का अधिकार है, वह नैवेद्य मनुष्यों को नहीं खाना चाहिए; और जहाँ चण्ड का अधिकार नहीं है, उसे भक्तिपूर्वक खाना चाहिए।",
+   "en": "Where Chanda has authority, that naivedya is not to be eaten by humans; where Chanda has no authority, it should be eaten with devotion."
+  },
+  {
+   "n": 17,
+   "sa": "बाणलिङ्गे च लौहे च सिद्धे लिङ्गे स्वयम्भुवि ।\nप्रतिमासु च सर्वासु न चण्डोऽधिकृतो भवेत् ॥",
+   "hi": "बाणलिंग, लोहे के लिंग, सिद्ध लिंग, स्वयम्भू लिंग और सभी प्रतिमाओं में चण्ड का अधिकार नहीं होता।",
+   "en": "In a Bana linga, an iron linga, a siddha linga, a self-manifested linga, and in all images, Chanda holds no authority."
+  },
+  {
+   "n": 18,
+   "sa": "स्नापयित्वा विधानेन यो लिङ्गस्नपनोदकम् ।\nत्रिःपिबेत्त्रिविधं पापं तस्येहाशु विनश्यति ॥",
+   "hi": "जो विधिपूर्वक लिंग को स्नान कराकर उस स्नान के जल को तीन बार पीता है, उसके तीनों प्रकार के पाप यहीं शीघ्र नष्ट हो जाते हैं।",
+   "en": "He who bathes the linga according to rule and drinks that bathing water three times has his three kinds of sin quickly destroyed here itself."
+  },
+  {
+   "n": 19,
+   "sa": "अग्राह्यं शिवनैवेद्यं पत्रं पुष्पं फलं जलम् ।\nशालग्रामशिलासङ्गात्सर्वं याति पवित्रताम् ॥",
+   "hi": "जो शिव-नैवेद्य अग्राह्य है, चाहे पत्र, पुष्प, फल या जल हो, वह सब शालग्राम शिला के संसर्ग से पवित्र हो जाता है।",
+   "en": "Shiva's naivedya that is not to be accepted, whether leaf, flower, fruit or water, all becomes pure through contact with the Shalagrama stone."
+  },
+  {
+   "n": 20,
+   "sa": "लिङ्गोपरि च यद् द्रव्यं तदग्राह्यं मुनीश्वराः ।\nसुपवित्रं च तज्ज्ञेयं यल्लिङ्गस्पर्शबाह्यतः ॥",
+   "hi": "हे मुनीश्वरो, जो द्रव्य लिंग के ऊपर चढ़ा हो वह अग्राह्य है; और जो लिंग के स्पर्श से बाहर हो, उसे अत्यन्त पवित्र जानना चाहिए।",
+   "en": "O lords among sages, whatever substance lies upon the linga is not to be accepted; and whatever is outside contact with the linga should be known as very pure."
+  },
+  {
+   "n": 21,
+   "sa": "नैवेद्यनिर्णयः प्रोक्त इत्थं वो मुनिसत्तमाः ।\nश‍ृणुध्वं बिल्वमाहात्म्यं सावधानतयादरात् ॥",
+   "hi": "हे श्रेष्ठ मुनियो, इस प्रकार मैंने आपको नैवेद्य का निर्णय बता दिया। अब सावधान होकर आदरपूर्वक बिल्व का माहात्म्य सुनिए।",
+   "en": "O best of sages, thus have I told you the ruling on naivedya. Now listen attentively and with reverence to the greatness of the bilva."
+  },
+  {
+   "n": 22,
+   "sa": "महादेवस्वरूपोऽयं बिल्वो देवैरपि स्तुतः ।\nयथाकथञ्चिदेतस्य महिमा ज्ञायते कथम् ॥",
+   "hi": "यह बिल्व महादेव का ही स्वरूप है और देवताओं ने भी इसकी स्तुति की है। इसकी महिमा भला किसी भी प्रकार से कैसे जानी जा सकती है?",
+   "en": "This bilva is the very form of Mahadeva and is praised even by the gods. How could its greatness be known by any means at all?"
+  },
+  {
+   "n": 23,
+   "sa": "पुण्यतीर्थानि यावन्ति लोकेषु प्रथितान्यपि ।\nतानि सर्वाणि तीर्थानि बिल्वमूले वसन्ति हि ॥",
+   "hi": "लोकों में जितने भी प्रसिद्ध पुण्य तीर्थ हैं, वे सभी तीर्थ बिल्व के मूल में निवास करते हैं।",
+   "en": "As many holy tirthas as are renowned in the worlds, all of those tirthas dwell at the root of the bilva."
+  },
+  {
+   "n": 24,
+   "sa": "बिल्वमूले महादेवं लिङ्गरूपिणमव्ययम् ।\nयः पूजयति पुण्यात्मा स शिवं प्राप्नुयाद् ध्रुवम् ॥",
+   "hi": "जो पुण्यात्मा बिल्व के मूल में लिंगरूपी अविनाशी महादेव की पूजा करता है, वह निश्चय ही शिव को प्राप्त होता है।",
+   "en": "The virtuous soul who worships the imperishable Mahadeva in the form of the linga at the root of the bilva surely attains Shiva."
+  },
+  {
+   "n": 25,
+   "sa": "बिल्वमूले जलैर्यस्तु मूर्धानमभिषिञ्चति ।\nस सर्वतीर्थस्नातः स्यात्स एव भुवि पावनः ॥",
+   "hi": "जो बिल्व के मूल में जल से अपने सिर का अभिषेक करता है, वह सभी तीर्थों में स्नान किया हुआ माना जाता है, और वही पृथ्वी पर पवित्र है।",
+   "en": "He who sprinkles his head with water at the root of the bilva is as one who has bathed in all the tirthas, and he indeed is pure upon the earth."
+  },
+  {
+   "n": 26,
+   "sa": "एतस्य बिल्वमूलस्याथालवालमनुत्तमम् ।\nजलाकुलं महादेवो दृष्ट्वा तुष्टो भवत्यलम् ॥",
+   "hi": "इस बिल्वमूल के उत्तम थाले को जल से भरा हुआ देखकर महादेव अत्यन्त प्रसन्न होते हैं।",
+   "en": "On seeing the excellent basin around this bilva root filled with water, Mahadeva becomes fully pleased."
+  },
+  {
+   "n": 27,
+   "sa": "पूजयेद् बिल्वमूलं यो गन्धपुष्पादिभिर्नरः ।\nशिवलोकमवाप्नोति सन्ततिर्वर्धते सुखम् ॥",
+   "hi": "जो मनुष्य गन्ध, पुष्प आदि से बिल्व के मूल की पूजा करता है, वह शिवलोक को प्राप्त होता है, और उसकी सन्तति तथा सुख बढ़ते हैं।",
+   "en": "The man who worships the root of the bilva with fragrances, flowers and the like attains Shivaloka, and his progeny and happiness increase."
+  },
+  {
+   "n": 28,
+   "sa": "बिल्वमूले दीपमालां यः कल्पयति सादरम् ।\nस तत्त्वज्ञानसम्पन्नो महेशान्तर्गतो भवेत् ॥",
+   "hi": "जो बिल्व के मूल में आदरपूर्वक दीपों की माला सजाता है, वह तत्त्वज्ञान से सम्पन्न होकर महेश में लीन हो जाता है।",
+   "en": "He who respectfully arranges a row of lamps at the root of the bilva becomes endowed with knowledge of the truth and merges into Mahesha."
+  },
+  {
+   "n": 29,
+   "sa": "बिल्वशाखां समादाय हस्तेन नवपल्लवम् ।\nगृहीत्वा पूजयेद् बिल्वं स च पापैः प्रमुच्यते ॥",
+   "hi": "जो बिल्व की शाखा को हाथ में लेकर और उसके नए पल्लव ग्रहण करके बिल्व की पूजा करता है, वह भी पापों से मुक्त हो जाता है।",
+   "en": "He who takes a branch of the bilva in his hand, holding its fresh sprouts, and worships the bilva is likewise freed from sins."
+  },
+  {
+   "n": 30,
+   "sa": "बिल्वमूले शिवरतं भोजयेद्यस्तु भक्तितः ।\nएकं वा कोटिगुणितं तस्य पुण्यं प्रजायते ॥",
+   "hi": "जो बिल्व के मूल में भक्तिपूर्वक एक भी शिवभक्त को भोजन कराता है, उसका पुण्य करोड़ गुना हो जाता है।",
+   "en": "He who with devotion feeds even a single devotee of Shiva at the root of the bilva gains merit multiplied a crore times."
+  },
+  {
+   "n": 31,
+   "sa": "बिल्वमूले क्षीरयुक्तमन्नमाज्येन संयुतम् ।\nयो दद्याच्छिवभक्ताय स दरिद्रो न जायते ॥",
+   "hi": "जो बिल्व के मूल में शिवभक्त को दूध और घी से युक्त अन्न देता है, वह दरिद्र नहीं होता।",
+   "en": "He who gives a devotee of Shiva food with milk and ghee at the root of the bilva does not become poor."
+  },
+  {
+   "n": 32,
+   "sa": "साङ्गोपाङ्गमिति प्रोक्तं शिवलिङ्गप्रपूजनम् ।\nप्रवृत्तानां निवृत्तानां भेदतो द्विविधं द्विजाः ॥",
+   "hi": "इस प्रकार शिवलिंग का पूजन अंगों और उपांगों सहित कहा गया। हे द्विजो, प्रवृत्त और निवृत्त जनों के भेद से वह दो प्रकार का है।",
+   "en": "Thus the worship of the Shiva linga has been told with all its parts and sub-parts. O twice-born ones, it is of two kinds, according to the distinction between those engaged in worldly life and those withdrawn from it."
+  },
+  {
+   "n": 33,
+   "sa": "प्रवृत्तानां पीठपूजा सर्वाभीष्टप्रदा भुवि ।\nपात्रेणैव प्रवृत्तस्तु सर्वपूजां समाचरेत् ॥",
+   "hi": "प्रवृत्त जनों के लिए पीठ की पूजा पृथ्वी पर सभी अभीष्ट देने वाली है। प्रवृत्त व्यक्ति पात्र के द्वारा ही सारी पूजा करे।",
+   "en": "For those engaged in worldly life, worship of the pedestal grants all desires on earth. One so engaged should perform the entire worship by means of a vessel."
+  },
+  {
+   "n": 34,
+   "sa": "नैवेद्यमभिषेकान्ते शाल्यन्नेन समाचरेत् ।\nपूजान्ते स्थापयेल्लिङ्गं पुटे शुद्धे पृथग्गृहे ॥",
+   "hi": "अभिषेक के अन्त में शालि चावल के अन्न से नैवेद्य अर्पित करे। पूजा के अन्त में लिंग को शुद्ध सम्पुट में अलग घर में स्थापित करे।",
+   "en": "At the end of the abhisheka one should offer naivedya of cooked shali rice. At the end of the worship one should place the linga in a clean casket in a separate room."
+  },
+  {
+   "n": 35,
+   "sa": "करपूजानिवृत्तानां स्वभोज्यं तु निवेदयेत् ।\nनिवृत्तानां परं सूक्ष्मं लिङ्गमेव विशिष्यते ॥",
+   "hi": "निवृत्त जनों के लिए हाथ में पूजा का विधान है, और वे अपना भोजन ही निवेदित करें। निवृत्त जनों के लिए परम सूक्ष्म लिंग ही श्रेष्ठ है।",
+   "en": "For those withdrawn from worldly life, worship is done in the hand, and they should offer their own food. For the withdrawn, the supremely subtle linga alone is the most excellent."
+  },
+  {
+   "n": 36,
+   "sa": "विभूत्यभ्यर्चनं कुर्याद्विभूतिं च निवेदयेत् ।\nपूजां कृत्वा तथा लिङ्गं शिरसा धारयेत्सदा ॥",
+   "hi": "विभूति से अर्चन करे और विभूति ही निवेदित करे। इस प्रकार पूजा करके लिंग को सदा सिर पर धारण करे।",
+   "en": "One should worship with sacred ash and offer sacred ash as well. Having thus performed the worship, one should always bear the linga upon the head."
+  }
+ ],
+ "notes": [
+  {
+   "after": 0,
+   "tag": "tradition",
+   "title_hi": "बिल्व",
+   "title_en": "Bilva",
+   "text_hi": "बिल्व (बेल, Aegle marmelos) का तीन पत्तों वाला पत्ता शिव-पूजा का सबसे प्रिय अर्पण है; तीन पत्तों को त्रिनेत्र या त्रिशूल का प्रतीक माना जाता है।",
+   "text_en": "The three-leaved bilva (bael, Aegle marmelos) is the offering dearest to Shiva; its three leaflets are read as his three eyes or the trident."
+  }
+ ],
+ "folds": []
+}

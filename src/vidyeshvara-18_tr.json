@@ -1,0 +1,823 @@
+{
+"chapter": 18,
+"title_hi": "बन्धन-मोक्ष का स्वरूप और शिवलिंग की महिमा",
+"title_en": "The Nature of Bondage and Liberation, and the Greatness of the Shiva Linga",
+"summary_hi": "ऋषियों के पूछने पर सूत प्रकृति आदि आठ बन्धनों, तीन शरीरों और कर्म-चक्र का वर्णन करते हैं और बताते हैं कि शिव की कृपा से क्रमशः सालोक्य से सायुज्य तक मुक्ति मिलती है। फिर वे लिंगों के भेद, भस्म और त्रिपुण्ड्र, गुरु-पूजा, विघ्न-शान्ति के लिए शान्तियज्ञ तथा नमस्कार और प्रदक्षिणा की विधि और फल कहते हैं।",
+"summary_en": "Asked by the sages, Suta describes the eightfold bond beginning with Prakriti, the three bodies and the wheel of karma, and explains how Shiva's grace leads by stages from salokya to sayujya. He then sets out the kinds of lingas, the sacred ash and the Tripundra, the worship of the guru, the peace-sacrifice for removing afflictions, and the method and fruit of salutation and circumambulation.",
+"verses": [
+{
+"n": 1,
+"speaker_hi": "ऋषियों ने कहा",
+"speaker_en": "The sages said",
+"hi": "हे समस्त अर्थों के श्रेष्ठ ज्ञाता! हमें बन्धन और मोक्ष का स्वरूप बताइए। सूत ने कहा: मैं बन्धन, मोक्ष और उसके उपाय का वर्णन करूँगा; आप लोग आदरपूर्वक सुनिए।",
+"en": "O best among those who know the meaning of all things, tell us the nature of bondage and liberation. Suta said: I shall describe bondage, liberation and the means to it; listen with attention."
+},
+{
+"n": 2,
+"hi": "प्रकृति आदि आठ बन्धनों से बँधा हुआ जो है, वह जीव कहलाता है। प्रकृति आदि आठ बन्धनों से छूटा हुआ मुक्त कहलाता है।",
+"en": "One who is bound by the eightfold bond beginning with Prakriti is called a jiva. One who is released from the eightfold bond beginning with Prakriti is called liberated."
+},
+{
+"n": 3,
+"hi": "प्रकृति आदि को वश में कर लेना ही स्वयं मोक्ष कहलाता है। बद्ध जीव जब छूट जाता है, तब वह मुक्त जीव कहा जाता है।",
+"en": "Mastery over Prakriti and the rest is itself called liberation. The bound jiva, once released, is called a liberated jiva."
+},
+{
+"n": 4,
+"hi": "पहले प्रकृति, फिर बुद्धि, गुणात्मक अहंकार और पाँच तन्मात्राएँ — इसी को प्रकृति आदि अष्टक जानते हैं।",
+"en": "First Prakriti, then the intellect, the ego consisting of the gunas, and the five subtle elements — this is known as the group of eight beginning with Prakriti."
+},
+{
+"n": 5,
+"hi": "प्रकृति आदि आठ से देह उत्पन्न होती है और देह से उत्पन्न होने वाला कर्म कहलाता है। फिर कर्म से देह उत्पन्न होती है; इस प्रकार बार-बार जन्म और कर्म होते रहते हैं।",
+"en": "The body is born of the eight beginning with Prakriti, and what is born of the body is called action. From action again a body is born; thus birth and action follow one another again and again."
+},
+{
+"n": 6,
+"hi": "शरीर तीन प्रकार का जानना चाहिए — स्थूल, सूक्ष्म और कारण। स्थूल शरीर व्यापार कराने वाला कहा गया है और सूक्ष्म शरीर इन्द्रियों का भोग देने वाला।",
+"en": "The body is to be known as threefold: gross, subtle and causal. The gross body is said to provide activity, and the subtle body the enjoyment of the senses."
+},
+{
+"n": 7,
+"hi": "कारण शरीर जीव के कर्मों के अनुसार आत्मा के भोग के लिए है। जीव पुण्य और पाप कर्मों से सुख और दुःख रूप फल भोगता है।",
+"en": "The causal body is for the experience of the self, in accordance with the jiva's actions. Through meritorious and sinful actions the jiva reaps the fruit of pleasure and pain."
+},
+{
+"n": 8,
+"hi": "इसलिए कर्म की रस्सी से बार-बार बँधा हुआ जीव तीन शरीरों और कर्मों के द्वारा सदा चक्र की तरह घुमाया जाता है।",
+"en": "Therefore the jiva, bound again and again by the rope of action, is forever whirled about like a wheel by the three bodies and by actions."
+},
+{
+"n": 9,
+"hi": "चक्र के इस घूमने को रोकने के लिए चक्र के कर्ता की स्तुति करनी चाहिए। प्रकृति आदि महाचक्र है और शिव प्रकृति से परे हैं।",
+"en": "To stop the turning of the wheel, one should praise the maker of the wheel. Prakriti and the rest are the great wheel, and Shiva is beyond Prakriti."
+},
+{
+"n": 10,
+"hi": "चक्र के कर्ता महेश ही हैं, क्योंकि वे प्रकृति से परे हैं। जैसे जीवित बालक जल को पीता है या उगल देता है,",
+"en": "Mahesha is the maker of the wheel, for he is beyond Prakriti. Just as a living child drinks water or spits it out,"
+},
+{
+"n": 11,
+"hi": "वैसे ही शिव प्रकृति आदि को वश में करके उन पर अधिष्ठित रहते हैं। क्योंकि उन्होंने सब कुछ वश में कर रखा है, इसलिए वे शिव कहे गए हैं। शिव ही सर्वज्ञ, परिपूर्ण और निःस्पृह हैं।",
+"en": "so Shiva, having brought Prakriti and the rest under his control, presides over them. Because he has brought everything under control, he is remembered as Shiva. Shiva alone is all-knowing, perfectly full and free of desire."
+},
+{
+"n": 12,
+"hi": "सर्वज्ञता, तृप्ति, अनादि बोध, स्वतन्त्रता, कभी लुप्त न होने वाली शक्ति और अनन्त शक्ति — महेश्वर के इस मानस ऐश्वर्य को वेद जानता है।",
+"en": "Omniscience, contentment, beginningless knowledge, independence, ever-undiminished power and infinite power — this the Veda knows as the mental lordship of Maheshvara."
+},
+{
+"n": 13,
+"hi": "अतः शिव की कृपा से प्रकृति आदि वश में हो जाते हैं। शिव की कृपा पाने के लिए शिव की ही पूजा करनी चाहिए।",
+"en": "Therefore by Shiva's grace Prakriti and the rest come under control. To gain Shiva's grace one should worship Shiva alone."
+},
+{
+"n": 14,
+"hi": "जो निःस्पृह और पूर्ण हैं, उनकी पूजा कैसे हो सकती है? शिव के उद्देश्य से किया गया कर्म उनकी कृपा उत्पन्न करता है।",
+"en": "How can there be worship of one who is free of desire and complete? An act done with Shiva as its object brings forth his grace."
+},
+{
+"n": 15,
+"hi": "लिंग में, मूर्ति में और भक्तजन में शिव के उद्देश्य से पूजा करनी चाहिए। शरीर से, मन से, वाणी से और धन से भी पूजा करनी चाहिए।",
+"en": "One should worship, with Shiva in view, in the linga, in the image and in the devotee. One should worship with body, mind, speech and also with wealth."
+},
+{
+"n": 16,
+"hi": "पूजा से प्रकृति से परे परम शिव महेश पूजा करने वाले पर सचमुच विशेष कृपा करते हैं।",
+"en": "Through worship, Mahesha — Shiva, supreme beyond Prakriti — truly bestows his grace, especially upon the worshipper."
+},
+{
+"n": 17,
+"hi": "शिव की कृपा से कर्म आदि क्रमशः अपने वश में हो जाते हैं। जब कर्म से लेकर प्रकृति तक सब कुछ वश में हो जाता है,",
+"en": "By Shiva's grace, action and the rest come by degrees under one's own control. When everything, from action up to Prakriti, has come under control,"
+},
+{
+"n": 18,
+"hi": "तब वह मुक्त कहा जाता है और अपनी आत्मा में रमण करता हुआ शोभित होता है। जब परमेश्वर की कृपा से कर्म-देह वश में हो जाती है,",
+"en": "then he is called liberated and shines, delighting in his own Self. When, by the grace of the Supreme Lord, the body born of action is under control,"
+},
+{
+"n": 19,
+"hi": "तब शिवलोक में निवास होता है, जिसे सालोक्य कहते हैं। तन्मात्राओं के वश में हो जाने पर वह साम्ब शिव के सामीप्य को प्राप्त होता है।",
+"en": "then there is residence in Shiva's world, which is called salokya. When the subtle elements have come under control, he attains nearness (samipya) to Shiva who is with Amba."
+},
+{
+"n": 20,
+"hi": "तब आयुध आदि और क्रिया आदि के द्वारा शिव-सायुज्य होता है। महान कृपा प्राप्त होने पर बुद्धि भी वश में हो जाती है।",
+"en": "Then comes Shiva-sayujya, through weapons and the like and through actions and the like. When great grace is gained, the intellect too comes under control."
+},
+{
+"n": 21,
+"hi": "बुद्धि प्रकृति का कार्य है; उसका वश में होना सार्ष्टि कहलाता है। फिर महान कृपा से प्रकृति वश में आ जाएगी।",
+"en": "The intellect is the product of Prakriti; that is called sarshti. Again, through great grace, Prakriti will come under control."
+},
+{
+"n": 22,
+"hi": "तब शिव का मानस ऐश्वर्य बिना प्रयत्न के प्राप्त हो जाएगा। सर्वज्ञता आदि शिव के ऐश्वर्य को पाकर वह अपनी आत्मा में प्रकाशित होता है।",
+"en": "Then Shiva's mental lordship will come without effort. Having obtained Shiva's lordship, beginning with omniscience, he shines in his own Self."
+},
+{
+"n": 23,
+"hi": "वेद और आगम में निष्ठा रखने वाले उसी को सायुज्य कहते हैं। इस प्रकार लिंग आदि में पूजा करने से क्रमशः मुक्ति अपने आप हो जाती है।",
+"en": "That is what those devoted to the Vedas and Agamas call sayujya. Thus, through worship in the linga and the like, liberation comes of itself by stages."
+},
+{
+"n": 24,
+"hi": "अतः शिव की कृपा के लिए क्रिया आदि से शिव की पूजा करनी चाहिए। शिव की क्रिया, शिव का तप, सदा शिव-मन्त्र का जप,",
+"en": "Therefore, for Shiva's grace, one should worship Shiva with rites and the rest. The rite of Shiva, austerity for Shiva, constant repetition of Shiva's mantra,"
+},
+{
+"n": 25,
+"hi": "शिव का ज्ञान और शिव का ध्यान — इनका उत्तरोत्तर अभ्यास करना चाहिए। सोने तक और मृत्यु तक का समय शिव के चिन्तन में बिताना चाहिए।",
+"en": "knowledge of Shiva and meditation on Shiva — one should practise these, each higher than the last. Until sleep and until death, one should pass one's time in the thought of Shiva."
+},
+{
+"n": 26,
+"hi": "सद्योजात आदि मन्त्रों और पुष्पों से शिव की अर्चना करे; वह शिव को प्राप्त होगा। ऋषियों ने कहा: हे सुव्रत! लिंग आदि में शिव-पूजा का विधान बताइए।",
+"en": "One should worship Shiva with flowers and with the mantras beginning with Sadyojata; one will attain Shiva. The sages said: O you of good vows, tell us the procedure for worshipping Shiva in the linga and the like."
+},
+{
+"n": 27,
+"speaker_hi": "सूत ने कहा",
+"speaker_en": "Suta said",
+"hi": "हे द्विजो! मैं लिंगों का क्रम बताऊँगा, ठीक-ठीक सुनिए। पहला लिंग वही प्रणव है, जो समस्त कामनाओं को पूर्ण करने वाला है।",
+"en": "O twice-born ones, I shall tell the order of the lingas; listen properly. The first linga is the Pranava itself, which fulfils all desires."
+},
+{
+"n": 28,
+"hi": "सूक्ष्म लिंग सूक्ष्म प्रणव-रूप है; सूक्ष्म रूप निष्कल है। स्थूल लिंग सकल है; वह पंचाक्षर कहलाता है।",
+"en": "The subtle linga has the form of the subtle Pranava; the subtle form is without parts. The gross linga has parts; it is called the five-syllabled mantra."
+},
+{
+"n": 29,
+"hi": "इन दोनों की पूजा तप कही गई है; दोनों ही साक्षात् मोक्ष देने वाले हैं। पौरुष और प्राकृत स्वरूप वाले लिंग बहुत-से हैं।",
+"en": "The worship of these two is called austerity; both directly bestow liberation. The lingas of the Paurusha and Prakrita kinds are very many."
+},
+{
+"n": 30,
+"hi": "उन्हें विस्तार से कहना शिव ही जानते हैं, दूसरा कोई नहीं। पृथ्वी के विकार रूप जो लिंग ज्ञात हैं, उन्हें मैं आप लोगों को बताता हूँ।",
+"en": "Shiva alone knows how to describe them in full, and no other. I shall tell you of the lingas that are known, which are modifications of earth."
+},
+{
+"n": 31,
+"hi": "पहला स्वयम्भू लिंग, दूसरा बिन्दु लिंग, फिर प्रतिष्ठित, चर और पाँचवाँ गुरु लिंग है।",
+"en": "First is the Svayambhu linga, second the Bindu linga, then the Pratishthita, the Chara, and fifth the Guru linga."
+},
+{
+"n": 32,
+"hi": "देवताओं और ऋषियों के तप से प्रसन्न होकर, वहाँ सान्निध्य के लिए, शर्व पृथ्वी के भीतर नाद-रूप से बीज बनकर रहते हैं।",
+"en": "Pleased by the austerity of gods and sages, and in order to be present there, Sharva abides within the earth as a seed in the form of nada."
+},
+{
+"n": 33,
+"hi": "वे स्थावर के अंकुर की तरह भूमि को भेदकर प्रकट हो जाते हैं। स्वयं उत्पन्न हुआ है, इसलिए उसे स्वयम्भू जानते हैं।",
+"en": "Splitting the ground like the sprout of a plant, he becomes manifest. Because it has arisen of itself, it is known as Svayambhu."
+},
+{
+"n": 34,
+"hi": "उस लिंग की पूजा से ज्ञान अपने आप बढ़ता है। सोने, चाँदी आदि पर, अथवा पृथ्वी पर, अथवा वेदी पर भी,",
+"en": "By the worship of that linga, knowledge grows of itself. On gold, silver and the like, or on the earth, or on a prepared altar-ground,"
+},
+{
+"n": 35,
+"hi": "अपने हाथ से शुद्ध प्रणव-मन्त्र वाला लिंग लिखकर, उस यन्त्र-लिंग को अंकित करके उसकी प्रतिष्ठा और आवाहन करे।",
+"en": "having drawn with one's own hand a linga bearing the pure Pranava mantra — having drawn this yantra-linga — one should perform its installation and invocation."
+},
+{
+"n": 36,
+"hi": "बिन्दु और नाद से बना लिंग, चाहे स्थावर हो या जंगम, भावनामय ही है; निःसन्देह वह शिव-रूप ही देखा जाता है।",
+"en": "The linga consisting of bindu and nada, whether fixed or movable, is made of contemplation; without doubt it is regarded as Shiva."
+},
+{
+"n": 37,
+"hi": "जहाँ शम्भु पर विश्वास किया जाता है, वहीं वे उस व्यक्ति को फल देते हैं। अपने हाथ से लिखे यन्त्र में अथवा अकृत्रिम स्थावर आदि में,",
+"en": "Wherever one places faith in Shambhu, there he grants the fruit to that person. In a yantra drawn by one's own hand, or in a natural fixed object and the like,"
+},
+{
+"n": 38,
+"hi": "शम्भु का आवाहन करके सोलह उपचारों से उनकी पूजा करे। इससे वह स्वयं ऐश्वर्य प्राप्त करता है और अभ्यास से ज्ञान होता है।",
+"en": "one should invoke Shambhu and worship him with the sixteen services. One attains lordship oneself, and knowledge comes through practice."
+},
+{
+"n": 39,
+"hi": "देवताओं और ऋषियों ने अपनी आत्मसिद्धि के लिए ही, मन्त्र सहित अपने हाथ से शुद्ध मण्डल में जो बनाया,",
+"en": "That which gods and sages, for their own spiritual attainment, made with their own hands and with mantras in a pure mandala,"
+},
+{
+"n": 40,
+"hi": "और शुद्ध भावना से जिस उत्तम लिंग की स्थापना की, उस लिंग को पौरुष कहते हैं और वही प्रतिष्ठित कहलाता है।",
+"en": "and established with pure feeling as an excellent linga — that linga is called Paurusha, and it is termed Pratishthita."
+},
+{
+"n": 41,
+"hi": "उस लिंग की नित्य पूजा से पौरुष ऐश्वर्य प्राप्त होता है। महान ब्राह्मणों और महाधनी राजाओं द्वारा भी,",
+"en": "By constant worship of that linga one attains Paurusha lordship. And that which great brahmins and very wealthy kings"
+},
+{
+"n": 42,
+"hi": "शिल्पी से बनवाया गया और मन्त्र से स्थापित किया गया जो लिंग है, वह प्रतिष्ठित लिंग प्राकृत है और प्राकृत ऐश्वर्य का भोग देने वाला है।",
+"en": "have had fashioned by a craftsman and installed with mantra — that installed linga is Prakrita, and it gives the enjoyment of Prakrita lordship."
+},
+{
+"n": 43,
+"hi": "जो बलवान और नित्य है, वही पौरुष कहलाता है। जो दुर्बल और अनित्य है, वही प्राकृत कहलाता है।",
+"en": "What is strong and lasting is called Paurusha. What is weak and impermanent is called Prakrita."
+},
+{
+"n": 44,
+"hi": "लिंग, नाभि, जिह्वा, नासिका का अग्रभाग और शिखा क्रम से, तथा कटि आदि तीन लोकों में — यह आध्यात्मिक चर लिंग है।",
+"en": "The generative organ, the navel, the tongue, the tip of the nose and the crest of hair, in order, and the three regions beginning with the hips — this is the inner (adhyatmika) movable linga."
+},
+{
+"n": 45,
+"hi": "पर्वत पौरुष कहा गया है और भूतल को प्राकृत जानते हैं। वृक्ष आदि को पौरुष जानना चाहिए और गुल्म आदि को प्राकृत जानते हैं।",
+"en": "A mountain is said to be Paurusha, and the surface of the earth is known as Prakrita. Trees and the like are to be known as Paurusha, shrubs and the like as Prakrita."
+},
+{
+"n": 46,
+"hi": "साठी चावल को प्राकृत जानना चाहिए; शालि चावल और गेहूँ पौरुष हैं। अणिमा आदि आठ सिद्धियाँ देने वाले ऐश्वर्य को पौरुष जानना चाहिए।",
+"en": "Sixty-day rice is to be known as Prakrita; shali rice and wheat are Paurusha. The lordship that grants the eight powers beginning with anima should be known as Paurusha."
+},
+{
+"n": 47,
+"hi": "अच्छी स्त्री, धन आदि विषयों से सम्बन्धित ऐश्वर्य को आस्तिक जन प्राकृत कहते हैं। चर लिंगों में पहला रसलिंग कहा जाता है।",
+"en": "That which concerns a good wife, wealth and such objects, the faithful call Prakrita. First among the movable lingas is said to be the Rasa linga."
+},
+{
+"n": 48,
+"hi": "रसलिंग ब्राह्मणों को समस्त अभीष्ट देने वाला होता है। शुभ बाणलिंग क्षत्रियों को महान राज्य देने वाला है।",
+"en": "The Rasa linga grants brahmins all that they desire. The auspicious Bana linga grants kshatriyas a great kingdom."
+},
+{
+"n": 49,
+"hi": "स्वर्णलिंग वैश्यों को महान धन का स्वामित्व देने वाला है। शुभ शिलालिंग शूद्रों के लिए महान शुद्धि करने वाला है।",
+"en": "The gold linga grants vaishyas lordship over great wealth. The auspicious stone linga brings great purification to shudras."
+},
+{
+"n": 50,
+"hi": "स्फटिक लिंग और बाणलिंग सबको सब कामनाएँ देने वाले हैं। अपना न होने पर पूजा में दूसरे का लिंग निषिद्ध नहीं है।",
+"en": "The crystal linga and the Bana linga grant all desires to everyone. If one has none of one's own, another's is not forbidden in worship."
+},
+{
+"n": 51,
+"hi": "स्त्रियों के लिए, विशेषकर सधवाओं के लिए, पार्थिव लिंग है। प्रवृत्ति-मार्ग में स्थित विधवाओं के लिए स्फटिक लिंग बताया गया है।",
+"en": "For women, especially those whose husbands are living, there is the earthen linga. For widows engaged in worldly life, the crystal linga is prescribed."
+},
+{
+"n": 52,
+"hi": "निवृत्ति-मार्ग में स्थित विधवाओं के लिए रसलिंग श्रेष्ठ है। हे सुव्रतो! बचपन में, यौवन में या वृद्धावस्था में भी,",
+"en": "For widows who have withdrawn from worldly life, the Rasa linga is best. O you of good vows, whether in childhood, in youth or in old age,"
+},
+{
+"n": 53,
+"hi": "शुद्ध स्फटिक का लिंग स्त्रियों को समस्त भोग देने वाला है। प्रवृत्ति-मार्ग वालों के लिए पीठ की पूजा पृथ्वी पर समस्त अभीष्ट देने वाली है।",
+"en": "a linga of pure crystal grants women all enjoyments. For those engaged in worldly life, worship of the pedestal grants all that is desired on earth."
+},
+{
+"n": 54,
+"hi": "प्रवृत्ति-मार्ग वाला पात्र से ही समस्त पूजा करे। अभिषेक के अन्त में शालि चावल के अन्न से नैवेद्य अर्पित करे।",
+"en": "One engaged in worldly life should perform the whole worship using a vessel. At the end of the ablution, the food-offering should be made with cooked shali rice."
+},
+{
+"n": 55,
+"hi": "पूजा के अन्त में लिंग को सम्पुट में रखकर घर में अलग स्थान पर रखे। हाथ में लिंग की पूजा करने वाले निवृत्त जनों को अपना भोजन ही निवेदित करना चाहिए।",
+"en": "At the end of the worship, the linga should be placed in a casket in a separate place in the house. Those who have withdrawn and who worship the linga in the hand should offer their own food."
+},
+{
+"n": 56,
+"hi": "निवृत्त जनों के लिए परम सूक्ष्म लिंग ही श्रेष्ठ है। विभूति से अर्चना करे और विभूति ही निवेदित करे।",
+"en": "For those who have withdrawn, the supreme subtle linga alone is best. One should worship with sacred ash and offer sacred ash."
+},
+{
+"n": 57,
+"hi": "पूजा करके उस लिंग को सदा सिर पर धारण करे। विभूति तीन प्रकार की कही गई है — लोकाग्नि, वेदाग्नि और शिवाग्नि से उत्पन्न।",
+"en": "Having worshipped, one should always bear that linga on the head. Sacred ash is said to be of three kinds: from the worldly fire, the Vedic fire and the Shiva fire."
+},
+{
+"n": 58,
+"hi": "लोकाग्नि से उत्पन्न भस्म को द्रव्यों की शुद्धि के लिए लाना चाहिए — मिट्टी, लकड़ी और धातु की वस्तुओं की तथा अनाजों की भी,",
+"en": "Ash from the worldly fire should be used for purifying things — objects of clay, wood and metal, and grains as well,"
+},
+{
+"n": 59,
+"hi": "तिल आदि द्रव्यों की, वस्त्र आदि की और बासी वस्तुओं की भी शुद्धि भस्म से मानी गई है।",
+"en": "substances such as sesame, cloth and the like, and also things that have become stale — their purification by ash is approved."
+},
+{
+"n": 60,
+"hi": "कुत्ते आदि से दूषित वस्तुओं की भी शुद्धि भस्म से मानी गई है। भस्म का जल सहित या जल रहित, जैसा उचित हो, प्रयोग करे।",
+"en": "The purification by ash of things defiled by dogs and the like is also approved. The ash should be applied with water or without, as is fitting."
+},
+{
+"n": 61,
+"hi": "वेदाग्नि से उत्पन्न भस्म को उन कर्मों के अन्त में धारण करे। मन्त्र और क्रिया से उत्पन्न कर्म, कर्म की अग्नि में भस्म का रूप धारण करता है।",
+"en": "Ash from the Vedic fire should be worn at the end of those rites. The rite, produced by mantra and ritual act, takes the form of ash in the sacrificial fire."
+},
+{
+"n": 62,
+"hi": "उस भस्म को धारण करने से वह कर्म अपनी आत्मा में आरोपित हो जाता है। अघोर रूपी आत्म-मन्त्र से बिल्व की लकड़ी जलाए।",
+"en": "By wearing that ash, the rite becomes established in one's own self. With the Aghora mantra, the mantra of the self, one should burn bilva wood."
+},
+{
+"n": 63,
+"hi": "वह शिवाग्नि कही गई है; उससे जला हुआ शिवाग्नि-जन्य है। पहले कपिला गाय का गोबर, अथवा केवल गाय का गोबर ही,",
+"en": "That is called the Shiva fire; what is burnt by it is born of the Shiva fire. First the dung of a tawny cow, or simply cow dung alone,"
+},
+{
+"n": 64,
+"hi": "अथवा शमी, पीपल, पलाश, वट, अमलतास और बिल्व की शुद्ध लकड़ियों को शिवाग्नि से जलाए; वही भस्म शिवाग्नि-जन्य है।",
+"en": "or the pure woods of shami, ashvattha, palasha, banyan, aragvadha and bilva should be burnt with the Shiva fire; that ash is born of the Shiva fire."
+},
+{
+"n": 65,
+"hi": "अथवा शिव-मन्त्र का उच्चारण करते हुए कुशा की अग्नि में लकड़ी जलाए। फिर वस्त्र से भली-भाँति छानकर उसे नए घड़े में रख दे।",
+"en": "Or one may burn wood in a fire of darbha grass while reciting Shiva's mantra. Having strained it well through cloth, one should store it in a new pot."
+},
+{
+"n": 66,
+"hi": "कान्ति के लिए उसका संग्रह करना चाहिए; उसका सम्मान और पूजन भी किया जाता है। भस्म शब्द का अर्थ यही है; शिव ने पूर्वकाल में ऐसा ही किया था।",
+"en": "It is to be collected for the sake of radiance; it is honoured and also worshipped. Such is the meaning of the word bhasma; Shiva did likewise in former times."
+},
+{
+"n": 67,
+"hi": "जैसे राजा अपने राज्य में सार-रूप कर ग्रहण करता है, और जैसे मनुष्य अनाज आदि को जलाकर उनके सार का सेवन करते हैं,",
+"en": "As a king in his realm takes the essence in the form of tax, and as men burn grain and the like and partake of their essence,"
+},
+{
+"n": 68,
+"hi": "और जैसे जठराग्नि अनेक प्रकार के बहुत-से भोज्य पदार्थों को जलाकर सार के भी सार से अपनी देह को पुष्ट करती है,",
+"en": "and as the digestive fire burns the many and various kinds of food and nourishes its own body with the essence of their essence,"
+},
+{
+"n": 69,
+"hi": "वैसे ही प्रपंच के कर्ता उन परमेश्वर शिव ने भी अपने अधीन प्रपंच को जलाकर उसका सार ग्रहण किया।",
+"en": "so too Shiva, the Supreme Lord and maker of the universe, burnt the universe over which he presides and took its essence."
+},
+{
+"n": 70,
+"hi": "प्रपंच को जलाकर शिव ने उसकी भस्म अपने ऊपर धारण की। भस्म लगाने के बहाने उन्होंने जगत का सार ग्रहण किया।",
+"en": "Having burnt the universe, Shiva placed its ash upon himself. Under the pretext of smearing ash, he took the essence of the world."
+},
+{
+"n": 71,
+"hi": "उन्होंने अपने रत्न को अपने ही शरीर में स्थापित किया — आकाश के सार से केश और वायु के सार से मुख,",
+"en": "He set his own jewel in his own body — the hair with the essence of ether, the face with the essence of air,"
+},
+{
+"n": 72,
+"hi": "अग्नि के सार से हृदय, जल के सार से कटि, पृथ्वी के सार से घुटने, और इसी प्रकार अपने सब अंग।",
+"en": "the heart with the essence of fire, the hips with the essence of water, the knees with the essence of earth, and likewise all his limbs."
+},
+{
+"n": 73,
+"hi": "ब्रह्मा, विष्णु और रुद्रों का सार ही त्रिपुण्ड्र है; उसी को महेश्वर ने तिलक के रूप में ललाट पर धारण किया।",
+"en": "The Tripundra is the essence of Brahma, Vishnu and the Rudras; this Maheshvara bore in the form of a tilaka on his forehead."
+},
+{
+"n": 74,
+"hi": "जगत की वृद्धि के कारण वे इस सबको अपना ही स्वरूप मानते हैं। प्रपंच का समस्त सार-सर्वस्व इन्होंने ही वश में कर रखा है।",
+"en": "Because of the growth of the world, he regards all this as himself. The whole essence of the universe has been brought under control by him alone."
+},
+{
+"n": 75,
+"hi": "इसलिए इन्हें वश में करने वाला दूसरा कोई नहीं है; वे शिव कहे गए हैं। जैसे सब पशुओं को मारने वाला पशुहिंसक,",
+"en": "Therefore there is no other who controls him; he is remembered as Shiva. Just as the slayer of beasts, who kills all animals,"
+},
+{
+"n": 76,
+"hi": "जिसे मारने वाला कोई पशु नहीं है, इसी कारण सिंह कहा जाता है। 'श' का अर्थ नित्य सुख और आनन्द है, 'इ' कार पुरुष कहा गया है,",
+"en": "has no beast that can kill him, and is therefore called the lion. 'Sha' means eternal happiness and bliss, the letter 'i' is remembered as Purusha,"
+},
+{
+"n": 77,
+"hi": "'व' कार शक्ति और अमृत है; इनका मेल शिव कहलाता है। इसलिए इस प्रकार अपने आप को शिव बनाकर शिव की अर्चना करे।",
+"en": "the letter 'va' is Shakti, the nectar; their union is called Shiva. Therefore, having thus made one's own self Shiva, one should worship Shiva."
+},
+{
+"n": 78,
+"hi": "इसलिए पहले भस्म का उद्धूलन करे, उसके बाद त्रिपुण्ड्र धारण करे। पूजा के समय भस्म जल सहित हो और शुद्धि के लिए जल रहित।",
+"en": "Therefore one should first smear the body with ash and afterwards wear the Tripundra. At the time of worship the ash should be mixed with water; for purification it should be dry."
+},
+{
+"n": 79,
+"hi": "दिन हो या रात, स्त्री हो या पुरुष, पूजा के लिए जल मिली भस्म को त्रिपुण्ड्र के रूप में ही धारण करे।",
+"en": "Whether by day or by night, whether woman or man, one should wear ash mixed with water as the Tripundra for worship."
+},
+{
+"n": 80,
+"hi": "जो जल मिली भस्म का त्रिपुण्ड्र धारण करके पूजा करता है, उसी को शिव-पूजा का सांगोपांग फल निश्चित रूप से मिलता है।",
+"en": "He who performs worship wearing the Tripundra of ash mixed with water — to him alone the complete fruit of Shiva's worship is assured."
+},
+{
+"n": 81,
+"hi": "शिव-मन्त्र से भस्म धारण करके मनुष्य उच्च आश्रम वाला हो जाता है। वह शिवाश्रमी कहा गया है, क्योंकि शिव ही उसके एकमात्र परम लक्ष्य हैं।",
+"en": "By wearing ash with Shiva's mantra one comes to belong to the highest ashrama. He is called a Shivashrami, because Shiva alone is his supreme goal."
+},
+{
+"n": 82,
+"hi": "जो केवल शिव-व्रत में निष्ठ है, उसे न अशौच लगता है, न सूतक। ललाट के अग्रभाग में सफेद भस्म और मिट्टी से तिलक धारण करे।",
+"en": "For one devoted solely to the vow of Shiva there is neither impurity from death nor impurity from birth. On the front of the forehead one should wear white ash and a tilaka of clay."
+},
+{
+"n": 83,
+"hi": "अपने हाथ से अथवा गुरु के हाथ से ऐसा करना शिवभक्त का लक्षण है। 'जो गुणों को रोकता है' — यह गुरु शब्द की व्युत्पत्ति कही गई है।",
+"en": "Done by one's own hand or by the guru's hand, this is the mark of a devotee of Shiva. 'He who restrains the gunas' — this is said to be the derivation of the word guru."
+},
+{
+"n": 84,
+"hi": "वह विकारों सहित राजस आदि गुणों को रोकता और दूर करता है। गुणातीत परम शिव ने ही गुरु का रूप धारण किया है।",
+"en": "He restrains and removes the gunas, rajas and the rest, together with their modifications. The supreme Shiva, who is beyond the gunas, has taken the form of the guru."
+},
+{
+"n": 85,
+"hi": "पहले तीनों गुणों को हटाकर वह शिव का बोध कराता है, इसलिए विश्वास रखने वाले शिष्यों का वह गुरु कहलाता है।",
+"en": "Having first removed the three gunas, he awakens the knowledge of Shiva; hence he is called the guru of trusting disciples."
+},
+{
+"n": 86,
+"hi": "इसलिए बुद्धिमान जाने कि गुरु का शरीर ही गुरुलिंग है। गुरु की सेवा-शुश्रूषा ही गुरुलिंग की पूजा है।",
+"en": "Therefore the wise should know that the guru's body is the Guru linga. Service to the guru is the worship of the Guru linga."
+},
+{
+"n": 87,
+"hi": "शरीर, मन और वाणी से सुने हुए को करना शुश्रूषा है। गुरु ने जो पहले कह दिया, वह चाहे सम्भव हो या असम्भव,",
+"en": "Service is carrying out what one has heard, with body, mind and speech. Whatever the guru has said, whether it be possible or impossible,"
+},
+{
+"n": 88,
+"hi": "पवित्र आत्मा वाला उसे प्राणों और धन से भी करता ही है। इसीलिए शासन के योग्य होने से वह शिष्य कहलाता है।",
+"en": "the pure-souled one does it, even at the cost of life and wealth. Hence, being fit to be instructed, he is called a disciple."
+},
+{
+"n": 89,
+"hi": "शरीर आदि और धन सब कुछ गुरु को अर्पित करके उत्तम शिष्य, पहले पका हुआ अग्रभाग निवेदित करके, गुरु की आज्ञा से भोजन करे।",
+"en": "Having given everything — body and the rest, and wealth — to the guru, the good disciple should first offer the first portion of the cooked food and then eat with the guru's permission."
+},
+{
+"n": 90,
+"hi": "सदा शिष्य-भाव से जुड़े रहने के कारण शिष्य पुत्र कहा गया है। जिह्वा रूपी लिंग से मन्त्र रूपी वीर्य को कान रूपी योनि में सींचने पर,",
+"en": "The disciple is called a son, because of his constant discipleship. When the seed that is the mantra is poured from the linga that is the tongue into the womb that is the ear,"
+},
+{
+"n": 91,
+"hi": "जो पुत्र उत्पन्न होता है, वह मन्त्र-पुत्र है; वह पिता रूप गुरु की पूजा करे। जन्म देने वाला पिता पुत्र को संसार में डुबोता है,",
+"en": "the son who is born is the mantra-son; he should worship the guru as his father. The father who begets plunges the son into worldly existence,"
+},
+{
+"n": 92,
+"hi": "पर बोध देने वाला पिता रूप गुरु उसे संसार से पार करा देता है। दोनों का अन्तर जानकर पिता रूप गुरु की अर्चना करे।",
+"en": "while the guru, the father who gives knowledge, carries him across worldly existence. Knowing the difference between the two, one should worship the guru as father."
+},
+{
+"n": 93,
+"hi": "अंगों की सेवा से और अपने कमाए धन आदि से भी गुरु की पूजा करे। पैरों से लेकर केशों तक गुरु के जो अंग हैं, वे सब लिंग हैं।",
+"en": "One should worship the guru with bodily service and with self-earned wealth and the like. The limbs of the guru, from the feet to the hair, are lingas."
+},
+{
+"n": 94,
+"hi": "धन के रूप में पादुका आदि से, चरण पकड़ने आदि से, स्नान, अभिषेक, नैवेद्य और भोजन से उनकी भली-भाँति पूजा करे।",
+"en": "With wealth in the form of sandals and the like, with clasping of the feet and such acts, with bathing, ablution, food-offerings and meals, one should worship him."
+},
+{
+"n": 95,
+"hi": "गुरु की पूजा ही परमात्मा शिव की पूजा है। गुरु की जो भी सेवा है, वह सब आत्मा को शुद्ध करने वाली होती है।",
+"en": "The worship of the guru is itself the worship of Shiva, the Supreme Self. All service of the guru purifies the self."
+},
+{
+"n": 96,
+"hi": "हे द्विजो! गुरु का शेष — जल और अन्न आदि से बना पदार्थ — शिव का उच्छिष्ट है; वह शिवभक्त शिष्यों के लिए ग्रहण करने और खाने योग्य है।",
+"en": "O twice-born ones, what the guru leaves — water and things made of food and the like — is the remnant of Shiva; for disciples who are devotees of Shiva it is fit to be accepted and eaten."
+},
+{
+"n": 97,
+"hi": "गुरु की आज्ञा के बिना किया गया सब कुछ चोरी के समान होता है। गुरु से भी अधिक विशेष ज्ञान वाले को प्रयत्नपूर्वक गुरु बना लेना चाहिए।",
+"en": "Everything done without the guru's permission is like the act of a thief. One should with effort take as guru one who has even more special knowledge than one's guru."
+},
+{
+"n": 98,
+"hi": "अज्ञान से छुटकारा ही साध्य है, और विशेष ज्ञानी ही छुड़ाने वाला है। कर्म की पूर्ति के लिए आरम्भ में विघ्नों की शान्ति करनी चाहिए।",
+"en": "Release from ignorance is the goal, and the one with special knowledge is the liberator. At the outset, obstacles should be pacified so that the rite may be completed."
+},
+{
+"n": 99,
+"hi": "बिना विघ्न के और अंगों सहित किया गया कर्म ही सफल होता है। इसलिए बुद्धिमान को सब कर्मों के आरम्भ में विघ्नेश की पूजा करनी चाहिए।",
+"en": "A rite performed without obstacle and complete in its parts is fruitful. Therefore the wise should worship Vighnesha at the beginning of every rite."
+},
+{
+"n": 100,
+"hi": "सब बाधाओं की निवृत्ति के लिए बुद्धिमान सब देवताओं का पूजन करे। ज्वर आदि और ग्रन्थि के रोग आध्यात्मिक बाधा माने गए हैं।",
+"en": "To remove all afflictions the wise should worship all the gods. Fever and the like, and diseases of the glands, are held to be affliction of the adhyatmika kind."
+},
+{
+"n": 101,
+"hi": "पिशाच, सियार आदि के दिखने पर, बाँबी आदि के निकल आने पर, और अचानक गोह आदि जन्तुओं के गिरने पर भी,",
+"en": "When pishachas, jackals and the like appear, when anthills and the like spring up, and when creatures such as monitor lizards suddenly fall,"
+},
+{
+"n": 102,
+"hi": "घर में कछुआ, साँप, दुष्ट स्त्री या दुर्जन के दिखने पर, और वृक्ष, स्त्री, गाय आदि के प्रसव के विषय में भी,",
+"en": "when a tortoise, a snake, a wicked woman or a wicked person is seen in the house, and also in matters of the bearing of trees, women, cows and the like,"
+},
+{
+"n": 103,
+"hi": "आने वाला दुःख आ पहुँचता है, इसलिए ये भौतिक बाधाएँ मानी गई हैं। अपवित्र वस्तु का गिरना और बिजली का गिरना, तथा महामारी,",
+"en": "future sorrow draws near; therefore these are held to be of the bhautika kind. The fall of impure matter and of lightning, and likewise great pestilence,"
+},
+{
+"n": 104,
+"hi": "ज्वर की महामारी, हैजा, गायों की महामारी और चेचक; जन्म-नक्षत्र में ग्रहों की संक्रान्ति और अपनी राशि में ग्रहों के योग,",
+"en": "epidemic fever, cholera, cattle plague and smallpox; the transit of planets through one's birth star and conjunctions of planets in one's own sign,"
+},
+{
+"n": 105,
+"hi": "और बुरे स्वप्न देखना आदि आधिदैविक बाधाएँ मानी गई हैं। शव, चाण्डाल या पतित के स्पर्श के बाद घर के भीतर जाने पर,",
+"en": "and the seeing of bad dreams and so on are held to be of the adhidaivika kind. When one has gone inside the house after touching a corpse, a chandala or a fallen person,"
+},
+{
+"n": 106,
+"hi": "आने वाले दुःख की सूचना देने वाली ऐसी घटना होने पर बुद्धिमान उस दोष की शान्ति के लिए शान्तियज्ञ करे।",
+"en": "when any such thing arises that foretells future sorrow, the wise should perform a peace-sacrifice to pacify that fault."
+},
+{
+"n": 107,
+"hi": "देवालय में, गोशाला में, चैत्य में अथवा घर के आँगन में, दो हाथ की ऊँची और भली-भाँति सजाई हुई वेदी पर,",
+"en": "In a temple, a cowshed, a shrine or the courtyard of a house, on a raised platform two cubits in size and well adorned,"
+},
+{
+"n": 108,
+"hi": "एक भार धान रखकर और उसे फैलाकर, बीच में कमल बनाए और उसी प्रकार दिशाओं में भी बनाए।",
+"en": "one should set down a load of paddy and spread it out, then draw a lotus in the middle and likewise in the directions."
+},
+{
+"n": 109,
+"hi": "धागे से लपेटे हुए और नए गुग्गुल की धूप दिए हुए बड़े कलश को बीच में स्थापित करके, उसी प्रकार दिशाओं में भी कलश रखे।",
+"en": "A great pot, wound with thread and fumigated with fresh guggulu incense, should be placed in the middle, and pots should likewise be set in the directions."
+},
+{
+"n": 110,
+"hi": "आठों दिशाओं में डंठल सहित आम के पल्लव, कूर्च आदि से युक्त कलशों को मन्त्र से पवित्र किए हुए और पाँच द्रव्यों से युक्त जल से भरे।",
+"en": "In the eight directions, the pots with stalked mango sprays, bunches of sacred grass and the like should be filled with water purified by mantra and mixed with the five substances."
+},
+{
+"n": 111,
+"hi": "उनमें नीलम आदि नौ रत्न क्रम से डाले। बुद्धिमान, कर्म जानने वाले आचार्य का पत्नी सहित वरण करे।",
+"en": "The nine gems, beginning with sapphire, should be dropped in, in order. The wise should choose a preceptor who knows the rites, together with his wife."
+},
+{
+"n": 112,
+"hi": "विष्णु की और इन्द्र आदि की स्वर्ण-प्रतिमाएँ उनमें रखे। शिर सहित बीच के कलश में विष्णु का आवाहन करके पूजा करे।",
+"en": "Golden images of Vishnu and of Indra and the others should be placed in them. In the central pot, with its top in place, one should invoke Vishnu and worship him."
+},
+{
+"n": 113,
+"hi": "पूर्व आदि दिशाओं में अपने-अपने मन्त्र से, उनके नाम के चतुर्थी रूप के अन्त में 'नमः' लगाकर, इन्द्र आदि का क्रम से पूजन करे।",
+"en": "In the east and the other directions one should worship Indra and the others in order, each with the proper mantra — the name in the dative case, ending with 'namah'."
+},
+{
+"n": 114,
+"hi": "आवाहन आदि सब कुछ आचार्य से ही कराए। आचार्य और ऋत्विजों के साथ उन मन्त्रों का सौ बार जप करे।",
+"en": "The invocation and all the rest should be done through the preceptor alone. Together with the preceptor and the officiating priests, one should recite those mantras a hundred times."
+},
+{
+"n": 115,
+"hi": "हे बुद्धिमानो! जप के अन्त में कलश के पश्चिम भाग में होम करे — करोड़, लाख, हजार अथवा एक सौ आठ आहुतियाँ।",
+"en": "O wise ones, at the end of the recitation one should perform the fire-offering on the western side of the pot — a crore, a lakh, a thousand, or a hundred and eight oblations."
+},
+{
+"n": 116,
+"hi": "एक दिन, नौ दिन अथवा एक मण्डल तक, समय और स्थान के अनुसार जैसा उचित हो, वैसा करे।",
+"en": "For one day, for nine days, or for a full mandala period, one should do it as is fitting, according to time and place."
+},
+{
+"n": 117,
+"hi": "शान्ति के लिए शमी का होम और आजीविका के लिए पलाश का होम है। समिधा, अन्न और घी रूपी द्रव्यों से, नाम से अथवा मन्त्र से हवन करे।",
+"en": "The offering with shami wood is for peace, and that with palasha for livelihood. One should offer oblations of fuel-sticks, food and ghee, with the name or with the mantra."
+},
+{
+"n": 118,
+"hi": "आरम्भ में जिस द्रव्य का प्रयोग किया हो, क्रिया के अन्त तक उसी का प्रयोग करे। अन्तिम दिन पुण्याहवाचन कराकर जल से प्रोक्षण करे।",
+"en": "The substance used at the beginning should be used until the end of the rite. On the final day, after having the benediction of the auspicious day recited, one should sprinkle with water."
+},
+{
+"n": 119,
+"hi": "इसके बाद जितनी आहुतियाँ दी हों, उतनी संख्या में ब्राह्मणों को भोजन कराए। हे बुद्धिमानो! आचार्य और ऋत्विज हविष्य अन्न खाने वाले हों।",
+"en": "Afterwards one should feed brahmins equal in number to the oblations. O wise ones, the preceptor and the officiating priests should eat only sacrificial food."
+},
+{
+"n": 120,
+"hi": "सब होमों के अन्त में सूर्य आदि ग्रहों का पूजन करके ऋत्विजों को क्रम से नौ रत्नों की दक्षिणा दे।",
+"en": "At the end of all the fire-offerings, having worshipped the planets beginning with the Sun, one should give the officiating priests their fee of the nine gems, in order."
+},
+{
+"n": 121,
+"hi": "उसके बाद दस दान करे और फिर भूरिदान करे — उपनीत बालकों को, गृहस्थों को और वनवासियों को धन दे,",
+"en": "Then one should make the ten gifts, and after that the abundant gift — wealth to boys who have been initiated, to householders and to forest-dwellers,"
+},
+{
+"n": 122,
+"hi": "कन्याओं को, सधवा स्त्रियों को और उसके बाद विधवाओं को। यज्ञ की समस्त सामग्री आचार्य को अर्पित कर दे।",
+"en": "to maidens, to women with living husbands, and after that to widows. All the implements of the rite should be presented to the preceptor."
+},
+{
+"n": 123,
+"hi": "उत्पातों और महामारियों के दुःख के स्वामी यम कहे गए हैं। इसलिए यम की प्रसन्नता के लिए कालदान दिलाए।",
+"en": "Yama is remembered as the lord of the sorrow of calamities and plagues. Therefore, to please Yama, one should have the gift of Kala given."
+},
+{
+"n": 124,
+"hi": "सौ निष्क से अथवा दस निष्क से पाश और अंकुश धारण किए हुए पुरुष-रूप काल की प्रतिमा बनवाए।",
+"en": "With a hundred nishkas, or else with ten nishkas, one should have Kala made in human form, holding a noose and a goad."
+},
+{
+"n": 125,
+"hi": "उस स्वर्ण-प्रतिमा का दक्षिणा सहित दान करे। उसके बाद पूर्ण आयु की प्राप्ति के लिए तिल का दान करे।",
+"en": "That golden image should be given away together with a fee. Then one should give sesame, to secure a full span of life."
+},
+{
+"n": 126,
+"hi": "रोग की निवृत्ति के लिए घी में अपना प्रतिबिम्ब देखकर उसका दान करे। हजार ब्राह्मणों को भोजन कराए; दरिद्र हो तो सौ को ही।",
+"en": "To remove disease, one should make the gift of ghee into which one has gazed. One should feed a thousand brahmins, or a hundred if one is poor."
+},
+{
+"n": 127,
+"hi": "धन न होने पर दरिद्र अपनी शक्ति के अनुसार करे। भूत आदि की शान्ति के लिए भैरव की महापूजा करे।",
+"en": "A poor man without means should do what he can. To pacify spirits and the like, one should perform the great worship of Bhairava."
+},
+{
+"n": 128,
+"hi": "अन्त में शिव का महाभिषेक और नैवेद्य कराए। इसके बाद भूरिभोजन के रूप में ब्राह्मणों को भोजन कराए।",
+"en": "At the end one should have the great ablution and food-offering made to Shiva. Afterwards one should feed brahmins with an abundant feast."
+},
+{
+"n": 129,
+"hi": "इस प्रकार किए गए यज्ञ से दोषों की शान्ति प्राप्त होती है। यह शान्तियज्ञ प्रतिवर्ष फाल्गुन मास में करे।",
+"en": "By a sacrifice performed in this way one obtains the pacification of faults. This peace-sacrifice should be performed every year in the month of Phalguna."
+},
+{
+"n": 130,
+"hi": "अशुभ दर्शन आदि होने पर तुरन्त, एक मास के भीतर ही, इसे करे। महापाप आदि हो जाने पर भैरव का पूजन करे।",
+"en": "When an ill-omened sight or the like occurs, it should be done at once, within a month. When a great sin or the like has been incurred, one should worship Bhairava."
+},
+{
+"n": 131,
+"hi": "महान रोग उत्पन्न होने पर फिर से संकल्प करे। सब कुछ के अभाव में दरिद्र दीपदान करे।",
+"en": "When a grave illness arises, one should make the resolve again. A poor man who lacks everything should make the gift of a lamp."
+},
+{
+"n": 132,
+"hi": "उसमें भी असमर्थ हो तो स्नान करके जो कुछ बन पड़े, दान करे। मन्त्र सहित सूर्य को एक सौ आठ बार नमस्कार करे,",
+"en": "If unable to do even that, he should bathe and give whatever he can. He should bow to the Sun with the mantra a hundred and eight times,"
+},
+{
+"n": 133,
+"hi": "अथवा बुद्धिमान हजार, दस हजार, लाख या करोड़ नमस्कार कराए। नमस्कार रूपी आत्मयज्ञ से सब देवता सन्तुष्ट होते हैं।",
+"en": "or the wise should have it done a thousand, ten thousand, a lakh or a crore times. By the self-sacrifice that is salutation, all the deities are pleased."
+},
+{
+"n": 134,
+"hi": "मेरी बुद्धि आपके स्वरूप में अर्पित है; आपसे रहित शून्य में वह नहीं रमती। हमारी जो अहंता है, वह आपके दर्शन होने पर छूट गई है।",
+"en": "My mind is offered to your form; it finds no delight in what is empty of you. And the sense of 'I' that is ours is cast off when you are seen."
+},
+{
+"n": 135,
+"hi": "हे प्रभो! मैं अपनी देह से नम्र हूँ; आप महान हैं। मेरा स्वरूप शून्य नहीं है; अब मैं आपका दास हूँ।",
+"en": "I bow with my body; O Lord, you are great. My nature is not void; I am now your servant."
+},
+{
+"n": 136,
+"hi": "यथायोग्य नमस्कार रूपी आत्मयज्ञ करे। इसके बाद यहाँ शिव को नैवेद्य अर्पित करके ताम्बूल अर्पित करे।",
+"en": "One should perform the salutation, the sacrifice of oneself, as is fitting. Then, having offered food to Shiva here, one should bring betel."
+},
+{
+"n": 137,
+"hi": "शिव की प्रदक्षिणा स्वयं एक सौ आठ बार करे; हजार, दस हजार, लाख या करोड़ दूसरे से कराए।",
+"en": "One should oneself circumambulate Shiva a hundred and eight times; a thousand, ten thousand, a lakh or a crore one may have done by another."
+},
+{
+"n": 138,
+"hi": "शिव की प्रदक्षिणा से समस्त पातक क्षण भर में नष्ट हो जाता है। दुःख का मूल रोग है और रोग का मूल पातक है।",
+"en": "By circumambulating Shiva all sin perishes in an instant. The root of sorrow is disease, and the root of disease is sin."
+},
+{
+"n": 139,
+"hi": "पापों का निवारण धर्म से ही बताया गया है। शिव के उद्देश्य से किया गया धर्म पापों को दूर करने में समर्थ है।",
+"en": "The removal of sins is declared to be by dharma alone. Dharma performed with Shiva in view is able to remove sin."
+},
+{
+"n": 140,
+"hi": "शिव के धर्मों में प्रदक्षिणा प्रधान कही गई है। जप-रूप प्रणव ही क्रिया के द्वारा प्रदक्षिणा है।",
+"en": "Among the dharmas of Shiva, circumambulation is said to be the chief. The Pranava in the form of recitation is, through action, circumambulation."
+},
+{
+"n": 141,
+"hi": "जन्म और मरण का द्वन्द्व मायाचक्र कहा गया है। शिव का वह मायाचक्र ही बलिपीठ कहलाता है।",
+"en": "The pair of birth and death is called the wheel of maya. That wheel of Shiva's maya is called the altar of offerings."
+},
+{
+"n": 142,
+"hi": "बलिपीठ से आरम्भ करके प्रदक्षिणा के क्रम से, एक-एक पग चलते हुए फिर बलिपीठ पर पहुँचे।",
+"en": "Starting from the altar of offerings and moving clockwise, going step after step, one should come again to the altar of offerings."
+},
+{
+"n": 143,
+"hi": "उसके बाद नमस्कार करे; इसी को प्रदक्षिणा कहा गया है। निकलना जन्म की प्राप्ति है और नमस्कार आत्म-समर्पण है।",
+"en": "Then one should make salutation; this is called circumambulation. Setting out is the taking of birth, and the salutation is the surrender of oneself."
+},
+{
+"n": 144,
+"hi": "जन्म और मरण का द्वन्द्व शिव की माया को समर्पित है। जिसने इस द्वन्द्व को शिव की माया को अर्पित कर दिया, वह फिर उसका भागी नहीं होता।",
+"en": "The pair of birth and death is surrendered to Shiva's maya. One who has surrendered this pair to Shiva's maya does not become subject to it again."
+},
+{
+"n": 145,
+"hi": "जब तक देह है और वह क्रिया के अधीन है, तब तक वह जीव बद्ध कहलाता है। तीनों देहों को वश में कर लेने पर बुद्धिमान उसे मोक्ष कहते हैं।",
+"en": "As long as there is a body and he is subject to action, that jiva is called bound. When the three bodies are mastered, the wise call it liberation."
+},
+{
+"n": 146,
+"hi": "मायाचक्र के प्रणेता परम कारण शिव ही हैं। शिव की माया को अर्पित किए गए द्वन्द्व को शिव मिटा देते हैं।",
+"en": "Shiva, the supreme cause, is the one who sets the wheel of maya in motion. The pair surrendered to Shiva's maya Shiva himself wipes away."
+},
+{
+"n": 147,
+"hi": "शिव के द्वारा रचे गए द्वन्द्व को उन्हीं को समर्पित कर दे। हे बुद्धिमानो! प्रदक्षिणा और नमस्कार को शिव का अत्यन्त प्रिय जानिए।",
+"en": "The pair fashioned by Shiva should be surrendered to him alone. O wise ones, know that circumambulation and salutation are most dear to Shiva."
+},
+{
+"n": 148,
+"hi": "परमात्मा शिव की प्रदक्षिणा और नमस्कार तथा सोलह उपचारों से की गई पूजा फल देने वाली है।",
+"en": "Circumambulations and salutations of Shiva, the Supreme Self, and worship performed with the sixteen services, bear fruit."
+},
+{
+"n": 149,
+"hi": "पृथ्वी पर ऐसा कोई पातक नहीं है, जो प्रदक्षिणा से नष्ट न हो सके। इसलिए प्रदक्षिणा से ही सब पापों का नाश करे।",
+"en": "There is no sin on earth that cannot be destroyed by circumambulation. Therefore one should destroy all sin by circumambulation alone."
+},
+{
+"n": 150,
+"hi": "शिव-पूजा में तत्पर, मौन रहने वाला और सत्य आदि गुणों से युक्त व्यक्ति क्रिया, तप, जप, ज्ञान और ध्यान में से एक-एक का आचरण करे।",
+"en": "One devoted to the worship of Shiva, silent and endowed with truth and the other virtues, should practise each one of rite, austerity, recitation, knowledge and meditation."
+},
+{
+"n": 151,
+"hi": "ऐश्वर्य, दिव्य देह, ज्ञान, अज्ञान का नाश और शिव का सान्निध्य — ये क्रिया आदि के फल हैं।",
+"en": "Lordship, a divine body, knowledge, the destruction of ignorance and nearness to Shiva — these are the fruits of rite and the rest."
+},
+{
+"n": 152,
+"hi": "इन्हें करने से, अन्धकार के हट जाने और जन्म के मिट जाने के कारण, मनुष्य फल पाता है, मानो ये ज्ञानी की बुद्धि से उत्पन्न हुए हों।",
+"en": "By performing them one attains the fruit, through the removal of darkness and the wiping away of birth, as though these were produced by the understanding of a knower."
+},
+{
+"n": 153,
+"hi": "शिवभक्त देश, काल, देह और धन के अनुसार, जैसा उचित हो, क्रिया आदि का अनुष्ठान करे।",
+"en": "A devotee of Shiva should perform rite and the rest as is fitting, in accordance with place, time, body and wealth."
+},
+{
+"n": 154,
+"hi": "बुद्धिमान व्यक्ति न्याय से कमाए हुए उत्तम धन से शिव के स्थान में निवास करे — जीव-हिंसा आदि से रहित और अत्यधिक क्लेश से मुक्त रहकर।",
+"en": "The wise should dwell in a place sacred to Shiva, living on good wealth justly earned, free from the harming of living beings and without excessive hardship."
+},
+{
+"n": 155,
+"hi": "पंचाक्षर मन्त्र से अभिमन्त्रित जल और अन्न को सुखदायक जानते हैं। अथवा कहते हैं कि दरिद्र के लिए भिक्षा का अन्न ज्ञान देने वाला होता है।",
+"en": "Water and food over which the five-syllabled mantra has been recited are known to bring happiness. Or, they say, for a poor man food obtained as alms bestows knowledge."
+},
+{
+"n": 156,
+"hi": "शिवभक्त का भिक्षान्न शिवभक्ति को बढ़ाने वाला है। शिवयोगी भिक्षान्न को 'शम्भु-सत्र' कहते हैं।",
+"en": "Alms-food increases a Shiva devotee's devotion to Shiva. The yogis of Shiva call alms-food 'Shambhu's sacrificial feast'."
+},
+{
+"n": 157,
+"hi": "जिस किसी भी उपाय से, पृथ्वी पर जहाँ कहीं भी, सदा शुद्ध अन्न खाने वाला और मौन रहने वाला रहस्य को प्रकट न करे।",
+"en": "By whatever means and wherever on earth, always eating pure food and keeping silent, one should not reveal the secret."
+},
+{
+"n": 158,
+"hi": "भक्तों के सामने शिव की महिमा ही प्रकट करे। शिव-मन्त्र का रहस्य शिव ही जानते हैं, दूसरा नहीं।",
+"en": "To devotees one should reveal only the greatness of Shiva. The secret of Shiva's mantra Shiva alone knows, and no other."
+},
+{
+"n": 159,
+"hi": "शिवभक्त सदा शिवलिंग का आश्रय लेकर निवास करे। हे भूदेवो! स्थाणु लिंग के आश्रय से ही मनुष्य स्थाणु हो जाता है।",
+"en": "A devotee of Shiva should always dwell in dependence on the Shiva linga. O gods on earth, by resorting to the fixed linga one becomes Sthanu himself."
+},
+{
+"n": 160,
+"hi": "चर लिंग की पूजा से मनुष्य निश्चय ही क्रमशः मुक्त हो जाता है। उत्तम साध्य और साधन सब संक्षेप में कह दिया गया,",
+"en": "By worship of the movable linga one surely becomes liberated by stages. The excellent goal and the means have all been told in brief —"
+},
+{
+"n": 161,
+"hi": "जिसे पूर्वकाल में व्यास ने कहा था और जिसे मैंने पहले सुना था। आपका और हमारा कल्याण हो; शिव में वह भक्ति दृढ़ हो।",
+"en": "what Vyasa declared of old and what I heard long ago. May there be good fortune for you and for us; may that devotion to Shiva be firm."
+},
+{
+"n": 162,
+"hi": "हे बुद्धिमानो! जो मनुष्य इस अध्याय को सदा पढ़ता है और जो सुनता है, वह शिव की कृपा से शिव-ज्ञान प्राप्त करता है।",
+"en": "O wise ones, the man who always reads this chapter, and he who hears it, obtains the knowledge of Shiva by the grace of Shiva."
+}
+]
+}

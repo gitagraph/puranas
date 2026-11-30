@@ -1,0 +1,316 @@
+{
+"chapter": 15,
+"title_hi": "देवयज्ञ आदि में देश, काल और पात्र का वर्णन",
+"title_en": "Place, Time and Worthy Recipients in Deva-yajna and Other Rites",
+"summary_hi": "ऋषियों के पूछने पर सूत बताते हैं कि देवयज्ञ आदि कर्मों में कौन-सा स्थान, कौन-सा समय और कौन-सा पात्र कितना फल देता है। इसके बाद वे दान के पात्र, दशांग अन्नदान, द्रव्य की शुद्धता, गौ आदि बारह दानों के फल और वाणी तथा शरीर से होने वाले यजन का वर्णन करते हैं। अंत में कहा गया है कि ईश्वर को अर्पण करने की बुद्धि से किया गया कर्म मोक्ष देता है।",
+"summary_en": "Asked by the sages, Suta explains how much fruit each place, time and recipient yields in rites such as the deva-yajna. He then describes worthy recipients of gifts, the ten-limbed gift of food, the purity of wealth, the fruits of the twelve gifts beginning with the cow, and worship done by speech and by the body. The chapter ends by saying that an act done with the thought of offering it to the Lord yields liberation.",
+"verses": [
+{
+"n": 1,
+"speaker_hi": "ऋषियों ने कहा",
+"speaker_en": "The sages said",
+"hi": "हे सूत, सब अर्थों को जानने वालों में श्रेष्ठ! देश आदि का क्रम से वर्णन कीजिए। सूत ने कहा — देवयज्ञ आदि कर्मों में शुद्ध घर समान फल देने वाला है।",
+"en": "O Suta, best among those who know all matters, tell us in order about place and the rest. Suta said: In rites such as the deva-yajna, a pure house yields the ordinary, equal fruit."
+},
+{
+"n": 2,
+"hi": "उससे दस गुना फल गोशाला में, उससे दस गुना जल के किनारे, और उससे दस गुना बिल्व, तुलसी और पीपल की जड़ के पास मिलता है।",
+"en": "A cowshed yields ten times that; the bank of a body of water ten times more; and the foot of a bilva, tulsi or ashvattha tree ten times more again."
+},
+{
+"n": 3,
+"hi": "उससे अधिक देवालय को जानना चाहिए, उससे दस गुना तीर्थ का तट, उससे दस गुना नदी का तट और उससे दस गुना तीर्थ-नदी का तट है।",
+"en": "Greater than that, know, is a temple; ten times more is the shore of a sacred bathing place; ten times more the bank of a river; and ten times more the bank of a sacred river."
+},
+{
+"n": 4,
+"hi": "उससे दस गुना फल सप्तगंगा नदियों के तीर्थ में होता है। गंगा, गोदावरी, कावेरी, ताम्रपर्णी,",
+"en": "Ten times greater than that is a sacred place on the seven Ganga rivers. The Ganga, Godavari, Kaveri, Tamraparni,"
+},
+{
+"n": 5,
+"hi": "सिन्धु, सरयू और रेवा — ये सात गंगाएँ कही गई हैं। उससे दस गुना फल समुद्र के तट पर और उससे दस गुना पर्वत के शिखर पर होता है।",
+"en": "the Sindhu, Sarayu and Reva — these are declared to be the seven Gangas. Ten times more than that is the seashore, and ten times more again a mountain peak."
+},
+{
+"n": 6,
+"hi": "सबसे अधिक फल देने वाला वह स्थान जानना चाहिए जहाँ मन रम जाए। सतयुग में यज्ञ, दान आदि का पूरा फल जानना चाहिए।",
+"en": "But the place where the mind takes delight should be known as greater than all. In the Krita age, sacrifice, giving and the like are known to yield their full fruit."
+},
+{
+"n": 7,
+"hi": "त्रेतायुग में तीन चौथाई और द्वापर में सदा आधा फल माना गया है। कलियुग में एक चौथाई जानना चाहिए, और कलि का आधा बीत जाने पर उससे भी एक चौथाई कम।",
+"en": "In the Treta age it is three quarters, and in the Dvapara it is always held to be half. In the Kali age it is a quarter, and in the latter half of Kali a quarter less than that."
+},
+{
+"n": 8,
+"hi": "हे विद्वानो! शुद्ध आत्मा वाले पुरुष के लिए शुद्ध दिन समान फल देने वाला पुण्यकाल माना गया है। सूर्य की संक्रान्ति में उससे दस गुना फल जानना चाहिए।",
+"en": "O wise ones, for a man of pure soul a pure day is known as a holy time yielding the ordinary, equal fruit. Ten times that should be known at the Sun's passage into a new sign."
+},
+{
+"n": 9,
+"hi": "विषुव में उससे दस गुना, अयन में उससे दस गुना, मकर संक्रान्ति में उससे दस गुना और चन्द्रग्रहण में उससे दस गुना फल कहा गया है।",
+"en": "At the equinox it is ten times that; at the solstice ten times that; at the Sun's entry into Capricorn ten times that; and at a lunar eclipse ten times that."
+},
+{
+"n": 10,
+"hi": "उससे भी अधिक सूर्यग्रहण में पूर्ण फल होता है; उसे उत्तम काल माना गया है। जगत्-रूप सूर्य का विष से संयोग होने के कारण वह समय रोग देने वाला होता है।",
+"en": "Beyond that, at a solar eclipse the fruit is complete; it is known as the best of times. Because the Sun, whose form is the universe, is then joined with poison, that time brings disease."
+},
+{
+"n": 11,
+"hi": "इसलिए उस विष की शान्ति के लिए स्नान, दान और जप करना चाहिए। विष की शान्ति का समय होने के कारण वह काल पुण्य देने वाला माना गया है।",
+"en": "Therefore, to pacify that poison, one should bathe, give gifts and perform japa. Because it is the time for pacifying the poison, that time is held to bestow merit."
+},
+{
+"n": 12,
+"hi": "जन्म-नक्षत्र के दिन और व्रत की समाप्ति पर सूर्यग्रहण के समान फल माना गया है। महापुरुषों के संग का समय करोड़ों सूर्यग्रहणों के समान माना गया है।",
+"en": "The day of one's birth star and the completion of a vow are known to be equal to a solar eclipse. The time spent in the company of great souls is known to equal ten million solar eclipses."
+},
+{
+"n": 13,
+"hi": "तप में निष्ठा रखने वाले, ज्ञान में निष्ठा रखने वाले, योगी और यति — ये ही पूजा के पात्र हैं और पापों के नाश का कारण हैं।",
+"en": "Those devoted to austerity, those devoted to knowledge, yogis and ascetics — these are the worthy recipients of worship and the cause of the destruction of sins."
+},
+{
+"n": 14,
+"hi": "अथवा जिसने गायत्री का चौबीस लाख जप किया हो, वह ब्राह्मण पात्र होता है, जो सम्पूर्ण फल और भोग देने वाला है।",
+"en": "Or a Brahmin who has completed two million four hundred thousand repetitions of the Gayatri is a worthy recipient, one who bestows the full fruit and enjoyment."
+},
+{
+"n": 15,
+"hi": "'पतन से बचाता है' — इसी अर्थ में शास्त्र में 'पात्र' शब्द का प्रयोग होता है। दाता को पातक से बचाने के कारण वह 'पात्र' कहलाता है।",
+"en": "The word 'patra' is used in the scriptures in the sense of 'that which protects from falling'. Because he protects the giver from sin, he is called a 'patra', a worthy recipient."
+},
+{
+"n": 16,
+"hi": "गाने वाले को पतन से बचाती है, इसलिए वह 'गायत्री' कहलाती है। जैसे इस लोक में धनहीन व्यक्ति दूसरे को धन नहीं दे सकता,",
+"en": "She protects the one who chants her from falling, and so she is called 'Gayatri'. Just as in this world a man without wealth cannot give wealth to another,"
+},
+{
+"n": 17,
+"hi": "और जो यहाँ धनवान है वही दूसरे को धन देता है, वैसे ही जो स्वयं शुद्ध और पवित्र आत्मा वाला है, वही मनुष्यों की रक्षा करने योग्य है।",
+"en": "and only he who has wealth here gives wealth to another, so only one who is himself pure and of purified soul is able to protect men."
+},
+{
+"n": 18,
+"hi": "गायत्री के जप से शुद्ध हुआ ब्राह्मण ही शुद्ध ब्राह्मण कहलाता है। इसलिए दान, जप, होम, पूजा और सभी कर्मों में",
+"en": "One purified by the repetition of the Gayatri is called a pure Brahmin. Therefore in giving, in japa, in fire offerings, in worship and in all rites,"
+},
+{
+"n": 19,
+"hi": "दान ग्रहण करने और रक्षा करने के लिए वही ब्राह्मण पात्र होने योग्य है। अन्न का पात्र तो भूखा प्राणी है, चाहे वह स्त्री हो या पुरुष।",
+"en": "such a Brahmin deserves to be the recipient, both for the giving of gifts and for protection. For food, the worthy recipient is whoever is hungry, whether woman or man."
+},
+{
+"n": 20,
+"hi": "श्रेष्ठ और एकाग्र चित्त वाले ब्राह्मण को उचित समय पर बुलाकर उसके लिए उत्तम ज्ञान देने वाले वचन या धन देना अभीष्ट फल देने वाला है।",
+"en": "Inviting an excellent, well-composed Brahmin at the proper time and giving him good, instructive words or wealth for his need grants what one desires."
+},
+{
+"n": 21,
+"hi": "जिसे इच्छा हो उसे दिया गया दान सम्पूर्ण फल देने वाला माना गया है। जो माँगने के बाद दिया जाता है, वह आधा फल देने वाला माना गया है।",
+"en": "A gift given to one who desires it is known to yield the full fruit. What is given after being asked for is known to yield half the fruit."
+},
+{
+"n": 22,
+"hi": "जो सेवक को दिया जाता है, वह चौथाई फल देने वाला माना गया है। हे श्रेष्ठ द्विजो! जो केवल जाति से ब्राह्मण है और दीन वृत्ति वाला है,",
+"en": "What is given to a servant is known to yield a quarter of the fruit. O best of the twice-born, to one who is a Brahmin by birth alone and of poor livelihood,"
+},
+{
+"n": 23,
+"hi": "उसे दिया गया धन भूलोक में दस वर्ष तक भोग देता है। वेद से युक्त ब्राह्मण को दिया गया धन स्वर्ग में दस वर्ष तक भोग देता है।",
+"en": "wealth given yields enjoyment on earth for ten years. Given to a Brahmin endowed with the Vedas, it yields enjoyment in heaven for ten years."
+},
+{
+"n": 24,
+"hi": "गायत्री-जप से युक्त ब्राह्मण को दिया गया दान सत्यलोक में दस वर्ष तक भोग देता है। विष्णुभक्त ब्राह्मण को दिया गया दान वैकुण्ठ देने वाला माना गया है।",
+"en": "Given to one devoted to the repetition of the Gayatri, it yields enjoyment in Satyaloka for ten years. What is given to a Brahmin who is a devotee of Vishnu is known to bestow Vaikuntha."
+},
+{
+"n": 25,
+"hi": "शिवभक्त ब्राह्मण को दिया गया दान कैलास देने वाला माना गया है। उन-उन लोकों के भोग के लिए सभी को दान देना अभीष्ट है।",
+"en": "What is given to a Brahmin who is a devotee of Shiva is known to bestow Kailasa. Giving to all of these is approved for the enjoyment of those respective worlds."
+},
+{
+"n": 26,
+"hi": "जो मनुष्य रविवार को ब्राह्मण को दशांग अन्न देता है, वह अगले जन्म में दस वर्ष तक आरोग्य पाता है।",
+"en": "A man who gives the ten-limbed gift of food to a Brahmin on a Sunday obtains ten years of good health in his next birth."
+},
+{
+"n": 27,
+"hi": "बहुत सम्मान करना, बुलाना, तेल-मालिश, चरणों की सेवा, वस्त्र, गन्ध आदि से पूजन, घी, पुए और रस से युक्त भोजन,",
+"en": "Showing great honour, the invitation, anointing with oil, attending to the feet, clothing, worship with fragrances and the like, food crowned with ghee, sweet cakes and juices,"
+},
+{
+"n": 28,
+"hi": "छह रसों वाले व्यंजन, ताम्बूल, उसके बाद दक्षिणा, नमस्कार और विदा के समय पीछे-पीछे जाना — यह दशांग उत्तम अन्नदान है।",
+"en": "dishes of the six tastes, betel followed by a gift of money, salutation, and accompanying the guest as he departs — this is the ten-limbed gift of good food."
+},
+{
+"n": 29,
+"hi": "जो मनुष्य रविवार को दस ब्राह्मणों को दशांग अन्न देता है, वह सौ वर्ष तक आरोग्य पाता है।",
+"en": "A man who gives the ten-limbed gift of food to ten Brahmins on a Sunday obtains a hundred years of good health."
+},
+{
+"n": 30,
+"hi": "सोमवार आदि दिनों में अन्नदान का फल उस-उस वार के गुण के अनुसार अगले जन्म में भूलोक में मिलता है, ऐसा जानना चाहिए।",
+"en": "On Monday and the other days, the fruit of the gift of food accords with the quality of each day, and is to be known as coming on earth in the next birth."
+},
+{
+"n": 31,
+"hi": "सातों वारों में दस ब्राह्मणों को दशांग अन्न देकर मनुष्य सौ वर्ष तक आरोग्य आदि पाता है।",
+"en": "Having given the ten-limbed food to ten Brahmins on all seven days of the week, one obtains good health and the rest for a hundred years."
+},
+{
+"n": 32,
+"hi": "इसी प्रकार रविवार को सौ ब्राह्मणों को अन्न देने वाला मनुष्य शिवलोक में हजार वर्ष तक आरोग्य पाता है।",
+"en": "In the same way, a man who gives to a hundred Brahmins on a Sunday obtains a thousand years of good health in the world of Shiva."
+},
+{
+"n": 33,
+"hi": "इसी तरह हजार ब्राह्मणों को देकर वह दस हजार वर्ष तक उसे पाता है। विद्वान को सोमवार आदि वारों में भी इसी प्रकार जानना चाहिए।",
+"en": "Having given likewise to a thousand, he obtains it for ten thousand years. The wise should understand the same for Monday and the other days."
+},
+{
+"n": 34,
+"hi": "रविवार को गायत्री से पवित्र चित्त वाले हजार ब्राह्मणों को अन्न देकर मनुष्य सत्यलोक में आरोग्य आदि पाता है।",
+"en": "Having given food on a Sunday to a thousand whose minds are purified by the Gayatri, one obtains good health and the rest in Satyaloka."
+},
+{
+"n": 35,
+"hi": "इसी प्रकार दस हजार को अन्न देकर वह विष्णुलोक में और लाख को अन्न देकर रुद्रलोक में उसे पाता है।",
+"en": "Having given likewise to ten thousand, he obtains it in the world of Vishnu; and having given food to a hundred thousand, he obtains it in the world of Rudra."
+},
+{
+"n": 36,
+"hi": "विद्या चाहने वाले मनुष्यों को बालकों को ब्रह्मा मानकर दान देना चाहिए। पुत्र की कामना वाले मनुष्यों को युवकों को विष्णु मानकर देना चाहिए।",
+"en": "Men who seek learning should give to boys, regarding them as Brahma. Men who desire sons should give to young men, regarding them as Vishnu."
+},
+{
+"n": 37,
+"hi": "ज्ञान चाहने वाले मनुष्यों को वृद्धों को रुद्र मानकर देना चाहिए। बुद्धि की कामना वाले श्रेष्ठ मनुष्यों को बालिकाओं को भारती (सरस्वती) मानकर देना चाहिए।",
+"en": "Men who seek knowledge should give to old men, regarding them as Rudra. The best of men who desire intelligence should give to young girls, regarding them as Bharati (Sarasvati)."
+},
+{
+"n": 38,
+"hi": "भोग की कामना वाले श्रेष्ठ मनुष्यों को युवतियों को लक्ष्मी मानकर देना चाहिए। आत्मा को चाहने वाले लोगों को वृद्धाओं को पार्वती मानकर देना चाहिए।",
+"en": "The best of men who desire enjoyments should give to young women, regarding them as Lakshmi. Those who seek the Self should give to old women, regarding them as Parvati."
+},
+{
+"n": 39,
+"hi": "शिलवृत्ति और उञ्छवृत्ति से तथा गुरुदक्षिणा से कमाया हुआ धन शुद्ध द्रव्य कहा गया है; वह पूर्ण फल देने वाला माना गया है।",
+"en": "Wealth earned by gleaning ears of corn, by gleaning fallen grains, and through a teacher's fee is called pure wealth; it is known to yield the full fruit."
+},
+{
+"n": 40,
+"hi": "शुद्ध दान ग्रहण करने से मिले धन में से दिया गया द्रव्य मध्यम कहा जाता है। खेती और व्यापार से प्राप्त द्रव्य अधम कहा जाता है।",
+"en": "What is given out of wealth received through pure acceptance of gifts is called middling wealth. What comes from agriculture and trade is called the lowest wealth."
+},
+{
+"n": 41,
+"hi": "क्षत्रियों और वैश्यों के लिए क्रमशः शौर्य और व्यापार से कमाया हुआ धन उत्तम द्रव्य कहा गया है, और शूद्रों के लिए मजदूरी से कमाया हुआ।",
+"en": "For Kshatriyas and Vaishyas, wealth earned by valour and by trade respectively is called the best wealth; for Shudras, that earned by wages."
+},
+{
+"n": 42,
+"hi": "धर्म चाहने वाली स्त्रियों के लिए पिता और पति से मिला धन उत्तम द्रव्य है। गौ आदि बारह वस्तुओं को चैत्र आदि महीनों में क्रम से",
+"en": "For women who seek dharma, the best wealth is that which comes from the father and from the husband. The twelve things beginning with the cow, in the months beginning with Chaitra, in due order,"
+},
+{
+"n": 43,
+"hi": "अथवा किसी पुण्यकाल में सबको एक साथ, अभीष्ट की समृद्धि के लिए दान करना चाहिए। गौ, भूमि, तिल, सोना, घी, वस्त्र, धान्य, गुड़,",
+"en": "or all together at a holy time, should be given for the fulfilment of one's desires. A cow, land, sesame, gold, ghee, cloth, grain, jaggery,"
+},
+{
+"n": 44,
+"hi": "चाँदी, नमक, कूष्माण्ड (पेठा) और कन्या — ये बारह हैं। गोदान से, दी हुई गौ के गव्य पदार्थों और उपकारी गोबर से",
+"en": "silver, salt, ash gourd and a maiden — these are the twelve. By the gift of a cow, through the products of the cow that is given and through its beneficial dung,"
+},
+{
+"n": 45,
+"hi": "धन, धान्य आदि में रहने वाले पापों का निवारण होता है। जल, तेल आदि में रहने वाले पापों का निवारण गोमूत्र से होता है।",
+"en": "the sins that cling to wealth, grain and the like are removed. The sins that cling to water, oil and the like are removed by the cow's urine."
+},
+{
+"n": 46,
+"hi": "कायिक आदि तीनों प्रकार के पापों का निवारण दूध, दही और घी से होता है, और विद्वान को इन्हीं से उनकी पुष्टि भी जाननी चाहिए।",
+"en": "The three kinds of sin, beginning with the bodily, are removed by milk, curd and ghee; and the wise should know that nourishment too comes from these."
+},
+{
+"n": 47,
+"hi": "हे द्विजो! भूमि का दान इस लोक और परलोक में प्रतिष्ठा के लिए होता है। तिल का दान बल के लिए है और उसे सदा मृत्यु पर विजय देने वाला माना गया है।",
+"en": "O twice-born, the gift of land is for firm standing here and hereafter. The gift of sesame is for strength, and is always known to bring victory over death."
+},
+{
+"n": 48,
+"hi": "सोना जठराग्नि को बढ़ाने वाला और वीर्य देने वाला है। घी को पुष्टि करने वाला जानना चाहिए और वस्त्र को आयु देने वाला माना गया है।",
+"en": "Gold increases the digestive fire and gives vigour. Ghee should be known as nourishing, and cloth is known to give long life."
+},
+{
+"n": 49,
+"hi": "धान्य अन्न की समृद्धि के लिए है और गुड़ मधुर आहार देने वाला है। चाँदी वीर्य की वृद्धि के लिए और नमक छहों रसों की प्राप्ति के लिए है।",
+"en": "Grain is for abundance of food, and jaggery gives sweet food. Silver is for the increase of semen, and salt is for obtaining the six tastes."
+},
+{
+"n": 50,
+"hi": "ये सब दान सब प्रकार की समृद्धि के लिए हैं; कूष्माण्ड को पुष्टि देने वाला माना गया है। हे द्विजो! इस लोक और परलोक में सब भोगों की प्राप्ति कराने वाला",
+"en": "All of these are for every kind of prosperity; the ash gourd is known to give nourishment. O twice-born, that which brings the attainment of all enjoyments here and hereafter"
+},
+{
+"n": 51,
+"hi": "कन्यादान है, जो जीवन भर भोग देने वाला कहा गया है। कटहल, आम, कैथ आदि वृक्षों के फल,",
+"en": "is the gift of a maiden, which is said to give enjoyment for as long as one lives. The fruits of trees such as the jackfruit, mango and wood apple,"
+},
+{
+"n": 52,
+"hi": "केला आदि पौधों के फल, झाड़ियों में होने वाले फल, उड़द, मूँग आदि की उपज तथा शाक आदि,",
+"en": "the fruits of plants such as the banana, the fruits that grow on shrubs, the produce of black gram, green gram and the like, and vegetables and such,"
+},
+{
+"n": 53,
+"hi": "काली मिर्च, सरसों आदि और शाक की अन्य सामग्री — जिस ऋतु में जो फल तैयार हो, विद्वान को वही देना चाहिए।",
+"en": "pepper, mustard and the like, and the seasonings for vegetables — whatever produce is ready in whichever season, that the wise should give."
+},
+{
+"n": 54,
+"hi": "विद्वान को सदा कान आदि इन्द्रियों को तृप्त करने वाली वस्तुएँ देनी चाहिए। शब्द आदि दस भोगों के लिए दी गई वह तृप्ति दिशा आदि देवताओं को संतुष्ट करती है।",
+"en": "The wise should always give what gratifies the senses, beginning with the ear. Given for the ten enjoyments beginning with sound, it brings satisfaction to the deities beginning with the Directions."
+},
+{
+"n": 55,
+"hi": "वेद और शास्त्र को ग्रहण करके और गुरु के मुख से स्वयं समझकर 'कर्मों का फल होता है' — ऐसी बुद्धि आस्तिक्य कहलाती है।",
+"en": "Having taken up the Vedas and the scriptures and understood them for oneself from the mouth of a teacher, the conviction that actions bear fruit is called faith."
+},
+{
+"n": 56,
+"hi": "बन्धुओं या राजा के भय से जो बुद्धि होती है, वह श्रद्धा निम्न कोटि की है। जिसके पास कुछ भी न हो, वह दरिद्र वाणी से या कर्म से यजन करे।",
+"en": "The conviction that arises from fear of one's kinsmen or of the king is faith of a lesser kind. A poor man who lacks everything should worship by speech or by bodily action."
+},
+{
+"n": 57,
+"hi": "मन्त्र, स्तोत्र, जप आदि को वाचिक यजन जानना चाहिए। तीर्थयात्रा, व्रत आदि को कायिक यजन माना गया है।",
+"en": "Mantras, hymns of praise, japa and the like should be known as worship by speech. Pilgrimage, vows and the like are known as worship by the body."
+},
+{
+"n": 58,
+"hi": "किसी भी उपाय से, थोड़ा हो या बहुत, जो देवता को अर्पण करने की बुद्धि से किया जाता है, वह भोग देने वाला होता है।",
+"en": "By whatever means, whether little or much, what is done with the thought of offering it to the deity brings enjoyment."
+},
+{
+"n": 59,
+"hi": "तपस्या और दान — ये दोनों सदा करने चाहिए। अपने वर्ण के अनुरूप और गुणों से सुशोभित आश्रय देना चाहिए।",
+"en": "Austerity and giving should both always be practised. Shelter should be given, suited to one's own varna and adorned with good qualities."
+},
+{
+"n": 60,
+"hi": "विद्वानों द्वारा देवताओं की अत्यन्त तृप्ति के लिए दिया गया वह दान सब भोग देने वाला है। विद्वान इस लोक और परलोक में उत्तम जन्म और सदा भोग पाता है। ईश्वर को अर्पण करने की बुद्धि से करने पर वह मोक्ष का फल पाता है।",
+"en": "Given by the wise for the full satisfaction of the gods, it bestows all enjoyments. The wise man obtains an excellent birth and constant enjoyment here and hereafter. Doing it with the thought of offering it to the Lord, he obtains the fruit of liberation."
+},
+{
+"n": 61,
+"hi": "जो मनुष्य सदा इस अध्याय को पढ़ता है या सुनता है, उसमें धर्म की बुद्धि और ज्ञान की सिद्धि उत्पन्न होती है।",
+"en": "The man who always reads this chapter, or who hears it, gains a mind set on dharma and the attainment of knowledge."
+}
+]
+}

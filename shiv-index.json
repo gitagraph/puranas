@@ -112,135 +112,135 @@
     {
      "n": 7,
      "sa": "समरे शम्भोरनलस्तम्भाविष्कारः",
-     "title_hi": "अग्नि-स्तम्भ का प्रकट होना",
-     "title_en": "The pillar of fire appears",
-     "ready": false
+     "title_hi": "युद्धभूमि में शम्भु के अग्नि-स्तम्भ का प्राकट्य",
+     "title_en": "The Manifestation of Shambhu's Pillar of Fire on the Battlefield",
+     "ready": true
     },
     {
      "n": 8,
      "sa": "ब्रह्मोपरि शिवस्यानुग्रहः",
-     "title_hi": "ब्रह्मा पर शिव की कृपा",
-     "title_en": "Shiva's grace on Brahma",
-     "ready": false
+     "title_hi": "ब्रह्मा पर शिव का अनुग्रह",
+     "title_en": "Shiva's Grace upon Brahma",
+     "ready": true
     },
     {
      "n": 9,
      "sa": "शिवस्यात्मनो महेश्वराभिधानम्",
-     "title_hi": "शिव का महेश्वर रूप",
-     "title_en": "Shiva names himself Maheshvara",
-     "ready": false
+     "title_hi": "शिव का महेश्वर नाम",
+     "title_en": "Shiva Proclaimed as Maheshvara",
+     "ready": true
     },
     {
      "n": 10,
      "sa": "ब्रह्मविष्णुभ्यां पञ्चकृत्यमोङ्कारमन्त्रं चोपदिश्य शिवस्यान्तर्धानम्",
-     "title_hi": "पंचकृत्य और ओंकार का उपदेश",
-     "title_en": "The five acts and the Omkara",
-     "ready": false
+     "title_hi": "पंचकृत्य और ओंकार मंत्र का उपदेश",
+     "title_en": "The Five Acts and the Omkara Mantra",
+     "ready": true
     },
     {
      "n": 11,
      "sa": "शिवलिङ्गपूजनदानप्रकाराः",
-     "title_hi": "शिवलिंग पूजा और दान",
-     "title_en": "Linga worship and giving",
-     "ready": false
+     "title_hi": "शिवलिंग की स्थापना, पूजन और दान की विधियाँ",
+     "title_en": "The Modes of Installing, Worshipping and Gifting the Shiva Linga",
+     "ready": true
     },
     {
      "n": 12,
      "sa": "शिवक्षेत्रवर्णनम्",
-     "title_hi": "शिव के क्षेत्र",
-     "title_en": "The sacred places of Shiva",
-     "ready": false
+     "title_hi": "शिवक्षेत्रों का वर्णन",
+     "title_en": "Description of the Sacred Regions of Shiva",
+     "ready": true
     },
     {
      "n": 13,
      "sa": "सदाचारवर्णनम्",
-     "title_hi": "सदाचार",
-     "title_en": "Right conduct",
-     "ready": false
+     "title_hi": "सदाचार का वर्णन",
+     "title_en": "Description of Good Conduct",
+     "ready": true
     },
     {
      "n": 14,
      "sa": "अग्नियज्ञादिवर्णनम्",
-     "title_hi": "अग्नि-यज्ञ",
-     "title_en": "Fire rites",
-     "ready": false
+     "title_hi": "अग्नियज्ञ आदि का वर्णन",
+     "title_en": "Description of Agniyajna and Other Sacrifices",
+     "ready": true
     },
     {
      "n": 15,
      "sa": "देवयज्ञादिषु देशकालपात्रादिवर्णनम्",
-     "title_hi": "यज्ञ के स्थान, समय और पात्र",
-     "title_en": "Place, time and recipient",
-     "ready": false
+     "title_hi": "देवयज्ञ आदि में देश, काल और पात्र का वर्णन",
+     "title_en": "Place, Time and Worthy Recipients in Deva-yajna and Other Rites",
+     "ready": true
     },
     {
      "n": 16,
      "sa": "पार्थिवपूजनप्रकारास्तत्फलानि च",
-     "title_hi": "पार्थिव पूजा और उसके फल",
-     "title_en": "Worship of the earthen linga",
-     "ready": false
+     "title_hi": "पार्थिव पूजन की विधियाँ और उनके फल",
+     "title_en": "The Modes of Worshipping Earthen Images and Their Fruits",
+     "ready": true
     },
     {
      "n": 17,
      "sa": "प्रणवपञ्चाक्षरमन्त्रमाहात्म्यम्",
-     "title_hi": "प्रणव और पंचाक्षर मंत्र",
-     "title_en": "Om and the five-syllable mantra",
-     "ready": false
+     "title_hi": "प्रणव और पंचाक्षर मंत्र की महिमा",
+     "title_en": "The Greatness of the Pranava and the Five-Syllabled Mantra",
+     "ready": true
     },
     {
      "n": 18,
      "sa": "बन्धमोक्षस्वरूपं शिवलिङ्गमाहात्म्यं च",
-     "title_hi": "बंधन, मोक्ष और शिवलिंग",
-     "title_en": "Bondage, liberation and the linga",
-     "ready": false
+     "title_hi": "बन्धन-मोक्ष का स्वरूप और शिवलिंग की महिमा",
+     "title_en": "The Nature of Bondage and Liberation, and the Greatness of the Shiva Linga",
+     "ready": true
     },
     {
      "n": 19,
      "sa": "पार्थिवपूजनमाहात्म्यं भस्मप्रकाराभिधानं च",
-     "title_hi": "पार्थिव पूजा और भस्म",
-     "title_en": "The earthen linga and sacred ash",
-     "ready": false
+     "title_hi": "पार्थिव लिंग के पूजन का माहात्म्य",
+     "title_en": "The Glory of Worshipping the Earthen Linga",
+     "ready": true
     },
     {
      "n": 20,
      "sa": "वैदिकः पार्थिवपूजनप्रकारः",
-     "title_hi": "वैदिक पार्थिव पूजा",
-     "title_en": "Vedic worship of the earthen linga",
-     "ready": false
+     "title_hi": "वैदिक विधि से पार्थिव-पूजन",
+     "title_en": "The Vedic Method of Worshipping the Earthen Linga",
+     "ready": true
     },
     {
      "n": 21,
      "sa": "कामनानुरोधेन पूजने शिवलिङ्गसङ्ख्याभिधानम्",
-     "title_hi": "कामना के अनुसार लिंग-संख्या",
-     "title_en": "Number of lingas for each wish",
-     "ready": false
+     "title_hi": "कामना के अनुसार पार्थिव शिवलिंगों की संख्या",
+     "title_en": "The Number of Shiva Lingas According to One's Desire",
+     "ready": true
     },
     {
      "n": 22,
      "sa": "शिवनैवेद्यभक्षणनिर्णयः बिल्वमाहात्म्यं च",
-     "title_hi": "शिव-नैवेद्य और बिल्व",
-     "title_en": "Shiva's offerings and the bilva",
-     "ready": false
+     "title_hi": "शिव-नैवेद्य भक्षण का निर्णय और बिल्व का माहात्म्य",
+     "title_en": "The Ruling on Eating Shiva's Naivedya and the Greatness of Bilva",
+     "ready": true
     },
     {
      "n": 23,
      "sa": "रुद्राक्षमाहात्म्यं शिवनाममहिमा च",
-     "title_hi": "रुद्राक्ष और शिव-नाम",
-     "title_en": "Rudraksha and Shiva's name",
-     "ready": false
+     "title_hi": "रुद्राक्ष-माहात्म्य और शिवनाम की महिमा",
+     "title_en": "The Glory of Rudraksha and the Greatness of Shiva's Name",
+     "ready": true
     },
     {
      "n": 24,
      "sa": "भस्ममाहात्मम्",
-     "title_hi": "भस्म की महिमा",
-     "title_en": "The glory of sacred ash",
-     "ready": false
+     "title_hi": "भस्म माहात्म्य",
+     "title_en": "The Greatness of Bhasma",
+     "ready": true
     },
     {
      "n": 25,
      "sa": "रुद्राक्षमाहात्म्यम्",
-     "title_hi": "रुद्राक्ष की महिमा",
-     "title_en": "The glory of rudraksha",
-     "ready": false
+     "title_hi": "रुद्राक्ष का माहात्म्य",
+     "title_en": "The Glory of Rudraksha",
+     "ready": true
     }
    ]
   },
@@ -253,9 +253,9 @@
     {
      "n": 1,
      "sa": "मुनिप्रश्नवर्णनम्",
-     "title_hi": "मुनियों के प्रश्न",
-     "title_en": "The sages ask",
-     "ready": false
+     "title_hi": "मुनियों के प्रश्न का वर्णन",
+     "title_en": "The Questions of the Sages",
+     "ready": true
     },
     {
      "n": 2,

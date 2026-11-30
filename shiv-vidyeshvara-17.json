@@ -1,0 +1,936 @@
+{
+ "chapter": 17,
+ "title_sa": "प्रणवपञ्चाक्षरमन्त्रमाहात्म्यम्",
+ "title_hi": "प्रणव और पंचाक्षर मंत्र की महिमा",
+ "title_en": "The Greatness of the Pranava and the Five-Syllabled Mantra",
+ "summary_hi": "ऋषियों के पूछने पर सूत प्रणव का अर्थ, उसके सूक्ष्म और स्थूल भेद, जप की संख्याएँ और उनके फल बताते हैं। फिर वे पंचाक्षर मंत्र के पुरश्चरण की विधि, ब्रह्मा, विष्णु, रुद्र और ईश्वर के लोकों, कालचक्र तथा उसके ऊपर स्थित शिवलोक और उसके आवरणों का वर्णन करते हैं। अंत में विभिन्न वर्णों और स्त्रियों के लिए जप का क्रम तथा शिवभक्त की पूजा की महिमा कही गई है।",
+ "summary_en": "Asked by the sages, Suta explains the meaning of the Pranava, its subtle and gross forms, the counts of repetition and their fruits. He then describes the purashcharana rite of the five-syllabled mantra, the worlds of Brahma, Vishnu, Rudra and Ishvara, the wheel of time, and Shivaloka above it with its enclosures. The chapter closes with the order of japa for the various classes and for women, and the greatness of worshipping Shiva's devotee.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "प्रणवस्य च माहात्म्यं षड्लिङ्गस्य महामुने ।\nशिवभक्तस्य पूजां च क्रमशो ब्रूहि नः प्रभो ॥",
+   "hi": "हे महामुनि, हे प्रभो! प्रणव की महिमा, षड्लिंग की महिमा और शिवभक्त की पूजा, ये सब हमें क्रम से बताइए।",
+   "en": "O great sage, O lord, tell us in due order the greatness of the Pranava, the greatness of the six lingas, and the worship of Shiva's devotee.",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The sages said"
+  },
+  {
+   "n": 2,
+   "sa": "तपोधनैर्भवद्भिश्च सम्यक् प्रश्नस्त्वयं कृतः ।\nअस्योत्तरं महादेवो जानाति स्म न चापरः ॥",
+   "hi": "तप ही जिनका धन है, ऐसे आप लोगों ने यह बहुत उत्तम प्रश्न किया है। इसका उत्तर केवल महादेव जानते हैं, दूसरा कोई नहीं।",
+   "en": "You, whose wealth is austerity, have asked this question well. Mahadeva alone knows its answer, and no one else.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 3,
+   "sa": "तथापि वक्ष्ये तमहं शिवस्य कृपयैव हि ।\nशिवोऽस्माकं च युष्माकं रक्षां गृह्णातु भूरिशः ॥",
+   "hi": "फिर भी शिव की कृपा से ही मैं उसे कहूँगा। शिव हमारी और आपकी रक्षा का भार भरपूर रूप से ग्रहण करें।",
+   "en": "Even so, I shall tell it by the grace of Shiva alone. May Shiva take up in full measure the protection of us and of you."
+  },
+  {
+   "n": 4,
+   "sa": "प्रो हि प्रकृतिजातस्य संसारस्य महोदधेः ।\nनवं नावान्तरमिति प्रणवं वै विदुर्बुधाः ॥",
+   "hi": "'प्र' प्रकृति से उत्पन्न संसाररूपी महासागर का नाम है, और 'नव' उसे पार करने की नई, उत्तम नाव है; इसी कारण ज्ञानी इसे प्रणव कहते हैं।",
+   "en": "'Pra' stands for the great ocean of worldly existence born of Prakriti, and 'nava' is a new and excellent boat for crossing it; therefore the wise know it as Pranava."
+  },
+  {
+   "n": 5,
+   "sa": "प्रः प्रपञ्चो न नास्ति वो युष्माकं प्रणवं विदुः ।\nप्रकर्षेण नयेद्यस्मान्मोक्षं वः प्रणवं विदुः ॥",
+   "hi": "'प्र' अर्थात् प्रपंच, 'न' अर्थात् नहीं है, 'व' अर्थात् तुम्हारे लिए; इस प्रकार भी इसे प्रणव जानते हैं। अथवा यह तुम्हें प्रकर्षपूर्वक मोक्ष तक ले जाता है, इसलिए इसे प्रणव जानते हैं।",
+   "en": "'Pra' is the worldly expanse, 'na' means 'there is not', and 'va' means 'for you'; thus too they know it as Pranava. Or, because it leads you surely onward to liberation, they know it as Pranava."
+  },
+  {
+   "n": 6,
+   "sa": "स्वमन्त्रजापकानां च पूजकानां च योगिनाम् ।\nसर्वकर्मक्षयं कृत्वा दिव्यज्ञानं तु नूतनम् ॥",
+   "hi": "अपने मंत्र का जप करने वाले और पूजा करने वाले योगियों के समस्त कर्मों का क्षय करके यह नया दिव्य ज्ञान देता है।",
+   "en": "For the yogis who repeat it as their mantra and who worship, it destroys all karma and gives a new, divine knowledge."
+  },
+  {
+   "n": 7,
+   "sa": "तमेव मायारहितं नूतनं परिचक्षते ।\nप्रकर्षेण महात्मानं नवं शुद्धस्वरूपकम् ॥",
+   "hi": "उसी मायारहित को 'नूतन' कहा जाता है। यह महात्मा को प्रकर्षपूर्वक नया और शुद्ध स्वरूप वाला—",
+   "en": "That very one, free of maya, is called 'new'. It makes the great-souled one eminently new and pure in nature—"
+  },
+  {
+   "n": 8,
+   "sa": "नूतनं वै करोतीति प्रणवं तं विदुर्बुधाः ।\nप्रणवं द्विविधं प्रोक्तं सूक्ष्मस्थूलविभेदतः ॥",
+   "hi": "—नूतन कर देता है, इसलिए ज्ञानी उसे प्रणव जानते हैं। सूक्ष्म और स्थूल के भेद से प्रणव दो प्रकार का कहा गया है।",
+   "en": "—it makes him new, and so the wise know it as Pranava. The Pranava is said to be of two kinds, according to the division of subtle and gross."
+  },
+  {
+   "n": 9,
+   "sa": "सूक्ष्ममेकाक्षरं विद्यात्स्थूलं पञ्चाक्षरं विदुः ।\nसूक्ष्ममव्यक्तपञ्चार्णं सुव्यक्तार्णं तथेतरत् ॥",
+   "hi": "सूक्ष्म को एक अक्षर वाला जानना चाहिए और स्थूल को पाँच अक्षर वाला जानते हैं। सूक्ष्म में पाँचों अक्षर अव्यक्त हैं और दूसरे में अक्षर स्पष्ट रूप से व्यक्त हैं।",
+   "en": "The subtle should be known as the one-syllabled, and the gross is known as the five-syllabled. In the subtle the five syllables are unmanifest; in the other the syllables are clearly manifest."
+  },
+  {
+   "n": 10,
+   "sa": "जीवन्मुक्तस्य सूक्ष्मं हि सर्वसारं हितस्य हि ।\nमन्त्रेणार्थानुसन्धानं स्वदेहविलयावधि ॥",
+   "hi": "सूक्ष्म प्रणव जीवन्मुक्त के लिए है; वह सबका सार और हितकारी है। अपनी देह के लय होने तक मंत्र के द्वारा उसके अर्थ का अनुसंधान करना चाहिए।",
+   "en": "The subtle Pranava is for one liberated while living; it is the essence of all and beneficial. Its meaning should be contemplated through the mantra until one's body dissolves."
+  },
+  {
+   "n": 11,
+   "sa": "स्वदेहे गलिते पूर्णं शिवं प्राप्नोति निश्चयः ।\nकेवलं मन्त्रजापी तु योगं प्राप्नोति निश्चयः ॥",
+   "hi": "अपनी देह के गल जाने पर वह निश्चय ही पूर्ण शिव को प्राप्त होता है। जो केवल मंत्र का जप करता है, वह निश्चय ही योग को प्राप्त होता है।",
+   "en": "When his body falls away, he certainly attains Shiva, the complete. One who only repeats the mantra certainly attains yoga."
+  },
+  {
+   "n": 12,
+   "sa": "षट्त्रिंशत्कोटिजापी तु निश्चयं योगमाप्नुयात् ।\nसूक्ष्मं च द्विविधं ज्ञेयं ह्रस्वदीर्घविभेदतः ॥",
+   "hi": "छत्तीस करोड़ जप करने वाला निश्चय ही योग प्राप्त करता है। ह्रस्व और दीर्घ के भेद से सूक्ष्म प्रणव भी दो प्रकार का जानना चाहिए।",
+   "en": "One who repeats it thirty-six crore times surely attains yoga. The subtle Pranava too is to be known as twofold, according to the division of short and long."
+  },
+  {
+   "n": 13,
+   "sa": "अकारश्च उकारश्च मकारश्च ततः परम् ।\nबिन्दुनादयुतं तद्धि शब्दकालकलान्वितम् ॥",
+   "hi": "अकार, उकार, मकार और उसके बाद बिन्दु और नाद से युक्त, तथा शब्द, काल और कला से संपन्न—",
+   "en": "The letter A, the letter U, the letter M, and after them the bindu and the nada, together with sound, time and kala—"
+  },
+  {
+   "n": 14,
+   "sa": "दीर्घप्रणवमेवं हि योगिनामेव हृद्गतम् ।\nमकारं तन्त्रितत्त्वं हि ह्रस्वप्रणव उच्यते ॥",
+   "hi": "—ऐसा दीर्घ प्रणव है, जो केवल योगियों के हृदय में रहता है। मकार तक का, तीन तत्त्वों वाला प्रणव ह्रस्व प्रणव कहलाता है।",
+   "en": "—such is the long Pranava, which dwells in the hearts of yogis alone. That which extends to the letter M and consists of three principles is called the short Pranava."
+  },
+  {
+   "n": 15,
+   "sa": "शिवः शक्तिस्तयोरैक्यं मकारं तु त्रिकात्मकम् ।\nह्रस्वमेवं हि जाप्यं स्यात्सर्वपापक्षयैषिणाम् ॥",
+   "hi": "शिव, शक्ति और उन दोनों की एकता, इस प्रकार मकार त्रिकात्मक है। जो समस्त पापों का क्षय चाहते हैं, उन्हें इसी ह्रस्व प्रणव का जप करना चाहिए।",
+   "en": "Shiva, Shakti and the union of the two: thus the letter M is threefold. Those who seek the destruction of all sins should repeat this short Pranava."
+  },
+  {
+   "n": 16,
+   "sa": "भूवायुकनकार्णोद्योः शब्दाद्याश्च तथा दश ।\nआशान्वये दश पुनः प्रवृत्ता इति कथ्यते ॥",
+   "hi": "पृथ्वी, वायु, अग्नि, जल और आकाश तथा शब्द आदि, ये दस हैं; जो आशा के संबंध से इन दसों में फिर प्रवृत्त होते हैं, वे 'प्रवृत्त' कहे जाते हैं।",
+   "en": "Earth, air, fire, water and sky, together with sound and the rest, make ten; those who through desire are again engaged with these ten are called 'pravritta', the engaged."
+  },
+  {
+   "n": 17,
+   "sa": "ह्रस्वमेव प्रवृत्तानां निवृत्तानां तु दीर्घकम् ।\nव्याहृत्यादौ च मन्त्रादौ कामं शब्दकलायुतम् ॥",
+   "hi": "प्रवृत्तों के लिए ह्रस्व ही है और निवृत्तों के लिए दीर्घ। व्याहृतियों के आरंभ में और मंत्रों के आरंभ में इसे इच्छानुसार शब्द और कला से युक्त करके—",
+   "en": "The short is for the engaged, and the long for those who have withdrawn. At the beginning of the vyahritis and at the beginning of mantras, joined as desired with sound and kala—"
+  },
+  {
+   "n": 18,
+   "sa": "वेदादौ च प्रयोज्यं स्याद्वन्दने सन्ध्ययोरपि ।\nनवकोटिजपाञ्जप्त्वा संशुद्धः पुरुषो भवेत् ॥",
+   "hi": "—वेद के आरंभ में और दोनों संध्याओं की वंदना में भी इसका प्रयोग करना चाहिए। नौ करोड़ जप करके पुरुष पूर्णतः शुद्ध हो जाता है।",
+   "en": "—it should be used at the beginning of the Veda and also in the worship at the two twilights. Having repeated it nine crore times, a person becomes thoroughly pure."
+  },
+  {
+   "n": 19,
+   "sa": "पुनश्च नवकोट्या तु पृथिवीजयमाप्नुयात् ।\nपुनश्च नवकोट्या तु ह्यपां जयमवाप्नुयात् ॥",
+   "hi": "फिर नौ करोड़ जप से वह पृथ्वी तत्त्व पर विजय पाता है। फिर नौ करोड़ जप से जल पर विजय पाता है।",
+   "en": "With nine crore more he gains mastery over earth. With nine crore more he gains mastery over water."
+  },
+  {
+   "n": 20,
+   "sa": "पुनश्च नवकोट्या तु तेजसां जयमाप्नुयात् ।\nपुनश्च नवकोट्या तु वायोर्जयमवाप्नुयात् ।\nआकाशजयमाप्नोति नवकोटिजपेन वै ॥",
+   "hi": "फिर नौ करोड़ से तेज पर विजय पाता है। फिर नौ करोड़ से वायु पर विजय पाता है। और नौ करोड़ जप से आकाश पर विजय प्राप्त करता है।",
+   "en": "With nine crore more he gains mastery over fire. With nine crore more he gains mastery over air. And by nine crore repetitions he gains mastery over ether."
+  },
+  {
+   "n": 21,
+   "sa": "गन्धादीनां क्रमेणैव नवकोटिजपेन वै ।\nअहङ्कारस्य च पुनर्नवकोटिजपेन वै ॥",
+   "hi": "इसी क्रम से नौ-नौ करोड़ जप से गंध आदि पर, और फिर नौ करोड़ जप से अहंकार पर विजय पाता है।",
+   "en": "In the same order, by nine crore repetitions each he masters smell and the rest, and by nine crore more, the ego."
+  },
+  {
+   "n": 22,
+   "sa": "सहस्रमन्त्रजप्तेन नित्यशुद्धो भवेत्पुमान् ।\nततः परं स्वसिद्ध्यर्थं जपो भवति हि द्विजाः ॥",
+   "hi": "एक हजार मंत्र-जप से पुरुष नित्य शुद्ध रहता है। हे द्विजो, उसके आगे का जप अपनी सिद्धि के लिए होता है।",
+   "en": "By repeating the mantra a thousand times a man remains ever pure. Beyond that, O twice-born, the repetition is for one's own attainment."
+  },
+  {
+   "n": 23,
+   "sa": "एवमष्टोत्तरशतकोटिजप्तेन वै पुनः ।\nप्रणवेन प्रबुद्धस्तु शुद्धयोगमवाप्नुयात् ॥",
+   "hi": "इस प्रकार एक सौ आठ करोड़ जप करके, प्रणव से प्रबुद्ध हुआ वह शुद्ध योग को प्राप्त करता है।",
+   "en": "Thus, having repeated it one hundred and eight crore times, awakened by the Pranava, he attains pure yoga."
+  },
+  {
+   "n": 24,
+   "sa": "शुद्धयोगेन संयुक्तो जीवन्मुक्तो न संशयः ।\nसदा जपन्सदा ध्यायञ्छिवं प्रणवरूपिणम् ॥",
+   "hi": "शुद्ध योग से युक्त पुरुष जीवन्मुक्त है, इसमें संदेह नहीं। सदा जप करता हुआ और सदा प्रणवरूपी शिव का ध्यान करता हुआ—",
+   "en": "One united with pure yoga is liberated while living; of this there is no doubt. Ever repeating, ever meditating on Shiva in the form of the Pranava—"
+  },
+  {
+   "n": 25,
+   "sa": "समाधिस्थो महायोगी शिव एव न संशयः ।\nऋषिच्छन्दो देवतादि न्यस्य देहे पुनर्जपेत् ॥",
+   "hi": "—समाधि में स्थित वह महायोगी शिव ही है, इसमें संदेह नहीं। ऋषि, छंद, देवता आदि का देह में न्यास करके फिर जप करना चाहिए।",
+   "en": "—the great yogi established in samadhi is Shiva himself; of this there is no doubt. Having placed the rishi, the metre, the deity and the rest upon the body, one should repeat it again."
+  },
+  {
+   "n": 26,
+   "sa": "प्रणवं मातृकायुक्तं देहे न्यस्य ऋषिर्भवेत् ।\nदशमातृषडध्वादि सर्वं न्यासफलं लभेत् ॥",
+   "hi": "मातृकाओं से युक्त प्रणव का देह में न्यास करके वह ऋषि हो जाता है। दस मातृकाओं, षडध्व आदि, न्यास का सारा फल वह प्राप्त करता है।",
+   "en": "Placing upon the body the Pranava joined with the matrika letters, he becomes a rishi. He obtains the whole fruit of nyasa: the ten matrikas, the six paths and the rest."
+  },
+  {
+   "n": 27,
+   "sa": "प्रवृत्तानां च मिश्राणां स्थूलप्रणवमिष्यते ।\nक्रियातपोजपैर्युक्तास्त्रिविधाः शिवयोगिनः ॥",
+   "hi": "प्रवृत्तों और मिश्रों के लिए स्थूल प्रणव अभीष्ट है। क्रिया, तप और जप से युक्त, शिवयोगी तीन प्रकार के होते हैं।",
+   "en": "For the engaged and for those of mixed disposition the gross Pranava is prescribed. Shiva's yogis are of three kinds: those given to rites, to austerity, and to repetition."
+  },
+  {
+   "n": 28,
+   "sa": "धनादिविभवैश्चैव कराद्यङ्गैर्नमादिभिः ।\nक्रियया पूजया युक्तः क्रियायोगीति कथ्यते ॥",
+   "hi": "धन आदि वैभव से, हाथ आदि अंगों से और नमस्कार आदि से जो क्रियारूप पूजा में लगा रहता है, वह क्रियायोगी कहलाता है।",
+   "en": "One who is engaged in worship through action, with wealth and other resources, with the hands and other limbs, with salutations and the like, is called a kriya-yogi."
+  },
+  {
+   "n": 29,
+   "sa": "पूजायुक्तश्च मितभुग्बाह्येन्द्रियजयान्वितः ।\nपरद्रोहादिरहितस्तपोयोगीति कथ्यते ॥",
+   "hi": "जो पूजा में लगा हो, मिताहारी हो, बाह्य इंद्रियों को जीत चुका हो और दूसरों से द्रोह आदि से रहित हो, वह तपोयोगी कहलाता है।",
+   "en": "One who is devoted to worship, eats moderately, has conquered the outer senses, and is free of malice toward others and the like, is called a tapo-yogi."
+  },
+  {
+   "n": 30,
+   "sa": "एतैर्युक्तः सदा शुद्धः सर्वकामादिवर्जितः ।\nसदा जपपरः शान्तो जपयोगीति तं विदुः ॥",
+   "hi": "जो इन सबसे युक्त, सदा शुद्ध, समस्त कामना आदि से रहित, सदा जप में तत्पर और शांत हो, उसे जपयोगी जानते हैं।",
+   "en": "One who has all these, is ever pure, free of all desires and the like, always intent on repetition and tranquil, is known as a japa-yogi."
+  },
+  {
+   "n": 31,
+   "sa": "उपचारैः षोडशभिः पूजया शिवयोगिनाम् ।\nसालोक्यादिक्रमेणैव शुद्धो मुक्तिं लभेन्नरः ॥",
+   "hi": "सोलह उपचारों से शिवयोगियों की पूजा करने से मनुष्य शुद्ध होकर सालोक्य आदि के क्रम से मुक्ति प्राप्त करता है।",
+   "en": "By worshipping Shiva's yogis with the sixteen services, a man becomes pure and obtains liberation in the order that begins with salokya."
+  },
+  {
+   "n": 32,
+   "sa": "जपयोगमथो वक्ष्ये गदतः श‍ृणुत द्विजाः ।\nतपः कर्तुर्जपः प्रोक्तो यज्जपन्परिमार्जते ॥",
+   "hi": "हे द्विजो, अब मैं जपयोग कहूँगा; मेरे कहते हुए सुनो। तप करने वाले के लिए जप कहा गया है, क्योंकि जप करता हुआ वह अपने को शुद्ध कर लेता है।",
+   "en": "Now I shall speak of the yoga of repetition; listen, O twice-born, as I speak. Repetition is prescribed for the one who practises austerity, for by repeating he cleanses himself."
+  },
+  {
+   "n": 33,
+   "sa": "शिवनाम नमःपूर्वं चतुर्थ्यां पञ्चतत्त्वकम् ।\nस्थूलप्रणवरूपं हि शिवपञ्चाक्षरं द्विजाः ॥",
+   "hi": "हे द्विजो, चतुर्थी विभक्ति में शिव का नाम, जिसके पहले 'नमः' हो, पाँच तत्त्वों वाला, यही शिव का पंचाक्षर मंत्र है, जो स्थूल प्रणव का रूप है।",
+   "en": "The name of Shiva in the dative case, preceded by 'namah' and comprising the five principles: this, O twice-born, is the five-syllabled mantra of Shiva, the form of the gross Pranava."
+  },
+  {
+   "n": 34,
+   "sa": "पञ्चाक्षरजपेनैव सर्वसिद्धिं लभेन्नरः ।\nप्रणवेनादिसंयुक्तं सदा पञ्चाक्षरं जपेत् ॥",
+   "hi": "पंचाक्षर के जप से ही मनुष्य सब सिद्धियाँ प्राप्त कर लेता है। आरंभ में प्रणव लगाकर सदा पंचाक्षर का जप करना चाहिए।",
+   "en": "By repetition of the five-syllabled mantra alone a man obtains every attainment. One should always repeat the five-syllabled mantra with the Pranava joined at its beginning."
+  },
+  {
+   "n": 35,
+   "sa": "गुरूपदेशं सङ्गम्य सुखवासे सुभूतले ।\nपूर्वपक्षे समारभ्य कृष्णभूतावधि द्विजाः ॥",
+   "hi": "हे द्विजो, गुरु का उपदेश प्राप्त करके, सुख से रहने योग्य उत्तम भूमि पर, शुक्ल पक्ष से आरंभ करके कृष्ण चतुर्दशी तक—",
+   "en": "Having received the guru's instruction, in a place pleasant to dwell in and on good ground, beginning in the bright fortnight and continuing up to the fourteenth day of the dark fortnight, O twice-born—"
+  },
+  {
+   "n": 36,
+   "sa": "माघं भाद्रं विशिष्टं तु सर्वकालोत्तमोत्तमम् ।\nएकवारं मिताशी तु वाग्यतो नियतेन्द्रियः ॥",
+   "hi": "माघ और भाद्रपद मास विशिष्ट हैं, सब समयों में उत्तमोत्तम हैं। दिन में एक बार परिमित भोजन करने वाला, वाणी का संयमी और इंद्रियों को वश में रखने वाला होकर—",
+   "en": "The months of Magha and Bhadra are distinguished, the very best of all times. Eating once a day in moderation, restrained in speech and with the senses controlled—"
+  },
+  {
+   "n": 37,
+   "sa": "स्वस्य राजपितृणां च नित्यं शुश्रूषणं चरेत् ।\nसहस्रजपमात्रेण भवेच्छुद्धोऽन्यथा ऋणी ॥",
+   "hi": "—अपने राजा और पितरों की नित्य सेवा करे। केवल एक हजार जप से वह शुद्ध हो जाता है, अन्यथा ऋणी रहता है।",
+   "en": "—he should constantly serve his king and his elders. By a mere thousand repetitions he becomes pure; otherwise he remains a debtor."
+  },
+  {
+   "n": 38,
+   "sa": "पञ्चाक्षरं पञ्चलक्षं जपेच्छिवमनुस्मरन् ।\nपद्मासनस्थं शिवदं गङ्गाचन्द्रकलान्वितम् ॥",
+   "hi": "शिव का स्मरण करते हुए पंचाक्षर का पाँच लाख जप करे, जो पद्मासन में बैठे हैं, कल्याण देने वाले हैं, गंगा और चंद्रकला से युक्त हैं,",
+   "en": "He should repeat the five-syllabled mantra five lakh times while remembering Shiva, seated in the lotus posture, the giver of good, adorned with the Ganga and the crescent moon,"
+  },
+  {
+   "n": 39,
+   "sa": "वामोरुस्थितशक्त्या च विराजन्तं महागणैः ।\nमृगटङ्कधरं देवं वरदाभयपाणिकम् ॥",
+   "hi": "बाईं जाँघ पर बैठी शक्ति से और महागणों से शोभित हैं, मृग और टंक धारण करने वाले देव हैं, जिनके हाथ वर और अभय की मुद्रा में हैं।",
+   "en": "resplendent with Shakti seated on his left thigh and with the great ganas, the god who holds the deer and the axe, with hands granting boons and freedom from fear."
+  },
+  {
+   "n": 40,
+   "sa": "सदानुग्रहकर्तारं सदाशिवमनुस्मरन् ।\nसम्पूज्य मनसा पूर्वं हृदि वा सूर्यमण्डले ॥",
+   "hi": "सदा अनुग्रह करने वाले सदाशिव का स्मरण करते हुए, पहले हृदय में या सूर्यमंडल में उनकी मानसिक पूजा करके—",
+   "en": "Remembering Sadashiva, who ever bestows grace, and having first worshipped him mentally in the heart or in the orb of the sun—"
+  },
+  {
+   "n": 41,
+   "sa": "जपेत्पञ्चाक्षरीं विद्यां प्राङ्मुखः शुद्धकर्मकृत् ।\nप्रातः कृष्णचतुर्दश्यां नित्यकर्म समाप्य च ॥",
+   "hi": "—शुद्ध कर्म करने वाला वह पूर्व की ओर मुख करके पंचाक्षरी विद्या का जप करे। कृष्ण चतुर्दशी के दिन प्रातः नित्यकर्म पूरा करके—",
+   "en": "—he should repeat the five-syllabled vidya facing east, his acts being pure. On the morning of the dark fourteenth, having completed the daily rites—"
+  },
+  {
+   "n": 42,
+   "sa": "मनोरमे शुचौ देशे नियतः शुद्धमानसः ।\nपञ्चाक्षरस्य मन्त्रस्य सहस्रं द्वादशं जपेत् ॥",
+   "hi": "—मनोहर और पवित्र स्थान में, संयमी और शुद्ध मन वाला होकर पंचाक्षर मंत्र का बारह हजार जप करे।",
+   "en": "—in a pleasant and clean place, self-controlled and pure in mind, he should repeat the five-syllabled mantra twelve thousand times."
+  },
+  {
+   "n": 43,
+   "sa": "वरयेच्च सपत्नीकान् शैवान्वै ब्राह्मणोत्तमान् ।\nएकं गुरुवरं शिष्टं वरयेत्साम्बमूर्तिकम् ॥",
+   "hi": "पत्नियों सहित शैव श्रेष्ठ ब्राह्मणों का वरण करे। एक श्रेष्ठ, शिष्ट गुरु का वरण साम्ब शिव की मूर्ति के रूप में करे।",
+   "en": "He should invite excellent Shaiva brahmins together with their wives. He should choose one excellent and cultured guru as the embodiment of Samba, Shiva with the Mother."
+  },
+  {
+   "n": 44,
+   "sa": "ईशानं चाथ पुरुषमघोरं वाममेव च ।\nसद्योजातं च पञ्चैव शिवभक्तान्द्विजोत्तमान् ॥",
+   "hi": "और ईशान, तत्पुरुष, अघोर, वामदेव और सद्योजात के रूप में पाँच शिवभक्त श्रेष्ठ ब्राह्मणों का वरण करे।",
+   "en": "And five excellent brahmins, devotees of Shiva, as Ishana, Tatpurusha, Aghora, Vamadeva and Sadyojata."
+  },
+  {
+   "n": 45,
+   "sa": "पूजाद्रव्याणि सम्पाद्य शिवपूजां समारभेत् ।\nशिवपूजां च विधिवत्कृत्वा होमं समारभेत् ॥",
+   "hi": "पूजा की सामग्री जुटाकर शिवपूजा आरंभ करे। विधिपूर्वक शिवपूजा करके होम आरंभ करे।",
+   "en": "Having gathered the materials of worship, he should begin the worship of Shiva. Having duly performed the worship of Shiva, he should begin the fire offering."
+  },
+  {
+   "n": 46,
+   "sa": "मुखान्तं च स्वसूत्रेण कृत्वा होमं समाचरेत् ।\nदशैकं वा शतैकं वा सहस्रैकमथापि वा ॥",
+   "hi": "अपने गृह्यसूत्र के अनुसार मुखान्त तक की क्रिया करके होम करे: ग्यारह, या एक सौ एक, या एक हजार एक आहुतियाँ।",
+   "en": "Having performed the rites up to the mukhanta according to his own sutra, he should make the offering: eleven, or a hundred and one, or a thousand and one oblations."
+  },
+  {
+   "n": 47,
+   "sa": "कापिलेन घृतेनैव जुहुयात्स्वयमेव हि ।\nकारयेच्छिवभक्तैर्वाप्यष्टोत्तरशतं बुधः ॥",
+   "hi": "कपिला गाय के घी से स्वयं ही आहुति दे; अथवा बुद्धिमान पुरुष शिवभक्तों से एक सौ आठ आहुतियाँ दिलवाए।",
+   "en": "He should himself offer with the ghee of a tawny cow; or the wise man may have one hundred and eight oblations offered by devotees of Shiva."
+  },
+  {
+   "n": 48,
+   "sa": "होमान्ते दक्षिणा देया गुरोर्गोमिथुनं तथा ।\nईशानादिस्वरूपांस्तान्गुरुं साम्बं विभाव्य च ॥",
+   "hi": "होम के अंत में दक्षिणा देनी चाहिए और गुरु को गाय-बैल का जोड़ा। उन ब्राह्मणों को ईशान आदि का स्वरूप और गुरु को साम्ब शिव मानकर—",
+   "en": "At the end of the offering the fee should be given, and to the guru a cow and a bull. Regarding those brahmins as the forms of Ishana and the rest, and the guru as Samba—"
+  },
+  {
+   "n": 49,
+   "sa": "तेषां पत्सिक्ततोयेन स्वशिरः स्नानमाचरेत् ।\nषट्त्रिंशत्कोटितीर्थेषु सद्यः स्नानफलं लभेत् ॥",
+   "hi": "—उनके चरण धोए हुए जल से अपने सिर पर स्नान करे। इससे वह तत्काल छत्तीस करोड़ तीर्थों में स्नान का फल पाता है।",
+   "en": "—he should bathe his own head with the water that has washed their feet. He at once obtains the fruit of bathing at thirty-six crore holy places."
+  },
+  {
+   "n": 50,
+   "sa": "दशाङ्गमन्नं तेषां वै दद्याद्वै भक्तिपूर्वकम् ।\nपराबुद्ध्या गुरोः पत्नीमीशानादिक्रमेण तु ॥",
+   "hi": "उन्हें भक्तिपूर्वक दशांग अन्न दे। गुरु की पत्नी को परा शक्ति मानकर और ईशान आदि के क्रम से—",
+   "en": "He should give them with devotion food of ten components. Regarding the guru's wife as the supreme Shakti, and in the order beginning with Ishana—"
+  },
+  {
+   "n": 51,
+   "sa": "परमान्नेन सम्पूज्य यथाविभवविस्तरम् ।\nरुद्राक्षवस्त्रपूर्वं च वटकापूपकैर्युतम् ॥",
+   "hi": "—अपने वैभव के अनुसार विस्तार से, पहले रुद्राक्ष और वस्त्र देकर, बड़े और पुओं सहित परमान्न से उनकी पूजा करके—",
+   "en": "—having honoured them with the finest food, as fully as his means allow, first with rudraksha beads and cloth, and along with vataka and apupa cakes—"
+  },
+  {
+   "n": 52,
+   "sa": "बलिदानं ततः कृत्वा भूरि भोजनमाचरेत् ।\nततः सम्प्रार्थ्य देवेशं जपं तावत्समापयेत् ॥",
+   "hi": "—फिर बलि देकर बहुत लोगों को भोजन कराए। उसके बाद देवेश से प्रार्थना करके जप को समाप्त करे।",
+   "en": "—then, having made the bali offering, he should hold a great feast. After that, having prayed to the Lord of the gods, he should bring the repetition to its close."
+  },
+  {
+   "n": 53,
+   "sa": "पुरश्चरणमेवं तु कृत्वा मन्त्री भवेन्नरः ।\nपुनश्च पञ्चलक्षेण सर्वपापक्षयो भवेत् ॥",
+   "hi": "इस प्रकार पुरश्चरण करके मनुष्य मंत्र का अधिकारी हो जाता है। फिर पाँच लाख जप से सब पापों का क्षय हो जाता है।",
+   "en": "Having thus performed the purashcharana, a man becomes master of the mantra. With five lakh more, all sins are destroyed."
+  },
+  {
+   "n": 54,
+   "sa": "अतलादि समारभ्य सत्यलोकावधि क्रमात् ।\nपञ्चलक्षजपात्तत्तल्लोकैश्वर्यमवाप्नुयात् ॥",
+   "hi": "अतल से आरंभ करके सत्यलोक तक क्रमशः, पाँच-पाँच लाख जप से वह उस-उस लोक का ऐश्वर्य प्राप्त करता है।",
+   "en": "Beginning from Atala and going in order up to Satyaloka, by five lakh repetitions each he gains the lordship of each of those worlds."
+  },
+  {
+   "n": 55,
+   "sa": "मध्येमृतश्चेद्भोगान्ते भूमौ तज्जापको भवेत् ।\nपुनश्च पञ्चलक्षेण ब्रह्मसामीप्यमाप्नुयात् ॥",
+   "hi": "यदि बीच में मृत्यु हो जाए तो भोग के अंत में वह पृथ्वी पर फिर उसी मंत्र का जापक होता है। फिर पाँच लाख जप से ब्रह्मा का सामीप्य प्राप्त करता है।",
+   "en": "If he dies midway, then at the end of his enjoyment he becomes a repeater of that mantra again on earth. With five lakh more he attains nearness to Brahma."
+  },
+  {
+   "n": 56,
+   "sa": "पुनश्च पञ्चलक्षेण सारूप्यैश्वर्यमाप्नुयात् ।\nआहत्य शतलक्षेण साक्षाद् ब्रह्मसमो भवेत् ॥",
+   "hi": "फिर पाँच लाख जप से सारूप्य और ऐश्वर्य प्राप्त करता है। कुल मिलाकर सौ लाख जप से वह साक्षात् ब्रह्मा के समान हो जाता है।",
+   "en": "With five lakh more he attains likeness of form and lordship. With a hundred lakh in all he becomes directly equal to Brahma."
+  },
+  {
+   "n": 57,
+   "sa": "कार्यब्रह्मण एवं हि सायुज्यं प्रतिपद्य वै ।\nयथेष्टं भोगमाप्नोति तद् ब्रह्म प्रलयावधि ॥",
+   "hi": "इस प्रकार कार्यब्रह्म का सायुज्य पाकर वह उस ब्रह्मा के प्रलय तक इच्छानुसार भोग प्राप्त करता है।",
+   "en": "Having thus attained union with the Karya-Brahma, he enjoys as he wishes until the dissolution of that Brahma."
+  },
+  {
+   "n": 58,
+   "sa": "पुनः कल्पान्तरे वृत्ते ब्रह्मपुत्रः स जायते ।\nपुनश्च तपसा दीप्तः क्रमान्मुक्तो भविष्यति ॥",
+   "hi": "फिर दूसरा कल्प आने पर वह ब्रह्मा का पुत्र होकर जन्म लेता है। और फिर तप से दीप्त होकर क्रमशः मुक्त हो जाएगा।",
+   "en": "When another kalpa comes round, he is born as a son of Brahma. Then, blazing with austerity, he will in due course be liberated."
+  },
+  {
+   "n": 59,
+   "sa": "पृथ्व्यादिकार्यभूतेभ्यो लोका वै निर्मिताः क्रमात् ।\nपातालादि च सत्यान्तं ब्रह्मलोकाश्चतुर्दश ॥",
+   "hi": "पृथ्वी आदि कार्यरूप भूतों से क्रमशः लोकों की रचना हुई है। पाताल से लेकर सत्यलोक तक ब्रह्मा के चौदह लोक हैं।",
+   "en": "The worlds were fashioned in order from the effect-elements, earth and the rest. From Patala up to Satya are the fourteen worlds of Brahma."
+  },
+  {
+   "n": 60,
+   "sa": "सत्यादूर्ध्वं क्षमान्तं वै विष्णुलोकाश्चतुर्दश ।\nक्षमालोके कार्यविष्णुर्वैकुण्ठे वरपत्तने ॥",
+   "hi": "सत्यलोक से ऊपर क्षमालोक तक विष्णु के चौदह लोक हैं। क्षमालोक में, वैकुण्ठ नामक श्रेष्ठ नगर में कार्यविष्णु—",
+   "en": "Above Satya and up to Kshama are the fourteen worlds of Vishnu. In the world of Kshama, in the excellent city of Vaikuntha, the Karya-Vishnu—"
+  },
+  {
+   "n": 61,
+   "sa": "कार्यलक्ष्म्या महाभोगी रक्षां कृत्वाधितिष्ठति ।\nतदूर्ध्वगाश्च शुच्यन्ता लोकाष्टाविंशतिः स्थिताः ॥",
+   "hi": "—कार्यलक्ष्मी के साथ, महाभोगी होकर, रक्षा करते हुए विराजते हैं। उसके ऊपर शुचिलोक तक अट्ठाईस लोक स्थित हैं।",
+   "en": "—presides with the Karya-Lakshmi, the great enjoyer, giving protection. Above that, up to Shuchi, stand twenty-eight worlds."
+  },
+  {
+   "n": 62,
+   "sa": "शुचौ लोके तु कैलासे रुद्रो वै भूतहृत्स्थितः ।\nषडुत्तराश्च पञ्चाशदहिंसान्तास्तदूर्ध्वगाः ॥",
+   "hi": "शुचिलोक में, कैलास में, प्राणियों का संहार करने वाले रुद्र स्थित हैं। उसके ऊपर अहिंसालोक तक छप्पन लोक हैं।",
+   "en": "In the world of Shuchi, in Kailasa, dwells Rudra, the destroyer of beings. Above that are fifty-six worlds, ending in Ahimsa."
+  },
+  {
+   "n": 63,
+   "sa": "अहिंसालोकमास्थाय ज्ञानकैलासके पुरे ।\nकार्येश्वरस्तिरोभावं सर्वान्कृत्वाधितिष्ठति ॥",
+   "hi": "अहिंसालोक में रहकर, ज्ञानकैलास नामक पुर में कार्येश्वर सबका तिरोभाव करते हुए विराजते हैं।",
+   "en": "Residing in the world of Ahimsa, in the city of Jnana-Kailasa, Karyeshvara presides, bringing concealment upon all."
+  },
+  {
+   "n": 64,
+   "sa": "तदन्ते कालचक्रं हि कालातीतस्ततः परम् ।\nशिवेनाधिष्ठितस्तत्र कालश्चक्रेश्वराह्वयः ॥",
+   "hi": "उसके अंत में कालचक्र है और उसके परे कालातीत है। वहाँ चक्रेश्वर नाम वाला काल शिव द्वारा अधिष्ठित है।",
+   "en": "At its end is the wheel of time, and beyond that is what transcends time. There Kala, named Chakreshvara, is presided over by Shiva."
+  },
+  {
+   "n": 65,
+   "sa": "माहिषं धर्ममास्थाय सर्वान्कालेन युञ्जति ।\nअसत्यश्चाशुचिश्चैव हिंसा चैवाथ निर्घृणा ॥",
+   "hi": "वह महिष के धर्म का आश्रय लेकर सबको काल से जोड़ता है। असत्य, अशुचिता, हिंसा और निर्दयता—",
+   "en": "Resorting to the dharma of the buffalo, he yokes all to time. Untruth, impurity, violence and mercilessness—"
+  },
+  {
+   "n": 66,
+   "sa": "असत्यादिचतुष्पादः सर्वांशः कामरूपधृक् ।\nनास्तिक्यलक्ष्मीर्दुःसङ्गो वेदबाह्यध्वनिः सदा ॥",
+   "hi": "—इन असत्य आदि के चार पैरों वाला, सब अंशों से युक्त और इच्छानुसार रूप धारण करने वाला है। नास्तिकता उसकी लक्ष्मी है, कुसंग उसका है और उसकी ध्वनि सदा वेद से बाहर की है।",
+   "en": "—he stands on these four feet of untruth and the rest, is complete in every part, and takes forms at will. Unbelief is his splendour, bad company is his, and his voice is ever outside the Vedas."
+  },
+  {
+   "n": 67,
+   "sa": "क्रोधसङ्गः कृष्णवर्णो महामहिषवेषवान् ।\nतावन्महेश्वरः प्रोक्तस्तिरोधास्तावदेव हि ॥",
+   "hi": "वह क्रोध का संगी, काले वर्ण का और महामहिष का वेष धारण करने वाला है। वहाँ तक महेश्वर कहे गए हैं और वहीं तक तिरोधान है।",
+   "en": "He keeps company with anger, is dark in colour, and wears the guise of a great buffalo. Up to that point Maheshvara is spoken of, and only up to that point is there concealment."
+  },
+  {
+   "n": 68,
+   "sa": "तदर्वाक्कर्मभोगो हि तदूर्ध्वं ज्ञानभोगकम् ।\nतदर्वाक्कर्ममाया हि ज्ञानमाया तदूर्ध्वकम् ॥",
+   "hi": "उसके नीचे कर्मभोग है और उसके ऊपर ज्ञानभोग। उसके नीचे कर्ममाया है और उसके ऊपर ज्ञानमाया।",
+   "en": "Below it is the enjoyment of karma, and above it the enjoyment of knowledge. Below it is the maya of karma, and above it the maya of knowledge."
+  },
+  {
+   "n": 69,
+   "sa": "मा लक्ष्मीः कर्मभोगो वै याति मायेति कथ्यते ।\nमा लक्ष्मीर्ज्ञानभोगो वै याति मायेति कथ्यते ॥",
+   "hi": "'मा' अर्थात् लक्ष्मी, यानी कर्मभोग; उसे जो प्राप्त कराती है, वह माया कही जाती है। 'मा' अर्थात् लक्ष्मी, यानी ज्ञानभोग; उसे जो प्राप्त कराती है, वह माया कही जाती है।",
+   "en": "'Ma' is Lakshmi, that is, the enjoyment of karma; that which leads to it is called maya. 'Ma' is Lakshmi, that is, the enjoyment of knowledge; that which leads to it is called maya."
+  },
+  {
+   "n": 70,
+   "sa": "तदूर्ध्वं नित्यभोगो हि तदर्वाङ् नश्वरं विदुः ।\nतदर्वाक्च तिरोधानं तदूर्ध्वं न तिरोधनम् ॥",
+   "hi": "उसके ऊपर नित्य भोग है और उसके नीचे को नश्वर जानते हैं। उसके नीचे तिरोधान है, उसके ऊपर तिरोधान नहीं है।",
+   "en": "Above it is eternal enjoyment; what is below it is known to be perishable. Below it there is concealment; above it there is no concealment."
+  },
+  {
+   "n": 71,
+   "sa": "तदर्वाक् पाशबन्धो हि तदूर्ध्वं नहि बन्धनम् ।\nतदर्वाक् परिवर्तन्ते काम्यकर्मानुसारिणः ॥",
+   "hi": "उसके नीचे पाश का बंधन है, उसके ऊपर बंधन नहीं है। उसके नीचे काम्य कर्मों का अनुसरण करने वाले चक्कर काटते रहते हैं।",
+   "en": "Below it is the bondage of the noose; above it there is no bondage. Below it those who follow desire-driven rites keep revolving."
+  },
+  {
+   "n": 72,
+   "sa": "निष्कामकर्मभोगस्तु तदूर्ध्वं परिकीर्तितः ।\nतदर्वाक् परिवर्तन्ते बिन्दुपूजापरायणाः ॥",
+   "hi": "निष्काम कर्म का भोग उसके ऊपर बताया गया है। उसके नीचे बिन्दु की पूजा में लगे हुए लोग चक्कर काटते रहते हैं।",
+   "en": "The enjoyment of desireless action is declared to lie above it. Below it those devoted to the worship of the bindu keep revolving."
+  },
+  {
+   "n": 73,
+   "sa": "तदूर्ध्वं हि व्रजन्त्येव निष्कामा लिङ्गपूजकाः ।\nतदर्वाक् परिवर्तन्ते शिवान्यसुरपूजकाः ॥",
+   "hi": "लिंग की पूजा करने वाले निष्काम जन ही उसके ऊपर जाते हैं। उसके नीचे शिव से भिन्न देवताओं के पूजक चक्कर काटते रहते हैं।",
+   "en": "Only the desireless worshippers of the linga go above it. Below it the worshippers of gods other than Shiva keep revolving."
+  },
+  {
+   "n": 74,
+   "sa": "शिवैकनिरता ये च तदूर्ध्वं सम्प्रयान्ति ते ।\nतदर्वाग्जीवकोटिः स्यात्तदूर्ध्वं परकोटिकाः ॥",
+   "hi": "और जो केवल शिव में ही लगे हैं, वे उसके ऊपर जाते हैं। उसके नीचे जीवकोटि है और उसके ऊपर परकोटि के जन हैं।",
+   "en": "And those devoted to Shiva alone go above it. Below it is the class of bound souls; above it are those of the supreme class."
+  },
+  {
+   "n": 75,
+   "sa": "सांसारिकास्तदर्वाक् च मुक्ताः खलु तदूर्ध्वगाः ।\nतदर्वाक् परिवर्तन्ते प्राकृतद्रव्यपूजकाः ॥",
+   "hi": "संसारी उसके नीचे हैं और मुक्त जन निश्चय ही उसके ऊपर जाते हैं। उसके नीचे प्राकृत द्रव्यों से पूजा करने वाले चक्कर काटते रहते हैं।",
+   "en": "The worldly are below it, and the liberated indeed go above it. Below it those who worship with material substances keep revolving."
+  },
+  {
+   "n": 76,
+   "sa": "तदूर्ध्वं हि व्रजन्त्येते पौरुषद्रव्यपूजकाः ।\nतदर्वाक्छक्तिलिङ्गं तु शिवलिङ्गं तदूर्ध्वकम् ॥",
+   "hi": "पौरुष द्रव्यों से पूजा करने वाले उसके ऊपर जाते हैं। उसके नीचे शक्तिलिंग है और उसके ऊपर शिवलिंग।",
+   "en": "Those who worship with substances of the spirit go above it. Below it is the Shakti-linga, and above it the Shiva-linga."
+  },
+  {
+   "n": 77,
+   "sa": "तदर्वागावृतं लिङ्गं तदूर्ध्वं हि निराकृति ।\nतदर्वाक्कल्पितं लिङ्गं तदूर्ध्वं वै न कल्पितम् ॥",
+   "hi": "उसके नीचे आवरणयुक्त लिंग है, उसके ऊपर निराकार। उसके नीचे कल्पित लिंग है, उसके ऊपर अकल्पित।",
+   "en": "Below it is the veiled linga; above it, the formless. Below it is the fashioned linga; above it, the unfashioned."
+  },
+  {
+   "n": 78,
+   "sa": "तदर्वाग्बाह्यलिङ्गं स्यादन्तरङ्गं तदूर्ध्वकम् ।\nतदर्वाक्छक्तिलोका हि शतं वै द्वादशाधिकम् ॥",
+   "hi": "उसके नीचे बाह्य लिंग है, उसके ऊपर अंतरंग। उसके नीचे शक्तिलोक हैं, जो एक सौ बारह हैं।",
+   "en": "Below it is the outer linga; above it, the inner. Below it are the worlds of Shakti, one hundred and twelve in number."
+  },
+  {
+   "n": 79,
+   "sa": "तदर्वाग्बिन्दुरूपं हि नादरूपं तदुत्तरम् ।\nतदर्वाक्कर्मलोकस्तु तदूर्ध्वं ज्ञानलोककः ॥",
+   "hi": "उसके नीचे बिन्दुरूप है और उसके ऊपर नादरूप। उसके नीचे कर्मलोक है और उसके ऊपर ज्ञानलोक।",
+   "en": "Below it is the form of the bindu; above it, the form of the nada. Below it is the world of karma; above it, the world of knowledge."
+  },
+  {
+   "n": 80,
+   "sa": "नमस्कारस्तदूर्ध्वं हि मदाहङ्कारनाशनः ।\nजनं तस्मात् तिरोधानं प्रत्यायाति न ना यतः ॥",
+   "hi": "उसके ऊपर नमस्कार है, जो मद और अहंकार का नाश करता है। क्योंकि वहाँ से तिरोधान मनुष्य पर फिर लौटकर नहीं आता—",
+   "en": "Above it is salutation, which destroys pride and ego. Because from there concealment does not come back upon a person—"
+  },
+  {
+   "n": 81,
+   "sa": "ज्ञानशब्दार्थ एवं हि तिरोधाननिवारणात् ।\nतदर्वाक् परिवर्तन्ते ह्याधिभौतिकपूजकाः ॥",
+   "hi": "—तिरोधान का निवारण करने से 'ज्ञान' शब्द का अर्थ यही है। उसके नीचे आधिभौतिक की पूजा करने वाले चक्कर काटते रहते हैं।",
+   "en": "—such is the meaning of the word 'jnana', since it wards off concealment. Below it those who worship the physical keep revolving."
+  },
+  {
+   "n": 82,
+   "sa": "आध्यात्मिकार्चका एव तदूर्ध्वं सम्प्रयान्ति वै ।\nतावद्वै वेदिभागं तन्महालोकात्मलिङ्गके ॥",
+   "hi": "आध्यात्मिक की अर्चना करने वाले ही उसके ऊपर जाते हैं। महालोकरूपी लिंग में उतना भाग वेदी का भाग है।",
+   "en": "Only those who worship the inner Self go above it. In the linga that consists of the great worlds, that much is the portion of the pedestal."
+  },
+  {
+   "n": 83,
+   "sa": "प्रकृत्याद्यष्टबन्धोऽपि वेद्यते सम्प्रतिष्ठितः ।\nएवमेतादृशं ज्ञेयं सर्वं लौकिकवैदिकम् ॥",
+   "hi": "प्रकृति आदि आठ बंधन भी वहीं प्रतिष्ठित जाने जाते हैं। इस प्रकार समस्त लौकिक और वैदिक को ऐसा ही जानना चाहिए।",
+   "en": "The eightfold bondage of Prakriti and the rest is also known to be established there. Thus all that is worldly and Vedic is to be understood in this way."
+  },
+  {
+   "n": 84,
+   "sa": "अधर्ममहिषारूढं कालचक्रं तरन्ति ते ।\nसत्यादिधर्मयुक्ता ये शिवपूजापराश्च ये ॥",
+   "hi": "जो सत्य आदि धर्मों से युक्त हैं और जो शिवपूजा में तत्पर हैं, वे अधर्मरूपी महिष पर आरूढ़ कालचक्र को पार कर जाते हैं।",
+   "en": "Those who are endowed with truth and the other virtues, and who are devoted to the worship of Shiva, cross the wheel of time that rides on the buffalo of adharma."
+  },
+  {
+   "n": 85,
+   "sa": "तदूर्ध्वं वृषभो धर्मो ब्रह्मचर्यस्वरूपधृक् ।\nसत्यादिपादयुक्तस्तु शिवलोकाग्रतः स्थितः ॥",
+   "hi": "उसके ऊपर धर्मरूपी वृषभ है, जो ब्रह्मचर्य का स्वरूप धारण किए हुए है। सत्य आदि पैरों से युक्त वह शिवलोक के आगे स्थित है।",
+   "en": "Above it is the bull Dharma, who bears the form of brahmacharya. Standing on feet of truth and the rest, he is stationed in front of Shivaloka."
+  },
+  {
+   "n": 86,
+   "sa": "क्षमाश‍ृङ्गः शमश्रोत्रो वेदध्वनिविभूषितः ।\nआस्तिक्यचक्षुर्निश्वासगुरुबुद्धिमना वृषः ॥",
+   "hi": "क्षमा उसके सींग हैं, शम उसके कान हैं, वह वेदध्वनि से विभूषित है। आस्तिक्य उसके नेत्र हैं, और उस वृषभ के निःश्वास, बुद्धि और मन महान हैं।",
+   "en": "Forbearance is his horns, calm his ears, and he is adorned with the sound of the Vedas. Faith is his eyes, and the breath, intellect and mind of that bull are great."
+  },
+  {
+   "n": 87,
+   "sa": "क्रियादिवृषभा ज्ञेयाः कारणादिषु सर्वदा ।\nतं क्रियावृषभं धर्मं कालातीतोऽधितिष्ठति ॥",
+   "hi": "कारण आदि लोकों में सदा क्रिया आदि के वृषभ जानने चाहिए। उस क्रियारूप वृषभ धर्म पर कालातीत विराजते हैं।",
+   "en": "In the causal worlds and the rest, the bulls of kriya and the others are always to be known. The one beyond time is seated on that Dharma, the bull of kriya."
+  },
+  {
+   "n": 88,
+   "sa": "ब्रह्मविष्णुमहेशानां स्वस्वायुर्दिनमुच्यते ।\nतदूर्ध्वं न दिनं रात्रिर्न जन्ममरणादिकम् ॥",
+   "hi": "ब्रह्मा, विष्णु और महेश की अपनी-अपनी आयु एक दिन कही जाती है। उसके ऊपर न दिन है, न रात, न जन्म-मरण आदि।",
+   "en": "The lifespan of each of Brahma, Vishnu and Mahesha is called a day. Above that there is neither day nor night, nor birth, death and the rest."
+  },
+  {
+   "n": 89,
+   "sa": "पुनः कारणसत्यान्ताः कारणब्रह्मणस्तथा ।\nगन्धादिभ्यस्तु भूतेभ्यस्तदूर्ध्वं निर्मिताः सदा ॥",
+   "hi": "फिर उसके ऊपर कारणब्रह्मा के कारण-सत्य तक के लोक हैं, जो सदा गंध आदि सूक्ष्म भूतों से रचे गए हैं।",
+   "en": "Again, above that are the worlds of the Karana-Brahma ending in the causal Satya, fashioned always from the subtle elements, smell and the rest."
+  },
+  {
+   "n": 90,
+   "sa": "सूक्ष्मगन्धस्वरूपा हि स्थिता लोकाश्चतुर्दश ।\nपुनः कारणविष्णोर्वै स्थिता लोकाश्चतुर्दश ॥",
+   "hi": "सूक्ष्म गंध के स्वरूप वाले चौदह लोक स्थित हैं। फिर कारणविष्णु के चौदह लोक स्थित हैं।",
+   "en": "Fourteen worlds stand there in the form of subtle smell. Again there stand the fourteen worlds of the Karana-Vishnu."
+  },
+  {
+   "n": 91,
+   "sa": "पुनः कारणरुद्रस्य लोकाष्टाविंशका मताः ।\nपुनश्च कारणेशस्य षट्पञ्चाशत्तदूर्ध्वगाः ॥",
+   "hi": "फिर कारणरुद्र के अट्ठाईस लोक माने गए हैं। और फिर उनके ऊपर कारणेश के छप्पन लोक हैं।",
+   "en": "Again the worlds of the Karana-Rudra are held to be twenty-eight. And again above them are the fifty-six of Karanesha."
+  },
+  {
+   "n": 92,
+   "sa": "ततः परं ब्रह्मचर्यलोकाख्यं शिवसम्मतम् ।\nतत्रैव ज्ञानकैलासे पञ्चावरणसंयुते ॥",
+   "hi": "उसके परे ब्रह्मचर्य नामक लोक है, जो शिव को मान्य है। वहीं पाँच आवरणों से युक्त ज्ञानकैलास में—",
+   "en": "Beyond that is the world called Brahmacharya, approved by Shiva. There, in Jnana-Kailasa with its five enclosures—"
+  },
+  {
+   "n": 93,
+   "sa": "पञ्चमण्डलसंयुक्तं पञ्चब्रह्मकलान्वितम् ।\nआदिशक्तिसमायुक्तमादिलिङ्गं तु तत्र वै ॥",
+   "hi": "—पाँच मंडलों से युक्त, पंचब्रह्म की कलाओं से संपन्न और आदिशक्ति से संयुक्त आदिलिंग वहाँ विद्यमान है।",
+   "en": "—there is the primordial linga, joined with five mandalas, endowed with the kalas of the five Brahmans, and united with the primordial Shakti."
+  },
+  {
+   "n": 94,
+   "sa": "शिवालयमिदं प्रोक्तं शिवस्य परमात्मनः ।\nपरशक्त्या समायुक्तस्तत्रैव परमेश्वरः ॥",
+   "hi": "यह परमात्मा शिव का शिवालय कहा गया है। वहीं परमेश्वर पराशक्ति के साथ विराजमान हैं।",
+   "en": "This is called the Shivalaya, the abode of Shiva the supreme Self. There itself is Parameshvara, united with the supreme Shakti."
+  },
+  {
+   "n": 95,
+   "sa": "सृष्टिः स्थितिश्च संहारस्तिरोभावोऽप्यनुग्रहः ।\nपञ्चकृत्यप्रवीणोऽसौ सच्चिदानन्दविग्रहः ॥",
+   "hi": "सृष्टि, स्थिति, संहार, तिरोभाव और अनुग्रह, इन पाँच कृत्यों में वे प्रवीण हैं और उनका विग्रह सच्चिदानंद है।",
+   "en": "Creation, preservation, dissolution, concealment and grace: he is adept in these five acts, and his form is being, consciousness and bliss."
+  },
+  {
+   "n": 96,
+   "sa": "ध्यानधर्मः सदा यस्य सदानुग्रहतत्परः ।\nसमाध्यासनमासीनः स्वात्मारामो विराजते ॥",
+   "hi": "जिनका धर्म सदा ध्यान है और जो सदा अनुग्रह में तत्पर हैं, वे समाधि के आसन पर बैठे, अपनी आत्मा में रमण करते हुए विराजते हैं।",
+   "en": "His nature is ever meditation and he is ever intent on bestowing grace; seated in the posture of samadhi and delighting in his own Self, he shines."
+  },
+  {
+   "n": 97,
+   "sa": "तस्य सन्दर्शनं साध्यं कर्मध्यानादिभिः क्रमात् ।\nनित्यादिकर्मयजनाच्छिवकर्ममतिर्भवेत् ॥",
+   "hi": "उनका दर्शन कर्म, ध्यान आदि से क्रमशः साध्य है। नित्य आदि कर्मों के अनुष्ठान से शिव के कर्मों में बुद्धि लगती है।",
+   "en": "The vision of him is to be attained step by step through rites, meditation and the rest. By performing the daily and other rites, the mind turns to the rites of Shiva."
+  },
+  {
+   "n": 98,
+   "sa": "क्रियादिशिवकर्मभ्यः शिवज्ञानं प्रसाधयेत् ।\nतद्दर्शनगताः सर्वे मुक्ता एव न संशयः ॥",
+   "hi": "क्रिया आदि शिवकर्मों से शिवज्ञान को सिद्ध करना चाहिए। जो उनके दर्शन तक पहुँचे हैं, वे सब मुक्त ही हैं, इसमें संदेह नहीं।",
+   "en": "From the rites of Shiva, kriya and the rest, one should accomplish the knowledge of Shiva. All who have reached the vision of him are liberated indeed; of this there is no doubt."
+  },
+  {
+   "n": 99,
+   "sa": "मुक्तिरात्मस्वरूपेण स्वात्मारामत्वमेव हि ।\nक्रियातपोजपज्ञानध्यानधर्मेषु सुस्थितः ॥",
+   "hi": "आत्मस्वरूप में स्थित होना, अपनी आत्मा में रमण करना ही मुक्ति है। जो क्रिया, तप, जप, ज्ञान, ध्यान और धर्म में भलीभाँति स्थित है—",
+   "en": "Liberation is to abide in the nature of the Self; it is simply delight in one's own Self. One who is well established in kriya, austerity, repetition, knowledge, meditation and dharma—"
+  },
+  {
+   "n": 100,
+   "sa": "शिवस्य दर्शनं लब्धवा स्वात्मारामत्वमेव हि ।\nयथा रविः स्वकिरणादशुद्धिमपनेष्यति ॥",
+   "hi": "—वह शिव का दर्शन पाकर अपनी आत्मा में रमण को ही प्राप्त होता है। जैसे सूर्य अपनी किरणों से अशुद्धि को दूर कर देता है—",
+   "en": "—having obtained the vision of Shiva, attains that very delight in his own Self. As the sun removes impurity with its rays—"
+  },
+  {
+   "n": 101,
+   "sa": "कृपाविचक्षणः शम्भुरज्ञानमपनेष्यति ।\nअज्ञानविनिवृत्तौ तु शिवज्ञानं प्रवर्तते ॥",
+   "hi": "—वैसे ही कृपा में निपुण शम्भु अज्ञान को दूर कर देंगे। अज्ञान के निवृत्त होने पर शिवज्ञान प्रकट होता है।",
+   "en": "—so Shambhu, skilled in compassion, will remove ignorance. When ignorance ceases, the knowledge of Shiva arises."
+  },
+  {
+   "n": 102,
+   "sa": "शिवज्ञानात्स्वस्वरूपमात्मारामत्वमेष्यति ।\nआत्मारामत्वसंसिद्धौ कृतकृत्यो भवेन्नरः ॥",
+   "hi": "शिवज्ञान से वह अपने स्वरूप को, आत्मा में रमण की स्थिति को प्राप्त होगा। आत्माराम की स्थिति सिद्ध हो जाने पर मनुष्य कृतकृत्य हो जाता है।",
+   "en": "From the knowledge of Shiva he will reach his own true nature, delight in the Self. When delight in the Self is perfected, a man has done all that was to be done."
+  },
+  {
+   "n": 103,
+   "sa": "पुनश्च शतलक्षेण ब्रह्मणः पदमाप्नुयात् ।\nपुनश्च शतलक्षेण विष्णोः पदमवाप्नुयात् ॥",
+   "hi": "फिर सौ लाख जप से वह ब्रह्मा का पद प्राप्त करता है। फिर सौ लाख जप से विष्णु का पद प्राप्त करता है।",
+   "en": "With a hundred lakh more he attains the station of Brahma. With a hundred lakh more he attains the station of Vishnu."
+  },
+  {
+   "n": 104,
+   "sa": "पुनश्च शतलक्षेण रुद्रस्य पदमाप्नुयात् ।\nपुनश्च शतलक्षेण ऐश्वर्यं पदमाप्नुयात् ॥",
+   "hi": "फिर सौ लाख जप से रुद्र का पद प्राप्त करता है। फिर सौ लाख जप से ईश्वर का पद प्राप्त करता है।",
+   "en": "With a hundred lakh more he attains the station of Rudra. With a hundred lakh more he attains the station of Ishvara."
+  },
+  {
+   "n": 105,
+   "sa": "पुनश्चैवंविधेनैव जपेन सुसमाहितः ।\nशिवलोकादिभूतं हि कालचक्रमवाप्नुयात् ॥",
+   "hi": "फिर इसी प्रकार के जप से, भलीभाँति एकाग्र हुआ वह शिवलोक के आरंभ में स्थित कालचक्र को प्राप्त करता है।",
+   "en": "Again, by repetition of the same kind and well concentrated, he reaches the wheel of time, which stands at the beginning of Shivaloka."
+  },
+  {
+   "n": 106,
+   "sa": "कालचक्रं पञ्चचक्रमेकैकेन क्रमोत्तरे ।\nसृष्टिमोहौ ब्रह्मचक्रं भोगमोहौ तु वैष्णवम् ॥",
+   "hi": "कालचक्र में पाँच चक्र हैं, जो क्रमशः एक के ऊपर एक हैं। सृष्टि और मोह ब्रह्मचक्र है, भोग और मोह वैष्णव चक्र है।",
+   "en": "The wheel of time has five wheels, one above another in order. Creation and delusion are the wheel of Brahma; enjoyment and delusion, the wheel of Vishnu."
+  },
+  {
+   "n": 107,
+   "sa": "कोपमोहौ रौद्रचक्रं भ्रमणं चैश्वरं विदुः ।\nशिवचक्रं ज्ञानमोहौ पञ्चचक्रं विदुर्बुधाः ॥",
+   "hi": "कोप और मोह रौद्र चक्र है, भ्रमण को ऐश्वर चक्र जानते हैं। ज्ञान और मोह शिवचक्र है; इस प्रकार ज्ञानी पाँच चक्रों को जानते हैं।",
+   "en": "Anger and delusion are the wheel of Rudra; wandering is known as the wheel of Ishvara. Knowledge and delusion are the wheel of Shiva; thus the wise know the five wheels."
+  },
+  {
+   "n": 108,
+   "sa": "पुनश्च दशकोट्या हि कारणब्रह्मणः पदम् ।\nपुनश्च दशकोट्या हि तत्पदैश्वर्यमाप्नुयात् ॥",
+   "hi": "फिर दस करोड़ जप से कारणब्रह्मा का पद मिलता है। फिर दस करोड़ जप से वह उस पद का ऐश्वर्य प्राप्त करता है।",
+   "en": "With ten crore more comes the station of the Karana-Brahma. With ten crore more he gains the lordship of that station."
+  },
+  {
+   "n": 109,
+   "sa": "एवं क्रमेण विष्ण्वादेः पदं लब्ध्वा महौजसः ।\nक्रमेण तत्पदैश्वर्यं लब्ध्वा चैव महात्मनः ॥",
+   "hi": "इस प्रकार क्रम से महातेजस्वी विष्णु आदि का पद पाकर और क्रम से उन महात्माओं के पद का ऐश्वर्य भी पाकर—",
+   "en": "Having thus gained in order the stations of the mighty Vishnu and the others, and having gained in order the lordship of the stations of those great ones—"
+  },
+  {
+   "n": 110,
+   "sa": "शतकोटिमनुं जप्त्वा पञ्चोत्तरमतन्द्रितः ।\nशिवलोकमवाप्नोति पञ्चमावरणाद् बहिः ॥",
+   "hi": "—आलस्य छोड़कर एक सौ पाँच करोड़ मंत्र जप करके वह पाँचवें आवरण के बाहर शिवलोक को प्राप्त करता है।",
+   "en": "—and having tirelessly repeated the mantra one hundred and five crore times, he reaches Shivaloka, outside the fifth enclosure."
+  },
+  {
+   "n": 111,
+   "sa": "राजसं मण्डपं तत्र नन्दिसंस्थानमुत्तमम् ।\nतपोरूपश्च वृषभस्तत्रैव परिदृश्यते ॥",
+   "hi": "वहाँ राजस मंडप है, जो नन्दी का उत्तम स्थान है। तपरूपी वृषभ भी वहीं दिखाई देता है।",
+   "en": "There is the Rajasa pavilion, the excellent seat of Nandi. The bull whose form is austerity is also seen there."
+  },
+  {
+   "n": 112,
+   "sa": "सद्योजातस्य तत्स्थानं पञ्चमावरणं परम् ।\nवामदेवस्य च स्थानं चतुर्थावरणं पुनः ॥",
+   "hi": "सद्योजात का वह स्थान पाँचवाँ आवरण है। और वामदेव का स्थान चौथा आवरण है।",
+   "en": "That place of Sadyojata is the fifth enclosure. And the place of Vamadeva is the fourth enclosure."
+  },
+  {
+   "n": 113,
+   "sa": "अघोरनिलयं पश्चात् तृतीयावरणं परम् ।\nपुरुषस्यैव साम्बस्य द्वितीयावरणं शुभम् ॥",
+   "hi": "उसके बाद अघोर का निवास तीसरा आवरण है। साम्ब तत्पुरुष का शुभ दूसरा आवरण है।",
+   "en": "After it, the abode of Aghora is the third enclosure. The auspicious second enclosure belongs to Tatpurusha, who is with the Mother."
+  },
+  {
+   "n": 114,
+   "sa": "ईशानस्य परस्यैव प्रथमावरणं ततः ।\nध्यानधर्मस्य च स्थानं पञ्चमं मण्डपं ततः ॥",
+   "hi": "उसके बाद परम ईशान का पहला आवरण है। उसके बाद ध्यानधर्म का स्थान, पाँचवाँ मंडप है।",
+   "en": "Then comes the first enclosure, of the supreme Ishana. After that is the place of Dhyanadharma, the fifth pavilion."
+  },
+  {
+   "n": 115,
+   "sa": "बलिनाथस्य संस्थानं तत्र पूर्णामृतप्रदम् ।\nचतुर्थं मण्डपं पश्चाच्चन्द्रशेखरमूर्तिमत् ॥",
+   "hi": "वहाँ बलिनाथ का स्थान है, जो पूर्ण अमृत देने वाला है। उसके बाद चौथा मंडप है, जिसमें चन्द्रशेखर की मूर्ति है।",
+   "en": "There is the seat of Balinatha, which bestows nectar in full. After it is the fourth pavilion, which holds the image of Chandrashekhara."
+  },
+  {
+   "n": 116,
+   "sa": "सोमस्कन्दस्य च स्थानं तृतीयं मण्डपं परम् ।\nद्वितीयं मण्डपं नृत्यमण्डपं प्राहुरास्तिकाः ॥",
+   "hi": "सोमस्कन्द का स्थान तीसरा मंडप है। दूसरे मंडप को आस्तिक जन नृत्यमंडप कहते हैं।",
+   "en": "The place of Somaskanda is the third pavilion. The second pavilion the faithful call the dance pavilion."
+  },
+  {
+   "n": 117,
+   "sa": "प्रथमं मूलमायायाः स्थानं तत्रैव शोभनम् ।\nतत परं गर्भगृहं लिङ्गस्थानं परं शुभम् ॥",
+   "hi": "पहला मंडप वहीं मूलमाया का सुंदर स्थान है। उसके परे गर्भगृह है, जो लिंग का परम शुभ स्थान है।",
+   "en": "The first, in that same place, is the beautiful seat of Mulamaya. Beyond it is the inner sanctum, the supremely auspicious place of the linga."
+  },
+  {
+   "n": 118,
+   "sa": "नन्दिसंस्थानतः पश्चान्न विदुः शिववैभवम् ।\nनन्दीश्वरो बहिस्तिष्ठन्पञ्चाक्षरमुपासते ॥",
+   "hi": "नन्दी के स्थान से आगे का शिव-वैभव कोई नहीं जानता। नन्दीश्वर बाहर खड़े रहकर पंचाक्षर की उपासना करते हैं।",
+   "en": "Beyond the seat of Nandi, the glory of Shiva is not known. Nandishvara, standing outside, worships with the five-syllabled mantra."
+  },
+  {
+   "n": 119,
+   "sa": "एवं गुरुक्रमाल्लब्धं नन्दीशाच्च मया पुनः ।\nततः परं स्वसंवेद्यं शिवेनैवानुभावितम् ॥",
+   "hi": "इस प्रकार यह गुरु-परंपरा से प्राप्त हुआ और फिर मैंने इसे नन्दीश से पाया। उसके आगे का स्वयं ही जानने योग्य है, जिसका अनुभव शिव ही कराते हैं।",
+   "en": "Thus it was received through the succession of gurus, and I in turn received it from Nandisha. What lies beyond is to be known by oneself, made known in experience by Shiva alone."
+  },
+  {
+   "n": 120,
+   "sa": "शिवस्य कृपया साक्षाच्छिवलोकस्य वैभवम् ।\nविज्ञातुं शक्यते सर्वैर्नान्यथेत्याहुरास्तिकाः ॥",
+   "hi": "साक्षात् शिव की कृपा से ही शिवलोक का वैभव सबके द्वारा जाना जा सकता है, अन्यथा नहीं, ऐसा आस्तिक जन कहते हैं।",
+   "en": "Only by the grace of Shiva himself can the glory of Shivaloka be known by anyone, and not otherwise; so say the faithful."
+  },
+  {
+   "n": 121,
+   "sa": "एवं क्रमेण मुक्ताः स्युर्ब्राह्मणा वै जितेन्द्रियाः ।\nअन्येषां च क्रमं वक्ष्ये गदतः श‍ृणुतादरात् ॥",
+   "hi": "इस क्रम से जितेन्द्रिय ब्राह्मण मुक्त हो जाते हैं। अब दूसरों का क्रम भी कहूँगा; मेरे कहते हुए आदरपूर्वक सुनो।",
+   "en": "In this order brahmins who have conquered their senses are liberated. I shall now tell the order for others as well; listen with respect as I speak."
+  },
+  {
+   "n": 122,
+   "sa": "गुरूपदेशाज्जाप्यं वै ब्राह्मणानां नमोऽन्तकम् ।\nपञ्चाक्षरं पञ्चलक्षमायुष्यं प्रजपेद्विधिः ॥",
+   "hi": "गुरु के उपदेश से ब्राह्मणों के लिए 'नमः' अंत वाला मंत्र जपने योग्य है। विधि यह है कि आयु के लिए पंचाक्षर का पाँच लाख जप किया जाए।",
+   "en": "By the guru's instruction, the mantra ending in 'namah' is to be repeated in the case of brahmins. The rule is that the five-syllabled mantra be repeated five lakh times for long life."
+  },
+  {
+   "n": 123,
+   "sa": "स्त्रीत्वापनयनार्थं तु पञ्चलक्षं जपेत्पुनः ।\nमन्त्रेण पुरुषो भूत्वा क्रमान्मुक्तो भवेद् बुधः ॥",
+   "hi": "स्त्रीत्व को दूर करने के लिए फिर पाँच लाख जप करे। मंत्र से पुरुष होकर वह बुद्धिमान क्रमशः मुक्त हो जाता है।",
+   "en": "To remove womanhood, five lakh more should be repeated. Having become a man through the mantra, that wise one is in due course liberated."
+  },
+  {
+   "n": 124,
+   "sa": "क्षत्रियः पञ्चलक्षेण क्षत्रत्वमपनेष्यति ।\nपुनश्च पञ्चलक्षेण क्षत्रियो ब्राह्मणो भवेत् ॥",
+   "hi": "क्षत्रिय पाँच लाख जप से क्षत्रियत्व को दूर कर देगा। फिर पाँच लाख जप से क्षत्रिय ब्राह्मण हो जाता है।",
+   "en": "A kshatriya will remove his kshatriya state by five lakh. With five lakh more the kshatriya becomes a brahmin."
+  },
+  {
+   "n": 125,
+   "sa": "मन्त्रसिद्धिर्जपाच्चैव क्रमान्मुक्तो भवेन्नरः ।\nवैश्यस्तु पञ्चलक्षेण वैश्यत्वमपनेष्यति ॥",
+   "hi": "जप से ही मंत्रसिद्धि होती है और मनुष्य क्रमशः मुक्त हो जाता है। वैश्य पाँच लाख जप से वैश्यत्व को दूर कर देगा।",
+   "en": "Through repetition comes mastery of the mantra, and the man is in due course liberated. A vaishya will remove his vaishya state by five lakh."
+  },
+  {
+   "n": 126,
+   "sa": "पुनश्च पञ्चलक्षेण मन्त्रक्षत्रिय उच्यते ।\nपुनश्च पञ्चलक्षेण क्षत्रत्वमपनेष्यति ॥",
+   "hi": "फिर पाँच लाख जप से वह मंत्र-क्षत्रिय कहलाता है। फिर पाँच लाख जप से क्षत्रियत्व को दूर कर देगा।",
+   "en": "With five lakh more he is called a mantra-kshatriya. With five lakh more he will remove the kshatriya state."
+  },
+  {
+   "n": 127,
+   "sa": "पुनश्च पञ्चलक्षेण मन्त्रब्राह्मण उच्यते ।\nशूद्रश्चैव नमोऽन्तेन पञ्चविंशतिलक्षतः ॥",
+   "hi": "फिर पाँच लाख जप से वह मंत्र-ब्राह्मण कहलाता है। और शूद्र भी 'नमः' अंत वाले मंत्र के पच्चीस लाख जप से—",
+   "en": "With five lakh more he is called a mantra-brahmin. And a shudra too, by twenty-five lakh of the mantra ending in 'namah'—"
+  },
+  {
+   "n": 128,
+   "sa": "मन्त्रविप्रत्वमापद्य पश्चाच्छुद्धो भवेद् द्विजः ।\nनारी वाथ नरो वाथ ब्राह्मणो वान्य एव वा ॥",
+   "hi": "—मंत्र-ब्राह्मणत्व को पाकर उसके बाद शुद्ध द्विज हो जाता है। स्त्री हो या पुरुष, ब्राह्मण हो या कोई और—",
+   "en": "—attaining the state of a mantra-brahmin, afterwards becomes a pure twice-born. Whether woman or man, brahmin or anyone else—"
+  },
+  {
+   "n": 129,
+   "sa": "नमोऽन्तं वा नमः पूर्वमातुरः सर्वदा जपेत् ।\nतत्र स्त्रीणां तथैवोह्य गुरुर्निर्दर्शयेत्क्रमात् ॥",
+   "hi": "—जो आतुर हो, वह सदा 'नमः' अंत वाला या 'नमः' पहले वाला मंत्र जपे। वहाँ स्त्रियों के लिए भी गुरु उसी प्रकार विचार करके क्रम से निर्देश दे।",
+   "en": "—one in distress may always repeat it, either ending in 'namah' or with 'namah' first. In the case of women likewise, the guru should consider and show the order step by step."
+  },
+  {
+   "n": 130,
+   "sa": "साधकः पञ्चलक्षान्ते शिवप्रीत्यर्थमेव हि ।\nमहाभिषेकनैवेद्यं कृत्वा भक्तांश्च पूजयेत् ॥",
+   "hi": "पाँच लाख जप के अंत में साधक केवल शिव की प्रसन्नता के लिए महाभिषेक और नैवेद्य करके भक्तों की पूजा करे।",
+   "en": "At the end of five lakh, the practitioner, solely to please Shiva, should perform the great ablution and food offering, and honour the devotees."
+  },
+  {
+   "n": 131,
+   "sa": "पूजया शिवभक्तस्य शिवः प्रीततरो भवेत् ।\nशिवस्य शिवभक्तस्य भेदो नास्ति शिवो हि सः ॥",
+   "hi": "शिवभक्त की पूजा से शिव और अधिक प्रसन्न होते हैं। शिव और शिवभक्त में भेद नहीं है; वह शिव ही है।",
+   "en": "By the worship of Shiva's devotee, Shiva becomes still more pleased. There is no difference between Shiva and Shiva's devotee; he is Shiva indeed."
+  },
+  {
+   "n": 132,
+   "sa": "शिवस्वरूपमन्त्रस्य धारणाच्छिव एव हि ।\nशिवभक्तशरीरे हि शिवे तत्परमो भवेत् ॥",
+   "hi": "शिवस्वरूप मंत्र को धारण करने से वह शिव ही है। शिवभक्त के शरीर में ही शिव के प्रति परम तत्पर होना चाहिए।",
+   "en": "By bearing the mantra that is Shiva's own form, he is Shiva himself. One should be wholly devoted to Shiva in the body of Shiva's devotee."
+  },
+  {
+   "n": 133,
+   "sa": "शिवभक्ताः क्रियाः सर्वा वेद सर्वक्रियां विदुः ।\nयावद्यावच्छिवं मन्त्रं येन जप्तं भवेत्क्रमात् ॥",
+   "hi": "शिवभक्त सब क्रियाओं को और वेद की सब क्रियाओं को जानते हैं। जिसने क्रमशः जितना-जितना शिवमंत्र जपा है—",
+   "en": "Shiva's devotees know all the rites and every rite of the Veda. To whatever extent a person has, step by step, repeated the mantra of Shiva—"
+  },
+  {
+   "n": 134,
+   "sa": "तावद्वै शिवसान्निध्यं तस्मिन्देहे न संशयः ।\nदेवीलिङ्गं भवेद् रूपं शिवभक्तस्त्रियास्तथा ॥",
+   "hi": "—उतना ही उस देह में शिव का सान्निध्य है, इसमें संदेह नहीं। इसी प्रकार शिवभक्त स्त्री का रूप देवी का लिंग होता है।",
+   "en": "—to that extent Shiva is present in that body; of this there is no doubt. In the same way, the form of a woman devoted to Shiva is the emblem of the Goddess."
+  },
+  {
+   "n": 135,
+   "sa": "यावन्मन्त्रं जपेद्देव्यास्तावत्सान्निध्यमस्ति हि ।\nशिवं सम्पूजयेद्धीमान्स्वयं वै शब्दरूपभाक् ॥",
+   "hi": "वह जितना मंत्र जपती है, उतना ही देवी का सान्निध्य रहता है। बुद्धिमान पुरुष स्वयं शब्दरूप को धारण करके शिव की पूजा करे।",
+   "en": "As far as she repeats the mantra, so far is the Goddess present. The wise man should worship Shiva, himself partaking of the form of the sacred sound."
+  },
+  {
+   "n": 136,
+   "sa": "स्वयं चैव शिवो भूत्वा परां शक्तिं प्रपूजयेत् ।\nशक्तिं वेरं च लिङ्गं च ह्यालेख्यामायया यजेत् ॥",
+   "hi": "और स्वयं शिव होकर परा शक्ति की पूजा करे। शक्ति, मूर्ति, लिंग और चित्र की निष्कपट भाव से पूजा करे।",
+   "en": "And having himself become Shiva, he should worship the supreme Shakti. He should worship Shakti, the image, the linga and the drawn picture without guile."
+  },
+  {
+   "n": 137,
+   "sa": "शिवलिङ्गं शिवं मत्वा स्वात्मानं शक्तिरूपकम् ।\nशक्तिलिङ्गं च देवीं च मत्वा स्वं शिवरूपकम् ॥",
+   "hi": "शिवलिंग को शिव और अपने को शक्तिरूप मानकर, अथवा शक्तिलिंग को देवी और अपने को शिवरूप मानकर—",
+   "en": "Regarding the Shiva-linga as Shiva and himself as of the form of Shakti, or regarding the Shakti-linga as the Goddess and himself as of the form of Shiva—"
+  },
+  {
+   "n": 138,
+   "sa": "शिवलिङ्गं नादरूपं बिन्दुरूपं सशक्तिकम् ।\nउपप्रधानभावेन अन्योन्यासक्तलिङ्गकम् ॥",
+   "hi": "शिवलिंग नादरूप है और शक्ति सहित वह बिन्दुरूप है; प्रधान और उपप्रधान भाव से दोनों एक-दूसरे से जुड़े हुए लिंग हैं।",
+   "en": "The Shiva-linga is of the form of nada, and with Shakti it is of the form of bindu; as principal and subordinate, the two are a linga bound to each other."
+  },
+  {
+   "n": 139,
+   "sa": "पूजयेच्च शिवं शक्तिं स शिवो मूलभावनात् ।\nशिवभक्ताञ्छिवमन्त्ररूपकाञ्छिवरूपकान् ॥",
+   "hi": "—वह शिव और शक्ति की पूजा करे; मूल की भावना से वह शिव ही है। शिवमंत्र के स्वरूप और शिव के स्वरूप वाले शिवभक्तों की—",
+   "en": "—he should worship Shiva and Shakti; by contemplation of the root he is Shiva. Shiva's devotees, who are forms of Shiva's mantra and forms of Shiva—"
+  },
+  {
+   "n": 140,
+   "sa": "षोडशैरुपचारैश्च पूजयेदिष्टमाप्नुयात् ।\nयेन शुश्रूषणाद्यैश्च शिवभक्तस्य लिङ्गिनः ॥",
+   "hi": "—सोलह उपचारों से पूजा करे; इससे वह इष्ट फल पाता है। जो सेवा आदि के द्वारा लिंगधारी शिवभक्त को—",
+   "en": "—he should worship with the sixteen services; he will obtain what he desires. He who, by service and the like to the linga-bearing devotee of Shiva—"
+  },
+  {
+   "n": 141,
+   "sa": "आनन्दं जनयेद्विद्वाञ्छिवः प्रीततरो भवेत् ।\nशिवभक्तान्सपत्नीकान्पत्न्या सह सदैव तत् ॥",
+   "hi": "—आनंद पहुँचाता है, उस विद्वान से शिव और अधिक प्रसन्न होते हैं। पत्नियों सहित शिवभक्तों की, अपनी पत्नी के साथ, सदा—",
+   "en": "—gives him joy, with that wise man Shiva becomes still more pleased. Shiva's devotees together with their wives, he along with his own wife should always—"
+  },
+  {
+   "n": 142,
+   "sa": "पूजयेद्भोजनाद्यैश्च पञ्च वा दश वा शतम् ।\nधने देहे च मन्त्रे च भावनायामवञ्चकः ॥",
+   "hi": "—भोजन आदि से पूजा करे, वे पाँच हों, दस हों या सौ। जो धन, देह, मंत्र और भावना में कपटरहित है—",
+   "en": "—honour with food and the like, whether five, or ten, or a hundred. One who is without deceit in wealth, body, mantra and feeling—"
+  },
+  {
+   "n": 143,
+   "sa": "शिवशक्तिस्वरूपेण न पुनर्जायते भुवि ।\nनाभेरधो ब्रह्मभागमाकण्ठं विष्णुभागकम् ॥",
+   "hi": "—वह शिव-शक्ति के स्वरूप वाला होकर पृथ्वी पर फिर जन्म नहीं लेता। नाभि के नीचे ब्रह्मा का भाग है, कंठ तक विष्णु का भाग है,",
+   "en": "—having the nature of Shiva and Shakti, is not born again on earth. Below the navel is the portion of Brahma; up to the throat is the portion of Vishnu;"
+  },
+  {
+   "n": 144,
+   "sa": "मुखं लिङ्गमिति प्रोक्तं शिवभक्तशरीरकम् ।\nमृतान्दाहादियुक्तान्वा दाहादिरहितान्मृतान् ॥",
+   "hi": "और मुख लिंग कहा गया है; ऐसा शिवभक्त का शरीर है। जिन मृतकों का दाह आदि हुआ हो अथवा जिनका दाह आदि न हुआ हो—",
+   "en": "and the face is called the linga; such is the body of Shiva's devotee. The dead, whether they received cremation and the other rites or did not receive them—"
+  },
+  {
+   "n": 145,
+   "sa": "उद्दिश्य पूजयेदादिपितरं शिवमेव हि ।\nपूजां कृत्वादिमातुश्च शिवभक्तांश्च पूजयेत् ॥",
+   "hi": "—उनके उद्देश्य से आदिपिता शिव की ही पूजा करे। आदिमाता की भी पूजा करके शिवभक्तों की पूजा करे।",
+   "en": "—with them in view one should worship Shiva himself, the primordial father. Having also worshipped the primordial mother, one should honour Shiva's devotees."
+  },
+  {
+   "n": 146,
+   "sa": "पितृलोकं समासाद्य क्रमान्मुक्तो भवेन्मृतः ।\nक्रियायुक्तदशभ्यश्च तपोयुक्तो विशिष्यते ॥",
+   "hi": "मृत व्यक्ति पितृलोक को पाकर क्रमशः मुक्त हो जाता है। क्रिया में लगे दस व्यक्तियों से एक तपस्वी श्रेष्ठ है।",
+   "en": "The dead person, reaching the world of the ancestors, is in due course liberated. One given to austerity is superior to ten given to rites."
+  },
+  {
+   "n": 147,
+   "sa": "तपोयुक्तशतेभ्यश्च जपयुक्तो विशिष्यते ।\nजपयुक्तसहस्रेभ्यः शिवज्ञानी विशिष्यते ॥",
+   "hi": "सौ तपस्वियों से एक जप करने वाला श्रेष्ठ है। एक हजार जप करने वालों से एक शिवज्ञानी श्रेष्ठ है।",
+   "en": "One given to repetition is superior to a hundred given to austerity. One who knows Shiva is superior to a thousand given to repetition."
+  },
+  {
+   "n": 148,
+   "sa": "शिवज्ञानिषु लक्षेषु ध्यानयुक्तो विशिष्यते ।\nध्यानयुक्तेषु कोटिभ्यः समाधिस्थो विशिष्यते ॥",
+   "hi": "लाखों शिवज्ञानियों में एक ध्यान करने वाला श्रेष्ठ है। करोड़ों ध्यान करने वालों से एक समाधि में स्थित पुरुष श्रेष्ठ है।",
+   "en": "Among lakhs who know Shiva, one given to meditation is superior. One established in samadhi is superior to crores given to meditation."
+  },
+  {
+   "n": 149,
+   "sa": "उत्तरोत्तरवैशिष्ट्यात्पूजायामुत्तरोत्तरम् ।\nफलं वैशिष्ट्यरूपं च दुर्विज्ञेयं मनीषिभिः ॥",
+   "hi": "उत्तरोत्तर श्रेष्ठता के कारण उनकी पूजा का फल भी उत्तरोत्तर श्रेष्ठ है; उस विशिष्ट फल को जानना मनीषियों के लिए भी कठिन है।",
+   "en": "Since each is superior to the one before, the fruit of worshipping them rises likewise; the nature of that special fruit is hard even for the wise to know."
+  },
+  {
+   "n": 150,
+   "sa": "तस्माद्वै शिवभक्तस्य माहात्म्यं वेत्ति को नरः ।\nशिवशक्त्योः पूजनं च शिवभक्तस्य पूजनम् ॥",
+   "hi": "इसलिए शिवभक्त की महिमा को कौन मनुष्य जानता है? शिव और शक्ति का पूजन तथा शिवभक्त का पूजन—",
+   "en": "Who among men, then, knows the greatness of Shiva's devotee? The worship of Shiva and Shakti, and the worship of Shiva's devotee—"
+  },
+  {
+   "n": 151,
+   "sa": "कुरुते यो नरो भक्त्या स शिवः शिवमेधते ।\nय इमं पठतेऽध्यायमर्थवद्वेदसम्मतम् ॥",
+   "hi": "—जो मनुष्य भक्ति से करता है, वह शिव है और कल्याण की वृद्धि पाता है। जो अर्थ से युक्त और वेद-सम्मत इस अध्याय का पाठ करता है—",
+   "en": "—the man who performs these with devotion is Shiva, and prospers in good. He who reads this chapter, full of meaning and in accord with the Veda—"
+  },
+  {
+   "n": 152,
+   "sa": "शिवज्ञानी भवेद्विप्रः शिवेन सह मोदते ।\nश्रावयेच्छिवभक्तांश्च विशेषज्ञो मनीश्वराः ॥",
+   "hi": "—वह ब्राह्मण शिवज्ञानी हो जाता है और शिव के साथ आनंद करता है। हे मुनीश्वरो, जो इसे विशेष रूप से जानता है, वह इसे शिवभक्तों को सुनाए।",
+   "en": "—that brahmin becomes a knower of Shiva and rejoices with Shiva. One who understands it well, O lords among sages, should have Shiva's devotees hear it."
+  },
+  {
+   "n": 153,
+   "sa": "शिवप्रसादसिद्धिः स्याच्छिवस्य कृपया बुधाः ॥",
+   "hi": "हे बुद्धिमानो, शिव की कृपा से शिव के प्रसाद की सिद्धि होगी।",
+   "en": "By the grace of Shiva, O wise ones, the attainment of Shiva's favour will come."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

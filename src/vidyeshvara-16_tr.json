@@ -1,0 +1,598 @@
+{
+"chapter": 16,
+"title_hi": "पार्थिव पूजन की विधियाँ और उनके फल",
+"title_en": "The Modes of Worshipping Earthen Images and Their Fruits",
+"summary_hi": "ऋषियों के पूछने पर सूत मिट्टी की प्रतिमा बनाने और पूजने की विधि, नैवेद्य के माप, उपचारों के फल तथा वार, तिथि, नक्षत्र और मास के अनुसार गणेश, सूर्य, विष्णु, अम्बा और शिव के पूजन का वर्णन करते हैं। फिर कार्तिक, धनुर्मास और मार्गशीर्ष के विशेष पूजन, महानैवेद्य और जन्मनैवेद्य, बिन्दु-नाद रूप शिवलिंग का तत्त्व, लिंग, भग और जीव शब्दों के अर्थ तथा छह लिंगों की पूजा बताई गई है।",
+"summary_en": "Asked by the sages, Suta describes how to make and worship an earthen image, the measures of the food offering, the fruits of the services, and the worship of Ganesha, the Sun, Vishnu, Amba and Shiva by weekday, lunar day, asterism and month. He then sets out the special worship of Kartika, the month of Dhanus and Margashirsha, the Mahanaivedya and Janmanaivedya, the Shivalinga as bindu and nada, the meanings of the words linga, bhaga and jiva, and the worship of the six lingas.",
+"verses": [
+{
+"n": 1,
+"speaker_hi": "ऋषियों ने कहा",
+"speaker_en": "The sages said",
+"hi": "हे सत्पुरुषों में श्रेष्ठ, पार्थिव प्रतिमा की पूजा का वह विधान बताइए, जिस पूजा-विधान से सभी अभीष्ट प्राप्त हो जाते हैं।",
+"en": "O best of the virtuous, tell us the procedure for worshipping an earthen image, the procedure of worship by which everything desired is obtained."
+},
+{
+"n": 2,
+"speaker_hi": "सूत ने कहा",
+"speaker_en": "Suta said",
+"hi": "आप लोगों ने बहुत अच्छा पूछा है। यह सदा सभी प्रयोजनों को देने वाला और तुरंत दुःख को शांत करने वाला है। सुनिए, मैं आपको बताता हूँ।",
+"en": "You have asked very well. It always grants every end and at once quells sorrow. Listen, I shall tell you."
+},
+{
+"n": 3,
+"hi": "हे द्विजो, यह अकाल मृत्यु को हरने वाला और काल-मृत्यु का भी नाश करने वाला है; यह तुरंत स्त्री, पुत्र आदि तथा धन-धान्य देने वाला है।",
+"en": "O twice-born, it removes untimely death and destroys even timely death; it at once bestows wife, sons and the like, wealth and grain."
+},
+{
+"n": 4,
+"hi": "अन्न आदि भोजन, वस्त्र आदि सब कुछ जिससे उत्पन्न होता है, इसलिए मिट्टी आदि की प्रतिमा की पूजा पृथ्वी पर अभीष्ट देने वाली है।",
+"en": "Since food such as grain, clothing and everything else arise from it, the worship of an image made of clay and the like grants what is desired on earth."
+},
+{
+"n": 5,
+"hi": "इसमें पुरुषों और स्त्रियों दोनों का अधिकार निश्चित है। नदी, तालाब या कुएँ में जल के भीतर से मिट्टी लानी चाहिए।",
+"en": "Men and women alike certainly have the right to it. One should bring clay from beneath the water in a river, a pond or a well."
+},
+{
+"n": 6,
+"hi": "उसे सुगंधित चूर्ण से शुद्ध करके और सुंदर मंडप में पीसकर, दूध से भली-भाँति संस्कारित प्रतिमा हाथ से बनानी चाहिए।",
+"en": "Having purified it with fragrant powder and ground it in a fine pavilion, one should fashion the image by hand, well prepared with milk."
+},
+{
+"n": 7,
+"hi": "उसे अंग-प्रत्यंगों से युक्त, आयुधों से सम्पन्न और पद्मासन में स्थित बनाकर आदरपूर्वक पूजना चाहिए।",
+"en": "Having made it complete with limbs and minor limbs, furnished with weapons and seated in the lotus posture, one should worship it with reverence."
+},
+{
+"n": 8,
+"hi": "विघ्नेश, आदित्य, विष्णु, अम्बा और शिव की (प्रतिमा), तथा शिव के शिवलिंग की द्विज को सदा पूजा करनी चाहिए।",
+"en": "The images of Vighnesha, Aditya, Vishnu, Amba and Shiva, and the Shivalinga of Shiva, the twice-born should always worship."
+},
+{
+"n": 9,
+"hi": "उसके फल की सिद्धि के लिए सोलह उपचारों से पूजा करनी चाहिए। पुष्प से प्रोक्षण करना चाहिए और मंत्र सहित अभिषेक करना चाहिए।",
+"en": "To secure its fruit, one should perform it with the sixteen services. One should sprinkle with a flower and perform the ablution with mantras."
+},
+{
+"n": 10,
+"hi": "नैवेद्य शालि चावल के अन्न का ही हो, सब कुछ कुडव के माप से। घर में कुडव जानना चाहिए; मनुष्य द्वारा स्थापित (लिंग) में प्रस्थ अभीष्ट है।",
+"en": "The food offering should be of cooked shali rice alone, all by the measure of a kudava. At home a kudava is to be understood; for a linga installed by men a prastha is prescribed."
+},
+{
+"n": 11,
+"hi": "देवों द्वारा स्थापित में तीन प्रस्थ उचित हैं, स्वयंभू में पाँच प्रस्थ। इस प्रकार पूर्ण फल जानना चाहिए; दुगुना या तिगुना करने से अधिक फल होता है।",
+"en": "For one installed by gods three prasthas are fitting; for the self-manifested, five prasthas. Thus the full fruit is to be known; with twice or thrice as much it is greater."
+},
+{
+"n": 12,
+"hi": "हजार पूजाओं से द्विज सचमुच सत्यलोक को प्राप्त करता है। बारह अंगुल लंबाई, उससे दुगुना और उससे अधिक,",
+"en": "By a thousand worships the twice-born truly attains Satyaloka. Twelve angulas in length, twice that and more besides,"
+},
+{
+"n": 13,
+"hi": "एक अंगुल का प्रमाण (अधिक), और ऊँचाई में पंद्रह; लोहे या लकड़ी के बने ऐसे पात्र को विद्वान 'शिव' कहते हैं।",
+"en": "by the measure of one angula, and fifteen in height; such a vessel made of iron or wood is called a 'shiva' by the wise."
+},
+{
+"n": 14,
+"hi": "उसका आठवाँ भाग प्रस्थ होता है, और वह चार कुडव का माना गया है। दस प्रस्थ, सौ प्रस्थ और हजार प्रस्थ,",
+"en": "An eighth part of it is a prastha, and that is held to be four kudavas. Ten prasthas, a hundred prasthas and a thousand prasthas,"
+},
+{
+"n": 15,
+"hi": "जल, तेल आदि और गंधों के, माप के अनुसार यथायोग्य; मनुष्य-स्थापित, ऋषि-स्थापित और स्वयंभू (लिंगों) की यह महापूजा कही जाती है।",
+"en": "of water, oil and the like and of perfumes, measured as is fitting; this is called the great worship of lingas installed by men, installed by sages and self-manifested."
+},
+{
+"n": 16,
+"hi": "अभिषेक से आत्मशुद्धि होती है, गंध से पुण्य मिलता है, नैवेद्य से आयु और तृप्ति, तथा धूप से धन मिलता है।",
+"en": "From the ablution comes purification of the self; from fragrance merit is obtained; from the food offering, long life and contentment; from incense, wealth."
+},
+{
+"n": 17,
+"hi": "दीप से ज्ञान प्राप्त होता है और ताम्बूल से भोग मिलता है। इसलिए स्नान आदि इन छह को प्रयत्नपूर्वक सम्पन्न करना चाहिए।",
+"en": "From the lamp one obtains knowledge, and from betel one gains enjoyment. Therefore one should carefully carry out these six, beginning with the bath."
+},
+{
+"n": 18,
+"hi": "नमस्कार और जप, ये दोनों सभी अभीष्ट देने वाले हैं। भोग और मोक्ष चाहने वाले मनुष्यों को पूजा के अंत में इन्हें सदा करना चाहिए।",
+"en": "Salutation and japa both grant everything desired. Those who seek enjoyment and liberation should always perform them at the end of worship."
+},
+{
+"n": 19,
+"hi": "पहले मन से पूजा करके मनुष्य को सदा वह सब करना चाहिए। देवताओं की पूजा से वह उन-उन के लोक को प्राप्त करता है।",
+"en": "Having first worshipped in the mind, a person should always then perform each of these. By worshipping the gods one attains their respective worlds."
+},
+{
+"n": 20,
+"hi": "और उनके अवान्तर लोकों में भी इच्छानुसार भोग्य वस्तुएँ मिलती हैं। उनकी विशेषताएँ मैं बताऊँगा; हे द्विजो, श्रद्धा से सुनिए।",
+"en": "And in the subsidiary worlds of those, objects of enjoyment are obtained as desired. I shall tell their particulars; listen with faith, O twice-born."
+},
+{
+"n": 21,
+"hi": "विघ्नेश की भली-भाँति पूजा करने से भूलोक में अभीष्ट प्राप्त होता है। शुक्रवार को, श्रावण और भाद्रपद के शुक्ल पक्ष की चतुर्थी को,",
+"en": "By the proper worship of Vighnesha one obtains what is desired in the earthly world. On a Friday, on the fourth lunar day of the bright fortnight in Shravana and Bhadrapada,"
+},
+{
+"n": 22,
+"hi": "शतभिषा नक्षत्र में और धनुर्मास में विघ्नेश की विधिपूर्वक पूजा करनी चाहिए। सौ पूजाएँ या हजार, उतनी ही संख्या के दिनों में पूरी करनी चाहिए।",
+"en": "under the asterism Shatabhisha, and in the month of Dhanus, one should worship Vighnesha according to rule. A hundred worships or a thousand should be completed over as many days."
+},
+{
+"n": 23,
+"hi": "देवता और अग्नि में श्रद्धा के साथ नित्य की गई (पूजा) मनुष्यों को पुत्र और अभीष्ट देने वाली, सभी पापों को शांत करने वाली और उन-उन संकटों का नाश करने वाली है।",
+"en": "Performed daily with faith in the deity and the fire, it gives people sons and what they desire, quells all sins and destroys their various misfortunes."
+},
+{
+"n": 24,
+"hi": "शिव आदि की वार-पूजा आत्मशुद्धि देने वाली मानी गई है। (वार) तिथि, नक्षत्र और योगों का आधार तथा सभी कामनाएँ पूरी करने वाला है।",
+"en": "The weekday worship of Shiva and the others is known to bestow purification of the self. The weekday is the basis of the lunar days, asterisms and yogas, and fulfils every desire."
+},
+{
+"n": 25,
+"hi": "और वृद्धि तथा क्षय न होने के कारण उसे पूर्ण ब्रह्म-स्वरूप माना गया है। ब्रह्मा आदि के कर्मों के लिए वार एक सूर्योदय से दूसरे सूर्योदय तक होता है।",
+"en": "And because it has neither increase nor decrease, it is known as having the nature of the complete Brahman. For the rites of Brahma and the others, the weekday runs from sunrise to sunrise."
+},
+{
+"n": 26,
+"hi": "तिथि के आरंभ में देवपूजा मनुष्यों को पूर्ण भोग देने वाली है। पितरों के लिए तो रात्रि से युक्त पूर्व भाग प्रशस्त है।",
+"en": "Worship of the gods at the beginning of a lunar day gives people full enjoyment. For the ancestors, the earlier part joined with night is commended."
+},
+{
+"n": 27,
+"hi": "देवताओं के लिए दिन से युक्त पिछला भाग प्रशस्त है। यदि वह तिथि मध्याह्न में हो, तो सूर्योदय को व्यापने वाली तिथि ग्रहण करनी चाहिए।",
+"en": "For the gods, the later part joined with day is commended. If that lunar day falls at midday, the one that extends over sunrise should be taken."
+},
+{
+"n": 28,
+"hi": "उसी प्रकार देवकार्य में शुभ तिथि, नक्षत्र आदि ग्रहण करने चाहिए। वार आदि का भली-भाँति विचार करके पूजा, जप आदि करना चाहिए।",
+"en": "Likewise in rites for the gods, auspicious lunar days, asterisms and the rest should be taken. Having duly considered the weekday and the rest, one should perform worship, japa and so on."
+},
+{
+"n": 29,
+"hi": "'इससे पूः उत्पन्न होता है', वेदों में अर्थ की ऐसी योजना है। पूः भोग के फल की सिद्धि है, और वह उस कर्म से उत्पन्न होती है।",
+"en": "'By this, pūḥ is born': such is the construction of the meaning in the Vedas. Pūḥ is the attainment of the fruit of enjoyment, and it is born of that rite."
+},
+{
+"n": 30,
+"hi": "तथा अभीष्ट भोग और अर्थ से जोड़ने के कारण (वह) मन के भावों और ज्ञान को भी (उत्पन्न करती है)। पूजा शब्द का अर्थ लोक और वेद में इसी प्रकार प्रसिद्ध है।",
+"en": "And, by joining one to the desired enjoyments and ends, it brings forth states of mind and knowledge as well. Thus is the meaning of the word puja renowned in the world and in the Vedas."
+},
+{
+"n": 31,
+"hi": "नित्य और नैमित्तिक कर्म समय आने पर (फल देते हैं), और काम्य कर्म भली-भाँति किए जाने पर तुरंत। नित्य, मासिक, पाक्षिक और वार्षिक, क्रम के अनुसार,",
+"en": "The daily and occasional rites bear fruit in time; a rite done for a desire, when well performed, at once. The daily, the monthly, the fortnightly and the yearly, in due order,"
+},
+{
+"n": 32,
+"hi": "उन-उन कर्मों के फल की प्राप्ति और वैसे ही पापों का क्षय क्रम से होता है। कृष्ण पक्ष की चतुर्थी को महागणपति की पूजा",
+"en": "the fruit of each such rite is obtained, and the corresponding sins are destroyed in order. The worship of Mahaganapati on the fourth day of the dark fortnight"
+},
+{
+"n": 33,
+"hi": "एक पक्ष के पापों का क्षय करने वाली और एक पक्ष के भोग का फल देने वाली है। चैत्र में चतुर्थी को की गई पूजा एक मास का फल देने वाली है।",
+"en": "destroys the sins of a fortnight and gives the fruit of a fortnight's enjoyment. Worship performed on the fourth day in Chaitra gives the fruit of a month."
+},
+{
+"n": 34,
+"hi": "सिंह राशि के भाद्रपद में की गई पूजा एक वर्ष का भोग देने वाली जाननी चाहिए। श्रावण के रविवार को, सप्तमी को, हस्त नक्षत्र वाले दिन,",
+"en": "Performed in Bhadrapada when the Sun is in Leo, it is to be known as giving a year's enjoyment. On a Sunday in Shravana, on the seventh day, on a day with the asterism Hasta,"
+},
+{
+"n": 35,
+"hi": "और माघ शुक्ल सप्तमी को आदित्य का पूजन करना चाहिए। ज्येष्ठ और भाद्रपद में बुधवार को, द्वादशी को, श्रवण नक्षत्र में,",
+"en": "and on the seventh day of the bright fortnight of Magha, one should perform the worship of Aditya. In Jyeshtha and Bhadrapada, on a Wednesday, on the twelfth day, under the asterism Shravana,"
+},
+{
+"n": 36,
+"hi": "किया गया श्री विष्णु का पूजन अभीष्ट सम्पत्ति देने वाला माना गया है। श्रावण में विष्णु का पूजन अभीष्ट आरोग्य देने वाला होता है।",
+"en": "the worship of Shri Vishnu then performed is known to bring the prosperity one desires. The worship of Vishnu in Shravana gives the health one desires."
+},
+{
+"n": 37,
+"hi": "गाय आदि बारह वस्तुओं को उनके अंगों सहित दान करने से जो फल मिलता है, वही फल द्वादशी को विष्णु के तर्पण से प्राप्त होता है।",
+"en": "The fruit that comes from giving twelve things such as a cow, together with their accessories, that same fruit one obtains by gratifying Vishnu on the twelfth day."
+},
+{
+"n": 38,
+"hi": "द्वादशी को विष्णु के बारह नामों से बारह ब्राह्मणों की सोलह उपचारों के साथ पूजा करनी चाहिए; इससे उनकी प्रसन्नता प्राप्त होती है।",
+"en": "On the twelfth day one should worship twelve brahmins under the twelve names of Vishnu, with the sixteen services; one thereby gains his favour."
+},
+{
+"n": 39,
+"hi": "इसी प्रकार सभी देवताओं के उन-उन बारह नामों से बारह ब्राह्मणों की पूजा उन-उन को प्रसन्न करने वाली होती है।",
+"en": "In the same way, for all the gods, the worship of twelve brahmins under their respective twelve names pleases each of them."
+},
+{
+"n": 40,
+"hi": "कर्क राशि में, सोमवार को, नवमी को, मृगशीर्ष नक्षत्र में, ऐश्वर्य चाहने वाले को सभी भोगों का फल देने वाली अम्बा की पूजा करनी चाहिए।",
+"en": "When the Sun is in Cancer, on a Monday, on the ninth day, under Mrigashirsha, one who desires prosperity should worship Amba, who grants the fruit of all enjoyments."
+},
+{
+"n": 41,
+"hi": "आश्विन शुक्ल नवमी सभी अभीष्ट फल देने वाली है। रविवार को, चतुर्दशी को, विशेषकर कृष्ण पक्ष में,",
+"en": "The ninth day of the bright fortnight of Ashvina grants every desired fruit. On a Sunday, on the fourteenth day, especially in the dark fortnight,"
+},
+{
+"n": 42,
+"hi": "आर्द्रा और महार्द्रा में शिव की पूजा विशेष श्रेष्ठ है। माघ कृष्ण चतुर्दशी को वह सभी अभीष्ट फल देने वाली है।",
+"en": "under Ardra and Mahardra, the worship of Shiva is especially excellent. On the fourteenth of the dark fortnight of Magha it grants every desired fruit."
+},
+{
+"n": 43,
+"hi": "वह मनुष्यों को आयु देने वाली, मृत्यु को हरने वाली और सभी सिद्धियाँ देने वाली है। ज्येष्ठ मास में महार्द्रा में, और चतुर्दशी के दिन भी,",
+"en": "It gives people long life, removes death and brings every accomplishment. In the month of Jyeshtha under Mahardra, and also on the fourteenth day,"
+},
+{
+"n": 44,
+"hi": "अथवा मार्गशीर्ष की आर्द्रा में, सोलह उपचारों से उन-उन मूर्तियों वाले शिव की पूजा करके उनके चरणों का दर्शन,",
+"en": "or under Ardra in Margashirsha, having worshipped Shiva in his various forms with the sixteen services, the sight of his feet"
+},
+{
+"n": 45,
+"hi": "यही शिव का पूजन जानना चाहिए, जो मनुष्यों को भोग और मोक्ष देने वाला है। वार आदि के देवताओं का पूजन कार्तिक में विशेष श्रेष्ठ है।",
+"en": "is to be known as the worship of Shiva, which bestows enjoyment and liberation on people. The worship of the gods of the weekdays and the rest is especially excellent in Kartika."
+},
+{
+"n": 46,
+"hi": "कार्तिक मास आने पर बुद्धिमान को सभी देवताओं की पूजा करनी चाहिए, दान से, तप से, होमों से, जप से और नियम से,",
+"en": "When the month of Kartika arrives, the wise should worship all the gods, with gifts, austerity, fire offerings, japa and observances,"
+},
+{
+"n": 47,
+"hi": "सोलह उपचारों से, प्रतिमा, ब्राह्मण और मंत्रों के द्वारा; और ब्राह्मणों को भोजन कराने से वह निष्काम और पीड़ा से मुक्त हो जाता है।",
+"en": "with the sixteen services, by means of image, brahmin and mantras; and by feeding brahmins one becomes free of desire and freed from distress."
+},
+{
+"n": 48,
+"hi": "कार्तिक में देवताओं का पूजन सभी भोग देने वाला होता है; रोगों का हरण होता है और भूत तथा ग्रहों (की बाधा) का नाश होता है।",
+"en": "The worship of the gods in Kartika bestows all enjoyments; diseases are removed, and the affliction of spirits and planets is destroyed."
+},
+{
+"n": 49,
+"hi": "कार्तिक के रविवारों को आदित्य की पूजा से और तेल तथा कपास के दान से मनुष्यों के कुष्ठ आदि का नाश होता है।",
+"en": "On the Sundays of Kartika, by the worship of Aditya and by gifts of oil and cotton, people's leprosy and the like are destroyed."
+},
+{
+"n": 50,
+"hi": "हरड़ और काली मिर्च के तथा वस्त्र, दूध आदि के दान से, और ब्रह्मा की प्रतिष्ठा से क्षय रोग का नाश होता है।",
+"en": "By gifts of haritaki and black pepper, of clothes, milk and the like, and by the installation of Brahma, consumption is destroyed."
+},
+{
+"n": 51,
+"hi": "दीप और सरसों के दान से अपस्मार का नाश होता है। कृत्तिका नक्षत्र वाले सोमवारों को मनुष्यों का शिव-पूजन",
+"en": "By the gift of lamps and mustard, epilepsy is destroyed. On Mondays joined with Krittika, people's worship of Shiva"
+},
+{
+"n": 52,
+"hi": "घोर दरिद्रता को शांत करने वाला और सभी सम्पत्तियाँ देने वाला होता है, घर, खेत आदि के दान से और घर के उपकरण आदि से भी।",
+"en": "quells great poverty and brings every prosperity, as do gifts of house, fields and the like, and of household utensils and so on."
+},
+{
+"n": 53,
+"hi": "कृत्तिका वाले मंगलवारों को स्कन्द के पूजन से और दीप, घंटा आदि के दान से मनुष्यों को शीघ्र ही वाक्-सिद्धि होती है।",
+"en": "On Tuesdays joined with Krittika, by the worship of Skanda and by gifts of lamps, bells and the like, people soon gain mastery of speech."
+},
+{
+"n": 54,
+"hi": "कृत्तिका वाले बुधवारों को मनुष्यों का विष्णु-पूजन और दही-भात का दान उत्तम संतान देने वाला होता है।",
+"en": "On Wednesdays joined with Krittika, people's worship of Vishnu and the gift of rice with curd bring good offspring."
+},
+{
+"n": 55,
+"hi": "कृत्तिका वाले गुरुवारों को धन से ब्रह्मा के पूजन से तथा मधु, स्वर्ण और घी के दान से मनुष्यों के भोगों की वृद्धि होती है।",
+"en": "On Thursdays joined with Krittika, by the worship of Brahma with wealth and by the gift of honey, gold and ghee, people's enjoyments increase."
+},
+{
+"n": 56,
+"hi": "कृत्तिका वाले शुक्रवारों को गजमुख (गणेश) के पूजन से तथा गंध, पुष्प और अन्न के दान से मनुष्यों की भोग्य वस्तुओं की वृद्धि होती है।",
+"en": "On Fridays joined with Krittika, by the worship of the elephant-faced one and by the gift of fragrance, flowers and food, people's objects of enjoyment increase."
+},
+{
+"n": 57,
+"hi": "स्वर्ण, चाँदी आदि के दान से वन्ध्या स्त्री उत्तम पुत्र पाती है। कृत्तिका वाले शनिवारों को दिक्पालों का वंदन,",
+"en": "By gifts of gold, silver and the like, a barren woman obtains a good son. On Saturdays joined with Krittika, the salutation of the guardians of the quarters,"
+},
+{
+"n": 58,
+"hi": "दिग्गजों, नागों और सेतुपालों का पूजन, तथा त्र्यम्बक रुद्र का और पाप हरने वाले विष्णु का (पूजन),",
+"en": "the worship of the elephants of the quarters, the nagas and the guardians of the bridges, and of Tryambaka Rudra and of Vishnu, the remover of sin,"
+},
+{
+"n": 59,
+"hi": "और ब्रह्मा का (पूजन) ज्ञान देने वाला है; तथा धन्वन्तरि और अश्विनीकुमारों का (पूजन) रोग और अकाल मृत्यु को हरने वाला तथा तात्कालिक व्याधियों को शांत करने वाला है।",
+"en": "and that of Brahma, bestows knowledge; and likewise that of Dhanvantari and the two Ashvins removes disease and untimely death and gives relief from ailments of the moment."
+},
+{
+"n": 60,
+"hi": "नमक, लोहा, तेल और उड़द आदि के दान से; त्रिकटु, फल, गंध और जल आदि के दान से,",
+"en": "By gifts of salt, iron, oil, black gram and the like; by gifts of the three pungents, fruits, perfumes, water and so on,"
+},
+{
+"n": 61,
+"hi": "द्रव पदार्थों के प्रस्थ से और ठोस पदार्थों के पल के माप से (दान करने पर) स्वर्ग की प्राप्ति होती है। और धनुर्मास में उषाकाल में पूजन",
+"en": "liquids by the prastha and solids by the pala measure, heaven is attained. And in the month of Dhanus, worship at dawn"
+},
+{
+"n": 62,
+"hi": "शिव आदि सभी का क्रम से, सभी सिद्धियों के लिए होता है। शालि चावल के हविष्य अन्न का नैवेद्य प्रशस्त कहा गया है।",
+"en": "of Shiva and all the others in order brings every accomplishment. A food offering of cooked shali rice, fit for oblation, is said to be commendable."
+},
+{
+"n": 63,
+"hi": "धनुर्मास में विविध अन्नों का नैवेद्य विशेष श्रेष्ठ है। मार्गशीर्ष में अन्न देने वाले को ही सभी अभीष्ट फल मिलते हैं।",
+"en": "A food offering of various foods is especially excellent in the month of Dhanus. To one who gives food in Margashirsha comes every desired fruit."
+},
+{
+"n": 64,
+"hi": "पापों का क्षय, अभीष्ट की सिद्धि, आरोग्य और धर्म, वेदों का सम्यक् ज्ञान और उत्तम अनुष्ठान,",
+"en": "Destruction of sin, fulfilment of desires, health and dharma, sound knowledge of the Vedas and good observance,"
+},
+{
+"n": 65,
+"hi": "इस लोक और परलोक में महान भोग, अंत में शाश्वत योग, और वेदान्त-ज्ञान की सिद्धि, यह सब मार्गशीर्ष में अन्न देने वाला पाता है।",
+"en": "great enjoyments here and hereafter, eternal union at the end, and the attainment of the knowledge of Vedanta: these the giver of food in Margashirsha obtains."
+},
+{
+"n": 66,
+"hi": "मार्गशीर्ष में उषाकाल में, अथवा तीन दिन ही सही, भोग चाहने वाले को देवताओं की पूजा करनी चाहिए; उसे धनुर्मास के व्रत से रहित नहीं होना चाहिए।",
+"en": "In Margashirsha at dawn, or even for just three days, one who desires enjoyments should worship the gods; one should not be without the observance of the month of Dhanus."
+},
+{
+"n": 67,
+"hi": "धनुर्मास (का पूजन) संगव काल तक विहित है। धनुर्मास में निराहार रहकर, पूरे एक मास, इन्द्रियों को जीतकर,",
+"en": "The observance of the month of Dhanus is prescribed up to the forenoon. In the month of Dhanus, fasting for the whole month, with the senses subdued,"
+},
+{
+"n": 68,
+"hi": "ब्राह्मण को मध्याह्न तक वेदमाता गायत्री का जप करना चाहिए; उसके बाद सोने तक पंचाक्षर आदि मंत्रों का जप करना चाहिए।",
+"en": "a brahmin should recite the Gayatri, mother of the Vedas, until midday; afterwards he should recite mantras such as the Panchakshara until he goes to sleep."
+},
+{
+"n": 69,
+"hi": "ज्ञान पाकर ब्राह्मण देह के अंत में मुक्ति प्राप्त करता है। अन्य पुरुषों और स्त्रियों को तीन बार स्नान और जप से,",
+"en": "Having gained knowledge, the brahmin attains liberation at the end of the body. For other men and women, by bathing three times and by japa,"
+},
+{
+"n": 70,
+"hi": "सदा पंचाक्षर के ही (जप से), विशुद्ध ज्ञान प्राप्त होता है। अपने इष्ट मंत्रों का सदा जप करने से महापापों का क्षय होता है।",
+"en": "always of the Panchakshara alone, pure knowledge is obtained. By always reciting one's chosen mantras one gains the destruction of great sins."
+},
+{
+"n": 71,
+"hi": "धनुर्मास में विशेष रूप से महानैवेद्य करना चाहिए: एक भार शालि चावल से, एक प्रस्थ काली मिर्च से,",
+"en": "In the month of Dhanus especially one should perform the Mahanaivedya: with a bhara of shali rice, with a prastha of black pepper,"
+},
+{
+"n": 72,
+"hi": "गिनती से सब कुछ बारह; एक कुडव मधु और घी से, एक द्रोण मूँग से और बारह व्यंजनों से,",
+"en": "everything twelve by count; with a kudava of honey and ghee, with a drona of green gram and with twelve side dishes,"
+},
+{
+"n": 73,
+"hi": "घी में पके पुओं से, मोदकों से और शालिका आदि से; बारह (माप) दही और दूध से, और बारह प्रस्थ",
+"en": "with cakes cooked in ghee, with modakas, shalika and the like; with twelve measures of curd and milk, and with twelve prasthas"
+},
+{
+"n": 74,
+"hi": "नारियल, फल आदि के, उसी गिनती के साथ; बारह सुपारियों से युक्त और छत्तीस पत्तों से युक्त,",
+"en": "of coconuts, fruits and the like, by the same count; furnished with twelve areca nuts and with thirty-six leaves,"
+},
+{
+"n": 75,
+"hi": "कपूर और खुर के चूर्ण से तथा पाँच सुगंधित द्रव्यों से युक्त; जब यह ताम्बूल सहित हो, तब यही महानैवेद्य का लक्षण है।",
+"en": "furnished with camphor and khura powder and with the five fragrant substances; when it is accompanied by betel, this is the mark of the Mahanaivedya."
+},
+{
+"n": 76,
+"hi": "इस महानैवेद्य को पहले देवता को अर्पित करके, फिर वर्णों के क्रम से उनके भक्तों में बँटवा देना चाहिए।",
+"en": "This Mahanaivedya, after first being offered to the deity, should be distributed to his devotees in the order of the varnas."
+},
+{
+"n": 77,
+"hi": "इस प्रकार भात के नैवेद्य से मनुष्य पृथ्वी पर राष्ट्र का स्वामी होता है। महानैवेद्य के दान से मनुष्य स्वर्ग प्राप्त करता है।",
+"en": "Thus by a food offering of cooked rice one becomes the ruler of a kingdom on earth. By the gift of the Mahanaivedya a man attains heaven."
+},
+{
+"n": 78,
+"hi": "हे द्विजश्रेष्ठो, हजार बार महानैवेद्य के दान से सत्यलोक मिलता है, और उस लोक में पूर्ण आयु प्राप्त होती है।",
+"en": "By a thousand gifts of the Mahanaivedya, O best of the twice-born, one attains Satyaloka and in that world obtains a full span of life."
+},
+{
+"n": 79,
+"hi": "तीस हजार बार महानैवेद्य के दान से उससे ऊपर के लोक को पाकर मनुष्य फिर जन्म का भागी नहीं होता।",
+"en": "By thirty thousand gifts of the Mahanaivedya, having reached the world above that, one no longer has any share in rebirth."
+},
+{
+"n": 80,
+"hi": "छत्तीस हजार को जन्मनैवेद्य कहा गया है। उतने नैवेद्य का दान 'महापूर्ण' कहलाता है।",
+"en": "Thirty-six thousand is declared to be the Janmanaivedya. The gift of that many food offerings is called the Mahapurna."
+},
+{
+"n": 81,
+"hi": "महापूर्ण का नैवेद्य ही जन्मनैवेद्य माना जाता है। जन्मनैवेद्य के दान से पुनर्जन्म नहीं होता।",
+"en": "The food offering of the Mahapurna is held to be the Janmanaivedya. By the gift of the Janmanaivedya there is no rebirth."
+},
+{
+"n": 82,
+"hi": "ऊर्ज (कार्तिक) मास में पुण्य दिन पर जन्मनैवेद्य करना चाहिए, जो संक्रान्ति, पात, जन्म-नक्षत्र, पूर्णिमा आदि से युक्त हो।",
+"en": "In the month of Urja, on a holy day, one should perform the Janmanaivedya, on a day joined with a sankranti, a pata, one's birth asterism, the full moon and the like."
+},
+{
+"n": 83,
+"hi": "वार्षिक जन्मदिन पर उत्तम जन्मनैवेद्य करना चाहिए; अन्य मासों में भी, जन्म-नक्षत्र के पूर्ण योग वाले दिन पर।",
+"en": "On one's yearly birthday one should perform the excellent Janmanaivedya; in other months too, on a day when the birth asterism is in full conjunction."
+},
+{
+"n": 84,
+"hi": "एक साथ मिलाकर या धीरे-धीरे, उतने हजार पूरे करने चाहिए। जन्मनैवेद्य के दान से जन्म के अर्पण का फल मिलता है।",
+"en": "All together or gradually, one should complete that many thousands. By the gift of the Janmanaivedya one obtains the fruit of offering up one's birth."
+},
+{
+"n": 85,
+"hi": "जन्म के अर्पण से प्रसन्न होकर शिव अपना सायुज्य देते हैं। यह जन्मनैवेद्य शिव को ही अर्पित करना चाहिए।",
+"en": "Pleased by the offering of birth, Shiva grants union with himself. This Janmanaivedya should be offered to Shiva alone."
+},
+{
+"n": 86,
+"hi": "योनि और लिंग के स्वरूप से शिव जन्म के निरूपक हैं। इसलिए जन्म की निवृत्ति के लिए जन्म-पूजा शिव की ही होती है।",
+"en": "In the form of yoni and linga, Shiva is the one who determines birth. Therefore, for the cessation of birth, the worship of birth belongs to Shiva indeed."
+},
+{
+"n": 87,
+"hi": "स्थावर और जंगम यह सारा जगत बिन्दु और नाद स्वरूप है। बिन्दु शक्ति है, नाद शिव है; जगत शिव-शक्ति स्वरूप है।",
+"en": "This whole world, moving and unmoving, has the nature of bindu and nada. Bindu is Shakti, nada is Shiva; the world has the nature of Shiva and Shakti."
+},
+{
+"n": 88,
+"hi": "इस बिन्दु का आधार नाद है, और इस जगत का आधार बिन्दु है। बिन्दु और नाद जगत के आधार रूप में स्थित हैं।",
+"en": "The bindu has nada as its support, and this world has the bindu as its support. Bindu and nada stand as the support of the world."
+},
+{
+"n": 89,
+"hi": "बिन्दु और नाद से युक्त सब कुछ सकलीकरण होता है। सकलीकरण से जगत जन्म पाता है, इसमें संदेह नहीं।",
+"en": "Everything joined with bindu and nada is sakalikarana. From sakalikarana the world obtains birth, without doubt."
+},
+{
+"n": 90,
+"hi": "बिन्दु-नाद स्वरूप लिंग जगत का कारण कहा जाता है। बिन्दु देवी हैं, नाद शिव हैं; इसी को शिवलिंग कहा जाता है।",
+"en": "The linga, which has the nature of bindu and nada, is called the cause of the world. Bindu is the Goddess, nada is Shiva; this is called the Shivalinga."
+},
+{
+"n": 91,
+"hi": "इसलिए जन्म की निवृत्ति के लिए शिवलिंग की पूजा करनी चाहिए। बिन्दु रूप देवी माता हैं और नाद रूप शिव पिता हैं।",
+"en": "Therefore, for the cessation of birth, one should worship the Shivalinga. The Goddess in the form of bindu is the mother; Shiva in the form of nada is the father."
+},
+{
+"n": 92,
+"hi": "माता-पिता के पूजित होने पर परमानन्द ही होता है। परमानन्द की प्राप्ति के लिए शिवलिंग की पूजा करनी चाहिए।",
+"en": "When the two parents are worshipped, there is supreme bliss indeed. To gain supreme bliss one should worship the Shivalinga."
+},
+{
+"n": 93,
+"hi": "वे देवी जगत की माता हैं और वे शिव जगत के पिता हैं। माता-पिता की सेवा करने वाले पर उनकी कृपा नित्य अधिकाधिक बढ़ती है।",
+"en": "That Goddess is the mother of the worlds, and that Shiva is the father of the world. Toward one who ever serves the parents, their abundant compassion grows."
+},
+{
+"n": 94,
+"hi": "कृपा करके वे पूजक को भीतरी ऐश्वर्य देते हैं। इसलिए, हे मुनिश्रेष्ठो, भीतरी आनन्द की प्राप्ति के लिए",
+"en": "Out of compassion he gives the worshipper inner lordship. Therefore, O best of sages, to gain inner bliss,"
+},
+{
+"n": 95,
+"hi": "पिता-माता के स्वरूप में शिवलिंग की पूजा करनी चाहिए। भर्ग पुरुष रूप हैं और भर्गा प्रकृति कही जाती है।",
+"en": "one should worship the Shivalinga as father and mother. Bharga has the form of Purusha, and Bhargā is called Prakriti."
+},
+{
+"n": 96,
+"hi": "जो अव्यक्त भीतरी अधिष्ठान रूप गर्भ है, वह पुरुष कहलाता है। जो सुव्यक्त भीतरी अधिष्ठान रूप गर्भ है, वह प्रकृति कहलाती है।",
+"en": "The womb that is the unmanifest inner foundation is called Purusha. The womb that is the well-manifest inner foundation is called Prakriti."
+},
+{
+"n": 97,
+"hi": "पुरुष ही आदि गर्भ है, क्योंकि गर्भ वाला वही जनक है। पुरुष से प्रकृति में संयुक्त होना पहला जन्म कहा जाता है।",
+"en": "Purusha is the primal womb, for he who holds the womb is the begetter. Being joined from Purusha into Prakriti is called the first birth."
+},
+{
+"n": 98,
+"hi": "प्रकृति से व्यक्त अवस्था में आना दूसरा जन्म कहा जाता है। जीव जन्म को, और मृत्यु तथा जन्म को, पुरुष से ही प्राप्त करता है।",
+"en": "Coming forth from Prakriti into manifestation is called the second birth. The creature receives birth, and death and birth, from Purusha."
+},
+{
+"n": 99,
+"hi": "माया के द्वारा अन्य से उसका अवश्य होना ही जन्म कहा जाता है। जन्म के समय से ही वह जीर्ण होता है, इसलिए 'जीव' कहा गया है।",
+"en": "Its being necessarily brought into existence from another through maya is called birth. Because it decays from the time of birth, it is remembered as 'jiva'."
+},
+{
+"n": 100,
+"hi": "वह जन्म लेता है और पाशों से फैलाया जाता है, यही 'जीव' शब्द का अर्थ है। जन्म के पाश की निवृत्ति के लिए जन्म-लिंग की पूजा करनी चाहिए।",
+"en": "It is born and is stretched out by fetters: this indeed is the meaning of the word jiva. For release from the fetter of birth one should worship the linga of birth."
+},
+{
+"n": 101,
+"hi": "'भ अर्थात् वृद्धि को जाता है', इस अर्थ से प्रकृति 'भग' कहलाती है। शब्द-तन्मात्रा आदि प्राकृत तत्त्वों से, प्राकृत इन्द्रियों के भोग के कारण,",
+"en": "From the sense 'bha, it goes to growth', Prakriti is called bhaga. Through the things born of Prakriti, beginning with the subtle element of sound, and through the enjoyment by the senses born of Prakriti,"
+},
+{
+"n": 102,
+"hi": "'यह भग का है, इसलिए भोग है', यही शब्द का मुख्य अर्थ सुना गया है। मुख्य भग प्रकृति है, और शिव भगवान कहे जाते हैं।",
+"en": "'this belongs to bhaga, hence it is bhoga': so the chief meaning of the word is heard. The principal bhaga is Prakriti, and Shiva is called Bhagavan."
+},
+{
+"n": 103,
+"hi": "भगवान ही भोग देने वाले हैं; दूसरा कोई भोग देने वाला नहीं है। भग के स्वामी भगवान को विद्वान 'भर्ग' कहते हैं।",
+"en": "Bhagavan is the giver of enjoyment; no other bestows enjoyment. Bhagavan, the lord of bhaga, is called Bharga by the wise."
+},
+{
+"n": 104,
+"hi": "भग के साथ लिंग और लिंग से संयुक्त भग; इस लोक और परलोक में भोग के लिए तथा नित्य भोग के लिए,",
+"en": "The linga together with the bhaga, the bhaga joined with the linga; for enjoyment here and hereafter, and for eternal enjoyment,"
+},
+{
+"n": 105,
+"hi": "भगवान महादेव की शिवलिंग रूप में पूजा करनी चाहिए। सूर्य लोक को उत्पन्न करने वाले हैं; प्रसव (उत्पत्ति) के कारण वह उनका चिह्न होता है।",
+"en": "one should worship Bhagavan Mahadeva as the Shivalinga. The Sun is the begetter of the world; from begetting comes his sign."
+},
+{
+"n": 106,
+"hi": "मनुष्य को लिंग में उत्पत्ति करने वाले लिंगी की पूजा करनी चाहिए। जो चिह्न लिंग के अर्थ का बोध कराए, वह 'लिंग' कहलाता है।",
+"en": "A person should worship in the linga the bearer of the linga, the author of generation. The sign that makes known what the linga signifies is called 'linga'."
+},
+{
+"n": 107,
+"hi": "लिंग अपने अर्थ रूप पुरुष शिव का बोध कराता है, इसलिए वह (लिंग) है। शिव और शक्ति के चिह्नों का मिलन 'लिंग' कहलाता है।",
+"en": "The linga makes known its object, the Purusha, Shiva; hence it is so called. The union of the signs of Shiva and Shakti is called the linga."
+},
+{
+"n": 108,
+"hi": "अपने चिह्न की पूजा से प्रसन्न होकर वे चिह्न के कार्य को रोक देते हैं। चिह्न का कार्य जन्म आदि है; जन्म आदि निवृत्त हो जाते हैं।",
+"en": "Pleased by the worship of his own sign, he stops the work of the sign from going on. The work of the sign is birth and the rest; birth and the rest cease."
+},
+{
+"n": 109,
+"hi": "प्राकृत और पुरुष-निर्मित, बाहर और भीतर उत्पन्न होने वाले द्रव्यों से तथा सोलह उपचारों से शिवलिंग की पूजा करनी चाहिए।",
+"en": "With things natural and things made by man, arising outwardly and inwardly, and with the sixteen services, one should worship the Shivalinga."
+},
+{
+"n": 110,
+"hi": "इस प्रकार रविवार को की गई पूजा जन्म की निवृत्ति करने वाली है। रविवार को महालिंग की पूजा प्रणव से ही करनी चाहिए।",
+"en": "Thus worship on a Sunday brings birth to an end. On a Sunday one should worship the great linga with the Pranava alone."
+},
+{
+"n": 111,
+"hi": "रविवार को पंचगव्य से अभिषेक विशेष श्रेष्ठ है। गोबर, गोमूत्र, दूध, दही और घी, यह पंचगव्य है।",
+"en": "On a Sunday the ablution with panchagavya is especially excellent. Cow dung, cow urine, milk, curd and ghee make up the panchagavya."
+},
+{
+"n": 112,
+"hi": "दूध आदि से अलग-अलग भी, और मधु तथा गन्ने के रस से भी (अभिषेक करे)। गाय के दूध में पके अन्न का नैवेद्य प्रणव से ही अर्पित कराना चाहिए।",
+"en": "And with milk and the rest separately too, with honey and with sugarcane juice. The food offering of rice cooked in cow's milk should be made with the Pranava alone."
+},
+{
+"n": 113,
+"hi": "प्रणव ध्वनि-लिंग है, स्वयंभू नाद-लिंग है, यंत्र बिन्दु-लिंग है, और मकार प्रतिष्ठित लिंग है।",
+"en": "The Pranava is the sound linga; the self-manifested is the nada linga; the yantra is the bindu linga; and the letter 'ma' is the installed linga."
+},
+{
+"n": 114,
+"hi": "उकार चर-लिंग है और अकार गुरु का विग्रह है। इन छह लिंगों की नित्य पूजा से मनुष्य जीवन्मुक्त हो जाता है, इसमें संदेह नहीं।",
+"en": "The letter 'u' is the movable linga, and the letter 'a' is the form of the guru. By constant worship of the six lingas one is liberated while living, without doubt."
+},
+{
+"n": 115,
+"hi": "भक्ति से की गई शिव की पूजा मनुष्यों को जन्म से मुक्त करने वाली है। रुद्राक्ष धारण करने से एक चौथाई, भस्म धारण करने से आधा,",
+"en": "The worship of Shiva with devotion frees people from birth. By wearing rudraksha one gains a quarter; by wearing ash, half;"
+},
+{
+"n": 116,
+"hi": "मंत्र के जप से तीन चौथाई, और पूजा से मनुष्य पूर्ण भक्ति वाला होता है। शिवलिंग और भक्त की पूजा करके मनुष्य मोक्ष पाता है।",
+"en": "by reciting the mantra, three quarters; and by worship one becomes fully devoted. Having worshipped the Shivalinga and the devotee, a person obtains liberation."
+},
+{
+"n": 117,
+"hi": "हे द्विजो, जो इस अध्याय को पढ़ता है या एकाग्र होकर सुनता है, उसकी शिवभक्ति बढ़ती है और अत्यंत दृढ़ होती है।",
+"en": "O twice-born, whoever reads this chapter, or listens to it with a collected mind, his devotion to Shiva grows and becomes very firm."
+}
+]
+}

@@ -1,0 +1,222 @@
+{
+ "chapter": 1,
+ "title_sa": "मुनिप्रश्नवर्णनम्",
+ "title_hi": "मुनियों के प्रश्न का वर्णन",
+ "title_en": "The Questions of the Sages",
+ "summary_hi": "मंगलाचरण के बाद नैमिषारण्य के शौनक आदि मुनि सूत से शिव के स्वरूप, सृष्टि के पूर्व, मध्य और अंत में उनकी स्थिति, उनकी प्रसन्नता और शिव-उमा के चरित्रों के विषय में पूछते हैं। सूत बताते हैं कि यही प्रश्न नारद ने ब्रह्मा से पूछा था, और मुनि उस संवाद को सुनने की इच्छा प्रकट करते हैं।",
+ "summary_en": "After the opening invocation, Shaunaka and the other sages of Naimisharanya ask Suta about the nature of Shiva, his state before, during and after creation, how he is pleased, and the deeds of Shiva and Uma. Suta says that Narada once put the same questions to Brahma, and the sages ask to hear that dialogue.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "विश्वोद्भवस्थितिलयादिषु हेतुमेकं\nगौरीपतिं विदिततत्त्वमनन्तकीर्तिम् ।\nमायाश्रयं विगतमायमचिन्त्यरूपं\nबोधस्वरूपममलं हि शिवं नमामि ॥",
+   "hi": "जो विश्व की उत्पत्ति, स्थिति और लय आदि के एकमात्र कारण हैं, गौरी के पति हैं, तत्त्व के ज्ञाता हैं, जिनकी कीर्ति अनंत है, जो माया के आश्रय होकर भी माया से रहित हैं, जिनका रूप अचिंत्य है, जो ज्ञानस्वरूप और निर्मल हैं, उन शिव को मैं नमस्कार करता हूँ।",
+   "en": "I bow to Shiva, the one cause of the origin, sustenance, dissolution and the rest of the universe, the lord of Gauri, the knower of truth, of endless fame, the support of Maya yet free of Maya, of inconceivable form, whose nature is pure knowledge, the stainless one."
+  },
+  {
+   "n": 2,
+   "sa": "वन्दे शिवं तं प्रकृतेरनादिं\nप्रशान्तमेकं पुरुषोत्तमं हि ।\nस्वमायया कृत्स्नमिदं हि सृष्ट्वा\nनभोवदन्तर्बहिरास्थितो यः ॥",
+   "hi": "मैं उन शिव की वंदना करता हूँ जो प्रकृति से भी पूर्व अनादि हैं, प्रशांत हैं, एक हैं और पुरुषोत्तम हैं; जो अपनी माया से इस संपूर्ण जगत को रचकर आकाश की भाँति इसके भीतर और बाहर स्थित हैं।",
+   "en": "I salute that Shiva who is beginningless and prior to Prakriti, tranquil, the one, the Supreme Person; who, having created this entire universe by his own Maya, abides within it and outside it like the sky."
+  },
+  {
+   "n": 3,
+   "sa": "वन्देऽन्तरस्थं निजगूढरूपं\nशिवं स्वतः स्रष्टुमिदं विचष्टे ।\nजगन्ति नित्यं परितो भ्रमन्ति\nयत्सन्निधौ चुम्बकलोहवत्तम् ॥",
+   "hi": "मैं उन शिव की वंदना करता हूँ जो भीतर स्थित हैं, जिनका अपना रूप गूढ़ है, जो स्वयं ही इस जगत को रचने के लिए दृष्टि डालते हैं, और जिनके सान्निध्य में सारे लोक सदा चारों ओर वैसे ही घूमते रहते हैं जैसे चुंबक के पास लोहा।",
+   "en": "I salute Shiva who dwells within, whose own form is hidden, who of his own accord casts his gaze to create this universe, and in whose presence the worlds forever revolve around him, like iron near a magnet."
+  },
+  {
+   "n": 4,
+   "sa": "जगतः पितरं शम्भुं जगतो मातरं शिवाम् ।\nतत्पुत्रश्च गणाधीशं नत्वैतद्वर्णयामहे ॥",
+   "hi": "जगत के पिता शंभु को, जगत की माता शिवा को और उनके पुत्र गणाधीश को नमस्कार करके हम इसका वर्णन करते हैं।",
+   "en": "Having bowed to Shambhu, the father of the world, to Shivaa, the mother of the world, and to their son, the lord of the Ganas, we narrate this.",
+   "speaker_sa": "व्यास उवाच",
+   "speaker_hi": "व्यास ने कहा",
+   "speaker_en": "Vyasa said"
+  },
+  {
+   "n": 5,
+   "sa": "एकदा मुनयः सर्वे नैमिषारण्यवासिनः ।\nपप्रच्छुर्वरया भक्त्या सूतं ते शौनकादयः ॥",
+   "hi": "एक बार नैमिषारण्य में रहने वाले शौनक आदि सभी मुनियों ने उत्तम भक्ति के साथ सूत से पूछा।",
+   "en": "Once, all the sages dwelling in Naimisharanya, Shaunaka and the others, questioned Suta with the highest devotion."
+  },
+  {
+   "n": 6,
+   "sa": "विद्येश्वरसंहितायाः श्रुता सा सत्कथा शुभा ।\nसाध्यसाधनखण्डाख्या रम्याद्या भक्तवत्सला ॥",
+   "hi": "हमने विद्येश्वर संहिता की वह शुभ और उत्तम कथा सुनी, जो साध्य-साधन खंड नाम की है, रमणीय है, प्रथम है और भक्तों पर स्नेह रखने वाली है।",
+   "en": "We have heard that auspicious and excellent story of the Vidyeshvara Samhita, known as the Sadhya-Sadhana Khanda, delightful, the first, and tender toward devotees.",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The sages said"
+  },
+  {
+   "n": 7,
+   "sa": "सूत सूत महाभाग चिरञ्जीव सुखी भव ।\nयच्छ्रावयसि नस्तात शाङ्करीं परमां कथाम् ॥",
+   "hi": "हे सूत, हे महाभाग सूत! आप चिरंजीवी हों और सुखी रहें, क्योंकि हे तात, आप हमें शंकर की परम कथा सुनाते हैं।",
+   "en": "O Suta, most fortunate Suta, may you live long and be happy, for you, dear one, let us hear the supreme story of Shankara."
+  },
+  {
+   "n": 8,
+   "sa": "पिबन्तस्त्वन्मुखाम्भोजच्युतं ज्ञानामृतं वयम् ।\nअवितृप्ताः पुनः किञ्चित्प्रष्टुमिच्छामहेऽनघ ॥",
+   "hi": "आपके मुखकमल से झरते हुए ज्ञानामृत को पीते हुए भी हम तृप्त नहीं हुए हैं। हे निष्पाप, हम फिर कुछ पूछना चाहते हैं।",
+   "en": "Though we drink the nectar of knowledge flowing from your lotus mouth, we are not satisfied. O sinless one, we wish to ask something more."
+  },
+  {
+   "n": 9,
+   "sa": "व्यासप्रसादात्सर्वज्ञो प्राप्तोऽसि कृतकृत्यताम् ।\nनाज्ञातं विद्यते किञ्चिद्भूतं भव्यं भवच्च यत् ॥",
+   "hi": "व्यास की कृपा से आप सर्वज्ञ हैं और कृतकृत्य हो चुके हैं। भूत, भविष्य और वर्तमान में ऐसा कुछ भी नहीं है जो आपको ज्ञात न हो।",
+   "en": "By the grace of Vyasa you are all-knowing and have attained fulfilment. There is nothing, past, future or present, that is unknown to you."
+  },
+  {
+   "n": 10,
+   "sa": "गुरोर्व्यासस्य सद्भक्त्या समासाद्य कृपां पराम् ।\nसर्वं ज्ञातं विशेषेण सर्वं सार्थं कृतं जनुः ॥",
+   "hi": "सच्ची भक्ति से गुरु व्यास की परम कृपा पाकर आपने सब कुछ विशेष रूप से जान लिया है और अपना पूरा जन्म सार्थक कर लिया है।",
+   "en": "Having won the supreme grace of your guru Vyasa through true devotion, you have come to know everything in full and have made your whole birth meaningful."
+  },
+  {
+   "n": 11,
+   "sa": "इदानीं कथय प्राज्ञ शिवरूपमनुत्तमम् ।\nदिव्यानि वै चरित्राणि शिवयोरप्यशेषतः ॥",
+   "hi": "हे प्राज्ञ, अब शिव के सर्वोत्तम स्वरूप का और शिव तथा शिवा के दिव्य चरित्रों का भी पूर्ण रूप से वर्णन कीजिए।",
+   "en": "Now, O wise one, tell us of the unsurpassed form of Shiva, and of the divine deeds of Shiva and Shivaa as well, in their entirety."
+  },
+  {
+   "n": 12,
+   "sa": "अगुणो गुणतां याति कथं लोके महेश्वरः ।\nशिवतत्त्वं वयं सर्वे न जानीमो विचारतः ॥",
+   "hi": "निर्गुण महेश्वर लोक में सगुण कैसे हो जाते हैं? विचार करने पर भी हम सब शिव के तत्त्व को नहीं जानते।",
+   "en": "How does Maheshvara, who is without attributes, come to have attributes in the world? Even on reflection, none of us knows the truth of Shiva."
+  },
+  {
+   "n": 13,
+   "sa": "सृष्टेः पूर्वं कथं शम्भुः स्वरूपेणावतिष्ठते ।\nसृष्टिमध्ये स हि कथं क्रीडन्संवर्तते प्रभुः ॥",
+   "hi": "सृष्टि से पहले शंभु अपने स्वरूप में किस प्रकार स्थित रहते हैं? और सृष्टि के मध्य में वे प्रभु क्रीड़ा करते हुए किस प्रकार रहते हैं?",
+   "en": "Before creation, how does Shambhu abide in his own nature? And in the midst of creation, how does that Lord remain, engaged in his play?"
+  },
+  {
+   "n": 14,
+   "sa": "तदन्ते च कथं देवः स तिष्ठति महेश्वरः ।\nकथं प्रसन्नतां याति शङ्करो लोकशङ्करः ॥",
+   "hi": "और उसके अंत में वे देव महेश्वर किस प्रकार स्थित रहते हैं? लोक का कल्याण करने वाले शंकर कैसे प्रसन्न होते हैं?",
+   "en": "And at its end, how does that god Maheshvara abide? How is Shankara, the benefactor of the world, pleased?"
+  },
+  {
+   "n": 15,
+   "sa": "स प्रसन्नो महेशानः किं प्रयच्छति सत्फलम् ।\nस्वभक्तेभ्यः परेभ्यश्च तत्सर्वं कथयस्व नः ॥",
+   "hi": "प्रसन्न होने पर वे महेशान अपने भक्तों को और दूसरों को कौन-सा उत्तम फल देते हैं? वह सब हमें बताइए।",
+   "en": "When pleased, what good fruit does that Maheshana bestow on his own devotees and on others? Tell us all of that."
+  },
+  {
+   "n": 16,
+   "sa": "सद्यः प्रसन्नो भगवान्भवतीत्यनुशुश्रुम ।\nभक्तप्रयासं स महान्न पश्यति दयापरः ॥",
+   "hi": "हमने सुना है कि भगवान तुरंत प्रसन्न हो जाते हैं। वे महान और दयालु प्रभु भक्त के परिश्रम को नहीं देखते।",
+   "en": "We have heard that the Lord is pleased at once. That great and compassionate one does not look to the devotee's toil."
+  },
+  {
+   "n": 17,
+   "sa": "ब्रह्मा विष्णुर्महेशश्च त्रयो देवाः शिवाङ्गजाः ।\nमहेशस्तत्र पूर्णांशः स्वयमेव शिवोऽपरः ॥",
+   "hi": "ब्रह्मा, विष्णु और महेश, ये तीनों देव शिव के अंग से उत्पन्न हुए हैं। उनमें महेश पूर्ण अंश हैं, वे स्वयं ही दूसरे शिव हैं।",
+   "en": "Brahma, Vishnu and Mahesha, the three gods, are born from the body of Shiva. Among them Mahesha is the complete portion, himself a second Shiva."
+  },
+  {
+   "n": 18,
+   "sa": "तस्याविर्भावमाख्याहि चरितानि विशेषतः ।\nउमाविर्भावमाख्याहि तद्विवाहं तथा प्रभो ॥",
+   "hi": "हे प्रभो, उनके प्राकट्य का और विशेष रूप से उनके चरित्रों का वर्णन कीजिए। उमा के प्राकट्य का और उनके विवाह का भी वर्णन कीजिए।",
+   "en": "Tell us of his manifestation and, in particular, of his deeds. Tell us too, O lord, of the manifestation of Uma and of their marriage."
+  },
+  {
+   "n": 19,
+   "sa": "तद्गार्हस्थ्यं विशेषेण तथा लीलाः परा अपि ।\nएतत्सर्वं तदन्यच्च कथनीयं त्वयानघ ॥",
+   "hi": "विशेष रूप से उनके गृहस्थ जीवन का और उनकी अन्य परम लीलाओं का भी। हे निष्पाप, यह सब और इसके अतिरिक्त जो कुछ हो, वह आपको कहना चाहिए।",
+   "en": "Their life as householders especially, and their other supreme lilas as well. All this, and whatever else there is, should be told by you, O sinless one."
+  },
+  {
+   "n": 20,
+   "sa": "इति पृष्टस्तदा तैस्तु सूतो हर्षसमन्वितः ।\nस्मृत्वा शम्भुपदाम्भोजं प्रत्युवाच मुनीश्वरान् ॥",
+   "hi": "उनके द्वारा इस प्रकार पूछे जाने पर सूत हर्ष से भर गए और शंभु के चरणकमलों का स्मरण करके उन मुनीश्वरों से बोले।",
+   "en": "Thus questioned by them, Suta was filled with joy and, remembering the lotus feet of Shambhu, replied to those great sages.",
+   "speaker_sa": "व्यास उवाच",
+   "speaker_hi": "व्यास ने कहा",
+   "speaker_en": "Vyasa said"
+  },
+  {
+   "n": 21,
+   "sa": "सम्यक् पृष्टं भवद्भिश्च धन्या यूयं मुनीश्वराः ।\nसदाशिवकथायां वो यज्जाता नैष्ठिकी मतिः ॥",
+   "hi": "आप लोगों ने बहुत अच्छा पूछा है। हे मुनीश्वरो, आप धन्य हैं, क्योंकि सदाशिव की कथा में आपकी निष्ठापूर्ण बुद्धि उत्पन्न हुई है।",
+   "en": "You have asked well. Blessed are you, O great sages, for a steadfast devotion of mind toward the story of Sadashiva has arisen in you.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 22,
+   "sa": "सदाशिवकथाप्रश्नः पुरुषांस्त्रीन्पुनाति हि ।\nवक्तारं पृच्छकं श्रोतॄञ्जाह्नवीसलिलं यथा ॥",
+   "hi": "सदाशिव की कथा के विषय में किया गया प्रश्न तीन प्रकार के पुरुषों को पवित्र करता है, वक्ता को, पूछने वाले को और सुनने वालों को, जैसे गंगा का जल।",
+   "en": "A question about the story of Sadashiva purifies three kinds of persons, the speaker, the questioner and the listeners, just as the water of the Ganga does."
+  },
+  {
+   "n": 23,
+   "sa": "शम्भोर्गुणानुवादात्को विरज्येत पुमान्द्विजाः ।\nविना पशुघ्नं त्रिविधजनानन्दकरात्सदा ॥",
+   "hi": "हे द्विजो, शंभु के गुणों का कीर्तन तीनों प्रकार के लोगों को सदा आनंद देने वाला है। पशुघाती को छोड़कर ऐसा कौन पुरुष है जो उससे विरक्त हो?",
+   "en": "O twice-born ones, the recital of Shambhu's qualities always gives joy to all three kinds of people. What man, other than a slayer of animals, would turn away from it?"
+  },
+  {
+   "n": 24,
+   "sa": "गीयमानो वितृष्णैश्च भवरोगौषधोऽपि हि ।\nमनःश्रोत्राभिरामश्च यतः सर्वार्थदः स वै ॥",
+   "hi": "तृष्णा से रहित जन भी उसका गान करते हैं; वह भवरोग की औषधि है और मन तथा कानों को प्रिय लगने वाला है, क्योंकि वह निश्चय ही सभी प्रयोजनों को देने वाला है।",
+   "en": "It is sung even by those free of craving; it is the medicine for the disease of worldly existence and a delight to mind and ear, for it truly grants every aim."
+  },
+  {
+   "n": 25,
+   "sa": "कथयामि यथाबुद्धि भवत्प्रश्नानुसारतः ।\nशिवलीलां प्रयत्नेन द्विजास्तां श‍ृणुतादरात् ॥",
+   "hi": "मैं अपनी बुद्धि के अनुसार और आपके प्रश्नों के अनुरूप शिव की लीला को यत्नपूर्वक कहता हूँ। हे द्विजो, उसे आदर के साथ सुनिए।",
+   "en": "I shall carefully narrate the lila of Shiva, as far as my understanding allows and in keeping with your questions. O twice-born ones, listen to it with reverence."
+  },
+  {
+   "n": 26,
+   "sa": "भवद्भिः पृच्छ्यते यद्वत्तत्तथा नारदेन वै ।\nपृष्टं पित्रे प्रेरितेन हरिणा शिवरूपिणा ॥",
+   "hi": "जैसा आप लोग पूछ रहे हैं, वैसा ही शिवरूप हरि से प्रेरित होकर नारद ने अपने पिता से पूछा था।",
+   "en": "Just as you now ask, so did Narada, prompted by Hari who is of the form of Shiva, ask his father."
+  },
+  {
+   "n": 27,
+   "sa": "ब्रह्मा श्रुत्वा सुतवचः शिवभक्तः प्रसन्नधीः ।\nजगौ शिवयशः प्रीत्या हर्षयन्मुनिसत्तमम् ॥",
+   "hi": "पुत्र के वचन सुनकर शिवभक्त ब्रह्मा का मन प्रसन्न हो गया और उन्होंने उन श्रेष्ठ मुनि को हर्षित करते हुए प्रेम से शिव के यश का गान किया।",
+   "en": "Hearing his son's words, Brahma, a devotee of Shiva, was glad at heart and lovingly sang the glory of Shiva, delighting that best of sages."
+  },
+  {
+   "n": 28,
+   "sa": "सूतोक्तमिति तद्वाक्यमाकर्ण्य द्विजसत्तमाः ।\nपप्रच्छुस्तत्सुसंवादं कुतूहलसमन्विताः ॥",
+   "hi": "सूत के कहे हुए उस वचन को सुनकर श्रेष्ठ द्विजों ने कौतूहल से भरकर उस उत्तम संवाद के विषय में पूछा।",
+   "en": "Hearing those words spoken by Suta, the best of the twice-born, filled with curiosity, asked about that excellent dialogue.",
+   "speaker_sa": "व्यास उवाच",
+   "speaker_hi": "व्यास ने कहा",
+   "speaker_en": "Vyasa said"
+  },
+  {
+   "n": 29,
+   "sa": "सूत सूत महाभाग शैवोत्तम महामते ।\nश्रुत्वा तव वचो रम्यं चेतो नः सकुतूहलम् ॥",
+   "hi": "हे सूत, हे महाभाग सूत, हे शैवों में श्रेष्ठ, हे महामते! आपके रमणीय वचन सुनकर हमारा चित्त कौतूहल से भर गया है।",
+   "en": "O Suta, most fortunate Suta, best of the devotees of Shiva, great in wisdom! Having heard your delightful words, our minds are full of curiosity.",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The sages said"
+  },
+  {
+   "n": 30,
+   "sa": "कदा बभूव सुखकृद्विधिनारदयोर्महान् ।\nसंवादो यत्र गिरिशसुलीला भवमोचनी ॥",
+   "hi": "ब्रह्मा और नारद का वह महान और सुखदायी संवाद कब हुआ था, जिसमें गिरीश की वह सुंदर लीला है जो संसार से मुक्त करने वाली है?",
+   "en": "When did that great and joy-giving dialogue between Brahma and Narada take place, which holds the beautiful lila of Girisha that frees one from worldly existence?"
+  },
+  {
+   "n": 31,
+   "sa": "विधिनारदसंवादपूर्वकं शाङ्करं यशः ।\nब्रूहि नस्तात तत्प्रीत्या तत्तत्प्रश्नानुसारतः ॥",
+   "hi": "हे तात, ब्रह्मा और नारद के संवाद के साथ शंकर के यश को उन-उन प्रश्नों के अनुसार प्रेमपूर्वक हमें बताइए।",
+   "en": "Dear one, lovingly tell us the glory of Shankara, together with the dialogue of Brahma and Narada, following each of those questions in turn."
+  },
+  {
+   "n": 32,
+   "sa": "इत्याकर्ण्य वचस्तेषां मुनीनां भावितात्मनाम् ।\nसूतः प्रोवाच सुप्रीतस्तत्संवादानुसारतः ॥",
+   "hi": "शुद्ध अंतःकरण वाले उन मुनियों के ये वचन सुनकर सूत अत्यंत प्रसन्न हुए और उस संवाद के अनुसार बोले।",
+   "en": "Hearing these words of those sages of purified soul, Suta was greatly pleased and spoke in accordance with that dialogue."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

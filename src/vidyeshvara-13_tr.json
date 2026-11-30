@@ -1,0 +1,438 @@
+{
+"chapter": 13,
+"title_hi": "सदाचार का वर्णन",
+"title_en": "Description of Good Conduct",
+"summary_hi": "ऋषियों के पूछने पर सूत सदाचार का वर्णन करते हैं: आचरण के अनुसार ब्राह्मण आदि के भेद, प्रातःकाल उठने, शौच, दन्तधावन, स्नान, त्रिपुण्ड्र, सन्ध्या, अर्घ्य, गायत्री और प्रणव के जप की विधि तथा उनके लोप का प्रायश्चित्त। इसके बाद धर्म, अर्थ, वैराग्य और ज्ञान का क्रम, न्याय से धन कमाने, धन के विभाग, दान के नियम और नित्य अग्निकार्य बताए गए हैं।",
+"summary_en": "Asked by the sages, Suta describes good conduct: the grades of Brahmins and others according to their conduct, and the rules for rising at dawn, bodily cleansing, cleaning the teeth, bathing, the tripundra, the sandhya rite, arghya, and the repetition of the Gayatri and the Pranava, with the expiations for lapses. He then sets out the sequence of dharma, wealth, dispassion and knowledge, the just earning and division of wealth, the rules of giving, and the daily fire rite.",
+"verses": [
+{
+"n": 1,
+"speaker_hi": "ऋषियों ने कहा",
+"speaker_en": "The sages said",
+"hi": "हमें शीघ्र वह सदाचार सुनाइए जिससे बुद्धिमान मनुष्य लोकों को जीत लेता है। धर्ममय और अधर्ममय आचरणों को भी बताइए, जो स्वर्ग और नरक देने वाले हैं।",
+"en": "Quickly tell us of the good conduct by which a wise man may win the worlds. Tell us also of the conduct that consists of dharma and of adharma, which bestow heaven and hell."
+},
+{
+"n": 2,
+"speaker_hi": "सूत ने कहा",
+"speaker_en": "Suta said",
+"hi": "सदाचार से युक्त विद्वान ही सचमुच 'ब्राह्मण' नाम का अधिकारी है। जो वेद और आचार से युक्त है वह 'विप्र' है, और जिसमें इनमें से एक-एक ही है वह 'द्विज' है।",
+"en": "A learned man endowed with good conduct truly bears the name 'Brahmana'. One endowed with the Veda and with right conduct is a 'vipra', and one who has only one of these is a 'dvija'."
+},
+{
+"n": 3,
+"hi": "जिसमें थोड़ा आचार और थोड़ा वेद है और जो राजा का सेवक है, वह क्षत्रिय-ब्राह्मण है। जिसमें कुछ ही आचार है और जो खेती तथा व्यापार करता है, वह वैश्य-ब्राह्मण है।",
+"en": "One with little conduct and little Vedic learning, who serves the king, is a Kshatriya-Brahmin. One with only some conduct, who practises agriculture and trade, is a Vaishya-Brahmin."
+},
+{
+"n": 4,
+"hi": "जो स्वयं ही हल जोतता है, वह शूद्र-ब्राह्मण कहा गया है। जो ईर्ष्यालु और दूसरों से द्रोह करने वाला है, वह चाण्डाल-द्विज कहलाता है।",
+"en": "One who himself ploughs the land is called a Shudra-Brahmin. One who is envious and hostile to others is called a Chandala-dvija."
+},
+{
+"n": 5,
+"hi": "जो पृथ्वी का पालन करता है वह राजा है, शेष क्षत्रिय माने गए हैं। जो अन्न आदि का क्रय-विक्रय करता है वह वैश्य है, दूसरा वणिक कहलाता है।",
+"en": "He who protects the earth is a king; the others are regarded as Kshatriyas. He who trades in grain and the like is a Vaishya; the other is called a merchant."
+},
+{
+"n": 6,
+"hi": "जो ब्राह्मण, क्षत्रिय और वैश्यों की सेवा करता है, वह शूद्र कहलाता है। हल जोतने वाले को वृषल जानना चाहिए, और शेष दस्यु हैं।",
+"en": "He who serves Brahmins, Kshatriyas and Vaishyas is called a Shudra. The ploughman is to be known as a vrishala, and the rest are dasyus."
+},
+{
+"n": 7,
+"hi": "प्रत्येक मनुष्य उषाकाल में पूर्व की ओर मुख करके पहले देवताओं का, फिर धर्म, अर्थ, उनसे जुड़े क्लेशों तथा आय और व्यय का चिन्तन करे।",
+"en": "At dawn everyone should face east and think first of the gods, and then of dharma, of wealth, of the troubles attending them, and of income and expenditure."
+},
+{
+"n": 8,
+"hi": "आयु, द्वेष, मरण, पाप, भाग्य, व्याधि, पुष्टि और शक्ति—ये प्रातःकाल उठने की दिशा के अनुसार फल हैं।",
+"en": "Long life, enmity, death, sin, good fortune, disease, nourishment and strength: these are the results according to the direction faced on rising in the morning."
+},
+{
+"n": 9,
+"hi": "रात्रि के अन्तिम प्रहर को उषा जानना चाहिए और आधे प्रहर को सन्धि कहा जाता है। उसी समय उठकर द्विज मल-मूत्र का त्याग करे।",
+"en": "The last watch of the night is to be known as usha, and half a watch is called sandhi. Rising at that time, the dvija should void excrement and urine."
+},
+{
+"n": 10,
+"hi": "घर से दूर जाकर, बाहर से ढके हुए स्थान में, उत्तर की ओर मुख करके बैठे; बाधा होने पर दूसरी दिशा की ओर मुख करे।",
+"en": "Going far from the house, to a place screened from outside, he should sit facing north; if there is an obstacle, he may face another direction."
+},
+{
+"n": 11,
+"hi": "जल, अग्नि, ब्राह्मण आदि और देवताओं के सामने न बैठे। बाएँ हाथ से लिंग को और दूसरे हाथ से मुख को ढक ले।",
+"en": "He should not face water, fire, Brahmins and the like, or the deities. He should cover the genitals with the left hand and the mouth with the other hand."
+},
+{
+"n": 12,
+"hi": "मल त्यागकर उठे और उस मल को न देखे। निकाले हुए जल से ही, जलाशय के बाहर, शौच करे।",
+"en": "Having voided, he should rise and not look at the excrement. He should cleanse himself with water that has been drawn out, away from the water itself."
+},
+{
+"n": 13,
+"hi": "अथवा देवताओं, पितरों और ऋषियों के तीर्थों में उतरे बिना, सात, पाँच या तीन बार मिट्टी से गुदा को शुद्ध करे।",
+"en": "Or, without descending into the sacred waters of the gods, ancestors and sages, he should cleanse the anus with earth seven, five or three times."
+},
+{
+"n": 14,
+"hi": "लिंग के लिए कर्कोट के बराबर और गुदा के लिए एक पसर मिट्टी विहित है। फिर उठकर पैर और हाथ धोए और आठ कुल्ले करे।",
+"en": "For the genitals, earth the size of a karkota fruit is prescribed, and for the anus a handful. Then, rising, he should wash his feet and hands and rinse his mouth eight times."
+},
+{
+"n": 15,
+"hi": "किसी भी पत्ते या लकड़ी से, जल के बाहर, तर्जनी को छोड़कर दन्तधावन करना चाहिए—ऐसा कहा गया है।",
+"en": "With any leaf or twig, away from the water, and without using the forefinger, the teeth are to be cleaned; so it is declared."
+},
+{
+"n": 16,
+"hi": "जल के देवताओं को नमस्कार करके मन्त्र के साथ स्नान करे। जो असमर्थ हो वह कण्ठ तक या कमर तक के जल में स्नान करे।",
+"en": "Having bowed to the deities of the water, he should bathe with the mantra. One who is unable may bathe in water up to the neck or up to the waist."
+},
+{
+"n": 17,
+"hi": "घुटनों तक के जल में प्रवेश करके मन्त्रस्नान करे। वहाँ विद्वान पुरुष तीर्थ के जल से देवताओं आदि का तर्पण करे।",
+"en": "Entering water up to the knees, he should perform the mantra-bath. There the learned man should offer libations to the gods and others with the water of the sacred place."
+},
+{
+"n": 18,
+"hi": "धुला हुआ वस्त्र लेकर उसे पंचकच्छ की रीति से धारण करे। सभी कर्मों में कोई उत्तरीय भी धारण करना चाहिए।",
+"en": "Taking a washed cloth, he should wear it in the panchakaccha fashion. Some upper garment should also be worn in all rites."
+},
+{
+"n": 19,
+"hi": "नदी आदि तीर्थ में स्नान करने पर स्नान का वस्त्र वहाँ न धोए। बुद्धिमान पुरुष स्नान के बाद उसे बावड़ी, कुएँ या घर आदि पर ले जाए।",
+"en": "When bathing in a river or other sacred water, he should not wash the bathing cloth there. After the bath the wise man should take it to a tank, a well, the house or the like."
+},
+{
+"n": 20,
+"hi": "हे द्विजो, पत्थर या लकड़ी आदि पर, जल में अथवा स्थल पर वस्त्र को धोकर, पितरों की तृप्ति के लिए उसे निचोड़े।",
+"en": "O dvijas, having washed the cloth on stone, wood or the like, in water or on dry ground, he should wring it out for the satisfaction of the ancestors."
+},
+{
+"n": 21,
+"hi": "जाबाल में कहे गए मन्त्र से भस्म द्वारा त्रिपुण्ड्र धारण करे। यदि ऐसा न हो और वह जल में गिर जाए, तो मनुष्य नरक को जाता है।",
+"en": "With the mantra taught in the Jabala he should apply the tripundra with ash. If it is done otherwise and falls into the water, he goes to hell."
+},
+{
+"n": 22,
+"hi": "पाप की शान्ति के लिए 'आपो हि ष्ठा' मन्त्र से सिर पर जल छिड़के और 'यस्य' मन्त्र से पैरों पर; इसे सन्धि-प्रोक्षण कहा जाता है।",
+"en": "For the quelling of sins he should sprinkle water on the head with 'Apo hi shtha', and on the feet with the mantra 'yasya'; this is called the sandhi sprinkling."
+},
+{
+"n": 23,
+"hi": "हृदय, सिर और पैर पर; सिर, हृदय और पैर पर; तथा हृदय, पैर और सिर पर जल छिड़कना—इसे विद्वान मन्त्रस्नान जानते हैं।",
+"en": "Sprinkling on the heart, head and feet; on the head, heart and feet; and on the heart, feet and head: this the wise know as the mantra-bath."
+},
+{
+"n": 24,
+"hi": "हल्के स्पर्श में, अस्वस्थता में, राजा या राष्ट्र के भय में, कोई उपाय न होने पर और यात्रा के समय मन्त्रस्नान करे।",
+"en": "At a slight polluting touch, in ill health, in danger from the king or the realm, when there is no other recourse, and at the time of travel, one should perform the mantra-bath."
+},
+{
+"n": 25,
+"hi": "प्रातःकाल सूर्य के अनुवाक से और सायंकाल अग्नि के अनुवाक से जल पीकर, बीच में फिर प्रोक्षण करे।",
+"en": "Having sipped water with the Surya anuvaka in the morning and with the Agni anuvaka in the evening, he should then sprinkle himself again in between."
+},
+{
+"n": 26,
+"hi": "गायत्री के जप-मन्त्र के अन्त में पूर्व की ओर तीन बार ऊपर जल छोड़े। हे द्विजो, मध्याह्न में मन्त्र के साथ सूर्य को एक अर्घ्य दे।",
+"en": "At the end of the Gayatri mantra he should cast water upward three times toward the east. At midday, O dvijas, one arghya is offered to the sun with the mantra."
+},
+{
+"n": 27,
+"hi": "सायंकाल होने पर पश्चिम की ओर मुख करके भूमि पर अर्घ्य दे। प्रातःकाल हाथ ऊपर उठाकर दे और मध्याह्न में अंगुलियों से।",
+"en": "When evening has come, he should offer it on the ground, facing west. In the morning he should offer it with hands raised, and at midday through the fingers."
+},
+{
+"n": 28,
+"hi": "अंगुलियों के छिद्र से ऊपर स्थित सूर्य को देखे। अपनी प्रदक्षिणा करके शुद्ध आचमन करे।",
+"en": "Through the gap between the fingers he should look at the sun hanging overhead. Having turned round himself in circumambulation, he should perform a pure achamana."
+},
+{
+"n": 29,
+"hi": "सायंकाल में मुहूर्त से पहले की गई सन्ध्या व्यर्थ होती है। अकाल के बाद ही काल कहा गया है; दिन बीत जाने पर क्रम इस प्रकार है।",
+"en": "The evening sandhya performed earlier than one muhurta before its time is fruitless. The proper time is said to come only after the improper time; when the day has lapsed, the order is as follows."
+},
+{
+"n": 30,
+"hi": "नित्यकर्म में एक दिन बीत जाने पर क्रम से सौ गायत्री जपे। दस दिन तक बीत जाने पर एक लाख गायत्री का जप करे।",
+"en": "If a day of the regular rite has lapsed, he should repeat the Gayatri a hundred times in due order. If it has lapsed for up to ten days, he should repeat the Gayatri a hundred thousand times."
+},
+{
+"n": 31,
+"hi": "नित्यकर्म में एक मास बीत जाने पर फिर से उपनयन कराए। ईश, गौरी, गुह, विष्णु, ब्रह्मा, चन्द्र और यम—",
+"en": "If the regular rite has lapsed for a month, he should undergo the upanayana again. Isha, Gauri, Guha, Vishnu, Brahma, Chandra and Yama:"
+},
+{
+"n": 32,
+"hi": "ऐसे देवताओं का अपने प्रयोजन की सिद्धि के लिए तर्पण करे। फिर ब्रह्मार्पण करके शुद्ध आचमन करे।",
+"en": "to such deities he should offer libations for the fulfilment of his purpose. Then, having offered it all to Brahman, he should perform a pure achamana."
+},
+{
+"n": 33,
+"hi": "तीर्थ के दक्षिण में, प्रशस्त मठ में, मन्त्रालय में, अथवा वहाँ देवालय में, या घर में किसी नियत स्थान पर बुद्धिमान पुरुष—",
+"en": "To the south of a sacred water, in a commendable matha or a hall for mantras, or in a temple there, or at home in a fixed place, the wise man,"
+},
+{
+"n": 34,
+"hi": "सब देवताओं को नमस्कार करके, स्थिर बुद्धि और स्थिर आसन वाला होकर, पहले प्रणव का अभ्यास करे और फिर गायत्री का।",
+"en": "having bowed to all the gods, with a steady mind and a steady seat, should first repeat the Pranava and then the Gayatri."
+},
+{
+"n": 35,
+"hi": "जीव और ब्रह्म की एकता को उसका विषय जानकर प्रणव का अभ्यास करे। 'तीनों लोकों की सृष्टि करने वाले, पालन करने वाले अच्युत,",
+"en": "Understanding its subject to be the oneness of the individual soul and Brahman, he should repeat the Pranava. 'The creator of the three worlds, Achyuta the sustainer,"
+},
+{
+"n": 36,
+"hi": "और संहार करने वाले स्वयंप्रकाश रुद्र की हम उपासना करते हैं। वे ज्ञानेन्द्रियों और कर्मेन्द्रियों को, मन की वृत्तियों और बुद्धियों को",
+"en": "and Rudra the destroyer, the self-luminous one, we worship. May he direct the organs of knowledge and of action, the movements of the mind and the intellects"
+},
+{
+"n": 37,
+"hi": "भोग और मोक्ष देने वाले धर्म में तथा ज्ञान में सदा प्रेरित करें।' इस अर्थ का बुद्धि से ध्यान करने वाला निश्चय ही ब्रह्म को प्राप्त होता है।",
+"en": "always toward the dharma that grants enjoyment and liberation, and toward knowledge.' One who meditates on this meaning with the intellect certainly attains Brahman."
+},
+{
+"n": 38,
+"hi": "अथवा ब्राह्मणत्व की पूर्ति के लिए नित्य केवल जप ही करे। श्रेष्ठ ब्राह्मण प्रतिदिन प्रातःकाल एक हजार जप करे।",
+"en": "Or he may simply repeat it daily for the fulfilment of his brahminhood. An eminent Brahmin should repeat it a thousand times every morning."
+},
+{
+"n": 39,
+"hi": "दूसरे अपनी शक्ति के अनुसार जपें। मध्याह्न में सौ जपे और सायंकाल में शिखा के आठ सहित बीस जानना चाहिए।",
+"en": "Others should repeat it according to their capacity. At midday he should repeat it a hundred times, and in the evening twenty, together with the eight of the crest."
+},
+{
+"n": 40,
+"hi": "मूलाधार से आरम्भ करके बारह अंशों में स्थित विद्येश, ब्रह्मा, विष्णु, ईश, जीवात्मा और परमेश्वर का—",
+"en": "Beginning from the Muladhara, upon those stationed in the twelve parts, namely Vidyesha, Brahma, Vishnu, Isha, the individual self and the Supreme Lord,"
+},
+{
+"n": 41,
+"hi": "ब्रह्मबुद्धि से और उनकी एकता की 'सोऽहम्' भावना से जप करे। उन्हीं की ब्रह्मरन्ध्र आदि में और शरीर के बाहर भी भावना करे।",
+"en": "he should repeat the mantra, regarding them as Brahman and contemplating their oneness with the thought 'I am He'. He should contemplate the same in the Brahmarandhra and other places, and outside the body."
+},
+{
+"n": 42,
+"hi": "महत्तत्त्व से आरम्भ करके शरीर सहस्र-रूप है। एक-एक जप से एक-एक को धीरे-धीरे पार करते हुए,",
+"en": "Beginning from the principle of Mahat, the body is a thousandfold. Passing beyond one of these with each single repetition, slowly and gradually,"
+},
+{
+"n": 43,
+"hi": "जीव को परम तत्त्व में जोड़े—यही जप का तत्त्व कहा गया है। सौ और बीस का देह भी, शिखा के आठ सहित, ऐसा ही है।",
+"en": "he should unite the individual soul with the Supreme; this is declared to be the principle of japa. So too is the body of a hundred and of twenty, together with the eight of the crest."
+},
+{
+"n": 44,
+"hi": "मन्त्रों का जप इसी प्रकार होता है; जप को इसी आरम्भिक क्रम से जानते हैं। हजार जप को ब्रह्मा का पद देने वाला जाने और सौ को इन्द्र का पद देने वाला मानते हैं।",
+"en": "Such indeed is the repetition of mantras; japa is known by this order from the beginning. A thousand repetitions are to be known as granting the state of Brahma, and a hundred as granting the state of Indra."
+},
+{
+"n": 45,
+"hi": "इससे भिन्न जप अपनी रक्षा के लिए होता है और उससे मनुष्य ब्राह्मण योनियों में जन्म लेता है। सूर्य का उपस्थान करके नित्य इसी प्रकार आचरण करे।",
+"en": "Any other number serves for one's own protection, and one is born in Brahmin wombs. Having worshipped the sun, he should practise in this way daily."
+},
+{
+"n": 46,
+"hi": "बारह लाख जप से युक्त पुरुष पूर्ण ब्राह्मण कहा गया है। जो गायत्री के एक लाख जप से रहित हो उसे वेद के कार्य में न लगाए।",
+"en": "One who has completed twelve hundred thousand repetitions is declared a complete Brahmin. One who lacks a hundred thousand repetitions of the Gayatri should not be employed in Vedic rites."
+},
+{
+"n": 47,
+"hi": "सत्तर वर्ष तक नियम का पालन करे, उसके बाद संन्यास ग्रहण करे। संन्यासी प्रातःकाल बारह हजार प्रणव जपे।",
+"en": "He should keep the observance up to seventy years and afterwards take up renunciation. The renunciate should repeat the Pranava twelve thousand times in the morning."
+},
+{
+"n": 48,
+"hi": "एक-एक दिन बीत जाने पर नित्य इसी प्रकार क्रम से जप करे। क्रमशः मास आदि बीत जाने पर डेढ़ लाख जप से शुद्धि होती है।",
+"en": "When a day has lapsed, he should repeat it regularly in this way, in order. When a month or the like has lapsed in succession, the remedy is a hundred and fifty thousand repetitions."
+},
+{
+"n": 49,
+"hi": "इससे अधिक समय बीत जाने पर फिर से प्रैष करे। ऐसा करने से दोष की शान्ति होती है, अन्यथा वह रौरव नरक को जाता है।",
+"en": "If more than that has lapsed, he should perform the praisha again. By doing so the fault is allayed; otherwise he goes to the Raurava hell."
+},
+{
+"n": 50,
+"hi": "इसके बाद जो कामना वाला हो वही धर्म और अर्थ के लिए प्रयत्न करे, दूसरा नहीं। ब्राह्मण मुक्ति की कामना वाला हो और सदा ब्रह्मज्ञान का अभ्यास करे।",
+"en": "After this, only one who has desires should strive for dharma and wealth, and no other. A Brahmin should desire liberation and always practise the knowledge of Brahman."
+},
+{
+"n": 51,
+"hi": "धर्म से अर्थ, अर्थ से भोग और भोग से वैराग्य की उत्पत्ति होती है। धर्म से कमाए हुए धन के भोग से वैराग्य उत्पन्न होता है।",
+"en": "From dharma comes wealth, from wealth enjoyment, and from enjoyment dispassion arises. By enjoying wealth earned through dharma, dispassion is born."
+},
+{
+"n": 52,
+"hi": "इसके विपरीत धन के भोग से राग ही उत्पन्न होता है। धर्म दो प्रकार का कहा गया है—द्रव्य से और देह से होने वाला।",
+"en": "By enjoying wealth of the opposite kind, only attachment is born. Dharma is said to be of two kinds: that done with material things and that done with the body."
+},
+{
+"n": 53,
+"hi": "द्रव्य से होने वाला धर्म यज्ञ आदि के रूप में है और तीर्थस्नान आदि दैहिक धर्म है। धर्म से मनुष्य धन पाता है और तप से दिव्य रूप।",
+"en": "The material kind takes the form of sacrifice and the like, and bathing in sacred waters and the like is the bodily kind. By dharma one obtains wealth, and by austerity a divine form."
+},
+{
+"n": 54,
+"hi": "निष्काम मनुष्य शुद्धि पाता है और शुद्धि से ज्ञान, इसमें संशय नहीं। सत्ययुग आदि में तप प्रशंसनीय है और कलियुग में द्रव्यधर्म।",
+"en": "The desireless man attains purity, and through purity knowledge; of this there is no doubt. In the Krita and the following ages austerity is praised, and in the Kali age material dharma."
+},
+{
+"n": 55,
+"hi": "सत्ययुग में ध्यान से ज्ञान की सिद्धि होती है, त्रेता में तप से, द्वापर में यज्ञ से और कलियुग में प्रतिमा की पूजा से।",
+"en": "In the Krita age knowledge is attained through meditation, in the Treta through austerity, in the Dvapara through sacrifice, and in the Kali through the worship of images."
+},
+{
+"n": 56,
+"hi": "जैसा पुण्य या पाप होता है वैसा ही फल होता है। द्रव्य, देह और अंगों के भेद से उसमें कमी, वृद्धि और क्षय आदि होते हैं।",
+"en": "As is the merit or the sin, so indeed is the fruit. According to differences of material, body and limbs, there is decrease, increase, loss and the like."
+},
+{
+"n": 57,
+"hi": "अधर्म हिंसा के रूप वाला है और धर्म सुख के रूप वाला। अधर्म से मनुष्य दुःख पाता है और धर्म से सुख बढ़ता है।",
+"en": "Adharma has the form of violence, while dharma has the form of happiness. From adharma one obtains sorrow, and from dharma happiness grows."
+},
+{
+"n": 58,
+"hi": "दुराचार से दुःख और सदाचार से सुख होता है, यह जाने। इसलिए भोग और मोक्ष की सिद्धि के लिए धर्म का अर्जन करे।",
+"en": "Know that sorrow comes from bad conduct and happiness from good conduct. Therefore one should acquire dharma for the attainment of enjoyment and liberation."
+},
+{
+"n": 59,
+"hi": "चार जनों वाले, परिवार सहित ब्राह्मण को सौ वर्ष की आजीविका दे; वह दान ब्रह्मलोक देने वाला है।",
+"en": "One should give a livelihood for a hundred years to a Brahmin with his family of four persons; that gift bestows the world of Brahma."
+},
+{
+"n": 60,
+"hi": "हजार चान्द्रायण व्रत ब्रह्मलोक देने वाले माने गए हैं। क्षत्रिय हजार परिवारों को बसाए;",
+"en": "A thousand Chandrayana observances are known to bestow the world of Brahma. A Kshatriya should establish a thousand families;"
+},
+{
+"n": 61,
+"hi": "इसे इन्द्रलोक देने वाला जाने, और दस हजार परिवारों को बसाना ब्रह्मलोक देने वाला है। मनुष्य जिस देवता को सामने रखकर दान करता है,",
+"en": "know this to bestow the world of Indra, while establishing ten thousand bestows the world of Brahma. Whichever deity a man keeps before him when he makes a gift,"
+},
+{
+"n": 62,
+"hi": "उसी-उसी देवता के लोक को वह प्राप्त करता है—ऐसा वेद के जानने वाले जानते हैं। जो धनहीन हो वह सदा तप का अर्जन करे।",
+"en": "he attains the world of that very deity; so the knowers of the Veda understand. One who has no wealth should always acquire austerities."
+},
+{
+"n": 63,
+"hi": "तीर्थ और तप से प्राप्त होने वाला अक्षय सुख वह भोगता है। अब मैं न्यायपूर्वक धन कमाने की बात कहूँगा; मनुष्य भली-भाँति सावधान होकर यह करे।",
+"en": "He enjoys the imperishable happiness that is to be gained through sacred places and austerity. Now I shall speak of the earning of wealth, which one should do justly and with a composed mind."
+},
+{
+"n": 64,
+"hi": "अपने कर्म से, शुद्ध प्रतिग्रह से और यज्ञ कराने से, दीनता के बिना और अधिक क्लेश के बिना, ब्राह्मण धन कमाए।",
+"en": "By his work, by the pure acceptance of gifts and by officiating at sacrifices, without abjectness and without excessive hardship, a Brahmin should earn wealth."
+},
+{
+"n": 65,
+"hi": "क्षत्रिय भुजाओं के बल से और वैश्य खेती तथा गोरक्षा से धन कमाए। न्याय से कमाए हुए धन के दान से मनुष्य सिद्धि पाता है।",
+"en": "A Kshatriya should earn it by the strength of his arms, and a Vaishya by agriculture and the protection of cows. By giving wealth that has been justly earned, one attains success."
+},
+{
+"n": 66,
+"hi": "गुरु की कृपा से सबको ज्ञान की सिद्धि द्वारा मोक्ष की सिद्धि होती है। मोक्ष से अपने स्वरूप की सिद्धि होती है और मनुष्य परम आनन्द भोगता है।",
+"en": "For all, by the grace of the guru, the attainment of knowledge brings the attainment of liberation. From liberation comes the realisation of one's own nature, and one enjoys supreme bliss."
+},
+{
+"n": 67,
+"hi": "हे द्विजो, मनुष्यों को यह सब सत्संग से ही प्राप्त होता है। गृहस्थ को धन-धान्य आदि सब कुछ दान में देना चाहिए।",
+"en": "O dvijas, all of this comes to men through the company of the good. A householder should give everything, wealth, grain and the rest."
+},
+{
+"n": 68,
+"hi": "जिस-जिस समय जो-जो वस्तुएँ, फल या अन्न उत्पन्न हों, अपना हित चाहने वाला वह सब ब्राह्मणों को दे।",
+"en": "Whatever things are produced in each season, whether fruit or grain, all of it should be given to Brahmins by one who desires his own welfare."
+},
+{
+"n": 69,
+"hi": "जल सदा देना चाहिए और भूख रूपी रोग की शान्ति के लिए अन्न। खेत, धान्य, कच्चा अन्न और पका अन्न—अन्न चार प्रकार का है।",
+"en": "Water should always be given, and food to allay the disease of hunger. Field, grain, uncooked food and cooked food: food is of four kinds."
+},
+{
+"n": 70,
+"hi": "जिस अन्न को खाकर मनुष्य जितने समय तक श्रवण में बढ़ता रहता है, उतने समय में किए गए पुण्य का आधा भाग निस्सन्देह दाता को मिलता है।",
+"en": "For as long as a man, having eaten that food, thrives in listening to sacred teaching, half of the merit earned in that time belongs to the giver, without doubt."
+},
+{
+"n": 71,
+"hi": "लेने वाला लिए हुए दान के पाप की शुद्धि दान और तप से करे, अन्यथा वह रौरव नरक को जाता है।",
+"en": "The receiver should cleanse the sin of what he has received by giving and by austerity; otherwise he goes to the Raurava hell."
+},
+{
+"n": 72,
+"hi": "अपने धन के तीन भाग करे—धर्म के लिए, वृद्धि के लिए और अपने भोग के लिए। धर्म के भाग से नित्य, नैमित्तिक और काम्य कर्म करे।",
+"en": "One should divide one's wealth into three parts: for dharma, for increase and for one's own enjoyment. With the part for dharma he should perform the daily, occasional and optional rites."
+},
+{
+"n": 73,
+"hi": "साधक वृद्धि के भाग से धन को बढ़ाए। भोग के भाग से हितकर, परिमित और पवित्र वस्तुओं का भोग करे।",
+"en": "The practitioner should increase his wealth with the part meant for increase. With the part meant for enjoyment he should enjoy what is wholesome, moderate and pure."
+},
+{
+"n": 74,
+"hi": "खेती से कमाए हुए धन का दसवाँ भाग पाप की शुद्धि के लिए दे। शेष से धर्म आदि करे, अन्यथा रौरव नरक को जाता है।",
+"en": "Of what is earned from agriculture, a tenth should be given to cleanse sin. With the remainder he should perform dharma and the rest; otherwise he goes to the Raurava hell."
+},
+{
+"n": 75,
+"hi": "अथवा उसकी बुद्धि पापमय हो जाएगी या फसल नष्ट हो जाएगी। ब्याज और व्यापार की कमाई में से समझदार लोगों को छठा भाग देना चाहिए।",
+"en": "Or else his mind will turn to sin, or the crop will perish. From earnings by interest and trade, the discerning should give a sixth."
+},
+{
+"n": 76,
+"hi": "शुद्ध प्रतिग्रह में से श्रेष्ठ द्विजों को चौथा भाग देना चाहिए। अचानक मिले हुए धन में से श्रेष्ठ द्विजों को आधा दे देना चाहिए।",
+"en": "From a pure gift received, the best of dvijas should give a fourth. From wealth that has arisen unexpectedly, the best of dvijas should give half."
+},
+{
+"n": 77,
+"hi": "असत् प्रतिग्रह में वह सारा दूषित दान समुद्र में फेंक दे। अपने भोगों की समृद्धि के लिए बुलाकर दान करना चाहिए।",
+"en": "In the case of an improper gift received, the whole of that tainted gift should be thrown into the sea. For the prosperity of one's own enjoyments, a gift should be made after inviting the recipient."
+},
+{
+"n": 78,
+"hi": "जो कुछ माँगा जाए वह सब अपनी शक्ति के अनुसार सदा देना चाहिए। माँगी हुई वस्तु न देने पर मनुष्य दूसरे जन्म में ऋणी होता है।",
+"en": "Everything that is asked for should always be given, according to one's capacity. If the thing asked for is not given, one becomes a debtor in another birth."
+},
+{
+"n": 79,
+"hi": "बुद्धिमान मनुष्य दूसरों के दोष का बखान न करे। हे ब्रह्मन्, सुनी और देखी हुई बात को द्वेष से न कहे।",
+"en": "A discerning man should not proclaim the faults of others. Nor, O Brahmin, should he repeat out of malice what he has heard and seen."
+},
+{
+"n": 80,
+"hi": "बुद्धिमान मनुष्य ऐसी बात न कहे जो किसी भी प्राणी के हृदय में रोष उत्पन्न करे। ऐश्वर्य की सिद्धि के लिए दोनों सन्ध्याओं में अग्निकार्य करे।",
+"en": "A wise man should not say what causes anger in the heart of any creature. For the attainment of prosperity he should perform the fire rite at both twilights."
+},
+{
+"n": 81,
+"hi": "जो असमर्थ हो वह एक ही समय करे, और सूर्य तथा अग्नि की विधिपूर्वक उपासना करे। चावल, धान्य, घी, फल, कन्द और हवि से—",
+"en": "One who is unable may do it at one time only, and worship the sun and the fire according to rule. With rice, grain, ghee, fruit, roots and the oblation,"
+},
+{
+"n": 82,
+"hi": "न्याय और विधि के अनुसार स्थालीपाक भी करे। हवन की सामग्री न होने पर केवल प्रधान होम ही करे।",
+"en": "he should also perform the sthalipaka, properly and according to rule. If there is no material for oblation, he should perform the principal homa alone."
+},
+{
+"n": 83,
+"hi": "इसे नित्यसन्धान कहा गया है; विद्वान इसे अजस्र जानते हैं। अथवा केवल जप या सूर्य की वन्दना ही करे।",
+"en": "This is called the perpetual maintenance of the fire; the wise know it as the unceasing rite. Or he may do only japa, or only the salutation to the sun."
+},
+{
+"n": 84,
+"hi": "आत्मा की इच्छा वाले इसी प्रकार करें, और धन की इच्छा वाला भी विधि के अनुसार करे। जो नित्य ब्रह्मयज्ञ में लगे रहते हैं और देवताओं की पूजा में लगे रहते हैं,",
+"en": "Those who seek the Self should act in this way, and the seeker of wealth too, according to rule. Those who are ever devoted to the brahma-yajna and devoted to the worship of the gods,"
+},
+{
+"n": 85,
+"hi": "जो नित्य अग्नि की पूजा में तत्पर और गुरु की पूजा में लगे रहते हैं, तथा ब्राह्मणों को तृप्त करते हैं—वे सब स्वर्ग के भागी होते हैं।",
+"en": "who are ever intent on the worship of the fire and devoted to the worship of the guru, and who bring satisfaction to Brahmins: all of them have a share in heaven."
+}
+]
+}
