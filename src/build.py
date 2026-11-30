@@ -1,7 +1,7 @@
 # Merge Sanskrit source (src/NN_sa.txt) + translation (src/NN_tr.json) + notes (src/NN_notes.json) -> data/shiv/sati/NN.json
 import json, re, sys, os
 D2A = str.maketrans('०१२३४५६७८९','0123456789')
-SPK = {'नारद उवाच':('नारद ने कहा','Narada said'),'सूत उवाच':('सूत ने कहा','Suta said'),'ब्रह्मोवाच':('ब्रह्मा ने कहा','Brahma said'),
+SPK = {'सनत्कुमार उवाच':('सनत्कुमार ने कहा', 'Sanatkumara said'), 'नन्दिकेश्वर उवाच':('नंदिकेश्वर ने कहा', 'Nandikeshvara said'), 'ईश्वर उवाच':('ईश्वर ने कहा', 'The Lord said'), 'मुनय ऊचुः':('मुनियों ने कहा', 'The sages said'), 'मुनयः ऊचुः':('मुनियों ने कहा', 'The sages said'), 'विष्णुरुवाच':('विष्णु ने कहा', 'Vishnu said'), 'अच्युत उवाच':('अच्युत ने कहा', 'Achyuta said'), 'केतक उवाच':('केतकी ने कहा', 'Ketaki said'), 'ब्रह्मविष्णू ऊचतुः':('ब्रह्मा और विष्णु ने कहा', 'Brahma and Vishnu said'), 'ब्रह्माच्युतावूचतुः':('ब्रह्मा और विष्णु ने कहा', 'Brahma and Vishnu said'), 'ऋषय ऊचुः':('ऋषियों ने कहा', 'The sages said'), 'नारद उवाच':('नारद ने कहा','Narada said'),'सूत उवाच':('सूत ने कहा','Suta said'),'ब्रह्मोवाच':('ब्रह्मा ने कहा','Brahma said'),
        'पुरुष उवाच':('पुरुष ने कहा','The being said'),'शौनक उवाच':('शौनक ने कहा','Shaunaka said'),'ऋषय ऊचुः':('ऋषियों ने कहा','The sages said'),'धर्म उवाच':('धर्म ने कहा','Dharma said'),
        'शिव उवाच':('शिव ने कहा','Shiva said'),'काम उवाच':('काम ने कहा','Kama said'),'दक्ष उवाच':('दक्ष ने कहा','Daksha said'),'चञ्चुलोवाच':('चञ्चुला ने कहा','Chanchula said'),'बिन्दुग उवाच':('बिन्दुग ने कहा','Binduga said'),'ब्राह्मण उवाच':('ब्राह्मण ने कहा','The Brahmin said'),'पार्वत्युवाच':('पार्वती ने कहा','Parvati said'),'गिरिजोवाच':('गिरिजा ने कहा','Girija said'),'सन्ध्योवाच':('सन्ध्या ने कहा','Sandhya said'),'वसिष्ठ उवाच':('वसिष्ठ ने कहा','Vasishtha said'),'महेश्वर उवाच':('महेश्वर ने कहा','Maheshvara said'),'व्यास उवाच':('व्यास ने कहा','Vyasa said')}
 def parse_sa(txt):
@@ -9,8 +9,8 @@ def parse_sa(txt):
     title=lines[0].split('।')[1].strip()
     verses=[]; buf=[]; spk=None
     for l in lines[1:]:
-        if re.fullmatch(r'[^॥]+(वाच|ऊचुः)\s*।?', l):
-            spk=l.rstrip(' ।'); continue
+        if re.fullmatch(r'[^॥।]+(वाच|ऊचुः|ऊचतुः|ूचतुः)\s*[।\-–]?\s*', l):
+            spk=l.rstrip(' ।-–'); continue
         buf.append(l)
         m=re.search(r'॥\s*([०-९]+)\s*॥\s*$', l)
         if m:

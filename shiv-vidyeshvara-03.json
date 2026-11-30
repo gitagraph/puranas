@@ -1,0 +1,189 @@
+{
+ "chapter": 3,
+ "title_sa": "साध्यसाधनविचारः",
+ "title_hi": "साध्य और साधन का विचार",
+ "title_en": "Inquiry into the Goal and the Means",
+ "summary_hi": "ऋषियों के अनुरोध पर सूत शिव पुराण सुनाना आरम्भ करते हैं। वे बताते हैं कि इस कल्प के आरम्भ में छह कुलों के मुनियों में परम तत्त्व को लेकर विवाद हुआ और वे ब्रह्मा के पास गए। ब्रह्मा ने महादेव को ही परम पुरुष बताया, जो केवल परम भक्ति से देखे जाते हैं, और मुनियों को शिव की कृपा पाने के लिए हज़ार वर्ष का दीर्घ सत्र करने को कहा। फिर उन्होंने बताया कि शिवपद की प्राप्ति साध्य है और शिव का श्रवण, कीर्तन तथा मनन उसका साधन है।",
+ "summary_en": "At the sages' request, Suta begins narrating the Shiva Purana. He tells how, at the start of this kalpa, sages of six lineages disputed over what is supreme and went to Brahma. Brahma declared Mahadeva to be the supreme Person, seen only through supreme devotion, and told the sages to perform a thousand-year sacrificial session to win Shiva's grace. He then explained that attaining Shiva's state is the goal, and that hearing of Shiva, glorifying him and reflecting on him are the means.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "इत्याकर्ण्य वचः सौतं प्रोचुस्ते परमर्षयः ।\nवेदान्तसारसर्वस्वं पुराणं श्रावयाद्भुतम् ॥",
+   "hi": "सूत के ये वचन सुनकर उन महर्षियों ने कहा — वेदान्त के सार का सर्वस्व, वह अद्भुत पुराण हमें सुनाइए।",
+   "en": "Hearing these words of Suta, those great sages said: Narrate to us that wondrous Purana which is the whole essence of Vedanta.",
+   "speaker_sa": "व्यास उवाच",
+   "speaker_hi": "व्यास ने कहा",
+   "speaker_en": "Vyasa said"
+  },
+  {
+   "n": 2,
+   "sa": "इति श्रुत्वा मुनीनां स वचनं सुप्रहर्षितः ।\nसंस्मरञ्छङ्करं सूतः प्रोवाच मुनिसत्तमान् ॥",
+   "hi": "मुनियों का यह वचन सुनकर सूत अत्यन्त प्रसन्न हुए और शंकर का स्मरण करते हुए उन श्रेष्ठ मुनियों से बोले।",
+   "en": "Hearing this speech of the sages, Suta was greatly delighted and, remembering Shankara, spoke to those best of sages."
+  },
+  {
+   "n": 3,
+   "sa": "श‍ृण्वन्तु ऋषयः सर्वे स्मृत्वा शिवमनामयम् ।\nपुराणप्रवणं शैवं पुराणं वेदसारजम् ॥",
+   "hi": "सब ऋषि निरामय शिव का स्मरण करके सुनें — यह शैव पुराण पुराणों में श्रेष्ठ है और वेदों के सार से उत्पन्न हुआ है।",
+   "en": "Let all the sages listen, having remembered Shiva, who is free from all affliction, to this Shaiva Purana, foremost among the Puranas and born of the essence of the Vedas.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 4,
+   "sa": "यत्र गीतं त्रिकं प्रीत्या भक्तिज्ञानविरागकम् ॥",
+   "hi": "जिसमें भक्ति, ज्ञान और वैराग्य — इन तीनों का प्रेमपूर्वक गान किया गया है।",
+   "en": "In it the triad of devotion, knowledge and dispassion is lovingly sung."
+  },
+  {
+   "n": 5,
+   "sa": "वेदान्तवेद्यं सद्वस्तु विशेषेण प्रवर्णितम् ॥",
+   "hi": "और वेदान्त से जानने योग्य सत् वस्तु का विशेष रूप से वर्णन किया गया है।",
+   "en": "And the true Reality, knowable through Vedanta, is described in particular detail."
+  },
+  {
+   "n": 6,
+   "sa": "श‍ृण्वन्तु ऋषयः सर्वे पुराणं वेदसारजम् ।\nपुरा कालेन महता कल्पेऽतीते पुनः पुनः ॥",
+   "hi": "सब ऋषि वेदों के सार से उत्पन्न इस पुराण को सुनें। बहुत पहले, जब दीर्घ काल बीतते-बीतते कल्प बार-बार व्यतीत हो चुके थे,",
+   "en": "Let all the sages listen to this Purana born of the essence of the Vedas. Long ago, when over a vast span of time kalpa after kalpa had passed away,"
+  },
+  {
+   "n": 7,
+   "sa": "अस्मिन्नुपस्थिते कल्पे प्रवृत्ते सृष्टिकर्मणि ।\nमुनीनां षट्कुलीनानां ब्रुवतामितरेतरम् ॥",
+   "hi": "और यह वर्तमान कल्प उपस्थित हुआ तथा सृष्टि का कार्य आरम्भ हो गया, तब छह कुलों के मुनि आपस में चर्चा कर रहे थे,",
+   "en": "and this present kalpa had arrived and the work of creation had begun, the sages of six lineages were speaking with one another,"
+  },
+  {
+   "n": 8,
+   "sa": "इदं परमिदं नेति विवादः सुमहानभूत् ।\nतेऽभिजग्मुर्विधातारं ब्रह्माणं प्रष्टुमव्ययम् ॥",
+   "hi": "तब 'यह परम है', 'नहीं, यह नहीं' — ऐसा बहुत बड़ा विवाद उठ खड़ा हुआ। वे पूछने के लिए अविनाशी विधाता ब्रह्मा के पास गए।",
+   "en": "when a very great dispute arose: 'This is supreme', 'No, it is not'. They went to Brahma, the imperishable creator, to ask him."
+  },
+  {
+   "n": 9,
+   "sa": "वाग्भिर्विनयगर्भाभिः सर्वे प्राञ्जलयोऽब्रुवन् ।\nत्वं हि सर्वजगद्धाता सर्वकारणकारणम् ॥",
+   "hi": "सबने हाथ जोड़कर विनय से भरी वाणी में कहा — आप ही सम्पूर्ण जगत के धारण करने वाले और सब कारणों के कारण हैं।",
+   "en": "With folded hands and words full of humility they all said: You indeed are the sustainer of the whole world, the cause of all causes."
+  },
+  {
+   "n": 10,
+   "sa": "कः पुमान् सर्वतत्त्वेभ्यः पुराणः परतः परः ।\nयतो वाचो निवर्तन्ते अप्राप्य मनसा सह ॥",
+   "hi": "वह कौन पुरुष है जो सब तत्त्वों से परे, पुरातन और पर से भी पर है? ब्रह्मा ने कहा — जिसे न पाकर वाणी मन के साथ लौट आती है,",
+   "en": "Who is that Person, the ancient one, beyond all the principles and higher than the highest? Brahma said: He from whom words turn back, together with the mind, without reaching him;",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 11,
+   "sa": "यस्मात् सर्वमिदं ब्रह्मविष्णुरुद्रेन्द्रपूर्वकम् ।\nसह भूतेन्द्रियैः सर्वैः प्रथमं सम्प्रसूयते ॥",
+   "hi": "जिससे ब्रह्मा, विष्णु, रुद्र और इन्द्र आदि सहित यह सब कुछ, समस्त भूतों और इन्द्रियों के साथ, सबसे पहले उत्पन्न होता है,",
+   "en": "he from whom all this, beginning with Brahma, Vishnu, Rudra and Indra, together with all the elements and senses, is first brought forth;"
+  },
+  {
+   "n": 12,
+   "sa": "एष देवो महादेवः सर्वज्ञो जगदीश्वरः ।\nअयं तु परया भक्त्या दृश्यते नान्यथा क्वचित् ॥",
+   "hi": "वही देव महादेव हैं — सर्वज्ञ और जगत के ईश्वर। वे केवल परम भक्ति से ही देखे जाते हैं, अन्य किसी प्रकार से कभी नहीं।",
+   "en": "he is the god Mahadeva, all-knowing, the Lord of the world. He is seen only through supreme devotion, and never in any other way."
+  },
+  {
+   "n": 13,
+   "sa": "रुद्रो हरिर्हरश्चैव तथान्ये च सुरेश्वराः ।\nभक्त्या परमया तस्य नित्यं दर्शनकाङ्क्षिणः ॥",
+   "hi": "रुद्र, हरि, हर तथा अन्य देवेश्वर भी परम भक्ति के साथ सदा उनके दर्शन की आकांक्षा रखते हैं।",
+   "en": "Rudra, Hari, Hara and the other lords of the gods as well, with supreme devotion, ever long for the sight of him."
+  },
+  {
+   "n": 14,
+   "sa": "बहुनात्र किमुक्तेन शिवे भक्त्या विमुच्यते ।\nप्रसादाद्देवताभक्तिः प्रसादो भक्तिसम्भवः ।\nयथेहाङ्कुरतो बीजं बीजतो वा यथाङ्कुरः ॥",
+   "hi": "यहाँ बहुत कहने से क्या लाभ? शिव में भक्ति से ही मनुष्य मुक्त हो जाता है। देवता की भक्ति उनकी कृपा से होती है और कृपा भक्ति से उत्पन्न होती है — जैसे यहाँ अंकुर से बीज और बीज से अंकुर होता है।",
+   "en": "What need is there to say much here? Through devotion to Shiva one is liberated. Devotion to the deity comes from his grace, and grace is born of devotion, just as here the seed comes from the sprout and the sprout from the seed."
+  },
+  {
+   "n": 15,
+   "sa": "तस्मादीशप्रसादार्थं यूयं गत्वा भुवं द्विजाः ।\nदीर्घसत्रं समाकृध्वं यूयं वर्षसहस्रकम् ॥",
+   "hi": "इसलिए हे द्विजो, ईश्वर की कृपा पाने के लिए तुम लोग पृथ्वी पर जाकर एक हज़ार वर्षों का दीर्घ सत्र करो।",
+   "en": "Therefore, O twice-born ones, to win the Lord's grace, go to the earth and perform a long sacrificial session lasting a thousand years."
+  },
+  {
+   "n": 16,
+   "sa": "अमुष्यैवाध्वरेशस्य शिवस्यैव प्रसादतः ।\nवेदोक्तविद्यासारं तु ज्ञायते साध्यसाधनम् ॥",
+   "hi": "उसी यज्ञ के स्वामी शिव की कृपा से ही वेदों में कही गई विद्या का सार — साध्य और साधन — जाना जाता है।",
+   "en": "Only by the grace of Shiva, the lord of that very sacrifice, are the goal and the means, the essence of the knowledge declared in the Vedas, made known."
+  },
+  {
+   "n": 17,
+   "sa": "अथ किं परमं साध्यं किं वा तत्साधनं परम् ।\nसाधकः कीदृशस्तत्र तदिदं ब्रूहि तत्त्वतः ॥",
+   "hi": "तो परम साध्य क्या है और उसका परम साधन क्या है? उसमें साधक कैसा होता है? यह हमें यथार्थ रूप से बताइए।",
+   "en": "What then is the supreme goal, and what is the supreme means to it? What kind of person is the seeker in this? Tell us this truly.",
+   "speaker_sa": "मुनयः ऊचुः",
+   "speaker_hi": "मुनियों ने कहा",
+   "speaker_en": "The sages said"
+  },
+  {
+   "n": 18,
+   "sa": "साध्यं शिवपदप्राप्तिः साधनं तस्य सेवनम् ।\nसाधकस्तत्प्रसादाद्यो नित्यादिफलनिस्पृहः ॥",
+   "hi": "शिवपद की प्राप्ति साध्य है और उनकी सेवा साधन है। साधक वह है जो उनकी कृपा से नित्य आदि कर्मों के फल की इच्छा से रहित हो।",
+   "en": "The goal is the attainment of Shiva's state; the means is service to him. The seeker is one who, by his grace, has no desire for the fruits of the obligatory and other rites.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 19,
+   "sa": "कर्म कृत्वा तु वेदोक्तं तदर्पितमहाफलम् ।\nपरमेशपदप्राप्तिः सालोक्यादिक्रमात्ततः ॥",
+   "hi": "वेदों में कहे गए कर्म करके और उनका महान फल उन्हें अर्पित करके, फिर सालोक्य आदि के क्रम से परमेश्वर के पद की प्राप्ति होती है।",
+   "en": "Having performed the acts prescribed in the Vedas and offered their great fruit to him, one then attains the state of the Supreme Lord through the stages beginning with salokya."
+  },
+  {
+   "n": 20,
+   "sa": "तत्तद्भक्त्यनुसारेण सर्वेषां परमं फलम् ।\nतत्साधनं बहुविधं साक्षादीशेन बोधितम् ॥",
+   "hi": "अपनी-अपनी भक्ति के अनुसार सबको परम फल मिलता है। उसके साधन अनेक प्रकार के हैं, जिन्हें स्वयं ईश्वर ने बताया है।",
+   "en": "The supreme fruit comes to all according to their own devotion. The means to it are of many kinds, taught by the Lord himself."
+  },
+  {
+   "n": 21,
+   "sa": "सङ्क्षिप्य तत्र वः सारं साधनं प्रब्रवीम्यहम् ।\nश्रोत्रेण श्रवणं तस्य वचसा कीर्तनं तथा ॥",
+   "hi": "उनका संक्षेप करके मैं तुम्हें सारभूत साधन बताता हूँ — कान से उनका श्रवण, वाणी से उनका कीर्तन,",
+   "en": "Condensing them, I shall tell you the essential means: hearing of him with the ear, glorifying him with speech,"
+  },
+  {
+   "n": 22,
+   "sa": "मनसा मननं तस्य महासाधनमुच्यते ।\nश्रोतव्यः कीर्तितव्यश्च मन्तव्यश्च महेश्वरः ॥",
+   "hi": "और मन से उनका मनन — यही महान साधन कहा गया है। महेश्वर का श्रवण, कीर्तन और मनन करना चाहिए।",
+   "en": "and reflecting on him with the mind; this is called the great means. Maheshvara is to be heard of, glorified and reflected upon."
+  },
+  {
+   "n": 23,
+   "sa": "इति श्रुतिः प्रमाणं नः साधनेनामुना परम् ।\nसाध्यं व्रजत सर्वार्थसाधनैकपरायणाः ॥",
+   "hi": "यह श्रुति हमारे लिए प्रमाण है। समस्त प्रयोजनों को सिद्ध करने वाले इसी एक साधन में तत्पर होकर, इस साधन से परम साध्य को प्राप्त करो।",
+   "en": "This Shruti is our authority. Devoted solely to this one means that accomplishes every aim, go by it to the supreme goal."
+  },
+  {
+   "n": 24,
+   "sa": "प्रत्यक्षं चक्षुषा दृष्ट्वा तत्र लोकः प्रवर्तते ।\nअप्रत्यक्षं हि सर्वत्र ज्ञात्वा श्रोत्रेण चेष्टते ॥",
+   "hi": "जो प्रत्यक्ष है उसे आँख से देखकर लोग उसमें प्रवृत्त होते हैं, और जो प्रत्यक्ष नहीं है उसे सब जगह कान से जानकर ही चेष्टा करते हैं।",
+   "en": "People act upon what is directly present after seeing it with the eye; what is not directly present they everywhere come to know through the ear, and then act."
+  },
+  {
+   "n": 25,
+   "sa": "तस्माच्छ्रवणमेवादौ श्रुत्वा गुरुमुखाद् बुधः ।\nततः संसाधयेदन्यत् कीर्तनं मननं सुधीः ॥",
+   "hi": "इसलिए सबसे पहले श्रवण ही है। बुद्धिमान पुरुष गुरु के मुख से सुनकर, फिर अन्य साधन — कीर्तन और मनन — को सिद्ध करे।",
+   "en": "Therefore hearing comes first. Having heard from the mouth of the guru, the wise and discerning person should then accomplish the others, glorifying and reflecting."
+  },
+  {
+   "n": 26,
+   "sa": "क्रमान्मननपर्यन्ते साधनेऽस्मिन् सुसाधिते ।\nशिवयोगो भवेत्तेन सालोक्यादिक्रमाच्छनैः ॥",
+   "hi": "जब मनन तक का यह साधन क्रम से भली-भाँति सिद्ध हो जाता है, तब उससे सालोक्य आदि के क्रम से धीरे-धीरे शिवयोग प्राप्त होता है।",
+   "en": "When this means has been well accomplished in sequence up to reflection, union with Shiva arises from it gradually, through the stages beginning with salokya."
+  },
+  {
+   "n": 27,
+   "sa": "सर्वाङ्गव्याधयः पश्चात् सर्वानन्दश्च लीयते ।\nअभ्यासात् क्लेशमेतद् वै पश्चादाद्यन्तमङ्गलम् ॥",
+   "hi": "इसके बाद शरीर के समस्त रोग नष्ट हो जाते हैं और साधक पूर्ण आनन्द में लीन हो जाता है। अभ्यास के समय यह कष्टदायक होता है, पर बाद में आदि से अन्त तक मंगलमय होता है।",
+   "en": "Afterwards all the ailments of the body vanish and one is absorbed in complete bliss. In practice this is toilsome, but afterwards it is auspicious from beginning to end."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

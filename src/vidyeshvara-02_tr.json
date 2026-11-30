@@ -1,0 +1,346 @@
+{
+"chapter": 2,
+"title_hi": "मुनियों के प्रश्नों के उत्तर",
+"title_en": "Answers to the Sages' Questions",
+"summary_hi": "सूत जी मुनियों के प्रश्न की प्रशंसा करके शिव पुराण की महिमा बताते हैं: इसके पाठ, श्रवण, पूजन और दान के फल, रुद्र संहिता और कैलास संहिता की विशेष महत्ता, मूल बारह संहिताओं के नाम और श्लोक-संख्या, तथा व्यास द्वारा संक्षिप्त किया गया चौबीस हज़ार श्लोकों और सात संहिताओं वाला रूप।",
+"summary_en": "Suta praises the sages' question and describes the greatness of the Shiva Purana: the fruits of reading, hearing, worshipping and gifting it, the special eminence of the Rudra Samhita and the Kailasa Samhita, the names and verse counts of the original twelve Samhitas, and the form abridged by Vyasa into twenty-four thousand verses and seven Samhitas.",
+"verses": [
+{
+"n": 1,
+"speaker_hi": "सूत ने कहा",
+"speaker_en": "Suta said",
+"hi": "हे साधुजनो, आपने बहुत अच्छा प्रश्न किया है, जो तीनों लोकों का हित करने वाला है। गुरु का स्मरण करके, आप लोगों के स्नेहवश मैं उसे कहूँगा; आप आदरपूर्वक सुनिए।",
+"en": "O good sages, you have asked well, and your question benefits the three worlds. Remembering my guru, out of affection for you I shall speak of it; listen with reverence."
+},
+{
+"n": 2,
+"hi": "यह उत्तम पुराण वेदान्त के सार का सर्वस्व है, समस्त पापों के समूह से उद्धार करने वाला है और परलोक में परमार्थ देने वाला है।",
+"en": "This excellent Purana is the whole essence of Vedanta; it rescues one from the flood of all sins and bestows the highest goal in the world beyond."
+},
+{
+"n": 3,
+"hi": "हे विप्रो, यह कलि के पापों का नाश करने वाला है; इसमें शिव का परम यश सदा प्रकाशित होता है, और यह चारों पुरुषार्थों का फल देने वाला है।",
+"en": "O Brahmins, it destroys the impurities of the Kali age; in it the supreme glory of Shiva ever shines forth, and it grants the fruits of the four aims of life."
+},
+{
+"n": 4,
+"hi": "हे द्विजश्रेष्ठो, उस सर्वोत्तम शैव पुराण के अध्ययन मात्र से वे उत्तम सद्गति को प्राप्त होंगे।",
+"en": "O best of the twice-born, merely by studying that Purana, the most excellent Shaiva Purana, they will attain the finest of good destinies."
+},
+{
+"n": 5,
+"hi": "ब्रह्महत्या आदि पाप तभी तक बढ़ते रहते हैं, जब तक जगत में शिव पुराण का उदय नहीं होता।",
+"en": "Sin, with Brahmin-slaying at its head, flourishes only so long as the Shiva Purana has not arisen in the world."
+},
+{
+"n": 6,
+"hi": "कलि के महान उत्पात तभी तक निर्भय होकर विचरते रहेंगे, जब तक जगत में शिव पुराण का उदय नहीं होता।",
+"en": "The great calamities of Kali will roam about fearlessly only so long as the Shiva Purana has not arisen in the world."
+},
+{
+"n": 7,
+"hi": "सभी शास्त्र तभी तक आपस में विवाद करते हैं, जब तक जगत में शिव पुराण का उदय नहीं होता।",
+"en": "All the scriptures dispute with one another only so long as the Shiva Purana has not arisen in the world."
+},
+{
+"n": 8,
+"hi": "शिव का स्वरूप महापुरुषों के लिए भी तभी तक दुर्बोध रहता है, जब तक जगत में शिव पुराण का उदय नहीं होता।",
+"en": "The true nature of Shiva remains hard to grasp, even for the great, only so long as the Shiva Purana has not arisen in the world."
+},
+{
+"n": 9,
+"hi": "यम के क्रूर दूत तभी तक निर्भय होकर विचरते रहेंगे, जब तक जगत में शिव पुराण का उदय नहीं होता।",
+"en": "The cruel soldiers of Yama will roam about fearlessly only so long as the Shiva Purana has not arisen in the world."
+},
+{
+"n": 10,
+"hi": "सभी पुराण पृथ्वी पर तभी तक गर्जना करते हैं, जब तक जगत में शिव पुराण का उदय नहीं होता।",
+"en": "All the Puranas roar upon the earth only so long as the Shiva Purana has not arisen in the world."
+},
+{
+"n": 11,
+"hi": "सभी तीर्थ पृथ्वी पर तभी तक विवाद करते हैं, जब तक जगत में शिव पुराण का उदय नहीं होता।",
+"en": "All the sacred fords dispute upon the earth only so long as the Shiva Purana has not arisen in the world."
+},
+{
+"n": 12,
+"hi": "सभी मन्त्र पृथ्वी पर तभी तक हर्षपूर्वक विवाद करते हैं, जब तक पृथ्वी पर शिव पुराण का उदय नहीं होता।",
+"en": "All the mantras gladly dispute upon the earth only so long as the Shiva Purana has not arisen upon the earth."
+},
+{
+"n": 13,
+"hi": "सभी क्षेत्र पृथ्वी पर तभी तक विवाद करते हैं, जब तक पृथ्वी पर शिव पुराण का उदय नहीं होता।",
+"en": "All the holy regions dispute upon the earth only so long as the Shiva Purana has not arisen upon the earth."
+},
+{
+"n": 14,
+"hi": "सभी पीठ पृथ्वी पर तभी तक विवाद करते हैं, जब तक पृथ्वी पर शिव पुराण का उदय नहीं होता।",
+"en": "All the sacred seats dispute upon the earth only so long as the Shiva Purana has not arisen upon the earth."
+},
+{
+"n": 15,
+"hi": "सभी दान पृथ्वी पर तभी तक विवाद करते हैं, जब तक पृथ्वी पर शिव पुराण का उदय नहीं होता।",
+"en": "All forms of charity dispute upon the earth only so long as the Shiva Purana has not arisen upon the earth."
+},
+{
+"n": 16,
+"hi": "वे सभी देवता पृथ्वी पर तभी तक विवाद करते हैं, जब तक पृथ्वी पर शिव पुराण का उदय नहीं होता।",
+"en": "All those gods dispute upon the earth only so long as the Shiva Purana has not arisen upon the earth."
+},
+{
+"n": 17,
+"hi": "सभी सिद्धान्त पृथ्वी पर तभी तक विवाद करते हैं, जब तक पृथ्वी पर शिव पुराण का उदय नहीं होता।",
+"en": "All the doctrines dispute upon the earth only so long as the Shiva Purana has not arisen upon the earth."
+},
+{
+"n": 18,
+"hi": "हे द्विजो, हे मुनिश्रेष्ठो, इस शैव पुराण के कीर्तन और श्रवण का फल मैं पूर्ण रूप से कहने में समर्थ नहीं हूँ।",
+"en": "O twice-born, O best of sages, I am not able to describe in full the fruit of reciting and hearing this Shaiva Purana."
+},
+{
+"n": 19,
+"hi": "फिर भी, हे निष्पाप मुनियो, मैं आपको उसका कुछ माहात्म्य बताऊँगा, जो पूर्वकाल में व्यास ने मुझसे कहा था; चित्त लगाकर सुनिए।",
+"en": "Even so, O sinless ones, I shall tell you something of its greatness, as Vyasa told it to me long ago; listen with attentive minds."
+},
+{
+"n": 20,
+"hi": "जो भक्तिपूर्वक इस शिव पुराण का एक श्लोक या आधा श्लोक भी पढ़ता है, वह उसी क्षण पाप से मुक्त हो जाता है।",
+"en": "Whoever reads with devotion even one verse or half a verse of this Shiva Purana is freed from sin that very instant."
+},
+{
+"n": 21,
+"hi": "जो आलस्य छोड़कर प्रतिदिन भक्तिपूर्वक अपनी शक्ति के अनुसार इस शिव पुराण का पाठ करता है, वह जीवन्मुक्त कहलाता है।",
+"en": "Whoever, untiring, reads this Shiva Purana every day with devotion, as far as he is able, is called liberated while living."
+},
+{
+"n": 22,
+"hi": "जो भक्तिपूर्वक सदा इस शिव पुराण की पूजा करता है, वह निस्संदेह प्रतिदिन अश्वमेध यज्ञ का फल पाता है।",
+"en": "Whoever always worships this Shiva Purana with devotion obtains, without doubt, the fruit of a horse sacrifice day after day."
+},
+{
+"n": 23,
+"hi": "जो साधारण पद की इच्छा से भी इस शिव पुराण को मेरे अतिरिक्त किसी और से सुनता है, वह भी पाप से मुक्त हो जाता है।",
+"en": "Whoever hears this Shiva Purana, even with a desire for some ordinary position and even from someone other than me, is likewise freed from sin."
+},
+{
+"n": 24,
+"hi": "जो इस शिव पुराण को निकट से नमस्कार करता है, वह सभी देवताओं की पूजा का फल पाता है, इसमें संशय नहीं।",
+"en": "Whoever bows to this Shiva Purana from close by obtains the fruit of worshipping all the gods; of this there is no doubt."
+},
+{
+"n": 25,
+"hi": "जो इस शिव पुराण को स्वयं पुस्तक रूप में लिखकर शिवभक्तों को दान करता है, उसका पुण्यफल सुनो।",
+"en": "Hear the meritorious fruit of one who writes out this Shiva Purana as a book with his own hand and gives it to devotees of Shiva."
+},
+{
+"n": 26,
+"hi": "शास्त्रों के अध्ययन और वेदों की व्याख्या से जो फल संसार में दुर्लभ है, वही फल उसे प्राप्त होता है।",
+"en": "The fruit, rare in this world, that comes from studying the scriptures and expounding the Vedas becomes his."
+},
+{
+"n": 27,
+"hi": "जो चतुर्दशी को उपवास करके शिवभक्तों की सभा में इस शिव पुराण की व्याख्या करता है, वह उत्तम है।",
+"en": "He who fasts on the fourteenth lunar day and expounds this Shiva Purana in an assembly of Shiva's devotees is the best of men."
+},
+{
+"n": 28,
+"hi": "वह प्रत्येक अक्षर पर गायत्री के पुरश्चरण का फल पाता है; इस लोक में समस्त कामनाओं को भोगकर अन्त में निर्वाण को प्राप्त होता है।",
+"en": "For every syllable he gains the fruit of a full ritual repetition of the Gayatri; having enjoyed all desires here, he attains nirvana in the end."
+},
+{
+"n": 29,
+"hi": "जो चतुर्दशी को उपवास करके रात्रि में जागरण करते हुए इसे पढ़ता या सुनता है, उसका पुण्य मैं बताता हूँ।",
+"en": "I shall declare the merit of one who, fasting on the fourteenth lunar day and keeping vigil through the night, reads or hears it."
+},
+{
+"n": 30,
+"hi": "कुरुक्षेत्र आदि समस्त पुण्य तीर्थों में, पूर्ण सूर्यग्रहण के समय, अनेक बार अपने बराबर धन",
+"en": "Wealth equal to one's own weight, given many times over at all the holy places beginning with Kurukshetra, at the time of a total solar eclipse,"
+},
+{
+"n": 31,
+"hi": "व्यास आदि प्रमुख ब्राह्मणों को देकर जो फल मिलता है, वही फल उसे प्राप्त होता है; यह सत्य है, सत्य है, इसमें संशय नहीं।",
+"en": "to Brahmins with Vyasa foremost among them: whatever fruit is gained by that, the same fruit becomes his. This is true, true beyond doubt."
+},
+{
+"n": 32,
+"hi": "जो दिन-रात इस शिव पुराण का गान करता है, इन्द्र आदि देवता उसकी आज्ञा की प्रतीक्षा करते हैं।",
+"en": "Whoever sings this Shiva Purana day and night, the gods led by Indra wait upon his command."
+},
+{
+"n": 33,
+"hi": "जो नित्य इस शिव पुराण को पढ़ते और सुनते हुए जो-जो सत्कर्म करता है, वह करोड़ गुना हो जाता है।",
+"en": "Whatever good deed is done by one who constantly reads and hears this Shiva Purana is multiplied ten million times."
+},
+{
+"n": 34,
+"hi": "जो एकाग्रचित्त होकर उसमें श्री रुद्र संहिता का पाठ करता है, वह ब्रह्महत्यारा होने पर भी तीन ही दिनों में पवित्र आत्मा वाला हो जाता है।",
+"en": "He who reads the Shri Rudra Samhita within it with a collected mind becomes pure of soul in just three days, even if he is the slayer of a Brahmin."
+},
+{
+"n": 35,
+"hi": "जो मौन रहकर भैरव की प्रतिमा के समीप उस रुद्र संहिता का प्रतिदिन तीन बार पाठ करता है, वह समस्त कामनाओं को प्राप्त करता है।",
+"en": "He who, keeping silence, reads that Rudra Samhita three times a day near an image of Bhairava obtains all his desires."
+},
+{
+"n": 36,
+"hi": "जो वट और बिल्व वृक्ष की प्रदक्षिणा करते हुए उस रुद्र संहिता का पाठ करता है, उसकी ब्रह्महत्या दूर हो जाती है।",
+"en": "He who recites that Rudra Samhita while circumambulating a banyan and a bilva tree is rid of the sin of Brahmin-slaying."
+},
+{
+"n": 37,
+"hi": "उसमें कैलास संहिता उससे भी श्रेष्ठ मानी गई है; वह साक्षात् ब्रह्मस्वरूपिणी है और प्रणव के अर्थ को प्रकाशित करने वाली है।",
+"en": "The Kailasa Samhita within it is held to be higher even than that; it is the very form of Brahman, illuminating the meaning of the Pranava."
+},
+{
+"n": 38,
+"hi": "हे द्विजो, कैलास संहिता का सम्पूर्ण माहात्म्य शंकर जानते हैं; उसका आधा व्यास जानते हैं, और उसका आधा मैं जानता हूँ।",
+"en": "O twice-born, Shankara knows the greatness of the Kailasa Samhita in full; Vyasa knows half of it, and I know half of that."
+},
+{
+"n": 39,
+"hi": "उसमें से मैं कुछ कहूँगा, सम्पूर्ण कहना सम्भव नहीं है; जिसे जानकर मनुष्य उसी क्षण चित्त की शुद्धि प्राप्त कर लेता है।",
+"en": "I shall tell a little of it, for the whole cannot be told; knowing it, people attain purity of mind that very moment."
+},
+{
+"n": 40,
+"hi": "हे द्विजो, सदा खोजने पर भी मुझे संसार में ऐसा कोई पाप नहीं दिखता, जिसे वह रौद्री संहिता नष्ट न कर दे।",
+"en": "O twice-born, though I search always, I see no sin in this world that the Raudri Samhita does not destroy."
+},
+{
+"n": 41,
+"hi": "शिव ने प्रसन्नतापूर्वक उपनिषद् रूपी समुद्र का मन्थन करके उसे उत्पन्न किया और कुमार को अर्पित किया; उस अमृत को पीकर मनुष्य अमर हो जाता है।",
+"en": "Shiva joyfully churned it forth from the ocean of the Upanishads and gave it to Kumara; drinking that nectar, one becomes immortal."
+},
+{
+"n": 42,
+"hi": "ब्रह्महत्या आदि पापों का प्रायश्चित्त करने को उद्यत व्यक्ति उस संहिता को केवल एक मास पढ़कर उनसे मुक्त हो जाता है।",
+"en": "One who sets out to atone for sins such as Brahmin-slaying is freed from them by reading that Samhita for just one month."
+},
+{
+"n": 43,
+"hi": "अनुचित दान लेने, अनुचित भोजन करने, अनुचित वचन बोलने आदि से उत्पन्न पाप को वह संहिता एक बार के कीर्तन से ही नष्ट कर देती है।",
+"en": "That Samhita destroys, by a single recitation, the sin that arises from accepting improper gifts, eating improper food, improper speech and the like."
+},
+{
+"n": 44,
+"hi": "जो शिवालय में या बिल्व वन में उस संहिता का पाठ करता है, वह जो फल पाता है, वह वाणी की पहुँच से भी परे है।",
+"en": "The fruit obtained by one who reads that Samhita in a temple of Shiva or in a bilva grove lies beyond the reach of speech."
+},
+{
+"n": 45,
+"hi": "जो भक्तिपूर्वक उस संहिता का पाठ करते हुए श्राद्ध में ब्राह्मणों को भोजन कराता है, उसके सभी पितर शम्भु के परम पद को प्राप्त होते हैं।",
+"en": "When one reads that Samhita with devotion and feeds Brahmins at a shraddha, all his ancestors go to the supreme abode of Shambhu."
+},
+{
+"n": 46,
+"hi": "जो चतुर्दशी को निराहार रहकर बिल्व वृक्ष के मूल में उस संहिता का पाठ करता है, वह साक्षात् शिव है और देवताओं द्वारा भी पूजा जाता है।",
+"en": "He who, fasting on the fourteenth lunar day, reads that Samhita at the foot of a bilva tree is Shiva himself, and is worshipped even by the gods."
+},
+{
+"n": 47,
+"hi": "उसमें अन्य संहिताएँ भी समस्त कामनाओं का फल देने वाली हैं; परन्तु लीला और विज्ञान से परिपूर्ण इन दोनों को विशिष्ट जानना चाहिए।",
+"en": "The other Samhitas in it also grant the fruits of every desire; but these two, filled with divine play and knowledge, are to be known as preeminent."
+},
+{
+"n": 48,
+"hi": "इस प्रकार यह शैव पुराण वेद के तुल्य कहा गया है; इसे सबसे पहले स्वयं शिव ने ही रचा था, और यह ब्रह्म के तुल्य है।",
+"en": "Thus this Shaiva Purana is declared equal to the Veda; it was first composed by Shiva himself, and is equal to Brahman."
+},
+{
+"n": 49,
+"hi": "विद्येश, रौद्र, वैनायक, औमिक, मात्र, रुद्रैकादशक, कैलास, शतरुद्रक,",
+"en": "The Vidyesha, the Raudra, the Vainayaka, the Aumika, the Matra, the Rudraikadashaka, the Kailasa, the Shatarudraka,"
+},
+{
+"n": 50,
+"hi": "सहस्रकोटिरुद्र, कोटिरुद्र, वायवीय और धर्म नामक, ये इस पुराण के भेद हैं।",
+"en": "the Sahasrakotirudra, the Kotirudra, the Vayaviya and the one named Dharma: these are the divisions of the Purana."
+},
+{
+"n": 51,
+"hi": "ये बारह संहिताएँ अत्यन्त पुण्यदायिनी मानी गई हैं। हे विप्रो, मैं उनकी श्लोक-संख्या कहता हूँ; सब कुछ आदरपूर्वक सुनिए।",
+"en": "These Samhitas, twelve in number, are held to be supremely meritorious. O Brahmins, I shall state their verse counts; listen to it all with reverence."
+},
+{
+"n": 52,
+"hi": "विद्येश संहिता दस हज़ार श्लोकों की है; रुद्र, वैनायक, औम और मातृपुराण नामक संहिता, इनमें प्रत्येक आठ हज़ार श्लोकों की है।",
+"en": "The Vidyesha has ten thousand verses; the Rudra, the Vainayaka, the Auma and the one called Matripurana have eight thousand each."
+},
+{
+"n": 53,
+"hi": "हे द्विजो, रुद्रैकादशक तेरह हज़ार की है, कैलास छह हज़ार की और शतरुद्र उसकी आधी है।",
+"en": "O twice-born, the Rudraikadashaka has thirteen thousand, the Kailasa six thousand, and the Shatarudra half of that."
+},
+{
+"n": 54,
+"hi": "कोटिरुद्र उसकी तीन गुनी है, और सहस्रकोटिरुद्र नामक संहिता श्लोक-संख्या में ग्यारह हज़ार की कही गई है।",
+"en": "The Kotirudra has three times that, and the one called Sahasrakotirudra is declared to have eleven thousand verses."
+},
+{
+"n": 55,
+"hi": "वायवीय चार हज़ार की और धर्म संहिता बारह हज़ार की है। इस प्रकार संख्या के विभाग से यह शैव पुराण एक लाख श्लोकों का है।",
+"en": "The Vayaviya has four thousand and the Dharma twelve thousand. Thus, by this division of counts, the Shaiva Purana numbers one hundred thousand verses."
+},
+{
+"n": 56,
+"hi": "व्यास ने उसे संक्षिप्त करके चौबीस हज़ार श्लोकों का कर दिया; पुराणों में यह शैव पुराण चौथा है और सात संहिताओं वाला है।",
+"en": "Vyasa abridged it to twenty-four thousand verses; among the Puranas this Shaiva Purana is the fourth, and it has seven Samhitas."
+},
+{
+"n": 57,
+"hi": "पूर्वकाल में सृष्टि के समय शिव द्वारा रचित पुराण श्लोक-संख्या में सौ करोड़ के परिमाण का और अत्यन्त विस्तृत था।",
+"en": "The Purana first fashioned by Shiva, at the creation long ago, was vastly extensive, measuring a thousand million verses."
+},
+{
+"n": 58,
+"hi": "द्वापर आदि युगों में जब पुराण को अठारह भागों में विभक्त किया गया और द्वैपायन आदि ने उसे चार लाख श्लोकों में संक्षिप्त किया,",
+"en": "When the Purana was divided into eighteen in the Dvapara and other ages, and condensed to four hundred thousand verses by Dvaipayana and others,"
+},
+{
+"n": 59,
+"hi": "तब शिव पुराण श्लोकों की संख्या में चौबीस हज़ार का, सात संहिताओं वाला और ब्रह्म के तुल्य कहा गया।",
+"en": "the Shiva Purana was declared to have twenty-four thousand verses and seven Samhitas, and to be equal to Brahman."
+},
+{
+"n": 60,
+"hi": "उनमें पहली विद्येश्वर नाम की है, दूसरी रौद्री जाननी चाहिए, तीसरी शतरुद्र नाम की और चौथी कोटिरुद्र है।",
+"en": "Of these the first is called Vidyeshvara, the second is to be known as Raudri, the third is called Shatarudra, and the fourth is Kotirudra."
+},
+{
+"n": 61,
+"hi": "पाँचवीं औमी नाम की, छठी कैलास नाम की और सातवीं वायवीय नाम की है; इस प्रकार सात संहिताएँ मानी गई हैं।",
+"en": "The fifth is called Aumi, the sixth Kailasa, and the seventh Vayaviya; thus the Samhitas are held to be seven."
+},
+{
+"n": 62,
+"hi": "सात संहिताओं से युक्त शिव नामक यह दिव्य पुराण सर्वोपरि विराजमान है; यह ब्रह्म के तुल्य है और सबसे ऊँची गति देने वाला है।",
+"en": "This divine Purana named after Shiva, with its seven Samhitas, stands supreme; it is equal to Brahman and bestows the highest of all states."
+},
+{
+"n": 63,
+"hi": "जो सात संहिताओं वाले इस शिव पुराण को आदरपूर्वक पूरा पढ़ता है, वह जीवन्मुक्त कहलाता है।",
+"en": "Whoever reverently reads this Shiva Purana of seven Samhitas in its entirety is called liberated while living."
+},
+{
+"n": 64,
+"hi": "सैकड़ों श्रुतियाँ, स्मृतियाँ, पुराण, इतिहास और आगम इस शिव पुराण की एक छोटी-सी कला के भी बराबर नहीं हैं।",
+"en": "Hundreds of Shrutis, Smritis, Puranas, Itihasas and Agamas are not equal to even a small fraction of this Shiva Purana."
+},
+{
+"n": 65,
+"hi": "यह निर्मल शैव पुराण शिव द्वारा कहा गया है और शिवपरायण व्यास ने इसे संक्षेप में संगृहीत किया है। यह समस्त जीवों का उपकार करने वाला, तीनों तापों का नाश करने वाला, अतुलनीय और सत्पुरुषों को कल्याण देने वाला है।",
+"en": "This spotless Shaiva Purana was proclaimed by Shiva and compiled in brief by Vyasa, who was devoted to Shiva. It benefits all living beings, destroys the threefold suffering, is beyond compare, and bestows blessedness on the good."
+},
+{
+"n": 66,
+"hi": "इसमें कपटरहित धर्म का गान किया गया है, जो वेदान्त के विज्ञान से परिपूर्ण और प्रधान है। इसका विषय उन ज्ञानियों द्वारा जानने योग्य है जिनके अन्तःकरण में मत्सर नहीं है, और यह भली-भाँति रचे गए मन्त्रसमूहों तथा त्रिवर्ग से युक्त है।",
+"en": "Here is sung the dharma that is free of deceit, the foremost, made of the knowledge of Vedanta. Its subject is to be known by the wise whose hearts are without envy, and it is furnished with well-ordered hosts of mantras and with the three aims of life."
+},
+{
+"n": 67,
+"hi": "पुराणों का तिलक यह शैव पुराण निश्चय ही उत्तम पुराण है, जिसमें वेद और वेदान्त में प्रकाशित परम तत्त्व का गान किया गया है। जो इसे परम आदर से पढ़ता और सुनता है, वह शम्भु का प्रिय होकर परम गति को प्राप्त करता है।",
+"en": "The Shaiva Purana, the crest-jewel of the Puranas, is truly an excellent Purana, in which is sung the supreme reality that shines in the Vedas and Vedanta. Whoever reads and hears it with the highest reverence becomes dear to Shambhu and attains the supreme state."
+}
+]
+}
