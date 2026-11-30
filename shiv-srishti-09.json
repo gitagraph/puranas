@@ -1,0 +1,426 @@
+{
+ "chapter": 9,
+ "title_sa": "शिवतत्त्ववर्णनम्",
+ "title_hi": "शिवतत्त्व का वर्णन",
+ "title_en": "Description of the Shiva Principle",
+ "summary_hi": "विष्णु की स्तुति से प्रसन्न होकर महेश्वर उमा सहित प्रकट होते हैं, विष्णु और ब्रह्मा को वेद तथा रहस्य-ज्ञान देते हैं और लिंग-पूजन की विधि बताते हैं। वे ब्रह्मा को सृष्टि और विष्णु को पालन का कार्य सौंपते हैं, रुद्र के प्राकट्य की बात कहते हैं और शिव, रुद्र, विष्णु तथा ब्रह्मा की एकरूपता, तीनों शक्तियों और तीनों गुणों का वर्णन करते हैं।",
+ "summary_en": "Pleased by Vishnu's praise, Maheshvara appears with Uma, gives the Veda and the secret knowledge to Vishnu and Brahma, and teaches the worship of the linga. He assigns creation to Brahma and protection to Vishnu, foretells the manifestation of Rudra, and describes the oneness of Shiva, Rudra, Vishnu and Brahma, along with the three shaktis and the three gunas.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "अथाकर्ण्य नुतिं विष्णुकृतां स्वस्य महेश्वरः ।\nप्रादुर्बभूव सुप्रीतः सवामः करुणानिधिः ॥",
+   "hi": "तब विष्णु द्वारा की गई अपनी स्तुति सुनकर करुणा के निधि महेश्वर अत्यन्त प्रसन्न हुए और उमा सहित प्रकट हो गए।",
+   "en": "Then, hearing the hymn of praise that Vishnu had offered to him, Maheshvara, the treasury of compassion, was greatly pleased and appeared together with his consort.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 2,
+   "sa": "पञ्चवक्त्रस्त्रिनयनो भालचन्द्रो जटाधरः ।\nगौरवर्णो विशालाक्षो भस्मोद्धूलितविग्रहः ॥",
+   "hi": "उनके पाँच मुख और तीन नेत्र थे, ललाट पर चन्द्रमा था और वे जटा धारण किए हुए थे। उनका वर्ण गौर था, नेत्र विशाल थे और शरीर भस्म से विभूषित था।",
+   "en": "He had five faces and three eyes, bore the moon on his forehead and wore matted locks. He was fair in complexion and large-eyed, and his body was dusted with ash."
+  },
+  {
+   "n": 3,
+   "sa": "दशबाहुर्नीलगलः सर्वाभरणभूषितः ।\nसर्वाङ्गसुन्दरो भस्मत्रिपुण्ड्राङ्कितमस्तकः ॥",
+   "hi": "उनकी दस भुजाएँ थीं, कण्ठ नीला था और वे समस्त आभूषणों से विभूषित थे। उनका प्रत्येक अंग सुन्दर था और मस्तक भस्म के त्रिपुण्ड्र से अंकित था।",
+   "en": "He had ten arms and a blue throat, and was adorned with every ornament. He was beautiful in every limb, and his forehead was marked with the three lines of ash."
+  },
+  {
+   "n": 4,
+   "sa": "तं दृष्ट्वा तादृशं देवं सवामं परमेश्वरम् ।\nतुष्टाव पुनरिष्टाभिर्वाग्भिर्विष्णुर्मया सह ॥",
+   "hi": "उमा सहित उन परमेश्वर देव को ऐसे रूप में देखकर विष्णु ने मेरे साथ प्रिय वचनों से पुनः उनकी स्तुति की।",
+   "en": "Seeing that God, the Supreme Lord, in such a form together with his consort, Vishnu along with me praised him again with pleasing words."
+  },
+  {
+   "n": 5,
+   "sa": "निगमं श्वासरूपेण ददौ तस्मै ततो हरः ।\nविष्णवे च प्रसन्नात्मा महेशः करुणाकरः ॥",
+   "hi": "तब करुणा करने वाले, प्रसन्नचित्त महेश हर ने उन विष्णु को श्वास के रूप में वेद प्रदान किया।",
+   "en": "Then Hara, the compassionate Mahesha, pleased at heart, gave the Veda to Vishnu in the form of his breath."
+  },
+  {
+   "n": 6,
+   "sa": "ततो ज्ञानमदात्तस्मै रहस्यं परमात्मने ।\nपरमात्मा पुनर्मह्यं दत्तवान्कृपया मुने ॥",
+   "hi": "फिर उन्होंने उन परमात्मा को रहस्यमय ज्ञान दिया। हे मुने, परमात्मा ने कृपा करके वह फिर मुझे भी दिया।",
+   "en": "Then he gave the secret knowledge to him, the Supreme Self; and, O sage, the Supreme Self in his grace gave it to me as well."
+  },
+  {
+   "n": 7,
+   "sa": "सम्प्राप्य निगमं विष्णुः पप्रच्छ पुनरेव तम् ।\nकृतार्थः साञ्जलिर्नत्वा मया सह महेश्वरम् ॥",
+   "hi": "वेद पाकर कृतार्थ हुए विष्णु ने मेरे साथ हाथ जोड़कर महेश्वर को प्रणाम किया और उनसे पुनः पूछा।",
+   "en": "Having received the Veda, Vishnu, his purpose fulfilled, bowed to Maheshvara with folded hands together with me, and questioned him once more."
+  },
+  {
+   "n": 8,
+   "sa": "कथं च तुष्यसे देव मया पूज्यः कथं प्रभो ।\nकथं ध्यानं प्रकर्तव्यं कथं व्रजसि वश्यताम् ॥",
+   "hi": "हे देव, आप कैसे सन्तुष्ट होते हैं? हे प्रभो, मुझे आपकी पूजा कैसे करनी चाहिए? ध्यान किस प्रकार करना चाहिए और आप किस प्रकार वश में होते हैं?",
+   "en": "O God, how are you pleased? O Lord, how should I worship you? How is meditation to be performed, and how are you won over?",
+   "speaker_sa": "विष्णुरुवाच",
+   "speaker_hi": "विष्णु ने कहा",
+   "speaker_en": "Vishnu said"
+  },
+  {
+   "n": 9,
+   "sa": "किं कर्तव्यं महादेव ह्यावाभ्यां तव शासनात् ।\nसदा सदाज्ञापय नौ प्रीत्यर्थं कुरु शङ्कर ॥",
+   "hi": "हे महादेव, आपके आदेश से हम दोनों को क्या करना चाहिए? हमें सदा-सदा आज्ञा दीजिए; हे शंकर, हमारी प्रसन्नता के लिए ऐसा कीजिए।",
+   "en": "O Mahadeva, what should the two of us do at your command? Command us always and ever; O Shankara, do this for our happiness."
+  },
+  {
+   "n": 10,
+   "sa": "एतत्सर्वं महाराज कृपां कृत्वावयोः प्रभो ।\nकथनीयं तथान्यच्च विज्ञाय स्वानुगौ शिव ॥",
+   "hi": "हे महाराज, हे प्रभो, हे शिव, हम दोनों को अपना अनुगामी जानकर और हम पर कृपा करके यह सब तथा और भी जो कुछ हो, बताइए।",
+   "en": "O great king, O Lord, O Shiva, knowing us to be your followers and showing us your grace, tell us all this, and whatever else there may be."
+  },
+  {
+   "n": 11,
+   "sa": "इत्येतद्वचनं श्रुत्वा प्रसन्नो भगवान्हरः ।\nउवाच वचनं प्रीत्या सुप्रसन्नः कृपानिधिः ॥",
+   "hi": "ये वचन सुनकर कृपा के निधि भगवान हर प्रसन्न हुए और अत्यन्त प्रसन्न होकर प्रेमपूर्वक बोले।",
+   "en": "Hearing these words, the blessed Lord Hara, the treasury of grace, was pleased and, in great delight, spoke with affection.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 12,
+   "sa": "भक्त्या च भवतोर्नूनं प्रीतोऽहं सुरसत्तमौ ।\nपश्यन्तं मां महादेवं भयं सर्वं विमुञ्चताम् ॥",
+   "hi": "हे देवश्रेष्ठो, मैं तुम दोनों की भक्ति से निश्चय ही प्रसन्न हूँ। मुझ महादेव को देखते हुए तुम दोनों समस्त भय त्याग दो।",
+   "en": "O best of the gods, I am truly pleased with the devotion of you both. Beholding me, Mahadeva, cast off all fear.",
+   "speaker_sa": "श्रीशिव उवाच",
+   "speaker_hi": "श्री शिव ने कहा",
+   "speaker_en": "Shri Shiva said"
+  },
+  {
+   "n": 13,
+   "sa": "मम लिङ्गं सदा पूज्यं ध्येयं चैतादृशं मम ।\nइदानीं दृश्यते यद्वत्तथा कार्यं प्रयत्नतः ॥",
+   "hi": "मेरे लिंग की सदा पूजा करनी चाहिए और मेरे इसी रूप का ध्यान करना चाहिए। अभी जैसा दिखाई दे रहा है, वैसा ही प्रयत्नपूर्वक करना चाहिए।",
+   "en": "My linga is always to be worshipped, and this form of mine is to be meditated upon. Just as it is seen now, so should it be done with effort."
+  },
+  {
+   "n": 14,
+   "sa": "पूजितो लिङ्गरूपेण प्रसन्नो विविधं फलम् ।\nदास्यामि सर्वलोकेभ्यो मनोऽभीष्टान्यनेकशः ॥",
+   "hi": "लिंगरूप में पूजित होकर मैं प्रसन्न होऊँगा और सब लोगों को नाना प्रकार के फल तथा अनेक मनोवांछित वस्तुएँ दूँगा।",
+   "en": "Worshipped in the form of the linga, I shall be pleased and shall give to all people fruits of many kinds and the many things their hearts desire."
+  },
+  {
+   "n": 15,
+   "sa": "यदा दुःखं भवेत्तत्र युवयोः सुरसत्तमौ ।\nपूजिते मम लिङ्गे च तदा स्याद् दुःखनाशनम् ॥",
+   "hi": "हे देवश्रेष्ठो, जब कभी तुम दोनों पर दुःख आए, तब मेरे लिंग की पूजा करने पर उस दुःख का नाश हो जाएगा।",
+   "en": "O best of the gods, whenever sorrow befalls the two of you, that sorrow will be destroyed when my linga is worshipped."
+  },
+  {
+   "n": 16,
+   "sa": "युवां प्रसूतौ प्रकृतेर्मदीयाया महाबलौ ।\nसव्यापसव्यागात्राभ्यां मम सर्वेश्वरस्य हि ॥",
+   "hi": "तुम दोनों महाबली मेरी प्रकृति से, मुझ सर्वेश्वर के बाएँ और दाएँ अंगों से उत्पन्न हुए हो।",
+   "en": "You two mighty ones were born of my Prakriti, from the left and right limbs of me, the Lord of all."
+  },
+  {
+   "n": 17,
+   "sa": "अयं मे दक्षिणात्पार्श्वाद् ब्रह्मा लोकपितामहः ।\nवामपार्श्वाच्च विष्णुस्त्वं समुत्पन्नः परात्मनः ॥",
+   "hi": "ये लोकपितामह ब्रह्मा मेरे दाहिने पार्श्व से और तुम विष्णु मुझ परमात्मा के बाएँ पार्श्व से उत्पन्न हुए हो।",
+   "en": "This Brahma, grandfather of the worlds, arose from my right side, and you, Vishnu, arose from the left side of me, the Supreme Self."
+  },
+  {
+   "n": 18,
+   "sa": "प्रीतोऽहं युवयोः सम्यग्वरं दद्यां यथेप्सितम् ।\nमयि भक्तिर्दृढा भूयाद्युवयोरभ्यनुज्ञया ॥",
+   "hi": "मैं तुम दोनों पर भली-भाँति प्रसन्न हूँ और मनोवांछित वर दूँगा। मेरी अनुमति से तुम दोनों की मुझमें दृढ़ भक्ति हो।",
+   "en": "I am well pleased with you both and would grant the boon you desire. By my sanction, may your devotion to me be firm."
+  },
+  {
+   "n": 19,
+   "sa": "पार्थिवीं चैव मन्मूर्तिं विधाय कुरुतं युवाम् ।\nसेवां च विविधां प्राज्ञौ कृत्वा सुखमवाप्स्यथः ॥",
+   "hi": "हे बुद्धिमानो, तुम दोनों मेरी पार्थिव मूर्ति बनाकर नाना प्रकार की सेवा करो; ऐसा करके तुम सुख प्राप्त करोगे।",
+   "en": "O wise ones, make an earthen image of me and offer it service of many kinds; doing so, you will attain happiness."
+  },
+  {
+   "n": 20,
+   "sa": "ब्रह्मन्सृष्टिं कुरु त्वं हि मदाज्ञापरिपालकः ।\nवत्स वत्स हरे त्वं च पालयैवं चराचरम् ॥",
+   "hi": "हे ब्रह्मन्, मेरी आज्ञा का पालन करने वाले तुम सृष्टि करो। हे वत्स, हे वत्स हरि, तुम भी इसी प्रकार चराचर जगत का पालन करो।",
+   "en": "O Brahma, keeper of my command, carry out creation. And you, dear child, dear child Hari, protect in the same way all that moves and does not move."
+  },
+  {
+   "n": 21,
+   "sa": "इत्युक्त्वा नौ प्रभुस्ताभ्यां पूजाविधिमदाच्छुभाम् ।\nयेनैव पूजितः शम्भुः फलं यच्छत्यनेकशः ॥",
+   "hi": "हम दोनों से ऐसा कहकर प्रभु ने हमें पूजा की वह शुभ विधि प्रदान की, जिससे पूजित होकर शम्भु अनेक प्रकार के फल देते हैं।",
+   "en": "Having spoken thus to the two of us, the Lord gave us the auspicious method of worship, by which Shambhu, when worshipped, grants fruits in abundance.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 22,
+   "sa": "इत्याकर्ण्य वचः शम्भोर्मया च सहितो हरिः ।\nप्रत्युवाच महेशानं प्रणिपत्य कृताञ्जलिः ॥",
+   "hi": "शम्भु के ये वचन सुनकर मेरे साथ हरि ने हाथ जोड़कर प्रणाम किया और महेशान को उत्तर दिया।",
+   "en": "Hearing these words of Shambhu, Hari together with me bowed with folded hands and replied to Maheshana."
+  },
+  {
+   "n": 23,
+   "sa": "यदि प्रीतिः समुत्पन्ना यदि देयो वरश्च नौ ।\nभक्तिर्भवतु नौ नित्यं त्वयि चाव्यभिचारिणी ॥",
+   "hi": "यदि आप प्रसन्न हुए हैं और यदि हमें वर देना है, तो आपमें हमारी सदा अविचल भक्ति बनी रहे।",
+   "en": "If you are pleased, and if a boon is to be given to us, may we have constant and unswerving devotion to you.",
+   "speaker_sa": "विष्णुरुवाच",
+   "speaker_hi": "विष्णु ने कहा",
+   "speaker_en": "Vishnu said"
+  },
+  {
+   "n": 24,
+   "sa": "त्वमप्यवतरस्वाद्य लीलया निर्गुणोऽपि हि ।\nसहायं कुरु नौ तात त्वं परः परमेश्वरः ॥",
+   "hi": "आप निर्गुण होते हुए भी अब अपनी लीला से अवतार लीजिए। हे तात, हमारी सहायता कीजिए; आप ही सर्वोच्च परमेश्वर हैं।",
+   "en": "Though you are without attributes, descend now by your own play. Help us, O father; you are the highest, the Supreme Lord."
+  },
+  {
+   "n": 25,
+   "sa": "आवयोर्देवदेवेश विवादमपि शोभनम् ।\nइहागतो भवान्यस्माद्विवादशमनाय नौ ॥",
+   "hi": "हे देवदेवेश, हम दोनों का विवाद भी शुभ ही रहा, क्योंकि हमारे विवाद को शान्त करने के लिए आप यहाँ पधारे।",
+   "en": "O Lord of the gods of gods, even our dispute was a blessed one, since you came here to settle it for us."
+  },
+  {
+   "n": 26,
+   "sa": "तस्य तद्वचनं श्रुत्वा पुनः प्राह हरो हरिम् ।\nप्रणिपत्य स्थितं मूर्ध्ना कृताञ्जलिपुटः स्वयम् ॥",
+   "hi": "उनके वे वचन सुनकर हर ने, मस्तक झुकाकर प्रणाम किए और हाथ जोड़े खड़े हरि से पुनः कहा।",
+   "en": "Hearing those words of his, Hara spoke again to Hari, who stood with head bowed in salutation and hands joined.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 27,
+   "sa": "प्रलयस्थितिसर्गाणां कर्ताहं सगुणोऽगुणः ।\nपरब्रह्म निर्विकारी सच्चिदानन्दलक्षणः ॥",
+   "hi": "मैं प्रलय, स्थिति और सृष्टि का कर्ता हूँ, सगुण भी और निर्गुण भी। मैं निर्विकार परब्रह्म हूँ, जिसका लक्षण सत्, चित् और आनन्द है।",
+   "en": "I am the author of dissolution, preservation and creation, both with attributes and without. I am the changeless Supreme Brahman, whose nature is being, consciousness and bliss.",
+   "speaker_sa": "श्रीमहेश उवाच",
+   "speaker_hi": "श्री महेश ने कहा",
+   "speaker_en": "Shri Mahesha said"
+  },
+  {
+   "n": 28,
+   "sa": "त्रिधा भिन्नो ह्यहं विष्णो ब्रह्मविष्णुहराख्यया ।\nसर्गरक्षालयगुणैर्निष्कलोऽहं सदा हरे ॥",
+   "hi": "हे विष्णो, सृष्टि, रक्षा और लय के गुणों के कारण मैं ब्रह्मा, विष्णु और हर नाम से तीन रूपों में विभक्त हूँ; फिर भी हे हरे, मैं सदा निष्कल हूँ।",
+   "en": "O Vishnu, through the functions of creation, protection and dissolution I am divided into three under the names Brahma, Vishnu and Hara; yet, O Hari, I am ever without parts."
+  },
+  {
+   "n": 29,
+   "sa": "स्तुतोऽहं यत्त्वया विष्णो ब्रह्मणा मेऽवतारणे ।\nप्रार्थनां तां करिष्यामि सत्यां यद्भक्तवत्सलः ॥",
+   "hi": "हे विष्णो, तुमने और ब्रह्मा ने मेरे अवतार के लिए जो मेरी स्तुति की है, उस प्रार्थना को मैं सत्य करूँगा, क्योंकि मैं भक्तवत्सल हूँ।",
+   "en": "O Vishnu, since you and Brahma have praised me, asking for my descent, I shall make that prayer come true, for I am loving toward my devotees."
+  },
+  {
+   "n": 30,
+   "sa": "मद्रूपं परमं ब्रह्मन्नीदृशं भवदङ्गतः ।\nप्रकटीभविता लोके नाम्ना रुद्रः प्रकीर्तितः ॥",
+   "hi": "हे ब्रह्मन्, मेरा ऐसा ही परम रूप तुम्हारे अंग से लोक में प्रकट होगा और रुद्र नाम से प्रसिद्ध होगा।",
+   "en": "O Brahma, a supreme form of mine such as this will become manifest in the world from your body, and will be renowned by the name Rudra."
+  },
+  {
+   "n": 31,
+   "sa": "मदंशात्तस्य सामर्थ्यं न्यूनं नैव भविष्यति ।\nयोऽहं सोऽहं न भेदोऽस्ति पूजाविधिविधानतः ॥",
+   "hi": "मेरे अंश से होने के कारण उसकी सामर्थ्य तनिक भी कम नहीं होगी। जो मैं हूँ, वही वह है; पूजा की विधि और विधान में भी कोई भेद नहीं है।",
+   "en": "Being of my own portion, his power will not be the least bit less. What I am, he is; nor is there any difference in the rules and method of worship."
+  },
+  {
+   "n": 32,
+   "sa": "यथा च ज्योतिषः सङ्गाज्जलादेः स्पर्शता न वै ।\nतथा ममागुणस्यापि संयोगाद् बन्धनं न हि ॥",
+   "hi": "जैसे जल आदि के संसर्ग से ज्योति उनसे स्पृष्ट नहीं होती, वैसे ही मुझ निर्गुण को भी संयोग से बन्धन नहीं होता।",
+   "en": "Just as light is not touched by its contact with water and the like, so for me, who am without attributes, there is no bondage through association."
+  },
+  {
+   "n": 33,
+   "sa": "शिवरूपं ममैतच्च रुद्रोऽपि शिववत्तदा ।\nन तत्र परभेदो वै कर्तव्यश्च महामुने ॥",
+   "hi": "यह मेरा शिवरूप है और तब रुद्र भी शिव के समान ही होगा। हे महामुने, उसमें पराएपन का भेद नहीं करना चाहिए।",
+   "en": "This is my form as Shiva, and Rudra too will then be just like Shiva. O great sage, no distinction of otherness should be made there."
+  },
+  {
+   "n": 34,
+   "sa": "वस्तुतो ह्येकरूपं हि द्विधा भिन्नं जगत्युत ।\nअतो भेदो न विज्ञेयः शिवे रुद्रे कदाचन ॥",
+   "hi": "वास्तव में वह एक ही रूप है, यद्यपि जगत में दो प्रकार से विभक्त है। इसलिए शिव और रुद्र में कभी भेद नहीं समझना चाहिए।",
+   "en": "In reality it is a single form, though in the world it is divided in two. Therefore no difference should ever be understood between Shiva and Rudra."
+  },
+  {
+   "n": 35,
+   "sa": "सुवर्णस्य यथैकस्य वस्तुत्वं नैव गच्छति ।\nअलङ्कृतिकृते देव नामभेदो न वस्तुतः ॥",
+   "hi": "हे देव, जैसे एक ही सुवर्ण आभूषण बनाए जाने पर अपना वस्तुत्व नहीं खोता; भेद केवल नाम का होता है, वस्तु का नहीं।",
+   "en": "O god, just as gold, being one, does not lose its substance when made into ornaments; the difference is in name, not in reality."
+  },
+  {
+   "n": 36,
+   "sa": "यथैकस्या मृदो भेदो नानापात्रे न वस्तुतः ।\nकारणस्यैव कार्ये न सन्निधानं निदर्शनम् ॥",
+   "hi": "जैसे एक ही मिट्टी का नाना पात्रों में वास्तव में कोई भेद नहीं होता। कार्य में कारण का ही विद्यमान रहना इसका दृष्टान्त है।",
+   "en": "Just as one and the same clay is not really different in its various vessels. The presence of the cause itself in the effect is the illustration of this."
+  },
+  {
+   "n": 37,
+   "sa": "ज्ञातव्यं बुधवर्यैश्च निर्मलज्ञानिभिः सुरौ ।\nएवं ज्ञात्वा भवद्भ्यां तु न दृश्यं भेदकारणम् ॥",
+   "hi": "हे देवो, श्रेष्ठ विद्वानों और निर्मल ज्ञान वालों को यह जानना चाहिए। ऐसा जानकर तुम दोनों को भेद का कोई कारण नहीं देखना चाहिए।",
+   "en": "O gods, this is to be known by the best of the wise and by those of pure knowledge. Knowing it thus, the two of you should see no ground for difference."
+  },
+  {
+   "n": 38,
+   "sa": "वस्तुवत् सर्वदृश्यं च शिवरूपं मतं मम ।\nअहं भवानजश्चैव रुद्रो योऽयं भविष्यति ॥",
+   "hi": "समस्त दृश्य जगत वस्तुरूप से शिव का ही रूप है, ऐसा मेरा मत है। मैं, तुम, अजन्मा ब्रह्मा और यह रुद्र जो प्रकट होगा,",
+   "en": "All that is seen is, in its substance, the form of Shiva; such is my view. I, you, the unborn Brahma, and this Rudra who is to come,"
+  },
+  {
+   "n": 39,
+   "sa": "एकरूपा न भेदस्तु भेदे वै बन्धनं भवेत् ।\nतथापि च मदीयं हि शिवरूपं सनातनम् ॥",
+   "hi": "सब एकरूप हैं, कोई भेद नहीं है; भेद मानने पर बन्धन होगा। फिर भी मेरा शिवरूप सनातन है,",
+   "en": "are of one form, and there is no difference; in difference there would be bondage. Even so, my form as Shiva is eternal,"
+  },
+  {
+   "n": 40,
+   "sa": "मूलीभूतं सदोक्तं च सत्यज्ञानमनन्तकम् ।\nएवं ज्ञात्वा सदा ध्येयं मनसा चैव तत्त्वतः ॥",
+   "hi": "वही सदा मूलभूत कहा गया है, वह सत्य, ज्ञान और अनन्त है। ऐसा जानकर मन से सदा उसका तत्त्वतः ध्यान करना चाहिए।",
+   "en": "always declared to be the root, and it is truth, knowledge and the infinite. Knowing this, one should always meditate on it with the mind, as it truly is."
+  },
+  {
+   "n": 41,
+   "sa": "श्रूयतां चैव भो ब्रह्मन् यद्गोप्यं कथ्यते मया ।\nभवन्तौ प्रकृतेर्यातौ नायं वै प्रकृतेः पुनः ॥",
+   "hi": "हे ब्रह्मन्, मैं जो गोपनीय बात कहता हूँ, उसे सुनो। तुम दोनों प्रकृति से उत्पन्न हुए हो, परन्तु यह प्रकृति से उत्पन्न नहीं है।",
+   "en": "Listen, O Brahma, to the secret that I tell. You two have come forth from Prakriti, but this one has not come from Prakriti."
+  },
+  {
+   "n": 42,
+   "sa": "मदाज्ञा जायते तत्र ब्रह्मणो भ्रुकुटेरहम् ।\nगुणेष्वपि यथा प्रोक्तस्तामसः प्रकृतो हरः ॥",
+   "hi": "वहाँ मेरी आज्ञा से मैं ब्रह्मा की भृकुटि से प्रकट होऊँगा। गुणों के विषय में भी जैसा कहा गया है, हर तामस कहे गए हैं।",
+   "en": "There, by my command, I shall be born from the brow of Brahma. And with regard to the gunas, as has been said, Hara is spoken of as tamasic."
+  },
+  {
+   "n": 43,
+   "sa": "वैकारिकश्च विज्ञेयो योऽहङ्कार उदाहृतः ।\nनामतो वस्तुतो नैव तामसः परिचक्ष्यते ॥",
+   "hi": "उसे वैकारिक जानना चाहिए, जो अहंकार कहा गया है। वह केवल नाम से तामस कहलाता है, वास्तव में नहीं।",
+   "en": "He is to be known as vaikarika, that which is called ahamkara. He is termed tamasic in name only, not in reality."
+  },
+  {
+   "n": 44,
+   "sa": "एतस्मात्कारणाद् बह्मन्करणीयमिदं त्वया ।\nसृष्टिकर्ता भव ब्रह्मन्सृष्टेश्च पालको हरिः ॥",
+   "hi": "हे ब्रह्मन्, इस कारण तुम्हें यह करना चाहिए: हे ब्रह्मन्, तुम सृष्टि के कर्ता बनो और हरि सृष्टि के पालक हों।",
+   "en": "For this reason, O Brahma, this is what you must do: be the maker of creation, O Brahma, and let Hari be the protector of creation."
+  },
+  {
+   "n": 45,
+   "sa": "मदीयश्च तथांशो यो लयकर्ता भविष्यति ।\nइयं या प्रकृतिर्देवी ह्युमाख्या परमेश्वरी ॥",
+   "hi": "और जो मेरा अंश है, वह लय करने वाला होगा। यह जो देवी प्रकृति हैं, उमा नाम वाली परमेश्वरी,",
+   "en": "And that which is my own portion will be the agent of dissolution. This goddess Prakriti, the Supreme Goddess known as Uma,"
+  },
+  {
+   "n": 46,
+   "sa": "तस्यास्तु शक्तिर्वाग्देवी ब्रह्माणं सा भजिष्यति ।\nअन्या शक्तिः पुनस्तत्र प्रकृतेः सम्भविष्यति ॥",
+   "hi": "उनकी शक्ति वाग्देवी ब्रह्मा का आश्रय लेंगी। फिर वहाँ प्रकृति से एक दूसरी शक्ति उत्पन्न होगी।",
+   "en": "her power, the goddess of speech, will attend upon Brahma. Then another power will arise there from Prakriti."
+  },
+  {
+   "n": 47,
+   "sa": "समाश्रयिष्यते विष्णुं लक्ष्मीरूपेण सा तदा ।\nपुनश्च काली नाम्ना सा मदंशं प्राप्स्यति ध्रुवम् ॥",
+   "hi": "तब वह लक्ष्मी के रूप में विष्णु का आश्रय लेंगी। और फिर काली नाम से वह निश्चय ही मेरे अंश को प्राप्त होंगी।",
+   "en": "She will then take refuge in Vishnu in the form of Lakshmi. And again, under the name Kali, she will surely come to my own portion."
+  },
+  {
+   "n": 48,
+   "sa": "ज्योतीरूपेण सा तत्र कार्यार्थे सम्भविष्यति ।\nएवं देव्यास्तथा प्रोक्ताः शक्तयः परमाः शुभाः ॥",
+   "hi": "वह वहाँ कार्य के लिए ज्योति के रूप में प्रकट होंगी। इस प्रकार देवी की परम शुभ शक्तियाँ बताई गईं।",
+   "en": "She will arise there in the form of light for the sake of the task. Thus have the supreme and auspicious powers of the Goddess been told."
+  },
+  {
+   "n": 49,
+   "sa": "सृष्टिस्थितिलयानां हि कार्यं तासां क्रमाद ध्रुवम् ।\nएतस्याः प्रकृतेरंशा मत्प्रियायाः सुरोत्तम ॥",
+   "hi": "उनका कार्य क्रम से निश्चय ही सृष्टि, स्थिति और लय है। हे देवश्रेष्ठ, वे मेरी प्रिया इस प्रकृति के अंश हैं।",
+   "en": "Their work, in order, is surely creation, preservation and dissolution. O best of the gods, they are portions of this Prakriti, my beloved."
+  },
+  {
+   "n": 50,
+   "sa": "त्वं च लक्ष्मीमुपाश्रित्य कार्यं कर्तुमिहार्हसि ।\nब्रह्मंस्त्वं च गिरां देवीं प्रकृत्यंशामवाप्य च ॥",
+   "hi": "तुम भी लक्ष्मी का आश्रय लेकर यहाँ अपना कार्य करो। और हे ब्रह्मन्, तुम भी प्रकृति की अंशभूता वाणी की देवी को प्राप्त करके,",
+   "en": "And you, relying on Lakshmi, should carry out your work here. And you, O Brahma, having obtained the goddess of speech, a portion of Prakriti,"
+  },
+  {
+   "n": 51,
+   "sa": "सृष्टिकार्यं हृदा कर्तुं मन्निर्देशादिहार्हसि ।\nअहं कालीं समाश्रित्य मत्प्रियांशां परात्पराम् ॥",
+   "hi": "मेरे निर्देश से यहाँ हृदय से सृष्टि का कार्य करो। मैं अपनी प्रिया की अंशभूता, परात्परा काली का आश्रय लेकर,",
+   "en": "should carry out the work of creation here with all your heart, at my direction. I, relying on Kali, a portion of my beloved, higher than the highest,"
+  },
+  {
+   "n": 52,
+   "sa": "रुद्ररूपेण प्रलयं करिष्ये कार्यमुत्तमम् ।\nचतुर्वर्णमयं लोकं तत्सर्वैराश्रमैर्ध्रुवम् ॥",
+   "hi": "रुद्ररूप से प्रलय का उत्तम कार्य करूँगा। चार वर्णों से युक्त लोक को, समस्त आश्रमों के साथ निश्चय ही,",
+   "en": "shall in the form of Rudra accomplish dissolution, that excellent task. The world made up of the four varnas, together with all the ashramas, surely,"
+  },
+  {
+   "n": 53,
+   "sa": "तदन्यैर्विविधैः कार्यैः कृत्वा सुखमवाप्स्यथः ।\nज्ञानविज्ञानसंयुक्तो लोकानां हितकारकः ॥",
+   "hi": "और उससे भिन्न नाना प्रकार के कार्यों के साथ रचकर तुम दोनों सुख प्राप्त करोगे। ज्ञान और विज्ञान से युक्त तथा लोकों का हित करने वाले,",
+   "en": "and with various other works besides, having brought it about, you two will attain happiness. Endowed with knowledge and realization, a benefactor of the worlds,"
+  },
+  {
+   "n": 54,
+   "sa": "मुक्तिदोऽत्र भवानद्य भव लोके मदाज्ञया ।\nमद्दर्शने फलं यद्वत्तदेव तव दर्शने ॥",
+   "hi": "तुम अब मेरी आज्ञा से इस लोक में मुक्ति देने वाले बनो। मेरे दर्शन का जो फल है, वही तुम्हारे दर्शन का होगा।",
+   "en": "be now, by my command, a giver of liberation here in the world. Whatever fruit there is in seeing me, the same shall there be in seeing you."
+  },
+  {
+   "n": 55,
+   "sa": "इति दत्तो वरस्तेऽद्य सत्यं सत्यं न संशयः ।\nममैव हृदये विष्णुर्विष्णोश्च हृदये ह्यहम् ॥",
+   "hi": "आज तुम्हें यह वर दिया गया; यह सत्य है, सत्य है, इसमें संशय नहीं। विष्णु मेरे ही हृदय में हैं और मैं विष्णु के हृदय में हूँ।",
+   "en": "This boon is given to you today; it is true, it is true, there is no doubt. Vishnu is in my very heart, and I am in the heart of Vishnu."
+  },
+  {
+   "n": 56,
+   "sa": "उभयोरन्तरं यो वै न जानाति मनो मम ।\nवामाङ्गजो मम हरिर्दक्षिणाङ्गोद्भवो विधिः ॥",
+   "hi": "जो इन दोनों में अन्तर नहीं जानता, वही मेरे मन को प्रिय है। हरि मेरे बाएँ अंग से उत्पन्न हैं और विधाता दाएँ अंग से।",
+   "en": "Whoever knows no difference between the two is after my own heart. Hari is born of my left side, and Brahma arose from my right."
+  },
+  {
+   "n": 57,
+   "sa": "महाप्रलयकृद रुद्रो विश्वात्मा हृदयोद्भवः ।\nत्रिधा भिन्नो ह्यहं विष्णो ब्रह्मविष्णुभवाख्यया ॥",
+   "hi": "महाप्रलय करने वाले, विश्वात्मा रुद्र हृदय से उत्पन्न हैं। हे विष्णो, मैं ब्रह्मा, विष्णु और भव नाम से तीन रूपों में विभक्त हूँ।",
+   "en": "Rudra, the maker of the great dissolution and soul of the universe, arose from my heart. O Vishnu, I am divided into three under the names Brahma, Vishnu and Bhava."
+  },
+  {
+   "n": 58,
+   "sa": "सर्गरक्षालयकरस्त्रिगुणै रज आदिभिः ।\nगुणभिन्नः शिवः साक्षात्प्रकृते पुरुषात्परः ॥",
+   "hi": "रज आदि तीन गुणों के द्वारा मैं सृष्टि, रक्षा और लय करने वाला हूँ। शिव गुणों से भिन्न हैं, साक्षात् प्रकृति और पुरुष से परे हैं।",
+   "en": "Through the three gunas, rajas and the rest, I bring about creation, protection and dissolution. Shiva is distinct from the gunas, standing directly beyond Prakriti and Purusha."
+  },
+  {
+   "n": 59,
+   "sa": "परं ब्रह्माद्वयो नित्योऽनन्तः पूर्णो निरञ्जनः ।\nअन्तस्तमो बहिःसत्त्वस्त्रिजगत्पालको हरिः ॥",
+   "hi": "वे परब्रह्म, अद्वय, नित्य, अनन्त, पूर्ण और निरंजन हैं। तीनों लोकों के पालक हरि भीतर से तमोगुणी और बाहर से सत्त्वगुणी हैं।",
+   "en": "He is the Supreme Brahman, non-dual, eternal, infinite, complete and stainless. Hari, protector of the three worlds, has tamas within and sattva without."
+  },
+  {
+   "n": 60,
+   "sa": "अन्तःसत्त्वस्तमोबाह्यस्त्रिजगल्लयकृद्धरः ॥",
+   "hi": "तीनों लोकों का लय करने वाले हर भीतर से सत्त्वगुणी और बाहर से तमोगुणी हैं।",
+   "en": "Hara, who dissolves the three worlds, has sattva within and tamas without."
+  },
+  {
+   "n": 61,
+   "sa": "अन्तर्बहिरजश्चैव त्रिजगत्सृष्टिकृद्विधिः ।\nएवं गुणास्त्रिदेवेषु गुणभिन्नः शिवः स्मृतः ॥",
+   "hi": "तीनों लोकों की सृष्टि करने वाले विधाता भीतर और बाहर दोनों ओर से रजोगुणी हैं। इस प्रकार तीनों देवों में गुण हैं, किन्तु शिव गुणों से भिन्न माने गए हैं।",
+   "en": "Brahma, who creates the three worlds, has rajas both within and without. Thus are the gunas present in the three gods, while Shiva is held to be distinct from the gunas."
+  },
+  {
+   "n": 62,
+   "sa": "विष्णो सृष्टिकरं प्रीत्या पालयैनं पितामहम् ।\nसम्पूज्यस्त्रिषु लोकेषु भविष्यसि मदाज्ञया ॥",
+   "hi": "हे विष्णो, सृष्टि करने वाले इन पितामह का प्रेमपूर्वक पालन करो। मेरी आज्ञा से तुम तीनों लोकों में पूजनीय होओगे।",
+   "en": "O Vishnu, lovingly protect this Pitamaha, the maker of creation. By my command you will be worthy of worship in the three worlds."
+  },
+  {
+   "n": 63,
+   "sa": "तव सेव्यो विधेश्चापि रुद्र एव भविष्यति ।\nशिवपूर्णावतारो हि त्रिजगल्लयकारकः ॥",
+   "hi": "तुम्हारे और विधाता के लिए भी रुद्र ही सेवनीय होंगे, क्योंकि वे शिव के पूर्ण अवतार हैं और तीनों लोकों का लय करने वाले हैं।",
+   "en": "Rudra alone will be worthy of service by you and by Brahma as well, for he is the complete incarnation of Shiva, the one who brings about the dissolution of the three worlds."
+  },
+  {
+   "n": 64,
+   "sa": "पाद्मे भविष्यति सुतः कल्पे तव पितामहः ।\nतदा द्रक्ष्यसि मां चैव सोऽपि द्रक्ष्यति पद्मजः ॥",
+   "hi": "पाद्म कल्प में पितामह तुम्हारे पुत्र होंगे। तब तुम मुझे देखोगे और वे पद्मज भी देखेंगे।",
+   "en": "In the Padma kalpa, Pitamaha will be your son. Then you will see me, and he, the lotus-born, will see me too."
+  },
+  {
+   "n": 65,
+   "sa": "एवमुक्त्वा महेशानः कृपां कृत्वातुलां हरः ।\nपुनः प्रोवाच सुप्रीत्या विष्णुं सर्वेश्वरः प्रभुः ॥",
+   "hi": "ऐसा कहकर सर्वेश्वर प्रभु महेशान हर ने अतुलनीय कृपा करके बड़े प्रेम से विष्णु से पुनः कहा।",
+   "en": "Having spoken thus, Maheshana Hara, the Lord and master of all, showing incomparable grace, spoke again to Vishnu with great affection."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

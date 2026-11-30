@@ -1,0 +1,393 @@
+{
+ "chapter": 17,
+ "title_sa": "गुणनिधिचरित्रवर्णनम्",
+ "title_hi": "गुणनिधि के चरित्र का वर्णन",
+ "title_en": "The Story of Gunanidhi",
+ "summary_hi": "नारद के पूछने पर ब्रह्मा शिव के कैलास-गमन और कुबेर से उनकी मित्रता की कथा आरम्भ करते हैं। काम्पिल्य नगर के दीक्षित यज्ञदत्त का पुत्र गुणनिधि जुआरी बन जाता है और माता उसके कर्म पिता से छिपाती रहती है। अँगूठी की चोरी से भेद खुलने पर यज्ञदत्त पुत्र को त्याग देते हैं और उसी दिन दूसरा विवाह कर लेते हैं।",
+ "summary_en": "Asked by Narada, Brahma begins the account of Shiva's going to Kailasa and his friendship with Kubera. Gunanidhi, son of the Dikshita Yajnadatta of Kampilya, becomes a gambler while his mother hides his conduct from his father. When a stolen ring exposes the truth, Yajnadatta disowns his son and marries again that same day.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "इत्याकर्ण्य वचस्तस्य ब्रह्मणः स तु नारदः ।\nपुनः पप्रच्छ तं नत्वा विनयेन मुनीश्वराः ॥",
+   "hi": "हे मुनीश्वरो! ब्रह्मा के ये वचन सुनकर नारद ने उन्हें प्रणाम किया और विनयपूर्वक फिर पूछा।",
+   "en": "O great sages, having heard these words of Brahma, Narada bowed to him and humbly asked again.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 2,
+   "sa": "कदा गतो हि कैलासं शङ्करो भक्तवत्सलः ।\nक्व वा सखित्वं तस्यासीत् कुबेरेण महात्मना ॥",
+   "hi": "भक्तवत्सल शंकर कैलास कब गए? और महात्मा कुबेर के साथ उनकी मित्रता कहाँ हुई?",
+   "en": "When did Shankara, who is loving to his devotees, go to Kailasa? And where did his friendship with the great-souled Kubera come about?",
+   "speaker_sa": "नारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 3,
+   "sa": "किं चकार हरस्तत्र परिपूर्णः शिवाकृतिः ।\nएतत्सर्वं समाचक्ष्व परं कौतूहलं मम ॥",
+   "hi": "परिपूर्ण और मंगलमय स्वरूप वाले हर ने वहाँ क्या किया? यह सब मुझे बताइए; मुझे बड़ा कौतूहल है।",
+   "en": "What did Hara, perfect and of auspicious form, do there? Tell me all this; my curiosity is great."
+  },
+  {
+   "n": 4,
+   "sa": "श‍ृणु नारद वक्ष्यामि चरितं शशिमौलिनः ।\nयथा जगाम कैलासं सखित्वं धनदस्य च ॥",
+   "hi": "नारद, सुनो! मैं चन्द्रमौलि शिव का चरित्र कहता हूँ — वे कैलास कैसे गए और कुबेर से उनकी मित्रता कैसे हुई।",
+   "en": "Listen, Narada. I shall tell you the story of the moon-crested Lord — how he went to Kailasa and how his friendship with Kubera, the giver of wealth, arose.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 5,
+   "sa": "असीत् काम्पिल्यनगरे सोमयाजिकुलोद्भवः ।\nदीक्षितो यज्ञदत्ताख्यो यज्ञविद्याविशारदः ॥",
+   "hi": "काम्पिल्य नगर में सोमयाजियों के कुल में उत्पन्न यज्ञदत्त नाम के एक दीक्षित थे, जो यज्ञविद्या में निपुण थे।",
+   "en": "In the city of Kampilya there lived a Dikshita named Yajnadatta, born in a family of Soma sacrificers and expert in the science of sacrifice."
+  },
+  {
+   "n": 6,
+   "sa": "वेदवेदाङ्गवित्प्राज्ञो वेदान्तादिषु दक्षिणः ।\nराजमान्योऽथ बहुधा वदान्यः कीर्तिभाजनः ॥",
+   "hi": "वे वेद और वेदांगों के ज्ञाता, बुद्धिमान, वेदान्त आदि में कुशल, राजा द्वारा सम्मानित, अनेक प्रकार से दानशील और कीर्ति के पात्र थे।",
+   "en": "He knew the Vedas and Vedangas, was wise and skilled in Vedanta and the like, was honoured by the king, generous in many ways, and a man of renown."
+  },
+  {
+   "n": 7,
+   "sa": "अग्निशुश्रूषणरतो वेदाध्ययनतत्परः ।\nसुन्दरो रमणीयाङ्गश्चन्द्रबिम्बसमाकृतिः ॥",
+   "hi": "वे अग्नि की सेवा में लगे रहते, वेदों के अध्ययन में तत्पर रहते; वे सुन्दर थे, उनके अंग मनोहर थे और उनकी आकृति चन्द्रमण्डल के समान थी।",
+   "en": "He was devoted to tending the sacred fire and intent on the study of the Vedas; he was handsome, with pleasing limbs, and his appearance was like the disc of the moon."
+  },
+  {
+   "n": 8,
+   "sa": "आसीद् गुणनिधिर्नाम दीक्षितस्यास्य वै सुतः ।\nकृतोपनयनः सोऽष्टौ विद्यां जग्राह भूरिशः ॥\nअथ पित्रानभिज्ञातो द्यूतकर्मरतोऽभवत् ॥",
+   "hi": "इन दीक्षित का गुणनिधि नाम का एक पुत्र था। उपनयन संस्कार हो जाने पर उसने आठों विद्याएँ भली-भाँति सीखीं। फिर पिता के अनजाने में वह जुए में आसक्त हो गया।",
+   "en": "This Dikshita had a son named Gunanidhi. After his sacred-thread ceremony he learned the eight branches of knowledge thoroughly. Then, unknown to his father, he became addicted to gambling."
+  },
+  {
+   "n": 9,
+   "sa": "आदायादाय बहुशो धनं मातुः सकाशतः ।\nसमदाद् द्यूतकारेभ्यो मैत्रीं तैश्च चकार सः ॥",
+   "hi": "वह बार-बार अपनी माता से धन ले-लेकर जुआरियों को दे देता था और उसने उन्हीं से मित्रता कर ली।",
+   "en": "Again and again he took money from his mother and gave it to the gamblers, and he made friends with them."
+  },
+  {
+   "n": 10,
+   "sa": "सन्त्यक्तब्राह्मणाचारः सन्ध्यास्नानपराङ्मुखः ।\nनिन्दको वेदशास्त्राणां देवब्राह्मणनिन्दकः ॥",
+   "hi": "उसने ब्राह्मण का आचार छोड़ दिया, सन्ध्या और स्नान से विमुख हो गया; वह वेद-शास्त्रों की निन्दा करने वाला तथा देवताओं और ब्राह्मणों की निन्दा करने वाला बन गया।",
+   "en": "He abandoned the conduct of a brahmin and turned away from the sandhya prayers and ritual bathing; he reviled the Vedas and scriptures, and reviled the gods and brahmins."
+  },
+  {
+   "n": 11,
+   "sa": "स्मृत्याचारविहीनस्तु गीतवाद्यविनोदभाक् ।\nनटपाखण्डभाण्डैस्तु बद्धप्रेमपरम्परः ॥",
+   "hi": "स्मृतियों में बताए आचार से रहित होकर वह गाने-बजाने में मन बहलाता था; नटों, पाखण्डियों और भाँडों के साथ उसका प्रेम-सम्बन्ध गहरा बँध गया।",
+   "en": "Devoid of the conduct laid down in the Smritis, he amused himself with singing and instrumental music; he formed close bonds of affection with actors, heretics and buffoons."
+  },
+  {
+   "n": 12,
+   "sa": "प्रेरितोऽपि जनन्या स न ययौ पितुरन्तिकम् ।\nगृहकार्यान्तरव्याप्तो दीक्षितो दीक्षितायिनीम् ॥",
+   "hi": "माता के प्रेरित करने पर भी वह पिता के पास नहीं जाता था। घर के दूसरे कामों में लगे दीक्षित अपनी पत्नी से —",
+   "en": "Though urged by his mother, he would not go near his father. The Dikshita, occupied with other household duties, would ask his wife —"
+  },
+  {
+   "n": 13,
+   "sa": "यदा यदैव तां पृच्छेदये गुणनिधिः सुतः ।\nन दृश्यते मया गेहे कल्याणि विदधाति किम् ॥",
+   "hi": "जब-जब पूछते, 'हे कल्याणी! पुत्र गुणनिधि मुझे घर में दिखाई नहीं देता, वह क्या करता रहता है?'",
+   "en": "whenever he asked her, 'Good lady, I do not see our son Gunanidhi in the house; what is he doing?'"
+  },
+  {
+   "n": 14,
+   "sa": "तदा तदेति सा ब्रूयादिदानीं स बहिर्गतः ।\nस्नात्वा समर्च्य वै देवानेतावन्तमनेहसम् ॥",
+   "hi": "तब-तब वह कह देती, 'वह अभी-अभी बाहर गया है। इतनी देर तक उसने स्नान करके देवताओं का पूजन किया,",
+   "en": "each time she would reply, 'He has just gone out. All this while he was bathing and worshipping the gods,"
+  },
+  {
+   "n": 15,
+   "sa": "अधीत्याध्ययनार्थं स द्वित्रैर्मित्रैः समं ययौ ।\nएकपुत्रेति तन्माता प्रतारयति दीक्षितम् ॥",
+   "hi": "और पाठ पढ़कर अब दो-तीन मित्रों के साथ अध्ययन के लिए गया है।' 'यह मेरा इकलौता पुत्र है' — यह सोचकर उसकी माता दीक्षित को धोखा देती रही।",
+   "en": "and having done his lessons, he has gone with two or three friends to study.' Thinking, 'He is my only son,' his mother kept deceiving the Dikshita."
+  },
+  {
+   "n": 16,
+   "sa": "न तत्कर्म च तद्वृत्तं किञ्चिद्वेत्ति स दीक्षितः ।\nसर्वं केशान्तकर्मास्य चक्रे वर्षेऽथ षोडशे ॥",
+   "hi": "दीक्षित उसके कर्म और आचरण के विषय में कुछ भी नहीं जानते थे। सोलहवें वर्ष में उन्होंने उसका केशान्त संस्कार पूरा कर दिया।",
+   "en": "The Dikshita knew nothing at all of his deeds or his conduct. In his sixteenth year he performed the whole keshanta rite for him."
+  },
+  {
+   "n": 17,
+   "sa": "अथो स दीक्षितो यज्ञदत्तः पुत्रस्य तस्य च ।\nगृह्योक्तेन विधानेन पाणिग्राहमकारयम् ॥",
+   "hi": "इसके बाद दीक्षित यज्ञदत्त ने गृह्यसूत्रों में बताई विधि से अपने उस पुत्र का विवाह करा दिया।",
+   "en": "Then the Dikshita Yajnadatta had his son's marriage performed according to the procedure laid down in the Grihya texts."
+  },
+  {
+   "n": 18,
+   "sa": "प्रत्यहं तस्य जननी सुतं गुणनिधिं मृदु ।\nशास्ति स्नेहार्द्रहृदया ह्युपवेश्य स्म नारद ॥",
+   "hi": "हे नारद! स्नेह से भीगे हृदय वाली उसकी माता प्रतिदिन अपने पुत्र गुणनिधि को पास बिठाकर कोमलता से समझाती थी।",
+   "en": "O Narada, every day his mother, her heart melting with affection, would seat her son Gunanidhi beside her and gently admonish him."
+  },
+  {
+   "n": 19,
+   "sa": "क्रोधनस्तेऽस्ति तनय स महात्मा पितेत्यलम् ।\nयदि ज्ञास्यति ते वृत्तं त्वां च मां ताडयिष्यति ॥",
+   "hi": "'बेटा! तुम्हारे महात्मा पिता बड़े क्रोधी हैं। यदि वे तुम्हारा आचरण जान लेंगे तो तुम्हें भी मारेंगे और मुझे भी।",
+   "en": "'My son, your noble father is a man of fierce temper. If he comes to know of your conduct, he will beat both you and me."
+  },
+  {
+   "n": 20,
+   "sa": "आच्छादयामि ते नित्यं पितुरग्रे कुचेष्टितम् ।\nलोकमान्योऽस्ति ते तातः सदाचारैर्न वै धनैः ॥",
+   "hi": "मैं तुम्हारे पिता के सामने तुम्हारी कुचेष्टाओं को सदा छिपाती रहती हूँ। तुम्हारे पिता का लोगों में मान सदाचार के कारण है, धन के कारण नहीं।",
+   "en": "I always cover up your misdeeds before your father. Your father is respected by people for his good conduct, not for wealth."
+  },
+  {
+   "n": 21,
+   "sa": "ब्राह्मणानां धनं तात सद्विद्या साधुसङ्गमः ।\nकिमर्थं न करोषि त्वं स्वरुचिं प्रीतमानसः ॥",
+   "hi": "बेटा! ब्राह्मणों का धन तो उत्तम विद्या और सज्जनों की संगति है। तुम प्रसन्न मन से इनमें अपनी रुचि क्यों नहीं लगाते?",
+   "en": "Dear child, the wealth of brahmins is good learning and the company of the virtuous. Why do you not take to these with a glad heart?"
+  },
+  {
+   "n": 22,
+   "sa": "सच्छ्रोत्रियास्तेऽनूचाना दीक्षिताःसोमयाजिनः ।\nइति रूढिमिह प्राप्तास्तव पूर्वपितामहाः ॥",
+   "hi": "तुम्हारे पूर्वज और पितामह यहाँ उत्तम श्रोत्रिय, वेदों के विद्वान, दीक्षित और सोमयाजी के रूप में प्रसिद्ध हुए हैं।",
+   "en": "Your forefathers won renown here as true shrotriyas, learned in the Vedas, initiated sacrificers and performers of the Soma sacrifice."
+  },
+  {
+   "n": 23,
+   "sa": "त्यक्त्वा दुर्वृत्तसंसर्गं साधुसङ्गरतो भव ।\nसद्विद्यासु मनो धेहि ब्राह्मणाचारमाचर ॥",
+   "hi": "दुराचारियों का साथ छोड़कर सज्जनों की संगति में मन लगाओ। उत्तम विद्याओं में चित्त लगाओ और ब्राह्मण के आचार का पालन करो।",
+   "en": "Give up the company of the wicked and delight in the company of the good. Set your mind on good learning and follow the conduct of a brahmin."
+  },
+  {
+   "n": 24,
+   "sa": "तातानुरूपो रूपेण यशसा कुलशीलतः ।\nततो न त्रपसे किं नः त्यज दुर्वृत्ततां स्वकाम् ॥",
+   "hi": "रूप, यश, कुल और शील में तुम अपने पिता के अनुरूप हो। फिर तुम्हें हमारे सामने लज्जा क्यों नहीं आती? अपना दुराचार छोड़ दो।",
+   "en": "In looks, in fame, in family and in character you are a match for your father. Why then are you not ashamed before us? Give up your wicked ways."
+  },
+  {
+   "n": 25,
+   "sa": "ऊनविंशतिकोऽसि त्वमेषा षोडशवार्षिकी ।\nएतां संवृणु सद्वृत्तां पितृभक्तियुतो भव ॥",
+   "hi": "तुम उन्नीस वर्ष के हो और यह सोलह वर्ष की है। इस सदाचारिणी को अपनाओ और पिता के प्रति भक्ति रखो।",
+   "en": "You are nineteen and she is sixteen. Cherish this virtuous girl and be devoted to your father."
+  },
+  {
+   "n": 26,
+   "sa": "श्वशुरोऽपि हि ते मान्यः सर्वत्र गुणशीलतः ।\nततो न त्रपसे किं नः त्यज दुर्वृत्ततां सुत ॥",
+   "hi": "तुम्हारे ससुर भी अपने गुण और शील के कारण सर्वत्र सम्मानित हैं। उनसे भी तुम्हें लज्जा क्यों नहीं आती? बेटा, दुराचार छोड़ दो।",
+   "en": "Your father-in-law too is honoured everywhere for his virtues and character. Why are you not ashamed before him either? Give up your wickedness, my son."
+  },
+  {
+   "n": 27,
+   "sa": "मातुलास्तेऽतुलाः पुत्र विद्याशीलकुलादिभिः ।\nतेभ्योऽपि न बिभेषि त्वं शुद्धोऽस्युभयवंशतः ॥",
+   "hi": "पुत्र! तुम्हारे मामा विद्या, शील, कुल आदि में अतुलनीय हैं। क्या तुम उनसे भी नहीं डरते? तुम तो दोनों वंशों से शुद्ध हो।",
+   "en": "Son, your maternal uncles are without equal in learning, character, family and the rest. Do you not fear even them? You are pure by both lineages."
+  },
+  {
+   "n": 28,
+   "sa": "पश्यैतान्प्रतिवेश्मस्थान्ब्राह्मणानां कुमारकान् ।\nगृहेऽपि शिष्यान्पश्यैतान्पितुस्ते विनयोचितान् ॥",
+   "hi": "पड़ोस के घरों में रहने वाले इन ब्राह्मण-कुमारों को देखो। अपने घर में भी अपने पिता के इन विनयशील शिष्यों को देखो।",
+   "en": "Look at these brahmin boys in the neighbouring houses. Look, in our own house too, at your father's pupils, so well-behaved."
+  },
+  {
+   "n": 29,
+   "sa": "राजापि श्रोष्यति यदा तव दुश्चेष्टितं सुत ।\nश्रद्धां विहाय ते ताते वृत्तिलोपं करिष्यति ॥",
+   "hi": "बेटा! जब राजा भी तुम्हारी दुष्ट चेष्टाओं के विषय में सुनेंगे, तब तुम्हारे पिता पर से श्रद्धा हटाकर उनकी जीविका बन्द कर देंगे।",
+   "en": "When the king too hears of your misconduct, my son, he will lose his regard for your father and cut off his livelihood."
+  },
+  {
+   "n": 30,
+   "sa": "बालचेष्टितमेवैतद् वदन्त्यद्यापि ते जनाः ।\nअनन्तरं हरिष्यन्ति युक्तां दीक्षिततामिह ॥",
+   "hi": "लोग अब तक इसे बचपन की चेष्टा ही कहते हैं। आगे चलकर वे यहाँ तुम्हारे पिता की उचित दीक्षित-पदवी भी छीन लेंगे।",
+   "en": "Even now people call this mere childish behaviour. Later they will take away the well-deserved title of Dikshita here."
+  },
+  {
+   "n": 31,
+   "sa": "सर्वेऽप्याक्षारयिष्यन्ति तव तातं च मामपि ।\nमातुश्चरित्रं तनयो धत्ते दुर्भाषणैरिति ॥",
+   "hi": "सब लोग कटु वचनों से तुम्हारे पिता की और मेरी भी निन्दा करेंगे कि 'पुत्र अपनी माता का ही चरित्र धारण करता है।'",
+   "en": "Everyone will revile your father and me as well with harsh words, saying, \"A son bears his mother's character.\""
+  },
+  {
+   "n": 32,
+   "sa": "पितापि ते न पापीयाञ्छ्रुतिस्मृतिपथानुगः ।\nतदङ्घ्रिलीनमनसो मम साक्षी महेश्वरः ॥",
+   "hi": "तुम्हारे पिता भी पापी नहीं हैं; वे श्रुति और स्मृति के मार्ग पर चलने वाले हैं। और मेरा मन उन्हीं के चरणों में लीन रहता है — इसके साक्षी महेश्वर हैं।",
+   "en": "Your father is no sinner either; he follows the path of the Shruti and Smriti. And Maheshvara is my witness that my mind is absorbed in his feet alone."
+  },
+  {
+   "n": 33,
+   "sa": "न चर्तुस्नातयापीह मुखं दुष्टस्य वीक्षितम् ।\nअहो बलीयान्स विधिर्येन जातो भवानिति ॥",
+   "hi": "ऋतुस्नान के बाद भी मैंने किसी दुष्ट का मुख नहीं देखा। अहो! वह विधाता बड़ा बलवान है, जिसके कारण तुम ऐसे पैदा हुए।'",
+   "en": "After my monthly purificatory bath I never looked upon the face of any wicked person. Ah, how powerful is that fate by which you were born as you are!'"
+  },
+  {
+   "n": 34,
+   "sa": "प्रतिक्षणं जनन्येति शिक्ष्यमाणोऽतिदुर्मतिः ।\nन तत्याज च तद्धर्मं दुर्बोधो व्यसनी यतः ॥",
+   "hi": "माता के इस प्रकार प्रतिक्षण समझाते रहने पर भी उस अत्यन्त दुर्बुद्धि ने अपना वह स्वभाव नहीं छोड़ा, क्योंकि व्यसनी को समझाना कठिन होता है।",
+   "en": "Though thus instructed by his mother at every moment, that utterly wrong-headed youth did not give up his ways, for one given to vice is hard to teach."
+  },
+  {
+   "n": 35,
+   "sa": "मृगयामद्यपैशुन्यानृतचौर्यदुरोदरैः ।\nस वारदारैर्व्यसनैरेभिः कोऽत्र न खण्डितः ॥",
+   "hi": "शिकार, मदिरा, चुगली, झूठ, चोरी, जुआ और वेश्याएँ — इन व्यसनों से इस संसार में कौन नष्ट नहीं हुआ?",
+   "en": "Hunting, wine, slander, falsehood, theft, gambling and courtesans — who in this world has not been ruined by these vices?"
+  },
+  {
+   "n": 36,
+   "sa": "यद्यन्मध्यगृहे पश्येत्तत्तन्नीत्वा सुदुर्मतिः ।\nअर्पयेद् द्यूतकाराणां सकुप्यं वसनादिकम् ॥",
+   "hi": "वह अत्यन्त दुर्बुद्धि घर के भीतर जो-जो वस्तु देखता, बर्तन, वस्त्र आदि, उसे ले जाकर जुआरियों को सौंप देता था।",
+   "en": "Whatever that wicked-minded youth saw inside the house — metal ware, clothes and the like — he would carry off and hand over to the gamblers."
+  },
+  {
+   "n": 37,
+   "sa": "न्यस्तां रत्नमयीं गेहे करस्य पितुरूर्मिकाम् ।\nचोरयित्वैकदादाय दुरोदरकरेऽर्पयत् ॥",
+   "hi": "एक बार उसने घर में रखी हुई पिता के हाथ की रत्नजटित अँगूठी चुरा ली और उसे ले जाकर एक जुआरी के हाथ में दे दिया।",
+   "en": "Once he stole his father's jewelled finger-ring, which had been kept in the house, and took it and placed it in a gambler's hand."
+  },
+  {
+   "n": 38,
+   "sa": "दीक्षितेन परिज्ञातो दैवाद् द्यूतकृतः करे ।\nउवाच दीक्षितस्तं च कुतो लब्धा त्वयोर्मिका ॥",
+   "hi": "दैवयोग से दीक्षित ने उसे जुआरी के हाथ में पहचान लिया। दीक्षित ने उससे पूछा, 'तुम्हें यह अँगूठी कहाँ से मिली?'",
+   "en": "By chance the Dikshita recognised it on the gambler's hand. The Dikshita asked him, 'Where did you get this ring?'"
+  },
+  {
+   "n": 39,
+   "sa": "पृष्टस्तेनाथ निर्बन्धादसकृत्तमुवाच सः ।\nमामाक्षिपसि विप्रोच्चैः किं मया चौर्यकर्मणा ॥",
+   "hi": "उनके हठपूर्वक बार-बार पूछने पर वह बोला, 'हे विप्र! आप ऊँचे स्वर में मुझ पर आरोप लगा रहे हैं; मुझे चोरी के काम से क्या लेना-देना?",
+   "en": "Questioned by him insistently and repeatedly, the man said, 'O brahmin, you accuse me loudly; what have I to do with thieving?"
+  },
+  {
+   "n": 40,
+   "sa": "लब्धा मुद्रा त्वदीयेन पुत्रेणैव समर्पिता ।\nमम मातुर्हि पूर्वेद्युर्जित्वा नीतो हि शाटकः ॥",
+   "hi": "यह अँगूठी मुझे आपके ही पुत्र ने दी है। कल ही तो मैंने उससे उसकी माता की साड़ी जीतकर ले ली थी।",
+   "en": "I got this ring because your own son handed it over to me. Only yesterday I won his mother's sari from him and took it away."
+  },
+  {
+   "n": 41,
+   "sa": "न केवलं ममैवैतदङ्गुलीयं समर्पितम् ।\nअन्येषां द्यूतकर्तॄणां भूरि तेनार्पितं वसु ॥",
+   "hi": "उसने यह अँगूठी केवल मुझे ही नहीं दी है; दूसरे जुआरियों को भी उसने बहुत-सा धन दिया है —",
+   "en": "It is not only to me that he has given this ring; he has handed over a great deal of wealth to other gamblers as well —"
+  },
+  {
+   "n": 42,
+   "sa": "रत्नकुप्यदुकूलानि भृङ्गारप्रभृतीनि च ।\nभाजनानि विचित्राणि कांस्यताम्रमयानि च ॥",
+   "hi": "रत्न, धातु के बर्तन, रेशमी वस्त्र, झारी आदि, तथा काँसे और ताँबे के बने तरह-तरह के पात्र।",
+   "en": "jewels, metal ware, silk garments, pitchers and the like, and all sorts of vessels made of bell-metal and copper."
+  },
+  {
+   "n": 43,
+   "sa": "नग्नीकृत्य प्रतिदिनं बध्यते द्यूतकारिभिः ।\nन तेन सदृशः कश्चिदाक्षिको भूमिमण्डले ॥",
+   "hi": "जुआरी प्रतिदिन उसे नंगा करके बाँध देते हैं। सारे भूमण्डल में उसके जैसा कोई पासा खेलने वाला नहीं है।",
+   "en": "Every day the gamblers strip him naked and tie him up. There is no dice-player like him on the whole face of the earth."
+  },
+  {
+   "n": 44,
+   "sa": "अद्यावधि त्वया विप्र दुरोदरशिरोमणिः ।\nकथं नाज्ञायि तनयोऽविनयानयकोविदः ॥",
+   "hi": "हे विप्र! जुआरियों का शिरोमणि, अविनय और अनीति में निपुण आपका पुत्र आज तक आपसे कैसे पहचाना नहीं गया?'",
+   "en": "O brahmin, how is it that to this day you have not known your son — the crest-jewel of gamblers, adept in insolence and misconduct?'"
+  },
+  {
+   "n": 45,
+   "sa": "इति श्रुत्वा त्रपाभारविनम्रतरकन्धरः ।\nप्रावृत्य वाससा मौलिं प्राविशन्निजमन्दिरम् ॥",
+   "hi": "यह सुनकर लज्जा के भार से उनकी गर्दन बहुत झुक गई। वस्त्र से सिर ढककर वे अपने घर में गए।",
+   "en": "Hearing this, his neck bent low under the weight of shame. Covering his head with his cloth, he entered his house."
+  },
+  {
+   "n": 46,
+   "sa": "महापतिव्रतामस्य पत्नीं प्रोवाच तामथ ।\nस दीक्षितो यज्ञदत्तः श्रौतकर्मपरायणः ॥",
+   "hi": "तब श्रौत कर्मों में तत्पर रहने वाले उन दीक्षित यज्ञदत्त ने अपनी महापतिव्रता पत्नी से कहा।",
+   "en": "Then that Dikshita Yajnadatta, devoted to the Vedic rites, spoke to his wife, a woman of great fidelity."
+  },
+  {
+   "n": 47,
+   "sa": "दीक्षितायनि कुत्रास्ति धूर्तो गुणनिधिः सुतः ।\nअथ तिष्ठतु किं तेन क्व सा मम शुभोर्मिका ॥",
+   "hi": "'दीक्षितायनी! वह धूर्त पुत्र गुणनिधि कहाँ है? अच्छा, उसे रहने दो, उससे क्या काम! मेरी वह शुभ अँगूठी कहाँ है?",
+   "en": "'Dikshitayani, where is that rogue of a son, Gunanidhi? But let him be — what use is he? Where is that auspicious ring of mine?",
+   "speaker_sa": "यज्ञदत्त उवाच",
+   "speaker_hi": "यज्ञदत्त ने कहा",
+   "speaker_en": "Yajnadatta said"
+  },
+  {
+   "n": 48,
+   "sa": "अङ्गोद्वर्तनकाले या त्वया मेऽङ्गुलितो हृता ।\nसा त्वं रत्नमयीं शीघ्रं तामानीय प्रयच्छ मे ॥",
+   "hi": "जो तुमने मेरे शरीर पर उबटन लगाते समय मेरी उँगली से उतार ली थी, वह रत्नजटित अँगूठी शीघ्र लाकर मुझे दो।'",
+   "en": "The one you took off my finger when you were rubbing my body with unguents — bring that jewelled ring quickly and give it to me.'"
+  },
+  {
+   "n": 49,
+   "sa": "इति श्रुत्वाथ तद्वाक्यं भीता सा दीक्षितायनी ।\nप्रोवाच स्नानमध्याह्नीं क्रियां निष्पादयन्त्यथ ॥",
+   "hi": "उनका यह वचन सुनकर दीक्षितायनी डर गई। मध्याह्न के स्नान की क्रिया पूरी करते हुए वह बोली —",
+   "en": "Hearing these words of his, Dikshitayani was frightened. As she went about completing the midday bathing rites, she said —"
+  },
+  {
+   "n": 50,
+   "sa": "व्यग्रास्मि देवपूजार्थमुपहारादिकर्मणि ।\nसमयोऽयमतिक्रामेदतिथीनां प्रियातिथे ॥",
+   "hi": "'मैं देवपूजा के लिए नैवेद्य आदि के काम में व्यस्त हूँ। हे अतिथिप्रिय! अतिथियों का यह समय बीत जाएगा।",
+   "en": "'I am busy preparing the offerings and other things for the worship of the gods. O you who love your guests, the time for the guests will slip by."
+  },
+  {
+   "n": 51,
+   "sa": "इदानीमेव पक्वान्नकरणव्यग्रया मया ।\nस्थापिता भाजने क्वापि विस्मृतेति न वेद्म्यहम् ॥",
+   "hi": "अभी-अभी पकवान बनाने में व्यस्त होने के कारण मैंने उसे किसी बर्तन में रख दिया था; कहाँ रखा, यह भूल गई हूँ, मुझे पता नहीं।'",
+   "en": "Just now, busy with the cooking, I put it in some vessel or other; I have forgotten where, I do not know.'"
+  },
+  {
+   "n": 52,
+   "sa": "हं हेऽसत्पुत्रजननि नित्यं सत्यप्रभाषिणि ।\nयदा यदा त्वां सम्पृच्छे तनयः क्व गतस्त्विति ॥",
+   "hi": "'अरी ओ कुपुत्र की माता, सदा सच बोलने वाली! जब-जब मैं तुमसे पूछता था कि पुत्र कहाँ गया है,",
+   "en": "'Ha! O mother of a worthless son, you who always speak the truth! Whenever I asked you where our son had gone,",
+   "speaker_sa": "दीक्षित उवाच",
+   "speaker_hi": "दीक्षित ने कहा",
+   "speaker_en": "The Dikshita said"
+  },
+  {
+   "n": 53,
+   "sa": "तदा तदेति त्वं ब्रूयान्नाथेदानीं स निर्गतः ।\nअधीत्याध्ययनार्थं च द्वित्रैर्मित्रैः सयुग्बहिः ॥",
+   "hi": "तब-तब तुम यही कहती थीं, \"नाथ! वह अभी-अभी निकला है; पाठ पढ़कर दो-तीन मित्रों के साथ अध्ययन के लिए बाहर गया है।\"",
+   "en": "each time you would say, \"My lord, he has just gone out; having done his lessons, he has gone outside with two or three friends to study.\""
+  },
+  {
+   "n": 54,
+   "sa": "कुतस्ते शाटकः पत्नि माञ्जिष्ठो यो मयार्पितः ।\nलम्बते योऽनिशं धाम्नि तथ्यं ब्रूहि भयं त्यज ॥",
+   "hi": "पत्नी! तुम्हारी वह मजीठ के रंग की साड़ी कहाँ है जो मैंने तुम्हें दी थी, जो सदा घर में टँगी रहती थी? डर छोड़ो और सच बताओ।",
+   "en": "Wife, where is that madder-red sari of yours which I gave you, which always hung in the house? Give up your fear and tell the truth."
+  },
+  {
+   "n": 55,
+   "sa": "साम्प्रतं नेक्ष्यते सोऽपि भृङ्गारो मणिमण्डितः ।\nपट्टसूत्रमयी सापि त्रिपटी या मयार्पिता ॥",
+   "hi": "वह मणियों से जड़ी झारी भी अब दिखाई नहीं देती, और वह रेशमी धागों की बनी त्रिपटी भी नहीं, जो मैंने दी थी।",
+   "en": "That gem-studded pitcher too is nowhere to be seen now, nor that three-fold cloth of silk thread which I gave you."
+  },
+  {
+   "n": 56,
+   "sa": "क्व दाक्षिणात्यं तत्कांस्यं गौडी ताम्रघटी क्व सा ।\nनागदन्तमयी सा क्व सुखकौतुकमञ्चिका ॥",
+   "hi": "दक्षिण देश का वह काँसे का पात्र कहाँ है? गौड़ देश की वह ताँबे की घटी कहाँ है? हाथीदाँत की बनी वह सुख और कौतुक देने वाली छोटी मंचिका कहाँ है?",
+   "en": "Where is that bell-metal vessel from the south? Where is that copper pot from Gauda? Where is that little ivory couch made for comfort and delight?"
+  },
+  {
+   "n": 57,
+   "sa": "क्व सा पर्वतदेशीया चन्द्रकान्तिरिवाद्भुता ।\nदीपकव्यग्रहस्ताग्रालङ्कृता शालभञ्जिका ॥",
+   "hi": "पर्वतीय देश की वह चाँदनी-सी अद्भुत पुतली कहाँ है, जिसके हाथ का अग्रभाग दीपक थामे हुए सुशोभित था?",
+   "en": "Where is that statuette from the hill country, wondrous as moonlight, her fingertips adorned with the lamp she held?"
+  },
+  {
+   "n": 58,
+   "sa": "किं बहूक्तेन कुलजे तुभ्यं कुप्याम्यहं वृथा ।\nतदाभ्यवहरिष्येऽहमुपयंस्याम्यहं यदा ॥",
+   "hi": "हे कुलीन स्त्री! बहुत कहने से क्या लाभ? मैं तुम पर व्यर्थ ही क्रोध कर रहा हूँ। अब मैं तभी भोजन करूँगा जब दूसरा विवाह कर लूँगा।",
+   "en": "What is the use of saying more, O woman of good family? I am angry with you to no purpose. I shall eat only when I have married again."
+  },
+  {
+   "n": 59,
+   "sa": "अनपत्योऽस्मि तेनाहं दुष्टेन कुलदूषिणा ।\nउत्तिष्ठानय पाथस्त्वं तस्मै दद्यां तिलाञ्जलिम् ॥",
+   "hi": "कुल को कलंकित करने वाले उस दुष्ट के कारण मैं निःसन्तान हूँ। उठो, जल ले आओ; मैं उसे तिलांजलि दे दूँ।",
+   "en": "Because of that wicked defiler of the family, I am childless. Get up and bring water; let me offer him the sesame-water libation given to the dead."
+  },
+  {
+   "n": 60,
+   "sa": "अपुत्रत्वं वरं नृणां कुपुत्रात्कुलपांसनात् ।\nत्यजेदेकं कुलस्यार्थे नीतिरेषा सनातनी ॥",
+   "hi": "कुल को कलंकित करने वाले कुपुत्र की अपेक्षा मनुष्यों के लिए पुत्रहीन होना ही अच्छा है। कुल के हित के लिए एक को त्याग देना चाहिए — यही सनातन नीति है।'",
+   "en": "For men, having no son is better than a bad son who disgraces the family. One should give up a single person for the sake of the family — this is the eternal rule of conduct.'"
+  },
+  {
+   "n": 61,
+   "sa": "स्नात्वा नित्यविधिं कृत्वा तस्मिन्नेवाह्नि कस्यचित् ।\nश्रोत्रियस्य सुतां प्राप्य पाणिं जग्राह दीक्षितः ॥",
+   "hi": "स्नान करके और नित्यकर्म पूरा करके दीक्षित ने उसी दिन किसी श्रोत्रिय की कन्या प्राप्त कर उससे विवाह कर लिया।",
+   "en": "Having bathed and performed his daily rites, the Dikshita obtained the daughter of a certain shrotriya that very day and married her."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

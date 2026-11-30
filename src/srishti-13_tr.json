@@ -1,0 +1,426 @@
+{
+"chapter": 13,
+"title_hi": "शिवपूजन का वर्णन",
+"title_en": "The Description of Shiva's Worship",
+"summary_hi": "ब्रह्मा ऋषियों और देवताओं को शिवपूजन की पूरी विधि बताते हैं: ब्राह्म मुहूर्त में उठकर प्रार्थना, शौच, दन्तधावन और स्नान के नियम, त्रिपुण्ड्र और रुद्राक्ष धारण, गणेश, द्वारपाल और गिरिजा का पूजन, लिंग की स्थापना, शिव का आवाहन और ध्यान, स्नान, पुष्प, बिल्वपत्र, धूप, दीप, नैवेद्य, आरती, जप, स्तुति, प्रदक्षिणा, क्षमा-प्रार्थना और अन्त में विसर्जन।",
+"summary_en": "Brahma explains the full procedure of Shiva's worship to the sages and gods: the prayer on rising in the Brahma muhurta, the rules for purification, cleaning the teeth and bathing, wearing the tripundra and rudraksha, the worship of Ganesha, the doorkeeper and Girija, the installation of the linga, the invocation and meditation on Shiva, the bath, flowers, bilva leaves, incense, lamp, food offering, arati, japa, hymns, circumambulation, the prayer for forgiveness, and finally the dismissal.",
+"verses": [
+{
+"n": 1,
+"speaker_hi": "ब्रह्मा ने कहा",
+"speaker_en": "Brahma said",
+"hi": "हे ऋषियो और देवताओ! अब इसके बाद मैं पूजा की वह सर्वोत्तम विधि बताऊँगा जो सभी कामनाओं और सुखों को देने वाली है; सुनिए।",
+"en": "O sages and gods, I shall now tell you the unsurpassed procedure of worship, which brings every desire and happiness; listen."
+},
+{
+"n": 2,
+"hi": "ब्राह्म मुहूर्त में उठकर अम्बा सहित शिव का स्मरण करे। हाथ जोड़कर और मस्तक झुकाकर भक्तिपूर्वक उनसे प्रार्थना करे।",
+"en": "Rising in the Brahma muhurta, one should remember Shiva together with Amba. With folded hands and bowed head, one should pray to him with devotion."
+},
+{
+"n": 3,
+"hi": "'उठिए, उठिए, हे देवेश! उठिए, हे हृदय में शयन करने वाले! उठिए, हे उमा के स्वामी! ब्रह्माण्ड का मंगल कीजिए।'",
+"en": "'Arise, arise, O Lord of the gods! Arise, O you who rest in the heart! Arise, O Lord of Uma! Bring auspiciousness to the universe.'"
+},
+{
+"n": 4,
+"hi": "'मैं धर्म को जानता हूँ, पर उसमें मेरी प्रवृत्ति नहीं होती; मैं अधर्म को जानता हूँ, पर उससे मेरी निवृत्ति नहीं होती। हे महादेव! हृदय में स्थित आप मुझे जैसे नियुक्त करते हैं, मैं वैसा ही करता हूँ।'",
+"en": "'I know what dharma is, yet I do not turn toward it; I know what adharma is, yet I do not turn away from it. O Mahadeva, as you who dwell in my heart direct me, so do I act.'"
+},
+{
+"n": 5,
+"hi": "भक्तिपूर्वक ये वचन कहकर और गुरु की चरण-पादुकाओं का स्मरण करके, मल-मूत्र के त्याग के लिए बाहर दक्षिण दिशा की ओर जाए।",
+"en": "Having spoken these words with devotion and remembered the guru's sandals, one should go outside toward the south to pass stool and urine."
+},
+{
+"n": 6,
+"hi": "फिर मिट्टी और जल से शोधन करके देह की शुद्धि करे, हाथ-पैर धोकर दन्तधावन करे।",
+"en": "Then, having purified the body by cleansing with earth and water and having washed the hands and feet, one should clean the teeth."
+},
+{
+"n": 7,
+"hi": "सूर्य के उदय होने से पहले ही दन्तधावन करके, अंजलियों से सोलह बार मुख धोए।",
+"en": "Having cleaned the teeth before the sun has risen, one should rinse the mouth sixteen times with handfuls of water."
+},
+{
+"n": 8,
+"hi": "हे देवर्षियो! षष्ठी, प्रतिपदा और अमावस्या तिथियाँ तथा नवमी और रविवार — भक्त को दन्तधावन में इन्हें यत्नपूर्वक त्याग देना चाहिए।",
+"en": "O divine sages, the sixth, the first and the new-moon lunar days, as well as the ninth and Sunday, should be carefully avoided by the devotee for cleaning the teeth."
+},
+{
+"n": 9,
+"hi": "जैसी सुविधा हो, नदी आदि में अथवा घर पर भली-भाँति स्नान करे। मनुष्य को ऐसा स्नान करना चाहिए जो देश और काल के विरुद्ध न हो।",
+"en": "As opportunity allows, one should bathe well in a river or the like, or at home. A man should take a bath that is not contrary to place and time."
+},
+{
+"n": 10,
+"hi": "रविवार को, श्राद्ध में, संक्रान्ति में, ग्रहण में, महादान के समय, तीर्थ में और उपवास के दिन,",
+"en": "On a Sunday, at a shraddha, at a sankranti, at an eclipse, at the time of a great gift, at a holy place and on a day of fasting,"
+},
+{
+"n": 11,
+"hi": "अथवा अशौच प्राप्त होने पर भी गरम जल से स्नान न करे। भक्तिमान मनुष्य तीर्थ आदि में उसके सम्मुख होकर स्नान करे।",
+"en": "or when a period of impurity has come, one should not bathe with hot water. At a holy place and the like, the devoted man should bathe facing it."
+},
+{
+"n": 12,
+"hi": "वारों को क्रम से देखकर तेल की मालिश करे। जो नित्य मालिश करता है उसके लिए, अथवा सुगन्धित तेल हो तो, दोष नहीं है।",
+"en": "One should anoint the body with oil after considering the days of the week in order. For one who anoints daily, or when the oil is scented, there is no fault."
+},
+{
+"n": 13,
+"hi": "श्राद्ध, ग्रहण, उपवास और प्रतिपदा के दिन तेल न लगाए; अथवा सरसों का तेल ग्रहण को छोड़कर दूषित नहीं होता।",
+"en": "At a shraddha, at an eclipse, on a fast day and on the first lunar day it should not be done; mustard oil, however, is not faulty except at an eclipse."
+},
+{
+"n": 14,
+"hi": "इस प्रकार देश और काल का विचार करके विधिपूर्वक स्नान करे — उत्तर की ओर मुख करके अथवा पूर्व की ओर मुख करके।",
+"en": "Having thus considered place and time, one should bathe according to rule, facing north or else facing east."
+},
+{
+"n": 15,
+"hi": "उच्छिष्ट वस्त्र पहनकर कभी स्नान न करे। अपने इष्टदेव का स्मरण करते हुए शुद्ध वस्त्र से स्नान करे।",
+"en": "One should never bathe in an unclean cloth. One should bathe in a clean cloth, first remembering one's deity."
+},
+{
+"n": 16,
+"hi": "जो वस्त्र दूसरे ने धारण किया हो और जो रात में पहना गया हो, वह उच्छिष्ट नहीं है; उससे स्नान किया जा सकता है, और धुल जाने पर उसे अलग रख दे।",
+"en": "A cloth worn by another and one that was worn during the night is not unclean; one may bathe in it, and once it has been washed it should be put aside."
+},
+{
+"n": 17,
+"hi": "इसके बाद देवताओं, ऋषियों और पितरों को तृप्त करने वाला तर्पण करे। फिर धुला हुआ वस्त्र धारण करे और पुनः आचमन करे।",
+"en": "Then one should perform tarpana, which satisfies the gods, sages and ancestors. After that one should put on a washed cloth and perform achamana again."
+},
+{
+"n": 18,
+"hi": "हे द्विजश्रेष्ठो! फिर गोबर आदि से लिपे हुए पवित्र स्थान पर जाकर वहाँ शुभ आसन की रचना करे।",
+"en": "O best of the twice-born, going then to a clean place wiped with cow dung and the like, one should arrange an auspicious seat there."
+},
+{
+"n": 19,
+"hi": "वह शुद्ध काष्ठ से बना हो, पूरा हो अथवा बिछावन से ढका हुआ; इसी प्रकार चित्रित आसन भी बनाए, जो सभी कामनाओं का फल देने वाला है।",
+"en": "It should be made of pure wood, solid or covered with a spread; likewise one may make a decorated seat, which grants the fruit of every desire."
+},
+{
+"n": 20,
+"hi": "इसके अतिरिक्त मृगचर्म आदि जो भी उचित हो, वह लिया जा सकता है। उस पर बैठकर बुद्धिमान पुरुष भस्म से त्रिपुण्ड्र लगाए।",
+"en": "A deerskin or the like may also be taken, as is fitting. Seated on it, the wise man should make the tripundra with ash."
+},
+{
+"n": 21,
+"hi": "जप, तप और दान त्रिपुण्ड्र से सफल होते हैं। भस्म न होने पर जल आदि से भी त्रिपुण्ड्र लगाना बताया गया है।",
+"en": "Japa, austerity and charity bear fruit through the tripundra. Where ash is lacking, water and the like are prescribed."
+},
+{
+"n": 22,
+"hi": "इस प्रकार त्रिपुण्ड्र लगाकर मनुष्य रुद्राक्ष धारण करे। अपना नित्यकर्म पूरा करके फिर शिव की आराधना करे।",
+"en": "Having made the tripundra in this way, a man should put on rudraksha beads. Having completed his own duties, he should then worship Shiva."
+},
+{
+"n": 23,
+"hi": "फिर मन्त्रपूर्वक तीन बार आचमन करे, अथवा 'गंगा की बूँद' ऐसा कहते हुए एक ही बार करे।",
+"en": "One should again perform achamana three times with a mantra, or else just once, saying 'a drop of Ganga'."
+},
+{
+"n": 24,
+"hi": "वहाँ शिवपूजा के लिए अन्न और जल लाए, तथा अपनी शक्ति के अनुसार जो कुछ अन्य वस्तु हो उसे भी पास में रख ले।",
+"en": "One should bring food and water there for Shiva's worship, and whatever other things one can, according to one's means, keeping them close at hand."
+},
+{
+"n": 25,
+"hi": "ऐसा करके धैर्य धारण कर वहीं स्थित रहे। और जल, गन्ध तथा अक्षत से युक्त एक अर्घ्यपात्र",
+"en": "Having done so, one should remain there with composure. And one arghya vessel, filled with water, fragrance and unbroken rice,"
+},
+{
+"n": 26,
+"hi": "उपचारों की व्यवस्था के लिए अपने दाहिने कन्धे की ओर रखे। गुरु का स्मरण करके और उनकी आज्ञा पाकर,",
+"en": "should be placed at the right shoulder for arranging the offerings. Having remembered the guru and obtained his permission,"
+},
+{
+"n": 27,
+"hi": "विधिपूर्वक संकल्प करके और अपनी कामना उसमें जोड़कर, परम भक्ति से परिवार सहित शिव का पूजन करे।",
+"en": "having duly made the sankalpa and stated one's wish, one should worship Shiva together with his retinue with supreme devotion."
+},
+{
+"n": 28,
+"hi": "एक मुद्रा दिखाकर, सिद्धि और बुद्धि से युक्त विघ्नहर्ता का सिन्दूर आदि पदार्थों से पूजन करे।",
+"en": "Showing one mudra, one should worship the remover of obstacles, accompanied by Siddhi and Buddhi, with sindura and other substances."
+},
+{
+"n": 29,
+"hi": "वहाँ लक्ष और लाभ सहित उनका पूजन करके, प्रणव से आरम्भ होने वाले, चतुर्थी विभक्ति वाले और 'नमः' से अन्त होने वाले नाम-पदों से फिर नमस्कार करे।",
+"en": "Having worshipped him there together with Laksha and Labha, one should bow again, using his names in the dative case, beginning with the pranava and ending with 'namah'."
+},
+{
+"n": 30,
+"hi": "तब इन देव से क्षमा माँगकर, भाई सहित उनका परम भक्ति से पूजन करे और बार-बार नमस्कार करे।",
+"en": "Then, having asked this god's forgiveness, one should worship him together with his brother with supreme devotion and bow again and again."
+},
+{
+"n": 31,
+"hi": "द्वार पर सदा स्थित रहने वाले द्वारपाल महोदर का पूजन करके, उसके बाद गिरिजा सती का पूजन करे।",
+"en": "Having worshipped the doorkeeper Mahodara, who always stands at the door, one should next worship Girija Sati."
+},
+{
+"n": 32,
+"hi": "चन्दन, कुंकुम, धूप, अनेक दीपों और विविध नैवेद्यों से उनका पूजन करके, फिर शिव को",
+"en": "Having worshipped her with sandal paste, kumkum, incense, many lamps and various food offerings, then to Shiva"
+},
+{
+"n": 33,
+"hi": "नमस्कार करके वहाँ शिव के समीप जाए। यदि घर में हो, तो मिट्टी की, सोने की अथवा चाँदी की,",
+"en": "one should bow and then go into Shiva's presence. If at home, one of earth, or of gold, or of silver,"
+},
+{
+"n": 34,
+"hi": "अथवा किसी अन्य धातु की, या पारे की मूर्ति बनाए। उसे फिर नमस्कार करके भक्ति में तत्पर होकर उसका पूजन करे।",
+"en": "or another made of metal, or one of mercury, should be prepared. Bowing to it again, one should worship it, intent on devotion."
+},
+{
+"n": 35,
+"hi": "उसके पूजित होने पर सभी पूजित हो जाते हैं। मिट्टी से विधिपूर्वक लिंग बनाकर उसकी स्थापना करे।",
+"en": "When it is worshipped, all are worshipped. One should fashion a linga of clay according to rule and install it."
+},
+{
+"n": 36,
+"hi": "अपने घर में रहने वालों को वहाँ नियमों का सब प्रकार से पालन करना चाहिए। भूतशुद्धि करके प्राणप्रतिष्ठा करे।",
+"en": "Those living in their own homes should by all means observe the rules there. Having performed bhutashuddhi, one should perform the pranapratishtha."
+},
+{
+"n": 37,
+"hi": "शिवालय में दिक्पालों की स्थापना करके वहाँ उनका पूजन करे। घर में मूलमन्त्र के प्रयोग से सदा शिव का पूजन करना चाहिए।",
+"en": "In a Shiva temple one should install the guardians of the directions and worship them there. At home Shiva should always be worshipped with the root mantra."
+},
+{
+"n": 38,
+"hi": "वहाँ द्वारपालों का कोई भी नियम नहीं है। घर में जिस लिंग का पूजन किया जाता है, उसी में सब कुछ प्रतिष्ठित है।",
+"en": "There, no rule at all applies regarding doorkeepers. In the linga that is worshipped at home, everything is established."
+},
+{
+"n": 39,
+"hi": "पूजा के समय अंगों और परिवार सहित देव का आवाहन करके पूजन करे; इसमें कोई नियम नहीं है।",
+"en": "At the time of worship one should invoke and worship the god with his limbs and his retinue; there is no fixed rule in this."
+},
+{
+"n": 40,
+"hi": "शिव के समीप जाकर अपना आसन लगाए। तब उत्तर की ओर मुख करके बैठे और फिर आचमन करे।",
+"en": "Having come near Shiva, one should arrange one's own seat. Then, sitting facing north, one should perform achamana again."
+},
+{
+"n": 41,
+"hi": "हाथ धोकर उसके बाद प्राणायाम करे। वहीं मनुष्य मूलमन्त्र की दस आवृत्तियाँ करे।",
+"en": "After washing the hands, one should perform pranayama. There a man should repeat the root mantra ten times."
+},
+{
+"n": 42,
+"hi": "पाँच मुद्राएँ करनी चाहिए; पूजा के लिए हाथ से की जाने वाली ये मुद्राएँ आवश्यक हैं। इन मुद्राओं को दिखाकर ही मनुष्य पूजा-विधि आरम्भ करे।",
+"en": "The five mudras should be made with the hands, for they are essential to the worship. Only after showing these mudras should a man proceed with the procedure of worship."
+},
+{
+"n": 43,
+"hi": "तब वहाँ दीप जलाकर और गुरु को नमस्कार करके, वहाँ पद्मासन अथवा भद्रासन बाँधकर,",
+"en": "Then, having lit a lamp there and bowed to the guru, taking the padmasana there, or else the bhadrasana,"
+},
+{
+"n": 44,
+"hi": "अथवा उत्तानासन या पर्यंकासन लगाकर, जैसे सुख हो वैसे बैठकर, फिर प्रयोग करे।",
+"en": "or the uttanasana, or the paryankasana, and sitting as is comfortable, one should again take up the procedure."
+},
+{
+"n": 45,
+"hi": "पहले की हुई पूजा करके वट्टक से ही उसे पूरा करे। अथवा यदि यहाँ घर में स्वयं ही करे, तो कोई नियम नहीं है।",
+"en": "Having performed the worship as done before, one should complete it with the vattaka. Or if one does it oneself here at home, there is no fixed rule."
+},
+{
+"n": 46,
+"hi": "इसके बाद अर्घ्यपात्र से उत्तम लिंग को धोए। पूजा की सामग्री रखकर और एकाग्रचित्त होकर,",
+"en": "After that one should wash the excellent linga with the arghya vessel. With an undistracted mind, and having set down the materials of worship,"
+},
+{
+"n": 47,
+"hi": "फिर मनुष्य इस मन्त्र से देव का आवाहन करे: 'जो कैलास के शिखर पर स्थित हैं, पार्वती के उत्तम पति हैं,",
+"en": "a man should then invoke the god with this mantra: 'Him who abides on the peak of Kailasa, the supreme lord of Parvati,"
+},
+{
+"n": 48,
+"hi": "जो शास्त्रों में कहे गए रूप वाले शम्भु हैं, निर्गुण होकर भी गुणरूप हैं, पाँच मुख, दस भुजाओं और तीन नेत्रों वाले हैं, जिनकी ध्वजा पर वृषभ है,",
+"en": "Shambhu of the form described, who is without attributes yet takes the form of attributes, five-faced, ten-armed, three-eyed, whose banner bears the bull,"
+},
+{
+"n": 49,
+"hi": "जो कपूर के समान गौर हैं, दिव्य अंगों वाले हैं, जिनके मस्तक पर चन्द्रमा है, जो जटाधारी हैं, जिनका उत्तरीय व्याघ्रचर्म है और जो गजचर्म का शुभ वस्त्र धारण करते हैं,",
+"en": "white as camphor, of divine limbs, moon-crested, with matted locks, with a tiger skin as his upper garment and clad in an auspicious elephant hide,"
+},
+{
+"n": 50,
+"hi": "जिनके अंग वासुकि आदि नागों से लिपटे हैं, जो पिनाक आदि आयुधों से युक्त हैं, जिनके आगे आठों सिद्धियाँ निरन्तर नृत्य करती हैं,",
+"en": "whose body is encircled by Vasuki and other serpents, who bears the Pinaka and other weapons, before whom the eight siddhis dance without ceasing,"
+},
+{
+"n": 51,
+"hi": "जो 'जय-जय' के शब्दों के साथ भक्तों के समूहों द्वारा सेवित हैं, असह्य तेज के कारण जिन्हें देखना कठिन है, जो देवताओं द्वारा सेवित हैं,",
+"en": "who is attended by throngs of devotees with cries of 'Victory! Victory!', who is hard to look upon because of his unbearable splendour, who is served by the gods,"
+},
+{
+"n": 52,
+"hi": "जो समस्त प्राणियों के शरणदाता हैं, जिनका मुखकमल प्रसन्न है, वेदों और शास्त्रों ने जिनका गान किया है, विष्णु और ब्रह्मा जिनकी सदा स्तुति करते हैं,",
+"en": "the refuge of all beings, whose lotus face is gracious, who is sung of in the Vedas and shastras, who is ever praised by Vishnu and Brahma,"
+},
+{
+"n": 53,
+"hi": "जो भक्तवत्सल और आनन्दस्वरूप हैं — उन शिव का मैं आवाहन करता हूँ।' इस प्रकार अम्बा सहित शिव का ध्यान करके उनके लिए आसन अर्पित करे।",
+"en": "who is loving to his devotees and is bliss itself — that Shiva I invoke.' Having thus meditated on Shiva together with Amba, one should offer him a seat."
+},
+{
+"n": 54,
+"hi": "चतुर्थी विभक्ति वाले पद से ही सब कुछ क्रम से करे। फिर शंकर को पाद्य दे, और उसके बाद अर्घ्य।",
+"en": "Everything should be done in due order, using the name in the dative case. Then one should offer Shankara water for the feet, and after that the arghya."
+},
+{
+"n": 55,
+"hi": "फिर परमात्मा शम्भु को आचमन कराकर, उसके बाद पाँच द्रव्यों से प्रसन्नतापूर्वक शंकर को स्नान कराए।",
+"en": "Then, having offered achamana to Shambhu, the supreme Self, one should joyfully bathe Shankara with the five substances."
+},
+{
+"n": 56,
+"hi": "यथायोग्य वेदमन्त्रों से, अथवा मन्त्र सहित नामों से, चतुर्थी विभक्ति वाले पदों के साथ तब भक्तिपूर्वक द्रव्य अर्पित करे।",
+"en": "With Vedic mantras as is fitting, or with his names accompanied by mantras, using words in the dative case, one should then offer the substances with devotion."
+},
+{
+"n": 57,
+"hi": "इसी प्रकार जो द्रव्य अभीष्ट हो, उसे शंकर के ऊपर अर्पित करे। फिर शिव को जल से स्नान कराना चाहिए।",
+"en": "Likewise one should offer upon Shankara whatever substance one wishes. Then a bath with water should be given to Shiva."
+},
+{
+"n": 58,
+"hi": "सुगन्धित चन्दन और अन्य लेप यत्नपूर्वक अर्पित करे। सुगन्धित जल से ही जलधारा चढ़ाए।",
+"en": "One should carefully offer fragrant sandal paste and other unguents. With fragrant water one should pour a stream of water."
+},
+{
+"n": 59,
+"hi": "वेदमन्त्रों से, अथवा षडंग से, या नामों से ग्यारह बार, जैसी सुविधा हो वैसे वह धारा देकर, फिर वस्त्र से पोंछे।",
+"en": "With Vedic mantras, or with the shadanga, or with his names eleven times, having offered it as opportunity allows, one should then wipe the linga with a cloth."
+},
+{
+"n": 60,
+"hi": "उसके बाद आचमन दे, फिर वस्त्र समर्पित करे। तिल, जौ, गेहूँ, मूँग और उड़द",
+"en": "After that one should offer achamana, then present a garment. Sesame, barley, wheat, mung and urad beans"
+},
+{
+"n": 61,
+"hi": "इस प्रकार नाना प्रकार के मन्त्रों से शिव को अर्पित करने चाहिए। फिर पाँच मुख वाले महात्मा को पुष्प चढ़ाने चाहिए,",
+"en": "should thus be offered to Shiva with mantras of various kinds. Then flowers should be offered to the great-souled five-faced one,"
+},
+{
+"n": 62,
+"hi": "प्रत्येक मुख पर, ध्यान के अनुसार, यथायोग्य और अपनी इच्छा के अनुसार — कमलों, शतपत्रों, शंखपुष्पों तथा अन्य पुष्पों से,",
+"en": "at each face, in keeping with the meditation, as is fitting and as one wishes: with lotuses, hundred-petalled flowers, shankha flowers and others,"
+},
+{
+"n": 63,
+"hi": "कुश के पुष्पों, धतूरों, मन्दारों और द्रोण के पुष्पों से, तथा तुलसी के पत्तों से और विशेष रूप से बिल्वपत्रों से,",
+"en": "with kusha flowers, dhattura, mandara and drona flowers, and also with tulsi leaves, and especially with bilva leaves,"
+},
+{
+"n": 64,
+"hi": "परम भक्ति से भक्तवत्सल शंकर का पूजन करे। सब कुछ के अभाव में शिव को बिल्वपत्र अर्पित करना चाहिए।",
+"en": "one should worship Shankara, who is loving to his devotees, with supreme devotion. When everything else is lacking, a bilva leaf should be offered to Shiva."
+},
+{
+"n": 65,
+"hi": "बिल्वपत्र के अर्पण से ही सम्पूर्ण पूजा सिद्ध हो जाती है। फिर सुगन्धित चूर्ण और उत्तम सुवासित तेल",
+"en": "By the offering of a bilva leaf alone the whole worship is accomplished. Then fragrant powder and excellent scented oil"
+},
+{
+"n": 66,
+"hi": "विविध प्रकार का, बड़े हर्ष से शिव को अर्पित करना चाहिए। फिर गुग्गुल और अगरु से प्रसन्नतापूर्वक धूप देनी चाहिए।",
+"en": "of various kinds should be offered to Shiva with great joy. Then incense should be joyfully offered with guggulu and aguru."
+},
+{
+"n": 67,
+"hi": "फिर उन शंकर को घी में भिगोया हुआ दीप देना चाहिए। इसके बाद इस मन्त्र से भक्तिपूर्वक उन्हें फिर अर्घ्य दे।",
+"en": "Then a lamp soaked in ghee should be offered to Shankara. After that one should again offer him the arghya with this mantra, with devotion."
+},
+{
+"n": 68,
+"hi": "भाव और भक्ति से वस्त्र द्वारा उनका मुख पोंछे। 'हे शंकर! रूप दीजिए, यश दीजिए और भोग दीजिए।",
+"en": "With feeling and devotion one should wipe his face with a cloth. 'Give beauty, give fame and give enjoyment, O Shankara."
+},
+{
+"n": 69,
+"hi": "इस अर्घ्य को ग्रहण करके भोग और मोक्ष का फल दीजिए; आपको नमस्कार है।' फिर शिव को विविध प्रकार का शुभ नैवेद्य देना चाहिए।",
+"en": "Accepting this arghya, give the fruit of enjoyment and liberation; salutations to you.' Then various auspicious food offerings should be given to Shiva."
+},
+{
+"n": 70,
+"hi": "फिर प्रेमपूर्वक बिना विलम्ब के आचमन कराए। इसके बाद शिव के लिए सभी अंग-उपांगों सहित ताम्बूल तैयार करके,",
+"en": "Then one should lovingly offer achamana without delay. After that, having prepared for Shiva a tambula with all its accompaniments,"
+},
+{
+"n": 71,
+"hi": "पाँच बत्तियों वाली आरती इस संख्या के अनुसार करे: चरणों में चार बार, नाभिमण्डल में दो बार,",
+"en": "one should perform the arati with five wicks in this number: four times at the feet, twice at the region of the navel,"
+},
+{
+"n": 72,
+"hi": "मुख पर एक बार और सम्पूर्ण अंगों पर सात बार। फिर जैसा कहा गया है वैसा ध्यान करके मन्त्र का उच्चारण करे।",
+"en": "once at the face and seven times over the whole body. Then, having meditated as described, one should utter the mantra."
+},
+{
+"n": 73,
+"hi": "मनुष्य निर्धारित संख्या के अनुसार और अपने ज्ञान के अनुसार मन्त्र की विधि करे। बुद्धिमान पुरुष गुरु के बताए मार्ग से मन्त्र का जप करके,",
+"en": "A man should perform the rite of the mantra according to the prescribed number and according to his knowledge. The wise man, having performed the japa of the mantra in the way taught by the guru,"
+},
+{
+"n": 74,
+"hi": "गुरु के बताए मार्ग से ही मन्त्र का उच्चारण करे। मनुष्य निर्धारित संख्या के अनुसार और अपने ज्ञान के अनुसार मन्त्र की विधि करे।",
+"en": "should utter the mantra in the way taught by the guru. A man should perform the rite of the mantra according to the prescribed number and according to his knowledge."
+},
+{
+"n": 75,
+"hi": "नाना प्रकार के स्तोत्रों से प्रेमपूर्वक वृषभध्वज की स्तुति करे। फिर धीरे-धीरे शिव की प्रदक्षिणा करे।",
+"en": "With hymns of many kinds one should lovingly praise the bull-bannered Lord. Then one should circumambulate Shiva slowly."
+},
+{
+"n": 76,
+"hi": "फिर पुरुष विधिपूर्वक साष्टांग नमस्कार करे। इसके बाद इस मन्त्र से भक्तिपूर्वक पुष्पांजलि देनी चाहिए:",
+"en": "Then a man should duly perform prostrations with all eight limbs. After that a handful of flowers should be offered with devotion, with this mantra:"
+},
+{
+"n": 77,
+"hi": "'परमेश्वर शंकर के लिए, शिव के सन्तोष के लिए — अज्ञान से अथवा ज्ञान से मैंने जो-जो पूजा आदि",
+"en": "'To Shankara, the supreme Lord, for the satisfaction of Shiva: whatever worship and the like I have, through ignorance or with knowledge,"
+},
+{
+"n": 78,
+"hi": "की है, हे शंकर! वह आपकी कृपा से सफल हो। हे मृड! मैं आपका हूँ, मेरे प्राण आपमें लगे हैं, मेरा चित्त सदा आपमें ही है।",
+"en": "performed, may it bear fruit by your grace, O Shankara. I am yours, my life rests in you, my mind is ever fixed on you, O Mrida."
+},
+{
+"n": 79,
+"hi": "यह जानकर, हे गौरीश! हे भूतनाथ! मुझ पर प्रसन्न होइए। भूमि पर जिनके पैर फिसल जाते हैं, उनके लिए भूमि ही सहारा है;",
+"en": "Knowing this, O Lord of Gauri, O Lord of beings, be gracious to me. For those whose feet have slipped upon the ground, the ground itself is the support;"
+},
+{
+"n": 80,
+"hi": "हे प्रभो! आपके प्रति जिनसे अपराध हुआ है, उनके लिए आप ही शरण हैं।' इस प्रकार विधिपूर्वक भली-भाँति बहुत-सी प्रार्थनाएँ करके,",
+"en": "for those who have offended against you, you alone are the refuge, O Lord.' Having made many such entreaties properly and according to rule,"
+},
+{
+"n": 81,
+"hi": "पुष्पांजलि समर्पित करके फिर बार-बार प्रणाम करे। 'हे देवेश! हे प्रभो! आप परिवार सहित अपने स्थान को पधारिए।",
+"en": "and having offered the handful of flowers, one should bow again and again. 'Go to your own abode, O Lord of the gods, together with your retinue, O Lord."
+},
+{
+"n": 82,
+"hi": "हे नाथ! पूजा के समय आप कृपापूर्वक फिर पधारिएगा।' इस प्रकार भक्तवत्सल शंकर से बहुत बार प्रार्थना करके,",
+"en": "At the time of worship, O Master, you must graciously come again.' Having thus prayed many times to Shankara, who is loving to his devotees,"
+},
+{
+"n": 83,
+"hi": "अपने हृदय में उनका विसर्जन करे और उस जल को अपने मस्तक पर चढ़ाए। हे मुनियो! इस प्रकार मैंने भोग और मोक्ष देने वाला शिवपूजन पूरी तरह से कह दिया; अब आप और क्या सुनना चाहते हैं?",
+"en": "one should dismiss him into one's own heart and place that water upon one's head. Thus, O sages, I have told you in full the worship of Shiva, which grants enjoyment and liberation; what else do you wish to hear?"
+}
+]
+}

@@ -1,0 +1,390 @@
+{
+ "chapter": 20,
+ "title_sa": "कैलासोपाख्याने शिवस्य कैलासगमनम्",
+ "title_hi": "शिव का कैलास-गमन",
+ "title_en": "Shiva Goes to Kailasa",
+ "summary_hi": "ब्रह्मा नारद को बताते हैं कि कुबेर के तप से प्रसन्न शिव रुद्ररूप में कैलास जाने का निश्चय करते हैं। उनके ढक्का-नाद को सुनकर विष्णु, ब्रह्मा, देवता, मुनि और असंख्य गणों के साथ गणनायक एकत्र होते हैं। कुबेर सबका पूजन करते हैं, विश्वकर्मा कैलास पर निवास रचते हैं और देवता शिव का अभिषेक करते हैं। शिव सबको वर देकर विदा करते हैं, कुबेर को अपना मित्र बनाते हैं और कैलास पर गणों के साथ निवास करते हैं; बाद में वे सती को पत्नी रूप में प्राप्त करते हैं।",
+ "summary_en": "Brahma tells Narada how Shiva, pleased by Kubera's austerity, resolves to go to Kailasa in the form of Rudra. At the sound of his drum, Vishnu, Brahma, the gods, the sages and the Gana leaders with their countless hosts assemble. Kubera worships them all, Vishvakarma builds dwellings on Kailasa, and the gods consecrate Shiva. Shiva grants boons and sends everyone home, declares Kubera his friend, and lives on Kailasa with his Ganas; later he obtains Sati as his wife.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "नारद त्वं श‍ृणु मुने शिवागमनमुत्तमम् ।\nकैलासे पर्वतश्रेष्ठे कुबेरस्य तपोबलात् ॥",
+   "hi": "हे नारद! हे मुने! कुबेर के तपोबल से पर्वतश्रेष्ठ कैलास पर शिव के आगमन का उत्तम वृत्तान्त तुम सुनो।",
+   "en": "O Narada, O sage, listen to the excellent account of Shiva's coming to Kailasa, the best of mountains, through the power of Kubera's austerity.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 2,
+   "sa": "निधिपत्ववरं दत्त्वा गत्वा स्वस्थानमुत्तमम् ।\nविचिन्त्य हृदि विश्वेशः कुबेरवरदायकः ॥",
+   "hi": "कुबेर को निधिपति होने का वर देकर और अपने उत्तम स्थान को जाकर, कुबेर को वर देने वाले विश्वेश्वर ने हृदय में विचार किया —",
+   "en": "Having granted the boon of lordship over treasures and gone to his own excellent abode, the Lord of the universe, the giver of boons to Kubera, reflected in his heart:"
+  },
+  {
+   "n": 3,
+   "sa": "विध्यङ्गजस्स्वरूपो मे पूर्णः प्रलयकार्यकृत् ।\nतद्रूपेण गमिष्यामि कैलासं गुह्यकालयम् ॥",
+   "hi": "'ब्रह्मा के अंग से उत्पन्न मेरा जो पूर्ण स्वरूप है, जो प्रलय का कार्य करने वाला है, उसी रूप से मैं गुह्यकों के निवास कैलास को जाऊँगा।",
+   "en": "'My form born of Brahma's body, complete and performing the work of dissolution — in that form I shall go to Kailasa, the abode of the Guhyakas.'"
+  },
+  {
+   "n": 4,
+   "sa": "रुद्रो हृदयजो मे हि पूर्णांशो ब्रह्म निष्कलः ।\nहरिब्रह्मादिभिः सेव्यो मदभिन्नो निरञ्जनः ॥",
+   "hi": "मेरे हृदय से उत्पन्न रुद्र मेरा पूर्ण अंश है, निष्कल ब्रह्म है, हरि, ब्रह्मा आदि के द्वारा सेवनीय है, मुझसे अभिन्न और निरंजन है।",
+   "en": "'Rudra, born from my heart, is indeed my complete portion, the partless Brahman, worthy of being served by Hari, Brahma and the others, not different from me, and stainless.'"
+  },
+  {
+   "n": 5,
+   "sa": "तत्स्वरूपेण तत्रैव सुहृद्भूत्वा विलास्यहम् ।\nकुबेरस्य च वत्स्यामि करिष्यामि तपो महत् ॥",
+   "hi": "उसी स्वरूप से मैं वहीं कुबेर का मित्र बनकर विहार करूँगा, वहीं निवास करूँगा और महान तप करूँगा।'",
+   "en": "'In that form I shall sport there itself, having become Kubera's friend; I shall dwell there and perform great austerity.'"
+  },
+  {
+   "n": 6,
+   "sa": "इति सञ्चिन्त्य रुद्रोऽसौ शिवेच्छां गन्तुमुत्सुकः ।\nननाद तत्र ढक्कां स्वां सुगतिं नादरूपिणीम् ॥",
+   "hi": "ऐसा विचार करके, शिव की इच्छा के अनुसार जाने को उत्सुक उन रुद्र ने वहाँ अपना ढक्का बजाया, जो उत्तम गति देने वाला और नादस्वरूप था।",
+   "en": "Having thus reflected, that Rudra, eager to go in accordance with Shiva's wish, sounded there his own drum, which bestows a good passage and is of the very nature of sound."
+  },
+  {
+   "n": 7,
+   "sa": "त्रैलोक्यामानशे तस्या ध्वनिरुत्साहकारकः ।\nआह्वानगतिसंयुक्तो विचित्रः सान्द्रशब्दकः ॥",
+   "hi": "उसकी ध्वनि तीनों लोकों में व्याप्त हो गयी; वह उत्साह जगाने वाली, आह्वान की गति से युक्त, विचित्र और गम्भीर शब्द वाली थी।",
+   "en": "Its sound pervaded the three worlds — rousing enthusiasm, carrying the cadence of a summons, wondrous and deep-toned."
+  },
+  {
+   "n": 8,
+   "sa": "तच्छ्रुत्वा विष्णुब्रह्माद्याः सुराश्च मुनयस्तथा ।\nआगमा निगमा मूर्ताः सिद्धा जग्मुश्च तत्र वै ॥",
+   "hi": "उसे सुनकर विष्णु, ब्रह्मा आदि देवता, मुनि, मूर्तिमान आगम और निगम तथा सिद्धगण वहाँ गये।",
+   "en": "Hearing it, Vishnu, Brahma and the others, the gods and the sages, the Agamas and Nigamas in embodied form, and the Siddhas went there."
+  },
+  {
+   "n": 9,
+   "sa": "सुरासुराद्याः सकलास्तत्र जग्मुश्च सोत्सवाः ।\nसर्वेऽपि प्रमथा जग्मुर्यत्र कुत्रापि संस्थिताः ॥",
+   "hi": "देवता, असुर आदि सभी उत्सव के साथ वहाँ गये। सभी प्रमथगण भी, जहाँ कहीं भी स्थित थे, वहाँ से आ पहुँचे।",
+   "en": "The gods, the asuras and all the rest went there in festive spirit. All the Pramathas too came, wherever they had been stationed."
+  },
+  {
+   "n": 10,
+   "sa": "गणपाश्च महाभागाः सर्वलोकनमस्कृताः ।\nतेषां सङ्ख्यामहं वच्मि सावधानतया श‍ृणु ॥",
+   "hi": "और जो महाभाग गणपाल सब लोकों द्वारा नमस्कृत हैं, उनकी संख्या मैं बताता हूँ, सावधान होकर सुनो।",
+   "en": "And the highly fortunate leaders of the Ganas, revered by all the worlds — I shall tell you their numbers; listen attentively."
+  },
+  {
+   "n": 11,
+   "sa": "अभ्ययाच्छङ्खकर्णश्च गणकोट्या गणेश्वरः ।\nदशभिः केकराक्षश्च विकृतोऽष्टाभिरेव च ॥",
+   "hi": "गणेश्वर शंखकर्ण एक करोड़ गणों के साथ आया, केकराक्ष दस करोड़ के साथ और विकृत आठ करोड़ के साथ।",
+   "en": "Shankhakarna, a lord of Ganas, came with a crore of Ganas; Kekaraksha with ten crores, and Vikrita with eight."
+  },
+  {
+   "n": 12,
+   "sa": "चतुः षष्ट्या विशाखश्च नवभिः पारियात्रकः ।\nषड्भिः सर्वान्तकः श्रीमान्दुन्दुभोऽष्टाभिरेव च ॥",
+   "hi": "विशाख चौंसठ करोड़ के साथ, पारियात्रक नौ करोड़ के साथ, श्रीमान सर्वान्तक छह करोड़ के साथ और दुन्दुभ आठ करोड़ के साथ आया।",
+   "en": "Vishakha came with sixty-four, Pariyatraka with nine, the glorious Sarvantaka with six, and Dundubha with eight."
+  },
+  {
+   "n": 13,
+   "sa": "जालङ्को हि द्वादशभिः कोटिभिर्गणपुङ्गवः ।\nसप्तभिः समदः श्रीमाँस्तथैव विकृताननः ॥",
+   "hi": "गणों में श्रेष्ठ जालंक बारह करोड़ के साथ, श्रीमान समद सात करोड़ के साथ और उसी प्रकार विकृतानन भी आया।",
+   "en": "Jalanka, foremost among the Ganas, came with twelve crores; the glorious Samada with seven, and likewise Vikritanana."
+  },
+  {
+   "n": 14,
+   "sa": "पञ्चभिश्च कपाली हि षड्भिः सन्दारकः शुभः ।\nकोटिकोटिभिरेवेह कण्डुकः कुण्डकस्तथा ॥",
+   "hi": "कपाली पाँच करोड़ के साथ, शुभ सन्दारक छह करोड़ के साथ तथा कण्डुक और कुण्डक करोड़ों-करोड़ गणों के साथ आये।",
+   "en": "Kapali came with five, the auspicious Sandaraka with six, and Kanduka and Kundaka each with a crore of crores."
+  },
+  {
+   "n": 15,
+   "sa": "विष्टम्भोऽष्टाभिरगमदष्टभिश्चन्द्रतापनः ॥",
+   "hi": "विष्टम्भ आठ करोड़ के साथ आया और चन्द्रतापन भी आठ करोड़ के साथ।",
+   "en": "Vishtambha came with eight, and Chandratapana with eight."
+  },
+  {
+   "n": 16,
+   "sa": "महाकेशः सहस्रेण कोटीनां गणपो वृतः ॥",
+   "hi": "गणपाल महाकेश एक हजार करोड़ गणों से घिरा हुआ आया।",
+   "en": "The Gana leader Mahakesha came surrounded by a thousand crores."
+  },
+  {
+   "n": 17,
+   "sa": "कुण्डी द्वादशभिर्वाहस्तथा पर्वतकः शुभः ।\nकालश्च कालकश्चैव महाकालः शतेन वै ॥",
+   "hi": "कुण्डी बारह करोड़ के साथ, वैसे ही वाह और शुभ पर्वतक भी; काल, कालक और महाकाल सौ करोड़ के साथ आये।",
+   "en": "Kundi came with twelve, as did Vaha and the auspicious Parvataka; Kala, Kalaka and Mahakala with a hundred."
+  },
+  {
+   "n": 18,
+   "sa": "अग्निकः शतकोट्या वै कोट्याभिमुख एव च ।\nआदित्यमूर्धा कोट्या च तथा चैव धनावहः ॥",
+   "hi": "अग्निक सौ करोड़ के साथ, अभिमुख एक करोड़ के साथ, आदित्यमूर्धा एक करोड़ के साथ और उसी प्रकार धनावह भी आया।",
+   "en": "Agnika came with a hundred crores, Abhimukha with a crore, Adityamurdha with a crore, and likewise Dhanavaha."
+  },
+  {
+   "n": 19,
+   "sa": "सन्नाहश्च शतेनैव कुमुदः कोटिभिस्तथा ।\nअमोघः कोकिलश्चैव कोटिकोट्या सुमन्त्रकः ॥",
+   "hi": "सन्नाह सौ करोड़ के साथ, कुमुद करोड़ों के साथ तथा अमोघ, कोकिल और सुमन्त्रक करोड़ों-करोड़ गणों के साथ आये।",
+   "en": "Sannaha came with a hundred, Kumuda likewise with crores; Amogha, Kokila and Sumantraka with a crore of crores."
+  },
+  {
+   "n": 20,
+   "sa": "काकपादोऽपरः षष्ट्या षष्ट्या सन्तानकः प्रभुः ।\nमहाबलश्च नवभिर्मधुपिङ्गश्च पिङ्गलः ॥",
+   "hi": "दूसरा काकपाद साठ करोड़ के साथ, प्रभु सन्तानक साठ करोड़ के साथ, महाबल नौ करोड़ के साथ तथा मधुपिंग और पिंगल भी आये।",
+   "en": "Another, Kakapada, came with sixty; the lord Santanaka with sixty; Mahabala with nine, and so too Madhupinga and Pingala."
+  },
+  {
+   "n": 21,
+   "sa": "नीलो नवत्या देवेशं पूर्णभद्रस्तथैव च ।\nकोटीनां चैव सप्तानां चतुर्वक्त्रो महाबलः ॥",
+   "hi": "नील नब्बे करोड़ के साथ देवेश के पास आया और उसी प्रकार पूर्णभद्र भी; महाबली चतुर्वक्त्र सात करोड़ के साथ आया।",
+   "en": "Nila came to the Lord of the gods with ninety, and Purnabhadra likewise; the mighty Chaturvaktra with seven crores."
+  },
+  {
+   "n": 22,
+   "sa": "कोटिकोटिसहस्राणां शतैर्विंशतिभिर्वृतः ।\nतत्राजगाम सर्वेशः कैलासगमनाय वै ॥",
+   "hi": "हजारों करोड़ों-करोड़ के बीस सौ गणों से घिरा हुआ वह सर्वेश्वर कैलास जाने के लिए वहाँ आया।",
+   "en": "Surrounded by twenty hundreds of thousands of crores of crores, the lord of all came there for the journey to Kailasa."
+  },
+  {
+   "n": 23,
+   "sa": "काष्ठागूढश्चतुःषष्ट्या सुकेशो वृषभस्तथा ।\nकोटिभिः सप्तभिश्चैत्रो नकुलीशस्स्वयं प्रभुः ॥",
+   "hi": "काष्ठागूढ चौंसठ करोड़ के साथ, वैसे ही सुकेश और वृषभ; चैत्र सात करोड़ के साथ और स्वयं प्रभु नकुलीश भी आये।",
+   "en": "Kashthagudha came with sixty-four, as did Sukesha and Vrishabha; Chaitra with seven crores, and the lord Nakulisha himself."
+  },
+  {
+   "n": 24,
+   "sa": "लोकान्तकश्च दीप्तात्मा तथा दैत्यान्तकः प्रभुः ।\nदेवो भृङ्गी रिटिः श्रीमान्देवदेवप्रियस्तथा ॥",
+   "hi": "लोकान्तक, दीप्तात्मा, प्रभु दैत्यान्तक, देव भृंगी, श्रीमान रिटि तथा देवदेवप्रिय भी आये।",
+   "en": "Lokantaka, Diptatma, and the lord Daityantaka; the divine Bhringi, the glorious Riti, and Devadevapriya also came."
+  },
+  {
+   "n": 25,
+   "sa": "अशनिर्भानुकश्चैव चतुःषष्ट्या सनातनः ।\nनन्दीश्वरो गणाधीशः शतकोट्या महाबलः ॥",
+   "hi": "अशनि, भानुक और सनातन चौंसठ करोड़ के साथ तथा महाबली गणाधीश नन्दीश्वर सौ करोड़ के साथ आये।",
+   "en": "Ashani, Bhanuka and Sanatana came with sixty-four; the mighty Nandishvara, overlord of the Ganas, with a hundred crores."
+  },
+  {
+   "n": 26,
+   "sa": "एते चान्ये च गणपा असङ्ख्याता महाबलाः ।\nसर्वे सहस्रहस्ताश्च जटामुकुटधारिणः ॥",
+   "hi": "ये तथा दूसरे असंख्य महाबली गणपाल — सभी हजार भुजाओं वाले और जटाओं का मुकुट धारण करने वाले थे।",
+   "en": "These and other Gana leaders, countless and mighty, were all thousand-armed and wore their matted locks as crowns."
+  },
+  {
+   "n": 27,
+   "sa": "सर्वे चन्द्रावतंसाश्च नीलकण्ठास्त्रिलोचनाः ।\nहारकुण्डलकेयूरमुकुटाद्यैरलङ्कृताः ॥",
+   "hi": "सभी के मस्तक पर चन्द्रमा का आभूषण था, सभी नीलकण्ठ और त्रिनेत्र थे तथा हार, कुण्डल, केयूर, मुकुट आदि से अलंकृत थे।",
+   "en": "All bore the moon as a crest ornament, were blue-throated and three-eyed, and were adorned with necklaces, earrings, armlets, crowns and the like."
+  },
+  {
+   "n": 28,
+   "sa": "ब्रह्मेन्द्रविष्णुसङ्काशा अणिमादिगणैर्वृताः ।\nसूर्यकोटिप्रतीकाशास्तत्राजग्मुर्गणेश्वराः ॥",
+   "hi": "ब्रह्मा, इन्द्र और विष्णु के समान, अणिमा आदि सिद्धियों से युक्त तथा करोड़ों सूर्यों के समान प्रकाशमान वे गणेश्वर वहाँ आये।",
+   "en": "Resembling Brahma, Indra and Vishnu, attended by the powers beginning with anima, and shining like crores of suns, those lords of the Ganas arrived there."
+  },
+  {
+   "n": 29,
+   "sa": "एते गणाधिपाश्चान्ये महात्मानोऽमलप्रभाः ।\nजग्मुस्तत्र महाप्रीत्या शिवदर्शनलालसाः ॥",
+   "hi": "ये तथा दूसरे महात्मा, निर्मल कान्ति वाले गणाधिप शिव के दर्शन की लालसा से बड़ी प्रीति के साथ वहाँ गये।",
+   "en": "These and other Gana chiefs, great-souled and of spotless splendour, went there with great joy, longing for the sight of Shiva."
+  },
+  {
+   "n": 30,
+   "sa": "गत्वा तत्र शिवं दृष्ट्वा नत्वा चक्रुः परां नुतिम् ।\nसर्वे साञ्जलयो विष्णुप्रमुखा नतमस्तकाः ॥",
+   "hi": "वहाँ जाकर, शिव का दर्शन करके और प्रणाम करके, विष्णु आदि सबने हाथ जोड़कर और सिर झुकाकर उनकी उत्तम स्तुति की।",
+   "en": "Having gone there, seen Shiva and bowed to him, all of them, led by Vishnu, with joined palms and bowed heads, offered supreme praise."
+  },
+  {
+   "n": 31,
+   "sa": "इति विष्ण्वादिभिः सार्धं महेशः परमेश्वरः ।\nकैलासमगमत्प्रीत्या कुबेरस्य महात्मनः ॥",
+   "hi": "इस प्रकार विष्णु आदि के साथ परमेश्वर महेश महात्मा कुबेर के प्रति प्रीति के कारण कैलास को गये।",
+   "en": "Thus, together with Vishnu and the others, Mahesha, the Supreme Lord, went to Kailasa out of affection for the great-souled Kubera."
+  },
+  {
+   "n": 32,
+   "sa": "कुबेरोऽप्यागतं शम्भुं पूजयामास सादरम् ।\nभक्त्या नानोपहारैश्च परिवारसमन्वितः ॥",
+   "hi": "कुबेर ने भी अपने परिवार सहित, आये हुए शम्भु की भक्तिपूर्वक अनेक प्रकार के उपहारों से आदर के साथ पूजा की।",
+   "en": "Kubera too, together with his household, reverently worshipped Shambhu on his arrival, with devotion and offerings of many kinds."
+  },
+  {
+   "n": 33,
+   "sa": "ततो विष्ण्वादिकान्देवान्गणांश्चान्यानपि ध्रुवम् ।\nशिवानुगान्समानर्च शिवतोषणहेतवे ॥",
+   "hi": "फिर उसने शिव को सन्तुष्ट करने के लिए विष्णु आदि देवताओं, गणों और शिव के अन्य अनुगामियों का भी भलीभाँति पूजन किया।",
+   "en": "Then, to please Shiva, he duly honoured Vishnu and the other gods, the Ganas, and the other followers of Shiva as well."
+  },
+  {
+   "n": 34,
+   "sa": "अथ शम्भुः समालिङ्ग्य कुबेरं प्रीतमानसः ।\nमूर्ध्निं चाघ्राय सन्तस्थावलकां निकषाखिलैः ॥",
+   "hi": "तब प्रसन्नचित्त शम्भु कुबेर का आलिंगन करके और उसका मस्तक सूँघकर सबके साथ अलका के निकट ठहर गये।",
+   "en": "Then Shambhu, pleased at heart, embraced Kubera, kissed his head, and stayed near Alaka with all the others."
+  },
+  {
+   "n": 35,
+   "sa": "शशास विश्वकर्माणं निर्माणार्थं गिरौ प्रभुः ।\nनानाभक्तनिवासाय स्वपरेषां यथोचितम् ॥",
+   "hi": "प्रभु ने विश्वकर्मा को आज्ञा दी कि वह पर्वत पर उनके अपने और दूसरे अनेक भक्तों के निवास के लिए यथोचित निर्माण करे।",
+   "en": "The Lord commanded Vishvakarma to build on the mountain fitting dwellings for himself and for others, his many devotees."
+  },
+  {
+   "n": 36,
+   "sa": "विश्वकर्मा ततो गत्वा तत्र नानाविधां मुने ।\nरचनां रचयामास द्रुतं शम्भोरनुज्ञया ॥",
+   "hi": "हे मुने! तब विश्वकर्मा ने वहाँ जाकर शम्भु की आज्ञा से शीघ्र ही अनेक प्रकार की रचना कर दी।",
+   "en": "O sage, Vishvakarma then went there and, at Shambhu's command, quickly raised constructions of many kinds."
+  },
+  {
+   "n": 37,
+   "sa": "अथ शम्भुः प्रमुदितो हरिप्रार्थनया तदा ॥",
+   "hi": "तब हरि की प्रार्थना से प्रसन्न हुए शम्भु",
+   "en": "Then Shambhu, delighted, at Hari's request,"
+  },
+  {
+   "n": 38,
+   "sa": "कुबेरानुग्रहं कृत्वा ययौ कैलासपर्वतम् ।\nसुमुहूर्ते प्रविश्यासौ स्वस्थानं परमेश्वरः ॥",
+   "hi": "कुबेर पर अनुग्रह करके कैलास पर्वत पर गये। शुभ मुहूर्त में अपने स्थान में प्रवेश करके उन परमेश्वर ने,",
+   "en": "having shown favour to Kubera, went to Mount Kailasa. Entering his own abode at an auspicious moment, the Supreme Lord,"
+  },
+  {
+   "n": 39,
+   "sa": "अकरोदखिलान्प्रीत्या सनाथान्भक्तवत्सलः ।\nअथ सर्वे प्रमुदिता विष्णुप्रभृतयः सुराः ।\nमुनयश्चापरे सिद्धा अभ्यषिञ्चन्मुदा शिवम् ॥",
+   "hi": "जो भक्तवत्सल हैं, प्रेमपूर्वक सबको सनाथ कर दिया। तब विष्णु आदि सभी देवताओं, मुनियों और अन्य सिद्धों ने प्रसन्न होकर आनन्द के साथ शिव का अभिषेक किया।",
+   "en": "who is affectionate to his devotees, lovingly gave them all a protector in himself. Then all the gods led by Vishnu, the sages and the other Siddhas, delighted, joyfully consecrated Shiva."
+  },
+  {
+   "n": 40,
+   "sa": "समानर्चुः क्रमात्सर्वे नानोपायनपाणयः ।\nनीराजनं समाकार्षुर्महोत्सवपुरःसरम् ॥",
+   "hi": "हाथों में नाना प्रकार की भेंट लिये सबने क्रम से उनका पूजन किया और बड़े उत्सव के साथ उनकी आरती उतारी।",
+   "en": "With gifts of many kinds in their hands, all worshipped him in turn, and they performed the waving of lamps before him amid great festivity."
+  },
+  {
+   "n": 41,
+   "sa": "तदासीत्सुमनोवृष्टिर्मङ्गलायतना मुने ।\nसुप्रीता ननृतुस्तत्राप्सरसो गानतत्पराः ॥",
+   "hi": "हे मुने! उस समय मंगलमयी पुष्पवर्षा हुई और अत्यन्त प्रसन्न अप्सराएँ गान में तत्पर होकर वहाँ नाचने लगीं।",
+   "en": "O sage, there was then a shower of flowers, a seat of all auspiciousness, and the Apsarases, greatly pleased and intent on song, danced there."
+  },
+  {
+   "n": 42,
+   "sa": "जयशब्दो नमः शब्दस्तत्रासीत्सर्वसंस्कृतः ।\nतदोत्साहो महानासीत्सर्वेषां सुखवर्धनः ॥",
+   "hi": "वहाँ सबके द्वारा उच्चारित 'जय' और 'नमः' का शब्द होने लगा। उस समय सबके सुख को बढ़ाने वाला महान उत्साह छा गया।",
+   "en": "Cries of 'Victory!' and 'Obeisance!' rose there, uttered by all. Great was the enthusiasm at that time, increasing the happiness of everyone."
+  },
+  {
+   "n": 43,
+   "sa": "स्थित्वा सिंहासने शम्भुर्विरराजाधिकं तदा ।\nसर्वैः संसेवितोऽभीक्ष्णं विष्ण्वाद्यैश्च यथोचितम् ॥",
+   "hi": "तब सिंहासन पर विराजमान शम्भु और भी अधिक शोभा पाने लगे; विष्णु आदि सब यथोचित रूप से निरन्तर उनकी सेवा कर रहे थे।",
+   "en": "Seated on the throne, Shambhu then shone all the more, constantly attended by all, Vishnu and the others, as was fitting."
+  },
+  {
+   "n": 44,
+   "sa": "अथ सर्वे सुराद्याश्च तुष्टुवुस्तं पृथक्पृथक् ।\nअर्थ्याभिर्वाग्भिरिष्टाभिः शकरं लोकशङ्करम् ॥",
+   "hi": "फिर सब देवता आदि ने अर्थपूर्ण और प्रिय वचनों से लोकों का कल्याण करने वाले उन शंकर की अलग-अलग स्तुति की।",
+   "en": "Then all the gods and the others, each in turn, praised Shankara, the benefactor of the worlds, with meaningful and cherished words."
+  },
+  {
+   "n": 45,
+   "sa": "प्रसन्नात्मा स्तुतिं श्रुत्वा तेषां कामान्ददौ शिवः ।\nमनोभिलषितान्प्रीत्या वरान्सर्वेश्वरः प्रभुः ॥",
+   "hi": "स्तुति सुनकर प्रसन्नचित्त सर्वेश्वर प्रभु शिव ने प्रेमपूर्वक उन्हें उनकी कामनाएँ और मनोवांछित वर प्रदान किये।",
+   "en": "Hearing their praise, Shiva, the Lord and ruler of all, pleased at heart, lovingly granted them their desires and the boons their minds longed for."
+  },
+  {
+   "n": 46,
+   "sa": "शिवाज्ञयाथ ते सर्वे स्वं स्वं धाम ययुर्मुने ।\nप्राप्तकामाः प्रमुदिता अहं च विष्णुना सह ॥",
+   "hi": "हे मुने! तब शिव की आज्ञा से वे सब मनोरथ पूर्ण होने पर प्रसन्न होकर अपने-अपने धाम को चले गये। और विष्णु के साथ मैं —",
+   "en": "O sage, then at Shiva's command they all went to their own abodes, their wishes fulfilled and full of joy. And as for me, together with Vishnu —"
+  },
+  {
+   "n": 47,
+   "sa": "उपवेश्यासने विष्णुं मां च शम्भुरुवाच ह ।\nबहु सम्बोध्य सुप्रीत्यानुगृह्य परमेश्वरः ॥",
+   "hi": "विष्णु को और मुझे आसन पर बैठाकर, परमेश्वर शम्भु ने बड़े प्रेम से बहुत प्रकार से सम्बोधित करके और अनुग्रह करके कहा।",
+   "en": "Shambhu, the Supreme Lord, seated Vishnu and me on seats and, addressing us at length with great affection and showing us favour, spoke."
+  },
+  {
+   "n": 48,
+   "sa": "हे हरे हे विधे तातौ युवां प्रियतरौ मम ।\nसुरोत्तमौ त्रिजगतोऽवनसर्गकरौ सदा ॥",
+   "hi": "हे हरे! हे विधे! हे तात! तुम दोनों मुझे अत्यन्त प्रिय हो, देवताओं में श्रेष्ठ हो और सदा तीनों लोकों का पालन और सृजन करने वाले हो।",
+   "en": "O Hari, O Brahma, dear ones, you two are most dear to me — the best of the gods, ever the protector and the creator of the three worlds.",
+   "speaker_sa": "शिव उवाच",
+   "speaker_hi": "शिव ने कहा",
+   "speaker_en": "Shiva said"
+  },
+  {
+   "n": 49,
+   "sa": "गच्छतं निर्भयं नित्यं स्वस्थानं च मदाज्ञया ।\nसुखप्रदाताहं वै वां विशेषात्प्रेक्षकः सदा ॥",
+   "hi": "मेरी आज्ञा से तुम दोनों सदा निर्भय होकर अपने-अपने स्थान को जाओ। मैं तुम दोनों को सुख देने वाला हूँ और सदा विशेष रूप से तुम्हारी देखभाल करता हूँ।",
+   "en": "By my command, go to your own abodes, ever free from fear. I am the giver of happiness to you both, and I always watch over you with special care."
+  },
+  {
+   "n": 50,
+   "sa": "इत्याकर्ण्य वचः शम्भोः सुप्रणम्य तदाज्ञया ।\nअहं हरिश्च स्वं धामागमाव प्रीतमानसौ ॥",
+   "hi": "शम्भु का यह वचन सुनकर, उन्हें भलीभाँति प्रणाम करके, उनकी आज्ञा से मैं और हरि प्रसन्नचित्त होकर अपने-अपने धाम को चले गये।",
+   "en": "Hearing these words of Shambhu and bowing deeply to him, Hari and I, by his command, went to our own abodes with glad hearts."
+  },
+  {
+   "n": 51,
+   "sa": "तदानीमेव सुप्रीतः शङ्करो निधिपं मुदा ।\nउपवेश्य गृहीत्वा तं कर आह शुभं वचः ॥",
+   "hi": "उसी समय अत्यन्त प्रसन्न शंकर ने आनन्दपूर्वक निधिपति कुबेर को बैठाकर और उसका हाथ पकड़कर यह शुभ वचन कहा —",
+   "en": "At that very time the well-pleased Shankara joyfully seated the lord of treasures, took him by the hand, and spoke these auspicious words:"
+  },
+  {
+   "n": 52,
+   "sa": "तव प्रेम्णा वशीभूतो मित्रतामगमं सखे ।\nस्वस्थानं गच्छ विभयः सहायोऽहं सदानघ ॥",
+   "hi": "'हे सखे! तुम्हारे प्रेम के वश में होकर मैं तुम्हारा मित्र बन गया हूँ। हे निष्पाप! निर्भय होकर अपने स्थान को जाओ; मैं सदा तुम्हारा सहायक हूँ।'",
+   "en": "'Won over by your love, I have become your friend, my friend. Go to your abode without fear; I am always your helper, O sinless one.'"
+  },
+  {
+   "n": 53,
+   "sa": "इत्याकर्ण्य वचः शम्भोः कुबेरः प्रीतमानसः ।\nतदाज्ञया स्वकं धाम जगाम प्रमुदान्वितः ॥",
+   "hi": "शम्भु का यह वचन सुनकर प्रसन्नचित्त कुबेर उनकी आज्ञा से बड़े आनन्द के साथ अपने धाम को चला गया।",
+   "en": "Hearing these words of Shambhu, Kubera, pleased at heart, went by his command to his own abode, filled with joy."
+  },
+  {
+   "n": 54,
+   "sa": "स उवास गिरौ शम्भुः कैलासे पर्वतोत्तमे ।\nसगणो योगनिरतः स्वच्छन्दो ध्यानतत्परः ॥",
+   "hi": "वे शम्भु पर्वतों में उत्तम कैलास गिरि पर अपने गणों के साथ रहने लगे — योग में लीन, स्वच्छन्द और ध्यान में तत्पर।",
+   "en": "Shambhu dwelt on Kailasa, the best of mountains, with his Ganas — absorbed in yoga, free to act as he pleased, and intent on meditation."
+  },
+  {
+   "n": 55,
+   "sa": "क्वचिद्दध्यौ स्वमात्मानं क्वचिद्योगरतोऽभवत् ।\nइतिहासं गणान्प्रीत्यावादीत्स्वच्छन्दमानसः ॥",
+   "hi": "कभी वे अपने आत्मस्वरूप का ध्यान करते, कभी योग में रत हो जाते और कभी स्वच्छन्द मन से प्रेमपूर्वक गणों को इतिहास सुनाते।",
+   "en": "At times he meditated on his own Self; at times he was absorbed in yoga; and at times, his mind at ease, he lovingly told the Ganas ancient histories."
+  },
+  {
+   "n": 56,
+   "sa": "क्वचित्कैलासकुधरसुस्थानेषु महेश्वरः ।\nविजहार गणैः प्रीत्या विविधेषु विहारवित् ॥",
+   "hi": "कभी विहार के ज्ञाता महेश्वर कैलास पर्वत के विविध सुन्दर स्थानों में गणों के साथ प्रेमपूर्वक विहार करते।",
+   "en": "At times Maheshvara, skilled in sport, roamed joyfully with the Ganas among the many lovely spots of Mount Kailasa."
+  },
+  {
+   "n": 57,
+   "sa": "इत्थं रुद्रस्वरूपोऽसौ शङ्करः परमेश्वरः ।\nअकार्षीत्स्वगिरौ लीला नाना योगिवरोऽपि यः ॥",
+   "hi": "इस प्रकार रुद्रस्वरूप उन परमेश्वर शंकर ने, जो योगियों में श्रेष्ठ हैं, तो भी अपने पर्वत पर अनेक लीलाएँ कीं।",
+   "en": "Thus Shankara, the Supreme Lord, in the form of Rudra, though the foremost of yogis, performed many sports on his own mountain."
+  },
+  {
+   "n": 58,
+   "sa": "नीत्वा कालं कियन्तं सोऽपत्नीकः परमेश्वरः ।\nपश्चादवाप स्वां पत्नीं दक्षपत्नीसमुद्भवाम् ॥",
+   "hi": "कुछ समय बिना पत्नी के बिताकर उन परमेश्वर ने बाद में दक्ष की पत्नी से उत्पन्न हुई अपनी पत्नी को प्राप्त किया।",
+   "en": "Having passed some time without a wife, the Supreme Lord afterwards obtained his own wife, born of Daksha's wife."
+  },
+  {
+   "n": 59,
+   "sa": "विजहार तया सत्या दक्षपुत्र्या महेश्वरः ।\nसुखी बभूव देवर्षे लोकाचारपरायणः ॥",
+   "hi": "हे देवर्षे! महेश्वर ने उन दक्षपुत्री सती के साथ विहार किया और लोकाचार का पालन करते हुए वे सुखी हुए।",
+   "en": "Maheshvara sported with that Sati, the daughter of Daksha; following the ways of the world, O divine sage, he was happy."
+  },
+  {
+   "n": 60,
+   "sa": "इत्थं रुद्रावतारस्ते वर्णितोऽयं मुनीश्वर ।\nकैलासागमनं चास्य सखित्वं निधिपस्य हि ॥",
+   "hi": "हे मुनीश्वर! इस प्रकार मैंने तुमसे इस रुद्रावतार का, इनके कैलास-आगमन का और निधिपति कुबेर के साथ इनकी मित्रता का वर्णन किया।",
+   "en": "Thus, O lord of sages, I have described to you this incarnation of Rudra, his coming to Kailasa, and his friendship with the lord of treasures."
+  },
+  {
+   "n": 61,
+   "sa": "तदन्तर्गतलीलापि वर्णिता ज्ञानवर्धिनी ।\nइहामुत्र च या नित्यं सर्वकामफलप्रदा ॥",
+   "hi": "उसके अन्तर्गत आने वाली लीला का भी वर्णन किया, जो ज्ञान को बढ़ाने वाली है और इस लोक तथा परलोक में सदा सब कामनाओं का फल देने वाली है।",
+   "en": "The sport contained within it has also been described — it increases knowledge and ever grants the fruit of all desires, here and hereafter."
+  },
+  {
+   "n": 62,
+   "sa": "इमां कथां पठेद्यस्तु श‍ृणुयाद्वा समाहितः ।\nइह भुक्तिं समासाद्य लभेन्मुक्तिं परत्र सः ॥",
+   "hi": "जो इस कथा को एकाग्र होकर पढ़ता है या सुनता है, वह इस लोक में भोग प्राप्त करके परलोक में मुक्ति पाता है।",
+   "en": "Whoever reads this story, or listens to it with a collected mind, attains enjoyment here and obtains liberation hereafter."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

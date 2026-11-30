@@ -260,135 +260,135 @@
     {
      "n": 2,
      "sa": "नारदतपोवर्णनम्",
-     "title_hi": "नारद का तप",
-     "title_en": "Narada's tapas",
-     "ready": false
+     "title_hi": "नारद की तपस्या का वर्णन",
+     "title_en": "The Description of Narada's Austerity",
+     "ready": true
     },
     {
      "n": 3,
      "sa": "नारदमोहनं वर्णनम्",
      "title_hi": "नारद का मोह",
-     "title_en": "Narada deluded",
-     "ready": false
+     "title_en": "The Delusion of Narada",
+     "ready": true
     },
     {
      "n": 4,
      "sa": "नारदय विष्णूपदेशवर्णनम्",
      "title_hi": "नारद को विष्णु का उपदेश",
-     "title_en": "Vishnu counsels Narada",
-     "ready": false
+     "title_en": "Vishnu's Instruction to Narada",
+     "ready": true
     },
     {
      "n": 5,
      "sa": "नारदस्य काशीक्षेत्रगमनम्",
-     "title_hi": "नारद का काशी जाना",
-     "title_en": "Narada goes to Kashi",
-     "ready": false
+     "title_hi": "नारद का काशी क्षेत्र में गमन",
+     "title_en": "Narada's Journey to Kashi",
+     "ready": true
     },
     {
      "n": 6,
      "sa": "विष्णूत्पत्तिवर्णनम्",
-     "title_hi": "विष्णु की उत्पत्ति",
-     "title_en": "The origin of Vishnu",
-     "ready": false
+     "title_hi": "विष्णु की उत्पत्ति का वर्णन",
+     "title_en": "The Origin of Vishnu",
+     "ready": true
     },
     {
      "n": 7,
      "sa": "विष्णुब्रह्मविवादवर्णनम्",
-     "title_hi": "विष्णु-ब्रह्मा विवाद",
-     "title_en": "Vishnu and Brahma dispute",
-     "ready": false
+     "title_hi": "विष्णु और ब्रह्मा के विवाद का वर्णन",
+     "title_en": "The Dispute Between Vishnu and Brahma",
+     "ready": true
     },
     {
      "n": 8,
      "sa": "शब्दब्रह्मतनुवर्णनम्",
-     "title_hi": "शब्दब्रह्म का स्वरूप",
-     "title_en": "Shiva as sound-Brahman",
-     "ready": false
+     "title_hi": "शब्दब्रह्म-तनु का वर्णन",
+     "title_en": "Description of the Body of Shabda-Brahman",
+     "ready": true
     },
     {
      "n": 9,
      "sa": "शिवतत्त्ववर्णनम्",
-     "title_hi": "शिव-तत्त्व",
-     "title_en": "The nature of Shiva",
-     "ready": false
+     "title_hi": "शिवतत्त्व का वर्णन",
+     "title_en": "Description of the Shiva Principle",
+     "ready": true
     },
     {
      "n": 10,
      "sa": "परमशिवतत्त्ववर्णनम्",
-     "title_hi": "परम शिव-तत्त्व",
-     "title_en": "The supreme nature of Shiva",
-     "ready": false
+     "title_hi": "परमशिव-तत्त्व का वर्णन",
+     "title_en": "Description of the Supreme Shiva Principle",
+     "ready": true
     },
     {
      "n": 11,
      "sa": "शिवपूजाविधिवर्णनम्",
-     "title_hi": "शिव-पूजा की विधि",
-     "title_en": "How Shiva is worshipped",
-     "ready": false
+     "title_hi": "शिव-पूजा की विधि का वर्णन",
+     "title_en": "Description of the Method of Worshipping Shiva",
+     "ready": true
     },
     {
      "n": 12,
      "sa": "पूजाविधिवर्णने सारासारविचारवर्णनम्",
-     "title_hi": "पूजा में सार और असार",
-     "title_en": "What matters in worship",
-     "ready": false
+     "title_hi": "पूजाविधि के वर्णन में सार-असार का विचार",
+     "title_en": "Discerning the Essential and the Inessential in the Account of Worship",
+     "ready": true
     },
     {
      "n": 13,
      "sa": "शिवपूजनवर्णनम्",
-     "title_hi": "शिव-पूजन",
-     "title_en": "Shiva worship",
-     "ready": false
+     "title_hi": "शिवपूजन का वर्णन",
+     "title_en": "The Description of Shiva's Worship",
+     "ready": true
     },
     {
      "n": 14,
      "sa": "शिवपूजाविधानवर्णनम्",
-     "title_hi": "शिव-पूजा का विधान",
-     "title_en": "The rite of Shiva worship",
-     "ready": false
+     "title_hi": "शिवपूजा के विधान का वर्णन",
+     "title_en": "Description of the Procedure of Shiva Worship",
+     "ready": true
     },
     {
      "n": 15,
      "sa": "रुद्रावताराविर्भाववर्णनम्",
-     "title_hi": "रुद्र का प्रकट होना",
-     "title_en": "Rudra appears",
-     "ready": false
+     "title_hi": "रुद्रावतार के आविर्भाव का वर्णन",
+     "title_en": "The Manifestation of the Rudra Incarnation",
+     "ready": true
     },
     {
      "n": 16,
      "sa": "ब्रह्मनारदसंवादे सृष्टिवर्णनम्",
      "title_hi": "सृष्टि का वर्णन",
-     "title_en": "The account of creation",
-     "ready": false
+     "title_en": "The Account of Creation",
+     "ready": true
     },
     {
      "n": 17,
      "sa": "गुणनिधिचरित्रवर्णनम्",
-     "title_hi": "गुणनिधि की कथा",
-     "title_en": "The story of Gunanidhi",
-     "ready": false
+     "title_hi": "गुणनिधि के चरित्र का वर्णन",
+     "title_en": "The Story of Gunanidhi",
+     "ready": true
     },
     {
      "n": 18,
      "sa": "कैलाशगमनोपाख्याने गुणनिधिसद्गतिवर्णनम्",
-     "title_hi": "गुणनिधि की सद्गति",
-     "title_en": "Gunanidhi's liberation",
-     "ready": false
+     "title_hi": "गुणनिधि की सद्गति का वर्णन",
+     "title_en": "The Good Destiny of Gunanidhi",
+     "ready": true
     },
     {
      "n": 19,
      "sa": "कैलासगमनोपाख्याने कुबेरस्य शिवमित्रत्ववर्णनम्",
-     "title_hi": "कुबेर, शिव के मित्र",
-     "title_en": "Kubera becomes Shiva's friend",
-     "ready": false
+     "title_hi": "कुबेर की शिव से मित्रता",
+     "title_en": "Kubera's Friendship with Shiva",
+     "ready": true
     },
     {
      "n": 20,
      "sa": "कैलासोपाख्याने शिवस्य कैलासगमनम्",
-     "title_hi": "शिव का कैलास जाना",
-     "title_en": "Shiva goes to Kailasa",
-     "ready": false
+     "title_hi": "शिव का कैलास-गमन",
+     "title_en": "Shiva Goes to Kailasa",
+     "ready": true
     }
    ]
   },
@@ -436,37 +436,37 @@
     {
      "n": 6,
      "sa": "सन्ध्याचरित्रवर्णनम्",
-     "title_en": "Sandhya's tapas",
-     "title_hi": "सन्ध्या का तप",
-     "ready": false
+     "title_en": "The Story of Sandhya",
+     "title_hi": "सन्ध्या के चरित्र का वर्णन",
+     "ready": true
     },
     {
      "n": 7,
      "sa": "सन्ध्याया अरुन्धतीनामप्राप्तीर्वसिष्ठेन सह विवाहश्च",
-     "title_en": "Sandhya becomes Arundhati and marries Vasishtha",
-     "title_hi": "सन्ध्या का अरुन्धती बनना और वसिष्ठ से विवाह",
-     "ready": false
+     "title_en": "Sandhya Receives the Name Arundhati and Marries Vasishtha",
+     "title_hi": "सन्ध्या को अरुन्धती नाम की प्राप्ति और वसिष्ठ से विवाह",
+     "ready": true
     },
     {
      "n": 8,
      "sa": "वसन्तस्वरूपवर्णनम्",
-     "title_en": "The form of Vasanta",
-     "title_hi": "वसन्त का स्वरूप",
-     "ready": false
+     "title_en": "The Description of Vasanta's Form",
+     "title_hi": "वसन्त के स्वरूप का वर्णन",
+     "ready": true
     },
     {
      "n": 9,
      "sa": "कामप्रभाव मारगणोत्पत्तिश्च",
-     "title_en": "Kama's power and the birth of the Mara-ganas",
+     "title_en": "Kama's Power and the Origin of the Mara-ganas",
      "title_hi": "काम का प्रभाव और मारगणों की उत्पत्ति",
-     "ready": false
+     "ready": true
     },
     {
      "n": 10,
      "sa": "ब्रह्मविष्णुसंवादः",
-     "title_en": "Brahma and Vishnu speak",
-     "title_hi": "ब्रह्मा–विष्णु संवाद",
-     "ready": false
+     "title_en": "The Dialogue of Brahma and Vishnu",
+     "title_hi": "ब्रह्मा-विष्णु संवाद",
+     "ready": true
     },
     {
      "n": 11,

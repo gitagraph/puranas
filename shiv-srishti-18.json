@@ -1,0 +1,438 @@
+{
+ "chapter": 18,
+ "title_sa": "कैलाशगमनोपाख्याने गुणनिधिसद्गतिवर्णनम्",
+ "title_hi": "गुणनिधि की सद्गति का वर्णन",
+ "title_en": "The Good Destiny of Gunanidhi",
+ "summary_hi": "पिता द्वारा त्यागा गया गुणनिधि भूखा भटकते हुए शिवरात्रि की रात शिवालय में नैवेद्य चुराने जाता है और अपने वस्त्र की बत्ती बनाकर दीपक को प्रज्वलित करता है। भागते समय वह नगररक्षकों के हाथों मारा जाता है। शिवगण उसे यमदूतों से छुड़ाकर शिवलोक ले जाते हैं। फिर वह कलिंग का राजा दम बनता है, सभी शिवालयों में दीप जलवाता है और अंत में अलका का स्वामी होता है।",
+ "summary_en": "Cast out by his father, the hungry Gunanidhi goes to a Shiva temple on the night of Shivaratri to steal the food offering, and brightens the lamp with a wick made from his own cloth. He is killed by the town guards as he flees. Shiva's attendants free him from Yama's messengers and take him to Shiva's world. He is then born as Dama, king of Kalinga, has lamps lit in every Shiva temple, and finally becomes the lord of Alaka.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "श्रुत्वा तथा स वृत्तान्तं प्राक्तनं स्वं विनिन्द्य च ।\nकाञ्चिद्दिशं समालोक्य निर्ययौ दीक्षिताङ्गजः ॥",
+   "hi": "वह वृत्तांत सुनकर और अपने पिछले आचरण की निंदा करके, दीक्षित का वह पुत्र किसी एक दिशा की ओर देखकर निकल पड़ा।",
+   "en": "Having heard that account and reproached his own former conduct, the son of the Dikshita looked toward a certain direction and set out.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 2,
+   "sa": "कियच्चिरं ततो गत्वा यज्ञदत्तात्मजः स हि ।\nदुष्टो गुणनिधिस्तस्थौ गतोत्साहो विसर्जितः ॥",
+   "hi": "कुछ समय तक चलने के बाद यज्ञदत्त का वह पुत्र, दुष्ट गुणनिधि, घर से निकाला हुआ और उत्साहहीन होकर ठहर गया।",
+   "en": "After going on for some time, that son of Yajnadatta, the wicked Gunanidhi, cast out and with his spirit gone, came to a halt."
+  },
+  {
+   "n": 3,
+   "sa": "चिन्तामवाप महतीं क्व यामि करवाणि किम् ।\nनाहमभ्यस्तविद्योऽस्मि न चैवातिधनोऽस्म्यहम् ॥",
+   "hi": "वह बड़ी चिंता में पड़ गया: “मैं कहाँ जाऊँ? क्या करूँ? न मैंने विद्या का अभ्यास किया है और न ही मैं बहुत धनवान हूँ।”",
+   "en": "He fell into great anxiety: “Where shall I go? What shall I do? I have not studied any learning, nor am I a man of much wealth.”"
+  },
+  {
+   "n": 4,
+   "sa": "देशान्तरे यस्य धनं स सद्यः सुखमेधते ।\nभयमस्ति धने चौरात्स विघ्नः सर्वतो भवः ॥",
+   "hi": "“परदेश में जिसके पास धन होता है, वह तुरंत सुख से फलता-फूलता है। पर धन में चोर का भय रहता है; वह विघ्न हर ओर से उत्पन्न होता है।”",
+   "en": "“In a foreign land, he who has wealth quickly thrives in comfort. Yet with wealth there is fear of thieves; that obstacle arises on every side.”"
+  },
+  {
+   "n": 5,
+   "sa": "याजकस्य कुले जन्म कथं मे व्यसनं महत् ।\nअहो बलीयान्हि विधिर्भावि कर्मानुसन्धयेत् ॥",
+   "hi": "“यज्ञ कराने वाले के कुल में मेरा जन्म हुआ, फिर मुझ पर यह महान संकट कैसे आ पड़ा? अहो, विधाता ही अधिक बलवान है; वह होने वाले कर्म के अनुसार ही सब घटित करता है।”",
+   "en": "“I was born in the family of a sacrificial priest; how has this great misfortune come upon me? Ah, destiny is indeed the stronger; it brings about what is to follow in accord with one's deeds.”"
+  },
+  {
+   "n": 6,
+   "sa": "भिक्षितुं नाधिगच्छामि न मे परिचितः क्वचित् ।\nन च पार्श्वे धनं किञ्चित्किमत्र शरणं भवेत् ॥",
+   "hi": "“मुझे भीख माँगना नहीं आता, कहीं कोई मेरा परिचित नहीं है, और मेरे पास थोड़ा भी धन नहीं है। यहाँ मेरा सहारा क्या होगा?”",
+   "en": "“I do not know how to beg; I have no acquaintance anywhere; nor is there any money at all with me. What refuge can there be for me here?”"
+  },
+  {
+   "n": 7,
+   "sa": "सदानभ्युदिते भानौ प्रसूर्मे मिष्टभोजनम् ।\nदद्यादद्यात्र कं याचे न चेह जननी मम ॥",
+   "hi": "“सूर्य के उगने से पहले ही मेरी माँ मुझे सदा मीठा भोजन देती थी। आज यहाँ मैं किससे माँगूँ? मेरी माँ तो यहाँ नहीं है।”",
+   "en": "“Always, before the sun had even risen, my mother would give me sweet food. Whom shall I ask here today? My mother is not here.”"
+  },
+  {
+   "n": 8,
+   "sa": "इति चिन्तयतस्तस्य बहुशस्तत्र नारद ।\nअतिदीनं तरोर्मूले भानुरस्ताचलं गतः ॥",
+   "hi": "हे नारद, वृक्ष की जड़ में अत्यंत दीन होकर वह इस प्रकार बार-बार सोचता रहा, और इतने में सूर्य अस्ताचल को चला गया।",
+   "en": "O Narada, as he sat most wretched at the foot of a tree, thinking thus again and again, the sun went down behind the western mountain.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 9,
+   "sa": "एतस्मिन्नेव समये कश्चिन्माहेश्वरो नरः ।\nसहोपहारानादाय नगराद् बहिरभ्यगात् ॥",
+   "hi": "उसी समय महेश्वर का कोई भक्त पूजा की भेंट-सामग्री लेकर नगर से बाहर आया।",
+   "en": "At that very time a certain man, a devotee of Maheshvara, came out of the city carrying offerings."
+  },
+  {
+   "n": 10,
+   "sa": "नानाविधान्महादिव्यान्स्वजनैः परिवारितः ।\nसमभ्यर्चितुमीशानं शिवरात्रावुपोषितः ॥",
+   "hi": "वे भेंटें अनेक प्रकार की और अत्यंत दिव्य थीं। अपने स्वजनों से घिरा हुआ, शिवरात्रि का उपवास किए हुए, वह ईशान की पूजा करने के लिए आया था।",
+   "en": "The offerings were of many kinds and most splendid. Surrounded by his kinsmen and fasting on Shivaratri, he had come to worship Ishana."
+  },
+  {
+   "n": 11,
+   "sa": "शिवालयं प्रविश्याथ स भक्तः शिवसक्तधीः ।\nयथोचितं सुचित्तेन पूजयामास शङ्करम् ॥",
+   "hi": "तब शिवालय में प्रवेश करके, शिव में आसक्त बुद्धि वाले उस भक्त ने शुद्ध चित्त से यथोचित रीति से शंकर की पूजा की।",
+   "en": "Then, entering Shiva's temple, that devotee, whose mind was fixed on Shiva, worshipped Shankara in the proper manner with a pure heart."
+  },
+  {
+   "n": 12,
+   "sa": "पक्वान्नगन्धमाघ्राय यज्ञदत्तात्मजो द्विजः ।\nपितृत्यक्तो मातृहीनः क्षुधितः स तमन्वगात् ॥",
+   "hi": "पके हुए अन्न की सुगंध पाकर यज्ञदत्त का पुत्र वह ब्राह्मण, जिसे पिता ने त्याग दिया था और जो माँ से बिछुड़ा हुआ तथा भूखा था, उसके पीछे-पीछे चला गया।",
+   "en": "Smelling the fragrance of the cooked food, the brahmin son of Yajnadatta, abandoned by his father, parted from his mother, and hungry, followed him."
+  },
+  {
+   "n": 13,
+   "sa": "इदमन्नं मया ग्राह्यं शिवायोपकृतं निशि ।\nसुप्ते शैवजने दैवात्सर्वस्मिन्विविधं महत् ॥",
+   "hi": "“शिव को अर्पित यह अनेक प्रकार का और प्रचुर अन्न मुझे रात में ले लेना चाहिए, जब संयोग से सभी शिवभक्त सो जाएँ।”",
+   "en": "“This varied and plentiful food offered to Shiva I must take at night, when by good fortune all the devotees of Shiva are asleep.”"
+  },
+  {
+   "n": 14,
+   "sa": "इत्याशामवलम्ब्याथ द्वारि शम्भोरुपाविशत् ।\nददर्श च महापूजां तेन भक्तेन निर्मिताम् ॥",
+   "hi": "इसी आशा का सहारा लेकर वह शंभु के द्वार पर बैठ गया और उस भक्त द्वारा की गई महापूजा को देखता रहा।",
+   "en": "Holding to this hope, he sat down at the door of Shambhu and watched the great worship performed by that devotee."
+  },
+  {
+   "n": 15,
+   "sa": "विधाय नृत्यगीतादि भक्ताः सुप्ताः क्षणे यदा ।\nनैवेद्यं स तदादातुं भर्गागारं विवेश ह ॥",
+   "hi": "नृत्य, गीत आदि करके जब भक्त क्षण भर में सो गए, तब वह नैवेद्य लेने के लिए शिव के गर्भगृह में घुसा।",
+   "en": "When the devotees, having finished their dancing, singing and the rest, fell asleep in a moment, he entered the sanctuary of Shiva to take the food offering."
+  },
+  {
+   "n": 16,
+   "sa": "दीपं मन्दप्रभं दृष्ट्वा पक्वान्नवीक्षणाय सः ।\nनिजचैलाञ्चलाद्वर्तिं कृत्वा दीपं प्रकाश्य च ॥",
+   "hi": "दीपक का प्रकाश मंद देखकर, पके हुए अन्न को देखने के लिए उसने अपने वस्त्र के छोर से बत्ती बनाई और दीपक को प्रज्वलित कर दिया।",
+   "en": "Seeing that the lamp burned dimly, in order to see the cooked food he made a wick from the edge of his own cloth and brightened the lamp."
+  },
+  {
+   "n": 17,
+   "sa": "यज्ञदत्तात्मजः सोऽथ शिवनैवेद्यमादरात् ।\nजग्राह सहसा प्रीत्या पक्वान्नं बहुशस्ततः ॥",
+   "hi": "तब यज्ञदत्त के उस पुत्र ने बड़े चाव और प्रसन्नता से झटपट शिव का नैवेद्य, बहुत-सा पका हुआ अन्न, उठा लिया।",
+   "en": "Then that son of Yajnadatta eagerly and gladly snatched up Shiva's food offering, a great quantity of cooked food."
+  },
+  {
+   "n": 18,
+   "sa": "ततः पक्वान्नमादाय त्वरितं गच्छतो बहिः ।\nतस्य पादतलाघातात्प्रसुप्तः कोऽप्यबुध्यत ॥",
+   "hi": "फिर पका हुआ अन्न लेकर जब वह जल्दी-जल्दी बाहर जा रहा था, तब उसके पैर के तलवे की ठोकर से कोई सोया हुआ व्यक्ति जाग उठा।",
+   "en": "Then, as he was hurrying out with the cooked food, someone who lay asleep was woken by a blow from the sole of his foot."
+  },
+  {
+   "n": 19,
+   "sa": "कोऽयं कोऽयं त्वरापन्नो गृह्यतां गृह्यतामसौ ।\nइति चुक्रोश स जनो गिरा भयमहोच्चया ॥",
+   "hi": "“यह कौन है? हड़बड़ी में भागता हुआ यह कौन है? पकड़ो इसे, पकड़ो!” इस प्रकार वह व्यक्ति भय से भरी ऊँची आवाज़ में चिल्लाया।",
+   "en": "“Who is this? Who is this man in such haste? Seize him, seize him!” Thus that man cried out in a voice loud with fear."
+  },
+  {
+   "n": 20,
+   "sa": "यावद्भयात्समागत्य तावत्स पुररक्षकैः ।\nपलायमानो निहतः क्षणादन्धत्वमागतः ॥",
+   "hi": "वह भय से भाग ही रहा था कि इतने में नगररक्षक आ पहुँचे और उन्होंने भागते हुए उसे मार गिराया; क्षण भर में वह अंधकार में डूब गया।",
+   "en": "While he was fleeing in fear, the town guards came up and struck him down as he ran; in an instant he was plunged into blindness."
+  },
+  {
+   "n": 21,
+   "sa": "अभक्षयच्च नैवेद्यं यज्ञदत्तात्मजो मुने ।\nशिवानुग्रहतो नूनं भाविपुण्यबलान्न सः ॥",
+   "hi": "हे मुनि, यज्ञदत्त के उस पुत्र ने वह नैवेद्य नहीं खाया; निश्चय ही यह शिव की कृपा से और भावी पुण्य के बल से हुआ।",
+   "en": "O sage, the son of Yajnadatta did not eat the food offering; surely this was by the grace of Shiva and by the strength of merit yet to come."
+  },
+  {
+   "n": 22,
+   "sa": "मृतो बद्धः समागत्य पाशमुद्गरपाणिभिः ।\nनिनीषुभिः संयमनीं याम्यैः स विकटैर्भटैः ॥",
+   "hi": "मरने पर, हाथों में पाश और मुद्गर लिए यम के विकराल सैनिक आए और उसे संयमनी पुरी ले जाने की इच्छा से उन्होंने उसे बाँध लिया।",
+   "en": "When he was dead, the dreadful soldiers of Yama came with nooses and hammers in their hands and bound him, wishing to lead him to Samyamani."
+  },
+  {
+   "n": 23,
+   "sa": "तावत्पारिषदाः प्राप्ताः किङ्किणीजालमालिनः ।\nदिव्यं विमानमादाय तं नेतुं शूलपाणयः ॥",
+   "hi": "इतने में घुँघरुओं की लड़ियों की माला पहने और हाथ में त्रिशूल लिए शिव के पार्षद, उसे ले जाने के लिए दिव्य विमान लेकर आ पहुँचे।",
+   "en": "Just then Shiva's attendants arrived, garlanded with strings of small bells and with tridents in hand, bringing a divine aerial chariot to carry him away."
+  },
+  {
+   "n": 24,
+   "sa": "मुञ्चतैनं द्विजं याम्या गणाः परमधार्मिकम् ।\nदण्डयोग्यो न विप्रोऽसौ दग्धः सर्वाघसञ्चयः ॥",
+   "hi": "हे यम के गणो, इस परम धार्मिक ब्राह्मण को छोड़ दो। यह ब्राह्मण दंड के योग्य नहीं है; इसके सारे पापों का संचय जल चुका है।",
+   "en": "O attendants of Yama, release this supremely righteous brahmin. This brahmin does not deserve punishment; his whole store of sins has been burnt away.",
+   "speaker_sa": "शिवगणा ऊचुः",
+   "speaker_hi": "शिवगणों ने कहा",
+   "speaker_en": "Shiva's attendants said"
+  },
+  {
+   "n": 25,
+   "sa": "इत्याकर्ण्यवचस्ते हि यमराजगणास्ततः ।\nमहादेवगणानाहुर्बभूवुश्चकिता भृशम् ॥",
+   "hi": "यह वचन सुनकर यमराज के वे गण अत्यंत चकित हो गए और फिर महादेव के गणों से बोले।",
+   "en": "Hearing these words, the attendants of King Yama were greatly astonished, and then they spoke to the attendants of Mahadeva."
+  },
+  {
+   "n": 26,
+   "sa": "शम्भोर्गणानथालोक्य भीतैस्तैर्यमकिङ्करैः ।\nअवादि प्रणतैरित्थं दुर्वृत्तोऽयं गणा द्विजः ॥",
+   "hi": "शंभु के गणों को देखकर डरे हुए उन यमकिंकरों ने प्रणाम करके इस प्रकार कहा: “हे गणो, यह ब्राह्मण दुराचारी है।”",
+   "en": "Seeing the attendants of Shambhu, those servants of Yama, frightened and bowing low, spoke thus: “O attendants, this brahmin is a man of evil conduct.”"
+  },
+  {
+   "n": 27,
+   "sa": "कुलाचारं प्रतीर्य्यैष पित्रोर्वाक्यपराङ्मुखः ।\nसत्यशौचपरिभ्रष्टः सन्ध्यास्नानविवर्जितः ॥",
+   "hi": "इसने कुल के आचार का उल्लंघन किया, माता-पिता के वचनों से मुँह मोड़ा, सत्य और शौच से भ्रष्ट हुआ, और संध्या तथा स्नान को छोड़ दिया।",
+   "en": "He transgressed the customs of his family, turned away from the words of his parents, fell from truth and purity, and gave up the twilight prayers and bathing.",
+   "speaker_sa": "यमगणा ऊचुः",
+   "speaker_hi": "यमगणों ने कहा",
+   "speaker_en": "Yama's attendants said"
+  },
+  {
+   "n": 28,
+   "sa": "आस्तां दूरेऽस्य कर्माणि शिवनिर्माल्यलङ्घकः ।\nप्रत्यक्षतोऽत्र वीक्षध्वमस्पृश्योऽयं भवादृशाम् ॥",
+   "hi": "इसके अन्य कर्मों की बात तो दूर रहे, यह शिव के निर्माल्य का उल्लंघन करने वाला है। आप यहाँ प्रत्यक्ष देख लीजिए; आप जैसों के लिए यह अस्पृश्य है।",
+   "en": "Let his other deeds be set aside; he is one who has violated the nirmalya of Shiva. See it here with your own eyes; for those like you he is not to be touched."
+  },
+  {
+   "n": 29,
+   "sa": "शिवनिर्माल्यभोक्तारः शिवनिर्माल्यलङ्घकाः ।\nशिवनिर्माल्यदातारः स्पर्शस्तेषां ह्यपुण्यकृत् ॥",
+   "hi": "जो शिव का निर्माल्य खाते हैं, जो शिव के निर्माल्य को लाँघते हैं और जो शिव का निर्माल्य दूसरों को देते हैं, उनका स्पर्श पाप उत्पन्न करने वाला होता है।",
+   "en": "Those who eat Shiva's nirmalya, those who step over Shiva's nirmalya, and those who give Shiva's nirmalya away: the touch of such people brings demerit."
+  },
+  {
+   "n": 30,
+   "sa": "विषमालोक्य वा पेयं श्रेयो वा स्पर्शनं परम् ।\nसेवितव्यं शिवस्वं न प्राणैः कण्ठगतैरपि ॥",
+   "hi": "जान-बूझकर विष पी लेना अच्छा है, या उसे छू लेना भी अच्छा है; परंतु प्राण कंठ में आ जाएँ तब भी शिव की संपत्ति का उपभोग नहीं करना चाहिए।",
+   "en": "Better to drink poison knowingly, or better to touch it; but what belongs to Shiva must not be used, even when one's life-breath has risen to the throat."
+  },
+  {
+   "n": 31,
+   "sa": "यूयं प्रमाणं धर्मेषु यथा न च तथा वयम् ।\nअस्ति चेद्धर्मलेशोऽस्य गणास्तं श‍ृणुमो वयम् ॥",
+   "hi": "धर्म के विषय में जैसे आप प्रमाण हैं, वैसे हम नहीं हैं। हे गणो, यदि इसमें धर्म का लेश भी हो, तो हम उसे सुनना चाहते हैं।",
+   "en": "You are the authority in matters of dharma in a way that we are not. O attendants, if he has even a trace of merit, we would hear of it."
+  },
+  {
+   "n": 32,
+   "sa": "इत्थं तद्वाक्यमाकर्ण्य याम्यानां शिवकिङ्कराः ।\nस्मृत्वा शिवपदाम्भोजं प्रोचुः पारिषदास्तु तान् ॥",
+   "hi": "यम के दूतों का यह वचन सुनकर शिव के सेवक उन पार्षदों ने शिव के चरणकमलों का स्मरण किया और उनसे कहा।",
+   "en": "Hearing these words of Yama's men, Shiva's servants, the attendants, called to mind the lotus feet of Shiva and spoke to them."
+  },
+  {
+   "n": 33,
+   "sa": "किङ्कराः शिवधर्मा ये सूक्ष्मास्ते तु भवादृशैः ।\nस्थूललक्ष्यैः कथं लक्ष्या लक्ष्या ये सूक्ष्मदृष्टिभिः ॥",
+   "hi": "हे किंकरो, शिव के जो धर्म हैं वे सूक्ष्म हैं। जिन्हें सूक्ष्म दृष्टि वाले ही देख पाते हैं, उन्हें आप जैसे स्थूल दृष्टि वाले कैसे देख सकते हैं?",
+   "en": "O servants, the dharmas of Shiva are subtle. How can those like you, whose sight is gross, perceive what is perceived only by those of subtle vision?",
+   "speaker_sa": "शिवकिङ्करा ऊचुः",
+   "speaker_hi": "शिवकिंकरों ने कहा",
+   "speaker_en": "Shiva's servants said"
+  },
+  {
+   "n": 34,
+   "sa": "अनेनानेनसा कर्म यत्कृतं श‍ृणुतेह तत् ।\nयज्ञदत्तात्मजेनाथ सावधानतया गणाः ॥",
+   "hi": "हे गणो, यज्ञदत्त के इस निष्पाप पुत्र ने यहाँ जो कर्म किया है, उसे अब सावधान होकर सुनो।",
+   "en": "O attendants, listen now attentively to the deed done here by this sinless son of Yajnadatta."
+  },
+  {
+   "n": 35,
+   "sa": "पतन्ती लिङ्गशिरसि दीपच्छाया निवारिता ।\nस्वचैलाञ्चलतोऽनेन दत्त्वा दीपदशां निशि ॥",
+   "hi": "रात में इसने अपने वस्त्र के छोर से दीपक की बत्ती देकर लिंग के शिखर पर पड़ रही दीपक की छाया को हटा दिया।",
+   "en": "At night, by giving a wick for the lamp from the edge of his own cloth, he drove away the shadow of the lamp that was falling on the top of the linga."
+  },
+  {
+   "n": 36,
+   "sa": "अपरोऽपि परो धर्मो जातस्तत्रास्य किङ्कराः ।\nश‍ृण्वतः शिवनामानि प्रसङ्गादपि गृह्यताम् ॥",
+   "hi": "हे किंकरो, वहाँ इसका एक और भी परम धर्म हुआ, इसे जान लो: इसने प्रसंगवश ही सही, शिव के नामों को सुना।",
+   "en": "O servants, another supreme merit also arose for him there, take note of it: he heard the names of Shiva, even if only by chance."
+  },
+  {
+   "n": 37,
+   "sa": "भक्तेन विधिना पूजा क्रियमाणा निरीक्षिता ।\nउपोषितेन भूतायामनेन स्थिरचेतसा ॥",
+   "hi": "चतुर्दशी के दिन उपवास किए हुए इसने स्थिर चित्त से, भक्त द्वारा विधिपूर्वक की जा रही पूजा को देखा।",
+   "en": "Fasting on the fourteenth day, with a steady mind he watched the worship being performed by the devotee according to rule."
+  },
+  {
+   "n": 38,
+   "sa": "शिवलोकमयं ह्यद्य गन्तास्माभिः सहैव तु ।\nकञ्चित्कालं महाभोगान्करिष्यति शिवानुगः ॥",
+   "hi": "यह आज हमारे साथ ही शिवलोक को जाएगा। शिव का अनुचर बनकर यह कुछ समय तक महान भोगों का उपभोग करेगा।",
+   "en": "Today he will go to the world of Shiva along with us. As a follower of Shiva he will enjoy great pleasures for some time."
+  },
+  {
+   "n": 39,
+   "sa": "कलिङ्गराजो भविता ततो निर्धूतकल्मषः ।\nएष द्विजवरो नूनं शिवप्रियतरो यतः ॥",
+   "hi": "उसके बाद पापों से मुक्त होकर यह कलिंग का राजा बनेगा, क्योंकि यह श्रेष्ठ ब्राह्मण निश्चय ही शिव को अत्यंत प्रिय है।",
+   "en": "After that, with his sins shaken off, he will become the king of Kalinga, for this excellent brahmin is surely most dear to Shiva."
+  },
+  {
+   "n": 40,
+   "sa": "अन्यत्किञ्चिन्न वक्तव्यं यूयं यात यथागतम् ।\nयमदूताः स्वलोकं तु सुप्रसन्नेन चेतसा ॥",
+   "hi": "और कुछ कहने की आवश्यकता नहीं है। हे यमदूतो, तुम जैसे आए थे वैसे ही प्रसन्न मन से अपने लोक को लौट जाओ।",
+   "en": "Nothing more need be said. O messengers of Yama, go back to your own world as you came, with a contented mind."
+  },
+  {
+   "n": 41,
+   "sa": "इत्याकर्ण्य वचस्तेषां यमदूता मुनीश्वर ।\nयथागतं ययुः सर्वे यमलोकं पराङ्मुखाः ॥",
+   "hi": "हे मुनीश्वर, उनका यह वचन सुनकर सभी यमदूत मुँह फेरकर, जैसे आए थे वैसे ही यमलोक को चले गए।",
+   "en": "O lord of sages, hearing their words, all the messengers of Yama turned back and went to Yama's world as they had come.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 42,
+   "sa": "सर्वं निवेदयामासुः शमनाय गणा मुने ।\nतद्वृत्तमादितः प्रोक्तं शम्भुदूतैश्च धर्मतः ॥",
+   "hi": "हे मुनि, उन गणों ने यमराज को सब कुछ निवेदन कर दिया, वह सारा वृत्तांत आरंभ से और वह भी जो शंभु के दूतों ने धर्म के विषय में कहा था।",
+   "en": "O sage, the attendants reported everything to Yama, the whole account from the beginning and what Shambhu's messengers had said concerning dharma."
+  },
+  {
+   "n": 43,
+   "sa": "सर्वे श‍ृणुत मद्वाक्यं सावधानतया गणाः ।\nतदेव प्रीत्या कुरुत मच्छासनपुरःसरम् ॥",
+   "hi": "हे गणो, तुम सब मेरा वचन सावधान होकर सुनो, और मेरी आज्ञा के अनुसार प्रसन्नतापूर्वक वैसा ही करो।",
+   "en": "O attendants, all of you listen attentively to my words, and do exactly that gladly, in accordance with my command.",
+   "speaker_sa": "धर्मराज उवाच",
+   "speaker_hi": "धर्मराज ने कहा",
+   "speaker_en": "Dharmaraja said"
+  },
+  {
+   "n": 44,
+   "sa": "ये त्रिपुण्ड्रधरा लोके विभूत्या सितया गणाः ।\nते सर्वे परिहर्तव्या नानेतव्याः कदाचन ॥",
+   "hi": "हे गणो, संसार में जो लोग श्वेत भस्म से त्रिपुंड्र धारण करते हैं, उन सबको छोड़ देना चाहिए; उन्हें कभी यहाँ नहीं लाना चाहिए।",
+   "en": "O attendants, those in the world who wear the Tripundra mark in white ash are all to be left alone; they are never to be brought here."
+  },
+  {
+   "n": 45,
+   "sa": "उद्धूलनकरा ये हि विभूत्या सितया गणाः ।\nते सर्वे परिहर्तव्या नानेतव्याः कदाचन ॥",
+   "hi": "हे गणो, जो लोग श्वेत भस्म को अपने शरीर पर मलते हैं, उन सबको छोड़ देना चाहिए; उन्हें कभी यहाँ नहीं लाना चाहिए।",
+   "en": "O attendants, those who dust their bodies with white ash are all to be left alone; they are never to be brought here."
+  },
+  {
+   "n": 46,
+   "sa": "शिववेशतया लोके येन केनापि हेतुना ।\nते सर्वे परिहर्तव्या नानेतव्याः कदाचन ॥",
+   "hi": "संसार में जो लोग किसी भी कारण से शिव का वेश धारण किए हुए हैं, उन सबको छोड़ देना चाहिए; उन्हें कभी यहाँ नहीं लाना चाहिए।",
+   "en": "Those in the world who, for whatever reason, are in the guise of Shiva are all to be left alone; they are never to be brought here."
+  },
+  {
+   "n": 47,
+   "sa": "ये रुद्राक्षधरा लोके जटाधारिण एव ये ।\nते सर्वे परिहर्तव्या नानेतव्याः कदाचन ॥",
+   "hi": "संसार में जो लोग रुद्राक्ष धारण करते हैं और जो जटा धारण करते हैं, उन सबको छोड़ देना चाहिए; उन्हें कभी यहाँ नहीं लाना चाहिए।",
+   "en": "Those in the world who wear rudraksha beads and those who wear matted hair are all to be left alone; they are never to be brought here."
+  },
+  {
+   "n": 48,
+   "sa": "उपजीवनहेतोश्च शिववेशधरा हि ये ।\nते सर्वे परिहर्तव्या नानेतव्याः कदाचन ॥",
+   "hi": "जो लोग जीविका के लिए भी शिव का वेश धारण करते हैं, उन सबको छोड़ देना चाहिए; उन्हें कभी यहाँ नहीं लाना चाहिए।",
+   "en": "Those who wear the guise of Shiva even for the sake of a livelihood are all to be left alone; they are never to be brought here."
+  },
+  {
+   "n": 49,
+   "sa": "दम्भेनापि छलेनापि शिववेशधरा हि ये ।\nते सर्वे परिहर्तव्या नानेतव्याः कदाचन ॥",
+   "hi": "जो लोग दंभ से या छल से भी शिव का वेश धारण करते हैं, उन सबको छोड़ देना चाहिए; उन्हें कभी यहाँ नहीं लाना चाहिए।",
+   "en": "Those who wear the guise of Shiva even out of hypocrisy or deceit are all to be left alone; they are never to be brought here."
+  },
+  {
+   "n": 50,
+   "sa": "एवमाज्ञापयामास स यमो निजकिङ्करान् ।\nमत्वा तथेति ते सर्वे तूष्णीमासञ्छुचिस्मिताः ॥",
+   "hi": "इस प्रकार यम ने अपने किंकरों को आज्ञा दी। “ऐसा ही हो” मानकर वे सब उज्ज्वल मुस्कान के साथ चुप हो गए।",
+   "en": "Thus Yama commanded his servants. Accepting it with “So be it,” they all fell silent, smiling brightly."
+  },
+  {
+   "n": 51,
+   "sa": "पार्षदैर्यमदूतेभ्यो मोचितस्त्विति स द्विजः ।\nशिवलोकं जगामाशु तैर्गणैः शुचिमानसः ॥",
+   "hi": "इस प्रकार पार्षदों द्वारा यमदूतों से छुड़ाया गया वह ब्राह्मण शुद्ध मन वाला होकर उन गणों के साथ शीघ्र शिवलोक को चला गया।",
+   "en": "Thus freed from Yama's messengers by the attendants, that brahmin, pure in mind, went swiftly to the world of Shiva with those attendants.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 52,
+   "sa": "तत्र भुक्त्वाखिलान्भोगान्संसेव्य च शिवाशिवौ ।\nअरिन्दमस्य तनयः कलिङ्गाधिपतेरभूत् ॥",
+   "hi": "वहाँ सभी भोगों को भोगकर और शिव तथा पार्वती की सेवा करके वह कलिंग के राजा अरिंदम का पुत्र हुआ।",
+   "en": "Having enjoyed every pleasure there and served Shiva and Parvati, he was born as the son of Arindama, the lord of Kalinga."
+  },
+  {
+   "n": 53,
+   "sa": "दम इत्यभिधानोऽभूच्छिवसेवापरायणः ।\nबालोऽपि शिशुभिः साकं शिवभक्तिं चकार सः ॥",
+   "hi": "उसका नाम दम हुआ और वह शिव की सेवा में तत्पर रहता था। बालक होते हुए भी वह दूसरे बच्चों के साथ शिव की भक्ति करता था।",
+   "en": "He was named Dama and was devoted to the service of Shiva. Even as a child, he practised devotion to Shiva together with other children."
+  },
+  {
+   "n": 54,
+   "sa": "क्रमाद्राज्यमवापाथ पितर्युपरते युवा ।\nप्रीत्या प्रवर्तयामास शिवधर्मांश्च सर्वशः ॥",
+   "hi": "समय आने पर, पिता के देहांत के बाद युवावस्था में उसे राज्य मिला, और उसने प्रेमपूर्वक सब ओर शिव के धर्मों का प्रचार किया।",
+   "en": "In due course, when his father had passed away, he obtained the kingdom as a young man, and he gladly spread the dharmas of Shiva everywhere."
+  },
+  {
+   "n": 55,
+   "sa": "नान्यं धर्मं स जानाति दुर्दमो भूपतिर्दमः ।\nशिवालयेषु सर्वेषु दीपदानादृते द्विज ॥",
+   "hi": "हे ब्राह्मण, वह दुर्जेय राजा दम सभी शिवालयों में दीपदान के सिवा और कोई धर्म नहीं जानता था।",
+   "en": "O brahmin, that indomitable King Dama knew no dharma other than the offering of lamps in all the temples of Shiva."
+  },
+  {
+   "n": 56,
+   "sa": "ग्रामाधीशान्समाहूय सर्वान्स विषयस्थितान् ।\nइत्थमाज्ञापयामास दीपा देयाः शिवालये ॥",
+   "hi": "अपने राज्य में रहने वाले सभी ग्रामाधीशों को बुलाकर उसने इस प्रकार आज्ञा दी: “शिवालय में दीप दिए जाएँ।”",
+   "en": "Summoning all the village heads living in his realm, he commanded them thus: “Lamps are to be offered in the temple of Shiva.”"
+  },
+  {
+   "n": 57,
+   "sa": "अन्यथा सत्यमेवेदं स मे दण्ड्यो भविष्यति ।\nदीपदानाच्छिवस्तुष्टो भवतीति श्रुतीरितम् ॥",
+   "hi": "“नहीं तो, यह सत्य ही है, वह मेरे द्वारा दंडित होगा। दीपदान से शिव प्रसन्न होते हैं, ऐसा श्रुति में कहा गया है।”",
+   "en": "“Otherwise, and this is the truth, that man will be punished by me. Shiva is pleased by the offering of lamps; so the Shruti declares.”"
+  },
+  {
+   "n": 58,
+   "sa": "यस्य यस्याभितो ग्रामं यावन्तश्च शिवालयाः ।\nतत्र तत्र सदा दीपो द्योतनीयोऽविचारितम् ॥",
+   "hi": "“जिस-जिसके गाँव के आसपास जितने भी शिवालय हों, वहाँ-वहाँ बिना कुछ सोचे-विचारे सदा दीपक जलाया जाए।”",
+   "en": "“However many temples of Shiva there are around each man's village, in every one of them a lamp must always be lit, without hesitation.”"
+  },
+  {
+   "n": 59,
+   "sa": "ममाज्ञाभङ्गदोषेण शिरश्छेत्स्याम्यसंशयम् ।\nइति तद्भयतो दीपा दीप्ताः प्रतिशिवालयम् ॥",
+   "hi": "“मेरी आज्ञा भंग करने के दोष पर मैं निःसंदेह सिर काट दूँगा।” इस प्रकार उसके भय से हर शिवालय में दीप जलने लगे।",
+   "en": "“For the offence of breaking my command I shall cut off the head, without doubt.” Thus, out of fear of him, lamps were lit in every temple of Shiva."
+  },
+  {
+   "n": 60,
+   "sa": "अनेनैव स धर्मेण यावज्जीवं दमो नृपः ।\nधर्मर्द्धिं महतीं प्राप्य कालधर्मवशं गतः ॥",
+   "hi": "इसी धर्म का जीवन भर पालन करते हुए राजा दम ने धर्म की महान समृद्धि प्राप्त की और फिर वह काल के वश में चला गया।",
+   "en": "Following this very dharma for as long as he lived, King Dama gained great abundance of dharma and then passed under the sway of Time."
+  },
+  {
+   "n": 61,
+   "sa": "स दीपवासनायोगाद् बहून्दीपान्प्रदीप्य वै ।\nअलकायाः पतिरभूद्रत्नदीपशिखाश्रयः ॥",
+   "hi": "दीप के उस संस्कार के योग से बहुत-से दीप जलाकर वह अलका का स्वामी बना, जो रत्नमय दीपों की शिखाओं का आश्रय है।",
+   "en": "By the force of that impression of the lamp, having lit many lamps, he became the lord of Alaka, the abode of the flames of jewelled lamps."
+  },
+  {
+   "n": 62,
+   "sa": "एवं फलति कालेन शिवेऽल्पमपि यत्कृतम् ।\nइति ज्ञात्वा शिवे कार्यं भजनं सुसुखार्थिभिः ॥",
+   "hi": "इस प्रकार शिव के लिए किया गया थोड़ा-सा कर्म भी समय आने पर फल देता है। यह जानकर उत्तम सुख चाहने वालों को शिव का भजन करना चाहिए।",
+   "en": "Thus even a little done for Shiva bears fruit in time. Knowing this, those who seek the highest happiness should worship Shiva."
+  },
+  {
+   "n": 63,
+   "sa": "क्व स दीक्षितदायादः सर्वधर्मारतिः सदा ।\nशिवालये दैवयोगाद्यातश्चोरयितुं वसु ॥\nस्वार्थदीपदशोद्योतलिङ्गमौलितमोहरः ॥",
+   "hi": "कहाँ तो दीक्षित का वह पुत्र, जिसकी किसी भी धर्म में कभी रुचि नहीं थी, जो संयोगवश शिवालय में धन चुराने गया था और जिसने अपने स्वार्थ के लिए जलाई दीपक की बत्ती के प्रकाश से लिंग के शिखर का अंधकार दूर किया,",
+   "en": "How far apart are these: that heir of the Dikshita, who never took delight in any dharma, who by chance went to a temple of Shiva to steal goods, and who, with the light of a lamp wick lit for his own purpose, removed the darkness from the crown of the linga;"
+  },
+  {
+   "n": 64,
+   "sa": "कलिङ्गविषये राज्यं प्राप्तो धर्मरतिं सदा ।\nशिवालये समुद्दीप्य दीपान्प्राग्वासनोदयात् ॥",
+   "hi": "जिसने कलिंग देश का राज्य पाया, जिसकी सदा धर्म में प्रीति रही और जो पूर्व संस्कार के जागने से शिवालयों में दीप जलवाता रहा,",
+   "en": "who obtained the kingdom in the land of Kalinga, ever delighting in dharma, and had lamps lit in the temples of Shiva through the awakening of his former impressions;"
+  },
+  {
+   "n": 65,
+   "sa": "क्वैषा दिक्पालपदवी मुनीश्वर विलोकय ।\nमनुष्यधर्मिणानेन साम्प्रतं येह भुज्यते ॥",
+   "hi": "और कहाँ यह दिक्पाल की पदवी! हे मुनीश्वर, देखो, मनुष्य के धर्म वाला वही अब यहाँ इस पदवी का उपभोग कर रहा है।",
+   "en": "and this rank of a guardian of the quarters! Behold, O lord of sages, it is now enjoyed here by him who was of human nature."
+  },
+  {
+   "n": 66,
+   "sa": "इति प्रोक्तं गुणनिधेर्यज्ञदत्तात्मजस्य हि ।\nचरितं शिवसन्तोषं श‍ृण्वतां सर्वकामदम् ॥",
+   "hi": "इस प्रकार यज्ञदत्त के पुत्र गुणनिधि का चरित्र कहा गया, जो शिव को संतुष्ट करने वाला और सुनने वालों की सभी कामनाओं को पूर्ण करने वाला है।",
+   "en": "Thus has been told the story of Gunanidhi, the son of Yajnadatta, which pleases Shiva and grants every desire to those who hear it."
+  },
+  {
+   "n": 67,
+   "sa": "सर्वदेवशिवेनासौ सखित्वं च यथेयिवान् ।\nतदप्येकमना भूत्वा श‍ृणु तात ब्रवीमि ते ॥",
+   "hi": "और जिस प्रकार उसने सब देवताओं के स्वामी शिव के साथ मित्रता प्राप्त की, हे तात, वह भी एकाग्र मन से सुनो; मैं तुम्हें बताता हूँ।",
+   "en": "And how he came to gain friendship with Shiva, the lord of all the gods, listen to that also with an undivided mind, dear one; I shall tell you."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

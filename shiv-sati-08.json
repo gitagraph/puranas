@@ -1,0 +1,363 @@
+{
+ "chapter": 8,
+ "title_sa": "वसन्तस्वरूपवर्णनम्",
+ "title_hi": "वसन्त के स्वरूप का वर्णन",
+ "title_en": "The Description of Vasanta's Form",
+ "summary_hi": "नारद के पूछने पर ब्रह्मा बताते हैं कि शिव की फटकार से दुखी होकर उन्होंने दक्ष आदि पुत्रों से शिव के विवाह का उपाय करने को कहा और कामदेव को रति सहित शिव को मोहित करने का आदेश दिया। ब्रह्मा के निःश्वास से वसन्त उत्पन्न हुआ, जिसे उन्होंने काम का सहचर बनाया, और काम शिव के स्थान की ओर चल पड़ा।",
+ "summary_en": "At Narada's request, Brahma relates how, pained by Shiva's rebuke, he asked Daksha and his other sons to find a way for Shiva to take a wife, and commanded Kama, with Rati, to enchant Shiva. From Brahma's sigh Vasanta was born, whom he appointed as Kama's companion, and Kama set out for the place where Shiva had gone.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "इत्याकर्ण्य वचस्तस्य ब्रह्मणो हि प्रजापतेः ।\nप्रसन्नमानसो भूत्वा तं प्रोवाच स नारदः ॥",
+   "hi": "प्रजापति ब्रह्मा के ये वचन सुनकर नारद प्रसन्नचित्त हो गए और उनसे बोले।",
+   "en": "Having heard these words of Brahma, the Prajapati, Narada became glad at heart and spoke to him.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 2,
+   "sa": "ब्रह्मन् विधे महाभाग विष्णुशिष्य महामते ।\nधन्यस्त्वं शिवभक्तो हि परतत्त्वप्रदर्शकः ॥",
+   "hi": "हे ब्रह्मन्! हे विधाता! हे महाभाग! हे विष्णु के शिष्य! हे महामति! आप धन्य हैं, क्योंकि आप शिव के भक्त और परम तत्त्व को दिखाने वाले हैं।",
+   "en": "O Brahma, O Creator, most fortunate one, disciple of Vishnu, of great wisdom! You are blessed, for you are a devotee of Shiva and a revealer of the supreme truth.",
+   "speaker_sa": "नारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 3,
+   "sa": "श्राविता सुकथा दिव्या शिवभक्तिविवर्धिनी ।\nअरुन्धत्यास्तथा तस्याः स्वरूपायाः परे भवे ॥",
+   "hi": "आपने शिवभक्ति को बढ़ाने वाली दिव्य और सुन्दर कथा सुनाई, जो अरुन्धती की और दूसरे जन्म में उसके अपने स्वरूप की थी।",
+   "en": "You have related the divine and beautiful story that increases devotion to Shiva, the story of Arundhati and of her own form in her other birth."
+  },
+  {
+   "n": 4,
+   "sa": "इदानीं ब्रूहि धर्मज्ञ पवित्रं चरितं परम् ।\nशिवस्य परपापघ्नं मङ्गलप्रदमुत्तमम् ॥",
+   "hi": "हे धर्मज्ञ! अब शिव का वह परम पवित्र चरित्र कहिए, जो बड़े-बड़े पापों का नाश करने वाला, मंगल देने वाला और उत्तम है।",
+   "en": "Now, O knower of dharma, tell the supremely holy story of Shiva, which destroys great sins, bestows auspiciousness and is most excellent."
+  },
+  {
+   "n": 5,
+   "sa": "गृहीतदारे कामे च हृष्टे तेषु गतेषु च ।\nसन्ध्यायां किं तपस्तप्तुं गतायामभवत्ततः ॥",
+   "hi": "जब काम ने पत्नी ग्रहण कर ली और वह प्रसन्न हो गया, जब वे सब चले गए और सन्ध्या तपस्या करने चली गई, तब उसके बाद क्या हुआ?",
+   "en": "When Kama had taken a wife and was delighted, when they had all departed and Sandhya had gone to perform penance, what happened then?"
+  },
+  {
+   "n": 6,
+   "sa": "इति श्रुत्वा वचस्तस्य ऋषेर्वै भावितात्मनः ।\nसुप्रसन्नतरो भूत्वा ब्रह्मा वचनमब्रवीत् ॥",
+   "hi": "शुद्ध अन्तःकरण वाले उन ऋषि के ये वचन सुनकर ब्रह्मा और भी अधिक प्रसन्न हुए और यह वचन बोले।",
+   "en": "Having heard these words of the sage of purified soul, Brahma became even more pleased and spoke.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 7,
+   "sa": "श‍ृणु नारद विप्रेन्द्र तदेव चरितं शुभम् ।\nशिवलीलान्वितं भक्त्या धन्यस्त्वं शिवसेवकः ॥",
+   "hi": "हे नारद! हे विप्रश्रेष्ठ! शिव की लीला से युक्त उसी शुभ चरित्र को भक्तिपूर्वक सुनो। तुम धन्य हो, तुम शिव के सेवक हो।",
+   "en": "O Narada, best of Brahmins, listen with devotion to that auspicious story, filled with the divine play of Shiva. You are blessed, a servant of Shiva.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 8,
+   "sa": "अहं विमोहितस्तात यदैवान्तर्हितः पुरा ।\nअचिन्तयं सदाहं तच्छम्भुवाक्यविषार्दितः ॥",
+   "hi": "हे तात! पूर्वकाल में जब शिव अन्तर्धान हो गए, तब मैं मोहित हो गया और शम्भु के वचनरूपी विष से पीड़ित होकर सदा उसी का चिन्तन करता रहा।",
+   "en": "Dear one, long ago, when Shiva vanished, I was deluded, and tormented by the poison of Shambhu's words I brooded over it constantly."
+  },
+  {
+   "n": 9,
+   "sa": "चिन्तयित्वा चिरं चित्ते शिवमायाविमोहितः ।\nशिवे चेर्ष्यामकार्षं हि तच्छृणुष्व वदामि ते ॥",
+   "hi": "शिव की माया से मोहित होकर मैंने मन में बहुत देर तक विचार किया और शिव से ईर्ष्या करने लगा। वह सुनो, मैं तुम्हें बताता हूँ।",
+   "en": "Deluded by Shiva's maya, I pondered long in my mind and came to feel envy toward Shiva. Listen to that; I shall tell you."
+  },
+  {
+   "n": 10,
+   "sa": "अथाहमगमं तत्र यत्र दक्षादयः स्थिताः ।\nसरतिं मदनं दृष्ट्वा समदोऽहं हि किञ्चन ॥",
+   "hi": "तब मैं वहाँ गया जहाँ दक्ष आदि स्थित थे। रति सहित कामदेव को देखकर मैं कुछ मदयुक्त हो गया।",
+   "en": "Then I went to where Daksha and the others were. Seeing Madana together with Rati, I became somewhat elated."
+  },
+  {
+   "n": 11,
+   "sa": "दक्षमाभाष्य सुप्रीत्या परान्पुत्रांश्च नारद ।\nअवोचं वचनं सोऽहं शिवमायाविमोहितः ॥",
+   "hi": "हे नारद! दक्ष और दूसरे पुत्रों को बड़े प्रेम से सम्बोधित करके, शिव की माया से मोहित मैंने यह वचन कहा।",
+   "en": "O Narada, addressing Daksha and my other sons with great affection, I, deluded by Shiva's maya, spoke these words."
+  },
+  {
+   "n": 12,
+   "sa": "हे दक्ष हे मरीच्याद्याः सुताः श‍ृणुत मद्वचः ।\nश्रुत्वोपायं विधेयं हि मम कष्टापनुत्तये ॥",
+   "hi": "हे दक्ष! हे मरीचि आदि पुत्रो! मेरा वचन सुनो। उसे सुनकर मेरे कष्ट को दूर करने का उपाय करना चाहिए।",
+   "en": "O Daksha, O Marichi and my other sons, hear my words. Having heard them, you must devise a means to remove my distress.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 13,
+   "sa": "कान्ताभिलाषमात्रं मे दृष्ट्वा शम्भुरगर्हयत् ।\nमां च युष्मान्महायोगी धिक्कारं कृतवान्बहु ॥",
+   "hi": "स्त्री के प्रति मेरी अभिलाषा मात्र देखकर शम्भु ने मेरी निन्दा की। उन महायोगी ने मुझे और तुम लोगों को बहुत धिक्कारा।",
+   "en": "Seeing merely my desire for a woman, Shambhu censured me. That great yogi heaped much reproach on me and on you."
+  },
+  {
+   "n": 14,
+   "sa": "तेन दुःखाभितप्तोऽहं लभेऽहं शर्म न क्वचित् ।\nयथा गृह्णातु कान्तां स स यत्नः कार्य एव हि ॥",
+   "hi": "उससे मैं दुःख से सन्तप्त हूँ और मुझे कहीं भी शान्ति नहीं मिलती। जिस प्रकार वे पत्नी ग्रहण करें, वही प्रयत्न करना चाहिए।",
+   "en": "Because of that I am scorched by sorrow and find no peace anywhere. An effort must be made so that he takes a wife."
+  },
+  {
+   "n": 15,
+   "sa": "यथा गृह्णातु कान्तां स सुखी स्यां दुःखवर्जितः ।\nदुर्लभः स तु कामो मे परं मन्ये विचारतः ॥",
+   "hi": "जब वे पत्नी ग्रहण करेंगे, तब मैं दुःख से रहित होकर सुखी हो जाऊँगा। परन्तु विचार करने पर मुझे लगता है कि मेरी यह कामना अत्यन्त दुर्लभ है।",
+   "en": "If he takes a wife, I shall be happy and free of sorrow. Yet on reflection I think this wish of mine is very hard to attain."
+  },
+  {
+   "n": 16,
+   "sa": "कान्ताभिलाषमात्रं मे दृष्ट्वा शम्भुरगर्हयत् ।\nमुनीनां पुरतः कस्मात्स कान्तां सङ्ग्रहीष्यति ॥",
+   "hi": "स्त्री के प्रति मेरी अभिलाषा मात्र देखकर शम्भु ने मुनियों के सामने मेरी निन्दा की। फिर वे स्वयं पत्नी क्यों ग्रहण करेंगे?",
+   "en": "Seeing merely my desire for a woman, Shambhu censured me before the sages. Why then would he himself take a wife?"
+  },
+  {
+   "n": 17,
+   "sa": "का वा नारी त्रिलोकेऽस्मिन् या भवेत्तन्मनःस्थिता ।\nयोगमार्गमवज्ञाप्य तस्य मोहं करिष्यति ॥",
+   "hi": "इस त्रिलोकी में ऐसी कौन-सी नारी है जो उनके मन में बस जाए और उनसे योगमार्ग की अवहेलना कराकर उन्हें मोहित कर दे?",
+   "en": "What woman is there in these three worlds who could dwell in his mind, make him disregard the path of yoga and bring about his delusion?"
+  },
+  {
+   "n": 18,
+   "sa": "मन्मथोऽपि समर्थो नो भविष्यत्यस्य मोहने ।\nनितान्तयोगी रामाणां नामापि सहते न सः ॥",
+   "hi": "उन्हें मोहित करने में कामदेव भी समर्थ नहीं होगा। वे पूर्ण योगी हैं और स्त्रियों का नाम तक सहन नहीं करते।",
+   "en": "Even Manmatha will not be able to enchant him. He is an absolute yogi who cannot bear even the name of women."
+  },
+  {
+   "n": 19,
+   "sa": "परिग्रहं विना चैव हरेण कथयादिना ।\nमध्यमा च भवेत्सृष्टिस्तद्वाचा नान्यवारिता ॥",
+   "hi": "आदिपुरुष हर के पत्नी ग्रहण किए बिना मध्यम सृष्टि कैसे होगी? वह उन्हीं के वचन से रुकी हुई है, किसी और से नहीं।",
+   "en": "Unless Hara, the primal one, takes a wife, how can the intermediate creation come about? It is held back by his word and by nothing else."
+  },
+  {
+   "n": 20,
+   "sa": "भुवि केचिद्भविष्यन्ति मम वध्या महासुराः ।\nवध्याः केचिद्धरेर्नूनं केचिच्छम्भोरुपायतः ॥",
+   "hi": "पृथ्वी पर कुछ महान असुर ऐसे होंगे जो मेरे द्वारा मारे जाने योग्य होंगे, कुछ निश्चय ही हरि के द्वारा और कुछ शम्भु के उपाय से मारे जाने योग्य होंगे।",
+   "en": "On earth there will be some great asuras who are to be slain by me, some surely by Hari, and some through Shambhu's means."
+  },
+  {
+   "n": 21,
+   "sa": "संसारविमुखे शम्भौ तथैकान्तविरागिणि ।\nअस्मादृते न कर्मान्यत् करिष्यति न संशयः ॥",
+   "hi": "यदि शम्भु संसार से विमुख और पूर्णतः विरक्त बने रहेंगे, तो वे इसके सिवा कोई दूसरा कर्म नहीं करेंगे, इसमें सन्देह नहीं है।",
+   "en": "If Shambhu remains averse to worldly life and wholly dispassionate, he will do no work other than this; of that there is no doubt."
+  },
+  {
+   "n": 22,
+   "sa": "इत्युक्त्वा तनयांश्चाहं दक्षादीन् सुनिरीक्ष्य च ।\nसरतिं मदनं तत्र सानन्दमगदं ततः ॥",
+   "hi": "ऐसा कहकर और दक्ष आदि पुत्रों की ओर भली-भाँति देखकर, मैंने वहाँ रति सहित कामदेव से आनन्दपूर्वक कहा।",
+   "en": "Having said this and looked closely at Daksha and my other sons, I then spoke joyfully to Madana, who was there with Rati."
+  },
+  {
+   "n": 23,
+   "sa": "मत्पुत्रवर काम त्वं सर्वथा सुखदायकः ।\nमद्वचः श‍ृणु सुप्रीत्या स्वपत्न्या पितृवत्सल ॥",
+   "hi": "हे काम! मेरे पुत्रों में श्रेष्ठ! तुम सब प्रकार से सुख देने वाले हो। हे पितृभक्त! अपनी पत्नी के साथ प्रेमपूर्वक मेरा वचन सुनो।",
+   "en": "O Kama, best of my sons, you bestow happiness in every way. You who are devoted to your father, listen lovingly to my words together with your wife.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 24,
+   "sa": "अनया सहचारिण्या राजसे त्वं मनोभव ।\nएषा च भवता पत्या युक्ता संशोभते भृशम् ॥",
+   "hi": "हे मनोभव! इस सहचरी के साथ तुम शोभा पाते हो, और यह भी तुम जैसे पति से युक्त होकर अत्यन्त सुशोभित होती है।",
+   "en": "O Manobhava, you shine with this companion, and she too, joined with you as her husband, shines exceedingly."
+  },
+  {
+   "n": 25,
+   "sa": "यथा स्त्रिया हृषीकेशो हरिणा सा यथा रमा ।\nक्षणदा विधुना युक्ता तया युक्तो यथा विधुः ॥",
+   "hi": "जैसे लक्ष्मी से हृषीकेश और हरि से वह रमा शोभित होती हैं, जैसे चन्द्रमा से युक्त रात्रि और रात्रि से युक्त चन्द्रमा शोभित होता है,",
+   "en": "As Hrishikesha shines with Lakshmi and Rama with Hari, as the night shines joined with the moon and the moon joined with the night,"
+  },
+  {
+   "n": 26,
+   "sa": "तथैव युवयोः शोभा दाम्पत्यं च पुरस्कृतम् ।\nअतस्त्वं जगतः केतुर्विश्वकेतुर्भविष्यसि ॥",
+   "hi": "वैसी ही तुम दोनों की शोभा है और तुम्हारा दाम्पत्य सम्मानित है। इसलिए तुम जगत् की ध्वजा, विश्वकेतु बनोगे।",
+   "en": "so is the splendour of you two, and your union as husband and wife is honoured. Therefore you will be the banner of the world, Vishvaketu, the banner of the universe."
+  },
+  {
+   "n": 27,
+   "sa": "जगद्धिताय वत्स त्वं मोहयस्व पिनाकिनाम् ।\nयथाशु सुमनः शम्भुः कुर्याद्दारप्रतिग्रहम् ॥",
+   "hi": "हे वत्स! जगत् के हित के लिए तुम पिनाकधारी शिव को मोहित करो, जिससे शम्भु प्रसन्न मन से शीघ्र पत्नी ग्रहण कर लें।",
+   "en": "For the welfare of the world, my child, enchant the bearer of the Pinaka, so that Shambhu, glad at heart, may soon take a wife."
+  },
+  {
+   "n": 28,
+   "sa": "विजने स्निग्धदेशे तु पर्वतेषु सरःसु च ।\nयत्र यत्र प्रयातीशस्तत्र तत्रानया सह ॥",
+   "hi": "निर्जन स्थान में, रमणीय प्रदेश में, पर्वतों पर और सरोवरों पर, जहाँ-जहाँ ईश्वर जाएँ, वहाँ-वहाँ इस रति के साथ",
+   "en": "In lonely places and pleasant regions, on mountains and by lakes, wherever the Lord goes, there together with her"
+  },
+  {
+   "n": 29,
+   "sa": "मोहय त्वं यतात्मानं वनिताविमुखं हरम् ।\nत्वदृते विद्यते नान्यः कश्चिदस्य विमोहकः ॥",
+   "hi": "तुम मन को वश में रखने वाले और स्त्रियों से विमुख हर को मोहित करो। तुम्हारे सिवा उन्हें मोहित करने वाला दूसरा कोई नहीं है।",
+   "en": "enchant Hara, who is self-controlled and averse to women. Apart from you there is no one who can delude him."
+  },
+  {
+   "n": 30,
+   "sa": "भूते हरे सानुरागे भवतोऽपि मनोभव ।\nशापोपशान्तिर्भविता तस्मादात्महितं कुरु ॥",
+   "hi": "हे मनोभव! जब हर अनुरागयुक्त हो जाएँगे, तब तुम्हारे शाप की भी शान्ति हो जाएगी। इसलिए अपना हित करो।",
+   "en": "O Manobhava, when Hara has become filled with love, your curse too will be allayed. Therefore do what is good for yourself."
+  },
+  {
+   "n": 31,
+   "sa": "सानुरागो वरारोहां यदीच्छति महेश्वरः ।\nतदा भवोऽपि योग्यार्यस्त्वां च सन्तारयिष्यति ॥",
+   "hi": "यदि महेश्वर अनुरागयुक्त होकर किसी सुन्दरी की इच्छा करेंगे, तब वे योग्य और श्रेष्ठ भव तुम्हारा भी उद्धार कर देंगे।",
+   "en": "If Maheshvara, filled with love, desires a fair woman, then Bhava, worthy and noble, will deliver you as well."
+  },
+  {
+   "n": 32,
+   "sa": "तस्माज्जायाद्वितीयस्त्वं यतस्व हरमोहने ।\nविश्वस्य भव केतुस्त्वं मोहयित्वा महेश्वरम् ॥",
+   "hi": "इसलिए तुम अपनी पत्नी को साथ लेकर हर को मोहित करने का प्रयत्न करो। महेश्वर को मोहित करके तुम विश्व की ध्वजा बनो।",
+   "en": "Therefore, with your wife at your side, strive to enchant Hara. Having enchanted Maheshvara, become the banner of the universe."
+  },
+  {
+   "n": 33,
+   "sa": "इति श्रुत्वा वचो मे हि जनकस्य जगत्प्रभोः ।\nउवाच मन्मथस्तथ्यं तदा मां जगतां पतिम् ॥",
+   "hi": "अपने पिता और जगत् के प्रभु मेरे ये वचन सुनकर कामदेव ने तब मुझ जगत्पति से यह सच्ची बात कही।",
+   "en": "Having heard these words of mine, his father and the lord of the world, Manmatha then spoke truthfully to me, the master of the worlds.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 34,
+   "sa": "करिष्येऽहं तव विभो वचनाच्छम्भुमोहनम् ।\nकिं तु योषिन्ममास्त्रं मे तत्कान्तां भगवन् सृज ॥",
+   "hi": "हे प्रभो! आपके कहने से मैं शम्भु को मोहित करूँगा। किन्तु स्त्री ही मेरा अस्त्र है, इसलिए हे भगवन्! आप एक सुन्दरी की रचना कीजिए।",
+   "en": "O Lord, at your word I shall enchant Shambhu. But woman is my weapon; therefore, O Blessed One, create a beautiful woman.",
+   "speaker_sa": "मन्मथ उवाच",
+   "speaker_hi": "कामदेव ने कहा",
+   "speaker_en": "Manmatha said"
+  },
+  {
+   "n": 35,
+   "sa": "मया सम्मोहिते शम्भौ यया तस्यानुमोहनम् ।\nकर्तव्यमधुना धातस्तत्रोपायं परं कुरु ॥",
+   "hi": "मेरे द्वारा शम्भु के मोहित हो जाने पर जिस स्त्री को उनका मोह बनाए रखना है, हे विधाता! उसके लिए अब आप उत्तम उपाय कीजिए।",
+   "en": "When Shambhu has been enchanted by me, there must be a woman to carry on his enchantment. O Creator, now devise the best means for that."
+  },
+  {
+   "n": 36,
+   "sa": "एवंवादिनि कन्दर्पे धाताहं स प्रजापतिः ।\nकया सम्मोहनीयोसाविति चिन्तामयामहम् ॥",
+   "hi": "कामदेव के ऐसा कहने पर मैं विधाता प्रजापति इस चिन्ता में पड़ गया कि वे किस स्त्री के द्वारा मोहित किए जा सकते हैं।",
+   "en": "When Kandarpa had spoken thus, I, the Creator and Prajapati, fell to thinking: by whom can he be enchanted?",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 37,
+   "sa": "चिन्ताविष्टस्य मे तस्य निःश्वासो यो विनिःसृतः ।\nतस्माद्वसन्तः सञ्जातः पुष्पव्रातविभूषितः ॥",
+   "hi": "चिन्ता में डूबे हुए मेरे मुख से जो निःश्वास निकला, उसी से फूलों के समूह से विभूषित वसन्त उत्पन्न हुआ।",
+   "en": "As I was absorbed in thought, a sigh escaped me, and from it Vasanta was born, adorned with clusters of flowers."
+  },
+  {
+   "n": 38,
+   "sa": "शोणराजीवसङ्काशः फुल्लतामरसेक्षणः ।\nसन्ध्योदिताखण्डशशिप्रतिमास्यः सुनासिकः ॥",
+   "hi": "वह लाल कमल के समान कान्ति वाला था, उसके नेत्र खिले हुए कमल जैसे थे, मुख सन्ध्या के समय उदित हुए पूर्ण चन्द्रमा के समान था और नासिका सुन्दर थी।",
+   "en": "He had the glow of a red lotus and eyes like full-blown lotuses; his face was like the full moon risen at twilight, and his nose was finely shaped."
+  },
+  {
+   "n": 39,
+   "sa": "शार्ङ्गवच्चरणावर्तः श्यामकुञ्चितमूर्धजः ।\nसन्ध्यांशुमालिसदृशः कुण्डलद्वयमण्डितः ॥",
+   "hi": "उसके चरणों का घुमाव धनुष के समान था, केश काले और घुँघराले थे। वह सन्ध्याकाल के सूर्य के समान था और दो कुण्डलों से सुशोभित था।",
+   "en": "His feet were arched like a bow, his hair dark and curly. He resembled the sun at twilight and was adorned with a pair of earrings."
+  },
+  {
+   "n": 40,
+   "sa": "प्रमत्तेभगतिः पीनायतदोरुन्नतांसकः ।\nकम्बुग्रीवः सुविस्तीर्णहृदयः पीनसन्मुखः ॥",
+   "hi": "उसकी चाल मतवाले हाथी जैसी थी, भुजाएँ पुष्ट और लम्बी थीं, कन्धे ऊँचे थे, गरदन शंख के समान थी, वक्षःस्थल बहुत चौड़ा था और मुख भरा हुआ तथा सुन्दर था।",
+   "en": "He had the gait of an elephant in rut, arms stout and long, high shoulders, a neck like a conch, a very broad chest and a full, handsome face."
+  },
+  {
+   "n": 41,
+   "sa": "सर्वाङ्गसुन्दरः श्यामः सम्पूर्णः सर्वलक्षणैः ।\nदर्शनीयतमः सर्वमोहनः कामवर्धनः ॥",
+   "hi": "वह सभी अंगों से सुन्दर, श्याम वर्ण वाला, समस्त शुभ लक्षणों से सम्पन्न, अत्यन्त दर्शनीय, सबको मोहित करने वाला और काम को बढ़ाने वाला था।",
+   "en": "He was beautiful in every limb, dark in complexion, endowed with all auspicious marks, most pleasing to behold, enchanting to all and a heightener of desire."
+  },
+  {
+   "n": 42,
+   "sa": "एतादृशे समुत्पन्ने वसन्ते कुसुमाकरे ।\nववौ वायुः सुसुरभिः पादपा अपि पुष्पिताः ॥",
+   "hi": "फूलों की खान ऐसे वसन्त के उत्पन्न होते ही अत्यन्त सुगन्धित वायु बहने लगी और वृक्ष भी फूलों से लद गए।",
+   "en": "When such a Vasanta, the treasury of flowers, was born, a most fragrant breeze blew and the trees too burst into bloom."
+  },
+  {
+   "n": 43,
+   "sa": "पिका विनेदुः शतशः पञ्चमं मधुरस्वनाः ।\nप्रफुल्लपद्मा अभवन्सरस्यः स्वच्छपुष्कराः ॥",
+   "hi": "मधुर स्वर वाली सैकड़ों कोयलें पंचम स्वर में कूकने लगीं और निर्मल जल वाले सरोवर खिले हुए कमलों से भर गए।",
+   "en": "Sweet-voiced cuckoos sang the fifth note by the hundreds, and the lakes with their clear waters became filled with blooming lotuses."
+  },
+  {
+   "n": 44,
+   "sa": "तमुत्पन्नमहं वीक्ष्य तदा तादृशमुत्तमम् ।\nहिरण्यगर्भो मदनमगदं मधुरं वचः ॥",
+   "hi": "उस प्रकार के उत्तम वसन्त को उत्पन्न हुआ देखकर मुझ हिरण्यगर्भ ने तब कामदेव से मधुर वचन कहा।",
+   "en": "Seeing him thus born, so excellent, I, Hiranyagarbha, then spoke sweet words to Madana."
+  },
+  {
+   "n": 45,
+   "sa": "एवं स मन्मथनिभः सदा सहचरोऽभवत् ।\nआनुकूल्यं तव कृते सर्वं देवः करिष्यति ॥",
+   "hi": "इस प्रकार कामदेव के समान यह वसन्त तुम्हारा सदा का सहचर हो गया है। यह देव तुम्हारे लिए सब कुछ अनुकूल करेगा।",
+   "en": "Thus he, who resembles Manmatha himself, has become your constant companion. This god will do everything that is favourable for you.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 46,
+   "sa": "यथाग्नेः पवनो मित्रं सर्वत्रोपकरिष्यति ।\nतथायं भवतो मित्रं सदा त्वामनुयास्यति ॥",
+   "hi": "जैसे अग्नि का मित्र पवन सर्वत्र उसका उपकार करता है, वैसे ही तुम्हारा यह मित्र सदा तुम्हारे पीछे चलेगा।",
+   "en": "As the wind, the friend of fire, helps it everywhere, so this friend of yours will always follow you."
+  },
+  {
+   "n": 47,
+   "sa": "वसतेरन्तहेतुत्वाद्वसन्ताख्यो भवत्वयम् ।\nतवानुगमनं कर्म तथा लोकानुरञ्जनम् ॥",
+   "hi": "निवास के अन्त का कारण होने से इसका नाम वसन्त हो। तुम्हारा अनुगमन करना और लोकों को आनन्दित करना इसका कार्य है।",
+   "en": "Because he is the cause of the ending of dwelling, let him be called Vasanta. His work is to follow you and to delight the worlds."
+  },
+  {
+   "n": 48,
+   "sa": "असौ वसन्तश‍ृङ्गारो वासन्तो मलयानिलः ।\nभवेत्तु सुहृदो भावः सदा त्वद्वशवर्तिनः ॥",
+   "hi": "यह वसन्त का शृंगार और वसन्त ऋतु की मलय पवन सदा तुम्हारे वश में रहकर तुम्हारे प्रति मित्रभाव रखें।",
+   "en": "Let this charm of spring and the vernal Malaya breeze be friendly to you, remaining always under your control."
+  },
+  {
+   "n": 49,
+   "sa": "विव्वोकाद्यास्तथा हावाश्चतुष्षष्टिकलास्तथा ।\nरत्याः कुर्वन्तु सौहृद्यं सुहृदस्ते यथा तव ॥",
+   "hi": "बिब्बोक आदि हाव-भाव और चौंसठ कलाएँ रति के साथ वैसी ही मित्रता करें, जैसी तुम्हारे मित्र तुम्हारे साथ करते हैं।",
+   "en": "Let the coquettish graces beginning with bibboka, the amorous gestures and the sixty-four arts be friends to Rati, just as your friends are to you."
+  },
+  {
+   "n": 50,
+   "sa": "एभिः सहचरैः काम वसन्तप्रमुखैर्भवान् ।\nमोहयस्व महादेवं रत्या सह महोद्यमः ॥",
+   "hi": "हे काम! वसन्त आदि इन सहचरों को साथ लेकर और रति के साथ तुम बड़े उद्यम से महादेव को मोहित करो।",
+   "en": "O Kama, with these companions led by Vasanta, and together with Rati, enchant Mahadeva with great effort."
+  },
+  {
+   "n": 51,
+   "sa": "अहं तां कामिनीं तात भावयिष्यामि यत्नतः ।\nमनसा सुविचार्यैव या हरं मोहयिष्यति ॥",
+   "hi": "हे तात! मैं मन में भली-भाँति विचार करके यत्नपूर्वक उस कामिनी को प्रकट करूँगा जो हर को मोहित करेगी।",
+   "en": "Dear one, after pondering well in my mind, I shall with effort bring into being that lovely woman who will enchant Hara."
+  },
+  {
+   "n": 52,
+   "sa": "एवमुक्तो मया कामः सुरज्येष्ठेन हर्षितः ।\nननाम चरणौ मेऽपि स पत्नीसहितस्तदा ॥",
+   "hi": "देवताओं में ज्येष्ठ मेरे द्वारा ऐसा कहे जाने पर काम हर्षित हुआ और तब उसने पत्नी सहित मेरे चरणों में प्रणाम किया।",
+   "en": "Thus addressed by me, the eldest of the gods, Kama was delighted, and then, together with his wife, he bowed at my feet.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 53,
+   "sa": "दक्षं प्रणम्य तान् सर्वान्मानसानभिवाद्य च ।\nयत्रात्मा गतवान् शम्भुस्तत्स्थानं मन्मथो ययौ ॥",
+   "hi": "दक्ष को प्रणाम करके और उन सब मानस पुत्रों का अभिवादन करके कामदेव उस स्थान को गया जहाँ परमात्मा शम्भु गए थे।",
+   "en": "Having bowed to Daksha and saluted all those mind-born sons, Manmatha went to the place where Shambhu, the Supreme Self, had gone."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

@@ -9,7 +9,7 @@ for f in sorted(glob.glob(os.path.join(dl, '*-[0-9][0-9].json'))):
     except Exception: continue
     if not isinstance(b, dict) or 'sa' not in b or 'tr' not in b: continue
     k, n = b['khanda'], int(b['n'])
-    p = f'src/{k}-{n:02d}'
+    p = f'src/{k}-{n:02d}' if k != 'sati' else f'src/{n:02d}'
     if os.path.exists(p + '_tr.json'): continue
     tr = b['tr']
     if isinstance(tr, str):

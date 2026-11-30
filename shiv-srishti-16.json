@@ -1,0 +1,315 @@
+{
+ "chapter": 16,
+ "title_sa": "ब्रह्मनारदसंवादे सृष्टिवर्णनम्",
+ "title_hi": "सृष्टि का वर्णन",
+ "title_en": "The Account of Creation",
+ "summary_hi": "ब्रह्मा नारद को बताते हैं कि उन्होंने शिव की आज्ञा से पंचभूत, काल, ऋषि, धर्म, देवता और असुर कैसे रचे, और स्वायम्भुव मनु, शतरूपा तथा दक्ष की कन्याओं की संतानों से सारा जगत कैसे भर गया। फिर वे सती और पार्वती के प्राकट्य, तीन गुणों और तीन देवताओं का संबंध, तथा निर्गुण परब्रह्म शिव का स्वरूप बताते हैं।",
+ "summary_en": "Brahma tells Narada how, at Shiva's command, he created the five elements, time, the sages, Dharma, the gods and the asuras, and how the world was filled by the descendants of Svayambhuva Manu, Shatarupa and the daughters of Daksha. He then describes the appearance of Sati and Parvati, the relation of the three gunas to the three gods, and the nature of Shiva as the attributeless supreme Brahman.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "शब्दादीनि च भूतानि पञ्चीकृत्वाहमात्मना ।\nतेभ्यः स्थूलं नभो वायुं वह्निं चैव जलं महीम् ॥",
+   "hi": "शब्द आदि भूतों का मैंने स्वयं पंचीकरण किया और उनसे स्थूल आकाश, वायु, अग्नि, जल और पृथ्वी को,",
+   "en": "Having myself combined the elements beginning with sound in the fivefold way, from them the gross ether, air, fire, water and earth,",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 2,
+   "sa": "पर्वतांश्च समुद्रांश्च वृक्षादीनपि नारद ।\nकलादियुगपर्यन्तान्कालानन्यानवासृजम् ॥",
+   "hi": "पर्वतों, समुद्रों और वृक्ष आदि को भी, हे नारद, तथा कला से लेकर युग तक के कालों और अन्य कालों को मैंने रचा।",
+   "en": "the mountains, the oceans, the trees and the rest, O Narada, and the measures of time from the kala up to the yuga, and others as well, I created."
+  },
+  {
+   "n": 3,
+   "sa": "सृष्ट्यन्तानपरांश्चापि नाहं तुष्टोऽभवं मुने ।\nततो ध्यात्वा शिवं साम्बं साधकानसृजं मुने ॥",
+   "hi": "सृष्टि की सीमा तक और भी बहुत कुछ मैंने रचा, पर हे मुने, मैं संतुष्ट नहीं हुआ। तब अम्बा सहित शिव का ध्यान करके, हे मुने, मैंने साधकों की सृष्टि की।",
+   "en": "I created other things too, to the very limit of creation, yet I was not satisfied, O sage. Then, having meditated on Shiva together with Amba, I created the sadhakas, O sage."
+  },
+  {
+   "n": 4,
+   "sa": "मरीचिं च स्वनेत्राभ्यां हृदयाद् भृगुमेव च ।\nशिरसोऽङ्गिरसं व्यानात्पुलहं मुनिसत्तमम् ॥",
+   "hi": "अपने नेत्रों से मरीचि को, हृदय से भृगु को, सिर से अंगिरा को और व्यान से मुनिश्रेष्ठ पुलह को,",
+   "en": "Marichi from my eyes, Bhrigu from my heart, Angiras from my head, and Pulaha, best of sages, from the vyana breath,"
+  },
+  {
+   "n": 5,
+   "sa": "उदानाच्च पुलस्त्यं हि वसिष्ठं च समानतः ।\nक्रतुं त्वपानाच्छ्रोत्राभ्यामत्रिं दक्षं च प्राणतः ॥",
+   "hi": "उदान से पुलस्त्य को, समान से वसिष्ठ को, अपान से क्रतु को, कानों से अत्रि को और प्राण से दक्ष को।",
+   "en": "Pulastya from the udana, Vasishtha from the samana, Kratu from the apana, Atri from my ears, and Daksha from the prana."
+  },
+  {
+   "n": 6,
+   "sa": "असृजं त्वां तदोत्सङ्गाच्छायायाः कर्दमं मुनिम् ।\nसङ्कल्पादसृजं धर्मं सर्वसाधनसाधनम् ॥",
+   "hi": "तब मैंने अपनी गोद से तुम्हें और छाया से कर्दम मुनि को रचा। संकल्प से मैंने धर्म को रचा, जो सभी साधनों का साधन है।",
+   "en": "Then I created you from my lap and the sage Kardama from my shadow. From my resolve I created Dharma, the means of all means."
+  },
+  {
+   "n": 7,
+   "sa": "एवमेतानहं सृष्ट्वा कृतार्थः साधकोत्तमान् ।\nअभवं मुनिशार्दूल महादेवप्रसादतः ॥",
+   "hi": "इस प्रकार इन उत्तम साधकों की सृष्टि करके, हे मुनिश्रेष्ठ, मैं महादेव की कृपा से कृतार्थ हो गया।",
+   "en": "Having thus created these best of sadhakas, O tiger among sages, I became fulfilled by the grace of Mahadeva."
+  },
+  {
+   "n": 8,
+   "sa": "ततो मदाज्ञया तात धर्मः सङ्कल्पसम्भवः ।\nमानवं रूपमापन्नः साधकैस्तु प्रवर्तितः ॥",
+   "hi": "फिर, हे तात, मेरी आज्ञा से संकल्प से उत्पन्न धर्म ने मनुष्य का रूप धारण किया और साधकों ने उसे प्रवर्तित किया।",
+   "en": "Then, dear one, at my command Dharma, born of my resolve, assumed human form and was set in motion by the sadhakas."
+  },
+  {
+   "n": 9,
+   "sa": "ततोऽसृजं स्वगात्रेभ्यो विविधेभ्योऽमितान्सुतान् ।\nसुरासुरादिकांस्तेभ्यो दत्त्वा तां तां तनुं मुने ॥",
+   "hi": "फिर, हे मुने, मैंने अपने विविध अंगों से देवता, असुर आदि असंख्य पुत्रों को रचा और उन्हें उनके अपने-अपने शरीर दिए।",
+   "en": "Then, O sage, from my various limbs I created countless sons, the gods, the asuras and others, giving each of them their own body."
+  },
+  {
+   "n": 10,
+   "sa": "ततोऽहं शङ्करेणाथ प्रेरितोऽन्तर्गतेन ह ।\nद्विधा कृत्वात्मनो देहं द्विरूपश्चाभवं मुने ॥",
+   "hi": "फिर, हे मुने, अपने भीतर स्थित शंकर से प्रेरित होकर मैंने अपने शरीर को दो भागों में बाँटा और दो रूपों वाला हो गया।",
+   "en": "Then, O sage, impelled by Shankara dwelling within me, I divided my own body in two and became two-formed."
+  },
+  {
+   "n": 11,
+   "sa": "अर्धेन नारी पुरुषश्चार्धेन सन्ततो मुने ।\nस तस्यामसृजद् द्वन्द्वं सर्वसाधनमुत्तमम् ॥",
+   "hi": "हे मुने, आधे भाग से स्त्री और आधे से पुरुष हुआ। उस पुरुष ने उस स्त्री में एक जोड़े को रचा, जो सबका उत्तम साधन है।",
+   "en": "With one half I became a woman and with the other half a man, O sage. He created in her a pair, the excellent means of all."
+  },
+  {
+   "n": 12,
+   "sa": "स्वायम्भुवो मनुस्तत्र पुरुषः परसाधनम् ।\nशतरूपाभिधा नारी योगिनी सा तपस्विनी ॥",
+   "hi": "उनमें पुरुष स्वायम्भुव मनु थे, जो परम साधन हैं; और स्त्री शतरूपा नाम की थी, जो योगिनी और तपस्विनी थी।",
+   "en": "Of these the man was Svayambhuva Manu, the supreme means; the woman was named Shatarupa, a yogini and an ascetic."
+  },
+  {
+   "n": 13,
+   "sa": "सा पुनर्मनुना तेन गृहीतातीव शोभना ।\nविवाहविधिना तातासृजत्सर्गं समैथुनम् ॥",
+   "hi": "हे तात, उस अत्यंत सुंदर स्त्री को मनु ने विवाह की विधि से ग्रहण किया और मैथुन से होने वाली सृष्टि रची।",
+   "en": "That exceedingly beautiful woman was then taken by Manu according to the rite of marriage, dear one, and he brought forth the creation born of sexual union."
+  },
+  {
+   "n": 14,
+   "sa": "तस्यां तेन समुत्पन्नस्तनयश्च प्रियव्रतः ।\nतथैवोत्तानपादश्च तथा कन्यात्रयं पुनः ॥",
+   "hi": "उससे मनु के पुत्र प्रियव्रत उत्पन्न हुए, वैसे ही उत्तानपाद, और फिर तीन कन्याएँ।",
+   "en": "By him the son Priyavrata was born of her, and likewise Uttanapada, and then three daughters."
+  },
+  {
+   "n": 15,
+   "sa": "आकूतिर्देवहूतिश्च प्रसूतिरिति विश्रुताः ।\nआकूतिं रुचये प्रादात्कर्दमाय तु मध्यमाम् ॥",
+   "hi": "वे आकूति, देवहूति और प्रसूति नाम से प्रसिद्ध हुईं। मनु ने आकूति रुचि को दी और मझली कन्या कर्दम को।",
+   "en": "They were renowned as Akuti, Devahuti and Prasuti. He gave Akuti to Ruchi and the middle daughter to Kardama."
+  },
+  {
+   "n": 16,
+   "sa": "ददौ प्रसूतिं दक्षायोत्तानपादानुजां सुताम् ।\nतासां प्रसूतिप्रसवैः सर्वं व्याप्तं चराचरम् ॥",
+   "hi": "उत्तानपाद की छोटी बहन, अपनी पुत्री प्रसूति को उन्होंने दक्ष को दिया। उन कन्याओं की संतानों और उनकी संततियों से यह सारा चराचर जगत व्याप्त है।",
+   "en": "He gave his daughter Prasuti, the younger sister of Uttanapada, to Daksha. By the offspring of these daughters and their descendants the whole world, moving and unmoving, is pervaded."
+  },
+  {
+   "n": 17,
+   "sa": "आकूत्यां च रुचेश्चाभूद् द्वन्द्वं यज्ञश्च दक्षिणा ।\nयज्ञस्य जज्ञिरे पुत्रा दक्षिणायां च द्वादश ॥",
+   "hi": "आकूति में रुचि से एक जोड़ा उत्पन्न हुआ, यज्ञ और दक्षिणा। यज्ञ के दक्षिणा से बारह पुत्र हुए।",
+   "en": "Of Akuti by Ruchi a pair was born, Yajna and Dakshina. To Yajna twelve sons were born of Dakshina."
+  },
+  {
+   "n": 18,
+   "sa": "देवहूत्यां कर्दमाच्च बह्व्यो जाताः सुता मुने ।\nदक्षाज्जाताश्चतस्रश्च तथा पुत्र्यश्च विंशतिः ॥",
+   "hi": "हे मुने, देवहूति में कर्दम से बहुत-सी पुत्रियाँ हुईं। और दक्ष से चौबीस पुत्रियाँ उत्पन्न हुईं।",
+   "en": "Of Devahuti by Kardama many daughters were born, O sage. And from Daksha twenty-four daughters were born."
+  },
+  {
+   "n": 19,
+   "sa": "धर्माय दत्ता दक्षेण श्रद्धाद्यास्तु त्रयोदश ।\nश‍ृणु तासां च नामानि धर्मस्त्रीणां मुनीश्वर ॥",
+   "hi": "दक्ष ने श्रद्धा आदि तेरह कन्याएँ धर्म को दीं। हे मुनीश्वर, धर्म की उन पत्नियों के नाम सुनो।",
+   "en": "Daksha gave thirteen of them, beginning with Shraddha, to Dharma. Hear the names of those wives of Dharma, O lord of sages."
+  },
+  {
+   "n": 20,
+   "sa": "श्रद्धा लक्ष्मीर्धृतिस्तुष्टिः पुष्टिर्मेधा तथा क्रिया ।\nबुद्धिर्लज्जा वसुः शान्तिः सिद्धिः कीर्तिस्त्रयोदश ॥",
+   "hi": "श्रद्धा, लक्ष्मी, धृति, तुष्टि, पुष्टि, मेधा, क्रिया, बुद्धि, लज्जा, वसु, शांति, सिद्धि और कीर्ति, ये तेरह हैं।",
+   "en": "Shraddha, Lakshmi, Dhriti, Tushti, Pushti, Medha, Kriya, Buddhi, Lajja, Vasu, Shanti, Siddhi and Kirti: these are the thirteen."
+  },
+  {
+   "n": 21,
+   "sa": "ताभ्यां शिष्टा यवीयस्य एकादश सुलोचनाः ।\nख्यातिः सत्पथसम्भूतिः स्मृतिः प्रीतिः क्षमा तथा ॥",
+   "hi": "इनसे शेष रहीं छोटी ग्यारह सुंदर नेत्रों वाली कन्याएँ: ख्याति, सती, सम्भूति, स्मृति, प्रीति और क्षमा,",
+   "en": "Remaining after these were the eleven younger, fair-eyed daughters: Khyati, Sati, Sambhuti, Smriti, Priti and Kshama,"
+  },
+  {
+   "n": 22,
+   "sa": "सन्नतिश्चानुरूपा च ऊर्जा स्वाहा स्वधा तथा ।\nभृगुर्भवो मरीचिश्च तथा चैवाङ्गिरा मुनिः ॥",
+   "hi": "सन्नति, अनुरूपा, ऊर्जा, स्वाहा और स्वधा। भृगु, भव, मरीचि और मुनि अंगिरा,",
+   "en": "Sannati, Anurupa, Urja, Svaha and Svadha. Bhrigu, Bhava, Marichi and the sage Angiras,"
+  },
+  {
+   "n": 23,
+   "sa": "पुलस्त्यः पुलहश्चैव क्रतुश्चर्षिवरस्तथा ।\nअत्रिर्वसिष्ठो वह्निश्च पितरश्च यथाक्रमम् ॥",
+   "hi": "पुलस्त्य, पुलह, ऋषिश्रेष्ठ क्रतु, अत्रि, वसिष्ठ, अग्नि और पितर, इन्होंने क्रम से,",
+   "en": "Pulastya, Pulaha, Kratu the best of rishis, Atri, Vasishtha, Vahni and the Pitris, in due order,"
+  },
+  {
+   "n": 24,
+   "sa": "ख्यातास्ता जगृहुः कन्या भृग्वाद्याः साधका वराः ।\nततःसम्पूरितं सर्वं त्रैलोक्यं सचराचरम् ॥",
+   "hi": "भृगु आदि इन श्रेष्ठ साधकों ने उन प्रसिद्ध कन्याओं को ग्रहण किया। उससे चराचर सहित सारा त्रिलोक भर गया।",
+   "en": "these excellent sadhakas beginning with Bhrigu took those renowned maidens as wives. Thereby all the three worlds, with everything moving and unmoving, were filled."
+  },
+  {
+   "n": 25,
+   "sa": "एवं कर्मानुरूपेण प्राणिनामम्बिकापतेः ।\nआज्ञया बहवो जाता असङ्ख्याता द्विजर्षभाः ॥",
+   "hi": "इस प्रकार अम्बिकापति की आज्ञा से, प्राणियों के कर्म के अनुसार, बहुत-से असंख्य श्रेष्ठ द्विज उत्पन्न हुए।",
+   "en": "Thus, by the command of the lord of Ambika and in accordance with the karma of living beings, many, indeed countless, excellent twice-born were born."
+  },
+  {
+   "n": 26,
+   "sa": "कल्पभेदेन दक्षस्य षष्टिः कन्याः प्रकीर्तिताः ।\nतासां दश च धर्माय शशिने सप्तविंशतिम् ॥",
+   "hi": "कल्प के भेद से दक्ष की साठ कन्याएँ कही गई हैं। उनमें से दस धर्म को और सत्ताईस चंद्रमा को,",
+   "en": "In another kalpa Daksha is said to have had sixty daughters. Of them, ten to Dharma and twenty-seven to the Moon,"
+  },
+  {
+   "n": 27,
+   "sa": "विधिना दत्तवान्दक्षः कश्यपाय त्रयोदश ।\nचतस्रः पररूपाय ददौ तार्क्ष्याय नारद ॥",
+   "hi": "दक्ष ने विधिपूर्वक दीं, और तेरह कश्यप को। हे नारद, चार कन्याएँ उन्होंने उत्तम रूप वाले तार्क्ष्य को दीं।",
+   "en": "Daksha gave according to rite, and thirteen to Kashyapa. Four he gave to Tarkshya of excellent form, O Narada."
+  },
+  {
+   "n": 28,
+   "sa": "भृग्वङ्गिरः कृशाश्वेभ्यो द्वे द्वे कन्ये च दत्तवान् ।\nताभ्यस्तेभ्यस्तु सञ्जाता बह्वी सृष्टिश्चराचरा ॥",
+   "hi": "भृगु, अंगिरा और कृशाश्व को उन्होंने दो-दो कन्याएँ दीं। उन स्त्रियों और उन पुरुषों से बहुत बड़ी चराचर सृष्टि उत्पन्न हुई।",
+   "en": "To Bhrigu, Angiras and Krishashva he gave two daughters each. From those women and those men a vast creation arose, moving and unmoving."
+  },
+  {
+   "n": 29,
+   "sa": "त्रयोदशमितास्तस्मै कश्यपाय महात्मने ।\nदत्ता दक्षेण याः कन्या विधिवन्मुनिसत्तम ॥",
+   "hi": "हे मुनिश्रेष्ठ, दक्ष ने जो तेरह कन्याएँ उन महात्मा कश्यप को विधिपूर्वक दी थीं,",
+   "en": "The thirteen daughters whom Daksha duly gave to the great-souled Kashyapa, O best of sages,"
+  },
+  {
+   "n": 30,
+   "sa": "तासां प्रसूतिभिर्व्याप्तं त्रैलोक्यं सचराचरम् ।\nस्थावरं जङ्गमं चैव शून्यं नैव तु किञ्चन ॥",
+   "hi": "उनकी संतानों से चराचर सहित त्रिलोक व्याप्त है। स्थावर हो या जंगम, कुछ भी खाली नहीं रहा।",
+   "en": "by their offspring the three worlds, with everything moving and unmoving, are pervaded. Whether stationary or moving, nothing at all was left empty."
+  },
+  {
+   "n": 31,
+   "sa": "देवाश्च ऋषयश्चैव दैत्याश्चैव प्रजज्ञिरे ।\nवृक्षाश्च पक्षिणश्चैव सर्वे पर्वतवीरुधः ॥",
+   "hi": "देवता, ऋषि और दैत्य उत्पन्न हुए; वृक्ष, पक्षी और सभी पर्वत तथा लताएँ भी।",
+   "en": "Gods, rishis and daityas were born; so too the trees, the birds, and all the mountains and creepers."
+  },
+  {
+   "n": 32,
+   "sa": "दक्षकन्याप्रसूतैश्च व्याप्तमेवं चराचरम् ।\nपातालतलमारभ्य सत्यलोकावधि ध्रुवम् ॥",
+   "hi": "इस प्रकार दक्ष की कन्याओं की संतानों से चराचर जगत व्याप्त है, पाताल के तल से लेकर सत्यलोक तक, यह निश्चित है।",
+   "en": "Thus the moving and unmoving world is pervaded by those born of Daksha's daughters, from the floor of Patala up to Satyaloka, for certain."
+  },
+  {
+   "n": 33,
+   "sa": "ब्रह्माण्डं सकलं व्याप्तं शून्यं नैव कदाचन ।\nएवं सृष्टिः कृता सम्यग्ब्रह्मणा शम्भुशासनात् ॥",
+   "hi": "सारा ब्रह्मांड व्याप्त है, वह कभी खाली नहीं रहता। इस प्रकार शम्भु की आज्ञा से ब्रह्मा ने भली-भाँति सृष्टि की।",
+   "en": "The entire Brahmanda is pervaded; it is never empty. Thus creation was duly accomplished by Brahma at the command of Shambhu."
+  },
+  {
+   "n": 34,
+   "sa": "सती नाम त्रिशूलाग्रे सदा रुद्रेण रक्षिता ।\nतपोऽर्थं निर्मिता पूर्वं शम्भुना सर्वविष्णुना ॥",
+   "hi": "सती नाम वाली देवी, जिनकी रुद्र सदा त्रिशूल के अग्रभाग पर रक्षा करते हैं, पहले सर्वव्यापी शम्भु द्वारा तप के लिए रची गई थीं।",
+   "en": "She who is named Sati, ever protected by Rudra on the tip of his trident, was formerly fashioned for the sake of tapas by the all-pervading Shambhu."
+  },
+  {
+   "n": 35,
+   "sa": "सैव दक्षात्समुद्भूता लोककार्यार्थमेव च ।\nलीलां चकार बहुशो भक्तोद्धरणहेतवे ॥",
+   "hi": "वही लोक के कार्य के लिए दक्ष से उत्पन्न हुईं और भक्तों के उद्धार के लिए उन्होंने अनेक लीलाएँ कीं।",
+   "en": "She herself was born from Daksha for the sake of the world's work, and performed many lilas in order to uplift devotees."
+  },
+  {
+   "n": 36,
+   "sa": "वामाङ्गो यस्य वैकुण्ठो दक्षिणाङ्गोऽहमेव च ।\nरुद्रो हृदयजो यस्य त्रिविधस्तु शिवः स्मृतः ॥",
+   "hi": "जिनका बायाँ अंग विष्णु हैं, दायाँ अंग मैं स्वयं हूँ, और जिनके हृदय से रुद्र उत्पन्न हुए, वे शिव तीन प्रकार के कहे गए हैं।",
+   "en": "He whose left side is Vishnu, whose right side is I myself, and from whose heart Rudra was born: that Shiva is remembered as threefold."
+  },
+  {
+   "n": 37,
+   "sa": "अहं विष्णुश्च रुद्रश्च गुणास्त्रय उदाहृताः ।\nस्वयं सदा निर्गुणश्च परब्रह्माव्ययः शिवः ॥",
+   "hi": "मैं, विष्णु और रुद्र, तीन गुण कहे गए हैं। शिव स्वयं सदा निर्गुण, परब्रह्म और अविनाशी हैं।",
+   "en": "I, Vishnu and Rudra are declared to be the three gunas. Shiva himself is ever without gunas, the supreme Brahman, imperishable."
+  },
+  {
+   "n": 38,
+   "sa": "विष्णुः सत्त्वं रजोऽहं च तमो रुद्र उदाहृतः ।\nलोकाचारत इत्येवं नामतो वस्तुतोऽन्यथा ॥",
+   "hi": "विष्णु सत्त्व हैं, मैं रज हूँ और रुद्र तम कहे गए हैं। यह लोकाचार के अनुसार केवल नाम से कहा जाता है; वास्तव में बात दूसरी है।",
+   "en": "Vishnu is called sattva, I rajas, and Rudra tamas. This is said by worldly convention, in name only; in reality it is otherwise."
+  },
+  {
+   "n": 39,
+   "sa": "अन्तस्तमो बहिः सत्त्वो विष्णू रुद्रस्तथा मतः ।\nअन्तः सत्त्वस्तमो बाह्यो रजोऽहं सर्वथा मुने ॥",
+   "hi": "विष्णु भीतर से तम और बाहर से सत्त्व हैं; रुद्र भीतर से सत्त्व और बाहर से तम माने गए हैं; और हे मुने, मैं सब प्रकार से रज हूँ।",
+   "en": "Vishnu is tamas within and sattva without; Rudra is held to be sattva within and tamas without; and I am rajas in every way, O sage."
+  },
+  {
+   "n": 40,
+   "sa": "राजसी च सुरा देवी सत्त्वरूपा तु सा सती ।\nलक्ष्मीस्तमोमयी ज्ञेया त्रिरूपा च शिवा परा ॥",
+   "hi": "सुरा देवी राजसी हैं, वे सती सत्त्वरूपा हैं, लक्ष्मी को तमोमयी जानना चाहिए, और परा शिवा तीनों रूपों वाली हैं।",
+   "en": "The goddess Sura is rajasic, Sati is of the nature of sattva, Lakshmi is to be known as tamasic, and the supreme Shivaa is of all three forms."
+  },
+  {
+   "n": 41,
+   "sa": "एवं शिवा सती भूत्वा शङ्करेण विवाहिता ।\nपितुर्यज्ञे तनुं त्यक्त्वा नादरात् स्वपदं ययौ ॥",
+   "hi": "इस प्रकार शिवा सती होकर शंकर से ब्याही गईं। अनादर के कारण पिता के यज्ञ में शरीर त्यागकर वे अपने धाम को चली गईं।",
+   "en": "Thus Shivaa, having become Sati, was married to Shankara. Having given up her body at her father's sacrifice because of the disrespect shown, she went to her own abode."
+  },
+  {
+   "n": 42,
+   "sa": "पुनश्च पार्वती जाता देवप्रार्थनया शिवा ।\nतपः कृत्वा सुविपुलं पुनः शिवमुपागता ॥",
+   "hi": "फिर देवताओं की प्रार्थना से शिवा पार्वती के रूप में उत्पन्न हुईं और बहुत बड़ा तप करके फिर शिव को प्राप्त हुईं।",
+   "en": "Again, at the prayer of the gods, Shivaa was born as Parvati, and having performed very great tapas she attained Shiva once more."
+  },
+  {
+   "n": 43,
+   "sa": "तस्य नामान्यनेकानि जातानि च मुनीश्वर ।\nकालिका चण्डिका भद्रा चामुण्डा विजया जया ॥",
+   "hi": "हे मुनीश्वर, उनके अनेक नाम हुए: कालिका, चण्डिका, भद्रा, चामुण्डा, विजया, जया,",
+   "en": "Many names of hers came to be, O lord of sages: Kalika, Chandika, Bhadra, Chamunda, Vijaya, Jaya,"
+  },
+  {
+   "n": 44,
+   "sa": "जयन्ती भद्रकाली च दुर्गा भगवतीति च ।\nकामाख्या कामदा ह्यम्बा मृडानी सर्वमङ्गला ॥",
+   "hi": "जयन्ती, भद्रकाली, दुर्गा, भगवती, कामाख्या, कामदा, अम्बा, मृडानी और सर्वमंगला।",
+   "en": "Jayanti, Bhadrakali, Durga, Bhagavati, Kamakhya, Kamada, Amba, Mridani and Sarvamangala."
+  },
+  {
+   "n": 45,
+   "sa": "नामधेयान्यनेकानि भुक्तिमुक्तिप्रदानि च ।\nगुणकर्मानुरूपाणि प्रायशस्तत्र पार्वती ॥",
+   "hi": "उनके अनेक नाम हैं, जो भोग और मोक्ष देने वाले हैं और उनके गुणों तथा कर्मों के अनुरूप हैं; उनमें पार्वती नाम सबसे प्रचलित है।",
+   "en": "Her names are many, granting both enjoyment and liberation, and in keeping with her qualities and deeds; among them Parvati is the most common."
+  },
+  {
+   "n": 46,
+   "sa": "गुणमय्यस्तथा देव्यो देवा गुणमयास्त्रयः ।\nमिलित्वा विविधं सृष्टेश्चक्रुस्ते कार्यमुत्तमम् ॥",
+   "hi": "गुणमयी देवियों और गुणमय तीनों देवताओं ने मिलकर सृष्टि का विविध और उत्तम कार्य किया।",
+   "en": "The goddesses made of the gunas and the three gods made of the gunas together carried out the varied and excellent work of creation."
+  },
+  {
+   "n": 47,
+   "sa": "एवं सृष्टिप्रकारस्ते वर्णितो मुनिसत्तम ।\nशिवाज्ञया विरचितो ब्रह्माण्डस्य मयाखिलः ॥",
+   "hi": "हे मुनिश्रेष्ठ, इस प्रकार मैंने तुम्हें सृष्टि का प्रकार बताया। शिव की आज्ञा से मैंने यह सारा ब्रह्मांड रचा।",
+   "en": "Thus the manner of creation has been described to you, O best of sages. The whole of the Brahmanda was fashioned by me at Shiva's command."
+  },
+  {
+   "n": 48,
+   "sa": "परं ब्रह्म शिवः प्रोक्तस्तस्य रूपास्त्रयः सुराः ।\nअहं विष्णुश्च रुद्रश्च गुणभेदानुरूपतः ॥",
+   "hi": "शिव परब्रह्म कहे गए हैं। गुणों के भेद के अनुसार मैं, विष्णु और रुद्र, ये तीन देवता उनके रूप हैं।",
+   "en": "Shiva is declared to be the supreme Brahman. The three gods, I, Vishnu and Rudra, are his forms according to the difference of the gunas."
+  },
+  {
+   "n": 49,
+   "sa": "शिवया रमते स्वैरं शिवलोके मनोरमे ।\nस्वतन्त्रः परमात्मा हि निर्गुणः सगुणोऽपि वै ॥",
+   "hi": "वे मनोरम शिवलोक में शिवा के साथ अपनी इच्छा से विहार करते हैं। वे स्वतंत्र परमात्मा निर्गुण भी हैं और सगुण भी।",
+   "en": "He sports at will with Shivaa in the delightful Shivaloka. He is the independent supreme Self, without gunas and also with gunas."
+  },
+  {
+   "n": 50,
+   "sa": "तस्य पूर्णावतारो हि रुद्रः साक्षाच्छिवः स्मृतः ।\nकैलासे भवनं रम्यं पञ्चवक्त्रश्चकार ह ।\nब्रह्माण्डस्य तथा नाशे तस्य नाशोऽस्ति वै न हि ॥",
+   "hi": "उनके पूर्ण अवतार रुद्र साक्षात् शिव ही कहे गए हैं। उन पाँच मुखों वाले ने कैलास पर सुंदर भवन बनाया। ब्रह्मांड का नाश होने पर भी उसका नाश नहीं होता।",
+   "en": "His full incarnation, Rudra, is remembered as Shiva himself. The five-faced one made a lovely abode on Kailasa. Even when the Brahmanda is destroyed, it is not destroyed."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

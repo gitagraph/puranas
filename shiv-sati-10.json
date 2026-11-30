@@ -1,0 +1,411 @@
+{
+ "chapter": 10,
+ "title_sa": "ब्रह्मविष्णुसंवादः",
+ "title_hi": "ब्रह्मा-विष्णु संवाद",
+ "title_en": "The Dialogue of Brahma and Vishnu",
+ "summary_hi": "काम के विफल होकर लौट जाने पर निराश ब्रह्मा विष्णु का स्मरण करते हैं और उन्हें अपना दुःख सुनाते हैं। विष्णु उन्हें शिव का परम स्वरूप समझाते हैं, शिवा की आराधना करने और दक्ष को तप की आज्ञा देने को कहते हैं, तथा शिव का वह पूर्व वचन याद दिलाते हैं कि सती रुद्र की पत्नी होंगी।",
+ "summary_en": "After Kama returns unsuccessful, the dejected Brahma remembers Vishnu and tells him his sorrow. Vishnu explains Shiva's supreme nature, tells him to worship Shivā and to command Daksha to perform austerity, and reminds him of Shiva's earlier words that Sati would be the wife of Rudra.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "ब्रह्मन् विधे महाभाग धन्यस्त्वं शिवसक्तधीः ।\nकथितं सुचरित्रं ते शङ्करस्य परात्मनः ॥",
+   "hi": "हे ब्रह्मन्, हे विधाता, हे महाभाग! आप धन्य हैं, आपकी बुद्धि शिव में लगी हुई है। आपने परमात्मा शंकर का सुंदर चरित्र सुनाया।",
+   "en": "O Brahma, O Creator, greatly fortunate one! Blessed are you, whose mind is devoted to Shiva. You have narrated the noble story of Shankara, the Supreme Self.",
+   "speaker_sa": "नारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 2,
+   "sa": "निजाश्रमे गते कामे सगणे सरतौ ततः ।\nकिमासीत्किमकार्षीस्त्वं तश्चरित्रं वदाधुना ॥",
+   "hi": "जब काम अपने गणों और रति के साथ अपने आश्रम को चला गया, तब क्या हुआ और आपने क्या किया? वह चरित्र अब कहिए।",
+   "en": "When Kama had gone to his own abode with his attendants and Rati, what happened then, and what did you do? Tell me that story now."
+  },
+  {
+   "n": 3,
+   "sa": "श‍ृणु नारद सुप्रीत्या चरित्रं शशिमौलिनः ।\nयस्य श्रवणमात्रेण निर्विकारो भवेन्नरः ॥",
+   "hi": "हे नारद! चन्द्रमौलि शिव का चरित्र बड़े प्रेम से सुनो, जिसके सुनने मात्र से मनुष्य विकाररहित हो जाता है।",
+   "en": "O Narada, listen with great affection to the story of the moon-crested Lord, by the mere hearing of which a man becomes free of all perturbation.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 4,
+   "sa": "निजाश्रमं गते कामे परिवारसमन्विते ।\nयद् बभूव तदा जातं तच्चरित्रं निबोध मे ॥",
+   "hi": "जब काम अपने परिवार सहित अपने आश्रम को चला गया, तब जो कुछ हुआ, वह चरित्र मुझसे जानो।",
+   "en": "When Kama, together with his retinue, had gone to his own abode, learn from me the story of what took place then."
+  },
+  {
+   "n": 5,
+   "sa": "नष्टोऽभून्नारद मदो विस्मयोऽभूच्च मे हृदि ।\nनिरानन्दस्य च मुनेऽपूर्णे निजमनोरथे ॥",
+   "hi": "हे नारद! मेरा मद नष्ट हो गया और मेरे हृदय में विस्मय हुआ। हे मुने! अपना मनोरथ पूरा न होने से मैं आनन्दरहित हो गया।",
+   "en": "O Narada, my pride was destroyed and wonder arose in my heart. O sage, with my own wish unfulfilled, I was left without joy."
+  },
+  {
+   "n": 6,
+   "sa": "अशोचं बहुधा चित्ते गृह्णीयात्स कथं स्त्रियम् ।\nनिर्विकारो जितात्मा स शङ्करो योगतत्परः ॥",
+   "hi": "मैं मन में अनेक प्रकार से सोच करने लगा कि वे स्त्री को कैसे ग्रहण करेंगे? वे शंकर तो निर्विकार, जितात्मा और योग में तत्पर हैं।",
+   "en": "I grieved in my mind in many ways: 'How will he ever take a wife? That Shankara is free of perturbation, self-controlled and intent on yoga.'"
+  },
+  {
+   "n": 7,
+   "sa": "इत्थं विचार्य बहुधा तदाहं विमदो मुने ।\nहरिं तं सोऽस्मरं भक्त्या शिवात्मानं स्वदेहदम् ॥",
+   "hi": "हे मुने! इस प्रकार बहुत विचार करके, तब मदरहित हुए मैंने भक्तिपूर्वक उन हरि का स्मरण किया, जो शिवस्वरूप हैं और मुझे देह देने वाले हैं।",
+   "en": "Having pondered thus in many ways, O sage, I, now free of pride, remembered with devotion that Hari, whose very self is Shiva and who gave me my body."
+  },
+  {
+   "n": 8,
+   "sa": "अस्तवं च शुभस्तोत्रैर्दीनवाक्यसमन्वितैः ।\nतच्छ्रुत्वा भगवानाशु बभूवाविर्हि मे पुरा ॥",
+   "hi": "और मैंने दीन वचनों से युक्त शुभ स्तोत्रों द्वारा उनकी स्तुति की। उसे सुनकर भगवान शीघ्र ही मेरे सामने प्रकट हो गए।",
+   "en": "And I praised him with auspicious hymns full of words of distress. Hearing that, the Lord quickly appeared before me."
+  },
+  {
+   "n": 9,
+   "sa": "चतुर्भुजोऽरविन्दाक्षः शङ्खपद्मगदाधरः ।\nलसत्पीतपटः श्यामतनुर्भक्तप्रियो हरिः ॥",
+   "hi": "वे हरि चार भुजाओं वाले, कमल जैसे नेत्रों वाले, शंख, पद्म और गदा धारण किए हुए, चमकते पीताम्बर वाले, श्याम शरीर वाले और भक्तों के प्रिय थे।",
+   "en": "Hari was four-armed and lotus-eyed, bearing conch, lotus and mace, clad in a shining yellow garment, dark of body, and dear to his devotees."
+  },
+  {
+   "n": 10,
+   "sa": "तं दृष्ट्वा तादृशमहं सुशरण्यं मुहुर्मुहुः ।\nअस्तवं च पुनः प्रेम्णा बाष्पगद्गदया गिरा ॥",
+   "hi": "उन उत्तम शरणदाता को उस रूप में देखकर मैंने आँसुओं से गद्गद वाणी में प्रेमपूर्वक बार-बार फिर स्तुति की।",
+   "en": "Seeing him thus, the excellent refuge, I praised him again and again with love, in a voice choked with tears."
+  },
+  {
+   "n": 11,
+   "sa": "हरिराकर्ण्य तत्स्तोत्रं सुप्रसन्न उवाच माम् ।\nदुःखहा निजभक्तानां ब्रह्माणं शरणं गतम् ॥",
+   "hi": "उस स्तोत्र को सुनकर अपने भक्तों का दुःख हरने वाले हरि अत्यन्त प्रसन्न हुए और शरण में आए हुए मुझ ब्रह्मा से बोले।",
+   "en": "Hearing that hymn, Hari, who removes the sorrow of his devotees, was greatly pleased and spoke to me, Brahma, who had come to him for refuge."
+  },
+  {
+   "n": 12,
+   "sa": "विधे ब्रह्मन् महाप्राज्ञ धन्यस्त्वं लोककारक ।\nकिमर्थं स्मरणं मेऽद्य कृतं च क्रियते नुतिः ॥",
+   "hi": "हे विधाता, हे ब्रह्मन्, हे महाप्राज्ञ, हे लोकों के रचयिता! तुम धन्य हो। आज किसलिए मेरा स्मरण किया है और किसलिए यह स्तुति की जा रही है?",
+   "en": "O Creator, O Brahma, greatly wise one, maker of the worlds, you are blessed. For what purpose have you remembered me today, and why is this praise being offered?",
+   "speaker_sa": "हरिरुवाच",
+   "speaker_hi": "हरि ने कहा",
+   "speaker_en": "Hari said"
+  },
+  {
+   "n": 13,
+   "sa": "किं जातं ते महद्दुःखं मदग्रे तद्वदाधुना ।\nशमयिष्यामि तत्सर्वं नात्र कार्या विचारणा ॥",
+   "hi": "तुम्हें कौन-सा महान दुःख हुआ है? उसे अब मेरे सामने कहो। मैं वह सब शान्त कर दूँगा, इसमें कोई सोच-विचार मत करो।",
+   "en": "What great sorrow has befallen you? Tell it now before me. I shall quell it all; have no doubt about this."
+  },
+  {
+   "n": 14,
+   "sa": "इति विष्णोर्वचः श्रुत्वा किञ्चिदुच्छ्वसिताननः ।\nअवोचं वचनं विष्णुं प्रणम्य सुकृताञ्जलिः ॥",
+   "hi": "विष्णु का यह वचन सुनकर मेरे मुख पर कुछ राहत आई। मैंने भली प्रकार हाथ जोड़कर विष्णु को प्रणाम किया और यह वचन कहा।",
+   "en": "Hearing these words of Vishnu, my face eased a little. Bowing to Vishnu with hands well folded, I spoke these words.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 15,
+   "sa": "देवदेव रमानाथ मद्वार्तां श‍ृणु मानद ।\nश्रुत्वा च करुणां कृत्वा हर दुःखं कमावह ॥",
+   "hi": "हे देवों के देव, हे रमानाथ, हे मान देने वाले! मेरी बात सुनिए। सुनकर करुणा कीजिए, मेरा दुःख हरिए और सुख दीजिए।",
+   "en": "O God of gods, Lord of Rama, bestower of honour, listen to my account. Having heard it, show compassion, take away my sorrow and bring me happiness."
+  },
+  {
+   "n": 16,
+   "sa": "रुद्रसम्मोहनार्थं हि कामं प्रेषितवानहम् ।\nपरिवारयुतं विष्णो समारमधुबान्धवम् ॥",
+   "hi": "हे विष्णो! रुद्र को मोहित करने के लिए मैंने काम को उसके परिवार सहित, मारगणों और उसके मित्र मधु (वसन्त) के साथ भेजा था।",
+   "en": "O Vishnu, in order to delude Rudra I sent Kama with his retinue, together with the Maras and his friend Madhu (Spring)."
+  },
+  {
+   "n": 17,
+   "sa": "चक्रुस्ते विविधोपायान् निष्फला अभवंश्च ते ।\nनाभवत्तस्य सम्मोहो योगिनः समदर्शिनः ॥",
+   "hi": "उन्होंने अनेक प्रकार के उपाय किए, पर वे सब निष्फल हो गए। उन समदर्शी योगी को मोह नहीं हुआ।",
+   "en": "They tried various means, but all of them proved fruitless. That yogi, who looks on all things equally, was not deluded."
+  },
+  {
+   "n": 18,
+   "sa": "इत्याकर्ण्य वचो मे स हरिर्मां प्राह विस्मितः ।\nविज्ञाताखिलदो ज्ञानी शिवतत्त्वविशारदः ॥",
+   "hi": "मेरा यह वचन सुनकर सब कुछ जानने वाले, सब कुछ देने वाले, ज्ञानी और शिवतत्त्व में निपुण वे हरि विस्मित होकर मुझसे बोले।",
+   "en": "Hearing these words of mine, Hari, who knows all and bestows all, the wise one, well versed in the truth of Shiva, spoke to me in astonishment."
+  },
+  {
+   "n": 19,
+   "sa": "कस्माद्धेतोरिति मतिस्तव जाता पितामह ।\nसर्वं विचार्य सुधिया ब्रह्मन् सत्यं हि तद्वद ॥",
+   "hi": "हे पितामह! किस कारण से तुम्हारी ऐसी बुद्धि हुई? हे ब्रह्मन्! उत्तम बुद्धि से सब कुछ विचारकर वह सच-सच कहो।",
+   "en": "O Grandfather, for what reason did such a thought arise in you? Considering everything with sound understanding, O Brahma, tell me the truth of it.",
+   "speaker_sa": "विष्णुरुवाच",
+   "speaker_hi": "विष्णु ने कहा",
+   "speaker_en": "Vishnu said"
+  },
+  {
+   "n": 20,
+   "sa": "श‍ृणु तात चरित्रं तत् तव माया विमोहिनी ।\nतदधीनं जगत्सर्वं सुखदुःखादितत्परम् ॥",
+   "hi": "हे तात! वह चरित्र सुनिए। आपकी माया मोहित करने वाली है। सुख-दुःख आदि में लगा हुआ यह सारा जगत उसी के अधीन है।",
+   "en": "Listen to that story, dear one. Your Maya is deluding. This whole world, absorbed in pleasure, pain and the like, is subject to her.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 21,
+   "sa": "ययैव प्रेषितश्चाहं पापं कर्तुं समुद्यतः ।\nआसं तच्छृणु देवेश वदामि तव शासनात् ॥",
+   "hi": "उसी से प्रेरित होकर मैं पाप करने को उद्यत हो गया था। हे देवेश! उसे सुनिए, मैं आपकी आज्ञा से कहता हूँ।",
+   "en": "Impelled by her alone, I became bent on committing a sin. Hear of it, O Lord of the gods; I tell it at your command."
+  },
+  {
+   "n": 22,
+   "sa": "सृष्टिप्रारम्भसमये दश पुत्रा हि जज्ञिरे ।\nदक्षाद्यास्तनया चैका वाग्भवाप्यतिसुन्दरी ॥",
+   "hi": "सृष्टि के आरम्भ के समय दक्ष आदि दस पुत्र उत्पन्न हुए, और वाणी से उत्पन्न एक अत्यन्त सुन्दरी कन्या भी।",
+   "en": "At the time when creation began, ten sons were born, Daksha and the others, and also one daughter, born of speech and exceedingly beautiful."
+  },
+  {
+   "n": 23,
+   "sa": "धर्मो वक्षःस्थलात्कामो मनसोऽन्योऽपि देहतः ।\nजातास्तत्र सुतां दृष्ट्वा मम मोहोऽभवद्धरे ॥",
+   "hi": "धर्म वक्षःस्थल से, काम मन से और अन्य भी शरीर से उत्पन्न हुए। हे हरे! वहाँ उस पुत्री को देखकर मुझे मोह हो गया।",
+   "en": "Dharma was born from my chest, Kama from my mind, and others too from my body. There, on seeing my daughter, delusion came over me, O Hari."
+  },
+  {
+   "n": 24,
+   "sa": "कुदृष्ट्या तां समद्राक्षं तव मायाविमोहितः ।\nतत्क्षणाद्धर आगत्य मामनिन्दत्सुतानपि ॥",
+   "hi": "आपकी माया से मोहित होकर मैंने उसे कुदृष्टि से देखा। उसी क्षण हर ने आकर मेरी और मेरे पुत्रों की भी निन्दा की।",
+   "en": "Deluded by your Maya, I looked at her with an evil eye. That very moment Hara came and reproached me, and my sons as well."
+  },
+  {
+   "n": 25,
+   "sa": "धिक्कारं कृतवान् सर्वान् निजं मत्वा परं प्रभुम् ।\nज्ञानिनं योगिनं नाथं भोगिनं विजितेन्द्रियम् ॥",
+   "hi": "अपने को परम प्रभु, ज्ञानी, योगी, स्वामी, भोगी होकर भी जितेन्द्रिय मानकर उन्होंने सबको धिक्कारा।",
+   "en": "He censured us all, regarding himself as the supreme lord: the knower, the yogi, the master, an enjoyer who has yet conquered the senses."
+  },
+  {
+   "n": 26,
+   "sa": "पुत्रो भूत्वा मम हरेऽनिन्दन्मां च समक्षतः ।\nइति दुःखं महन्मे हि तदुक्तं तव सन्निधौ ॥",
+   "hi": "हे हरे! मेरा पुत्र होकर उसने मेरे सामने ही मेरी निन्दा की। यही मेरा महान दुःख है, जो मैंने आपके समीप कह दिया।",
+   "en": "Though he is my son, O Hari, he reproached me to my face. This is my great sorrow, and I have told it in your presence."
+  },
+  {
+   "n": 27,
+   "sa": "गृह्णीयाद्यदि पत्नीं स स्यां सुखी नष्टदुःखधीः ।\nएतदर्थं समायातः शरणं तव केशव ॥",
+   "hi": "यदि वे पत्नी ग्रहण कर लें तो मैं सुखी हो जाऊँ और मेरे मन का दुःख मिट जाए। हे केशव! इसी के लिए मैं आपकी शरण में आया हूँ।",
+   "en": "If he were to take a wife, I would be happy and the sorrow in my mind would be gone. For this purpose I have come to you for refuge, O Keshava."
+  },
+  {
+   "n": 28,
+   "sa": "इत्याकर्ण्य वचो मे हि ब्रह्मणो मधुसूदनः ।\nविहस्य मां द्रुतं प्राह हर्षयन्भवकारकम् ॥",
+   "hi": "मुझ ब्रह्मा का यह वचन सुनकर मधुसूदन हँसे और जगत की रचना करने वाले मुझे हर्षित करते हुए शीघ्र बोले।",
+   "en": "Hearing these words of mine, of Brahma, Madhusudana laughed and quickly spoke to me, the maker of the world, gladdening me.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 29,
+   "sa": "विधे श‍ृणु हि मद्वाक्यं सर्वं भ्रमनिवारणम् ।\nसर्वं वेदागमादीनां सम्मतं परमार्थतः ॥",
+   "hi": "हे विधाता! मेरा वचन सुनो, जो सारे भ्रम को दूर करने वाला है और परमार्थ रूप से वेद, आगम आदि सबको मान्य है।",
+   "en": "O Creator, hear my words, which dispel all delusion and which are, in the highest truth, wholly approved by the Vedas, the Agamas and the rest.",
+   "speaker_sa": "विष्णुरुवाच",
+   "speaker_hi": "विष्णु ने कहा",
+   "speaker_en": "Vishnu said"
+  },
+  {
+   "n": 30,
+   "sa": "महामूढमतिश्चाद्य सञ्जातोऽसि कथं विधे ।\nवेदवक्तापि निखिललोककर्ता हि दुर्मतिः ॥",
+   "hi": "हे विधाता! आज तुम ऐसे महामूढ़ बुद्धि वाले कैसे हो गए? वेदों के वक्ता और समस्त लोकों के कर्ता होकर भी तुम दुर्मति हो गए हो।",
+   "en": "O Creator, how have you become so utterly deluded in mind today? Though you are the expounder of the Vedas and the maker of all the worlds, your thinking has gone astray."
+  },
+  {
+   "n": 31,
+   "sa": "जडतां त्यज मन्दात्मन् कुरु त्वं नेदृशीं मतिम् ।\nकिं ब्रुवन्त्यखिला वेदाः स्तुत्या तत्स्मर सद्धिया ॥",
+   "hi": "हे मन्दबुद्धि! जड़ता छोड़ो, ऐसी बुद्धि मत करो। समस्त वेद स्तुति करते हुए क्या कहते हैं, उसे उत्तम बुद्धि से स्मरण करो।",
+   "en": "Give up this dullness, O slow-witted one; do not hold such a notion. Remember with sound understanding what all the Vedas declare in their praise."
+  },
+  {
+   "n": 32,
+   "sa": "रुद्रं जानासि दुर्बुद्धे स्वसुतं परमेश्वरम् ।\nवेदवक्तापि विज्ञानं विस्मृतं तेऽखिलं विधे ॥",
+   "hi": "हे दुर्बुद्धे! तुम परमेश्वर रुद्र को अपना पुत्र समझते हो। हे विधाता! वेदों के वक्ता होकर भी तुम सारा विज्ञान भूल गए हो।",
+   "en": "O foolish one, you take Rudra, the Supreme Lord, to be your own son. Though you are the expounder of the Vedas, O Creator, you have forgotten all your knowledge."
+  },
+  {
+   "n": 33,
+   "sa": "शङ्करं सुरसामान्यं मत्वा द्रोहं करोषि हि ।\nसुबुद्धिर्विगता तेऽद्याविर्भूता कुमतिस्तथा ॥",
+   "hi": "शंकर को साधारण देवता मानकर तुम उनसे द्रोह करते हो। आज तुम्हारी सुबुद्धि चली गई है और कुमति प्रकट हो गई है।",
+   "en": "Taking Shankara to be an ordinary god, you bear him hostility. Your good sense has left you today and bad sense has taken its place."
+  },
+  {
+   "n": 34,
+   "sa": "तत्त्वसिद्धान्तमाख्यातं श‍ृणु सद्बुद्धिमावह ।\nयथार्थं निगमाख्यातं निर्णीय भवकारकम् ॥",
+   "hi": "कहा जा रहा तत्त्व का सिद्धान्त सुनो और सद्बुद्धि धारण करो। यह वेदों में कहा गया यथार्थ है, जिसका निर्णय हो चुका है और जो कल्याण करने वाला है।",
+   "en": "Listen to the settled doctrine of truth as I declare it, and take up right understanding. It is the reality stated in the Vedas, duly ascertained, and it brings well-being."
+  },
+  {
+   "n": 35,
+   "sa": "शिवः सर्वस्वकर्ता हि भर्ता हर्ता परात्परः ।\nपरब्रह्म परेशश्च निर्गुणो नित्य एव च ॥",
+   "hi": "शिव ही सबके कर्ता, भर्ता और हर्ता हैं, परात्पर हैं। वे परब्रह्म, परमेश, निर्गुण और नित्य हैं।",
+   "en": "Shiva alone is the creator, sustainer and destroyer of everything, higher than the highest. He is the Supreme Brahman, the supreme Lord, without attributes and eternal."
+  },
+  {
+   "n": 36,
+   "sa": "अनिर्देश्यो निर्विकारः परमात्माद्वयोऽच्युतः ।\nअनन्तोऽन्तकरः स्वामी व्यापकः परमेश्वरः ॥",
+   "hi": "वे अनिर्देश्य, निर्विकार, परमात्मा, अद्वय, अच्युत, अनन्त, अन्त करने वाले, स्वामी, सर्वव्यापक और परमेश्वर हैं।",
+   "en": "He is indefinable, changeless, the Supreme Self, non-dual, unfailing, infinite, the bringer of the end, the master, all-pervading, the Supreme Lord."
+  },
+  {
+   "n": 37,
+   "sa": "सृष्टिस्थितिविनाशानां कर्ता त्रिगुणभाग्विभुः ।\nब्रह्मविष्णुमहेशाख्यो रजः सत्त्वतमः परः ॥",
+   "hi": "वे सृष्टि, स्थिति और विनाश के कर्ता, तीनों गुणों को धारण करने वाले विभु हैं। वे ब्रह्मा, विष्णु और महेश नाम वाले हैं और रज, सत्त्व तथा तम से परे हैं।",
+   "en": "He is the author of creation, preservation and destruction, the all-pervading one who takes on the three gunas. He is called Brahma, Vishnu and Mahesha, and he is beyond rajas, sattva and tamas."
+  },
+  {
+   "n": 38,
+   "sa": "मायाभिन्नो निरीहश्च मायो मायाविशारदः ।\nसगुणोऽपि स्वतन्त्रश्च निजानन्दोऽविकल्पकः ॥",
+   "hi": "वे माया से भिन्न, इच्छारहित, मायावान और माया में निपुण हैं। सगुण होकर भी स्वतन्त्र हैं, अपने ही आनन्द में स्थित और विकल्परहित हैं।",
+   "en": "He is distinct from Maya, free of desire, the wielder of Maya and its master. Though possessed of attributes he is independent, blissful in himself and free of all wavering thought."
+  },
+  {
+   "n": 39,
+   "sa": "आत्मारामो हि निर्द्वन्द्वो भक्ताधीनःसुविग्रहः ।\nयोगी योगरतो नित्यं योगमार्गप्रदर्शकः ॥",
+   "hi": "वे आत्माराम, द्वन्द्वरहित, भक्तों के अधीन और सुन्दर स्वरूप वाले हैं। वे योगी हैं, सदा योग में रत रहते हैं और योगमार्ग दिखाने वाले हैं।",
+   "en": "He delights in the Self, is free of the pairs of opposites, is subject to his devotees and has a beautiful form. He is a yogi, ever absorbed in yoga, and the one who shows the path of yoga."
+  },
+  {
+   "n": 40,
+   "sa": "गर्वापहारी लोकेशः सर्वदा दीनवत्सलः ।\nएतादृशो हि यः स्वामी स्वपुत्रं मन्यसे हि तम् ॥",
+   "hi": "वे गर्व को हरने वाले, लोकों के ईश्वर और सदा दीनों पर स्नेह रखने वाले हैं। जो स्वामी ऐसे हैं, उन्हें तुम अपना पुत्र मानते हो!",
+   "en": "He removes pride, is lord of the worlds, and is always tender toward the lowly. Such is the Lord, and you take him for your own son!"
+  },
+  {
+   "n": 41,
+   "sa": "ईदृशं त्यज कुज्ञानं शरणं व्रज तस्य वै ।\nभज सर्वात्मना शम्भुं सन्तुष्टः शं विधास्यति ॥",
+   "hi": "ऐसे कुज्ञान को छोड़ो और उन्हीं की शरण में जाओ। सम्पूर्ण मन से शम्भु का भजन करो, वे सन्तुष्ट होकर कल्याण करेंगे।",
+   "en": "Give up such false knowledge and go to him for refuge. Worship Shambhu with your whole being; when pleased, he will grant you well-being."
+  },
+  {
+   "n": 42,
+   "sa": "गृह्णीयाच्छङ्करः पत्नीं विचारो हृदि चेत्तव ।\nशिवामुद्दिश्य सुतपः कुरु ब्रह्मन् शिवं स्मरन् ॥",
+   "hi": "हे ब्रह्मन्! यदि तुम्हारे हृदय में यह विचार है कि शंकर पत्नी ग्रहण करें, तो शिव का स्मरण करते हुए शिवा के उद्देश्य से उत्तम तप करो।",
+   "en": "O Brahma, if the thought in your heart is that Shankara should take a wife, then perform good austerity directed to Shivā, while remembering Shiva."
+  },
+  {
+   "n": 43,
+   "sa": "कुरु ध्यानं शिवायात्स्वं काममुद्दिश्य तं हृदि ।\nसा चेत्प्रसन्ना देवेशी सर्वं कार्यं विधास्यति ॥",
+   "hi": "उस कामना को हृदय में रखकर तुम शिवा का ध्यान करो। यदि वे देवेश्वरी प्रसन्न हो गईं तो सारा कार्य सिद्ध कर देंगी।",
+   "en": "Meditate on Shivā, holding that wish in your heart. If that sovereign Goddess is pleased, she will accomplish the whole task."
+  },
+  {
+   "n": 44,
+   "sa": "कृत्वावतारं सगुणा यदि स्यान्मानुषी शिवा ।\nकस्यचित्तनया लोके सा तत्पत्नी भवेद् ध्रुवम् ॥",
+   "hi": "यदि शिवा सगुण होकर अवतार लें और मानुषी बनकर लोक में किसी की पुत्री हों, तो वे निश्चय ही उनकी पत्नी होंगी।",
+   "en": "If Shivā, taking on attributes, should descend in human form as the daughter of someone in the world, she will surely become his wife."
+  },
+  {
+   "n": 45,
+   "sa": "दक्षमाज्ञापय ब्रह्मन् तपः कुर्य्यात्प्रयत्नतः ।\nतामुत्पादयितुं पत्नीं शिवार्थं भक्तितः स्वतः ॥",
+   "hi": "हे ब्रह्मन्! दक्ष को आज्ञा दो कि वह शिव के लिए पत्नी रूप में उन्हें उत्पन्न करने हेतु स्वयं भक्तिपूर्वक, प्रयत्न से तप करे।",
+   "en": "O Brahma, command Daksha to perform austerity himself, with effort and devotion, in order to beget her as a wife for Shiva."
+  },
+  {
+   "n": 46,
+   "sa": "भक्ताधीनौ च तौ तात सुविज्ञेयौ शिवाशिवौ ।\nस्वेच्छया सगुणौ जातौ परब्रह्मस्वरूपिणौ ॥",
+   "hi": "हे तात! भली प्रकार जान लो कि वे दोनों, शिवा और शिव, भक्तों के अधीन हैं। परब्रह्म स्वरूप वे दोनों अपनी इच्छा से सगुण हुए हैं।",
+   "en": "Know well, dear one, that those two, Shivā and Shiva, are subject to their devotees. Being of the nature of the Supreme Brahman, they have taken on attributes by their own will."
+  },
+  {
+   "n": 47,
+   "sa": "इत्युक्त्वा तत्क्षणं मेशः शिवं सस्मार स्वप्रभुम् ।\nकृपया तस्य सम्प्राप्य ज्ञानमूचे च मां ततः ॥",
+   "hi": "ऐसा कहकर लक्ष्मीपति ने उसी क्षण अपने प्रभु शिव का स्मरण किया। उनकी कृपा से ज्ञान पाकर फिर उन्होंने मुझसे कहा।",
+   "en": "Having spoken thus, the Lord of Lakshmi at that very moment remembered Shiva, his own lord. Gaining knowledge through his grace, he then spoke to me.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 48,
+   "sa": "विधे स्मर पुरोक्तं यद्वचनं शङ्करेण च ।\nप्रार्थितेन यदावाभ्यामुत्पन्नाभ्यां तदिच्छया ॥",
+   "hi": "हे विधाता! वह वचन स्मरण करो जो पहले शंकर ने कहा था, जब उनकी इच्छा से उत्पन्न हुए हम दोनों ने उनसे प्रार्थना की थी।",
+   "en": "O Creator, remember the words Shankara spoke long ago, when he was entreated by the two of us, who had been born by his will.",
+   "speaker_sa": "विष्णुरुवाच",
+   "speaker_hi": "विष्णु ने कहा",
+   "speaker_en": "Vishnu said"
+  },
+  {
+   "n": 49,
+   "sa": "विस्मृतं तव तत्सर्वं धन्या या शाम्भवी परा ।\nतया सम्मोहितं सर्वं दुर्विज्ञेया शिवं विना ॥",
+   "hi": "तुम वह सब भूल गए हो। धन्य है वह परा शाम्भवी शक्ति! उसी से सब कुछ मोहित है, और शिव के बिना उसे जानना कठिन है।",
+   "en": "You have forgotten all of that. Blessed is that supreme power of Shambhu! By her everything is deluded, and she is hard to comprehend without Shiva."
+  },
+  {
+   "n": 50,
+   "sa": "यदा हि सगुणो जातः स्वेच्छया निर्गुणः शिवः ।\nमामुत्पाद्य ततस्त्वां च स्वशक्त्या सुविहारकृत् ॥",
+   "hi": "जब निर्गुण शिव अपनी इच्छा से सगुण हुए, तब उत्तम लीला करने वाले उन्होंने अपनी शक्ति से पहले मुझे और फिर तुम्हें उत्पन्न किया।",
+   "en": "When the attributeless Shiva by his own will took on attributes, he, the performer of fine sport, brought forth me and then you through his own Shakti."
+  },
+  {
+   "n": 51,
+   "sa": "उपादिदेश त्वां शम्भुः सृष्टिकार्यं तदा प्रभुः ।\nतत्पालनं च मां ब्रह्मन् सोमः सूतिकरोऽव्ययः ॥",
+   "hi": "हे ब्रह्मन्! तब उमा सहित, उत्पत्ति करने वाले, अविनाशी प्रभु शम्भु ने तुम्हें सृष्टि का कार्य और मुझे उसके पालन का कार्य सौंपा।",
+   "en": "Then, O Brahma, Lord Shambhu, accompanied by Uma, the imperishable source of birth, instructed you in the work of creation and me in its protection."
+  },
+  {
+   "n": 52,
+   "sa": "तदा वां वेश्म सम्प्राप्तौ साञ्जली नतमस्तकौ ।\nभव त्वमसि सर्वेशोऽवतारी गुणरूपधृक् ॥",
+   "hi": "तब अपना-अपना स्थान पाकर हम दोनों ने हाथ जोड़कर, सिर झुकाकर कहा: 'हे भव! आप सर्वेश्वर हैं, आप भी गुणमय रूप धारण करके अवतार लीजिए।'",
+   "en": "Then we two, having received our stations, with folded hands and bowed heads, said: 'O Bhava, you are the Lord of all; you too become an incarnation, taking on a form with attributes.'"
+  },
+  {
+   "n": 53,
+   "sa": "इत्युक्तः प्राह स स्वामी विहस्य करुणान्वितः ।\nदिवमुद्वीक्ष्य सुप्रीत्या नानालीलाविशारदः ॥",
+   "hi": "ऐसा कहे जाने पर करुणा से युक्त, अनेक लीलाओं में निपुण वे स्वामी हँसे और आकाश की ओर देखकर बड़े प्रेम से बोले।",
+   "en": "Thus addressed, that Lord, full of compassion and skilled in many kinds of divine sport, laughed, looked up to the sky and spoke with great affection."
+  },
+  {
+   "n": 54,
+   "sa": "मद्रूपं परमं विष्णो ईदृशं ह्यङ्गतो विधेः ।\nप्रकटीभविता लोके नाम्ना रुद्रः प्रकीर्तितः ॥",
+   "hi": "'हे विष्णो! मेरा ऐसा ही परम रूप विधाता के अंग से लोक में प्रकट होगा और रुद्र नाम से प्रसिद्ध होगा।",
+   "en": "'O Vishnu, my supreme form, just such as this, will become manifest in the world from the body of the Creator, and will be famed by the name Rudra."
+  },
+  {
+   "n": 55,
+   "sa": "पूर्णरूपः स मे पूज्यः सदा वां सर्वकामकृत् ।\nलयकर्ता गुणाध्यक्षो निर्विशेषः सुयोगकृत् ॥",
+   "hi": "वह मेरा पूर्ण रूप है, तुम दोनों के लिए सदा पूज्य है और सब कामनाएँ पूर्ण करने वाला है। वह लय करने वाला, गुणों का अध्यक्ष, निर्विशेष और उत्तम योग करने वाला है।",
+   "en": "He is my complete form, ever to be worshipped by you two, the fulfiller of all desires. He is the agent of dissolution, the overseer of the gunas, free of all distinctions, and the performer of excellent yoga."
+  },
+  {
+   "n": 56,
+   "sa": "त्रिदेवा अपि मे रूपं हरः पूर्णो विशेषतः ।\nउमाया अपि रूपाणि भविष्यन्ति त्रिधा सुतौ ॥",
+   "hi": "तीनों देव भी मेरे ही रूप हैं, पर हर विशेष रूप से पूर्ण हैं। हे पुत्रो! उमा के भी तीन प्रकार के रूप होंगे।",
+   "en": "The three gods too are my forms, but Hara in particular is the complete one. O sons, Uma also will have forms of three kinds."
+  },
+  {
+   "n": 57,
+   "sa": "लक्ष्मीर्नाम हरेः पत्नी ब्रह्मपत्नी सरस्वती ।\nपूर्णरूपा सती नाम रुद्रपत्नी भविष्यति ॥",
+   "hi": "लक्ष्मी नाम से हरि की पत्नी, सरस्वती ब्रह्मा की पत्नी, और पूर्ण रूप वाली सती नाम से रुद्र की पत्नी होंगी।'",
+   "en": "Under the name Lakshmi she will be the wife of Hari; as Sarasvati, the wife of Brahma; and in her complete form, under the name Sati, she will be the wife of Rudra.'"
+  },
+  {
+   "n": 58,
+   "sa": "इत्युक्त्वान्तर्हितो जातः कृपां कृत्वा महेश्वरः ।\nअभूतां सुखिनावावां स्वस्वकार्यपरायणौ ॥",
+   "hi": "ऐसा कहकर और कृपा करके महेश्वर अन्तर्धान हो गए। हम दोनों सुखी हुए और अपने-अपने कार्य में लग गए।",
+   "en": "Having spoken thus and shown his grace, Maheshvara vanished. We two became happy and devoted ourselves to our respective tasks.",
+   "speaker_sa": "विष्णुरुवाच",
+   "speaker_hi": "विष्णु ने कहा",
+   "speaker_en": "Vishnu said"
+  },
+  {
+   "n": 59,
+   "sa": "समयं प्राप्य सस्त्रीकावावां ब्रह्मन्न शङ्करः ।\nअवतीर्णः स्वयं रुद्रनामा कैलाससंश्रयः ॥",
+   "hi": "हे ब्रह्मन्! समय आने पर हम दोनों पत्नी वाले हो गए, पर शंकर नहीं। वे स्वयं रुद्र नाम से अवतीर्ण हुए और कैलास पर रहने लगे।",
+   "en": "In due time, O Brahma, we two came to have wives, but Shankara did not. He himself descended under the name Rudra and made Kailasa his dwelling."
+  },
+  {
+   "n": 60,
+   "sa": "अवतीर्णा शिवाभूत्सा सती नाम प्रजेश्वर ।\nतदुत्पादनहेतोर्हि यत्नोऽतः कार्य एव वै ॥",
+   "hi": "हे प्रजेश्वर! वे शिवा सती नाम से अवतीर्ण होंगी। इसलिए उन्हें उत्पन्न कराने के लिए अवश्य ही यत्न करना चाहिए।",
+   "en": "O lord of creatures, that Shivā is to descend under the name Sati. Therefore effort must certainly be made to bring about her birth."
+  },
+  {
+   "n": 61,
+   "sa": "इत्युक्त्वान्तर्दधे विष्णुः कृत्वा स करुणां पराम् ।\nप्राप्नुवं प्रमुदं चाथ ह्यधिकं गतमत्सरः ॥",
+   "hi": "ऐसा कहकर और परम करुणा करके विष्णु अन्तर्धान हो गए। तब मैं मत्सर से रहित हो गया और मुझे बहुत अधिक आनन्द प्राप्त हुआ।",
+   "en": "Having spoken thus and shown supreme compassion, Vishnu vanished. Then I, freed of jealousy, attained very great joy."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

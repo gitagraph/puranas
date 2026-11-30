@@ -1,0 +1,240 @@
+{
+ "chapter": 5,
+ "title_sa": "नारदस्य काशीक्षेत्रगमनम्",
+ "title_hi": "नारद का काशी क्षेत्र में गमन",
+ "title_en": "Narada's Journey to Kashi",
+ "summary_hi": "विष्णु के अंतर्धान होने पर नारद पृथ्वी पर शिवलिंगों के दर्शन करते हुए विचरते हैं। दोनों शिवगण उनसे शाप से उद्धार की प्रार्थना करते हैं और नारद उन्हें उद्धार का उपाय बताते हैं। फिर नारद काशी पहुँचकर काशीनाथ की पूजा करते हैं और ब्रह्मलोक जाकर ब्रह्मा से शिवतत्त्व, शिव के चरित्र, उमा के प्राकट्य, उनके विवाह और गुह के जन्म के विषय में पूछते हैं।",
+ "summary_en": "After Vishnu disappears, Narada wanders the earth beholding Shiva lingas. The two attendants of Shiva beg him for release from his curse, and Narada tells them how it will end. Narada then reaches Kashi, worships the Lord of Kashi, and goes to Brahmaloka, where he asks Brahma about the true nature of Shiva, his deeds, the manifestation of Uma, their marriage and the birth of Guha.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "अन्तर्हिते हरौ विप्रा नारदो मुनिसत्तमः ।\nविचचार महीं पश्यन् शिवलिङ्गानि भक्तितः ॥",
+   "hi": "हे ब्राह्मणो! हरि के अंतर्धान हो जाने पर मुनिश्रेष्ठ नारद भक्तिपूर्वक शिवलिंगों का दर्शन करते हुए पृथ्वी पर विचरने लगे।",
+   "en": "O Brahmins, when Hari had disappeared, Narada, the best of sages, wandered over the earth, beholding Shiva lingas with devotion.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 2,
+   "sa": "पृथिव्या अटनं कृत्वा शिवरूपाण्यनेकशः ।\nददर्श प्रीतितो विप्रा भुक्तिमुक्तिप्रदानि सः ॥",
+   "hi": "हे ब्राह्मणो! पृथ्वी पर भ्रमण करते हुए उन्होंने भोग और मोक्ष देने वाले शिव के अनेक रूपों का प्रेमपूर्वक दर्शन किया।",
+   "en": "Roaming the earth, O Brahmins, he lovingly beheld many forms of Shiva, which bestow both worldly enjoyment and liberation."
+  },
+  {
+   "n": 3,
+   "sa": "अथ तं विचरन्तं कौ नारदं दिव्यदर्शनम् ।\nज्ञात्वा शम्भुगणौ तौ तु सुचित्तमुपजग्मतुः ॥",
+   "hi": "तब दिव्य दृष्टि वाले और शुद्ध चित्त वाले नारद को पृथ्वी पर विचरते हुए जानकर शम्भु के वे दोनों गण उनके पास आए।",
+   "en": "Then, learning that Narada, of divine vision and pure mind, was wandering on the earth, those two attendants of Shambhu approached him."
+  },
+  {
+   "n": 4,
+   "sa": "शिरसा सुप्रणम्याशु गणावूचतुरादरात् ।\nगृहीत्वा चरणौ तस्य शापोद्धारेच्छया च तौ ॥",
+   "hi": "शाप से उद्धार की इच्छा से उन दोनों गणों ने शीघ्र ही सिर झुकाकर भलीभाँति प्रणाम किया और उनके चरण पकड़कर आदरपूर्वक कहा।",
+   "en": "Quickly bowing low with their heads and clasping his feet, the two attendants, wishing for release from the curse, spoke to him respectfully."
+  },
+  {
+   "n": 5,
+   "sa": "ब्रह्मपुत्र सुरर्षे हि श‍ृणु प्रीत्यावयोर्वचः ।\nतवापराधकर्तारावावां विप्रौ न वस्तुतः ॥",
+   "hi": "हे ब्रह्मपुत्र! हे देवर्षि! प्रेमपूर्वक हम दोनों की बात सुनिए। आपका अपराध करने वाले हम दोनों वास्तव में ब्राह्मण नहीं हैं।",
+   "en": "O son of Brahma, O divine sage, kindly listen to our words. We two, who offended you, are not really Brahmins.",
+   "speaker_sa": "शिवगणावूचतुः",
+   "speaker_hi": "शिवगणों ने कहा",
+   "speaker_en": "The attendants of Shiva said"
+  },
+  {
+   "n": 6,
+   "sa": "आवां हरगणौ विप्र तवागस्कारिणौ मुने ।\nस्वयम्वरे राजपुत्र्या मायामोहितचेतसा ॥",
+   "hi": "हे विप्र! हे मुने! हम हर के गण हैं, जिन्होंने राजकुमारी के स्वयंवर में आपका अपराध किया था, जब आपका चित्त माया से मोहित था।",
+   "en": "O Brahmin, O sage, we are attendants of Hara who offended you at the princess's svayamvara, when your mind was deluded by maya."
+  },
+  {
+   "n": 7,
+   "sa": "त्वया दत्तश्च नौ शापः परेशप्रेरितेन ह ।\nज्ञात्वा कुसमयं तत्र मौनमेव हि जीवनम् ॥",
+   "hi": "परमेश्वर की प्रेरणा से आपने हम दोनों को शाप दे दिया। उस समय को प्रतिकूल जानकर हम वहाँ चुप ही रहे, क्योंकि मौन ही जीवन-रक्षा का उपाय था।",
+   "en": "Impelled by the Supreme Lord, you laid a curse on us. Knowing the moment to be unfavourable, we kept silent there, for silence alone was our means of survival."
+  },
+  {
+   "n": 8,
+   "sa": "स्वकर्मणः फलं प्राप्तं कस्यापि न हि दूषणम् ।\nसुप्रसन्नो भव विभो कुर्वनुग्रहमद्य नौ ॥",
+   "hi": "हमें अपने ही कर्म का फल मिला है, इसमें किसी का दोष नहीं है। हे प्रभो! आप प्रसन्न हों और आज हम दोनों पर अनुग्रह करें।",
+   "en": "We have reaped the fruit of our own deeds; no one is to blame. Be gracious, O lord, and show us your favour today."
+  },
+  {
+   "n": 9,
+   "sa": "वच आकर्ण्य गणयोरिति भक्त्युक्तमादरात् ।\nप्रत्युवाच मुनिः प्रीत्या पश्चात्तापमवाप्य सः ॥",
+   "hi": "उन दोनों गणों के भक्ति और आदर से कहे गए इन वचनों को सुनकर मुनि को पश्चात्ताप हुआ और उन्होंने प्रेमपूर्वक उत्तर दिया।",
+   "en": "Hearing these words of the two attendants, spoken with devotion and respect, the sage felt remorse and replied to them lovingly.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 10,
+   "sa": "श‍ृणुतं मे महादेवगणौ मान्यतमौ सताम् ।\nवचनं सुखदं मोहनिर्मुक्तं च यथार्थकम् ॥",
+   "hi": "हे महादेव के गणो! आप दोनों सज्जनों में परम माननीय हैं। मेरा यह वचन सुनिए, जो सुख देने वाला, मोह से रहित और यथार्थ है।",
+   "en": "O attendants of Mahadeva, most honoured among the virtuous, listen to my words, which bring happiness, are free from delusion, and are true.",
+   "speaker_sa": "नारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 11,
+   "sa": "पुरा मम मतिर्भ्रष्टासीच्छिवेच्छावशाद् ध्रुवम् ।\nसर्वथा मोहमापन्नः शप्तवान्वां कुशेमुषिः ॥",
+   "hi": "पहले निश्चय ही शिव की इच्छा के वश मेरी बुद्धि भ्रष्ट हो गई थी। सर्वथा मोह में पड़कर, दूषित बुद्धि वाले मैंने आप दोनों को शाप दे दिया।",
+   "en": "Earlier my mind had surely gone astray by Shiva's will. Wholly fallen into delusion and with my understanding perverted, I cursed you both."
+  },
+  {
+   "n": 12,
+   "sa": "यदुक्तं तत्तथा भावि तथापि श‍ृणुतां गणौ ।\nशापोद्धारमहं वच्मि क्षमेथामघमद्य मे ॥",
+   "hi": "जो मैंने कहा है वह वैसा ही होगा, फिर भी हे गणो! सुनिए। मैं शाप से उद्धार का उपाय बताता हूँ। आज मेरे अपराध को क्षमा कीजिए।",
+   "en": "What I said will come to pass just so; still, O attendants, listen. I shall tell you of your release from the curse. Forgive my offence today."
+  },
+  {
+   "n": 13,
+   "sa": "वीर्यान्मुनिवरस्याप्त्वा राक्षसेशत्वमादिशम् ।\nस्यातां विभवसंयुक्तौ बलिनौ सुप्रतापिनौ ॥",
+   "hi": "एक श्रेष्ठ मुनि के वीर्य से जन्म लेकर, जैसा मैंने कहा था, आप दोनों राक्षसों के अधिपति का पद पाएँगे और वैभव से युक्त, बलवान तथा अत्यंत प्रतापी होंगे।",
+   "en": "Taking birth from the seed of a great sage, you shall gain lordship over the rakshasas, as I ordained, and shall be endowed with wealth, strength and great valour."
+  },
+  {
+   "n": 14,
+   "sa": "सर्वब्रह्माण्डराजानौ शिवभक्तौ जितेन्द्रियौ ।\nशिवापरतनोर्मृत्युं प्राप्य स्वं पदमाप्स्यथः ॥",
+   "hi": "आप दोनों समस्त ब्रह्मांड के राजा, शिवभक्त और जितेंद्रिय होंगे, और शिव के ही दूसरे स्वरूप के हाथों मृत्यु पाकर अपने पद को फिर प्राप्त करेंगे।",
+   "en": "You shall be rulers of the entire universe, devotees of Shiva and masters of your senses; and meeting death at the hands of another form of Shiva, you shall regain your own station."
+  },
+  {
+   "n": 15,
+   "sa": "इत्याकर्ण्य मुनेर्वाक्यं नारदस्य महात्मनः ।\nउभौ हरगणौ प्रीतौ स्वं पदं जग्मतुर्मुदा ॥",
+   "hi": "महात्मा नारद मुनि के इस वचन को सुनकर हर के दोनों गण प्रसन्न हुए और आनंदपूर्वक अपने स्थान को चले गए।",
+   "en": "Hearing these words of the great-souled sage Narada, both attendants of Hara were pleased and went joyfully to their own abode.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 16,
+   "sa": "नारदोऽपि परं प्रीतो ध्यायन् शिवमनन्यधीः ।\nविचचार महीं पश्यन् शिवतीर्थान्यभीक्ष्णशः ॥",
+   "hi": "नारद भी अत्यंत प्रसन्न होकर, अनन्य बुद्धि से शिव का ध्यान करते हुए, शिव के तीर्थों का बार-बार दर्शन करते हुए पृथ्वी पर विचरने लगे।",
+   "en": "Narada too, greatly pleased, meditating on Shiva with undivided mind, wandered the earth, beholding Shiva's holy places again and again."
+  },
+  {
+   "n": 17,
+   "sa": "काशीं प्राप्याथ स मुनिः सर्वोपरिविराजिताम् ।\nशिवप्रियां शम्भुसुखप्रदां शम्भुस्वरूपिणीम् ॥",
+   "hi": "तब वे मुनि काशी पहुँचे, जो सबसे ऊपर विराजमान है, शिव को प्रिय है, शम्भु को सुख देने वाली है और शम्भु का ही स्वरूप है।",
+   "en": "Then the sage reached Kashi, which shines above all, is dear to Shiva, gives joy to Shambhu, and is the very form of Shambhu."
+  },
+  {
+   "n": 18,
+   "sa": "दृष्ट्वा काशीं कृतार्थोऽभूत्काशीनाथं ददर्श ह ।\nआनर्च परमप्रीत्या परमानन्दसंयुतः ॥",
+   "hi": "काशी को देखकर वे कृतार्थ हो गए। उन्होंने काशीनाथ का दर्शन किया और परम आनंद से युक्त होकर परम प्रेम से उनकी पूजा की।",
+   "en": "Seeing Kashi, he was fulfilled. He beheld the Lord of Kashi and, filled with supreme bliss, worshipped him with supreme love."
+  },
+  {
+   "n": 19,
+   "sa": "समुदः सेव्य तां काशीं कृतार्थो मुनिसत्तमः ।\nनमन्संवर्णयन्भक्त्या संस्मरन्प्रेमविह्वलः ॥",
+   "hi": "आनंदपूर्वक उस काशी का सेवन करके कृतार्थ हुए मुनिश्रेष्ठ, उसे नमन करते, भक्ति से उसका वर्णन करते और प्रेम से विह्वल होकर उसका स्मरण करते हुए,",
+   "en": "Having joyfully dwelt in that Kashi, the best of sages, fulfilled, bowing to it, praising it with devotion and remembering it, overwhelmed with love,"
+  },
+  {
+   "n": 20,
+   "sa": "ब्रह्मलोकं जगामाथ शिवस्मरणसन्मतिः ।\nशिवतत्त्वं विशेषेण ज्ञातुमिच्छुः स नारदः ॥",
+   "hi": "तब वे नारद, जिनकी उत्तम बुद्धि शिव के स्मरण में लगी थी, शिवतत्त्व को विशेष रूप से जानने की इच्छा से ब्रह्मलोक को गए।",
+   "en": "then went to Brahmaloka, his noble mind set on the remembrance of Shiva, for Narada wished to know the true nature of Shiva in particular."
+  },
+  {
+   "n": 21,
+   "sa": "नत्वा तत्र विधिं भक्त्या स्तुत्वा च विविधैस्तवैः ।\nपप्रच्छ शिवसत्तत्त्वं शिवसंयुक्तमानसः ॥",
+   "hi": "वहाँ ब्रह्मा को भक्तिपूर्वक प्रणाम करके और अनेक स्तोत्रों से उनकी स्तुति करके, शिव में मन लगाए हुए उन्होंने शिव के सत्य तत्त्व के विषय में पूछा।",
+   "en": "There he bowed to Brahma with devotion, praised him with various hymns and, his mind absorbed in Shiva, asked about the true nature of Shiva."
+  },
+  {
+   "n": 22,
+   "sa": "ब्रह्मन्ब्रह्मस्वरूपज्ञ पितामह जगत्प्रभो ।\nत्वत्प्रसादान्मया सर्वं विष्णोर्माहात्म्यमुत्तमम् ॥",
+   "hi": "हे ब्रह्मन्! हे ब्रह्म के स्वरूप को जानने वाले! हे पितामह! हे जगत् के प्रभु! आपकी कृपा से मैंने विष्णु का संपूर्ण उत्तम माहात्म्य,",
+   "en": "O Brahma, knower of the nature of Brahman, O Grandfather, lord of the world, by your grace I have heard the whole excellent glory of Vishnu,",
+   "speaker_sa": "नारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 23,
+   "sa": "भक्तिमार्गं ज्ञानमार्गं तपोमार्गं सुदुस्तरम् ।\nदानमार्गं च तीर्थानां मार्गं च श्रुतवानहम् ॥",
+   "hi": "भक्ति का मार्ग, ज्ञान का मार्ग, अत्यंत दुस्तर तप का मार्ग, दान का मार्ग और तीर्थों का मार्ग सुन लिया है।",
+   "en": "and the path of devotion, the path of knowledge, the very arduous path of austerity, the path of charity, and the path of the holy places."
+  },
+  {
+   "n": 24,
+   "sa": "न ज्ञातं शिवतत्त्वं च पूजाविधिमतः क्रमात् ।\nचरित्रं विविधं तस्य निवेदय मम प्रभो ॥",
+   "hi": "परंतु शिवतत्त्व और उनकी पूजा की विधि को मैंने नहीं जाना। इसलिए हे प्रभो! उनके विविध चरित्र मुझे क्रम से बताइए।",
+   "en": "But I have not come to know the true nature of Shiva, nor the method of his worship. Therefore, O lord, tell me in due order of his various deeds."
+  },
+  {
+   "n": 25,
+   "sa": "निर्गुणोऽपि शिवस्तात सगुणः शङ्करः कथम् ।\nशिवतत्त्वं न जानामि मोहितः शिवमायया ॥",
+   "hi": "हे तात! शिव निर्गुण होते हुए भी सगुण शंकर कैसे हैं? शिव की माया से मोहित मैं शिवतत्त्व को नहीं जानता।",
+   "en": "Father, though Shiva is without attributes, how is he Shankara with attributes? Deluded by Shiva's maya, I do not know the true nature of Shiva."
+  },
+  {
+   "n": 26,
+   "sa": "सृष्टेः पूर्वं कथं शम्भुः स्वरूपेण प्रतिष्ठितः ।\nसृष्टिमध्ये स हि कथं क्रीडन्संवर्तते प्रभुः ॥",
+   "hi": "सृष्टि से पहले शम्भु अपने स्वरूप में कैसे स्थित रहते हैं? और सृष्टि के मध्य में वे प्रभु क्रीड़ा करते हुए कैसे रहते हैं?",
+   "en": "Before creation, how does Shambhu abide in his own nature? And in the midst of creation, how does the Lord exist, sporting?"
+  },
+  {
+   "n": 27,
+   "sa": "तदन्ते च कथं देवः स तिष्ठति महेश्वरः ।\nकथं प्रसन्नतां याति शङ्करो लोकशङ्करः ॥",
+   "hi": "और उसके अंत में वे देव महेश्वर कैसे रहते हैं? लोकों का कल्याण करने वाले शंकर कैसे प्रसन्न होते हैं?",
+   "en": "And at its end, how does that god Maheshvara remain? How is Shankara, the benefactor of the worlds, pleased?"
+  },
+  {
+   "n": 28,
+   "sa": "सन्तुष्टश्च स्वभक्तेभ्यः परेभ्यश्च महेश्वरः ।\nकिं फलं यच्छति विधे तत्सर्वं कथयस्व मे ॥",
+   "hi": "संतुष्ट होने पर महेश्वर अपने भक्तों को और दूसरों को क्या फल देते हैं? हे विधाता! वह सब मुझे बताइए।",
+   "en": "When pleased, what fruit does Maheshvara grant to his own devotees and to others? O Brahma, tell me all of that."
+  },
+  {
+   "n": 29,
+   "sa": "सद्यः प्रसन्नो भगवान्भवतीत्यनुसंश्रुतम् ।\nभक्तप्रयासं स महान्न पश्यति दयापरः ॥",
+   "hi": "मैंने सुना है कि भगवान तुरंत प्रसन्न हो जाते हैं। वे महान दयालु प्रभु भक्त का कष्ट नहीं देख सकते।",
+   "en": "I have heard that the Lord becomes pleased at once. That great and compassionate one cannot bear to see his devotee's toil."
+  },
+  {
+   "n": 30,
+   "sa": "ब्रह्मा विष्णुर्महेशश्च त्रयो देवाः शिवांशजाः ।\nमहेशस्तत्र पूर्णांशः स्वयमेव शिवः परः ॥",
+   "hi": "ब्रह्मा, विष्णु और महेश, ये तीनों देव शिव के अंश से उत्पन्न हैं। उनमें महेश पूर्ण अंश हैं, वे स्वयं ही परम शिव हैं।",
+   "en": "Brahma, Vishnu and Mahesha, the three gods, are born of portions of Shiva. Among them Mahesha is the full portion, the supreme Shiva himself."
+  },
+  {
+   "n": 31,
+   "sa": "तस्याविर्भावमाख्याहि चरितानि विशेषतः ।\nउमाविर्भावमाख्याहि तद्विवाहं तथा विभो ॥",
+   "hi": "उनके प्राकट्य और उनके चरित्रों का विशेष रूप से वर्णन कीजिए। हे विभो! उमा के प्राकट्य और उनके विवाह का भी वर्णन कीजिए।",
+   "en": "Tell me of his manifestation and, in particular, of his deeds. Tell me too, O lord, of the manifestation of Uma and of their marriage."
+  },
+  {
+   "n": 32,
+   "sa": "तद्गार्हस्थ्यं विशेषेण तथा लीलाः परा अपि ।\nएतत्सर्वं तथान्यच्च कथनीयं त्वयानघ ॥",
+   "hi": "उनका गृहस्थ जीवन विशेष रूप से, और उनकी परम लीलाएँ भी, यह सब तथा और भी जो कुछ हो, हे निष्पाप! आपको कहना चाहिए।",
+   "en": "Their household life especially, and their supreme divine plays as well; all this and whatever else there is, O sinless one, you should relate."
+  },
+  {
+   "n": 33,
+   "sa": "तदुत्पत्तिं विवाहं च शिवायास्तु विशेषतः ।\nप्रब्रूहि मे प्रजानाथ गुहजन्म तथैव च ॥",
+   "hi": "हे प्रजानाथ! शिवा की उत्पत्ति और उनके विवाह को विशेष रूप से मुझे बताइए, और उसी प्रकार गुह के जन्म को भी।",
+   "en": "O lord of creatures, tell me especially of the origin and the marriage of Shivā, and likewise of the birth of Guha."
+  },
+  {
+   "n": 34,
+   "sa": "बहुभ्यश्च श्रुतं पूर्वं न तृप्तोऽस्मि जगत्प्रभो ।\nअतस्त्वां शरणं प्राप्तः कृपां कुरु ममोपरि ॥",
+   "hi": "हे जगत् के प्रभु! पहले मैंने बहुतों से सुना है, पर मैं तृप्त नहीं हुआ। इसलिए मैं आपकी शरण में आया हूँ, मुझ पर कृपा कीजिए।",
+   "en": "O lord of the world, I have heard of this before from many, yet I am not satisfied. Therefore I have come to you for refuge; have mercy on me."
+  },
+  {
+   "n": 35,
+   "sa": "इति श्रुत्वा वचस्तस्य नारदस्याङ्गजस्य हि ।\nउवाच वचनं तत्र ब्रह्मा लोकपितामहः ॥",
+   "hi": "अपने पुत्र नारद के इन वचनों को सुनकर लोकपितामह ब्रह्मा ने तब वहाँ यह वचन कहा।",
+   "en": "Hearing these words of Narada, his own son, Brahma, the grandfather of the worlds, then spoke."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

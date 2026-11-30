@@ -1,0 +1,543 @@
+{
+ "chapter": 14,
+ "title_sa": "शिवपूजाविधानवर्णनम्",
+ "title_hi": "शिवपूजा के विधान का वर्णन",
+ "title_en": "Description of the Procedure of Shiva Worship",
+ "summary_hi": "ऋषियों के पूछने पर सूत वह विधान सुनाते हैं जो ब्रह्मा ने नारद को बताया था: किन पुष्पों, धान्यों और धाराओं से शिव की पूजा करने पर कौन-सा फल मिलता है, एक लाख की गणना के लिए प्रत्येक का माप क्या है, और अंत में शिवलोक तथा मोक्ष की प्राप्ति कैसे होती है।",
+ "summary_en": "At the sages' request, Suta relates what Brahma told Narada: which fruits come from worshipping Shiva with particular flowers, grains and poured streams, the measures that make up a count of one lakh for each, and how the worshipper finally reaches Shiva's world and liberation.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "व्यासशिष्य महाभाग कथय त्वं प्रमाणतः ।\nकैः पुष्पैः पूजितः शम्भुः किं किं यच्छति वै फलम् ॥",
+   "hi": "हे व्यासशिष्य, हे महाभाग! आप प्रमाणपूर्वक बताइए कि किन-किन पुष्पों से पूजित होने पर शम्भु कौन-कौन सा फल देते हैं।",
+   "en": "O disciple of Vyasa, O blessed one, tell us authoritatively: worshipped with which flowers does Shambhu grant which fruits?",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The sages said"
+  },
+  {
+   "n": 2,
+   "sa": "शौनकाद्याश्च ऋषयः श‍ृणुतादरतोऽखिलम् ॥\nकथयाम्यद्य सुप्रीत्या पुष्पार्पणविनिर्णयम् ॥",
+   "hi": "हे शौनक आदि ऋषियो! आप सब कुछ आदरपूर्वक सुनिए। आज मैं बड़ी प्रसन्नता से पुष्प अर्पण करने का निर्णय कहता हूँ।",
+   "en": "O sages headed by Shaunaka, listen to everything with respect. Today I shall gladly tell you the rules for the offering of flowers.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 3,
+   "sa": "एष एव विधिः पृष्टो नारदेन महर्षिणा ।\nप्रोवाच परमप्रीत्या पुष्पार्पणविनिर्णयम् ॥",
+   "hi": "यही विधि महर्षि नारद ने पूछी थी, और तब (ब्रह्मा ने) परम प्रसन्नता से पुष्प अर्पण का निर्णय कहा था।",
+   "en": "This very procedure was asked about by the great sage Narada, and (Brahma) then explained the rules for the offering of flowers with the greatest pleasure."
+  },
+  {
+   "n": 4,
+   "sa": "कमलैर्बिल्वपत्रैश्च शतपत्रैस्तथा पुनः ।\nशङ्खपुष्पैस्तथा देवं लक्ष्मीकामोऽर्चयेच्छिवम् ॥",
+   "hi": "लक्ष्मी की कामना करने वाला मनुष्य कमलों, बिल्वपत्रों, शतपत्रों और शंखपुष्पों से भगवान शिव की पूजा करे।",
+   "en": "One who desires wealth should worship Lord Shiva with lotuses, bilva leaves, shatapatra flowers and shankhapushpa flowers.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 5,
+   "sa": "एतैश्च लक्षसङ्ख्याकैः पूजितश्चेद्भवेच्छिवः ।\nपापहानिस्तथा विप्र लक्ष्मीः स्यान्नात्र संशयः ॥",
+   "hi": "हे विप्र! यदि इनकी एक लाख संख्या से शिव की पूजा की जाए, तो पापों का नाश होता है और लक्ष्मी प्राप्त होती है, इसमें संशय नहीं है।",
+   "en": "O Brahmin, if Shiva is worshipped with one lakh of these, sins are destroyed and wealth is obtained; of this there is no doubt."
+  },
+  {
+   "n": 6,
+   "sa": "विंशतिः कमलानां तु प्रस्थमेकमुदाहृतम् ।\nबिल्वो दलसहस्रेण प्रस्थार्धं परिभाषितम् ॥",
+   "hi": "बीस कमलों का एक प्रस्थ कहा गया है। एक हजार बिल्वपत्रों का आधा प्रस्थ बताया गया है।",
+   "en": "Twenty lotuses are said to make one prastha. A thousand bilva leaves are defined as half a prastha."
+  },
+  {
+   "n": 7,
+   "sa": "शतपत्रसहस्रेण प्रस्थार्धं परिभाषितम् ।\nपलैः षोडशभिः प्रस्थः पलं टङ्कदशस्मृतः ॥",
+   "hi": "एक हजार शतपत्रों का आधा प्रस्थ बताया गया है। सोलह पलों का एक प्रस्थ होता है और दस टंकों का एक पल माना गया है।",
+   "en": "A thousand shatapatra flowers are defined as half a prastha. A prastha is sixteen palas, and a pala is held to be ten tankas."
+  },
+  {
+   "n": 8,
+   "sa": "अनेनैव तु मानेन तुलामारोपयेद्यदा ।\nसर्वान्कामानवाप्नोति निष्कामश्चेच्छिवो भवेत् ॥",
+   "hi": "जब इसी माप से उन्हें तुला पर चढ़ाया जाए, तब मनुष्य सभी कामनाओं को प्राप्त करता है; और यदि वह निष्काम हो, तो शिवरूप हो जाता है।",
+   "en": "When they are placed on the balance by this very measure, one obtains all desires; and if one is free of desire, one becomes Shiva himself."
+  },
+  {
+   "n": 9,
+   "sa": "राज्यस्य कामुको यो वै पार्थिवानां च पूजया ।\nतोषयेच्छङ्करं देवं दशकोट्या मुनीश्वराः ॥",
+   "hi": "हे मुनीश्वरो! जो राज्य की कामना करता हो, वह दस करोड़ पार्थिव लिंगों की पूजा से भगवान शंकर को संतुष्ट करे।",
+   "en": "O great sages, one who desires a kingdom should please Lord Shankara by the worship of ten crore earthen lingas."
+  },
+  {
+   "n": 10,
+   "sa": "लिङ्गं शिवं तथा पुष्पमखण्डं तण्डुलं तथा ।\nचर्चितं चन्दनेनैव जलधारां तथा पुनः ॥",
+   "hi": "शिवलिंग पर पुष्प, अखंडित चावल, चंदन का लेप और फिर जलधारा,",
+   "en": "On the Shiva linga, a flower, unbroken rice, a smearing of sandal paste, and then a stream of water;"
+  },
+  {
+   "n": 11,
+   "sa": "प्रतिरूपं तथा मन्त्रं बिल्वीदलमनुत्तमम् ।\nअथवा शतपत्रं च कमलं वा तथा पुनः ॥",
+   "hi": "प्रत्येक के लिए मंत्र, और अत्युत्तम बिल्वपत्र, अथवा शतपत्र, अथवा कमल,",
+   "en": "a mantra for each one, and the most excellent bilva leaf, or else a shatapatra flower, or a lotus;"
+  },
+  {
+   "n": 12,
+   "sa": "शङ्खपुष्पैस्तथा प्रोक्तं विशेषेण पुरातनैः ।\nसर्वकामफलं दिव्यं परत्रेहापि सर्वथा ॥",
+   "hi": "और शंखपुष्पों से की गई पूजा को प्राचीन जनों ने विशेष रूप से कहा है; यह इस लोक और परलोक में सब प्रकार से समस्त कामनाओं का दिव्य फल देने वाली है।",
+   "en": "and worship with shankhapushpa flowers has been specially declared by the ancients; it gives the divine fruit of all desires in every way, both here and hereafter."
+  },
+  {
+   "n": 13,
+   "sa": "धूपं दीपं च नैवेद्यमर्घं चारार्तिकं तथा ।\nप्रदक्षिणां नमस्कारं क्षमापनविसर्जने ॥",
+   "hi": "धूप, दीप, नैवेद्य, अर्घ्य, आरती, प्रदक्षिणा, नमस्कार, क्षमा-प्रार्थना और विसर्जन,",
+   "en": "Incense, lamp, food offering, arghya, arati, circumambulation, salutation, the prayer for forgiveness and the ritual dismissal;"
+  },
+  {
+   "n": 14,
+   "sa": "कृत्वा साङ्गं तथा भोज्यं कृतं येन भवेदिह ।\nतस्य वै सर्वथा राज्यं शङ्करः प्रददाति च ॥",
+   "hi": "इन सब अंगों सहित पूजा करके जिसने यहाँ भोजन भी कराया हो, उसे शंकर निश्चय ही राज्य प्रदान करते हैं।",
+   "en": "to him who has performed all this here with every part complete, together with the feeding, Shankara certainly grants a kingdom."
+  },
+  {
+   "n": 15,
+   "sa": "प्रधान्यकामुको यो वै तदर्धेनार्चयेत्पुमान् ।\nकारागृहगतो यो वै लक्षेनैवार्चयेद्धरम् ॥",
+   "hi": "जो पुरुष प्रधानता की कामना करता हो, वह उसकी आधी संख्या से पूजा करे। जो कारागार में पड़ा हो, वह एक लाख से हर की पूजा करे।",
+   "en": "A man who desires pre-eminence should worship with half that number. One who is confined in prison should worship Hara with one lakh."
+  },
+  {
+   "n": 16,
+   "sa": "रोगग्रस्तो यदा स्याद्वै तदर्धेनार्चयेच्छिवम् ।\nकन्याकामो भवेद्यो वै तदर्धेन शिवं पुनः ॥",
+   "hi": "जब कोई रोग से ग्रस्त हो, तो उसकी आधी संख्या से शिव की पूजा करे। जो कन्या की कामना करता हो, वह भी उसकी आधी संख्या से शिव की पूजा करे।",
+   "en": "When one is afflicted by disease, one should worship Shiva with half of that. One who desires a maiden should likewise worship Shiva with half of that."
+  },
+  {
+   "n": 17,
+   "sa": "विद्याकामस्तथा यः स्यात्तदर्धेनार्चयेच्छिवम् ।\nवाणीकामो भवेद्यो वै घृतेनैवार्चयेच्छिवम् ॥",
+   "hi": "जो विद्या की कामना करता हो, वह उसकी आधी संख्या से शिव की पूजा करे। जो वाणी की कामना करता हो, वह घी से शिव की पूजा करे।",
+   "en": "One who desires learning should worship Shiva with half of that. One who desires the gift of speech should worship Shiva with ghee."
+  },
+  {
+   "n": 18,
+   "sa": "उच्चाटनार्थं शत्रूणां तन्मितेनैव पूजनम् ।\nमारणे वै तु लक्षेण मोहने तु तदर्धतः ॥",
+   "hi": "शत्रुओं के उच्चाटन के लिए उतनी ही संख्या से पूजन करना चाहिए। मारण में एक लाख से और मोहन में उसकी आधी संख्या से।",
+   "en": "For driving away enemies, the worship is of that same measure. For causing death it is with one lakh, and for causing delusion with half of that."
+  },
+  {
+   "n": 19,
+   "sa": "सामन्तानां जये चैव कोटिपूजा प्रशस्यते ।\nराज्ञामयुतसङ्ख्यं च वशीकरणकर्मणि ॥",
+   "hi": "सामंतों पर विजय के लिए एक करोड़ की पूजा प्रशंसित है। राजाओं को वश में करने के कर्म में दस हजार की संख्या है।",
+   "en": "For victory over feudatory chiefs, worship with one crore is commended. For the rite of bringing kings under one's control, the number is ten thousand."
+  },
+  {
+   "n": 20,
+   "sa": "यशसे च तथा सङ्ख्या वाहनाद्यैः सहस्रिका ।\nमुक्तिकामोऽर्चयेच्छम्भुं पञ्चकोट्या सुभक्तितः ॥",
+   "hi": "यश के लिए भी वही संख्या है; वाहन आदि के लिए एक हजार की संख्या है। मोक्ष की कामना करने वाला उत्तम भक्ति से पाँच करोड़ से शम्भु की पूजा करे।",
+   "en": "For fame the number is the same; for vehicles and the like it is a thousand. One who desires liberation should worship Shambhu with five crore, with deep devotion."
+  },
+  {
+   "n": 21,
+   "sa": "ज्ञानार्थी पूजयेत्कोट्या शङ्करं लोक शङ्करम् ।\nशिवदर्शनकामो वै तदर्धेन प्रपूजयेत् ॥",
+   "hi": "ज्ञान चाहने वाला लोकों का कल्याण करने वाले शंकर की एक करोड़ से पूजा करे। शिव के दर्शन की कामना करने वाला उसकी आधी संख्या से पूजा करे।",
+   "en": "One who seeks knowledge should worship Shankara, the benefactor of the world, with one crore. One who desires the sight of Shiva should worship with half of that."
+  },
+  {
+   "n": 22,
+   "sa": "तथा मृत्युञ्जयो जाप्यः कामनाफलरूपतः ।\nपञ्चलक्षा जपा यर्हि प्रत्यक्षं तु भवेच्छिवः ॥",
+   "hi": "इसी प्रकार कामना के फल के अनुसार मृत्युंजय मंत्र का जप करना चाहिए। जब पाँच लाख जप हो जाते हैं, तब शिव प्रत्यक्ष हो जाते हैं।",
+   "en": "Likewise the Mrityunjaya mantra should be recited according to the fruit desired. When five lakh recitations are completed, Shiva becomes directly visible."
+  },
+  {
+   "n": 23,
+   "sa": "लक्षेण भजते कश्चिद् द्वितीये जातिसम्भवः ।\nतृतीये कामनालाभश्चतुर्थे तं प्रपश्यति ॥",
+   "hi": "पहले लाख से मनुष्य भजन में लगता है, दूसरे में जन्मों का ज्ञान उत्पन्न होता है, तीसरे में कामनाओं की प्राप्ति होती है और चौथे में वह उनका दर्शन करता है।",
+   "en": "With the first lakh one becomes engaged in worship; at the second, knowledge of one's births arises; at the third, desires are attained; at the fourth, one beholds Him."
+  },
+  {
+   "n": 24,
+   "sa": "पञ्चमं च यदा लक्षं फलं यच्छत्यसंशयम् ।\nअनेनैव तु मन्त्रेण दशलक्षे फलं भवेत् ॥",
+   "hi": "और जब पाँचवाँ लाख पूरा होता है, तब वे निःसंदेह फल देते हैं। इसी मंत्र के दस लाख जप से फल प्राप्त होता है।",
+   "en": "And when the fifth lakh is completed, He grants the fruit without doubt. With this very mantra, the fruit comes at ten lakh."
+  },
+  {
+   "n": 25,
+   "sa": "मुक्तिकामो भवेद्यो वै दर्भैश्च पूजनं चरेत् ।\nलक्षसङ्ख्या तु सर्वत्र ज्ञातव्या ऋषिसत्तम ॥",
+   "hi": "जो मोक्ष की कामना करता हो, वह दर्भों से पूजन करे। हे ऋषिश्रेष्ठ! सर्वत्र संख्या एक लाख ही समझनी चाहिए।",
+   "en": "One who desires liberation should perform the worship with darbha grass. O best of sages, the number is to be understood as one lakh in every case."
+  },
+  {
+   "n": 26,
+   "sa": "आयुःकामो भवेद्यो वै दूर्वाभिः पूजनं चरेत् ।\nपुत्रकामो भवेद्यो वै धत्तूरकुसुमैश्चरेत् ॥",
+   "hi": "जो आयु की कामना करता हो, वह दूर्वा से पूजन करे। जो पुत्र की कामना करता हो, वह धतूरे के फूलों से पूजन करे।",
+   "en": "One who desires long life should perform the worship with durva grass. One who desires a son should perform it with dhattura flowers."
+  },
+  {
+   "n": 27,
+   "sa": "रक्तदण्डश्च धत्तूरः पूजने शुभदः स्मृतः ।\nअगस्त्यकुसुमैश्चैव पूजकस्य महद्यशः ॥",
+   "hi": "लाल डंठल वाला धतूरा पूजन में शुभ देने वाला माना गया है। अगस्त्य के फूलों से पूजा करने वाले को महान यश मिलता है।",
+   "en": "The red-stalked dhattura is held to be auspicious in worship. With agastya flowers the worshipper gains great fame."
+  },
+  {
+   "n": 28,
+   "sa": "भुक्तिमुक्तिफलं तस्य तुलस्या पूजयेद्यदि ।\nअर्कपुष्पैः प्रतापश्च कुब्जकह्लारकैस्तथा ॥",
+   "hi": "यदि कोई तुलसी से पूजा करे, तो उसे भोग और मोक्ष का फल मिलता है। आक के फूलों से प्रताप मिलता है, और कुब्जक तथा कह्लार के फूलों से भी।",
+   "en": "If one worships with tulasi, one gains the fruit of worldly enjoyment and liberation. With arka flowers comes valour, and likewise with kubjaka and kahlara flowers."
+  },
+  {
+   "n": 29,
+   "sa": "जपाकुसुमपूजा तु शत्रूणां मृत्युदा स्मृता ।\nरोगोच्चाटनकानीह करवीराणि वै क्रमात् ॥",
+   "hi": "जपाकुसुम से की गई पूजा शत्रुओं को मृत्यु देने वाली मानी गई है। कनेर के फूल क्रम से रोगों को दूर भगाने वाले हैं।",
+   "en": "Worship with japa flowers is held to bring death to enemies. Karavira flowers, in turn, drive away diseases."
+  },
+  {
+   "n": 30,
+   "sa": "बन्धूकैर्भूषणावाप्तिर्जात्या वाहान्न संशयः ।\nअतसीपुष्पकैर्देवं विष्णुवल्लभतामियात् ॥",
+   "hi": "बंधूक के फूलों से आभूषणों की प्राप्ति होती है और जाती के फूलों से वाहनों की, इसमें संशय नहीं। अलसी के फूलों से देव की पूजा करने वाला विष्णु का प्रिय हो जाता है।",
+   "en": "With bandhuka flowers one obtains ornaments, and with jati flowers vehicles, without doubt. Worshipping the Lord with atasi flowers, one becomes dear to Vishnu."
+  },
+  {
+   "n": 31,
+   "sa": "शमीपत्रैस्तथा मुक्तिः प्राप्यते पुरुषेण च ।\nमल्लिकाकुसुमैर्दत्तैः स्त्रियं शुभतरां शिवः ॥",
+   "hi": "शमी के पत्तों से मनुष्य को मोक्ष प्राप्त होता है। मल्लिका के फूल अर्पित करने पर शिव अत्यंत शुभ स्त्री प्रदान करते हैं।",
+   "en": "With shami leaves a man attains liberation. When mallika flowers are offered, Shiva grants a most auspicious wife."
+  },
+  {
+   "n": 32,
+   "sa": "यूथिकाकुसुमैः शस्तैर्गृहं नैव विमुच्यते ।\nकर्णिकारैस्तथा वस्त्रसम्पत्तिर्जायते नृणाम् ॥",
+   "hi": "उत्तम जूही के फूलों से पूजा करने वाला कभी घर से वंचित नहीं होता। कर्णिकार के फूलों से मनुष्यों को वस्त्रों की संपत्ति प्राप्त होती है।",
+   "en": "With fine yuthika flowers, one is never deprived of a home. With karnikara flowers, men gain an abundance of clothing."
+  },
+  {
+   "n": 33,
+   "sa": "निर्गुण्डीकुसुमैर्लोके मनो निर्मलतां व्रजेत् ।\nविल्वपत्रैस्तथा लक्षैः सर्वान्कामानवाप्नुयात् ॥",
+   "hi": "निर्गुंडी के फूलों से संसार में मन निर्मल हो जाता है। एक लाख बिल्वपत्रों से मनुष्य सभी कामनाओं को प्राप्त कर लेता है।",
+   "en": "With nirgundi flowers the mind becomes pure in this world. With a lakh of bilva leaves one obtains all desires."
+  },
+  {
+   "n": 34,
+   "sa": "श‍ृङ्गारहारपुष्पैस्तु वर्धते सुखसम्पदा ।\nऋतुजातानि पुष्पाणि मुक्तिदानि न संशयः ॥",
+   "hi": "शृंगारहार के फूलों से सुख और संपदा बढ़ती है। ऋतु में उत्पन्न होने वाले फूल मोक्ष देने वाले हैं, इसमें संशय नहीं।",
+   "en": "With shringarahara flowers, happiness and prosperity increase. Flowers born of their season grant liberation, without doubt."
+  },
+  {
+   "n": 35,
+   "sa": "राजिकाकुसुमानीह शत्रूणां मृत्युदानि च ।\nएषां लक्षं शिवे दद्याद्दद्याच्च विपुलं फलम् ॥",
+   "hi": "राई के फूल शत्रुओं को मृत्यु देने वाले हैं। इनकी एक लाख संख्या शिव को अर्पित करे, तो वे विपुल फल देते हैं।",
+   "en": "Rajika flowers bring death to enemies. One should offer a lakh of these to Shiva, and He will give abundant fruit."
+  },
+  {
+   "n": 36,
+   "sa": "विद्यते कुसुमं तन्न यन्नैव शिववल्लभम् ।\nचम्पकं केतकं हित्वा त्वन्यत्सर्वं समर्पयेत् ॥",
+   "hi": "ऐसा कोई फूल नहीं है जो शिव को प्रिय न हो। चंपा और केतकी को छोड़कर अन्य सभी फूल अर्पित करने चाहिए।",
+   "en": "There is no flower that is not dear to Shiva. Leaving aside the champaka and the ketaka, one may offer all the others."
+  },
+  {
+   "n": 37,
+   "sa": "अतः परं च धान्यानां पूजने शङ्करस्य च ।\nप्रमाणं च फलं सर्वं प्रीत्या श‍ृणु च सत्तम ॥",
+   "hi": "हे श्रेष्ठ! इसके आगे शंकर की पूजा में धान्यों का प्रमाण और उनका सारा फल प्रेमपूर्वक सुनो।",
+   "en": "Next, O excellent one, listen gladly to the measure of grains in the worship of Shankara and to all their fruits."
+  },
+  {
+   "n": 38,
+   "sa": "तन्दुलारोपणे नृणां लक्ष्मी वृद्धिः प्रजायते ।\nअखण्डितविधौ विप्र सम्यग्भक्त्या शिवोपरि ॥",
+   "hi": "हे विप्र! शिव के ऊपर उत्तम भक्ति से, अखंडित दानों की विधि से चावल चढ़ाने पर मनुष्यों की लक्ष्मी बढ़ती है।",
+   "en": "O Brahmin, when rice is placed upon Shiva with true devotion, using unbroken grains, the wealth of men increases."
+  },
+  {
+   "n": 39,
+   "sa": "षट्केनैव तु प्रस्थानां तदर्धेन तथा पुनः ।\nपलद्वयं तथा लक्षमानेन समुदाहृतम् ॥",
+   "hi": "छह प्रस्थ, फिर आधा प्रस्थ और दो पल, यह एक लाख का माप कहा गया है।",
+   "en": "Six prasthas, then a half prastha, and two palas: this is declared to be the measure of one lakh."
+  },
+  {
+   "n": 40,
+   "sa": "पूजां रुद्रप्रधानेन कृत्वा वस्त्रं सुसुन्दरम् ।\nशिवोपरि न्यसेत्तत्र तन्दुलार्पणमुत्तमम् ॥",
+   "hi": "रुद्र-मंत्र की प्रधानता से पूजा करके शिव के ऊपर अत्यंत सुंदर वस्त्र रखे; उसी पर चावल अर्पण करना उत्तम है।",
+   "en": "Having performed the worship chiefly with the Rudra mantra, one should place a very beautiful cloth upon Shiva; the offering of rice upon it is excellent."
+  },
+  {
+   "n": 41,
+   "sa": "उपरि श्रीफलं त्वेकं गन्धपुष्पादिभिस्तथा ।\nरोपयित्वा च धूपादि कृत्वा पूजाफलं भवेत् ॥",
+   "hi": "उसके ऊपर गंध, पुष्प आदि के साथ एक श्रीफल रखकर और धूप आदि करके पूजा का फल प्राप्त होता है।",
+   "en": "Having set one shriphala on top, along with fragrances, flowers and the like, and having offered incense and the rest, one gains the fruit of the worship."
+  },
+  {
+   "n": 42,
+   "sa": "प्रजापत्यद्वयं रौप्यमाषसङ्ख्या च दक्षिणा ।\nदेया तदुपदेष्ट्रे हि शक्त्या वा दक्षिणा मता ॥",
+   "hi": "दो प्राजापत्य और चाँदी के माषों की संख्या वाली दक्षिणा उस विधि के उपदेशक को देनी चाहिए, अथवा अपनी शक्ति के अनुसार दक्षिणा मानी गई है।",
+   "en": "Two prajapatyas, with a fee counted in silver mashas, should be given to the one who instructs in the rite; or else the fee is held to be according to one's means."
+  },
+  {
+   "n": 43,
+   "sa": "आदित्यसङ्ख्यया तत्र ब्राह्मणान्भोजयेत्ततः ।\nलक्षपूजा तथा जाता साङ्गञ्च मन्त्रपूर्वकम् ॥",
+   "hi": "फिर वहाँ आदित्यों की संख्या के बराबर (बारह) ब्राह्मणों को भोजन कराए। इस प्रकार लक्ष-पूजा सभी अंगों और मंत्रों सहित पूर्ण होती है।",
+   "en": "Then one should feed Brahmins there to the number of the Adityas (twelve). Thus the worship with one lakh is completed with all its parts and with mantras."
+  },
+  {
+   "n": 44,
+   "sa": "शतमष्टोत्तरं तत्र मन्त्रे विधिरुदाहृतः ।\nतिलानां च पलं लक्षं महापातकनाशनम् ॥",
+   "hi": "वहाँ मंत्र के विषय में एक सौ आठ की विधि बताई गई है। पलों से मापे गए एक लाख तिल महापातकों का नाश करने वाले हैं।",
+   "en": "For the mantra, the rule there is declared to be one hundred and eight. A lakh of sesame seeds, measured in palas, destroys the great sins."
+  },
+  {
+   "n": 45,
+   "sa": "एकादशपलैरेव लक्षमानमुदाहृतम् ।\nपूर्ववत्पूजनं तत्र कर्तव्यं हितकाम्यया ॥",
+   "hi": "ग्यारह पलों से ही एक लाख का माप कहा गया है। वहाँ कल्याण की कामना से पहले की भाँति पूजन करना चाहिए।",
+   "en": "Eleven palas are declared to be the measure of one lakh. There the worship should be performed as before, with a wish for one's welfare."
+  },
+  {
+   "n": 46,
+   "sa": "भोज्या वै ब्राह्मणास्तस्मादत्र कार्या नरेण हि ।\nमहापातकजं दुःखं तत्क्षणान्नश्यति ध्रुवम् ॥",
+   "hi": "इसलिए यहाँ मनुष्य को ब्राह्मणों को भोजन कराना चाहिए। महापातकों से उत्पन्न दुःख उसी क्षण निश्चय ही नष्ट हो जाता है।",
+   "en": "Therefore a man should feed Brahmins here. The suffering born of the great sins certainly perishes that very moment."
+  },
+  {
+   "n": 47,
+   "sa": "यवपूजा तथा प्रोक्ता लक्षेण परमा शिवे ।\nप्रस्थानामष्टकं चैव तथा प्रस्थार्धकं पुनः ॥",
+   "hi": "एक लाख जौ से शिव की पूजा परम उत्तम कही गई है। आठ प्रस्थ और फिर आधा प्रस्थ,",
+   "en": "Worship of Shiva with one lakh of barley grains is declared supreme. Eight prasthas and then a half prastha,"
+  },
+  {
+   "n": 48,
+   "sa": "पलद्वययुतं तत्र मानमेतत्पुरातनम् ।\nयवपूजा च मुनिभिः स्वर्गसौख्यविवर्धिनी ॥",
+   "hi": "दो पलों सहित, यह वहाँ का प्राचीन माप है। मुनियों ने जौ की पूजा को स्वर्ग के सुख को बढ़ाने वाली कहा है।",
+   "en": "together with two palas: this is the ancient measure there. The sages have declared worship with barley to increase the happiness of heaven."
+  },
+  {
+   "n": 49,
+   "sa": "प्राजापत्यं ब्राह्मणानां कर्तव्यं च फलेप्सुभिः ।\nगोधूमान्नैस्तथा पूजा प्रशस्ता शङ्करस्य वै ॥",
+   "hi": "फल चाहने वालों को ब्राह्मणों के लिए प्राजापत्य करना चाहिए। गेहूँ के अन्न से की गई शंकर की पूजा भी प्रशंसित है।",
+   "en": "Those who seek the fruit should perform the prajapatya for Brahmins. Worship of Shankara with wheat is likewise commended."
+  },
+  {
+   "n": 50,
+   "sa": "सन्ततिर्वर्धते तस्य यदि लक्षावधिः कृता ।\nद्रोणार्धेन भवेल्लक्षं विधानं विधिपूर्वकम् ॥",
+   "hi": "यदि वह एक लाख तक की जाए, तो उस मनुष्य की संतति बढ़ती है। आधे द्रोण से एक लाख होता है; यह विधान विधिपूर्वक करना चाहिए।",
+   "en": "If it is performed up to one lakh, that person's progeny increases. Half a drona makes one lakh; the rite is to be done according to rule."
+  },
+  {
+   "n": 51,
+   "sa": "मुद्गानां पूजने देवः शिवो यच्छति वै सुखम् ।\nप्रस्थानां सप्तकेनैव प्रस्थार्धेनाथवा पुनः ॥",
+   "hi": "मूँग से पूजन करने पर भगवान शिव सुख प्रदान करते हैं। सात प्रस्थ और फिर आधा प्रस्थ,",
+   "en": "When worshipped with mudga beans, Lord Shiva grants happiness. Seven prasthas and then a half prastha,"
+  },
+  {
+   "n": 52,
+   "sa": "पलद्वययुतेनैव लक्षमुक्तं पुरातनैः ।\nब्राह्मणाश्च तथा भोज्या रुद्रसङ्ख्याप्रमाणतः ॥",
+   "hi": "दो पलों सहित, इसे प्राचीन जनों ने एक लाख कहा है। रुद्रों की संख्या के प्रमाण से (ग्यारह) ब्राह्मणों को भोजन कराना चाहिए।",
+   "en": "together with two palas, is called one lakh by the ancients. Brahmins should be fed to the number of the Rudras (eleven)."
+  },
+  {
+   "n": 53,
+   "sa": "प्रियङ्गुपूजनादेव धर्माध्यक्षे परात्मनि ।\nधर्मार्थकामा वर्धन्ते पूजा सर्वसुखावहा ॥",
+   "hi": "धर्म के अध्यक्ष परमात्मा की प्रियंगु से पूजा करने पर धर्म, अर्थ और काम बढ़ते हैं; यह पूजा समस्त सुख देने वाली है।",
+   "en": "By worshipping the Supreme Self, the overseer of dharma, with priyangu, one's dharma, wealth and pleasure increase; this worship brings every happiness."
+  },
+  {
+   "n": 54,
+   "sa": "प्रस्थैकेन च तस्योक्तं लक्षमेकं पुरातनैः ।\nब्रह्मभोजं तथा प्रोक्तमर्कसङ्ख्याप्रमाणतः ॥",
+   "hi": "प्राचीन जनों ने इसके एक प्रस्थ को एक लाख कहा है। सूर्यों की संख्या के प्रमाण से (बारह) ब्राह्मणों का भोजन कहा गया है।",
+   "en": "The ancients have declared one prastha of it to be one lakh. The feeding of Brahmins is prescribed to the number of the Suns (twelve)."
+  },
+  {
+   "n": 55,
+   "sa": "राजिकापूजनं शम्भोः शत्रोर्मृत्युकरं स्मृतम् ।\nसर्षपानां तथा लक्षं पलैर्विंशतिसङ्ख्यया ॥",
+   "hi": "राई से शम्भु का पूजन शत्रु की मृत्यु करने वाला माना गया है। सरसों के एक लाख दाने बीस पलों के होते हैं।",
+   "en": "Worship of Shambhu with rajika is held to bring about the death of an enemy. A lakh of mustard seeds amounts to twenty palas."
+  },
+  {
+   "n": 56,
+   "sa": "तेषां च पूजनादेव शत्रोर्मृत्युरुदाहृतः ।\nआढकीनां दलैश्चैव शोभयित्वार्चयेच्छिवम् ॥",
+   "hi": "उनसे पूजन करने मात्र से शत्रु की मृत्यु कही गई है। अरहर के पत्तों से सजाकर शिव की पूजा करे।",
+   "en": "By worship with them alone the death of the enemy is declared. One should adorn Shiva with adhaki leaves and worship Him."
+  },
+  {
+   "n": 57,
+   "sa": "वृता गौश्च प्रदातव्या बलीवर्दस्तथैव च ।\nमरीचिसम्भवा पूजा शत्रोर्नाशकरी स्मृता ॥",
+   "hi": "एक चुनी हुई गाय और वैसे ही एक बैल दान करना चाहिए। काली मिर्च से की गई पूजा शत्रु का नाश करने वाली मानी गई है।",
+   "en": "A chosen cow should be given, and likewise a bull. Worship with pepper is held to destroy the enemy."
+  },
+  {
+   "n": 58,
+   "sa": "आढकीनां दलैश्चैव रञ्जयित्वार्चयेच्छिवम् ।\nनानासुखकरी ह्येषा पूजा सर्वफलप्रदा ॥",
+   "hi": "अरहर के पत्तों से रंजित करके शिव की पूजा करे। यह पूजा नाना सुख देने वाली और सभी फल प्रदान करने वाली है।",
+   "en": "One should decorate Shiva with adhaki leaves and worship Him. This worship brings many kinds of happiness and grants every fruit."
+  },
+  {
+   "n": 59,
+   "sa": "धान्यमानमिति प्रोक्तं मया ते मुनिसत्तम ।\nलक्षमानं तु पुष्पाणां श‍ृणु प्रीत्या मुनीश्वर ॥",
+   "hi": "हे मुनिश्रेष्ठ! इस प्रकार मैंने तुम्हें धान्यों का माप बताया। हे मुनीश्वर! अब फूलों का एक लाख का माप प्रेमपूर्वक सुनो।",
+   "en": "Thus, O best of sages, I have told you the measure of grains. Now, O lord of sages, listen gladly to the measure of one lakh for flowers."
+  },
+  {
+   "n": 60,
+   "sa": "प्रस्थानां च तथा चैकं शङ्खपुष्पसमुद्भवम् ।\nप्रोक्तं व्यासेन लक्षं हि सूक्ष्ममानप्रदर्शिना ॥",
+   "hi": "शंखपुष्प के एक प्रस्थ को सूक्ष्म माप बताने वाले व्यास ने एक लाख कहा है।",
+   "en": "One prastha of shankhapushpa flowers has been declared one lakh by Vyasa, who sets out the fine measures."
+  },
+  {
+   "n": 61,
+   "sa": "प्रस्थैरेकादशैर्जातिलक्षमानं प्रकीर्तितम् ।\nयूथिकायास्तथा मानं राजिकायास्तदर्धकम् ॥",
+   "hi": "ग्यारह प्रस्थों को जाती के फूलों का एक लाख का माप कहा गया है। जूही का भी वही माप है, और राई के फूलों का उसका आधा।",
+   "en": "Eleven prasthas are declared the measure of one lakh for jati flowers. The measure for yuthika is the same, and for rajika flowers it is half of that."
+  },
+  {
+   "n": 62,
+   "sa": "प्रस्थैर्विंशतिकैश्चैव मल्लिकामानमुत्तमम् ।\nतिलपुष्पैस्तथा मानं प्रस्थान्न्यूनं तथैव च ॥",
+   "hi": "बीस प्रस्थ मल्लिका के फूलों का उत्तम माप है। तिल के फूलों का माप भी वैसा ही है, पर एक प्रस्थ कम।",
+   "en": "Twenty prasthas are the proper measure for mallika flowers. For sesame flowers the measure is the same, less one prastha."
+  },
+  {
+   "n": 63,
+   "sa": "ततश्च त्रिगुणं मानं करवीरभवे स्मृतम् ।\nनिर्गुण्डीकुसुमे मानं तथैव कथितं बुधैः ॥",
+   "hi": "उससे तीन गुना माप कनेर के फूलों के लिए माना गया है। विद्वानों ने निर्गुंडी के फूलों का माप भी वैसा ही कहा है।",
+   "en": "Three times that is held to be the measure for karavira flowers. The wise have declared the same measure for nirgundi flowers."
+  },
+  {
+   "n": 64,
+   "sa": "कर्णिकारे तथा मानं शिरीषकुसुमे पुनः ।\nबन्धुजीवे तथा मानं प्रस्थानं दशकेन च ॥",
+   "hi": "कर्णिकार में भी वही माप है और शिरीष के फूलों में भी। बंधुजीव के फूलों का माप दस प्रस्थ है।",
+   "en": "The measure is the same for karnikara, and again for shirisha flowers. For bandhujiva flowers the measure is ten prasthas."
+  },
+  {
+   "n": 65,
+   "sa": "इत्याद्यैर्विविधैर्मानं दृष्ट्वा कुर्याच्छिवार्चनम् ।\nसर्वकामसमृद्ध्यर्थं मुक्त्यर्थं कामनोज्झितः ॥",
+   "hi": "इन और ऐसे अन्य विविध मापों को देखकर, सभी कामनाओं की समृद्धि के लिए, अथवा कामना छोड़कर मोक्ष के लिए शिव की अर्चना करे।",
+   "en": "Having regard to these and other such various measures, one should worship Shiva for the fulfilment of all desires, or, having given up desire, for liberation."
+  },
+  {
+   "n": 66,
+   "sa": "अतः परं प्रवक्ष्यामि धारापूजाफलं महत् ।\nयस्य श्रवणमात्रेण कल्याणं जायते नृणाम् ॥",
+   "hi": "इसके आगे मैं धारा-पूजा का महान फल कहूँगा, जिसके सुनने मात्र से मनुष्यों का कल्याण होता है।",
+   "en": "Next I shall declare the great fruit of worship by pouring a stream, by the mere hearing of which men attain well-being."
+  },
+  {
+   "n": 67,
+   "sa": "विधानपूर्वकं पूजां कृत्वा भक्त्या शिवस्य वै ।\nपश्चाच्च जलधारा हि कर्तव्या भक्तितत्परैः ॥",
+   "hi": "पहले विधानपूर्वक भक्ति से शिव की पूजा करके, उसके बाद भक्ति में तत्पर लोगों को जलधारा चढ़ानी चाहिए।",
+   "en": "Having first worshipped Shiva with devotion according to the procedure, the devout should afterwards pour a stream of water."
+  },
+  {
+   "n": 68,
+   "sa": "ज्वरप्रलापशान्त्यर्थं जलधारा शुभावहा ।\nशतरुद्रियमन्त्रेण रुद्रस्यैकादशेन तु ॥",
+   "hi": "ज्वर के प्रलाप की शांति के लिए जलधारा शुभ देने वाली है। शतरुद्रिय मंत्र से, अथवा रुद्र के ग्यारह पाठों से,",
+   "en": "For calming the delirium of fever, a stream of water is auspicious. With the Shatarudriya mantra, or with eleven recitations of the Rudra,"
+  },
+  {
+   "n": 69,
+   "sa": "रुद्रजाप्येन वा तत्र सूक्तेन पौरुषेण वा ।\nषडङ्गेनाथ वा तत्र महामृत्युञ्जयेन च ॥",
+   "hi": "अथवा रुद्र के जप से, अथवा पुरुषसूक्त से, अथवा षडंग से, अथवा महामृत्युंजय से,",
+   "en": "or with the repetition of the Rudra, or with the Purusha Sukta, or with the Shadanga, or with the Mahamrityunjaya,"
+  },
+  {
+   "n": 70,
+   "sa": "गायत्र्या वा नमोऽन्तैश्च नामभिः प्रणवादिभिः ।\nमन्त्रैर्वाथागमोक्तैश्च जलधारादिकं तथा ॥",
+   "hi": "अथवा गायत्री से, अथवा प्रणव से आरंभ होकर नमः पर समाप्त होने वाले नामों से, अथवा आगमों में कहे गए मंत्रों से जलधारा आदि करनी चाहिए।",
+   "en": "or with the Gayatri, or with the names beginning with the Pranava and ending in namah, or with mantras taught in the Agamas, the stream of water and the rest should be performed."
+  },
+  {
+   "n": 71,
+   "sa": "सुखसन्तानवृद्ध्यर्थं धारापूजनमुत्तमम् ।\nनानाद्रव्यैः शुभैर्दिव्यैः प्रीत्या सद्भस्मधारिणा ॥",
+   "hi": "सुख और संतान की वृद्धि के लिए धारा-पूजन उत्तम है, जो उत्तम भस्म धारण करने वाले को नाना शुभ और दिव्य द्रव्यों से प्रेमपूर्वक करना चाहिए।",
+   "en": "For the increase of happiness and progeny, worship by pouring a stream is excellent, performed lovingly with various auspicious and divine substances by one who wears the sacred ash."
+  },
+  {
+   "n": 72,
+   "sa": "घृतधारा शिवे कार्या यावन्मन्त्रसहस्रकम् ।\nतदा वंशस्य विस्तारो जायते नात्र संशयः ॥",
+   "hi": "शिव पर घी की धारा एक हजार मंत्रों तक चढ़ानी चाहिए। तब वंश का विस्तार होता है, इसमें संशय नहीं।",
+   "en": "A stream of ghee should be poured upon Shiva for the length of a thousand mantras. Then the family line expands; of this there is no doubt."
+  },
+  {
+   "n": 73,
+   "sa": "एवमयुतमन्त्रेण कार्यं वै शिवपूजनम् ।\nप्रमेहरोगशान्त्यर्थं प्राप्नुयाच्च मनेप्सितम् ।\nषण्ढत्वं यदादातस्तदा घृतसुपूजनम् ।\nब्रह्मभोज्यं तथा प्रोक्तं प्राजापत्यं मुनीश्वरैः ॥",
+   "hi": "इसी प्रकार प्रमेह रोग की शांति के लिए दस हजार मंत्रों से शिव का पूजन करना चाहिए, और मनुष्य मनचाहा फल पाता है। जब नपुंसकता आ जाए, तब घी से उत्तम पूजन करना चाहिए, और मुनीश्वरों ने ब्राह्मणों को भोजन कराना तथा प्राजापत्य भी बताया है।",
+   "en": "In the same way, for the calming of urinary disease, the worship of Shiva should be performed with ten thousand mantras, and one obtains what the heart desires. When impotence has come upon one, careful worship with ghee should be done, and the great sages have also prescribed the feeding of Brahmins and the prajapatya."
+  },
+  {
+   "n": 74,
+   "sa": "केवलं दुग्धधारा च तदा कार्या विशेषतः ।\nशर्करामिश्रिता तत्र यदा बुद्धिजडो भवेत् ॥",
+   "hi": "जब बुद्धि जड़ हो जाए, तब विशेष रूप से केवल दूध की धारा, शक्कर मिलाकर, चढ़ानी चाहिए।",
+   "en": "When one's intellect has grown dull, a stream of milk alone, mixed with sugar, should specially be poured."
+  },
+  {
+   "n": 75,
+   "sa": "तस्या सञ्जायते जीवसदृशी बुद्धिरुत्तमा ।\nयावन्मन्त्रायुतं न स्यात्तावद्धाराप्रपूजनम् ॥",
+   "hi": "उससे बृहस्पति के समान उत्तम बुद्धि उत्पन्न होती है। जब तक दस हजार मंत्र पूरे न हों, तब तक धारा-पूजन करते रहना चाहिए।",
+   "en": "From it arises an excellent intellect like that of Brihaspati. The worship by pouring should continue until ten thousand mantras are completed."
+  },
+  {
+   "n": 76,
+   "sa": "यदा चोच्चाटनं देहे जायते कारणं विना ।\nयत्र कुत्रापि वा प्रेम दुःखं च परिवर्धितम् ॥",
+   "hi": "जब बिना कारण शरीर में उचाटन उत्पन्न हो, अथवा जहाँ कहीं भी प्रेम में कष्ट हो और दुःख बढ़ गया हो,",
+   "en": "When restlessness arises in the body without cause, or when anywhere there is distress in affection and sorrow has grown,"
+  },
+  {
+   "n": 77,
+   "sa": "स्वगृहे कलहो नित्यं यदा चैव प्रजायते ।\nतद्धारायां कृतायां वै सर्वं दुःखं विलीयते ॥",
+   "hi": "और जब अपने घर में नित्य कलह होता हो, तब वह धारा चढ़ाने पर सारा दुःख विलीन हो जाता है।",
+   "en": "and when there is constant quarrelling in one's own home, then, once that stream has been poured, all sorrow dissolves."
+  },
+  {
+   "n": 78,
+   "sa": "शत्रूणां तापनार्थं वै तैलधारा शिवोपरि ।\nकर्तव्या सुप्रयत्नेन कार्यसिद्धिर्ध्रुवं भवेत् ॥",
+   "hi": "शत्रुओं को संताप देने के लिए शिव के ऊपर तेल की धारा बड़े प्रयत्न से चढ़ानी चाहिए; कार्य की सिद्धि निश्चित होती है।",
+   "en": "For tormenting enemies, a stream of oil should be poured upon Shiva with great care; success in the undertaking is certain."
+  },
+  {
+   "n": 79,
+   "sa": "वासितेनैव तैलेन भोगवृद्धिः प्रजायते ।\nसार्षपेणैव तैलेन शत्रुनाशो भवेद् ध्रुवम् ॥",
+   "hi": "सुगंधित तेल से भोगों की वृद्धि होती है। सरसों के तेल से शत्रु का नाश निश्चित होता है।",
+   "en": "With scented oil, enjoyments increase. With mustard oil, the destruction of the enemy is certain."
+  },
+  {
+   "n": 80,
+   "sa": "मधुना यक्षराजो वै गच्छेच्च शिवपूजनात् ।\nधारा चेक्षुरसस्यापि सर्वानन्दकरी शिवे ॥",
+   "hi": "शहद से शिव का पूजन करने पर मनुष्य यक्षराज के पद को प्राप्त होता है। शिव पर ईख के रस की धारा भी समस्त आनंद देने वाली है।",
+   "en": "By worshipping Shiva with honey, one attains the state of the king of the Yakshas. A stream of sugarcane juice upon Shiva also brings every joy."
+  },
+  {
+   "n": 81,
+   "sa": "धारा गङ्गाजलस्यैव भुक्तिमुक्तिफलप्रदा ।\nएताः सर्वाश्च याः प्रोक्ता मृत्यञ्जयसमुद्भवाः ॥",
+   "hi": "गंगाजल की धारा भोग और मोक्ष का फल देने वाली है। ये जितनी धाराएँ कही गई हैं, वे सब मृत्युंजय मंत्र से की जानी चाहिए।",
+   "en": "A stream of Ganga water grants the fruit of worldly enjoyment and liberation. All these streams that have been described are to be performed with the Mrityunjaya mantra."
+  },
+  {
+   "n": 82,
+   "sa": "तत्रायुतप्रमाणं हि कर्तव्यं तद्विधानतः ।\nकर्तव्यं ब्राह्मणानां च भोज्यं वै रुद्रसङ्ख्यया ॥",
+   "hi": "वहाँ उसके विधान के अनुसार दस हजार का प्रमाण पूरा करना चाहिए, और रुद्रों की संख्या के बराबर (ग्यारह) ब्राह्मणों को भोजन कराना चाहिए।",
+   "en": "There the measure of ten thousand should be completed according to its procedure, and Brahmins should be fed to the number of the Rudras (eleven)."
+  },
+  {
+   "n": 83,
+   "sa": "एतत्ते सर्वमाख्यातं यत्पृष्टोऽहं मुनीश्वर ।\nएतद्वै सफलं लोके सर्वकामहितावहम् ॥",
+   "hi": "हे मुनीश्वर! तुमने मुझसे जो पूछा था, वह सब मैंने तुम्हें कह दिया। यह संसार में सफल है और समस्त कामनाओं का हित करने वाला है।",
+   "en": "O lord of sages, I have told you everything that you asked of me. This is fruitful in the world and brings the good of every desire."
+  },
+  {
+   "n": 84,
+   "sa": "स्कन्दोमासहितं शम्भुं सम्पूज्य विधिना सह ।\nयत्फलं लभते भक्त्या तद्वदामि यथाश्रुतम् ॥",
+   "hi": "स्कंद और उमा सहित शम्भु की विधिपूर्वक पूजा करके मनुष्य भक्ति से जो फल पाता है, उसे मैं जैसा सुना है वैसा कहता हूँ।",
+   "en": "I shall tell, as I have heard it, the fruit that one gains through devotion by duly worshipping Shambhu together with Skanda and Uma."
+  },
+  {
+   "n": 85,
+   "sa": "अत्र भुक्त्वाखिलं सौख्यं पुत्रपौत्रादिभिः शुभम् ।\nततो याति महेशस्य लोकं सर्वसुखावहम् ॥",
+   "hi": "यहाँ पुत्र, पौत्र आदि के साथ समस्त शुभ सुख भोगकर, फिर वह महेश के उस लोक को जाता है जो सभी सुख देने वाला है।",
+   "en": "Having enjoyed here every auspicious happiness with sons, grandsons and the rest, he then goes to the world of Mahesha, which brings all happiness."
+  },
+  {
+   "n": 86,
+   "sa": "सूर्यकोटिप्रतीकाशैर्विमानैः सर्वकामगैः ।\nरुद्रकन्यासमाकीर्णैर्गेयवाद्यसमन्वितैः ॥",
+   "hi": "करोड़ों सूर्यों के समान प्रकाशमान, इच्छानुसार सर्वत्र जाने वाले, रुद्र-कन्याओं से भरे हुए और गीत-वाद्य से युक्त विमानों में,",
+   "en": "In aerial chariots that shine like crores of suns, that go wherever one wishes, that are filled with Rudra maidens and resound with song and music,"
+  },
+  {
+   "n": 87,
+   "sa": "क्रीडते शिवभूतश्च यावदाभूतसम्प्लवम् ।\nततो मोक्षमवाप्नोति विज्ञानं प्राप्य चाव्ययम् ॥",
+   "hi": "वह शिवरूप होकर प्राणियों के प्रलय तक क्रीड़ा करता है। फिर अविनाशी विज्ञान को प्राप्त करके मोक्ष पा लेता है।",
+   "en": "he sports, having become like Shiva, until the dissolution of all beings. Then, having gained imperishable knowledge, he attains liberation."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
