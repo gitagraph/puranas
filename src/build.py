@@ -3,7 +3,7 @@ import json, re, sys, os
 D2A = str.maketrans('०१२३४५६७८९','0123456789')
 SPK = {'नारद उवाच':('नारद ने कहा','Narada said'),'सूत उवाच':('सूत ने कहा','Suta said'),'ब्रह्मोवाच':('ब्रह्मा ने कहा','Brahma said'),
        'पुरुष उवाच':('पुरुष ने कहा','The being said'),'शौनक उवाच':('शौनक ने कहा','Shaunaka said'),'ऋषय ऊचुः':('ऋषियों ने कहा','The sages said'),'धर्म उवाच':('धर्म ने कहा','Dharma said'),
-       'शिव उवाच':('शिव ने कहा','Shiva said'),'काम उवाच':('काम ने कहा','Kama said'),'दक्ष उवाच':('दक्ष ने कहा','Daksha said'),'सन्ध्योवाच':('सन्ध्या ने कहा','Sandhya said'),'वसिष्ठ उवाच':('वसिष्ठ ने कहा','Vasishtha said'),'महेश्वर उवाच':('महेश्वर ने कहा','Maheshvara said')}
+       'शिव उवाच':('शिव ने कहा','Shiva said'),'काम उवाच':('काम ने कहा','Kama said'),'दक्ष उवाच':('दक्ष ने कहा','Daksha said'),'चञ्चुलोवाच':('चञ्चुला ने कहा','Chanchula said'),'बिन्दुग उवाच':('बिन्दुग ने कहा','Binduga said'),'ब्राह्मण उवाच':('ब्राह्मण ने कहा','The Brahmin said'),'पार्वत्युवाच':('पार्वती ने कहा','Parvati said'),'गिरिजोवाच':('गिरिजा ने कहा','Girija said'),'सन्ध्योवाच':('सन्ध्या ने कहा','Sandhya said'),'वसिष्ठ उवाच':('वसिष्ठ ने कहा','Vasishtha said'),'महेश्वर उवाच':('महेश्वर ने कहा','Maheshvara said'),'व्यास उवाच':('व्यास ने कहा','Vyasa said')}
 def parse_sa(txt):
     lines=[l.strip() for l in txt.strip().split('\n') if l.strip()]
     title=lines[0].split('।')[1].strip()
@@ -26,7 +26,7 @@ def build(n):
     title, sa = parse_sa(open(p+'_sa.txt').read())
     tr=json.load(open(p+'_tr.json'))
     tv={v['n']:v for v in tr['verses']}
-    assert [v['n'] for v in sa]==list(range(1,len(sa)+1)), 'sa numbering'
+    ns=[v['n'] for v in sa]; assert ns==list(range(ns[0],ns[0]+len(sa))) and ns[0] in (0,1), 'sa numbering'
     assert set(tv)==set(v['n'] for v in sa), f'verse mismatch sa={len(sa)} tr={len(tv)}'
     out=[]
     for v in sa:

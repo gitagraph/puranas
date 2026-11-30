@@ -58,8 +58,8 @@ async function chapter(kid, n) {
   const d = await j(`shiv-${kid}-${pad(n)}.json`);
   S.set('last', `/shiv/${kid}/${n}`);
   const notesAt = {}; (d.notes || []).forEach(x => (notesAt[x.after] ||= []).push(x));
-  const body = (notesAt[0]||[]).map(noteHtml).join('') + d.verses.map(v => `${v.speaker_en ? `<span class="speaker">${esc(T(v,'speaker'))}</span>` : ''}
-      <div class="v"><div class="no">${v.n}</div><div class="sa">${esc(v.sa)}</div><div class="tr">${esc(v[lang])}</div></div>
+  const body = (d.verses[0].n===0?[]:(notesAt[0]||[])).map(noteHtml).join('') + d.verses.map(v => `${v.speaker_en ? `<span class="speaker">${esc(T(v,'speaker'))}</span>` : ''}
+      <div class="v"><div class="no">${v.n||'॥'}</div><div class="sa">${esc(v.sa)}</div><div class="tr">${esc(v[lang])}</div></div>
       ${(notesAt[v.n]||[]).map(noteHtml).join('')}`).join('');
   const prev = k.chapters.find(c => c.n === n - 1 && c.ready), next = k.chapters.find(c => c.n === n + 1 && c.ready);
   app.innerHTML = `<div class="crumb"><a href="#/">${esc(T(k,'title'))}</a><span>${L().ch} ${n} / ${k.chapters.length}</span></div>

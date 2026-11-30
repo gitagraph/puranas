@@ -1,0 +1,425 @@
+{
+ "chapter": 6,
+ "title_sa": "श्रवणविधिवर्णनम्",
+ "title_hi": "कथा-श्रवण की विधि",
+ "title_en": "How the Purana Is to Be Heard",
+ "summary_hi": "शौनक के पूछने पर सूत शिव पुराण की कथा सुनने की विधि, वक्ता और श्रोता के नियम तथा पुस्तक और वक्ता के पूजन का वर्णन करते हैं।",
+ "summary_en": "At Shaunaka's request, Suta describes the procedure for hearing the Shiva Purana, the rules for speaker and listener, and the worship of the book and the speaker.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "सूत सूत महाप्राज्ञ व्यासशिष्य नमोऽस्तु ते ।\nधन्यस्त्वं शैववर्योऽसि वर्णनीयमहद्गुणः ॥",
+   "hi": "हे सूत, हे सूत, हे महाबुद्धिमान, व्यास के शिष्य, आपको नमस्कार है। आप धन्य हैं, शिवभक्तों में श्रेष्ठ हैं और आपके महान गुण वर्णन करने योग्य हैं।",
+   "en": "O Suta, Suta, most wise disciple of Vyasa, salutations to you. You are blessed, the foremost of Shaivas, and your great virtues deserve to be praised.",
+   "speaker_sa": "शौनक उवाच",
+   "speaker_hi": "शौनक ने कहा",
+   "speaker_en": "Shaunaka said"
+  },
+  {
+   "n": 2,
+   "sa": "श्रीमच्छिवपुराणस्य श्रवणस्य विधिं वद ।\nयेन सर्वं लभेच्छ्रोता सम्पूर्णं फलमुत्तमम् ॥",
+   "hi": "श्रीमान शिव पुराण के श्रवण की वह विधि बताइए, जिससे श्रोता को संपूर्ण उत्तम फल पूरा-पूरा मिल जाए।",
+   "en": "Tell me the procedure for hearing the glorious Shiva Purana, by which the listener may obtain the whole of its excellent fruit in full."
+  },
+  {
+   "n": 3,
+   "sa": "अथ ते सम्प्रवक्ष्यामि सम्पूर्णफलहेतवे ।\nविधिं शिवपुराणस्य शौनक श्रवणे मुने ॥",
+   "hi": "हे शौनक मुनि, अब मैं संपूर्ण फल की प्राप्ति के लिए तुम्हें शिव पुराण के श्रवण की विधि बताता हूँ।",
+   "en": "O sage Shaunaka, I shall now tell you the procedure for hearing the Shiva Purana, so that its full fruit may be gained.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 4,
+   "sa": "दैवज्ञं च समाहूय सन्तोष्य च जनान्वितः ।\nमुहूर्तं शोधयेच्छुद्धं निर्विघ्नेन समाप्तये ॥",
+   "hi": "अपने लोगों के साथ ज्योतिषी को बुलाकर और उसे संतुष्ट करके, कथा की निर्विघ्न समाप्ति के लिए शुद्ध मुहूर्त निकलवाना चाहिए।",
+   "en": "Together with one's people, one should summon an astrologer, satisfy him, and have a pure and auspicious time determined so that the recitation may be completed without obstacle."
+  },
+  {
+   "n": 5,
+   "sa": "वार्ता प्रेष्या प्रयत्नेन देशे देशे च सा शुभा ।\nभविष्यति कथा शैवी आगन्तव्यं शुभार्थिभिः ॥",
+   "hi": "प्रयत्न करके देश-देश में यह शुभ समाचार भेजना चाहिए कि शिव की कथा होने वाली है, कल्याण चाहने वालों को आना चाहिए।",
+   "en": "The auspicious news should be sent with care to every region: 'A recitation of the story of Shiva is to take place; those who seek their good should come.'"
+  },
+  {
+   "n": 6,
+   "sa": "दुरे हरिकथाः केचिद् दुरे शङ्करकीर्तनाः ।\nस्त्रियः शूद्रादयो ये च बोधस्तेषां भवेद्यतः ॥",
+   "hi": "कुछ लोग हरि की कथा से दूर हैं, कुछ शंकर के कीर्तन से दूर हैं, और जो स्त्रियाँ, शूद्र आदि हैं, उन सबको भी सूचना मिल जाए, ऐसा करना चाहिए।",
+   "en": "Some are far from the stories of Hari and some far from the praises of Shankara, and there are women, Shudras and others; it should be arranged so that they too come to know of it."
+  },
+  {
+   "n": 7,
+   "sa": "देशे देशे शाम्भवा ये कीर्तनश्रवणोत्सुकाः ।\nतेषामानयनं कार्यं तत्प्रकारार्थमादरात् ॥",
+   "hi": "देश-देश में जो शिवभक्त कीर्तन और श्रवण के लिए उत्सुक हैं, उन्हें इस प्रयोजन से आदरपूर्वक बुलवाना चाहिए।",
+   "en": "The devotees of Shambhu in every region who are eager for singing his praises and hearing of him should be respectfully brought for this purpose."
+  },
+  {
+   "n": 8,
+   "sa": "भविष्यति समाजोऽत्र साधूनां परमोत्सवः ।\nपारायणे पुराणस्य शैवस्य परमाद्भुतः ॥",
+   "hi": "'यहाँ शिव पुराण के पारायण में साधुओं का समाज जुटेगा, जो परम उत्सव और अत्यंत अद्भुत होगा।",
+   "en": "'Here there will be a gathering of the holy, a supreme festival and a great wonder, for the recitation of the Shiva Purana.'"
+  },
+  {
+   "n": 9,
+   "sa": "श्रीमच्छिवपुराणाह्वरसपानाय चादरात् ।\nआयान्त्वरं भवन्तश्च कृपया प्रेमतत्पराः ॥",
+   "hi": "श्रीमान शिव पुराण नाम के रस का आदरपूर्वक पान करने के लिए आप लोग भी प्रेम से भरकर, कृपा करके शीघ्र पधारें।",
+   "en": "'Be so kind as to come quickly, full of love, to drink with reverence the nectar that is called the glorious Shiva Purana.'"
+  },
+  {
+   "n": 10,
+   "sa": "नावकाशो यदि प्रेम्णागन्तव्यं दिनमेककम् ।\nसर्वथागमनं कार्यं दुर्लभा च क्षणस्थितिः ॥",
+   "hi": "यदि अवकाश न हो तो भी प्रेम से एक दिन के लिए आएँ। हर हाल में आना ही चाहिए, क्योंकि यहाँ एक क्षण का ठहरना भी दुर्लभ है।'",
+   "en": "'If you have no leisure, still come out of love for a single day. Come you must, by any means, for even a moment's stay here is hard to obtain.'"
+  },
+  {
+   "n": 11,
+   "sa": "तेषामाह्वानमेवं हि कार्यं सविनयं मुदा ।\nआगतानां च तेषां हि सर्वथा कार्य आदरः ॥",
+   "hi": "इस प्रकार प्रसन्नता और विनय के साथ उन्हें बुलाना चाहिए, और जो आएँ उनका हर तरह से आदर करना चाहिए।",
+   "en": "In this way they should be invited, gladly and with humility, and those who come should be honoured in every way."
+  },
+  {
+   "n": 12,
+   "sa": "शिवालये च तीर्थे वा वने वापि गृहेऽथवा ।\nकार्यं शिवपुराणस्य श्रवणस्थलमुत्तमम् ॥",
+   "hi": "शिव मंदिर में, तीर्थ में, वन में या घर में शिव पुराण के श्रवण के लिए उत्तम स्थान बनाना चाहिए।",
+   "en": "In a temple of Shiva, at a holy place, in a forest or at home, an excellent place should be prepared for hearing the Shiva Purana."
+  },
+  {
+   "n": 13,
+   "sa": "कार्यं संशोधनं भूमेर्लेपनं धातुमण्डनम् ।\nविचित्रा रचना दिव्या महोत्सवपुरस्सरम् ॥",
+   "hi": "भूमि को साफ करना, लीपना और रंगों से सजाना चाहिए, और बड़े उत्सव के साथ सुंदर, दिव्य और विचित्र सजावट करनी चाहिए।",
+   "en": "The ground should be cleaned, plastered and decorated with mineral colours, and a varied and splendid arrangement made, with great festivity."
+  },
+  {
+   "n": 14,
+   "sa": "गृहोपस्करमुद्धृत्य निखिलं तदयोग्यकम् ।\nएकान्ते गृहकोणे चादृश्ये यत्नान्निवेशयेत् ॥",
+   "hi": "घर का जो भी सामान वहाँ के योग्य न हो, उसे हटाकर घर के किसी एकांत कोने में, जहाँ वह दिखाई न दे, सावधानी से रख देना चाहिए।",
+   "en": "All household articles unsuited to the occasion should be removed and carefully placed in a secluded corner of the house, out of sight."
+  },
+  {
+   "n": 15,
+   "sa": "कर्तव्यो मण्डपोऽत्युच्चैः कदलीस्तम्भमण्डितः ।\nफलपुष्पादिभिस्सम्यग्विष्वग्वैतानराजितः ॥",
+   "hi": "एक बहुत ऊँचा मंडप बनाना चाहिए, जो केले के खंभों से सजा हो, फल-फूल आदि से भली-भाँति सुशोभित हो और चारों ओर चँदोवों से शोभित हो।",
+   "en": "A very high pavilion should be built, adorned with plantain trunks, well decorated with fruits, flowers and the like, and bright with canopies on every side."
+  },
+  {
+   "n": 16,
+   "sa": "चतुर्द्दिक्षु ध्वजारोपस्सपताकः सुशोभनः ।\nसुभक्तिः सर्वथा कार्या सर्वानन्दविधायिनी ॥",
+   "hi": "चारों दिशाओं में पताकाओं सहित सुंदर ध्वज लगाने चाहिए। सबको आनंद देने वाली उत्तम भक्ति हर प्रकार से करनी चाहिए।",
+   "en": "Beautiful flags with banners should be raised in the four directions. Heartfelt devotion, which brings joy to all, should be shown in every way."
+  },
+  {
+   "n": 17,
+   "sa": "सङ्कल्प्यमासनं दिव्यं शङ्करस्य परात्मनः ।\nवक्तुश्चापि तथा दिव्यमासनं सुखसाधनम् ॥",
+   "hi": "परमात्मा शंकर के लिए दिव्य आसन की व्यवस्था करनी चाहिए, और इसी तरह वक्ता के लिए भी सुखदायक दिव्य आसन रखना चाहिए।",
+   "en": "A splendid seat should be set apart for Shankara, the Supreme Self, and likewise a splendid and comfortable seat for the speaker."
+  },
+  {
+   "n": 18,
+   "sa": "श्रोतॄणां कल्पनीयानि सुस्थलानि यथार्हतः ।\nअन्येषां च स्थलान्येव साधारणतया मुने ॥",
+   "hi": "हे मुनि, श्रोताओं के लिए उनकी योग्यता के अनुसार अच्छे स्थान बनाने चाहिए, और बाकी लोगों के लिए साधारण स्थान।",
+   "en": "O sage, good places should be arranged for the listeners according to their standing, and ordinary places for the others."
+  },
+  {
+   "n": 19,
+   "sa": "विवाहे यादृशं चित्तं तादृशं कार्यमेव हि ।\nअन्या चिन्ता विनिर्वार्या सर्वा शौनक लौकिकी ॥",
+   "hi": "विवाह के समय मन जैसा होता है, वैसा ही मन रखना चाहिए। हे शौनक, बाकी सारी सांसारिक चिंता छोड़ देनी चाहिए।",
+   "en": "One should have the same frame of mind as at a wedding. O Shaunaka, every other worldly worry should be put aside."
+  },
+  {
+   "n": 20,
+   "sa": "उदङ्मुखो भवेद्वक्ता श्रोता प्राग्वदनस्तथा ।\nव्युत्क्रमः पादयोर्ज्ञेयो विरोधो नास्ति कश्चनः ॥",
+   "hi": "वक्ता उत्तर की ओर मुँह करके बैठे और श्रोता पूर्व की ओर। वे पालथी लगाकर बैठ सकते हैं, इसमें कोई दोष नहीं है।",
+   "en": "The speaker should face north and the listener east. They may sit with their legs crossed; there is no objection to that."
+  },
+  {
+   "n": 21,
+   "sa": "अथवा पूर्वदिग्ज्ञेया पूज्यपूजकमध्यतः ।\nअथवा सम्मुखे वक्तुः श्रोतॄणामाननं स्मृतम् ॥",
+   "hi": "अथवा पूज्य और पूजक के बीच की दिशा को ही पूर्व दिशा समझना चाहिए। अथवा श्रोताओं का मुँह वक्ता के सामने होना चाहिए।",
+   "en": "Or else the direction between the one worshipped and the worshipper is to be taken as east. Or the listeners' faces should be turned toward the speaker."
+  },
+  {
+   "n": 22,
+   "sa": "व्यासासनसमारूढो यदा पौराणिको द्विजः ।\nअसमाप्तौ प्रसङ्गस्य नमस्कुर्यान्न कस्यचित् ॥",
+   "hi": "पुराण सुनाने वाला ब्राह्मण जब व्यास-आसन पर बैठा हो, तब प्रसंग समाप्त होने से पहले उसे किसी को नमस्कार नहीं करना चाहिए।",
+   "en": "When the Brahmin who recites the Purana is seated on the seat of Vyasa, he should not bow to anyone until the discourse is finished."
+  },
+  {
+   "n": 23,
+   "sa": "बालो युवाथ वृद्धो वा दरिद्रो वापि दुर्बलः ।\nपुराणज्ञः सदा वन्द्यः पूज्यश्च सुकृतार्थिभिः ॥",
+   "hi": "पुराण का जानकार बालक हो, युवा हो या वृद्ध, गरीब हो या दुर्बल, पुण्य चाहने वालों के लिए वह सदा वंदनीय और पूजनीय है।",
+   "en": "Whether he is a boy, a youth or an old man, poor or weak, one who knows the Purana is always to be saluted and honoured by those who seek merit."
+  },
+  {
+   "n": 24,
+   "sa": "नीचबुद्धिं न कुर्वीत पुराणज्ञे कदाचन ।\nयस्य वक्त्रोद्गता वाणी कामधेनुः शरीरिणाम् ॥",
+   "hi": "पुराण के जानकार के प्रति कभी भी तुच्छ भाव नहीं रखना चाहिए, क्योंकि उसके मुख से निकली वाणी प्राणियों के लिए कामधेनु है।",
+   "en": "One should never think lowly of a knower of the Purana, for the speech that comes from his mouth is a wish-granting cow for embodied beings."
+  },
+  {
+   "n": 25,
+   "sa": "गुरवः सन्ति बहवो जन्मतो गुणतश्च वै ।\nपरो गुरुः पुराणज्ञस्तेषां मध्ये विशेषतः ॥",
+   "hi": "जन्म से और गुण से बहुत से गुरु होते हैं, पर उन सबके बीच पुराण का जानकार विशेष रूप से परम गुरु है।",
+   "en": "There are many gurus, by birth and by merit, but among them the knower of the Purana is, above all, the supreme guru."
+  },
+  {
+   "n": 26,
+   "sa": "भवकोटिसहस्रेषु भूत्वा भूत्वावसीदताम् ।\nयो ददाति परां मुक्तिं कोऽन्यस्तस्मात् परो गुरुः ॥",
+   "hi": "हजारों करोड़ जन्मों में बार-बार जन्म लेकर दुख पाने वालों को जो परम मुक्ति देता है, उससे बढ़कर दूसरा गुरु कौन है?",
+   "en": "He who gives supreme liberation to those who sink down, born again and again through thousands of crores of lives, what other guru is greater than he?"
+  },
+  {
+   "n": 27,
+   "sa": "पुराणज्ञः शुचिर्दक्षः शान्तो विजितमत्सरः ।\nसाधुः कारुण्यवान् वाग्मी वदेत् पुण्यकथामिमाम् ॥",
+   "hi": "जो पुराण का जानकार, पवित्र, कुशल, शांत, ईर्ष्या को जीत चुका, साधु, दयालु और बोलने में निपुण हो, वही इस पुण्य कथा को कहे।",
+   "en": "A knower of the Purana who is pure, skilful, calm, free of envy, virtuous, compassionate and eloquent should tell this holy story."
+  },
+  {
+   "n": 28,
+   "sa": "आसूर्योदयमारभ्य सार्धत्रिप्रहरान्तकम् ।\nकथा शिवपुराणस्य वाच्या सम्यक् सुधीमता ॥",
+   "hi": "सूर्योदय से शुरू करके साढ़े तीन पहर के अंत तक बुद्धिमान वक्ता को शिव पुराण की कथा अच्छी तरह कहनी चाहिए।",
+   "en": "Beginning at sunrise and continuing to the end of three and a half praharas, the wise speaker should properly recite the story of the Shiva Purana."
+  },
+  {
+   "n": 29,
+   "sa": "ये धूर्ता ये च दुर्वृत्ता ये चान्ये विजिगीषवः ।\nतेषां कुटिलवृत्तीनामग्रे नैव वदेत् कथाम् ॥",
+   "hi": "जो धूर्त हैं, जो दुराचारी हैं और जो दूसरों को जीतने की इच्छा रखते हैं, ऐसे कुटिल स्वभाव वालों के सामने कथा नहीं कहनी चाहिए।",
+   "en": "Before those who are rogues, those of bad conduct and those who only wish to win, people of crooked ways, the story should never be told."
+  },
+  {
+   "n": 30,
+   "sa": "न दुर्जनसमाकीर्णे न तु दस्युसमावृते ।\nदेशे न धूर्तसदने वदेत् पुण्यकथामिमाम् ॥",
+   "hi": "दुष्टों से भरे स्थान में, लुटेरों से घिरे स्थान में या धूर्त के घर में यह पुण्य कथा नहीं कहनी चाहिए।",
+   "en": "This holy story should not be told in a place crowded with the wicked, nor in a place overrun by robbers, nor in the house of a rogue."
+  },
+  {
+   "n": 31,
+   "sa": "कथाविरामः कर्तव्यो मध्यान्हे हि मुहूर्तकम् ।\nमलमूत्रोत्सर्जनार्थं तत्कथाकीर्तनान्नरैः ॥",
+   "hi": "दोपहर के समय एक मुहूर्त के लिए कथा रोक देनी चाहिए, ताकि लोग कथा-कीर्तन से उठकर मल-मूत्र का त्याग कर सकें।",
+   "en": "At midday the story should be paused for a muhurta, so that people may leave the recitation to relieve themselves."
+  },
+  {
+   "n": 32,
+   "sa": "वक्त्रा क्षौरं हि सङ्कार्यं दिनादर्वाग्व्रताप्तये ।\nकार्यं सङ्क्षेपतो नित्यकर्म सर्वं प्रयत्नतः ॥",
+   "hi": "व्रत ग्रहण करने के लिए वक्ता को एक दिन पहले क्षौर करा लेना चाहिए, और अपना सारा नित्यकर्म सावधानी से संक्षेप में कर लेना चाहिए।",
+   "en": "The speaker should have himself shaved the day before, in order to take up the vow, and should carefully perform all his daily rites in brief."
+  },
+  {
+   "n": 33,
+   "sa": "वक्तुः पार्श्वे सहायार्थमन्यः स्थाप्यस्तथाविधः ।\nपण्डितः संशयच्छेत्ता लोकबोधनतत्परः ॥",
+   "hi": "वक्ता के पास सहायता के लिए वैसा ही एक और पंडित बैठाना चाहिए, जो संदेह दूर कर सके और लोगों को समझाने में तत्पर हो।",
+   "en": "Beside the speaker another scholar of the same kind should be seated to assist him, one who can resolve doubts and is intent on making people understand."
+  },
+  {
+   "n": 34,
+   "sa": "कथाविघ्नविनाशार्थं गणनाथं प्रपूजयेत् ।\nकथाधीशं शिवं भक्त्या पुस्तकं च विशेषतः ॥",
+   "hi": "कथा के विघ्नों के नाश के लिए गणनाथ की पूजा करनी चाहिए, और भक्तिपूर्वक कथा के स्वामी शिव की तथा विशेष रूप से पुस्तक की पूजा करनी चाहिए।",
+   "en": "To destroy obstacles to the story one should worship the Lord of the Ganas, and with devotion worship Shiva, the lord of the story, and above all the book."
+  },
+  {
+   "n": 35,
+   "sa": "कथां शिवपुराणस्य शृणुयादादरात्सुधीः ।\nश्रोता सुविधिना शुद्धः शुद्धचित्तः प्रसन्नधीः ॥",
+   "hi": "बुद्धिमान श्रोता उचित विधि से शुद्ध होकर, शुद्ध चित्त और प्रसन्न मन से शिव पुराण की कथा आदरपूर्वक सुने।",
+   "en": "The wise listener, purified by the proper rite, pure in mind and glad at heart, should listen with reverence to the story of the Shiva Purana."
+  },
+  {
+   "n": 36,
+   "sa": "अनेककर्मविभ्रान्तः कामादिषड्विकारवान् ।\nस्त्रैणः पाखण्डवादी च वक्ता श्रोता न पुण्यभाक् ॥",
+   "hi": "जो अनेक कामों में उलझा हो, काम आदि छह विकारों से युक्त हो, स्त्रियों में आसक्त हो और पाखंड की बातें करता हो, वह वक्ता हो या श्रोता, पुण्य का भागी नहीं होता।",
+   "en": "A speaker or listener who is distracted by many activities, subject to the six passions beginning with lust, addicted to women and given to heretical talk has no share in the merit."
+  },
+  {
+   "n": 37,
+   "sa": "लोकचिन्तां धनागारपुत्रचिन्तां व्युदस्य च ।\nकथाचित्तः शुद्धमतिः स लभेत् फलमुत्तमम् ॥",
+   "hi": "जो संसार की चिंता और धन, घर तथा पुत्र की चिंता छोड़कर कथा में मन लगाता है, वह शुद्ध बुद्धि वाला उत्तम फल पाता है।",
+   "en": "One who sets aside worldly worries and worries about wealth, home and sons, and fixes a pure mind on the story, obtains the excellent fruit."
+  },
+  {
+   "n": 38,
+   "sa": "श्रद्धाभक्तिसमायुक्ता नान्यकार्येषु लालसाः ।\nवाग्यताः शुचयोऽव्यग्राः श्रोतारः पुण्यभागिनः ॥",
+   "hi": "जो श्रोता श्रद्धा और भक्ति से युक्त हैं, दूसरे कामों की लालसा नहीं रखते, वाणी पर संयम रखते हैं, पवित्र और एकाग्र हैं, वे पुण्य के भागी होते हैं।",
+   "en": "Listeners who are full of faith and devotion, with no longing for other activities, restrained in speech, pure and undistracted, share in the merit."
+  },
+  {
+   "n": 39,
+   "sa": "अभक्ता ये कथां पुण्यां शृण्वन्तीमां नराधमाः ।\nतेषां श्रवणजं नास्ति फलं दुःखं भवे भवे ॥",
+   "hi": "जो अधम मनुष्य बिना भक्ति के इस पुण्य कथा को सुनते हैं, उन्हें श्रवण का फल नहीं मिलता और जन्म-जन्म में दुख मिलता है।",
+   "en": "Those lowest of men who listen to this holy story without devotion gain no fruit from hearing it, and have sorrow in birth after birth."
+  },
+  {
+   "n": 40,
+   "sa": "असम्पूज्य पुराणं ये यथाशक्त्या ह्युपायनैः ।\nशृण्वन्तीमां कथां मूढाः स्युर्दरिद्रा न पावनाः ॥",
+   "hi": "जो मूर्ख अपनी शक्ति के अनुसार भेंट चढ़ाकर पुराण की पूजा किए बिना इस कथा को सुनते हैं, वे दरिद्र होते हैं और पवित्र नहीं होते।",
+   "en": "Those fools who listen to this story without first honouring the Purana with offerings according to their means become poor and are not purified."
+  },
+  {
+   "n": 41,
+   "sa": "कथायां कथ्यमानायां गच्छन्त्यन्यत्र ये नराः ।\nभोगान्तरे प्रणश्यन्ति तेषां दारादिसम्पदः ॥",
+   "hi": "कथा कही जा रही हो और जो लोग उठकर कहीं और चले जाते हैं, उनकी पत्नी आदि संपत्तियाँ भोग के बीच में ही नष्ट हो जाती हैं।",
+   "en": "Those who go elsewhere while the story is being told lose their wives and other possessions in the very midst of enjoying them."
+  },
+  {
+   "n": 42,
+   "sa": "सोष्णीषमस्तका ये च शृण्वन्तीमां कथां नराः ।\nतत्पुत्राश्च प्रजायन्ते पापिनः कुलदूषकाः ॥",
+   "hi": "जो लोग सिर पर पगड़ी बाँधे हुए इस कथा को सुनते हैं, उनके पुत्र पापी और कुल को कलंकित करने वाले पैदा होते हैं।",
+   "en": "Those men who listen to this story with turbans on their heads have sons who are born sinful, a disgrace to the family."
+  },
+  {
+   "n": 43,
+   "sa": "ताम्बूलं भक्षयन्तो ये शृण्वन्तीमां कथां नराः ।\nस्वविष्ठां खादयन्त्येतान्नरके यमकिङ्कराः ॥",
+   "hi": "जो लोग पान चबाते हुए इस कथा को सुनते हैं, उन्हें नरक में यम के दूत मल खिलाते हैं।",
+   "en": "Those men who listen to this story while chewing betel are made by Yama's servants to eat filth in hell."
+  },
+  {
+   "n": 44,
+   "sa": "ये च तुङ्गासनारूढाः शृण्वन्तीमां कथां नराः ।\nभुक्त्वा ते नरकान् सर्वांस्ततः काका भवन्ति हि ॥",
+   "hi": "जो लोग ऊँचे आसन पर बैठकर इस कथा को सुनते हैं, वे सारे नरक भोगकर फिर कौए बनते हैं।",
+   "en": "Those men who listen to this story seated on a high seat pass through all the hells and then become crows."
+  },
+  {
+   "n": 45,
+   "sa": "ये वीराद्यासनारूढाः शृण्वन्तीमां कथां शुभाम् ।\nभुक्तवा ते नरकान् सर्वान्विषवृक्षा भवन्ति वै ॥",
+   "hi": "जो लोग वीरासन आदि में बैठकर इस शुभ कथा को सुनते हैं, वे सारे नरक भोगकर विष के वृक्ष बनते हैं।",
+   "en": "Those who listen to this auspicious story seated in the hero's posture and the like pass through all the hells and become poisonous trees."
+  },
+  {
+   "n": 46,
+   "sa": "असम्प्रणम्य वक्तारं कथां शृण्वन्ति ये नराः ।\nभुक्त्वा ते नरकान् सर्वान् भवन्त्यर्जुनपादपाः ॥",
+   "hi": "जो लोग वक्ता को प्रणाम किए बिना कथा सुनते हैं, वे सारे नरक भोगकर अर्जुन के वृक्ष बनते हैं।",
+   "en": "Those men who listen to the story without bowing to the speaker pass through all the hells and become arjuna trees."
+  },
+  {
+   "n": 47,
+   "sa": "अनातुराः शयाना ये शृण्वन्तीमां कथां नराः ।\nभुक्त्वा ते नरकान् सर्वान् भवन्त्यजगरादयः ॥",
+   "hi": "जो लोग बीमार न होते हुए भी लेटकर इस कथा को सुनते हैं, वे सारे नरक भोगकर अजगर आदि बनते हैं।",
+   "en": "Those men who, though not ill, listen to this story lying down pass through all the hells and become pythons and the like."
+  },
+  {
+   "n": 48,
+   "sa": "वक्तुः समासनारूढा ये शृण्वन्ति कथामिमाम् ।\nगुरुतल्पसमं पापं प्राप्यते नारकैः सदा ॥",
+   "hi": "जो वक्ता के बराबर के आसन पर बैठकर इस कथा को सुनते हैं, उन नरकगामियों को सदा गुरु की शय्या पर जाने के समान पाप लगता है।",
+   "en": "Those who listen to this story seated on a seat level with the speaker's are bound for hell and always incur a sin equal to violating the guru's bed."
+  },
+  {
+   "n": 49,
+   "sa": "ये निन्दन्ति च वक्तारं कथां चेमां सुपावनीम् ।\nभवन्ति शुनका भुक्त्वा दुःखं जन्मशतं हि ते ॥",
+   "hi": "जो वक्ता की और इस अत्यंत पवित्र कथा की निंदा करते हैं, वे सौ जन्मों तक दुख भोगकर कुत्ते बनते हैं।",
+   "en": "Those who revile the speaker and this most purifying story suffer misery for a hundred births and become dogs."
+  },
+  {
+   "n": 50,
+   "sa": "कथायां वर्तमानायां दुर्वादं ये वदन्ति हि ।\nभुक्त्वा ते नरकान् घोरान् भवन्ति गर्दभास्ततः ॥",
+   "hi": "जो कथा के चलते समय बुरी बातें बोलते हैं, वे घोर नरक भोगकर फिर गधे बनते हैं।",
+   "en": "Those who speak ill words while the story is in progress pass through terrible hells and then become donkeys."
+  },
+  {
+   "n": 51,
+   "sa": "कदाचिन्नापि शृण्वन्ति कथामेतां सुपावनीम् ।\nभुक्त्वा ते नरकान् घोरान् भवन्ति वनसूकराः ॥",
+   "hi": "जो इस अत्यंत पवित्र कथा को कभी नहीं सुनते, वे घोर नरक भोगकर जंगली सूअर बनते हैं।",
+   "en": "Those who never listen to this most purifying story pass through terrible hells and become wild boars."
+  },
+  {
+   "n": 52,
+   "sa": "कथायां कीर्त्यमानायां विघ्नं कुर्वन्ति ये खलाः ।\nकोट्यब्दं नरकान् भुक्त्वा भवन्ति ग्रामसूकराः ॥",
+   "hi": "जो दुष्ट कथा के कीर्तन के समय विघ्न डालते हैं, वे करोड़ वर्षों तक नरक भोगकर गाँव के सूअर बनते हैं।",
+   "en": "Those wicked ones who create obstacles while the story is being recited suffer in the hells for a crore of years and become village pigs."
+  },
+  {
+   "n": 53,
+   "sa": "एवं विचार्य शुद्धात्मा श्रोता वक्तृसुभक्तिमान् ।\nकथाश्रवणहेतोर्हि भवेत् प्रीत्योद्यतः सुधीः ॥",
+   "hi": "ऐसा विचार करके शुद्ध आत्मा वाला, वक्ता में उत्तम भक्ति रखने वाला बुद्धिमान श्रोता कथा सुनने के लिए प्रेम से तैयार हो जाए।",
+   "en": "Reflecting on this, the wise listener, pure in soul and truly devoted to the speaker, should lovingly make himself ready to hear the story."
+  },
+  {
+   "n": 54,
+   "sa": "कथाविघ्नविनाशार्थं गणेशं पूजयेत् पुरा ।\nनित्यं सम्पाद्य सङ्क्षेपात् प्रायश्चित्तं समाचरेत् ॥",
+   "hi": "कथा के विघ्नों के नाश के लिए पहले गणेश की पूजा करे, फिर नित्यकर्म संक्षेप में पूरा करके प्रायश्चित्त करे।",
+   "en": "To destroy obstacles to the story he should first worship Ganesha; then, having briefly completed his daily rites, he should perform expiation."
+  },
+  {
+   "n": 55,
+   "sa": "नवग्रहांश्च सम्पूज्य सर्वतोभद्रदैवतम् ।\nशिवपूजोक्तविधिना पुस्तकं तत्समर्चयेत् ॥",
+   "hi": "नौ ग्रहों और सर्वतोभद्र के देवताओं की पूजा करके, शिव-पूजा की बताई हुई विधि से उस पुस्तक की पूजा करे।",
+   "en": "Having worshipped the nine planets and the deities of the Sarvatobhadra, he should worship the book by the method prescribed for the worship of Shiva."
+  },
+  {
+   "n": 56,
+   "sa": "पूजनान्ते महाभक्त्या करौ बद्ध्वा विनीतकः ।\nसाक्षाच्छिवस्वरूपस्य पुस्तकस्य स्तुतिं चरेत् ॥",
+   "hi": "पूजा के अंत में बड़ी भक्ति से हाथ जोड़कर, विनम्र होकर, साक्षात शिव-स्वरूप उस पुस्तक की स्तुति करे।",
+   "en": "At the end of the worship, with great devotion, hands joined and in humility, he should praise the book, which is Shiva himself in visible form."
+  },
+  {
+   "n": 57,
+   "sa": "श्रीमच्छिवपुराणाख्यः प्रत्यक्षस्त्वं महेश्वरः ।\nश्रवणार्थं स्वीकृतोऽसि सन्तुष्टो भव वै मयि ॥",
+   "hi": "'श्रीमान शिव पुराण नाम से आप प्रत्यक्ष महेश्वर हैं। मैंने आपको श्रवण के लिए स्वीकार किया है, आप मुझ पर प्रसन्न हों।",
+   "en": "'Under the name of the glorious Shiva Purana you are Maheshvara made visible. I have taken you up to hear you; be pleased with me.'"
+  },
+  {
+   "n": 58,
+   "sa": "मनोरथो मदीयोऽयं कर्तव्यः सफलस्त्वया ।\nनिर्विघ्नेन सुसम्पूर्णं कथाश्रवणमस्तु मे ॥",
+   "hi": "मेरा यह मनोरथ आप सफल करें। मेरा कथा-श्रवण बिना विघ्न के भली-भाँति पूरा हो।",
+   "en": "'Make this wish of mine fruitful. May my hearing of the story be fully completed without obstacle.'"
+  },
+  {
+   "n": 59,
+   "sa": "भवाब्धिमग्नं दीनं मां समुद्धर भवार्णवात् ।\nकर्मग्राहगृहीताङ्गं दासोऽहं तव शङ्कर ॥",
+   "hi": "मैं संसार-सागर में डूबा हुआ दीन हूँ, कर्म रूपी मगर ने मेरे अंगों को पकड़ रखा है; इस भवसागर से मेरा उद्धार कीजिए। हे शंकर, मैं आपका दास हूँ।'",
+   "en": "'I am wretched, sunk in the sea of worldly existence, my limbs seized by the crocodile of karma; lift me out of this ocean. O Shankara, I am your servant.'"
+  },
+  {
+   "n": 60,
+   "sa": "एवं शिवपुराणं हि साक्षाच्छिवस्वरूपकम् ।\nस्तुत्वा दीनवचः प्रोच्य वक्तुः पूजां समारभेत् ॥",
+   "hi": "इस प्रकार साक्षात शिव-स्वरूप शिव पुराण की स्तुति करके और दीन वचन कहकर वक्ता की पूजा आरंभ करे।",
+   "en": "Having thus praised the Shiva Purana, which is Shiva himself in form, and having spoken these humble words, he should begin the worship of the speaker."
+  },
+  {
+   "n": 61,
+   "sa": "शिवपूजोक्तविधिना वक्तारं च समर्चयेत् ।\nसपुष्पवस्त्रभूषाभिर्धूपदीपादिनार्चयेत् ॥",
+   "hi": "शिव-पूजा की बताई हुई विधि से वक्ता की भी पूजा करे, और फूल, वस्त्र, आभूषण, धूप, दीप आदि से उसका सम्मान करे।",
+   "en": "He should worship the speaker too by the method prescribed for the worship of Shiva, honouring him with flowers, garments, ornaments, incense, lamps and the like."
+  },
+  {
+   "n": 62,
+   "sa": "तदग्रे शुद्धचित्तेन कर्तव्यो नियमस्तदा ।\nआसमाप्ति यथाशक्त्या धारणीयः सुयत्नतः ॥",
+   "hi": "फिर उसके सामने शुद्ध चित्त से नियम लेना चाहिए, और कथा की समाप्ति तक अपनी शक्ति के अनुसार उसे बड़े यत्न से निभाना चाहिए।",
+   "en": "Then, before him and with a pure mind, he should take a vow of observance and keep it with great care, as far as he is able, until the conclusion."
+  },
+  {
+   "n": 63,
+   "sa": "व्यासरूप प्रबोधाग्रय शिवशास्त्रविशारद ।\nएतत्कथाप्रकाशेन मदज्ञानं विनाशय ॥",
+   "hi": "'हे व्यास-स्वरूप, ज्ञान देने वालों में श्रेष्ठ, शिव-शास्त्र के विद्वान, इस कथा के प्रकाश से मेरा अज्ञान नष्ट कीजिए।'",
+   "en": "'O you who are Vyasa in form, foremost in awakening others, master of the scriptures of Shiva, destroy my ignorance with the light of this story.'"
+  },
+  {
+   "n": 64,
+   "sa": "वरणं पञ्चविप्राणां कार्यं वैकस्य भक्तितः ।\nशिवपञ्चार्णमन्त्रस्य जपः कार्यश्च तैः सदा ॥",
+   "hi": "भक्तिपूर्वक पाँच ब्राह्मणों का, या एक का, वरण करना चाहिए, और वे निरंतर शिव के पंचाक्षर मंत्र का जप करते रहें।",
+   "en": "Five Brahmins, or one, should be chosen with devotion, and they should continually repeat the five-syllable mantra of Shiva."
+  },
+  {
+   "n": 65,
+   "sa": "इत्युक्तस्ते मुने भक्त्या कथाश्रवणसद्विधिः ।\nश्रोतॄणां चैव भक्तानां किमन्यच्छ्रोतुमिच्छसि ॥",
+   "hi": "हे मुनि, इस प्रकार मैंने तुम्हें भक्त श्रोताओं के लिए कथा-श्रवण की उत्तम विधि भक्तिपूर्वक बता दी। अब और क्या सुनना चाहते हो?",
+   "en": "O sage, I have thus told you with devotion the proper procedure for hearing the story, meant for listeners who are devotees. What else do you wish to hear?"
+  }
+ ],
+ "notes": [
+  {
+   "after": 28,
+   "tag": "tradition",
+   "title_hi": "प्रहर",
+   "title_en": "Prahara",
+   "text_hi": "प्रहर दिन या रात का आठवाँ भाग है, लगभग तीन घंटे। साढ़े तीन प्रहर यानी सूर्योदय से लगभग साढ़े दस घंटे तक कथा।",
+   "text_en": "A prahara is one eighth of a day and night, about three hours. Three and a half praharas means reciting for roughly ten and a half hours from sunrise."
+  },
+  {
+   "after": 64,
+   "tag": "tradition",
+   "title_hi": "पंचाक्षर मंत्र",
+   "title_en": "The five-syllable mantra",
+   "text_hi": "शिव का पंचाक्षर मंत्र 'नमः शिवाय' है — न, मः, शि, वा, य। 'ॐ' जोड़कर इसे षडक्षर भी कहा जाता है।",
+   "text_en": "Shiva's five-syllable mantra is 'Namah Shivaya': na, mah, shi, va, ya. With 'Om' added it is also called the six-syllable mantra."
+  }
+ ],
+ "folds": []
+}

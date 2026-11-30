@@ -29,35 +29,35 @@
      "sa": "चञ्चुलावैराग्यवर्णनम्",
      "title_hi": "चञ्चुला का वैराग्य",
      "title_en": "Chanchula turns away from the world",
-     "ready": false
+     "ready": true
     },
     {
      "n": 4,
      "sa": "चञ्चुलासद्गतिवर्णनम्",
      "title_hi": "चञ्चुला की सद्गति",
      "title_en": "Chanchula's liberation",
-     "ready": false
+     "ready": true
     },
     {
      "n": 5,
      "sa": "बिन्दुगसद्गतिवर्णनम्",
-     "title_hi": "बिन्दुग की सद्गति",
-     "title_en": "Binduga's liberation",
-     "ready": false
+     "title_hi": "बिंदुग की सद्गति",
+     "title_en": "Binduga Attains a Blessed State",
+     "ready": true
     },
     {
      "n": 6,
      "sa": "श्रवणविधिवर्णनम्",
-     "title_hi": "कथा सुनने की विधि",
-     "title_en": "How the Purana is to be heard",
-     "ready": false
+     "title_hi": "कथा-श्रवण की विधि",
+     "title_en": "How the Purana Is to Be Heard",
+     "ready": true
     },
     {
      "n": 7,
      "sa": "विधिनिषेधपुस्तकवक्तृपूजनवर्णनम्",
-     "title_hi": "नियम, पुस्तक और वक्ता की पूजा",
-     "title_en": "Rules, and honouring the book and the reciter",
-     "ready": false
+     "title_hi": "विधि-निषेध, पुस्तक और वक्ता का पूजन",
+     "title_en": "Observances, and the Worship of the Book and the Reciter",
+     "ready": true
     }
    ]
   },
@@ -70,9 +70,9 @@
     {
      "n": 1,
      "sa": "मुनिप्रश्नोत्तरवर्णनम्",
-     "title_hi": "मुनियों के प्रश्न",
-     "title_en": "The sages' questions",
-     "ready": false
+     "title_hi": "मुनियों का प्रश्न",
+     "title_en": "The Sages' Question",
+     "ready": true
     },
     {
      "n": 2,
