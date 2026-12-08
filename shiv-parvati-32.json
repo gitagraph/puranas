@@ -1,0 +1,438 @@
+{
+ "chapter": 32,
+ "title_sa": "सप्तर्ष्यागमनम्",
+ "title_hi": "सप्तर्षियों का आगमन",
+ "title_en": "The Arrival of the Seven Sages",
+ "summary_hi": "ब्राह्मण-वेशधारी शिव द्वारा की गई निन्दा सुनकर मेना शोक में डूब जाती हैं और प्रतिज्ञा करती हैं कि वे अपनी पुत्री रुद्र को नहीं देंगी; वे कोपभवन में जाकर भूमि पर लेट जाती हैं। उधर शिव सप्तर्षियों और अरुन्धती का स्मरण करते हैं। ऋषि आकर उनकी स्तुति करते हैं। शिव उन्हें बताते हैं कि तारकासुर से देवताओं की रक्षा के लिए वे पार्वती से विवाह करना चाहते हैं और उन्हें हिमालय तथा मेना को समझाने के लिए भेजते हैं। ऋषि हिमालय की दिव्य नगरी देखकर विस्मित होते हैं और उसका वर्णन करते हैं। हिमवान आदरपूर्वक उनका पूजन करते हैं और उनसे आने का प्रयोजन पूछते हैं।",
+ "summary_en": "Hearing the censure of Shiva spoken by the disguised brahmin, Mena is overcome with grief and vows never to give her daughter to Rudra; she retires to the chamber of anger and lies on the ground. Meanwhile Shiva calls to mind the Seven Sages, who arrive with Arundhati and praise him. Shiva explains that he wishes to marry Parvati for the gods' sake, since Taraka torments them, and sends the sages to persuade Himalaya and Mena. The sages marvel at Himavat's divine city and describe its splendour. Himavan receives them with honour and humbly asks what service he may render.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "ब्राह्मणस्य वचः श्रुत्वा मेनोवाच हिमालयम् ।\nशोकेनसाधुनयना हृदयेन विदूयता ॥",
+   "hi": "ब्राह्मण के वचन सुनकर, शोक से आँसू भरे नेत्रों और व्यथित हृदय वाली मेना ने हिमालय से कहा।",
+   "en": "Having heard the brahmin's words, Mena, her eyes filled with tears of grief and her heart in anguish, spoke to Himalaya.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 2,
+   "sa": "श‍ृणु शैलेन्द्र मद्वाक्यं परिणामे सुखावहम् ।\nपृच्छ शैववरान्सर्वान्किमुक्तं ब्राह्मणेन ह ॥",
+   "hi": "हे शैलराज! मेरी बात सुनिए, जो परिणाम में सुख देने वाली है। शिव के सभी श्रेष्ठ भक्तों से पूछिए कि उस ब्राह्मण ने क्या कहा है।",
+   "en": "O king of mountains, listen to my words, which will bring happiness in the end. Ask all the foremost devotees of Shiva what that brahmin has said.",
+   "speaker_sa": "मेनोवाच",
+   "speaker_hi": "मेना ने कहा",
+   "speaker_en": "Mena said"
+  },
+  {
+   "n": 3,
+   "sa": "निन्दानेन कृता शम्भोर्वैष्णवेन द्विजन्मना ।\nश्रुत्वा तां मे मनोऽतीव निर्विण्णं हि नगेश्वर ॥",
+   "hi": "इस वैष्णव ब्राह्मण ने शम्भु की निन्दा की है। हे नगेश्वर! उसे सुनकर मेरा मन अत्यन्त खिन्न हो गया है।",
+   "en": "This Vaishnava brahmin has censured Shambhu. Having heard that censure, O lord of mountains, my mind has become deeply disheartened."
+  },
+  {
+   "n": 4,
+   "sa": "तस्मै रुद्राय शैलेश न दास्यामि सुतामहम् ।\nकुरूपशीलनाम्ने हि सुलक्षणयुतां निजाम् ॥",
+   "hi": "हे शैलेश! जिसका रूप, स्वभाव और नाम सब कुरूप हैं, उस रुद्र को मैं अपनी शुभ लक्षणों वाली पुत्री नहीं दूँगी।",
+   "en": "O lord of mountains, I will not give my own daughter, endowed with auspicious marks, to that Rudra whose form, conduct and name are all ill-favoured."
+  },
+  {
+   "n": 5,
+   "sa": "न मन्यसे वचो चेन्मे मरिष्यामि न संशयः ।\nत्यक्ष्यामि च गृहं सद्यो भक्षयिष्यामि वा विषम् ॥",
+   "hi": "यदि आप मेरी बात नहीं मानेंगे तो मैं निःसन्देह मर जाऊँगी। मैं तुरन्त घर छोड़ दूँगी अथवा विष खा लूँगी।",
+   "en": "If you do not heed my words, I shall die, without a doubt. I will leave the house at once, or I will swallow poison."
+  },
+  {
+   "n": 6,
+   "sa": "गले बद्ध्वाम्बिकां रज्ज्वा यास्यामि गहनं वनम् ।\nमहाम्बुधौ मज्जयिष्ये तस्मै दास्यामि नो सुताम् ॥",
+   "hi": "अम्बिका के गले में रस्सी बाँधकर मैं घने वन में चली जाऊँगी या महासागर में डूब जाऊँगी, पर उसे अपनी पुत्री नहीं दूँगी।",
+   "en": "Binding a rope around Ambika's neck, I will go into the dense forest, or I will drown myself in the great ocean; but I will not give my daughter to him."
+  },
+  {
+   "n": 7,
+   "sa": "इत्युक्त्वाशु तथा गत्वा मेना कोपालयं शुचा ।\nत्यक्त्वा हारं रुदन्ती सा चकार शयनं भुवि ॥",
+   "hi": "ऐसा कहकर मेना शोक से शीघ्र कोपभवन में चली गईं और अपना हार उतारकर रोती हुई भूमि पर लेट गईं।",
+   "en": "Having said this, Mena, stricken with sorrow, went at once to the chamber of anger, cast off her necklace, and lay down weeping on the bare ground."
+  },
+  {
+   "n": 8,
+   "sa": "एतस्मिन्नन्तरे तात शम्भुना सप्त एव ते ।\nसंस्मृता ऋषयः सद्यो विरहव्याकुलात्मना ॥",
+   "hi": "हे तात! इसी बीच विरह से व्याकुल चित्त वाले शम्भु ने तुरन्त उन सात ऋषियों का स्मरण किया।",
+   "en": "Meanwhile, dear son, Shambhu, his heart troubled by separation, at once called to mind those seven sages."
+  },
+  {
+   "n": 9,
+   "sa": "ऋषयश्चैव ते सर्वे शम्भुना संस्मृता यदा ।\nतदाजग्मुः स्वयं सद्यः कल्पवृक्षा इवापरे ॥",
+   "hi": "जब शम्भु ने उन सब ऋषियों का स्मरण किया, तब वे दूसरे कल्पवृक्षों के समान स्वयं तुरन्त वहाँ आ पहुँचे।",
+   "en": "When all those sages were remembered by Shambhu, they came there at once of their own accord, like so many wish-fulfilling trees."
+  },
+  {
+   "n": 10,
+   "sa": "अरुन्धती तथायाता साक्षात्सिद्धिरिवापरा ।\nतान्दृष्ट्वा सूर्यसङ्काशान्विजहौ स्वजपं हरः ॥",
+   "hi": "साक्षात् दूसरी सिद्धि के समान अरुन्धती भी आईं। सूर्य के समान तेजस्वी उन्हें देखकर हर ने अपना जप छोड़ दिया।",
+   "en": "Arundhati too came, like Siddhi herself in another form. Seeing them shining like the sun, Hara set aside his japa."
+  },
+  {
+   "n": 11,
+   "sa": "स्थित्वाग्रे ऋषयः श्रेष्ठा नत्वा स्तुत्वा शिवं मुने ।\nमेनिरे च तदात्मानं कृतार्थं ते तपस्विनः ॥",
+   "hi": "हे मुने! वे श्रेष्ठ ऋषि शिव के सामने खड़े होकर उन्हें प्रणाम और स्तुति करके अपने को कृतार्थ मानने लगे।",
+   "en": "O sage, those excellent ascetics stood before Shiva, bowed to him and praised him, and then considered themselves fulfilled."
+  },
+  {
+   "n": 12,
+   "sa": "ततो विस्मयमापन्ना नमस्कृत्य स्थिताः पुनः ।\nप्रोचुः प्राञ्जलयस्ते वै शिवं लोकनमस्कृतम् ॥",
+   "hi": "फिर विस्मय से भरे हुए, प्रणाम करके पुनः खड़े होकर उन्होंने हाथ जोड़कर लोकवन्दित शिव से कहा।",
+   "en": "Then, filled with wonder, having bowed and stood again, they spoke with folded hands to Shiva, whom all the worlds revere."
+  },
+  {
+   "n": 13,
+   "sa": "सर्वोत्कृष्ट महाराज सार्वभौम दिवौकसाम् ।\nस्वभाग्यं वर्ण्यतेऽस्माभिः किं पुनः सकलोत्तमम् ॥",
+   "hi": "हे सर्वश्रेष्ठ! हे महाराज! हे देवताओं के सम्राट! हम अपने सर्वोत्तम सौभाग्य का वर्णन कैसे करें?",
+   "en": "O supreme one, great king, sovereign of the dwellers of heaven! How can we describe our good fortune, which surpasses all else?",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The sages said"
+  },
+  {
+   "n": 14,
+   "sa": "तपस्तप्तं त्रिधा पूर्वं वेदाध्ययनमुत्तमम् ।\nअग्नयश्च हुताः पूर्वं तीर्थानि विविधानि च ॥",
+   "hi": "पहले हमने तीनों प्रकार का तप किया, उत्तम वेदाध्ययन किया, अग्नियों में आहुतियाँ दीं और अनेक तीर्थों का सेवन किया।",
+   "en": "In the past we performed austerity of three kinds, undertook excellent study of the Vedas, made offerings into the sacred fires, and visited many holy places."
+  },
+  {
+   "n": 15,
+   "sa": "वाङ्मनः कायजं किञ्चित्पुण्यं स्मरणसम्भवम् ।\nतत्सर्वं सङ्गतं चाद्य स्मरणानुग्रहात्तव ॥",
+   "hi": "वाणी, मन और शरीर से उत्पन्न तथा स्मरण से जो भी पुण्य हुआ, वह सब आज आपके स्मरणरूपी अनुग्रह से फलित हो गया।",
+   "en": "Whatever merit we gained through speech, mind and body, and through remembrance, all of it has today come to fruition by the grace of your remembering us."
+  },
+  {
+   "n": 16,
+   "sa": "यो वै भजति नित्यं त्वां कृतकृत्यो भवेन्नरः ।\nकिं पुण्यं वर्ण्यते तेषां येषां च स्मरणं तव ॥",
+   "hi": "जो मनुष्य नित्य आपका भजन करता है वह कृतकृत्य हो जाता है; फिर जिनका आप स्मरण करते हैं उनके पुण्य का क्या वर्णन किया जाए?",
+   "en": "The man who worships you daily becomes fulfilled; what then can be said of the merit of those whom you yourself remember?"
+  },
+  {
+   "n": 17,
+   "sa": "सर्वोत्कृष्टा वयं जाताः स्मरणात्ते सदाशिव ।\nमनोरथपथं नैव गच्छसि त्वं कथञ्चन ॥",
+   "hi": "हे सदाशिव! आपके स्मरण से हम सर्वश्रेष्ठ हो गए हैं। आप तो किसी प्रकार भी मनोरथ की पहुँच में नहीं आते।",
+   "en": "O Sadashiva, by your remembrance we have become the most exalted of all. You never come within the reach of mere wishes in any way."
+  },
+  {
+   "n": 18,
+   "sa": "वामनस्य फलं यद्वज्जन्मान्धस्य दृशौ यथा ।\nवाचालत्वञ्च मूकस्य रङ्कस्य निधिदर्शनम् ॥",
+   "hi": "जैसे बौने को ऊँचा फल मिल जाए, जन्मान्ध को आँखें मिल जाएँ, गूँगे को वाणी मिल जाए, दरिद्र को खजाना दिख जाए,",
+   "en": "As a dwarf obtaining a fruit out of reach, as eyes to one born blind, as speech to the mute, as the sight of treasure to a pauper,"
+  },
+  {
+   "n": 19,
+   "sa": "पङ्गोर्गिरिवराक्रान्तिर्वन्ध्यायाः प्रसवस्तथा ।\nदर्शनं भवतस्तद्वज्जातं नो दुर्लभं प्रभो ॥",
+   "hi": "लँगड़े का श्रेष्ठ पर्वत पर चढ़ जाना और बाँझ का सन्तान जनना, वैसे ही हे प्रभो! आपका दुर्लभ दर्शन हमें प्राप्त हुआ है।",
+   "en": "as a lame man scaling a great mountain, as a barren woman giving birth, so, O Lord, has the rare vision of you come to us."
+  },
+  {
+   "n": 20,
+   "sa": "अद्यप्रभृति लोकेषु मान्याः पूज्या मुनीश्वराः ।\nजातास्ते दर्शनादेव स्वमुच्चैः पदमाश्रिताः ॥",
+   "hi": "आज से ये मुनीश्वर आपके दर्शन मात्र से ही लोकों में माननीय और पूज्य हो गए हैं और ऊँचे पद पर प्रतिष्ठित हुए हैं।",
+   "en": "From this day these lords among sages have become honoured and worshipped in the worlds, raised to a lofty station by the mere sight of you."
+  },
+  {
+   "n": 21,
+   "sa": "अत्र किं बहुनोक्तेन सर्वथा मान्यतां गताः ।\nदर्शनात्तव देवेश सर्वदेवेश्वरस्य हि ॥",
+   "hi": "यहाँ अधिक कहने से क्या? हे देवेश! सब देवताओं के ईश्वर आपके दर्शन से हम सब प्रकार से मान्य हो गए हैं।",
+   "en": "What need is there to say more? O lord of gods, by the sight of you, the lord of all gods, we have attained honour in every way."
+  },
+  {
+   "n": 22,
+   "sa": "पूर्णानां किञ्च कर्तव्यमस्ति चेत्परमा कृपा ।\nसदृशं सेवकानां तु देयं कार्यं त्वया शुभम् ॥",
+   "hi": "हम पूर्णकामों के लिए करने को क्या बचा है? फिर भी यदि आपकी परम कृपा है, तो हम सेवकों के योग्य कोई शुभ कार्य हमें दीजिए।",
+   "en": "What remains to be done by those already fulfilled? Yet if your supreme grace is upon us, assign to us, your servants, some auspicious task befitting us."
+  },
+  {
+   "n": 23,
+   "sa": "इत्येवं वचनं श्रुत्वा तेषां शम्भुर्महेश्वरः ।\nलौकिकाचारमाश्रित्य रम्यं वाक्यमुपाददे ॥",
+   "hi": "उनके ऐसे वचन सुनकर महेश्वर शम्भु ने लौकिक आचार का आश्रय लेकर मनोहर वाणी कही।",
+   "en": "Hearing these words of theirs, Shambhu, the great lord, adopting the ways of worldly custom, spoke pleasing words.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 24,
+   "sa": "ऋषयश्च सदा पूज्या भवन्तश्च विशेषतः ।\nयुष्माकं कारणाद्विप्राः स्मरणं च मया कृतम् ॥",
+   "hi": "ऋषि सदा पूज्य हैं और आप लोग विशेष रूप से। हे विप्रो! एक प्रयोजन से ही मैंने आपका स्मरण किया है।",
+   "en": "Sages are ever worthy of worship, and you most of all. It is for a purpose, O brahmins, that I have called you to mind.",
+   "speaker_sa": "शिव उवाच",
+   "speaker_hi": "शिव ने कहा",
+   "speaker_en": "Shiva said"
+  },
+  {
+   "n": 25,
+   "sa": "ममावस्था भवद्भिश्च ज्ञायते ह्युपकारिका ।\nसाधनीया विशेषेण लोकानां सिद्धिहेतवे ॥",
+   "hi": "आप जानते हैं कि मेरी स्थिति सदा परोपकार के लिए है; लोकों की सिद्धि के लिए उसे विशेष रूप से साधना है।",
+   "en": "You know that my state of being is devoted to the good of others; it must be fulfilled especially for the welfare of the worlds."
+  },
+  {
+   "n": 26,
+   "sa": "देवानां दुःखमुत्पन्नं तारकात्सुदुरात्मनः ।\nब्रह्मणा च वरो दत्तः किं करोमि दुरासदः ॥",
+   "hi": "अत्यन्त दुष्ट तारक से देवताओं को दुःख उत्पन्न हुआ है। ब्रह्मा ने उसे वर दे दिया है; वह दुर्जेय है, मैं क्या करूँ?",
+   "en": "The gods suffer at the hands of the wicked Taraka. Brahma has granted him a boon, and he is hard to overcome; what am I to do?"
+  },
+  {
+   "n": 27,
+   "sa": "मूर्तयोऽष्टौ च याः प्रोक्ता मदीयाः परमर्षयः ।\nताः सर्वा उपकाराय न तु स्वार्थाय तत्स्फुटम् ॥",
+   "hi": "हे परमर्षियो! मेरी जो आठ मूर्तियाँ कही गई हैं, वे सब परोपकार के लिए हैं, अपने स्वार्थ के लिए नहीं, यह स्पष्ट है।",
+   "en": "O great sages, the eight forms of mine that are spoken of all exist for the good of others, not for my own sake; that is plain."
+  },
+  {
+   "n": 28,
+   "sa": "तथा च कर्तुकामोऽहं विवाहं शिवया सह ।\nतया वै सुतपस्तप्तं दुष्करं परमर्षिभिः ॥",
+   "hi": "इसीलिए मैं शिवा के साथ विवाह करना चाहता हूँ। उसने ऐसा कठोर तप किया है जो परमर्षियों के लिए भी दुष्कर है।",
+   "en": "Therefore I wish to marry Shiva. She has performed a severe penance, difficult even for the greatest sages."
+  },
+  {
+   "n": 29,
+   "sa": "तस्यै परं फलं देयमभीष्टं तद्धितावहम् ।\nएतादृशः पणो मे हि भक्तानन्दप्रदः स्फुटम् ॥",
+   "hi": "उसे उसका अभीष्ट और हितकारी परम फल देना है। मेरा यह प्रण निश्चय ही भक्तों को आनन्द देने वाला है।",
+   "en": "She must be granted the supreme fruit she desires, which is for her good. Such is my vow, which clearly brings joy to my devotees."
+  },
+  {
+   "n": 30,
+   "sa": "पार्वतीवचनाद्भिक्षुरूपो यातो गिरेर्गृहम् ।\nअहं पावितवान्कालीं यतो लीलाविशारदः ॥",
+   "hi": "पार्वती के कहने से मैं भिक्षुक का रूप धरकर गिरिराज के घर गया और लीला में निपुण होने के कारण मैंने काली को पवित्र किया।",
+   "en": "At Parvati's word I went to the mountain's house in the guise of a mendicant, and, being skilled in divine play, I sanctified Kali."
+  },
+  {
+   "n": 31,
+   "sa": "मां ज्ञात्वा तौ परं ब्रह्म दम्पती परभक्तितः ।\nदातुकामावभूतां च स्वसुतां वेदरीतितः ॥",
+   "hi": "मुझे परब्रह्म जानकर वे दम्पती परम भक्ति से अपनी पुत्री को वेदविधि से मुझे देने के इच्छुक हो गए।",
+   "en": "Knowing me to be the supreme Brahman, that couple, out of deep devotion, became willing to give me their daughter according to Vedic rite."
+  },
+  {
+   "n": 32,
+   "sa": "देवप्रेरणयाहं वै कृतवानस्मि निन्दनम् ।\nतदा स्वस्य च तद्भक्तिं विहन्तुं वैष्णवात्मना ॥",
+   "hi": "तब देवताओं की प्रेरणा से मैंने वैष्णव का रूप धरकर उनकी भक्ति को नष्ट करने के लिए अपनी ही निन्दा की।",
+   "en": "Then, urged by the gods, I took the form of a Vaishnava and censured myself, in order to undo their devotion."
+  },
+  {
+   "n": 33,
+   "sa": "तच्छ्रुत्वा तौ सुनिर्विण्णौ तद्धीनौ सम्बभूवतुः ।\nस्वकन्यां नेच्छतो दातुं मह्यं हि मुनयोऽधुना ॥",
+   "hi": "हे मुनियो! उसे सुनकर वे अत्यन्त खिन्न और उस भक्ति से रहित हो गए; अब वे अपनी कन्या मुझे देना नहीं चाहते।",
+   "en": "Hearing that, they became deeply dejected and bereft of that devotion; now, O sages, they no longer wish to give their daughter to me."
+  },
+  {
+   "n": 34,
+   "sa": "तस्माद्भवन्तो गच्छन्तु हिमाचलगृहं ध्रुवम् ।\nतत्र गत्वा गिरिवरं तत्पत्नीञ्च प्रबोधय ॥",
+   "hi": "इसलिए आप लोग अवश्य हिमाचल के घर जाइए और वहाँ जाकर गिरिराज और उनकी पत्नी को समझाइए।",
+   "en": "Therefore go without fail to Himachala's house, and there make the great mountain and his wife understand."
+  },
+  {
+   "n": 35,
+   "sa": "कथनीयं प्रयत्नेन वचनं वेदसम्मितम् ।\nसर्वथा करणीयं तद्यथा स्यात्कार्यमुत्तमम् ॥",
+   "hi": "प्रयत्नपूर्वक वेदसम्मत वचन कहिए और सब प्रकार से वही कीजिए जिससे उत्तम कार्य सिद्ध हो।",
+   "en": "Take care to speak words in accordance with the Vedas, and do whatever is needed so that this excellent purpose is accomplished."
+  },
+  {
+   "n": 36,
+   "sa": "उद्वाहं कर्तुमिच्छामि तत्पुत्र्या सह सत्तमाः ।\nस्वीकृतस्तद्विवाहो मे वरो दत्तश्च तादृशः ॥",
+   "hi": "हे श्रेष्ठजनो! मैं उनकी पुत्री से विवाह करना चाहता हूँ। मैंने उस विवाह को स्वीकार किया है और वैसा वर भी दिया है।",
+   "en": "O most virtuous ones, I wish to wed his daughter. I have accepted that marriage and have granted her a boon to that effect."
+  },
+  {
+   "n": 37,
+   "sa": "अत्र किं बहुनोक्तेन बोधनीयो हिमालयः ।\nतथा मेना च बोद्धव्या देवानां स्याद्धितं यथा ॥",
+   "hi": "यहाँ अधिक कहने से क्या? हिमालय को समझाना है और मेना को भी समझाना है, जिससे देवताओं का हित हो।",
+   "en": "What need to say more? Himalaya must be persuaded, and Mena too must be made to understand, so that the good of the gods may come about."
+  },
+  {
+   "n": 38,
+   "sa": "भवद्भिः कल्पितो यो वै विधिः स्यादधिकस्ततः ।\nभवताञ्चैव कार्यं तु भवन्तः कार्यभागिनः ॥",
+   "hi": "आप लोग जो भी उपाय सोचें वह इससे भी बढ़कर होगा। यह कार्य आपका ही है; आप इसके भागी हैं।",
+   "en": "Whatever means you yourselves devise will be better still. This task is yours; you are partners in it."
+  },
+  {
+   "n": 39,
+   "sa": "इत्येवं वचनं श्रुत्वा मुनयस्तेऽमलाशयाः ।\nआनन्दं लेभिरे सर्वे प्रभुणानुग्रहीकृताः ॥",
+   "hi": "ऐसे वचन सुनकर प्रभु द्वारा अनुगृहीत वे निर्मल हृदय वाले सब मुनि आनन्दित हो गए।",
+   "en": "Hearing these words, those pure-hearted sages, favoured by the Lord, were all filled with joy.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 40,
+   "sa": "वयं धन्या अभूवंश्च कृतकृत्याश्च सर्वथा ।\nवन्द्या जाताश्च सर्वेषां पूजनीया विशेषतः ॥",
+   "hi": "वे बोले: हम धन्य और सब प्रकार से कृतकृत्य हो गए; हम सबके वन्दनीय और विशेष रूप से पूजनीय हो गए।",
+   "en": "They said: We have become blessed and fulfilled in every way; we have become worthy of everyone's salutation, and especially of worship."
+  },
+  {
+   "n": 41,
+   "sa": "ब्रह्मणा विष्णुना यो वै वन्द्यः सर्वार्थसाधकः ।\nसोऽस्मान्प्रेषयते प्रेष्यान्कार्ये लोकसुखावहे ॥",
+   "hi": "जो ब्रह्मा और विष्णु द्वारा वन्दित और सब अर्थों के साधक हैं, वही हमें अपने दूत बनाकर लोकों को सुख देने वाले कार्य में भेज रहे हैं।",
+   "en": "He who is revered by Brahma and Vishnu, who brings every aim to fulfilment, is sending us as his messengers on a task that brings happiness to the world."
+  },
+  {
+   "n": 42,
+   "sa": "अयं वै जगतां स्वामी पिता सा जननी मता ।\nअयं युक्तश्च सम्बन्धो वर्द्धतां चन्द्रवत्सदा ॥",
+   "hi": "ये जगत् के स्वामी पिता हैं और वे जननी मानी गई हैं। यह उचित सम्बन्ध चन्द्रमा के समान सदा बढ़ता रहे।",
+   "en": "He is the lord of the worlds, their father, and she is held to be their mother. May this fitting union ever wax like the moon."
+  },
+  {
+   "n": 43,
+   "sa": "इत्युक्त्वा ऋषयो दिव्या नमस्कृत्य शिवं तदा ।\nगता आकाशमार्गेण यत्रास्ति हिमवत्पुरम् ॥",
+   "hi": "ऐसा कहकर दिव्य ऋषि शिव को प्रणाम करके आकाशमार्ग से वहाँ गए जहाँ हिमवान की नगरी है।",
+   "en": "Having said this, the divine sages bowed to Shiva and went by the path of the sky to where the city of Himavat stands.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 44,
+   "sa": "दृष्ट्वा तां च पुरीं दिव्यां ऋषयस्तेऽतिविस्मिताः ।\nवर्णयन्तश्च स्वं पुण्यमब्रुवन्वै परस्परम् ॥",
+   "hi": "उस दिव्य नगरी को देखकर वे ऋषि अत्यन्त विस्मित हुए और अपने पुण्य का बखान करते हुए आपस में बोले।",
+   "en": "Seeing that divine city, the sages were greatly amazed, and, extolling their own merit, they spoke to one another."
+  },
+  {
+   "n": 45,
+   "sa": "पुण्यवन्तो वयं धन्या दृष्ट्वैतद्धिमवत्पुरम् ।\nयस्मादेवंविधे कार्ये शिवेनैव नियोजिताः ॥",
+   "hi": "हम पुण्यवान और धन्य हैं कि हमने हिमवान का यह नगर देखा, क्योंकि स्वयं शिव ने हमें ऐसे कार्य में नियुक्त किया है।",
+   "en": "We are meritorious and blessed to behold this city of Himavat, for Shiva himself has appointed us to such a task.",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The sages said"
+  },
+  {
+   "n": 46,
+   "sa": "अलकायाश्च स्वर्गाच्च भोगवत्यास्तथा पुनः ।\nविशेषेणामरावत्या दृश्यते पुरमुत्तमम् ॥",
+   "hi": "यह उत्तम नगर अलका, स्वर्ग, भोगवती और विशेषकर अमरावती से भी बढ़कर दिखाई देता है।",
+   "en": "This excellent city appears to surpass Alaka, heaven and Bhogavati, and above all Amaravati."
+  },
+  {
+   "n": 47,
+   "sa": "सुगृहाणि सुरम्याणि स्फटिकैर्विविधैर्वरैः ।\nमणिभिर्वा विचित्राणि रचितान्यङ्गणानि च ॥",
+   "hi": "यहाँ के सुन्दर भवन अत्यन्त मनोहर हैं, अनेक प्रकार के श्रेष्ठ स्फटिकों और मणियों से बने हैं और आँगन भी विचित्र रूप से रचे गए हैं।",
+   "en": "The fine houses are most charming, built of many kinds of choice crystal and adorned with gems, and the courtyards too are wondrously wrought."
+  },
+  {
+   "n": 48,
+   "sa": "सूर्यकान्ताश्च मणयश्चन्द्रकान्तास्तथैव च ।\nगृहे गृहे विचित्राश्च वृक्षाः स्वर्गसमुद्भवाः ॥",
+   "hi": "घर-घर में सूर्यकान्त और चन्द्रकान्त मणियाँ हैं और स्वर्ग में उत्पन्न होने वाले विचित्र वृक्ष हैं।",
+   "en": "In every house are sunstones and moonstones, and wondrous trees born of heaven."
+  },
+  {
+   "n": 49,
+   "sa": "तोरणानां तथा लक्ष्मीर्दृश्यते च गृहे गृहे ।\nविविधानि विचित्राणि शुकहंसैर्विमानकैः ॥",
+   "hi": "घर-घर में तोरणों की शोभा दिखाई देती है, और तोते, हंसों तथा छोटे विमानों से युक्त अनेक प्रकार की विचित्र सजावटें हैं।",
+   "en": "In every house the splendour of arched gateways can be seen, with many wondrous decorations of parrots, swans and little aerial cars."
+  },
+  {
+   "n": 50,
+   "sa": "वितानानि विचित्राणि चैलवत्तोरणैः सह ।\nजलाशयान्यनेकानि दीर्घिका विविधाः स्थिताः ॥",
+   "hi": "वस्त्रों से सजे तोरणों के साथ विचित्र चँदोवे हैं, अनेक जलाशय हैं और भाँति-भाँति की बावड़ियाँ हैं।",
+   "en": "There are wondrous canopies with gateways hung with cloth, many reservoirs, and long ponds of every kind."
+  },
+  {
+   "n": 51,
+   "sa": "उद्यानानि विचित्राणि प्रसन्नैः पूजितान्यथ ।\nनराश्च देवताः सर्वे स्त्रियश्चाप्सरसस्तथा ॥",
+   "hi": "प्रसन्न लोगों द्वारा सम्मानित विचित्र उद्यान हैं। यहाँ के सब पुरुष देवता जैसे और स्त्रियाँ अप्सराओं जैसी हैं।",
+   "en": "There are marvellous gardens, cherished by cheerful folk. All the men here are like gods, and the women like apsaras."
+  },
+  {
+   "n": 52,
+   "sa": "कर्मभूमौ याज्ञिकाश्च पौराणाः स्वर्गकाम्यया ।\nकुर्वन्ति ते वृथा सर्वे विहाय हिमवत्पुरम् ॥",
+   "hi": "कर्मभूमि में यज्ञ करने वाले और पुराणों के अनुयायी स्वर्ग की इच्छा से कर्म करते हैं; हिमवान के नगर को छोड़कर वे सब व्यर्थ ही करते हैं।",
+   "en": "In the land of action, performers of sacrifice and followers of the Puranas toil out of desire for heaven; passing over the city of Himavat, they do it all in vain."
+  },
+  {
+   "n": 53,
+   "sa": "यावन्न दृष्टमेतच्च तावत्स्वर्गपरा नराः ।\nदृष्ट्मेतद्यदा विप्राः किं स्वर्गेण प्रयोजनम् ॥",
+   "hi": "हे विप्रो! जब तक यह नगर नहीं देखा, तभी तक मनुष्य स्वर्ग की कामना करते हैं; जब इसे देख लिया, तब स्वर्ग से क्या प्रयोजन?",
+   "en": "So long as men have not seen this place, they long for heaven; once they have seen it, O brahmins, what use is heaven?"
+  },
+  {
+   "n": 54,
+   "sa": "इत्येवमृषिवर्यास्ते वर्णयन्तः पुरञ्च तत् ।\nगता हैमालयं सर्वे गृहं सर्वसमृद्धिमत् ॥",
+   "hi": "इस प्रकार उस नगर का वर्णन करते हुए वे सब श्रेष्ठ ऋषि सब प्रकार की समृद्धि से युक्त हिमालय के घर पहुँचे।",
+   "en": "Thus describing that city, all those excellent sages arrived at Himalaya's house, rich in every kind of prosperity.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 55,
+   "sa": "तान्दृष्ट्वा सूर्यसङ्काशान् हिमवान्विस्मितोऽब्रवीत् ।\nदूरादाकाशमार्गस्थान्मुनीन्सप्त सुतेजसः ॥",
+   "hi": "दूर आकाशमार्ग में स्थित, सूर्य के समान तेजस्वी उन सात महातेजस्वी मुनियों को देखकर हिमवान विस्मित होकर बोले।",
+   "en": "Seeing from afar, on the path of the sky, the seven sages, radiant as the sun and of great splendour, Himavan spoke in astonishment."
+  },
+  {
+   "n": 56,
+   "sa": "सप्तैते सूर्यसङ्काशाः समायान्ति मदन्तिके ।\nपूजा कार्या प्रयत्नेन मुनीनां च मयाधुना ॥",
+   "hi": "सूर्य के समान तेजस्वी ये सात मुनि मेरे पास आ रहे हैं। अब मुझे प्रयत्नपूर्वक इन मुनियों का पूजन करना चाहिए।",
+   "en": "These seven, shining like the sun, are coming toward me. I must now worship these sages with every care.",
+   "speaker_sa": "हिमवानुवाच",
+   "speaker_hi": "हिमवान ने कहा",
+   "speaker_en": "Himavan said"
+  },
+  {
+   "n": 57,
+   "sa": "वयं धन्या गृहस्थाश्च सर्वेषां सुखदायिनः ।\nयेषां गृहे समायान्ति महात्मानो यदीदृशाः ॥",
+   "hi": "हम गृहस्थ धन्य हैं और सबको सुख देने वाले हैं, जिनके घर ऐसे महात्मा पधारते हैं।",
+   "en": "Blessed are we householders, givers of happiness to all, to whose home such great souls come."
+  },
+  {
+   "n": 58,
+   "sa": "एतस्मिन्नन्तरे चैवाकाशादेत्य भुवि स्थितान् ।\nसम्मुखे हिमवान्दृष्ट्वा ययौ मानपुरस्सरम् ॥",
+   "hi": "इसी बीच उन्हें आकाश से उतरकर भूमि पर सामने खड़ा देखकर हिमवान सम्मानपूर्वक आगे बढ़े।",
+   "en": "Meanwhile, seeing them descend from the sky and stand on the ground before him, Himavan went forward with due respect.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 59,
+   "sa": "कृताञ्जलिर्नतस्कन्धः सप्तर्षीन्सुप्रणम्य सः ।\nपूजां चकार तेषां वै बहुमानपुरस्सरम् ॥",
+   "hi": "हाथ जोड़कर और कन्धे झुकाकर उन्होंने सप्तर्षियों को भली-भाँति प्रणाम किया और बड़े सम्मान के साथ उनका पूजन किया।",
+   "en": "With folded hands and bowed shoulders he made deep obeisance to the Seven Sages and worshipped them with great honour."
+  },
+  {
+   "n": 60,
+   "sa": "हिताः सप्तर्षयस्ते च हिमवन्तं नगेश्वरम् ।\nगृहीत्वोचुः प्रसन्नास्या वचनं मङ्गलालयम् ॥",
+   "hi": "हितैषी सप्तर्षियों ने नगराज हिमवान को अपनाकर प्रसन्न मुख से मंगलमय वचन कहे।",
+   "en": "The kindly Seven Sages, welcoming Himavan, lord of mountains, spoke auspicious words with cheerful faces."
+  },
+  {
+   "n": 61,
+   "sa": "यथाग्रतश्च तान्कृत्वा धन्यो मम गृहाश्रमः ।\nइत्युक्त्वासनमानीय ददौ भक्तिपुरस्सरम् ॥",
+   "hi": "उन्हें आगे करके और यह कहकर कि मेरा गृहस्थाश्रम धन्य हुआ, हिमवान ने आसन लाकर भक्तिपूर्वक उन्हें दिए।",
+   "en": "Placing them before him in honour and saying, My household life is blessed, Himavan brought seats and offered them with devotion."
+  },
+  {
+   "n": 62,
+   "sa": "आसनेषूपविष्टेषु तदाज्ञप्तः स्वयं स्थितः ।\nउवाच हिमवांस्तत्र मुनीन् ज्योतिर्मयांस्तदा ॥",
+   "hi": "उनके आसनों पर बैठ जाने पर, उनकी आज्ञा से स्वयं भी बैठकर हिमवान ने तब उन तेजोमय मुनियों से कहा।",
+   "en": "When they had taken their seats, and he had seated himself at their bidding, Himavan then addressed those radiant sages."
+  },
+  {
+   "n": 63,
+   "sa": "धन्यो हि कृतकृत्योऽहं सफलं जीवितं मम ।\nलोकेषु दर्शनीयोऽहं बहुतीर्थसमो मतः ॥",
+   "hi": "मैं धन्य और कृतकृत्य हूँ, मेरा जीवन सफल हो गया। मैं लोकों में दर्शनीय और अनेक तीर्थों के समान माना जाऊँगा,",
+   "en": "I am blessed and fulfilled; my life has borne fruit. I shall be held worthy of being seen in the worlds, regarded as equal to many holy places,",
+   "speaker_sa": "हिमालय उवाच",
+   "speaker_hi": "हिमालय ने कहा",
+   "speaker_en": "Himalaya said"
+  },
+  {
+   "n": 64,
+   "sa": "यस्माद्भवन्तो मद्गेहमागता विष्णुरूपिणः ।\nपूर्णानां भवतां कार्यं कृपणानां गृहेषु किम् ॥",
+   "hi": "क्योंकि विष्णुस्वरूप आप लोग मेरे घर पधारे हैं। आप पूर्णकाम हैं, दीन जनों के घरों में आपका क्या कार्य हो सकता है?",
+   "en": "since you, who are forms of Vishnu, have come to my house. You lack nothing; what purpose could you have in the homes of humble folk?"
+  },
+  {
+   "n": 65,
+   "sa": "तथापि किञ्चित्कार्यं च सदृशं सेवकस्य मे ।\nकथनीयं सुदयया सफलं स्याज्जनुर्मम ॥",
+   "hi": "फिर भी यदि मुझ सेवक के योग्य कोई कार्य हो तो कृपा करके बताइए, जिससे मेरा जन्म सफल हो जाए।",
+   "en": "Even so, if there is some task fit for me, your servant, kindly tell it to me, so that my birth may bear fruit."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

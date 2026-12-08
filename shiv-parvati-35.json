@@ -1,0 +1,429 @@
+{
+ "chapter": 35,
+ "title_sa": "पद्मापिप्पलादचरितवर्णनम्",
+ "title_hi": "पद्मा और पिप्पलाद का चरित्र",
+ "title_en": "The Story of Padma and Pippalada",
+ "summary_hi": "हिमवान के पूछने पर वसिष्ठ अनरण्य की पुत्री पद्मा की कथा सुनाते हैं। वह वृद्ध मुनि पिप्पलाद की भक्तिभाव से सेवा करती है। धर्म राजा का वेश धरकर उसकी परीक्षा लेते हैं। पद्मा उन्हें शाप देती है। धर्म अपना वास्तविक रूप प्रकट करते हैं और शिव की स्तुति करते हैं। पद्मा शाप को युगों के क्रम में धर्म के चरणों के क्षय के रूप में व्यवस्थित करती है। प्रसन्न होकर धर्म उसके पति को यौवन देते हैं और दंपति को समृद्धि का वर देते हैं। अंत में वसिष्ठ हिमवान को शुभ मुहूर्त में पार्वती का विवाह शिव से करने का परामर्श देते हैं।",
+ "summary_en": "At Himavat's request, Vasishtha tells the story of Padma, Anaranya's daughter, who serves the aged sage Pippalada with devotion. Dharma tests her disguised as a king, and she curses him. He reveals himself and praises Shiva. Padma shapes the curse into the gradual loss of Dharma's feet across the yugas. Pleased, Dharma grants her husband youth and blesses the couple with prosperity. Vasishtha then advises Himavat to give Parvati to Shiva at an auspicious moment.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "अनरण्यस्य चरितं सुतादानसमन्वितम् ।\nश्रुत्वा गिरिवरस्तात किं चकार च तद्वद ॥",
+   "hi": "हे तात! कन्यादान से युक्त अनरण्य का चरित्र सुनकर गिरिश्रेष्ठ हिमवान ने क्या किया, वह मुझे बताइए।",
+   "en": "Dear father, having heard the story of Anaranya and the giving of his daughter, what did the great mountain do? Tell me that.",
+   "speaker_sa": "नारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 2,
+   "sa": "अनरण्यस्य चरितं कन्यादानसमन्वितम् ।\nश्रुत्वा पप्रच्छ शैलेशो वसिष्ठं साञ्जलिः पुनः ॥",
+   "hi": "कन्यादान से युक्त अनरण्य का चरित्र सुनकर पर्वतराज ने हाथ जोड़कर वसिष्ठ से फिर पूछा।",
+   "en": "Having heard the story of Anaranya and the gift of his daughter, the lord of mountains, with folded hands, asked Vasishtha again.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 3,
+   "sa": "वसिष्ठ मुनिशार्दूल ब्रह्मपुत्र कृपानिधे ।\nअनरण्यचरित्रन्ते कथितं परमाद्भुतम् ॥",
+   "hi": "हे वसिष्ठ, मुनियों में श्रेष्ठ, ब्रह्मा के पुत्र, कृपा के सागर! आपने अनरण्य का अत्यंत अद्भुत चरित्र सुनाया।",
+   "en": "O Vasishtha, tiger among sages, son of Brahma, ocean of compassion, you have told me the most wonderful story of Anaranya.",
+   "speaker_sa": "शैलेश उवाच",
+   "speaker_hi": "पर्वतराज ने कहा",
+   "speaker_en": "The Lord of Mountains said"
+  },
+  {
+   "n": 4,
+   "sa": "अनरण्यसुता यस्मात् पिप्पलादं मुनिं पतिम् ।\nसम्प्राप्य किमकार्षीत्सा तच्चरित्रं मुदावहम् ॥",
+   "hi": "अनरण्य की पुत्री ने मुनि पिप्पलाद को पति रूप में पाकर क्या किया? वह आनंददायक चरित्र मुझे सुनाइए।",
+   "en": "Having obtained the sage Pippalada as her husband, what did Anaranya's daughter do? Tell me that delightful story."
+  },
+  {
+   "n": 5,
+   "sa": "पिप्पलादो मुनिवरो वयसा जर्जरोऽधिकः ।\nगत्वा निजाश्रमं नार्यानरण्यसुतया तया ॥",
+   "hi": "मुनिश्रेष्ठ पिप्पलाद, जो आयु से अत्यंत जर्जर थे, अनरण्य की उस पुत्री के साथ अपने आश्रम में गए।",
+   "en": "Pippalada, the best of sages, greatly worn by age, went to his own hermitage with that woman, the daughter of Anaranya.",
+   "speaker_sa": "वसिष्ठ उवाच",
+   "speaker_hi": "वसिष्ठ ने कहा",
+   "speaker_en": "Vasishtha said"
+  },
+  {
+   "n": 6,
+   "sa": "उवास तत्र सुप्रीत्या तपस्वी नातिलम्पटः ।\nतत्रारण्ये गिरिवरे स नित्यं निजधर्मकृत् ॥",
+   "hi": "वह तपस्वी, जो विषयों में आसक्त नहीं थे, वहाँ बड़े प्रेम से रहने लगे। उस वन में, उस श्रेष्ठ पर्वत पर, वे नित्य अपने धर्म का पालन करते थे।",
+   "en": "There the ascetic, who was not given to sensual craving, lived with great contentment. In that forest, on that great mountain, he constantly performed his own duties."
+  },
+  {
+   "n": 7,
+   "sa": "अथानरण्यकन्या सा सिषेवे भक्तितो मुनिम् ।\nकर्मणा मनसा वाचा लक्ष्मीर्नारायणं यथा ॥",
+   "hi": "तब अनरण्य की वह कन्या कर्म, मन और वाणी से भक्तिपूर्वक मुनि की सेवा करने लगी, जैसे लक्ष्मी नारायण की सेवा करती हैं।",
+   "en": "Then Anaranya's daughter served the sage with devotion in deed, mind and speech, just as Lakshmi serves Narayana."
+  },
+  {
+   "n": 8,
+   "sa": "एकदा स्वर्णदीं स्नातुं गच्छन्तीं सुस्मितां च ताम् ।\nददर्श पथि धर्मश्च मायया नृपरूपधृक् ॥",
+   "hi": "एक दिन जब वह मधुर मुस्कान वाली स्त्री गंगा में स्नान करने जा रही थी, तब माया से राजा का रूप धारण किए हुए धर्म ने उसे मार्ग में देखा।",
+   "en": "One day, as she was going with a gentle smile to bathe in the heavenly river, Dharma, having taken the form of a king through illusion, saw her on the way."
+  },
+  {
+   "n": 9,
+   "sa": "चारुरत्नरथस्थश्च नानालङ्कारभूषितः ।\nनवीनयौवनश्श्रीमान्कामदेवसमप्रभः ॥",
+   "hi": "वे सुंदर रत्नजटित रथ पर बैठे थे, अनेक आभूषणों से सुसज्जित थे, नवयौवन से युक्त, शोभायमान और कामदेव के समान कांतिमान थे।",
+   "en": "He was seated in a beautiful jewelled chariot, adorned with many ornaments, in fresh youth, splendid, and radiant like Kamadeva."
+  },
+  {
+   "n": 10,
+   "sa": "दृष्ट्वा तां सुन्दरीं पद्मामुवाच स वृषो विभुः ।\nविज्ञातुं भावमन्तःस्थं तस्याश्च मुनियोषितः ॥",
+   "hi": "उस सुंदरी पद्मा को देखकर समर्थ धर्मदेव ने उस मुनिपत्नी के मन के भीतर का भाव जानने के लिए उससे कहा।",
+   "en": "Seeing the beautiful Padma, the mighty Dharma spoke to her, wishing to learn the inner disposition of that sage's wife."
+  },
+  {
+   "n": 11,
+   "sa": "अयि सुन्दरि लक्ष्मीर्वै राजयोग्ये मनोहरे ।\nअतीव यौवनस्थे च कामिनि स्थिरयौवने ॥",
+   "hi": "हे सुंदरी! तुम तो साक्षात लक्ष्मी हो, राजा के योग्य हो, मनोहर हो। हे कामिनी, तुम पूर्ण यौवन में हो और तुम्हारा यौवन स्थिर है।",
+   "en": "O beautiful one, you are Lakshmi herself, fit for a king, enchanting. O lovely woman, you are in the full bloom of youth, and your youth is lasting.",
+   "speaker_sa": "धर्म उवाच",
+   "speaker_hi": "धर्म ने कहा",
+   "speaker_en": "Dharma said"
+  },
+  {
+   "n": 12,
+   "sa": "जरातुरस्य वृद्धस्य पिप्पलादस्य वै मुनेः ।\nसत्यं वदामि तन्वङ्गि समीपे नैव राजसे ॥",
+   "hi": "हे कोमलांगी! मैं सच कहता हूँ, बुढ़ापे से पीड़ित वृद्ध मुनि पिप्पलाद के पास तुम बिल्कुल शोभा नहीं पातीं।",
+   "en": "I tell you truly, slender one, beside the aged sage Pippalada, afflicted by old age, you do not shine at all."
+  },
+  {
+   "n": 13,
+   "sa": "विप्रं तपस्सु निरतं निर्घृणं मरणोन्मुखम् ।\nत्यक्त्वा मां पश्य राजेन्द्रं रतिशूरं स्मरातुरम् ॥",
+   "hi": "तपस्या में लीन, रसहीन और मृत्यु के निकट उस ब्राह्मण को छोड़कर मुझे देखो, जो राजाओं में श्रेष्ठ, प्रेम में वीर और काम से व्याकुल है।",
+   "en": "Leave that Brahmin, absorbed in austerities, unfeeling and near to death, and look at me, a king among kings, bold in love and stricken with desire."
+  },
+  {
+   "n": 14,
+   "sa": "प्राप्नोति सुन्दरी पुण्यात्सौन्दर्यं पूर्वजन्मनः ।\nसफलं तद्भवेत्सर्वं रसिकालिङ्गनेन च ॥",
+   "hi": "सुंदरी को पूर्वजन्म के पुण्य से सौंदर्य मिलता है। वह सब रसिक पुरुष के आलिंगन से ही सफल होता है।",
+   "en": "A beautiful woman gains her beauty through the merit of a former birth, and all of it bears fruit only in the embrace of a man of refined taste."
+  },
+  {
+   "n": 15,
+   "sa": "सहस्रसुन्दरीकान्तं कामशास्त्रविशारदम् ।\nकिङ्करं कुरु मां कान्ते सम्परित्यज्य तं पतिम् ॥",
+   "hi": "हे प्रिये! उस पति को छोड़कर मुझे, जो हज़ारों सुंदरियों का प्रिय और कामशास्त्र में निपुण है, अपना सेवक बना लो।",
+   "en": "Beloved, abandon that husband and make me your servant, me who am dear to a thousand beauties and skilled in the science of love."
+  },
+  {
+   "n": 16,
+   "sa": "निर्जने कानने रम्ये शैले शैले नदीतटे ।\nविहरस्व मया सार्धं जन्मेदं सफलं कुरु ॥",
+   "hi": "निर्जन, रमणीय वनों में, पर्वत-पर्वत पर और नदियों के तट पर मेरे साथ विहार करो और इस जन्म को सफल बनाओ।",
+   "en": "In lonely, charming forests, from mountain to mountain and on the banks of rivers, wander in pleasure with me and make this life fruitful."
+  },
+  {
+   "n": 17,
+   "sa": "इत्येवमुक्तवन्तं सा स्वरथादवरुह्य च ।\nग्रहीतुमुत्सुकं हस्ते तमुवाच पतिव्रता ॥",
+   "hi": "ऐसा कहकर जब वह अपने रथ से उतरकर उसका हाथ पकड़ने को उत्सुक हुआ, तब उस पतिव्रता ने उससे कहा।",
+   "en": "When he had spoken thus and, stepping down from his chariot, was eager to take her hand, the faithful wife said to him:",
+   "speaker_sa": "वसिष्ठ उवाच",
+   "speaker_hi": "वसिष्ठ ने कहा",
+   "speaker_en": "Vasishtha said"
+  },
+  {
+   "n": 18,
+   "sa": "गच्छ दूरं गच्छ दूरं पापिष्ठस्त्वं नराधिप ।\nमां चेत्पश्यसि कामेन सद्यो नष्टो भविष्यसि ॥",
+   "hi": "दूर चले जाओ, दूर चले जाओ! हे राजा, तुम अत्यंत पापी हो। यदि तुम मुझे कामभाव से देखोगे तो तुरंत नष्ट हो जाओगे।",
+   "en": "Go far away, go far away! You are most sinful, O king. If you look at me with lust, you will be destroyed at once.",
+   "speaker_sa": "पद्मोवाच",
+   "speaker_hi": "पद्मा ने कहा",
+   "speaker_en": "Padma said"
+  },
+  {
+   "n": 19,
+   "sa": "पिप्पलादं मुनिश्रेष्ठं तपसा पूतविग्रहम् ।\nत्यक्त्वा कथं भजेयं त्वां स्त्रीजितं रतिलम्पटम् ॥",
+   "hi": "तपस्या से पवित्र शरीर वाले मुनिश्रेष्ठ पिप्पलाद को छोड़कर मैं तुम जैसे स्त्री के वश में रहने वाले, कामलोलुप पुरुष को कैसे स्वीकार करूँ?",
+   "en": "How could I abandon Pippalada, the best of sages, whose body is purified by austerity, and give myself to you, a man ruled by women and greedy for pleasure?"
+  },
+  {
+   "n": 20,
+   "sa": "स्त्रीजितस्पर्शमात्रेण सर्वं पुण्यं प्रणश्यति ।\nस्त्रीजितः परपापी च तद्दर्शनमघावहम् ॥",
+   "hi": "स्त्री के वश में रहने वाले पुरुष के स्पर्श मात्र से सारा पुण्य नष्ट हो जाता है। ऐसा पुरुष महापापी होता है और उसका दर्शन भी पाप लाता है।",
+   "en": "By the mere touch of a man ruled by women, all merit is destroyed. Such a man is a great sinner, and even the sight of him brings sin."
+  },
+  {
+   "n": 21,
+   "sa": "सत्क्रियो ह्यशुचिर्नित्यं स पुमान् यः स्त्रिया जितः ।\nनिन्दन्ति पितरो देवा मानवाः सकलाश्च तम् ॥",
+   "hi": "जो पुरुष स्त्री से जीत लिया गया है, वह सत्कर्म करते हुए भी सदा अपवित्र रहता है। पितर, देवता और सभी मनुष्य उसकी निंदा करते हैं।",
+   "en": "The man who is conquered by a woman remains ever impure, even if he performs good rites. The ancestors, the gods and all people condemn him."
+  },
+  {
+   "n": 22,
+   "sa": "तस्य किं ज्ञान सुतपोजपहोमप्रपूजनैः ।\nविद्यया दानतः किं वा स्त्रीभिर्यस्य मनो हृतम् ॥",
+   "hi": "जिसका मन स्त्रियों ने हर लिया है, उसके ज्ञान, तप, जप, होम, पूजा, विद्या या दान से क्या लाभ?",
+   "en": "What use are knowledge, austerity, japa, fire offerings, worship, learning or charity to one whose mind has been stolen by women?"
+  },
+  {
+   "n": 23,
+   "sa": "मातरं मां स्त्रियो भावं कृत्वा येन ब्रवीषि ह ।\nभविष्यति क्षयस्तेन कालेन मम शापतः ॥",
+   "hi": "तुमने मुझसे, जो तुम्हारे लिए माता के समान हूँ, स्त्री-भाव से बात की है, इसलिए मेरे शाप से समय के साथ तुम्हारा क्षय होगा।",
+   "en": "Since you have spoken to me, who should be a mother to you, as to a woman of desire, by my curse you shall waste away in the course of time."
+  },
+  {
+   "n": 24,
+   "sa": "श्रुत्वा धर्मः सतीशापं नृपमूर्तिं विहाय च ।\nधृत्वा स्वमूर्तिं देवेशः कम्पमान उवाच सः ॥",
+   "hi": "सती का शाप सुनकर देवेश्वर धर्म ने राजा का रूप त्याग दिया और अपना रूप धारण कर काँपते हुए कहा।",
+   "en": "Hearing the curse of the virtuous woman, Dharma, lord among the gods, cast off the king's form, took on his own form, and trembling, spoke.",
+   "speaker_sa": "वसिष्ठ उवाच",
+   "speaker_hi": "वसिष्ठ ने कहा",
+   "speaker_en": "Vasishtha said"
+  },
+  {
+   "n": 25,
+   "sa": "मातर्जानीहि मां धर्मं ज्ञानिनां च गुरोर्गुरुम् ।\nपरस्त्रीमातृबुद्धिं च कुर्वन्तं सततं सति ॥",
+   "hi": "हे माता! हे सती! मुझे धर्म जानो, जो ज्ञानियों के गुरु का भी गुरु है और सदा परस्त्री को माता मानता है।",
+   "en": "Mother, know me to be Dharma, the teacher of the teachers of the wise, O virtuous one, who always regards the wives of others as mothers.",
+   "speaker_sa": "धर्म उवाच",
+   "speaker_hi": "धर्म ने कहा",
+   "speaker_en": "Dharma said"
+  },
+  {
+   "n": 26,
+   "sa": "अहं तवान्तरं ज्ञातुमागतस्तव सन्निधिम् ।\nतवाहञ्च मनो जाने तथापि विधिनोदितः ॥",
+   "hi": "मैं तुम्हारे अंतःकरण को जानने के लिए तुम्हारे पास आया था। मैं तुम्हारा मन जानता हूँ, फिर भी विधाता की प्रेरणा से मैंने ऐसा किया।",
+   "en": "I came to you to learn your inner heart. I know your mind, yet I acted so, impelled by destiny."
+  },
+  {
+   "n": 27,
+   "sa": "कृतं मे दमनं साध्वि न विरुद्धं यथोचितम् ।\nशास्तिः समुत्पथस्थानामीश्वरेण विनिर्मिता ॥",
+   "hi": "हे साध्वी! तुमने मेरा दमन किया, यह अनुचित नहीं, बल्कि उचित ही है। कुमार्ग पर चलने वालों के लिए दंड ईश्वर ने ही रचा है।",
+   "en": "Virtuous lady, you have punished me, and that is not wrong but fitting. Punishment for those who stray from the path was ordained by the Lord himself."
+  },
+  {
+   "n": 28,
+   "sa": "स्वयं प्रदाता सर्वेभ्यः सुखदुःखवरान्क्षमः ।\nसम्पदं विपदं यो हि नमस्तस्मै शिवाय हि ॥",
+   "hi": "जो स्वयं सबको सुख, दुःख और वर देने में समर्थ हैं, जो संपत्ति और विपत्ति देते हैं, उन शिव को नमस्कार है।",
+   "en": "Salutations to that Shiva who is himself able to grant all beings happiness, sorrow and boons, who gives both prosperity and adversity."
+  },
+  {
+   "n": 29,
+   "sa": "शत्रुं मित्रं संविधातुं प्रीतिञ्च कलहं क्षमः ।\nस्रष्टुं नष्टुं च यस्सृष्टिं नमस्तस्मै शिवाय हि ॥",
+   "hi": "जो शत्रु और मित्र, प्रेम और कलह रचने में समर्थ हैं, जो सृष्टि को रचने और नष्ट करने में समर्थ हैं, उन शिव को नमस्कार है।",
+   "en": "Salutations to that Shiva who is able to make enemy and friend, love and strife, and who is able to create and to destroy the universe."
+  },
+  {
+   "n": 30,
+   "sa": "येन शुक्लीकृतं क्षीरं जले शैत्यं कृतं पुरा ।\nदाहीकृतो हुताशश्च नमस्तस्मै शिवाय हि ॥",
+   "hi": "जिन्होंने प्राचीन काल में दूध को श्वेत बनाया, जल में शीतलता रखी और अग्नि को दाहक बनाया, उन शिव को नमस्कार है।",
+   "en": "Salutations to that Shiva by whom, in the beginning, milk was made white, coolness was placed in water, and fire was made to burn."
+  },
+  {
+   "n": 31,
+   "sa": "प्रकृतिर्निर्मिता येन तत्त्वानि महदादितः ।\nब्रह्मविष्णुमहेशाद्या नमस्तस्मै शिवाय हि ॥",
+   "hi": "जिन्होंने प्रकृति, महत् आदि तत्त्वों तथा ब्रह्मा, विष्णु, महेश आदि की रचना की, उन शिव को नमस्कार है।",
+   "en": "Salutations to that Shiva by whom Prakriti was created, the principles beginning with Mahat, and Brahma, Vishnu, Mahesha and the rest."
+  },
+  {
+   "n": 32,
+   "sa": "इत्युक्त्वा पुरतस्तस्यास्तस्थौ धर्मो जगद्गुरुः ।\nकिञ्चिन्नोवाच चकितस्तत्पातिव्रत्यतोषितः ॥",
+   "hi": "ऐसा कहकर जगद्गुरु धर्म उसके सामने खड़े रहे। उसके पातिव्रत्य से प्रसन्न और चकित होकर उन्होंने और कुछ नहीं कहा।",
+   "en": "Having said this, Dharma, the teacher of the world, stood before her. Astonished and pleased by her fidelity, he said nothing more.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 33,
+   "sa": "पद्मापि नृपकन्या सा पिप्पलादप्रिया तदा ।\nसाध्वी तं धर्ममाज्ञाय विस्मितोवाच पर्वत ॥",
+   "hi": "हे पर्वत! तब पिप्पलाद की प्रिया, वह साध्वी राजकुमारी पद्मा भी उन्हें धर्म जानकर विस्मय से बोली।",
+   "en": "O Mountain, then Padma too, the virtuous princess beloved of Pippalada, recognizing him as Dharma, spoke in amazement."
+  },
+  {
+   "n": 34,
+   "sa": "त्वमेव धर्म सर्वेषां साक्षी निखिलकर्मणाम् ।\nकथं मनो मे विज्ञातुं विडम्बयसि मां विभो ॥",
+   "hi": "हे धर्म! आप ही सबके समस्त कर्मों के साक्षी हैं। हे प्रभो, मेरा मन जानने के लिए आपने मुझे इस प्रकार क्यों छला?",
+   "en": "O Dharma, you yourself are the witness of all the deeds of all beings. Why, O lord, did you deceive me to know my mind?",
+   "speaker_sa": "पद्मोवाच",
+   "speaker_hi": "पद्मा ने कहा",
+   "speaker_en": "Padma said"
+  },
+  {
+   "n": 35,
+   "sa": "यत्तत्सर्वं कृतं ब्रह्मन् नापराधो बभूव मे ।\nत्वं च शप्तो मयाज्ञानात्स्त्रीस्वभावाद् वृथा वृष ॥",
+   "hi": "हे ब्रह्मन्! जो कुछ हुआ, उसमें मेरा कोई अपराध नहीं था। फिर भी, हे वृष, मैंने अज्ञानवश और स्त्री-स्वभाव से आपको व्यर्थ ही शाप दे दिया।",
+   "en": "O holy one, in all that happened no fault was mine. Yet, O Vrisha, out of ignorance and a woman's nature, I cursed you needlessly."
+  },
+  {
+   "n": 36,
+   "sa": "का व्यवस्था भवेत्तस्य चिन्तयामीति साम्प्रतम् ।\nचित्ते स्फुरतु सा बुद्धिर्यया शं संल्लभामि वै ॥",
+   "hi": "अब मैं सोच रही हूँ कि इसका क्या समाधान हो। मेरे मन में वह बुद्धि प्रकट हो जिससे मुझे शांति मिले।",
+   "en": "I am now thinking what remedy there can be for it. May that understanding arise in my mind by which I may find peace."
+  },
+  {
+   "n": 37,
+   "sa": "आकाशोऽसौ दिशःसर्वा यदि नश्यन्तु वायवः ।\nतथापि साध्वीशापस्तु न नश्यति कदाचन ॥",
+   "hi": "यह आकाश, सारी दिशाएँ और वायु भले ही नष्ट हो जाएँ, परंतु साध्वी का शाप कभी व्यर्थ नहीं होता।",
+   "en": "Even if this sky, all the directions and the winds should perish, the curse of a chaste woman never fails."
+  },
+  {
+   "n": 38,
+   "sa": "सत्ये पूर्णश्चतुष्पादः पौर्णमास्यां यथा शशी ।\nविराजसे देवराज सर्वकालं दिवानिशम् ॥",
+   "hi": "हे देवराज! सत्ययुग में आप चारों चरणों से पूर्ण होकर, पूर्णिमा के चंद्रमा की तरह, सदा दिन-रात शोभायमान रहते हैं।",
+   "en": "In the Satya age, O king of gods, you are complete with all four feet and shine at all times, day and night, like the moon on the full-moon night."
+  },
+  {
+   "n": 39,
+   "sa": "त्वं च नष्टो भवसि चेत्सृष्टिनाशो भवेत्तदा ।\nइतिकर्तव्यतामूढा वृथापि च वदाम्यहम् ॥",
+   "hi": "यदि आप नष्ट हो गए तो सृष्टि का ही नाश हो जाएगा। मैं किंकर्तव्यविमूढ़ होकर यह व्यर्थ ही कह रही हूँ।",
+   "en": "If you were destroyed, creation itself would perish. Bewildered about what to do, I speak, though perhaps in vain."
+  },
+  {
+   "n": 40,
+   "sa": "पादक्षयश्च भविता त्रेतायां च सुरोत्तम ।\nपादोऽपरे द्वापरे च तृतीयोऽपि कलौ विभो ॥",
+   "hi": "हे सुरश्रेष्ठ! त्रेता में आपका एक चरण क्षीण होगा, द्वापर में दूसरा और कलियुग में तीसरा, हे प्रभो।",
+   "en": "O best of gods, in the Treta age one foot will decay, another in the Dvapara, and the third in the Kali age, O lord."
+  },
+  {
+   "n": 41,
+   "sa": "कलिशेषेऽखिलाश्छिन्ना भविष्यन्ति तवाङ्घ्रयः ।\nपुनःसत्ये समायाते परिपूर्णो भविष्यसि ॥",
+   "hi": "कलियुग के अंत में आपके सभी चरण कट जाएँगे, और जब फिर सत्ययुग आएगा तब आप पुनः परिपूर्ण हो जाएँगे।",
+   "en": "At the end of the Kali age all your feet will be severed, and when the Satya age comes again, you will be whole once more."
+  },
+  {
+   "n": 42,
+   "sa": "सत्ये सर्वव्यापकस्त्वं तदन्येषु च कुत्रचित् ।\nयुगव्यवस्थया स त्वं भविष्यसि यथा तथा ॥",
+   "hi": "सत्ययुग में आप सर्वव्यापक रहेंगे और अन्य युगों में कहीं-कहीं। युगों की व्यवस्था के अनुसार आप वैसे-वैसे होंगे।",
+   "en": "In the Satya age you will pervade everything, and in the other ages only here and there. According to the order of the ages, so you will be."
+  },
+  {
+   "n": 43,
+   "sa": "इत्येवं वचनं सत्यं ममास्तु सुखदं तव ।\nयाम्यहं पतिसेवायै गच्छ त्वं स्वगृहं विभो ॥",
+   "hi": "इस प्रकार मेरा यह वचन सत्य हो और आपके लिए सुखदायक हो। मैं पति की सेवा के लिए जाती हूँ; हे प्रभो, आप अपने धाम को जाइए।",
+   "en": "Thus may my word come true and bring you happiness. I go to serve my husband; you, O lord, go to your own abode."
+  },
+  {
+   "n": 44,
+   "sa": "इत्याकर्ण्य वचस्तस्याः सन्तुष्टोऽभूद् वृषः स वै ।\nतदेवंवादिनीं साध्वीमुवाच विधिनन्दन ॥",
+   "hi": "हे ब्रह्मपुत्र! उसकी यह बात सुनकर धर्म संतुष्ट हुए और ऐसा कहने वाली उस साध्वी से बोले।",
+   "en": "O son of Brahma, hearing her words Dharma was well pleased, and spoke to the virtuous woman who had said this.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 45,
+   "sa": "धन्यासि पतिभक्तासि स्वस्ति तेऽस्तु पतिव्रते ।\nवरं गृहाण त्वत्स्वामी त्वत्परित्राणकारणात् ॥",
+   "hi": "तुम धन्य हो, पतिभक्त हो; हे पतिव्रते, तुम्हारा कल्याण हो। वर ग्रहण करो, क्योंकि तुम्हारे स्वामी ही तुम्हारी रक्षा के आधार हैं।",
+   "en": "Blessed are you, devoted to your husband; may good fortune be yours, faithful wife. Accept a boon, for your husband is the source of your protection.",
+   "speaker_sa": "धर्म उवाच",
+   "speaker_hi": "धर्म ने कहा",
+   "speaker_en": "Dharma said"
+  },
+  {
+   "n": 46,
+   "sa": "युवा भवतु ते भर्ता रतिशूरश्च धार्मिकः ।\nरूपवान् गुणवान्वाग्मी सन्ततस्थिरयौवनः ॥",
+   "hi": "तुम्हारा पति युवा, प्रेम में वीर, धर्मात्मा, रूपवान, गुणवान, वाक्पटु और सदा स्थिर यौवन वाला हो।",
+   "en": "May your husband become young, bold in love, righteous, handsome, virtuous, eloquent, and of ever-lasting youth."
+  },
+  {
+   "n": 47,
+   "sa": "चिरञ्जीवी स भवतु मार्कण्डेयात्परश्शुभे ।\nकुबेराद्धनवांश्चैव शक्रादैश्वर्यवानपि ॥",
+   "hi": "हे शुभे! वह मार्कंडेय से भी अधिक चिरंजीवी हो, कुबेर से भी अधिक धनवान और इंद्र से भी अधिक ऐश्वर्यशाली हो।",
+   "en": "May he live longer even than Markandeya, O auspicious one, be wealthier than Kubera, and more glorious than Indra."
+  },
+  {
+   "n": 48,
+   "sa": "शिवभक्तो हरिसमस्सिद्धस्तु कपिलात्परः ।\nबुद्ध्या बृहस्पतिसमः समत्वेन विधेः समः ॥",
+   "hi": "वह शिवभक्त हो, हरि के समान हो, कपिल से भी बढ़कर सिद्ध हो, बुद्धि में बृहस्पति के समान और समभाव में ब्रह्मा के समान हो।",
+   "en": "May he be a devotee of Shiva, equal to Hari, a siddha greater than Kapila, equal to Brihaspati in wisdom and to Brahma in evenness of mind."
+  },
+  {
+   "n": 49,
+   "sa": "स्वामिसौभाग्यसंयुक्ता भव त्वं जीवनावधि ।\nतथा च सुभगे देवि त्वं भव स्थिरयौवना ॥",
+   "hi": "तुम जीवनभर पति के सौभाग्य से युक्त रहो; और हे सौभाग्यवती देवी, तुम भी स्थिर यौवन वाली बनो।",
+   "en": "May you enjoy the good fortune of your husband for your whole life, and likewise, fortunate lady, may your youth be lasting."
+  },
+  {
+   "n": 50,
+   "sa": "माता त्वं दशपुत्राणां गुणिनां चिरजीविनाम् ।\nस्वभर्तुरधिकानां च भविष्यसि न संशयः ॥",
+   "hi": "तुम दस गुणवान, चिरंजीवी पुत्रों की माता बनोगी, जो अपने पिता से भी बढ़कर होंगे; इसमें कोई संदेह नहीं।",
+   "en": "You will be the mother of ten virtuous, long-lived sons who will surpass even their father; of this there is no doubt."
+  },
+  {
+   "n": 51,
+   "sa": "गृहा भवन्तु ते साध्वि सर्वसम्पत्समन्विताः ।\nप्रकाशवन्तः सततं कुबेरभवनाधिकाः ॥",
+   "hi": "हे साध्वी! तुम्हारे घर सब प्रकार की संपत्ति से भरे हों, सदा प्रकाशमान रहें और कुबेर के भवन से भी बढ़कर हों।",
+   "en": "Virtuous lady, may your homes be filled with every kind of wealth, ever radiant, surpassing even the palace of Kubera."
+  },
+  {
+   "n": 52,
+   "sa": "इत्येवमुक्त्वा सन्तस्थौ धर्मः स गिरिसत्तम ।\nसा तं प्रदक्षिणीकृत्य प्रणम्य स्वगृहं ययौ ॥",
+   "hi": "हे पर्वतश्रेष्ठ! ऐसा कहकर धर्म वहीं खड़े रहे। वह उनकी परिक्रमा करके, प्रणाम कर अपने घर चली गई।",
+   "en": "Having said this, O best of mountains, Dharma stood still. She walked around him in reverence, bowed, and went home.",
+   "speaker_sa": "वसिष्ठ उवाच",
+   "speaker_hi": "वसिष्ठ ने कहा",
+   "speaker_en": "Vasishtha said"
+  },
+  {
+   "n": 53,
+   "sa": "धर्मस्तथाशिषो दत्त्वा जगाम निजमन्दिरम् ।\nप्रशशंस च तां प्रीत्या पद्मां संसदि संसदि ॥",
+   "hi": "धर्म भी इस प्रकार आशीर्वाद देकर अपने धाम को चले गए और सभा-सभा में प्रेमपूर्वक पद्मा की प्रशंसा करने लगे।",
+   "en": "Dharma, having given his blessings, went to his own abode, and in assembly after assembly he lovingly praised Padma."
+  },
+  {
+   "n": 54,
+   "sa": "सा रेमे स्वामिना सार्धं यूना रहसि सन्ततम् ।\nपश्चाद्बभूवुः सत्पुत्रास्तद्भर्तुरधिका गुणैः ॥",
+   "hi": "वह अपने युवा पति के साथ एकांत में सदा आनंदपूर्वक रहने लगी। बाद में उनके उत्तम पुत्र हुए, जो गुणों में अपने पिता से भी बढ़कर थे।",
+   "en": "She lived in constant delight with her young husband in private, and later virtuous sons were born to them, surpassing their father in qualities."
+  },
+  {
+   "n": 55,
+   "sa": "बभूव सकला सम्पद्दम्पत्योः सुखवर्धिनी ।\nसर्वानन्दवृद्धिकरी परत्रेह च शर्मणे ॥",
+   "hi": "दंपति को सारी संपत्ति प्राप्त हुई, जो सुख बढ़ाने वाली, सब प्रकार के आनंद को बढ़ाने वाली और इस लोक तथा परलोक में कल्याण देने वाली थी।",
+   "en": "All prosperity came to the couple, increasing their happiness, multiplying every joy, and bringing welfare in this world and the next."
+  },
+  {
+   "n": 56,
+   "sa": "शैलेन्द्र कथितं सर्वमितिहासं पुरातनम् ।\nदम्पत्योश्च तयोः प्रीत्या श्रुतं ते परमादरात् ॥",
+   "hi": "हे शैलेंद्र! मैंने उस दंपति का यह सारा प्राचीन इतिहास सुनाया, जिसे तुमने प्रेम और अत्यंत आदर से सुना।",
+   "en": "O lord of mountains, I have told you the whole ancient history of that couple, which you have heard with love and deep respect."
+  },
+  {
+   "n": 57,
+   "sa": "बुद्ध्वा तत्त्वं सुतां देहि पार्वतीमीश्वराय च ।\nकुरुषं त्यज शैलेन्द्र मेनया स्वस्त्रिया सह ॥",
+   "hi": "हे शैलेंद्र! तत्त्व को समझकर अपनी पत्नी मेना के साथ यह कठोरता त्याग दो और अपनी पुत्री पार्वती को ईश्वर को सौंप दो।",
+   "en": "Understanding the truth, O lord of mountains, give up this harshness together with your wife Mena, and give your daughter Parvati to the Lord."
+  },
+  {
+   "n": 58,
+   "sa": "सप्ताहे समतीते तु दुर्लभेऽतिशुभे क्षणे ।\nलग्नाधिपे च लग्नस्थे चन्द्रे स्वत्नयान्विते ॥",
+   "hi": "एक सप्ताह बीत जाने पर, दुर्लभ और अत्यंत शुभ क्षण में, जब लग्न का स्वामी लग्न में हो और चंद्रमा अपने पुत्र बुध के साथ हो,",
+   "en": "When a week has passed, at a rare and most auspicious moment, when the lord of the ascendant is in the ascendant and the moon is joined with its son Mercury,"
+  },
+  {
+   "n": 59,
+   "sa": "मुदिते रोहिणीयुक्ते विशुद्धे चन्द्रतारके ।\nमार्गमासे चन्द्रवारे सर्वदोषविवर्जिते ॥",
+   "hi": "चंद्रमा प्रसन्न और रोहिणी नक्षत्र से युक्त हो, चंद्र और तारे शुद्ध हों, मार्गशीर्ष मास हो, सोमवार हो और समय सब दोषों से रहित हो,",
+   "en": "when the moon is favourable and joined with Rohini, the moon and stars are pure, in the month of Margashirsha, on a Monday, free from every flaw,"
+  },
+  {
+   "n": 60,
+   "sa": "सर्वसद्ग्रहसंसृष्टेऽसद्ग्रहदृष्टिवर्जिते ।\nसदपत्यप्रदे जीवे पतिसौभाग्यदायिनि ॥",
+   "hi": "सभी शुभ ग्रहों का योग हो, अशुभ ग्रहों की दृष्टि न हो, और बृहस्पति उत्तम संतान तथा पति-सौभाग्य देने वाले हों,",
+   "en": "joined by all benefic planets and free from the gaze of malefic ones, with Jupiter granting good offspring and a husband's good fortune,"
+  },
+  {
+   "n": 61,
+   "sa": "जगदम्बां जगत्पित्रे मूलप्रकृतिमीश्वरीम् ।\nकन्यां प्रदाय गिरिजां कृती त्वं भव पर्वत ॥",
+   "hi": "हे पर्वत! तब जगत की माता, मूलप्रकृति, ईश्वरी अपनी कन्या गिरिजा को जगत के पिता को सौंपकर तुम कृतार्थ हो जाओ।",
+   "en": "then, O Mountain, give your daughter Girija, the Mother of the world, the primal Prakriti, the Goddess, to the Father of the world, and be fulfilled."
+  },
+  {
+   "n": 62,
+   "sa": "इत्युक्त्वा मुनिशार्दूलो वसिष्ठो ज्ञानिसत्तमः ।\nविरराम शिवं स्मृत्वा नानालीलाकरं प्रभुम् ॥",
+   "hi": "ऐसा कहकर मुनिश्रेष्ठ, ज्ञानियों में उत्तम वसिष्ठ अनेक लीलाएँ करने वाले प्रभु शिव का स्मरण करके मौन हो गए।",
+   "en": "Having said this, Vasishtha, the tiger among sages and best of the wise, fell silent, remembering Shiva, the Lord of countless divine plays.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
