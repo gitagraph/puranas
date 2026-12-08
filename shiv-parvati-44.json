@@ -1,0 +1,708 @@
+{
+ "chapter": 44,
+ "title_sa": "मेनाप्रबोधवर्णनम्",
+ "title_hi": "मेना को समझाना",
+ "title_en": "Mena Is Counselled",
+ "summary_hi": "शिव का विकट रूप देखकर मूर्छित हुई मेना होश में आकर विलाप करती हैं, नारद, सप्तर्षियों, अपनी पुत्री और सबकी निंदा करती हैं। नारद, देवता, सप्तर्षि, हिमालय, पार्वती, ब्रह्मा, सनकादि सिद्ध और अंत में विष्णु उन्हें शिव का तत्त्व समझाते हैं। पार्वती शिव के अतिरिक्त किसी अन्य को वरण न करने की बात कहती हैं, जिस पर क्रुद्ध मेना उन्हें मारती हैं। विष्णु के समझाने से मेना का मन कुछ कोमल होता है, पर वे यही हठ रखती हैं कि यदि शिव सुन्दर रूप धारण करें तभी वे कन्या देंगी।",
+ "summary_en": "Regaining consciousness after seeing Shiva's fearsome form, Mena laments and reviles Narada, the Seven Sages, her daughter and everyone else. Narada, the gods, the Seven Sages, Himalaya, Parvati, Brahma, the Siddhas led by Sanaka, and finally Vishnu explain Shiva's true nature to her. Parvati declares she will choose no one but Shiva, and the enraged Mena beats her. Vishnu's counsel softens Mena's mind somewhat, but she insists she will give her daughter only if Shiva takes on a handsome form.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "संज्ञां लब्ध्वा ततः सा च मेना शैलप्रिया सती ।\nविललापातिसङ्क्षुब्धा तिरस्कारमथाकरोत् ॥",
+   "hi": "तब पर्वतराज की प्रिय पतिव्रता मेना होश में आकर अत्यन्त व्याकुल होकर विलाप करने लगीं और फिर सबका तिरस्कार करने लगीं।",
+   "en": "Then Mena, the virtuous beloved of the mountain king, regaining consciousness, lamented in great agitation and began to reproach everyone.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 2,
+   "sa": "तत्र तावत्स्वपुत्रांश्च निनिन्द स्खलिता मुहुः ।\nप्रथमं सा ततः पुत्रीं कथयामास दुर्वचः ॥",
+   "hi": "वहाँ बार-बार लड़खड़ाते हुए उन्होंने पहले अपने पुत्रों की निंदा की और फिर अपनी पुत्री से कटु वचन कहे।",
+   "en": "Faltering again and again, she first reviled her own sons, and then spoke harsh words to her daughter."
+  },
+  {
+   "n": 3,
+   "sa": "मुने पुरा त्वया प्रोक्तं वरिष्यति शिवा शिवम् ।\nपश्चाद्धिमवतः कृत्यं पूजार्थं विनिवेशितम् ॥",
+   "hi": "हे मुनि! पहले तुमने कहा था कि शिवा शिव का वरण करेगी, और फिर तुमने हिमवान को (शिव की) पूजा के कार्य में लगा दिया।",
+   "en": "O sage, earlier you said that Shiva would marry Shiva, and afterwards you set Himavat to the task of worshipping him.",
+   "speaker_sa": "मेनोवाच",
+   "speaker_hi": "मेना ने कहा",
+   "speaker_en": "Mena said"
+  },
+  {
+   "n": 4,
+   "sa": "ततो दृष्टं फलं सत्यं विपरीतमनर्थकम् ।\nमुनेऽधमाहं दुर्बुद्धे सर्वथा वञ्चिता त्वया ॥",
+   "hi": "पर उसका फल तो सचमुच उलटा और अनर्थकारी दिखाई दिया। हे अधम, दुर्बुद्धि मुनि! तुमने मुझे सब प्रकार से ठग लिया।",
+   "en": "But the result we have seen is truly the opposite, and ruinous. O vile, evil-minded sage, you have deceived me in every way."
+  },
+  {
+   "n": 5,
+   "sa": "पुनस्तया तपस्तप्तं दुष्करं मुनिभिश्च यत् ।\nतस्य लब्धं फलं ह्येतत्पश्यतां दुःखदायकम् ॥",
+   "hi": "फिर उसने ऐसा तप किया जो मुनियों के लिए भी कठिन है; उसका यही फल मिला जो देखने वालों को भी दुःख देने वाला है।",
+   "en": "Then she performed austerities difficult even for sages, and this is the fruit she has gained, which brings sorrow to all who see it."
+  },
+  {
+   "n": 6,
+   "sa": "किं करोमि क्व गच्छामि को मे दुःखं व्यपोहताम् ।\nकुलादिकं विनष्टं मे विहितं जीवितं मम ॥",
+   "hi": "मैं क्या करूँ, कहाँ जाऊँ, कौन मेरा दुःख दूर करेगा? मेरा कुल आदि सब नष्ट हो गया, मेरा जीवन व्यर्थ हो गया।",
+   "en": "What shall I do, where shall I go, who will take away my sorrow? My lineage and all else is destroyed; my life is ruined."
+  },
+  {
+   "n": 7,
+   "sa": "क्व गता ऋषयो दिव्याः श्मश्रूणि त्रोटयाम्यहम् ।\nतपस्विनी च या पत्नी सा धूर्ता स्वयमागता ॥",
+   "hi": "वे दिव्य ऋषि कहाँ चले गए? मैं उनकी दाढ़ियाँ नोच डालूँगी। और वह जो तपस्विनी पत्नी (अरुंधती) थी, वह धूर्त स्वयं ही चली आई थी।",
+   "en": "Where have those divine sages gone? I will pluck out their beards! And that ascetic wife among them, that cunning woman, came here of her own accord."
+  },
+  {
+   "n": 8,
+   "sa": "केषाञ्चैवापराधेन सर्वं नष्टं ममाधुना ।\nइत्युक्त्वा वीक्ष्य च सुतामुवाच वचनं कटु ॥",
+   "hi": "न जाने किनके अपराध से आज मेरा सब कुछ नष्ट हो गया। ऐसा कहकर और पुत्री की ओर देखकर वे कटु वचन बोलीं।",
+   "en": "Through whose offence has everything of mine now been destroyed? Saying this, she looked at her daughter and spoke bitter words."
+  },
+  {
+   "n": 9,
+   "sa": "किं कृतं ते सुते दुष्टे कर्म दुःखकरं मम ।\nहेम दत्त्वा त्वयानीतः काचो वै दुष्टया स्वयम् ॥",
+   "hi": "हे दुष्ट पुत्री! तूने यह कैसा दुःखदायी कर्म किया? तू दुष्टा ने सोना देकर स्वयं काँच ले लिया।",
+   "en": "Wicked daughter, what deed have you done that brings me such sorrow? Wicked one, you gave away gold and brought home glass by your own choice."
+  },
+  {
+   "n": 10,
+   "sa": "हित्वा तु चन्दनं भूयो लेपितः कर्दमस्त्वया ।\nहंसमुड्डीय काको वै गृहीतो हस्तपञ्जरे ॥",
+   "hi": "तूने चन्दन छोड़कर कीचड़ लगा लिया; हंस को उड़ाकर कौए को अपने हाथ के पिंजरे में पकड़ लिया।",
+   "en": "Abandoning sandalwood paste, you have smeared yourself with mud; letting the swan fly away, you have caught a crow in the cage of your hand."
+  },
+  {
+   "n": 11,
+   "sa": "हित्वा ब्रह्मजलं दूरे पीतं कूपोदकं त्वया ।\nसूर्यं हित्वा तु खद्योतो गृहीतो यत्नतस्त्वया ॥",
+   "hi": "तूने गंगाजल को दूर छोड़कर कुएँ का पानी पिया; सूर्य को छोड़कर यत्नपूर्वक जुगनू को पकड़ा।",
+   "en": "Leaving the holy water of the Ganga far away, you drank water from a well; forsaking the sun, you laboured to catch a firefly."
+  },
+  {
+   "n": 12,
+   "sa": "तण्डुलांश्च तथा हित्वा कृतं वै तुषभक्षणम् ।\nप्रक्षिप्याज्यं तथा तैलं कारण्डं भुक्तमादरात् ॥",
+   "hi": "चावल छोड़कर भूसी खाई; घी और तेल फेंककर बड़े चाव से अरंडी का तेल खाया।",
+   "en": "Leaving the rice, you ate the husk; throwing away ghee and good oil, you eagerly consumed castor oil."
+  },
+  {
+   "n": 13,
+   "sa": "सिंहसेवां तथा मुक्त्वा श‍ृगालः सेवितस्त्वया ।\nब्रह्मविद्यां तथा मुक्त्वा कुगाथा च श्रुता त्वया ॥",
+   "hi": "सिंह की सेवा छोड़कर तूने सियार की सेवा की; ब्रह्मविद्या छोड़कर बुरी कथा सुनी।",
+   "en": "Giving up the service of a lion, you served a jackal; giving up the knowledge of Brahman, you listened to a vile tale."
+  },
+  {
+   "n": 14,
+   "sa": "गृहे यज्ञविभूतिं हि दूरीकृत्य सुमङ्गलाम् ।\nगृहीतश्च चिताभस्म त्वया पुत्रि ह्यमङ्गलम् ॥",
+   "hi": "हे पुत्री! घर में यज्ञ की परम मंगलमयी विभूति को दूर फेंककर तूने चिता की अमंगल भस्म ग्रहण कर ली।",
+   "en": "Daughter, casting away the most auspicious ash of the sacrifice kept in the home, you have taken up the inauspicious ash of the funeral pyre."
+  },
+  {
+   "n": 15,
+   "sa": "सर्वान् देववरांस्त्यक्त्वा विष्ण्वादीन्परमेश्वरान् ।\nकृतं त्वया कुबुद्ध्या वै शिवार्थं तप ईदृशम् ॥",
+   "hi": "विष्णु आदि सभी श्रेष्ठ देवों और परमेश्वरों को छोड़कर तूने अपनी कुबुद्धि से शिव के लिए ऐसा तप किया।",
+   "en": "Forsaking all the best of gods, Vishnu and the other supreme lords, you in your perverse wisdom performed such austerity for Shiva."
+  },
+  {
+   "n": 16,
+   "sa": "धिक्त्वां च तव बुद्धिं च धिग्रूपं चरितं तव ।\nधिक् चोपदेशकर्तारं धिक्सख्यावपि ते तथा ॥",
+   "hi": "धिक्कार है तुझे और तेरी बुद्धि को, धिक्कार है तेरे रूप और चरित्र को; धिक्कार है उपदेश देने वाले को, और तेरी दोनों सखियों को भी धिक्कार है।",
+   "en": "Shame on you and on your mind! Shame on your beauty and your conduct! Shame on the one who advised you, and shame on your two friends as well!"
+  },
+  {
+   "n": 17,
+   "sa": "आवां च धिक्तथा पुत्रि यौ ते जन्मप्रवर्तकौ ।\nधिक्ते नारद बुद्धिञ्च सप्तर्षींश्च कुबुद्धिदान् ॥",
+   "hi": "हे पुत्री! धिक्कार है हम दोनों को भी, जिन्होंने तुझे जन्म दिया। हे नारद! धिक्कार है तुम्हारी बुद्धि को, और कुबुद्धि देने वाले सप्तर्षियों को।",
+   "en": "Shame on the two of us too, daughter, who brought you into the world! Shame on your mind, Narada, and on the Seven Sages who gave such evil counsel!"
+  },
+  {
+   "n": 18,
+   "sa": "धिक्कुलं धिक् क्रियादाक्ष्यं सर्वं धिग्यत्कृतं त्वया ।\nगृहं तु धुक्षितं त्वेतन्मरणं तु ममैव हि ॥",
+   "hi": "धिक्कार है कुल को, धिक्कार है कर्म-कौशल को, धिक्कार है तेरे किए हर काम को। तूने यह घर जला दिया; यह तो मेरी ही मृत्यु है।",
+   "en": "Shame on the family, shame on all skill in action, shame on everything you have done! You have set this house ablaze; this is nothing less than my death."
+  },
+  {
+   "n": 19,
+   "sa": "पर्वतानामयं राजा नायातु निकटे मम ।\nसप्तर्षयः स्वयं नैव दर्शयन्तु मुखं मम ॥",
+   "hi": "यह पर्वतराज मेरे पास न आए; सप्तर्षि भी मुझे अपना मुँह न दिखाएँ।",
+   "en": "Let this king of mountains not come near me; let the Seven Sages never show me their faces."
+  },
+  {
+   "n": 20,
+   "sa": "साधितं किं च सर्वैस्तु मिलित्वा घातितं कुलम् ।\nबन्ध्याहं न कथं जाता गर्भो न गलितः कथम् ॥",
+   "hi": "सबने मिलकर क्या साधा? कुल का ही नाश कर दिया। मैं बाँझ क्यों न हुई? मेरा गर्भ क्यों न गिर गया?",
+   "en": "What have they all achieved? Together they have destroyed the family. Why did I not remain barren? Why did my womb not miscarry?"
+  },
+  {
+   "n": 21,
+   "sa": "अथो न वा मृता चाहं पुत्रिका न मृता कथम् ।\nराक्षसाद्यैः कथं नो वा भक्षिता गगने पुनः ॥",
+   "hi": "या मैं ही क्यों न मर गई, यह पुत्री क्यों न मर गई? आकाश में राक्षस आदि ने इसे क्यों न खा लिया?",
+   "en": "Or why did I not die, why did this daughter not die? Why was she not devoured by demons and the like in the sky?"
+  },
+  {
+   "n": 22,
+   "sa": "छेदयामि शिरस्तेऽद्य किं करोमि कलेवरैः ।\nत्यक्त्वा त्वां च कुतो यायां हाहा मे जीवितं हतम् ॥",
+   "hi": "आज मैं तेरा सिर काट डालूँगी; इन शरीरों का मैं क्या करूँ? तुझे छोड़कर मैं कहाँ जाऊँ? हाय! मेरा जीवन नष्ट हो गया।",
+   "en": "Today I will cut off your head! What shall I do with these bodies? Leaving you, where could I go? Alas, my life is destroyed!"
+  },
+  {
+   "n": 23,
+   "sa": "इत्युक्त्वा पतिता सा च मेना भूमौ विमूर्छिता ।\nव्याकुला शोकरोषाद्यैर्न गता भर्तृसन्निधौ ॥",
+   "hi": "ऐसा कहकर मेना मूर्छित होकर भूमि पर गिर पड़ीं। शोक और क्रोध आदि से व्याकुल वे अपने पति के पास नहीं गईं।",
+   "en": "Having said this, Mena fell senseless to the ground. Distraught with grief and anger, she did not go to her husband's side.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 24,
+   "sa": "हाहाकारो महानासीत्तस्मिन्काले मुनीश्वर ।\nसर्वे समागतास्तत्र क्रमात्तत्सन्निधौ सुराः ॥",
+   "hi": "हे मुनीश्वर! उस समय बड़ा हाहाकार मच गया। सभी देवता क्रम से वहाँ उनके पास आ पहुँचे।",
+   "en": "O lord of sages, at that time a great cry of distress arose, and all the gods came there one after another into her presence."
+  },
+  {
+   "n": 25,
+   "sa": "पुरा देवमुने चाहमागतस्तु स्वयं तदा ।\nमां दृष्ट्वा त्वं वचस्तां वै प्रावोच ऋषिसत्तम ॥",
+   "hi": "हे देवमुनि! पहले मैं स्वयं वहाँ आया। हे ऋषिश्रेष्ठ! मुझे देखकर तुमने उनसे ये वचन कहे।",
+   "en": "O divine sage, I myself came there first. Seeing me, O best of sages, you spoke these words to her."
+  },
+  {
+   "n": 26,
+   "sa": "यथार्थं सुन्दरं रूपं न ज्ञातं ते शिवस्य वै ।\nलीलयेदं धृतं रूपं न यथार्थं शिवेन च ॥",
+   "hi": "आप शिव के वास्तविक सुन्दर रूप को नहीं जानतीं। शिव ने यह रूप लीला से धारण किया है; यह उनका यथार्थ रूप नहीं है।",
+   "en": "You do not know Shiva's true and beautiful form. Shiva has assumed this form in play; it is not his real form.",
+   "speaker_sa": "नारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 27,
+   "sa": "तस्मात्क्रोधं परित्यज्य स्वस्था भव पतिव्रते ।\nकार्यं कुरु हठं त्यक्त्वा शिवां देहि शिवाय च ॥",
+   "hi": "इसलिए हे पतिव्रते! क्रोध छोड़कर शान्त हो जाइए। हठ त्यागकर कार्य कीजिए और शिवा को शिव को दे दीजिए।",
+   "en": "Therefore, O devoted wife, give up your anger and be calm. Abandon obstinacy, do what must be done, and give Shiva to Shiva."
+  },
+  {
+   "n": 28,
+   "sa": "तदाकर्ण्य वचस्ते सा मेना त्वां वाक्यमब्रवीत् ।\nउत्तिष्ठेतो गच्छ दूरं दुष्टाधमवरो भवान् ॥",
+   "hi": "तुम्हारे वचन सुनकर मेना ने तुमसे कहा: उठो, यहाँ से दूर चले जाओ; तुम दुष्टों और अधमों में सबसे बढ़कर हो।",
+   "en": "Hearing your words, Mena said to you: Get up and go far away from here; you are the foremost of the wicked and the vile.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 29,
+   "sa": "इत्युक्ते तु तया देवा इन्द्राद्याः सकलाः क्रमात् ।\nसमागत्य च दिक्पाला वचनं चेदमब्रुवन् ॥",
+   "hi": "उनके ऐसा कहने पर इन्द्र आदि सभी देवता और दिक्पाल क्रम से वहाँ आकर यह वचन बोले।",
+   "en": "When she had said this, all the gods led by Indra, and the guardians of the directions, came forward in turn and spoke these words."
+  },
+  {
+   "n": 30,
+   "sa": "हे मेने पितृकन्ये हि श‍ृण्वस्मद्वचनं मुदा ।\nअयं वै परमः साक्षाच्छिवः परसुखावहः ॥",
+   "hi": "हे पितरों की कन्या मेना! हमारी बात प्रसन्नता से सुनिए। ये साक्षात परम शिव हैं, जो परम सुख देने वाले हैं।",
+   "en": "O Mena, daughter of the Pitrs, listen gladly to our words. This is truly the supreme Shiva himself, the giver of the highest bliss.",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 31,
+   "sa": "कृपया च भवत्पुत्र्यास्तपो दृष्ट्वातिदुस्सहम् ।\nदर्शनं दत्तवान् शम्भुर्वरं सद्भक्तवत्सलः ॥",
+   "hi": "आपकी पुत्री का अत्यन्त कठिन तप देखकर भक्तवत्सल शम्भु ने कृपा करके उसे दर्शन और वर दिया।",
+   "en": "Seeing your daughter's extremely arduous austerity, Shambhu, who loves his true devotees, graciously granted her his vision and a boon."
+  },
+  {
+   "n": 32,
+   "sa": "अथोवाच सुरान्मेना विलप्याति मुहुर्मुहुः ।\nन देया तु मया कन्या गिरिशायोग्ररूपिणे ॥",
+   "hi": "तब मेना बार-बार बहुत विलाप करके देवताओं से बोलीं: मैं भयंकर रूप वाले गिरीश को अपनी कन्या नहीं दूँगी।",
+   "en": "Then Mena, lamenting bitterly again and again, said to the gods: I will not give my daughter to Girisha of such fearsome form.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 33,
+   "sa": "किमर्थं तु भवन्तश्च सर्वे देवाः प्रवञ्चिताः ।\nरूपमस्याः परन्नाम व्यर्थीकर्तुं समुद्यताः ॥",
+   "hi": "आप सब देवता किस कारण ठगे गए हैं, और इसके परम रूप को व्यर्थ करने पर क्यों तुले हुए हैं?",
+   "en": "Why have all of you gods been deceived, and why are you bent on rendering her supreme beauty worthless?"
+  },
+  {
+   "n": 34,
+   "sa": "इत्युक्ते च तया तत्र ऋषयःसप्त एव हि ।\nऊचुस्ते वच आगत्य वसिष्ठाद्या मुनीश्वर ॥",
+   "hi": "हे मुनीश्वर! उनके ऐसा कहने पर वसिष्ठ आदि सप्तर्षि वहाँ आकर बोले।",
+   "en": "When she said this, O lord of sages, the Seven Sages, Vasishtha and the others, came there and spoke."
+  },
+  {
+   "n": 35,
+   "sa": "कार्यं साधयितुं प्राप्ताः पितृकन्ये गिरिप्रिये ।\nविरुद्धं चात्र युक्तार्थे कथं मन्यामहे वयम् ॥",
+   "hi": "हे पितरों की कन्या, पर्वत-प्रिया! हम कार्य सिद्ध करने आए हैं। इस उचित कार्य में हम विरोध की बात कैसे मान सकते हैं?",
+   "en": "O daughter of the Pitrs, beloved of the mountain, we have come to accomplish this task. How could we regard anything as wrong in so fitting a matter?",
+   "speaker_sa": "सप्तर्षय ऊचुः",
+   "speaker_hi": "सप्तर्षियों ने कहा",
+   "speaker_en": "The Seven Sages said"
+  },
+  {
+   "n": 36,
+   "sa": "अयं वै परमो लाभो दर्शनं शङ्करस्य यत् ।\nदानपात्रं स ते भूत्वागतस्तव च मन्दिरम् ॥",
+   "hi": "शंकर का दर्शन होना ही परम लाभ है। वे आपके दान के पात्र बनकर आपके घर आए हैं।",
+   "en": "The sight of Shankara is itself the supreme gain. He has come to your house as the worthy recipient of your gift."
+  },
+  {
+   "n": 37,
+   "sa": "इत्युक्ता तैस्ततो मेना मुनिवाक्यं मृषाकरोत् ।\nप्रत्युवाच च रुष्टा सा तानृषीन् ज्ञानदुर्बला ॥",
+   "hi": "उनके ऐसा कहने पर ज्ञान में दुर्बल मेना ने मुनियों के वचन को झूठा ठहराया और क्रुद्ध होकर उन ऋषियों को उत्तर दिया।",
+   "en": "Addressed thus, Mena, weak in understanding, dismissed the sages' words as false and angrily replied to them.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 38,
+   "sa": "शस्त्राद्यैर्घातयिष्येऽहं न दास्ये शङ्कराय ताम् ।\nदूरं गच्छत सर्वे हि नागन्तव्यं मदन्तिके ॥",
+   "hi": "मैं उसे शस्त्रों से मार डालूँगी, पर शंकर को नहीं दूँगी। तुम सब दूर चले जाओ; मेरे पास मत आना।",
+   "en": "I will kill her with weapons, but I will not give her to Shankara. All of you, go far away; do not come near me.",
+   "speaker_sa": "मेनोवाच",
+   "speaker_hi": "मेना ने कहा",
+   "speaker_en": "Mena said"
+  },
+  {
+   "n": 39,
+   "sa": "इत्युक्त्वा विररामाशु सा विलप्यातिविह्वला ।\nहाहाकारो महानासीत्तत्र तद्वृत्ततो मुने ॥",
+   "hi": "ऐसा कहकर अत्यन्त व्याकुल होकर विलाप करती हुई वे शीघ्र ही चुप हो गईं। हे मुनि! इस घटना से वहाँ बड़ा हाहाकार मच गया।",
+   "en": "Having said this, utterly overwrought, she lamented and soon fell silent. O sage, at this a great cry of distress arose there.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 40,
+   "sa": "ततो हिमालयस्तत्राजगामातिसमाकुलः ।\nताञ्च बोधयितुं प्रीत्या प्राह तत्त्वं च दर्शयन् ॥",
+   "hi": "तब अत्यन्त व्याकुल हिमालय वहाँ आए और उन्हें समझाने के लिए प्रेमपूर्वक तत्त्व दिखाते हुए बोले।",
+   "en": "Then Himalaya, greatly troubled, came there and, to make her understand, spoke lovingly, revealing the truth."
+  },
+  {
+   "n": 41,
+   "sa": "श‍ृणु मेने वचो मेऽद्य विकलासि कथं प्रिये ।\nके के समागता गेहं कथं चैतान्विनिन्दसि ॥",
+   "hi": "हे मेना! आज मेरी बात सुनो। प्रिये, तुम क्यों व्याकुल हो? कौन-कौन हमारे घर आए हैं, और तुम उनकी निंदा क्यों कर रही हो?",
+   "en": "Listen to my words today, Mena. Why are you so distressed, my dear? Consider who has come to our house, and why do you revile them?",
+   "speaker_sa": "हिमालय उवाच",
+   "speaker_hi": "हिमालय ने कहा",
+   "speaker_en": "Himalaya said"
+  },
+  {
+   "n": 42,
+   "sa": "शङ्करं त्वं च जानासि रूपं दृष्ट्वासि विह्वला ।\nविकटं तस्य शम्भोस्तु नानारूपाभिधस्य हि ॥",
+   "hi": "तुम शंकर को जानती हो। अनेक रूपों और नामों वाले उन शम्भु का विकट रूप देखकर तुम व्याकुल हो गई हो।",
+   "en": "You do know Shankara. You are distraught only because you have seen the fearsome form of Shambhu, who bears many forms and names."
+  },
+  {
+   "n": 43,
+   "sa": "स शङ्करो मया ज्ञातः सर्वेषां प्रतिपालकः ।\nपूज्यानां पूज्य एवासौ कर्तानुग्रहनिग्रहौ ॥",
+   "hi": "मैंने उन शंकर को सबका पालन करने वाला जाना है। वे पूज्यों के भी पूज्य हैं और अनुग्रह तथा निग्रह करने वाले हैं।",
+   "en": "I have come to know that Shankara as the protector of all. He is worthy of worship even by the worshipful, the one who grants grace and imposes restraint."
+  },
+  {
+   "n": 44,
+   "sa": "हठं न कुरु मुञ्च त्वं दुःखं प्राणप्रियेऽनघे ।\nउत्तिष्ठारं तथा कार्यं कर्तुमर्हसि सुव्रते ॥",
+   "hi": "हे प्राणप्रिये, निष्पाप! हठ मत करो, दुःख छोड़ दो। हे सुव्रते! शीघ्र उठो और जो कार्य करना है वह करो।",
+   "en": "Do not be obstinate; give up your sorrow, beloved dearer than life, sinless one. Rise quickly, virtuous one; you should do what needs to be done."
+  },
+  {
+   "n": 45,
+   "sa": "यद्वै द्वारगतः शम्भुः पुरा विकटरूपधृक् ।\nनानालीलां च कृतवान् चेतयामि च तामिमाम् ॥",
+   "hi": "पहले जब शम्भु विकट रूप धारण करके हमारे द्वार पर आए थे और अनेक लीलाएँ की थीं, मैं तुम्हें उसकी याद दिलाता हूँ।",
+   "en": "Once before, Shambhu came to our door in a fearsome form and performed many plays; I remind you of that."
+  },
+  {
+   "n": 46,
+   "sa": "तन्माहात्म्यं परं दृष्ट्वा कन्यां दातुं त्वया मया ।\nअङ्गीकृतं तदा देवि तत्प्रमाणं कुरु प्रिये ॥",
+   "hi": "हे देवी! तब उनकी परम महिमा देखकर तुमने और मैंने कन्या देना स्वीकार किया था। प्रिये, अब उस वचन को प्रमाणित करो।",
+   "en": "Seeing his supreme greatness then, O goddess, you and I agreed to give our daughter. Now, my dear, make good that word."
+  },
+  {
+   "n": 47,
+   "sa": "इत्युक्त्वा सोऽद्रिनाथो हि विरराम ततो मुने ।\nतदाकर्ण्य शिवामाता मेनोवाच हिमालयम् ॥",
+   "hi": "हे मुनि! ऐसा कहकर पर्वतराज चुप हो गए। यह सुनकर शिवा की माता मेना हिमालय से बोलीं।",
+   "en": "Having said this, O sage, the lord of mountains fell silent. Hearing it, Mena, the mother of Shiva, spoke to Himalaya.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 48,
+   "sa": "मद्वचः श्रूयतां नाथ तथा कर्तुं त्वमर्हसि ।\nगृहीत्वा तनुजां चैनां बद्ध्वा कण्ठे तु पार्वतीम् ॥",
+   "hi": "हे नाथ! मेरी बात सुनिए और वैसा ही कीजिए। इस पुत्री पार्वती को लेकर उसके गले में (पत्थर) बाँधकर",
+   "en": "Listen to my words, my lord, and act accordingly. Take this daughter Parvati, bind a stone to her neck,",
+   "speaker_sa": "मेनोवाच",
+   "speaker_hi": "मेना ने कहा",
+   "speaker_en": "Mena said"
+  },
+  {
+   "n": 49,
+   "sa": "अधः पातय निःशङ्कं दास्ये तां न हराय हि ।\nतथैनामथवा नाथ गत्वा वै सागरे सुताम् ॥",
+   "hi": "निःसंकोच नीचे गिरा दीजिए; मैं इसे हर को नहीं दूँगी। अथवा हे नाथ, इस पुत्री को समुद्र में ले जाकर",
+   "en": "and cast her down without hesitation; I will not give her to Hara. Or else, my lord, take this daughter to the ocean"
+  },
+  {
+   "n": 50,
+   "sa": "निमज्जय दयां त्यक्त्वा ततोऽद्रीश सुखी भव ।\nयदि दास्यसि पुत्रीं त्वं रुद्राय विकटात्मने ॥\nतर्हि त्यक्ष्याम्यहं स्वामिन्निश्चयेन कलेवरम् ॥",
+   "hi": "दया छोड़कर डुबो दीजिए, फिर हे पर्वतराज, सुखी रहिए। यदि आप पुत्री को विकट रूप वाले रुद्र को देंगे, तो हे स्वामी, मैं निश्चय ही अपना शरीर त्याग दूँगी।",
+   "en": "and drown her without pity; then be happy, lord of mountains. If you give our daughter to Rudra of fearsome form, then, my lord, I will surely give up my body."
+  },
+  {
+   "n": 51,
+   "sa": "इत्युक्ते च तदा तत्र वचने मेनया हठात् ।\nउवाच वचनं रम्यं पार्वती स्वयमागता ॥",
+   "hi": "जब मेना ने हठपूर्वक ये वचन कहे, तब पार्वती स्वयं वहाँ आकर मधुर वचन बोलीं।",
+   "en": "When Mena had obstinately spoken these words, Parvati herself came there and spoke gentle words.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 52,
+   "sa": "मातस्ते विपरीता हि बुद्धिर्जाताशुभावहा ।\nधर्मावलम्बनात्त्वं हि कथं धर्मं जहासि वै ॥",
+   "hi": "माता! आपकी बुद्धि उलटी और अशुभ फल देने वाली हो गई है। आप तो धर्म का आश्रय लेने वाली हैं, फिर धर्म को कैसे छोड़ रही हैं?",
+   "en": "Mother, your mind has turned perverse and brings misfortune. You who have always upheld dharma, how can you abandon dharma now?",
+   "speaker_sa": "पार्वत्युवाच",
+   "speaker_hi": "पार्वती ने कहा",
+   "speaker_en": "Parvati said"
+  },
+  {
+   "n": 53,
+   "sa": "अयं रुद्रोऽपरः साक्षात्सर्वप्रभव ईश्वरः ।\nशम्भुः सुरूपः सुखदः सर्वश्रुतिषु वर्णितः ॥",
+   "hi": "ये रुद्र साक्षात् परम ईश्वर हैं, सबके उत्पत्तिकर्ता। शम्भु सुन्दर रूप वाले, सुख देने वाले हैं और सभी श्रुतियों में इनका वर्णन है।",
+   "en": "This Rudra is none other than the supreme Lord himself, the source of all. Shambhu is beautiful of form and the giver of happiness, and he is described in all the Vedas."
+  },
+  {
+   "n": 54,
+   "sa": "महेशः शङ्करश्चायं सर्वदेवप्रभुः स्वराट् ।\nनानारूपाभिधो मातर्हरिर्ब्रह्मादिसेवितः ॥",
+   "hi": "माता! ये महेश, शंकर, सब देवताओं के स्वामी और स्वयं-शासक हैं; अनेक रूपों और नामों वाले हैं, विष्णु और ब्रह्मा आदि इनकी सेवा करते हैं।",
+   "en": "Mother, he is Mahesha and Shankara, lord of all the gods, the sovereign ruler of himself; he bears many forms and names and is served by Hari, Brahma and the others."
+  },
+  {
+   "n": 55,
+   "sa": "अधिष्ठानं च सर्वेषां कर्ता हर्ता च स प्रभुः ।\nनिर्विकारी त्रिदेवेशो ह्यविनाशी सनातनः ॥",
+   "hi": "वे प्रभु सबके आधार हैं, सृष्टिकर्ता और संहारकर्ता हैं; वे विकाररहित, तीनों देवों के ईश्वर, अविनाशी और सनातन हैं।",
+   "en": "That Lord is the foundation of all, the creator and the destroyer; he is changeless, the master of the three gods, imperishable and eternal."
+  },
+  {
+   "n": 56,
+   "sa": "यदर्थे देवताः सर्वा आयाता किङ्करीकृताः ।\nद्वारि ते सोत्सवाश्चाद्य किमतोऽन्यत्परं सुखम् ॥",
+   "hi": "जिनके लिए सभी देवता सेवक बनकर आए हैं और आज उत्सवपूर्वक आपके द्वार पर खड़े हैं, इससे बढ़कर और क्या सुख हो सकता है?",
+   "en": "For his sake all the gods have come as his servants and stand joyfully at your door today. What greater happiness could there be than this?"
+  },
+  {
+   "n": 57,
+   "sa": "उत्तिष्ठातः प्रयत्नेन जीवितं सफलं कुरु ।\nदेहि मां त्वं शिवायास्मै स्वाश्रमं कुरु सार्थकम् ॥",
+   "hi": "इसलिए प्रयत्नपूर्वक उठिए और अपना जीवन सफल कीजिए। मुझे इन शिव को दे दीजिए और अपना गृहस्थ-आश्रम सार्थक कीजिए।",
+   "en": "So rise with resolve and make your life fruitful. Give me to this Shiva and make your life as a householder meaningful."
+  },
+  {
+   "n": 58,
+   "sa": "देहि मां परमेशाय शङ्कराय जनन्यहो ।\nस्वीकुरु त्वमिमं मातर्विनयं मे ब्रवीमि ते ॥",
+   "hi": "हे जननी! मुझे परमेश्वर शंकर को दे दीजिए। माता, मेरी यह विनती स्वीकार कीजिए, मैं आपसे विनम्रता से कहती हूँ।",
+   "en": "O mother, give me to Shankara, the supreme Lord. Accept this, mother; I say it to you in all humility."
+  },
+  {
+   "n": 59,
+   "sa": "चेन्न दास्यसि तस्मै मां न वृणेऽन्यमहं वरम् ।\nभागं लभेत्कथं सैंहं श‍ृगालः परवञ्चकः ॥",
+   "hi": "यदि आप मुझे उन्हें नहीं देंगी, तो मैं किसी अन्य वर का वरण नहीं करूँगी। दूसरों को ठगने वाला सियार सिंह का भाग कैसे पा सकता है?",
+   "en": "If you will not give me to him, I will choose no other groom. How could a jackal, a deceiver of others, obtain the lion's share?"
+  },
+  {
+   "n": 60,
+   "sa": "मनसा वचसा मातः कर्मणा च हरः स्वयम् ।\nमया वृतो वृतश्चैव यदिच्छसि तथा कुरु ॥",
+   "hi": "माता! मन, वचन और कर्म से मैंने स्वयं हर का वरण कर लिया है, वरण कर ही लिया है। अब आप जैसा चाहें वैसा करें।",
+   "en": "Mother, in mind, word and deed I have chosen Hara himself; I have chosen him already. Now do as you wish."
+  },
+  {
+   "n": 61,
+   "sa": "इत्याकर्ण्य शिवावाक्यं मेना शैलेश्वरप्रिया ।\nसुविलप्य महाक्रुद्धा गृहीत्वा तत्कलेवरम् ॥",
+   "hi": "शिवा के ये वचन सुनकर पर्वतराज की प्रिया मेना ने बहुत विलाप किया और अत्यन्त क्रुद्ध होकर उनका शरीर पकड़ लिया।",
+   "en": "Hearing Shiva's words, Mena, beloved of the lord of mountains, lamented bitterly and, in great fury, seized her by the body.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 62,
+   "sa": "मुष्टिभिः कूर्परैश्चैव दन्तान्धर्षयती च सा ।\nताडयामास तां पुत्रीं विह्वलातिरुषान्विता ॥",
+   "hi": "दाँत पीसती हुई, व्याकुल और अत्यन्त रोष से भरी उन्होंने अपनी पुत्री को मुक्कों और कोहनियों से पीटा।",
+   "en": "Grinding her teeth, beside herself and full of rage, she struck her daughter with her fists and elbows."
+  },
+  {
+   "n": 63,
+   "sa": "ये तत्र ऋषयस्तात त्वदाद्याश्चापरे मुने ।\nतद्धस्तात्तां परिच्छिद्य निन्युर्दूरतरं ततः ॥",
+   "hi": "हे तात, हे मुनि! वहाँ तुम आदि जो ऋषि और दूसरे लोग थे, उन्होंने उसे उनके हाथ से छुड़ाकर दूर ले गए।",
+   "en": "My son, O sage, the sages present there, you and the others, snatched her from Mena's hands and took her far away."
+  },
+  {
+   "n": 64,
+   "sa": "तान्वै तथाविधान्दृष्ट्वा भर्त्सयित्वा पुनः पुनः ।\nउवाच श्रावयन्ती सा दुर्वचो निखिलान्पुनः ॥",
+   "hi": "उन्हें ऐसा करते देखकर उन्होंने उन्हें बार-बार डाँटा और फिर सबको सुनाते हुए कटु वचन कहे।",
+   "en": "Seeing them do this, she rebuked them again and again, and once more spoke harsh words for all to hear."
+  },
+  {
+   "n": 65,
+   "sa": "किमेनां हि करिष्येऽहं दुष्टाग्रहवतीं शिवाम् ।\nदास्याम्यस्यै गरं तीव्रं कूपे क्षेप्स्यामि वा ध्रुवम् ॥",
+   "hi": "इस दुष्ट हठ वाली शिवा का मैं क्या करूँ? मैं निश्चय ही इसे तीव्र विष दे दूँगी या कुएँ में फेंक दूँगी।",
+   "en": "What shall I do with this Shiva and her wicked obstinacy? I will surely give her a deadly poison or throw her into a well.",
+   "speaker_sa": "मेनोवाच",
+   "speaker_hi": "मेना ने कहा",
+   "speaker_en": "Mena said"
+  },
+  {
+   "n": 66,
+   "sa": "छेत्स्यामि कालीमथवा शस्त्रास्त्रैर्भूरिखण्डशः ।\nनिमज्जयिष्ये वा सिन्धौ स्वसुतां पार्वतीं खलु ॥",
+   "hi": "अथवा इस काली को शस्त्रों से अनेक टुकड़ों में काट डालूँगी, या अपनी पुत्री पार्वती को समुद्र में डुबो दूँगी।",
+   "en": "Or I will cut this dark one into many pieces with weapons, or drown my own daughter Parvati in the sea."
+  },
+  {
+   "n": 67,
+   "sa": "अथवा स्वशरीरं हि त्यक्ष्याम्याश्वन्यथा ध्रुवम् ।\nन दास्ये शम्भवे कन्यां दुर्गां विकटरूपिणे ॥",
+   "hi": "नहीं तो मैं निश्चय ही शीघ्र अपना शरीर त्याग दूँगी, पर विकट रूप वाले शम्भु को अपनी कन्या दुर्गा नहीं दूँगी।",
+   "en": "Otherwise I will surely give up my own body at once, but I will not give my daughter Durga to Shambhu of fearsome form."
+  },
+  {
+   "n": 68,
+   "sa": "वरोऽयं कीदृशो भीमोऽनया लब्धश्च दुष्टया ।\nकारितश्चोपहासो मे गिरेश्चापि कुलस्य हि ॥",
+   "hi": "इस दुष्टा ने यह कैसा भयानक वर पाया है! इसने मेरा, पर्वतराज का और कुल का भी उपहास करवा दिया है।",
+   "en": "What a dreadful groom this wicked girl has won! She has made me, the mountain and the whole family a laughing stock."
+  },
+  {
+   "n": 69,
+   "sa": "न माता न पिता भ्राता न बन्धुर्गोत्रजोऽपि हि ।\nनो सुरूपं न चातुर्यं न गृहं वास्य किञ्चन ॥",
+   "hi": "इसकी न माता है, न पिता, न भाई, न कोई बंधु, न कोई गोत्र का व्यक्ति; न सुन्दर रूप है, न चतुराई, न कोई घर।",
+   "en": "He has no mother, no father, no brother, no kinsman, not even anyone of his clan; he has no beauty, no cleverness, and no home of any kind."
+  },
+  {
+   "n": 70,
+   "sa": "न वस्त्रं नाप्यलङ्काराः सहायाः केऽपि तस्य न ।\nवाहनं न शुभं ह्यस्य न वयो न धनं तथा ॥",
+   "hi": "न वस्त्र हैं, न आभूषण, न कोई सहायक; न इसका कोई शुभ वाहन है, न आयु, न धन।",
+   "en": "He has no garments, no ornaments, no companions at all; he has no fine vehicle, no youth, and no wealth."
+  },
+  {
+   "n": 71,
+   "sa": "न पावित्र्यं न विद्या च कीदृशः काय आर्तिदः ।\nकिं विलोक्य मया पुत्री देयास्मै स्यात्सुमङ्गला ॥",
+   "hi": "न पवित्रता है, न विद्या; इसका शरीर कैसा पीड़ादायक है! क्या देखकर मैं अपनी पुत्री इसे दूँ कि वह सौभाग्यवती रहे?",
+   "en": "He has no purity and no learning; what a distressing body he has! Seeing what in him should I give him my daughter, that she may live in good fortune?"
+  },
+  {
+   "n": 72,
+   "sa": "इत्यादि सुविलप्याथ बहुशो मेनका तदा ।\nरुरोदोच्चैर्मुने सा हि दुःखशोकपरिप्लुता ॥",
+   "hi": "हे मुनि! इस प्रकार बहुत विलाप करके दुःख और शोक में डूबी मेनका तब ऊँचे स्वर में रोने लगीं।",
+   "en": "Having lamented in many such ways, O sage, Menaka, overwhelmed with sorrow and grief, then wept aloud.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 73,
+   "sa": "अथाहं द्रुतमागत्याकथयं मेनकां च ताम् ।\nशिवतत्त्वं च परमं कुज्ञानहरमुत्तमम् ॥",
+   "hi": "तब मैंने शीघ्र आकर मेनका को शिव का परम और उत्तम तत्त्व बताया, जो अज्ञान को दूर करने वाला है।",
+   "en": "Then I came quickly and explained to Menaka the supreme and excellent truth of Shiva, which dispels false understanding."
+  },
+  {
+   "n": 74,
+   "sa": "श्रोतव्यं प्रीतितो मेने मदीयं वचनं शुभम् ।\nयस्य श्रवणतः प्रीत्या कुबुद्धिस्ते विनश्यति ॥",
+   "hi": "हे मेना! मेरे शुभ वचन प्रेमपूर्वक सुनो, जिन्हें प्रेम से सुनने पर तुम्हारी कुबुद्धि नष्ट हो जाएगी।",
+   "en": "O Mena, listen with affection to my auspicious words; by hearing them lovingly, your wrong thinking will be destroyed.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 75,
+   "sa": "शङ्करो जगतः कर्ता भर्ता हर्ता तथैव च ।\nन त्वं जानासि तद्रूपं कथं दुःखं समीहसे ॥",
+   "hi": "शंकर जगत के रचयिता, पालनकर्ता और संहारकर्ता हैं। तुम उनके रूप को नहीं जानतीं, फिर क्यों दुःख मोल ले रही हो?",
+   "en": "Shankara is the creator, sustainer and destroyer of the world. You do not know his true form; why do you bring sorrow upon yourself?"
+  },
+  {
+   "n": 76,
+   "sa": "अनेकरूपनामा च नानालीलाकरः प्रभुः ।\nसर्वस्वामी स्वतन्त्रश्च मायाधीशोऽविकल्पकः ॥",
+   "hi": "वे प्रभु अनेक रूपों और नामों वाले और अनेक लीलाएँ करने वाले हैं; वे सबके स्वामी, स्वतन्त्र, माया के अधीश्वर और निर्विकल्प हैं।",
+   "en": "That Lord has many forms and names and performs many plays; he is master of all, independent, the ruler of Maya, and free of all distinctions."
+  },
+  {
+   "n": 77,
+   "sa": "इति विज्ञाय मेने त्वं शिवां देहि शिवाय वै ।\nकुहठं त्यज कुज्ञानं सर्वकार्यविनाशनम् ॥",
+   "hi": "हे मेना! यह जानकर शिवा को शिव को दे दो। सब कार्यों का नाश करने वाले बुरे हठ और अज्ञान को छोड़ दो।",
+   "en": "Knowing this, Mena, give Shiva to Shiva. Abandon this wrongful obstinacy and false understanding, which ruin every undertaking."
+  },
+  {
+   "n": 78,
+   "sa": "इत्युक्ता सा मया मेना विलपन्ती मुहुर्मुहुः ।\nलज्जां किञ्चिच्छनैस्त्यक्त्वा मुने मां वाक्यमब्रवीत् ॥",
+   "hi": "हे मुनि! मेरे ऐसा कहने पर बार-बार विलाप करती मेना ने धीरे-धीरे कुछ लज्जा छोड़कर मुझसे कहा।",
+   "en": "Addressed thus by me, O sage, Mena, still lamenting again and again, slowly cast off some of her reserve and said to me:",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 79,
+   "sa": "किमर्थं तु भवान्ब्रह्मन् रूपमस्या महावरम् ।\nव्यर्थीकरोति किमियं हन्यतां न स्वयं शिवा ॥",
+   "hi": "हे ब्रह्मन्! आप इसके परम श्रेष्ठ रूप को क्यों व्यर्थ कर रहे हैं? आप स्वयं ही इस शिवा को क्यों नहीं मार डालते?",
+   "en": "O Brahma, why do you make her surpassing beauty go to waste? Why do you not simply kill Shiva yourself?",
+   "speaker_sa": "मेनोवाच",
+   "speaker_hi": "मेना ने कहा",
+   "speaker_en": "Mena said"
+  },
+  {
+   "n": 80,
+   "sa": "न वक्तव्यं च भवता शिवाय प्रतिदीयताम् ।\nन दास्येऽहं शिवायैनां स्वसुतां प्राणवल्लभाम् ॥",
+   "hi": "आपको यह नहीं कहना चाहिए कि इसे शिव को दे दो। मैं अपनी प्राणप्रिय पुत्री को शिव को नहीं दूँगी।",
+   "en": "You should not tell me to give her to Shiva. I will not give my own daughter, dear to me as life, to Shiva."
+  },
+  {
+   "n": 81,
+   "sa": "इत्युक्ते तु तदा सिद्धाः सनकाद्या महामुने ।\nसमागत्य महाप्रीत्या वचनं हीदमब्रुवन् ॥",
+   "hi": "हे महामुनि! उनके ऐसा कहने पर सनक आदि सिद्ध बड़े प्रेम से वहाँ आकर यह वचन बोले।",
+   "en": "When she said this, O great sage, the Siddhas led by Sanaka came there with great affection and spoke these words.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 82,
+   "sa": "अयं वै परमः साक्षाच्छिवः परसुखावहः ।\nकृपया च भवत्पुत्र्यै दर्शनं दत्तवान्प्रभुः ॥",
+   "hi": "ये साक्षात परम शिव हैं, परम सुख देने वाले। प्रभु ने कृपा करके आपकी पुत्री को दर्शन दिए हैं।",
+   "en": "This is truly the supreme Shiva himself, the giver of the highest bliss. The Lord has graciously granted his vision to your daughter.",
+   "speaker_sa": "सिद्धा ऊचुः",
+   "speaker_hi": "सिद्धों ने कहा",
+   "speaker_en": "The Siddhas said"
+  },
+  {
+   "n": 83,
+   "sa": "अथोवाच तु तान्मेना विलप्य च मुहुर्मुहुः ।\nन देया तु मया सम्यग्गिरिशायोग्ररूपिणे ॥",
+   "hi": "तब मेना बार-बार विलाप करके उनसे बोलीं: भयंकर रूप वाले गिरीश को मैं किसी भी प्रकार इसे नहीं दूँगी।",
+   "en": "Then Mena, lamenting again and again, said to them: I will by no means give her to Girisha of fearsome form.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 84,
+   "sa": "किमर्थं तु भवन्तश्च सर्वे सिद्धाः प्रपञ्चिनः ।\nरूपमस्याः परं नाम व्यर्थीकर्तुं समुद्यताः ॥",
+   "hi": "आप सब सिद्ध छल-प्रपंच करने वाले किस कारण इसके परम रूप को व्यर्थ करने पर तुले हुए हैं?",
+   "en": "Why are all you Siddhas, schemers that you are, bent on rendering her supreme beauty worthless?"
+  },
+  {
+   "n": 85,
+   "sa": "इत्युक्ते च तया तत्र मुनेऽहं चकितोऽभवम् ।\nसर्वे विस्मयमापन्ना देवसिद्धर्षिमानवाः ॥",
+   "hi": "हे मुनि! उनके ऐसा कहने पर मैं चकित रह गया। देवता, सिद्ध, ऋषि और मनुष्य सभी आश्चर्य में पड़ गए।",
+   "en": "When she said this, O sage, I was astonished, and all were struck with wonder: gods, Siddhas, sages and men."
+  },
+  {
+   "n": 86,
+   "sa": "एतस्मिन्समये तस्या हठं श्रुत्वा दृढं महत् ।\nद्रुतं शिवप्रियो विष्णुः समागत्याब्रवीदिदम् ॥",
+   "hi": "इसी समय उनका दृढ़ और बड़ा हठ सुनकर शिव के प्रिय विष्णु शीघ्र वहाँ आकर यह बोले।",
+   "en": "At that moment, hearing of her firm and great obstinacy, Vishnu, beloved of Shiva, quickly came there and said this."
+  },
+  {
+   "n": 87,
+   "sa": "पितॄणां च प्रिया पुत्री मानसी गुणसंयुता ।\nपत्नी हिमवतः साक्षाद्ब्रह्मणः कुलमुत्तमम् ॥",
+   "hi": "आप पितरों की प्रिय, गुणवती मानसी पुत्री हैं और साक्षात् हिमवान की पत्नी हैं; आपका कुल ब्रह्मा का उत्तम कुल है।",
+   "en": "You are the beloved mind-born daughter of the Pitrs, endowed with virtues, and the wife of Himavat himself; your lineage is the excellent lineage of Brahma.",
+   "speaker_sa": "विष्णुरुवाच",
+   "speaker_hi": "विष्णु ने कहा",
+   "speaker_en": "Vishnu said"
+  },
+  {
+   "n": 88,
+   "sa": "सहायास्तादृशा लोके धन्या ह्यसि वदामि किम् ।\nधर्मस्याधारभूतासि कथं धर्मं जहासि हि ॥",
+   "hi": "संसार में ऐसे सहायकों वाली आप धन्य हैं, मैं और क्या कहूँ? आप धर्म की आधार हैं, फिर धर्म को कैसे छोड़ रही हैं?",
+   "en": "With such supports in the world, you are truly blessed; what more can I say? You are a pillar of dharma; how can you abandon dharma?"
+  },
+  {
+   "n": 89,
+   "sa": "देवैश्च ऋषिभिश्चैव ब्रह्मणा वा मया तथा ।\nविरुद्धं कथ्यते किं नु त्वयैव सुविचार्यताम् ॥",
+   "hi": "आप स्वयं भली-भाँति विचार कीजिए, क्या देवता, ऋषि, ब्रह्मा या मैं कोई अनुचित बात कह रहे हैं?",
+   "en": "Consider carefully for yourself: would the gods, the sages, Brahma or I say anything wrong?"
+  },
+  {
+   "n": 90,
+   "sa": "शिवं त्वं न च जानासि निर्गुणः सगुणः स हि ।\nविरूपः ससुरूपो हि सर्वसेव्यः सतां गतिः ॥",
+   "hi": "आप शिव को नहीं जानतीं। वे निर्गुण भी हैं और सगुण भी, विरूप भी हैं और सुरूप भी; वे सबके सेव्य और सज्जनों की गति हैं।",
+   "en": "You do not know Shiva. He is both beyond attributes and possessed of them, both ill-formed and beautiful; he is worthy of the service of all and the refuge of the good."
+  },
+  {
+   "n": 91,
+   "sa": "तेनैव निर्मिता देवी मूलप्रकृतिरीश्वरी ।\nतत्पार्श्वे च तदा तेन निर्मितः पुरुषोत्तमः ॥",
+   "hi": "उन्होंने ही मूलप्रकृति ईश्वरी देवी की रचना की, और फिर उनके पास पुरुषोत्तम को रचा।",
+   "en": "It was he who created the Goddess, the primordial Prakriti, the sovereign one; and beside her he then created Purushottama."
+  },
+  {
+   "n": 92,
+   "sa": "ताभ्यां चाहं तथा ब्रह्मा ततश्च गुणरूपतः ।\nअवतीर्य स्वयं रुद्रो लोकानां हितकारकः ॥",
+   "hi": "उन दोनों से मैं और ब्रह्मा उत्पन्न हुए, और फिर गुण-रूप से लोकों का हित करने वाले रुद्र स्वयं अवतरित हुए।",
+   "en": "From those two came I and Brahma; and then, taking form through the gunas, Rudra himself descended for the good of the worlds."
+  },
+  {
+   "n": 93,
+   "sa": "ततो वेदास्तथा देवा यत्किञ्चिद्दृश्यते जगत् ।\nस्थावरं जङ्गमं चैव तत्सर्वं शकरादभूत् ॥",
+   "hi": "फिर वेद, देवता और जो कुछ भी जगत दिखाई देता है, स्थावर और जंगम, वह सब शंकर से ही उत्पन्न हुआ।",
+   "en": "Then the Vedas, the gods, and whatever world is seen, both unmoving and moving, all arose from Shankara."
+  },
+  {
+   "n": 94,
+   "sa": "तद्रूपं वर्णितं केन ज्ञायते केन वा पुनः ।\nमया च ब्रह्मणा यस्य ह्यन्तो लब्धश्च नैव हि ॥",
+   "hi": "उनके रूप का वर्णन किसने किया है, और कौन उसे जान सकता है? मैं और ब्रह्मा भी उनका अन्त नहीं पा सके।",
+   "en": "Who has ever described his form, or who can know it? Even Brahma and I could not find his end."
+  },
+  {
+   "n": 95,
+   "sa": "आब्रह्मस्तम्बपर्यन्तं यत्किञ्चिद् दृश्यते जगत् ।\nतत्सर्वं च शिवं विद्धि नात्र कार्या विचारणा ॥",
+   "hi": "ब्रह्मा से लेकर तिनके तक जो कुछ भी जगत दिखाई देता है, उस सबको शिव ही जानिए; इसमें कोई संदेह नहीं करना चाहिए।",
+   "en": "Whatever world is seen, from Brahma down to a blade of grass, know all of it to be Shiva; there is no room for doubt in this."
+  },
+  {
+   "n": 96,
+   "sa": "स एवेदृक्सुरूपेणावतीर्णो निजलीलया ।\nशिवातपःप्रभावाद्धि तव द्वारि समागतः ॥",
+   "hi": "वे ही अपनी लीला से ऐसे रूप में अवतरित हुए हैं, और शिवा के तप के प्रभाव से आपके द्वार पर आए हैं।",
+   "en": "He himself has descended in this form by his own play, and through the power of Shiva's austerity he has come to your door."
+  },
+  {
+   "n": 97,
+   "sa": "तस्मात्त्वं हिमवत्पत्नि दुःखं मुञ्च शिवं भज ।\nभविष्यति महानन्दः क्लेशो यास्यति सङ्क्षयम् ॥",
+   "hi": "इसलिए हे हिमवान की पत्नी! दुःख छोड़िए और शिव का भजन कीजिए। महान आनन्द होगा और क्लेश नष्ट हो जाएगा।",
+   "en": "Therefore, wife of Himavat, give up your sorrow and worship Shiva. Great joy will come, and your suffering will come to an end."
+  },
+  {
+   "n": 98,
+   "sa": "एवं प्रबोधितायास्तु मेनकाया अभून्मुने ।\nतस्यास्तु कोमलं किञ्चिन्मनो विष्णुप्रबोधितम् ॥",
+   "hi": "हे मुनि! इस प्रकार समझाए जाने पर विष्णु द्वारा प्रबोधित मेनका का मन कुछ कोमल हो गया।",
+   "en": "Thus counselled, O sage, Menaka's mind, enlightened by Vishnu, became somewhat softened.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 99,
+   "sa": "परं हठं न तत्याज कन्यां दातुं हराय न ।\nस्वीचकार तदा मेना शिवमायाविमोहिता ॥",
+   "hi": "परन्तु शिव की माया से मोहित मेना ने अपना हठ नहीं छोड़ा और हर को कन्या देना स्वीकार नहीं किया।",
+   "en": "But she did not give up her obstinacy; deluded by Shiva's Maya, Mena did not consent to give her daughter to Hara."
+  },
+  {
+   "n": 100,
+   "sa": "उवाच च हरिं मेना किञ्चिद्बुद्धा गिरिप्रिया ।\nश्रुत्वा विष्णुवचो रम्यं गिरिजाजननी हि सा ॥",
+   "hi": "विष्णु के मधुर वचन सुनकर कुछ समझ पाई गिरिजा की माता, पर्वतप्रिया मेना ने हरि से कहा।",
+   "en": "Somewhat awakened after hearing Vishnu's gracious words, Mena, beloved of the mountain and mother of Girija, said to Hari:"
+  },
+  {
+   "n": 101,
+   "sa": "यदि रम्यतनुः सः स्यात्तदा देया मया सुता ।\nनान्यथा कोटिशो यत्नैर्वच्मि सत्यं दृढं वचः ॥",
+   "hi": "यदि वे सुन्दर शरीर वाले हो जाएँ तो मैं अपनी पुत्री दूँगी, अन्यथा करोड़ों प्रयत्नों से भी नहीं। मैं यह सत्य और दृढ़ वचन कहती हूँ।",
+   "en": "If he takes on a handsome body, then I will give my daughter; otherwise not, despite millions of efforts. I speak this truly and firmly."
+  },
+  {
+   "n": 102,
+   "sa": "इत्युक्त्वा वचनं मेना तूष्णीमास दृढव्रता ।\nशिवेच्छाप्रेरिता धन्या तथा याखिलमोहिनी ॥",
+   "hi": "ऐसा कहकर दृढ़ निश्चय वाली धन्य मेना चुप हो गईं, वे शिव की उस इच्छा से प्रेरित थीं जो सबको मोहित करने वाली है।",
+   "en": "Having said this, the blessed Mena, firm in her resolve, fell silent, impelled by the will of Shiva, which deludes all.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
