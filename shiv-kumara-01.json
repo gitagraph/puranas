@@ -1,0 +1,432 @@
+{
+ "chapter": 1,
+ "title_sa": "तारकार्दितसुराणां शङ्करसन्निधौ दुःखनिवेदनम्",
+ "title_hi": "तारक-पीड़ित देवताओं की शिव से व्यथा",
+ "title_en": "Taraka-Tormented Gods Plead Before Shiva",
+ "summary_hi": "नारद के पूछने पर ब्रह्मा कार्तिकेय के जन्म और तारकासुर-वध की कथा आरम्भ करते हैं। विवाह के बाद शिव पार्वती के साथ एकान्त में सहस्र दिव्य वर्षों तक विहार करते हैं। चिन्तित देवता ब्रह्मा के साथ विष्णु के पास जाते हैं। विष्णु बताते हैं कि दम्पति के प्रेम में विघ्न डालना महापाप है और समय पूरा होने पर ही स्कन्द का जन्म होगा। जब पृथ्वी उस विहार के भार से काँपने लगती है और वायु रुक जाती है, तब विष्णु देवताओं सहित कैलास जाकर शिव के द्वार पर उनकी स्तुति करते हैं और तारक से पीड़ित देवता विलाप करते हैं।",
+ "summary_en": "At Narada's request, Brahma begins the story of Kartikeya's birth and the slaying of Tarakasura. After the wedding, Shiva retires with Parvati to a secluded place for a thousand divine years. The worried gods go with Brahma to Vishnu, who explains that interrupting a couple's love is a grave sin and that Skanda will be born only when the time is complete. When the earth trembles under the weight of that union and the wind stands still, Vishnu leads the gods to Kailasa, praises Shiva at his door, and the gods, tormented by Taraka, cry out in distress.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "वन्दे वन्दनतुष्टमानसमतिप्रेमप्रियं प्रेमदं\nपूर्णं पूर्णकरं प्रपूर्णनिखिलैश्वर्यैकवासं शिवम् ।\nसत्यं सत्यमयं त्रिसत्यविभवं सत्यप्रियं सत्यदं\nविष्णुब्रह्मनुतं स्वकीयकृपयोपात्ताकृतिं शङ्करम् ॥",
+   "hi": "मैं उन शंकर शिव की वन्दना करता हूँ, जिनका मन वन्दना से प्रसन्न होता है, जिन्हें गहन प्रेम प्रिय है और जो प्रेम प्रदान करते हैं; जो पूर्ण हैं, पूर्ण करने वाले हैं और समस्त ऐश्वर्यों के एकमात्र निवास हैं; जो सत्य हैं, सत्यमय हैं, तीनों कालों में जिनका वैभव सत्य है, जिन्हें सत्य प्रिय है और जो सत्य देते हैं; जिनकी स्तुति विष्णु और ब्रह्मा करते हैं, और जिन्होंने अपनी ही कृपा से आकार धारण किया है।",
+   "en": "I bow to Shiva, Shankara, whose mind is pleased by worship, who holds deep love dear and bestows love; who is complete, who makes complete, the sole abode of all perfect sovereignty; who is truth, made of truth, whose glory is true in all three times, who loves truth and grants truth; who is praised by Vishnu and Brahma, and who has taken form by his own grace."
+  },
+  {
+   "n": 2,
+   "sa": "विवाहयित्वा गिरिजां शङ्करो लोकशङ्करः ।\nगत्वा स्वपर्वतं ब्रह्मन् किमकार्षीद्धि तद्वद ॥",
+   "hi": "हे ब्रह्मन्! लोकों का कल्याण करने वाले शंकर ने गिरिजा से विवाह करके अपने पर्वत पर जाकर क्या किया, वह बताइए।",
+   "en": "O Brahma, after marrying Girija, Shankara, the benefactor of the worlds, went to his own mountain. Tell me what he did there.",
+   "speaker_sa": "नारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 3,
+   "sa": "कथं हि तनयो जज्ञे शिवस्य परमात्मनः ।\nयदर्थमात्मारामोऽपि समुवाह शिवां प्रभुः ॥",
+   "hi": "परमात्मा शिव के यहाँ पुत्र का जन्म कैसे हुआ, जिसके लिए आत्माराम होते हुए भी प्रभु ने शिवा (पार्वती) से विवाह किया था?",
+   "en": "How was a son born to Shiva, the Supreme Self, for whose sake the Lord, though content in his own Self, married Shiva (Parvati)?"
+  },
+  {
+   "n": 4,
+   "sa": "तारकस्य कथं ब्रह्मन् वधोऽभूद्देवशङ्कर ।\nएतत्सर्वमशेषेण वद कृत्वा दयां मयि ॥",
+   "hi": "हे देवताओं का कल्याण करने वाले ब्रह्मन्! तारक का वध कैसे हुआ? मुझ पर दया करके यह सब पूर्ण रूप से कहिए।",
+   "en": "O Brahma, benefactor of the gods, how did the slaying of Taraka come about? Out of kindness to me, tell all of this in full."
+  },
+  {
+   "n": 5,
+   "sa": "इत्याकर्ण्य वचस्तस्य नारदस्य प्रजापतिः ।\nसुप्रसन्नमनाः स्मृत्वा शङ्करं प्रत्युवाच ह ॥",
+   "hi": "नारद के ये वचन सुनकर प्रजापति ब्रह्मा अत्यन्त प्रसन्नचित्त हुए और शंकर का स्मरण करके उत्तर देने लगे।",
+   "en": "Hearing these words of Narada, Prajapati Brahma was greatly pleased at heart, and remembering Shankara, he replied.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 6,
+   "sa": "चरितं श‍ृणु वक्ष्यामि शशिमौलेस्तु नारद ।\nगुहजन्मकथां दिव्यां तारकासुरसद्वधम् ॥",
+   "hi": "हे नारद! सुनो, मैं चन्द्रशेखर शिव का चरित्र कहता हूँ, गुह (कार्तिकेय) के जन्म की दिव्य कथा और तारकासुर का उचित वध।",
+   "en": "Listen, Narada, I shall tell you the deeds of the moon-crested Shiva: the divine story of Guha's birth and the rightful slaying of Tarakasura.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 7,
+   "sa": "श्रूयतां कथयाम्यद्य कथां पापप्रणाशिनीम् ।\nयां श्रुत्वा सर्वपापेभ्यो मुच्यते मानवो ध्रुवम् ॥",
+   "hi": "सुनो, आज मैं पापों का नाश करने वाली वह कथा कहता हूँ, जिसे सुनकर मनुष्य निश्चय ही सब पापों से मुक्त हो जाता है।",
+   "en": "Listen; today I tell the story that destroys sin, by hearing which a person is surely freed from all sins."
+  },
+  {
+   "n": 8,
+   "sa": "इदमाख्यानमनघं रहस्यं परमाद्भुतम् ।\nपापसन्तापहरणं सर्वविघ्नविनाशनम् ॥",
+   "hi": "यह आख्यान निष्पाप, रहस्यमय और परम अद्भुत है; यह पाप के सन्ताप को हरता है और सब विघ्नों का नाश करता है।",
+   "en": "This narrative is pure, secret and supremely wondrous; it removes the anguish of sin and destroys all obstacles."
+  },
+  {
+   "n": 9,
+   "sa": "सर्वमङ्गलदं सारं सर्वश्रुतिमनोहरम् ।\nसुखदं मोक्षबीजं च कर्ममूलनिकृन्तनम् ॥",
+   "hi": "यह सब मंगल देने वाला, सारभूत, सब श्रुतियों को मनोहर लगने वाला, सुखदायक, मोक्ष का बीज और कर्म की जड़ को काटने वाला है।",
+   "en": "It bestows every blessing, is the very essence, delights all the scriptures, gives happiness, is the seed of liberation, and cuts away the root of karma."
+  },
+  {
+   "n": 10,
+   "sa": "कैलासमागत्य शिवां विवाह्य\nशोभां प्रपेदे नितरां शिवोऽपि ।\nविचारयामास च देवकृत्यं\nपीडां जनस्यापि च देवकृत्ये ॥",
+   "hi": "शिवा से विवाह करके कैलास आकर शिव भी अत्यन्त शोभायमान हुए। उन्होंने देवताओं के कार्य पर और उस कार्य के कारण लोगों को हो रही पीड़ा पर भी विचार किया।",
+   "en": "Having married Shiva (Parvati) and come to Kailasa, Shiva shone with great splendour. He also reflected on the task of the gods, and on the suffering of the people bound up with that task."
+  },
+  {
+   "n": 11,
+   "sa": "शिवःस भगवान् साक्षात्कैलासमगमद्यदा ।\nसौख्यं च विविधं चक्रुर्गणाः सर्वे सुहर्षिताः ॥",
+   "hi": "जब वे भगवान शिव स्वयं कैलास पहुँचे, तब सब गणों ने अत्यन्त हर्षित होकर अनेक प्रकार के आनन्द-उत्सव किए।",
+   "en": "When the blessed Shiva himself arrived at Kailasa, all the ganas, overjoyed, held celebrations of many kinds."
+  },
+  {
+   "n": 12,
+   "sa": "महोत्सवो महानासीच्छिवे कैलासमागते ।\nदेवाः स्वविषयं प्राप्ता हर्षनिर्भरमानसाः ॥",
+   "hi": "शिव के कैलास आने पर बड़ा भारी महोत्सव हुआ। देवता हर्ष से भरे मन के साथ अपने-अपने लोकों को लौट गए।",
+   "en": "A great festival took place when Shiva came to Kailasa. The gods, their hearts brimming with joy, returned to their own realms."
+  },
+  {
+   "n": 13,
+   "sa": "अथ शम्भुर्महादेवो गृहीत्वा गिरिजां शिवाम् ।\nजगाम निर्जनं स्थानं महादिव्यं मनोहरम् ॥",
+   "hi": "तब महादेव शम्भु गिरिजा शिवा को साथ लेकर एक निर्जन, अत्यन्त दिव्य और मनोहर स्थान पर गए।",
+   "en": "Then Shambhu, the great god, taking Girija, Shiva, with him, went to a secluded place, exceedingly divine and enchanting."
+  },
+  {
+   "n": 14,
+   "sa": "शय्यां रतिकरीं कृत्वा पुष्पचन्दनचर्चिताम् ।\nअद्भुतां तत्र परमां भोगवस्त्वन्वितां शुभाम् ॥",
+   "hi": "वहाँ उन्होंने फूलों और चन्दन से सजी, प्रेम-आनन्द देने वाली, अद्भुत, श्रेष्ठ और शुभ शय्या बनाई, जो भोग की सब वस्तुओं से युक्त थी।",
+   "en": "There he prepared a bed for love's delight, strewn with flowers and sandal paste, wondrous, splendid and auspicious, furnished with every object of enjoyment."
+  },
+  {
+   "n": 15,
+   "sa": "स रेमे तत्र भगवान् शम्भुर्गिरिजया सह ।\nसहस्रवर्षपर्यन्तं देवमानेन मानदः ॥",
+   "hi": "वहाँ मान देने वाले भगवान शम्भु ने गिरिजा के साथ देवताओं की गणना से एक हजार वर्षों तक रमण किया।",
+   "en": "There the Lord Shambhu, the giver of honour, delighted with Girija for a thousand years as the gods reckon time."
+  },
+  {
+   "n": 16,
+   "sa": "दुर्गाङ्गस्पर्शमात्रेण लीलया मूर्च्छितः शिवः ।\nमूर्च्छिता सा शिवस्पर्शाद्बुबुधे न दिवानिशम् ॥",
+   "hi": "दुर्गा के अंग के स्पर्श मात्र से शिव लीला में मानो मूर्च्छित हो गए, और शिव के स्पर्श से मूर्च्छित वे भी दिन-रात का भेद न जान सकीं।",
+   "en": "At the mere touch of Durga's body, Shiva, in his play, was as if lost in a swoon; and she, swooning at Shiva's touch, could not tell day from night."
+  },
+  {
+   "n": 17,
+   "sa": "हरे भोगप्रवृत्ते तु लोकधर्मप्रवर्तिनि ।\nमहान् कालो व्यतीयाय तयोः क्षण इवानघ ॥",
+   "hi": "हे निष्पाप! लोक-धर्म का प्रवर्तन करने वाले हर जब भोग में प्रवृत्त थे, तब उन दोनों के लिए बहुत बड़ा समय एक क्षण के समान बीत गया।",
+   "en": "O sinless one, while Hara, who sets the ways of the world in motion, was absorbed in enjoyment, a vast stretch of time passed for the two of them like a single moment."
+  },
+  {
+   "n": 18,
+   "sa": "अथ सर्वे सुरास्तात एकत्रीभूय चैकदा ।\nमन्त्रयाञ्चक्रुरागत्य मेरौ शक्रपुरोगमाः ॥",
+   "hi": "हे तात! तब एक बार इन्द्र आदि सब देवता मेरु पर आकर एकत्र हुए और परस्पर विचार करने लगे।",
+   "en": "Then, dear son, all the gods, led by Indra, once gathered together on Mount Meru and took counsel."
+  },
+  {
+   "n": 19,
+   "sa": "विवाहं कृतवाञ्छम्भुरस्मत्कार्यार्थमीश्वरः ।\nयोगीश्वरो निर्विकारो स्वात्मारामो निरञ्जनः ॥",
+   "hi": "योगियों के ईश्वर, निर्विकार, अपनी आत्मा में रमण करने वाले, निरंजन भगवान शम्भु ने हमारे कार्य के लिए ही विवाह किया था।",
+   "en": "Lord Shambhu, master of yogis, changeless, delighting in his own Self and free of all stain, married only for the sake of our cause.",
+   "speaker_sa": "सुरा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 20,
+   "sa": "नोत्पन्नस्तनयस्तस्य न जानीमोऽत्र कारणम् ।\nविलम्बः क्रियते तेन कथं देवेश्वरेण ह ॥",
+   "hi": "पर उनके अभी तक पुत्र उत्पन्न नहीं हुआ; इसका कारण हम नहीं जानते। देवेश्वर इतना विलम्ब क्यों कर रहे हैं?",
+   "en": "Yet no son has been born to him, and we do not know the reason. Why is the lord of the gods delaying so?"
+  },
+  {
+   "n": 21,
+   "sa": "एतस्मिन्नन्तरे देवा नारदाद्देवदर्शनात् ।\nबुबुधुस्तन्मितं भोगं तयोश्च रममाणयोः ॥",
+   "hi": "इसी बीच देवताओं ने देवदर्शी नारद से जाना कि रमण करते हुए उन दोनों का भोग कितने समय से चल रहा है।",
+   "en": "Meanwhile the gods learned from Narada, who had seen the Lord, how long the two had been absorbed in their love.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 22,
+   "sa": "चिरं ज्ञात्वा तयोर्भोगं चिन्तामापुः सुराश्च ते ।\nब्रह्माणं मां पुरस्कृत्य ययुर्नारायणान्तिकम् ॥",
+   "hi": "उनका भोग बहुत लम्बा जानकर वे देवता चिन्तित हो गए और मुझ ब्रह्मा को आगे करके नारायण के पास गए।",
+   "en": "Learning that their union had gone on so long, the gods grew anxious, and placing me, Brahma, at their head, they went to Narayana."
+  },
+  {
+   "n": 23,
+   "sa": "तं नत्वा कथितं सर्वं मया वृत्तान्तमीप्सितम् ।\nसन्तस्थिरे सर्वदेवाः चित्रे पुत्तलिका यथा ॥",
+   "hi": "उन्हें प्रणाम करके मैंने अपना अभीष्ट सारा वृत्तान्त कहा। सब देवता चित्र में बनी पुतलियों के समान खड़े रहे।",
+   "en": "Bowing to him, I related the whole matter we wished to convey, while all the gods stood still like figures in a painting."
+  },
+  {
+   "n": 24,
+   "sa": "सहस्रवर्षपर्यन्तं देवमानेन शङ्करः ।\nरतौ रतश्च निश्चेष्टो योगी विरमते न हि ॥",
+   "hi": "देवताओं की गणना से हजार वर्षों से शंकर रति में लीन और निश्चेष्ट हैं; वे योगी विराम नहीं ले रहे।",
+   "en": "For a thousand years by the gods' reckoning, Shankara has remained absorbed in love, motionless; the yogi does not cease."
+  },
+  {
+   "n": 25,
+   "sa": "चिन्ता नास्ति जगद्धातः सर्वं भद्रं भविष्यति ।\nशरणं व्रज देवेश शङ्करस्य महाप्रभोः ॥",
+   "hi": "हे जगत् के विधाता! चिन्ता की कोई बात नहीं, सब कल्याण ही होगा। हे देवेश! महाप्रभु शंकर की शरण में जाओ।",
+   "en": "O creator of the world, there is no cause for worry; all will be well. O lord of gods, take refuge in Shankara, the great Lord.",
+   "speaker_sa": "श्रीभगवानुवाच",
+   "speaker_hi": "श्रीभगवान ने कहा",
+   "speaker_en": "The Blessed Lord said"
+  },
+  {
+   "n": 26,
+   "sa": "महेशशरणापन्ना ये जना मनसा मुदा ।\nतेषां प्रजेश भक्तानां न कुतश्चिद्भयं क्वचित् ॥",
+   "hi": "हे प्रजापति! जो लोग मन से और प्रसन्नता से महेश की शरण में आते हैं, उन भक्तों को कहीं से भी कभी भय नहीं होता।",
+   "en": "O lord of creatures, those who take refuge in Mahesha with all their heart and gladly, those devotees never have fear from any quarter."
+  },
+  {
+   "n": 27,
+   "sa": "श‍ृङ्गारभङ्गः समये भविता नाधुना विधे ।\nकालप्रयुक्तं कार्यं च सिद्धिं प्राप्नोति नान्यथा ॥",
+   "hi": "हे विधे! उनके शृंगार का भंग समय आने पर होगा, अभी नहीं। समय पर किया गया कार्य ही सिद्ध होता है, अन्यथा नहीं।",
+   "en": "O Vidhi, the break in his love-play will come in its own time, not now. A task undertaken at the proper time succeeds, and not otherwise."
+  },
+  {
+   "n": 28,
+   "sa": "शम्भोः सम्भोगमिष्टं को भद्रां कर्तुमिहेश्वरः ।\nपूर्णे वर्षसहस्रे च स्वेच्छया हि विरंस्यति ॥",
+   "hi": "यहाँ कौन है जो शम्भु के प्रिय सम्भोग को भंग कर सके? हजार वर्ष पूरे होने पर वे अपनी इच्छा से ही विराम लेंगे।",
+   "en": "Who here is able to interrupt Shambhu's cherished union? When the thousand years are complete, he will cease of his own will."
+  },
+  {
+   "n": 29,
+   "sa": "स्त्रीपुंसो रतिविच्छेदमुपायेन करोति यः ।\nतस्य स्त्रीपुत्रयोर्भेदो भवेज्जन्मनि जन्मनि ॥",
+   "hi": "जो कोई किसी उपाय से स्त्री और पुरुष की रति में विच्छेद डालता है, उसे जन्म-जन्म में स्त्री और पुत्र का वियोग सहना पड़ता है।",
+   "en": "Whoever, by any means, breaks the union of a woman and a man suffers separation from wife and son in birth after birth."
+  },
+  {
+   "n": 30,
+   "sa": "भ्रष्टज्ञानो नष्टकीर्त्तिरलक्ष्मीको भवेदिह ।\nप्रयात्यन्ते कालसूत्रं वर्षलक्षं स पातकी ॥",
+   "hi": "वह इस लोक में ज्ञान से भ्रष्ट, कीर्ति से हीन और लक्ष्मी से रहित हो जाता है, और अन्त में वह पापी एक लाख वर्षों तक कालसूत्र नरक में जाता है।",
+   "en": "In this world he loses his wisdom, his fame and his fortune, and in the end that sinner goes to the Kalasutra hell for a hundred thousand years."
+  },
+  {
+   "n": 31,
+   "sa": "रम्भायुक्तं शक्रमिमं चकार विरतं रतौ ।\nमहामुनीन्द्रो दुर्वासास्तत्स्त्रीभेदो बभूव ह ॥",
+   "hi": "महामुनि दुर्वासा ने रम्भा के साथ रत इन्द्र को रति से विरत किया था; परिणामस्वरूप इन्द्र का अपनी स्त्री से वियोग हुआ।",
+   "en": "The great sage Durvasa once made Indra, who was with Rambha, break off his lovemaking; as a result Indra was parted from his wife."
+  },
+  {
+   "n": 32,
+   "sa": "पुनरन्यां स सम्प्राप्य विषेव्य शुभपाणिकाम् ।\nदिव्यं वर्षसहस्रं च विजहौ विरहज्वरम् ॥",
+   "hi": "फिर उसने दूसरी सुन्दर हाथों वाली स्त्री को पाकर उसका सेवन किया और एक हजार दिव्य वर्षों के बाद विरह के ताप से मुक्त हुआ।",
+   "en": "Later, having found another, a lovely-handed woman, and enjoying her company, he was freed from the fever of separation only after a thousand divine years."
+  },
+  {
+   "n": 33,
+   "sa": "घृताच्या सह संश्लिष्टं कामं वारितवान् गुरुः ।\nषण्मासाभ्यन्तरे चन्द्रस्तस्य पत्नीं जहार ह ॥",
+   "hi": "गुरु बृहस्पति ने घृताची के साथ लिपटे काम को रोका था; छह महीने के भीतर ही चन्द्रमा ने उनकी पत्नी का हरण कर लिया।",
+   "en": "Brihaspati, the preceptor, restrained Kama when he was embraced with Ghritachi; within six months the Moon carried off Brihaspati's own wife."
+  },
+  {
+   "n": 34,
+   "sa": "पुनश्शिवं समाराध्य कृत्वा तारामयं रणम् ।\nतारां सगर्भां सम्प्राप्य विजहौ विरहज्वरम् ॥",
+   "hi": "फिर शिव की आराधना करके और तारा के लिए युद्ध करके उन्होंने गर्भवती तारा को वापस पाया और विरह-ताप से मुक्त हुए।",
+   "en": "Then, after worshipping Shiva and waging the war over Tara, he regained Tara, now pregnant, and was freed from the fever of separation."
+  },
+  {
+   "n": 35,
+   "sa": "मोहिनीसहितं चन्द्रं चकार विरतं रतौ ।\nमहर्षिर्गौतमस्तस्य स्त्रीविच्छेदो बभूव ह ॥",
+   "hi": "महर्षि गौतम ने मोहिनी के साथ रत चन्द्रमा को रति से विरत किया; परिणामस्वरूप उनका अपनी स्त्री से वियोग हुआ।",
+   "en": "The great sage Gautama made the Moon, who was with Mohini, break off his lovemaking; as a result Gautama was parted from his own wife."
+  },
+  {
+   "n": 36,
+   "sa": "हरिश्चन्द्रो हालिकं च वृषल्या सह संयुतम् ।\nवारयामास निश्चेष्टं निर्जने तत्फलं श‍ृणु ॥",
+   "hi": "हरिश्चन्द्र ने एकान्त में एक शूद्र स्त्री के साथ निश्चेष्ट पड़े एक हलवाहे को रोका था; उसका फल सुनो।",
+   "en": "Harishchandra once stopped a ploughman lying motionless with a low-born woman in a lonely place; hear what came of it."
+  },
+  {
+   "n": 37,
+   "sa": "भ्रष्टः स्त्रीपुत्रराज्येभ्यो विश्वामित्रेण ताडितः ।\nततः शिवं समाराध्य मुक्तो भूतो हि कश्मलात् ॥",
+   "hi": "वे स्त्री, पुत्र और राज्य से भ्रष्ट हुए और विश्वामित्र द्वारा सताए गए; फिर शिव की आराधना करके उस विपत्ति से मुक्त हुए।",
+   "en": "He lost his wife, his son and his kingdom and was tormented by Vishvamitra; then, by worshipping Shiva, he was freed from that misfortune."
+  },
+  {
+   "n": 38,
+   "sa": "अजामिलं द्विजश्रेष्ठं वृषल्या सह संयुतम् ।\nन भिया वारयामासुः सुरास्तां चापि केचन ॥",
+   "hi": "द्विजश्रेष्ठ अजामिल जब एक शूद्र स्त्री के साथ रत था, तब भय के कारण देवताओं ने उसे नहीं रोका, और न ही किसी ने उस स्त्री को रोका।",
+   "en": "When Ajamila, the foremost of brahmins, was with a low-born woman, the gods did not stop him out of fear, nor did anyone stop her."
+  },
+  {
+   "n": 39,
+   "sa": "सर्वं निषेकसाध्यं च निषेको बलवान् विधे ।\nनिषेकफलदो वै स निषेकः केन वार्यते ॥",
+   "hi": "हे विधे! सब कुछ विधान (प्रारब्ध) से ही सिद्ध होता है, और विधान बलवान है। वही अपना फल देता है; उस विधान को कौन रोक सकता है?",
+   "en": "O Vidhi, everything is brought about by destiny, and destiny is mighty. It alone yields its fruit; who can hold destiny back?"
+  },
+  {
+   "n": 40,
+   "sa": "दिव्यं वर्षसहस्रं च शम्भोः सम्भोगकर्म तत् ।\nपूर्णे वर्षसहस्रे च गत्वा तत्र सुरेश्वराः ॥",
+   "hi": "शम्भु का वह सम्भोग-कर्म एक हजार दिव्य वर्षों का है। हे देवेश्वरो! हजार वर्ष पूरे होने पर वहाँ जाना।",
+   "en": "Shambhu's act of union is to last a thousand divine years. O lords of the gods, when the thousand years are complete, go there."
+  },
+  {
+   "n": 41,
+   "sa": "येन वीर्यं पतेद्भूमौ तत् करिष्यथ निश्चितम् ।\nतत्र वीर्ये च भविता स्कन्दनामा प्रभोः सुतः ॥",
+   "hi": "और निश्चय ही ऐसा उपाय करना जिससे उनका वीर्य पृथ्वी पर गिरे। उसी वीर्य से प्रभु का स्कन्द नामक पुत्र उत्पन्न होगा।",
+   "en": "Then surely do whatever will make his seed fall upon the earth. From that seed will be born the Lord's son, named Skanda."
+  },
+  {
+   "n": 42,
+   "sa": "अधुना स्वगृहं गच्छ विधे सुरगणैः सह ।\nकरोतु शम्भुः सम्भोगं पार्वत्या सह निर्जने ॥",
+   "hi": "हे विधे! अभी तुम देवगणों के साथ अपने घर जाओ। शम्भु पार्वती के साथ एकान्त में रमण करें।",
+   "en": "For now, O Vidhi, go home with the hosts of gods. Let Shambhu delight with Parvati in solitude."
+  },
+  {
+   "n": 43,
+   "sa": "इत्युक्त्वा कमलाकान्तः शीघ्रं स्वान्तः पुरं ययौ ।\nस्वालयं प्रययुर्देवा मया सह मुनीश्वर ॥",
+   "hi": "हे मुनीश्वर! यह कहकर लक्ष्मीपति शीघ्र अपने अन्तःपुर चले गए, और देवता मेरे साथ अपने-अपने धाम चले गए।",
+   "en": "O lord of sages, having said this, the beloved of Lakshmi quickly went into his inner palace, and the gods returned with me to their own abodes.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 44,
+   "sa": "शक्तिशक्तिमतोश्चाथ विहारेणाति च क्षितिः ।\nभाराक्रान्ता चकम्पे सा सशेषापि सकच्छपा ॥",
+   "hi": "तब शक्ति और शक्तिमान (पार्वती और शिव) के अत्यधिक विहार से भाराक्रान्त पृथ्वी शेषनाग और कच्छप सहित काँपने लगी।",
+   "en": "Then, under the intense union of Shakti and her Lord, the earth, overburdened, began to tremble, together with Shesha and the cosmic tortoise."
+  },
+  {
+   "n": 45,
+   "sa": "कच्छपस्य हि भारेण सर्वाधारः समीरणः ।\nस्तम्भितोऽथ त्रिलोकाश्च बभूवुर्भयविह्वलाः ॥",
+   "hi": "कच्छप पर पड़े भार से सबका आधार वायु रुक गया, और तीनों लोक भय से व्याकुल हो उठे।",
+   "en": "With the weight pressing on the tortoise, the wind, which sustains all, came to a standstill, and the three worlds were overcome with fear."
+  },
+  {
+   "n": 46,
+   "sa": "अथ सर्वे मया देवा हरेश्च शरणं ययुः ।\nसर्वं निवेदयाञ्चक्रुस्तद्वृत्तं दीनमानसा ॥",
+   "hi": "तब सब देवता मेरे साथ हरि की शरण में गए और दुःखी मन से वह सारा वृत्तान्त निवेदन किया।",
+   "en": "Then all the gods went with me to Hari for refuge, and with heavy hearts reported everything that had happened."
+  },
+  {
+   "n": 47,
+   "sa": "देवदेव रमानाथ सर्वावनकर प्रभो ।\nरक्ष नः शरणापन्नान् भयव्याकुलमानसान् ॥",
+   "hi": "हे देवों के देव, हे रमानाथ, हे सबकी रक्षा करने वाले प्रभु! भय से व्याकुल मन वाले हम शरणागतों की रक्षा कीजिए।",
+   "en": "O god of gods, lord of Rama, protector of all, O Lord, protect us who have come to you for refuge, our minds distraught with fear.",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 48,
+   "sa": "स्तम्भितस्त्रिजगत्प्राणो न जाने केन हेतुना ।\nव्याकुलं मुनिभिर्लेखैस्त्रैलोक्यं सचराचरम् ॥",
+   "hi": "तीनों लोकों का प्राण (वायु) रुक गया है, न जाने किस कारण से। मुनियों और देवताओं सहित चर-अचर समस्त त्रिलोकी व्याकुल है।",
+   "en": "The life-breath of the three worlds has stopped, for what reason we do not know. The three worlds, with all that moves and does not move, along with the sages and gods, are in turmoil."
+  },
+  {
+   "n": 49,
+   "sa": "इत्युक्त्वा सकला देवा मया सह मुनीश्वर ।\nदीनास्तस्थुः पुरो विष्णोर्मौनीभूताः सुदुःखिताः ॥",
+   "hi": "हे मुनीश्वर! यह कहकर सब देवता मेरे साथ अत्यन्त दुःखी, दीन और मौन होकर विष्णु के सामने खड़े रहे।",
+   "en": "O lord of sages, having said this, all the gods stood with me before Vishnu, wretched, silent and deeply grieved.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 50,
+   "sa": "तदाकर्ण्य समादाय सुरान्नः सकलान् हरिः ।\nजगाम पर्वतं शीघ्रं कैलासं शिववल्लभम् ॥",
+   "hi": "यह सुनकर हरि हम सब देवताओं को साथ लेकर शीघ्र ही शिव के प्रिय कैलास पर्वत पर गए।",
+   "en": "Hearing this, Hari took all of us gods with him and went swiftly to Mount Kailasa, so dear to Shiva."
+  },
+  {
+   "n": 51,
+   "sa": "तत्र गत्वा हरिर्देवैर्मया च सुरवल्लभः ।\nययौ शिववरस्थानं शङ्करं द्रष्टुकाम्यया ॥",
+   "hi": "वहाँ पहुँचकर देवताओं के प्रिय हरि मेरे और देवताओं के साथ शंकर के दर्शन की इच्छा से शिव के श्रेष्ठ धाम में गए।",
+   "en": "Arriving there, Hari, beloved of the gods, went with me and the gods to Shiva's excellent dwelling, wishing to see Shankara."
+  },
+  {
+   "n": 52,
+   "sa": "तत्र दृष्ट्वा शिवं विष्णुर्न सुरैर्विस्मितोऽभवत् ।\nतत्र स्थितान् शिवगणान् पप्रच्छ विनयान्वितः ॥",
+   "hi": "वहाँ शिव को न देखकर विष्णु देवताओं सहित विस्मित हुए, और उन्होंने वहाँ उपस्थित शिवगणों से विनयपूर्वक पूछा।",
+   "en": "Not finding Shiva there, Vishnu and the gods were astonished, and he humbly questioned the ganas of Shiva who stood there."
+  },
+  {
+   "n": 53,
+   "sa": "हे शङ्कराः शिवः कुत्र गतः सर्वप्रभुर्गणाः ।\nनिवेदयत नः प्रीत्या दुःखितान्वै कृपालवः ॥",
+   "hi": "हे शंकर के गणो! सबके प्रभु शिव कहाँ गए हैं? हे कृपालुओ! हम दुःखियों को प्रेमपूर्वक बताओ।",
+   "en": "O ganas of Shankara, where has Shiva, the lord of all, gone? You who are compassionate, kindly tell us, for we are in distress.",
+   "speaker_sa": "विष्णुरुवाच",
+   "speaker_hi": "विष्णु ने कहा",
+   "speaker_en": "Vishnu said"
+  },
+  {
+   "n": 54,
+   "sa": "इत्याकर्ण्य वचस्तस्य सामरस्य हरेर्गणाः ।\nप्रोचुः प्रीत्या गणास्ते हि शङ्करस्य रमापतिम् ॥",
+   "hi": "देवताओं सहित हरि के ये वचन सुनकर शंकर के उन गणों ने प्रेमपूर्वक रमापति से कहा।",
+   "en": "Hearing these words of Hari, who had come with the gods, Shankara's ganas spoke affectionately to the lord of Rama.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 55,
+   "sa": "हरे श‍ृणु शिवप्रीत्या यथार्थं ब्रूमहे वयम् ।\nब्रह्मणा निर्जरैः सार्द्धं वृत्तान्तमखिलं च यत् ॥",
+   "hi": "हे हरि! सुनिए, शिव के प्रति प्रेम के कारण हम ब्रह्मा और देवताओं सहित आपको सारा वृत्तान्त यथार्थ रूप में बताते हैं।",
+   "en": "Hear us, Hari; out of love for Shiva we tell you, Brahma and the gods the whole matter just as it is.",
+   "speaker_sa": "शिवगणा ऊचुः",
+   "speaker_hi": "शिवगणों ने कहा",
+   "speaker_en": "Shiva's ganas said"
+  },
+  {
+   "n": 56,
+   "sa": "सर्वेश्वरो महादेवो जगाम गिरिजालयम् ।\nसंस्थाप्य नोऽत्र सुप्रीत्या नानालीलाविशारदः ॥",
+   "hi": "अनेक लीलाओं में निपुण सर्वेश्वर महादेव हमें प्रेमपूर्वक यहाँ नियुक्त करके गिरिजा के भवन में चले गए।",
+   "en": "Mahadeva, lord of all and master of many divine sports, lovingly stationed us here and went into Girija's chamber."
+  },
+  {
+   "n": 57,
+   "sa": "तद्गुहाभ्यन्तरे शम्भुः किं करोति महेश्वरः ।\nन जानीमो रमानाथ व्यतीयुर्बहवः समाः ॥",
+   "hi": "हे रमानाथ! उस गुफा के भीतर महेश्वर शम्भु क्या कर रहे हैं, यह हम नहीं जानते। बहुत वर्ष बीत गए हैं।",
+   "en": "O lord of Rama, what Shambhu, the great Lord, is doing inside that cave we do not know. Many years have passed."
+  },
+  {
+   "n": 58,
+   "sa": "श्रुत्वेति वचनं तेषां स विष्णुः सामरो मया ।\nविस्मितोऽति मुनिश्रेष्ठ शिवद्वारं जगाम ह ॥",
+   "hi": "हे मुनिश्रेष्ठ! उनके ये वचन सुनकर देवताओं और मेरे साथ वे विष्णु अत्यन्त विस्मित होकर शिव के द्वार पर गए।",
+   "en": "O best of sages, hearing their words, Vishnu, with the gods and me, was greatly astonished and went to Shiva's door.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 59,
+   "sa": "तत्र गत्वा मया देवैः स हरिर्देववल्लभः ।\nआर्तवाण्या मुने प्रोचे तारस्वरतया तदा ॥",
+   "hi": "हे मुने! वहाँ पहुँचकर देवताओं के प्रिय हरि ने मेरे और देवताओं के साथ आर्त वाणी में ऊँचे स्वर से पुकारा।",
+   "en": "O sage, arriving there with me and the gods, Hari, beloved of the gods, called out in a loud and anguished voice."
+  },
+  {
+   "n": 60,
+   "sa": "शम्भुमस्तौन्महाप्रीत्या सामरो हि मया हरिः ।\nतत्र स्थितो मुनिश्रेष्ठ सर्वलोकप्रभुं हरम् ॥",
+   "hi": "हे मुनिश्रेष्ठ! वहाँ खड़े होकर देवताओं और मेरे साथ हरि ने सब लोकों के प्रभु हर शम्भु की बड़े प्रेम से स्तुति की।",
+   "en": "Standing there, O best of sages, Hari, with the gods and me, praised Shambhu, Hara, the lord of all worlds, with great devotion."
+  },
+  {
+   "n": 61,
+   "sa": "किं करोषि महादेवाभ्यन्तरे परमेश्वर ।\nतारकार्तान्सुरान्सर्वान् पाहि नः शरणागतान् ॥",
+   "hi": "हे महादेव, हे परमेश्वर! आप भीतर क्या कर रहे हैं? तारक से पीड़ित, शरण में आए हम सब देवताओं की रक्षा कीजिए।",
+   "en": "O Mahadeva, Supreme Lord, what are you doing within? Protect us, all the gods, tormented by Taraka, who have come to you for refuge.",
+   "speaker_sa": "विष्णुरुवाच",
+   "speaker_hi": "विष्णु ने कहा",
+   "speaker_en": "Vishnu said"
+  },
+  {
+   "n": 62,
+   "sa": "इत्यादि संस्तुवन् शम्भुं बहुधा सोऽमरैर्मया ।\nरुरोदाति हरिस्तत्र तारकार्तैर्मुनीश्वर ॥",
+   "hi": "हे मुनीश्वर! इस प्रकार देवताओं और मेरे साथ अनेक प्रकार से शम्भु की स्तुति करते हुए हरि तारक से पीड़ित देवताओं के साथ वहाँ फूट-फूटकर रोने लगे।",
+   "en": "O lord of sages, praising Shambhu in many such ways with the gods and me, Hari wept bitterly there along with the gods afflicted by Taraka."
+  },
+  {
+   "n": 63,
+   "sa": "दुःखकोलाहलस्तत्र बभूव त्रिदिवौकसाम् ।\nमिश्रितश्शिव संस्तुत्यासुरार्त्तानां मुनीश्वर ॥",
+   "hi": "हे मुनीश्वर! वहाँ स्वर्गवासी देवताओं का दुःख भरा कोलाहल उठा, जिसमें पीड़ित देवताओं द्वारा की गई शिव की स्तुति भी मिली हुई थी।",
+   "en": "O lord of sages, a clamour of grief arose there among the dwellers of heaven, mingled with the praises of Shiva sung by the afflicted gods."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

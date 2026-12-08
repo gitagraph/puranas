@@ -1088,9 +1088,9 @@
     {
      "n": 55,
      "sa": "शिवयोः कैलासगमनवर्णनम्",
-     "title_hi": "शिवयोः कैलासगमनवर्णनम्",
-     "title_en": "शिवयोः कैलासगमनवर्णनम्",
-     "ready": false
+     "title_hi": "शिव-पार्वती का कैलास गमन",
+     "title_en": "Shiva and Parvati Depart for Kailasa",
+     "ready": true
     }
    ]
   },
@@ -1103,23 +1103,23 @@
     {
      "n": 1,
      "sa": "तारकार्दितसुराणां शङ्करसन्निधौ दुःखनिवेदनम्",
-     "title_hi": "तारकार्दितसुराणां शङ्करसन्निधौ दुःखनिवेदनम्",
-     "title_en": "तारकार्दितसुराणां शङ्करसन्निधौ दुःखनिवेदनम्",
-     "ready": false
+     "title_hi": "तारक-पीड़ित देवताओं की शिव से व्यथा",
+     "title_en": "Taraka-Tormented Gods Plead Before Shiva",
+     "ready": true
     },
     {
      "n": 2,
      "sa": "शरवणे कार्तिकेयोत्पत्तिवर्णनम्",
-     "title_hi": "शरवणे कार्तिकेयोत्पत्तिवर्णनम्",
-     "title_en": "शरवणे कार्तिकेयोत्पत्तिवर्णनम्",
-     "ready": false
+     "title_hi": "शरवण में कार्तिकेय का जन्म",
+     "title_en": "Birth of Kartikeya in the Reed Forest",
+     "ready": true
     },
     {
      "n": 3,
      "sa": "कार्तिकेयलीलावर्णनम्",
-     "title_hi": "कार्तिकेयलीलावर्णनम्",
-     "title_en": "कार्तिकेयलीलावर्णनम्",
-     "ready": false
+     "title_hi": "कार्तिकेय की लीलाओं का वर्णन",
+     "title_en": "The Lilas of Kartikeya",
+     "ready": true
     },
     {
      "n": 4,
