@@ -1,0 +1,423 @@
+{
+ "chapter": 15,
+ "title_sa": "नन्दाव्रतविधानं शिवस्तुतिकथनञ्च",
+ "title_hi": "नन्दा व्रत विधान और देवताओं की शिव स्तुति",
+ "title_en": "The Nanda Vow and the Gods' Hymn to Shiva",
+ "summary_hi": "ब्रह्मा और नारद दक्ष के घर बालिका सती से मिलते हैं और उन्हें आशीर्वाद देते हैं कि उन्हें वही अनुपम देव पति रूप में मिलें जो किसी अन्य पत्नी को ग्रहण नहीं करेंगे। यौवन में प्रवेश करने पर सती माता वीरिणी की अनुमति से शिव को पति रूप में पाने के लिए वर्ष भर नन्दा व्रत करती हैं और प्रत्येक मास विशेष तिथियों पर विविध सामग्री से शिव का पूजन करती हैं। व्रत पूर्ण होने पर वे शिव के ध्यान में लीन हो जाती हैं। विष्णु, ब्रह्मा, देवता और मुनि उनका तप देखकर उनकी प्रशंसा करते हैं, फिर कैलास जाकर शिव की विस्तृत स्तुति करते हैं और मौन होकर उनके सामने खड़े हो जाते हैं।",
+ "summary_en": "Brahma and Narada meet the young Sati in Daksha's house and bless her to win the peerless god who will never take another wife. As she reaches youth, Sati, with her mother Virini's permission, keeps the year-long Nanda vow to win Shiva, worshipping him on particular days of each month with various offerings. Completing the vow, she becomes absorbed in meditation on Shiva. Vishnu, Brahma, the gods and sages come to see her austerity and praise it, then go to Kailasa, offer Shiva a long hymn, and stand silent before him.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "अथैकदा पितुः पार्श्वे तिष्ठन्तीं तां सतीमहम् ।\nत्वया सह मुनेऽद्राक्षं सारभूतां त्रिलोकके ॥",
+   "hi": "हे मुने, फिर एक दिन तुम्हारे साथ मैंने तीनों लोकों की सार स्वरूपा सती को उनके पिता के पास खड़ी देखा।",
+   "en": "Then one day, O sage, together with you I saw Sati, the very essence of the three worlds, standing beside her father.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 2,
+   "sa": "पित्रा नमस्कृतं वीक्ष्य सत्कृतं त्वां च मां सती ।\nप्रणनाम मुदा भक्त्या लोकलीलानुसारिणी ॥",
+   "hi": "पिता को हमें नमस्कार करते और तुम्हारा तथा मेरा सत्कार करते देखकर, लोकरीति का अनुसरण करने वाली सती ने भी प्रसन्नता और भक्ति से प्रणाम किया।",
+   "en": "Seeing her father bow to us and honour you and me, Sati, following the ways of the world, also bowed with joy and devotion."
+  },
+  {
+   "n": 3,
+   "sa": "प्रणामान्ते सतीं वीक्ष्य दक्षदत्तशुभासने ।\nस्थितोऽहं नारद त्वं च विनतामहमागदम् ॥",
+   "hi": "हे नारद, प्रणाम के बाद दक्ष के दिए हुए शुभ आसन पर बैठे हुए मैंने और तुमने उस विनम्र सती को देखा, और मैंने कहा—",
+   "en": "After the obeisance, O Narada, seated on the auspicious seat Daksha had given us, you and I looked at the humble Sati, and I said:"
+  },
+  {
+   "n": 4,
+   "sa": "त्वामेव यः कामयते यं तु कामयसे सति ।\nतमाप्नुहि पतिं देवं सर्वज्ञं जगदीश्वरम् ॥",
+   "hi": "हे सती, जो केवल तुम्हें ही चाहते हैं और जिन्हें तुम चाहती हो, उन सर्वज्ञ जगदीश्वर देव को तुम पति रूप में प्राप्त करो।",
+   "en": "O Sati, may you win as your husband that god, the all-knowing Lord of the world, who desires you alone and whom you desire."
+  },
+  {
+   "n": 5,
+   "sa": "यो नान्यां जगृहे नापि गृह्णाति न ग्रहीष्यति ।\nजायां स ते पतिर्भूयादनन्यसदृशः शुभे ॥",
+   "hi": "हे शुभे, जिन्होंने न किसी अन्य स्त्री को पत्नी रूप में ग्रहण किया है, न करते हैं और न करेंगे, वे अनुपम देव तुम्हारे पति हों।",
+   "en": "O auspicious one, may he who has never taken, does not take, and never will take any other wife, he who has no equal, be your husband."
+  },
+  {
+   "n": 6,
+   "sa": "इत्युक्त्वा सुचिरं तां वै स्थित्वा दक्षालये पुनः ।\nविसृष्टौ तेन संयातौ स्वस्थानं तौ च नारद ॥",
+   "hi": "हे नारद, उससे ऐसा कहकर और दक्ष के घर में बहुत देर तक ठहरकर, उनसे विदा लेकर हम दोनों अपने स्थान को चले गए।",
+   "en": "Having said this to her and stayed a long while in Daksha's house, the two of us took leave of him and went to our own abode, O Narada."
+  },
+  {
+   "n": 7,
+   "sa": "दक्षोऽभवच्च सुप्रीतस्तदाकर्ण्य गतज्वरः ।\nआददे तनयां स्वां तां मत्वा हि परमेश्वरीम् ॥",
+   "hi": "यह सुनकर दक्ष अत्यन्त प्रसन्न और चिन्तामुक्त हो गए, और अपनी पुत्री को परमेश्वरी मानकर उसे हृदय से अपना लिया।",
+   "en": "Hearing this, Daksha was greatly pleased and freed from anxiety, and he embraced his daughter, knowing her to be the Supreme Goddess."
+  },
+  {
+   "n": 8,
+   "sa": "इत्थं विहारै रुचिरैः कौमारैर्भक्तवत्सला ।\nजहाववस्थां कौमारीं स्वेच्छाधृतनराकृतिः ॥",
+   "hi": "इस प्रकार अपनी इच्छा से मनुष्य रूप धारण करने वाली भक्तवत्सला देवी ने मनोहर बाल-क्रीड़ाओं के साथ अपनी कुमारावस्था बिताई।",
+   "en": "Thus, with charming childhood play, the Goddess who loves her devotees and had taken human form by her own will passed through her girlhood."
+  },
+  {
+   "n": 9,
+   "sa": "बाल्यं व्यतीत्य सा प्राप किञ्चिद्यौवनतां सती ।\nअतीव तपसाङ्गेन सर्वाङ्गेषु मनोहरा ॥",
+   "hi": "बाल्यावस्था बीतने पर सती ने कुछ यौवन प्राप्त किया; उनका शरीर अत्यन्त तेजस्वी था और वे सभी अंगों से मनोहर थीं।",
+   "en": "Leaving childhood behind, Sati entered early youth; her body glowed with radiance and she was lovely in every limb."
+  },
+  {
+   "n": 10,
+   "sa": "दक्षस्तां वीक्ष्य लोकेशः प्रोद्भिन्नान्तर्वयःस्थिताम् ।\nचिन्तयामास भर्गाय कथं दास्य इमां सुताम् ॥",
+   "hi": "लोकेश्वर दक्ष ने उसे यौवन में प्रवेश करती देखकर विचार किया कि मैं इस पुत्री को भर्ग (शिव) को कैसे दूँ।",
+   "en": "Daksha, lord of the world, seeing her blossoming into youth, pondered how he might give this daughter to Bharga."
+  },
+  {
+   "n": 11,
+   "sa": "अथ सापि स्वयं भर्गं प्राप्तुमैच्छत्तदान्वहम् ।\nपितुर्मनोगतिं ज्ञात्वा मातुर्निकटमागता ॥",
+   "hi": "तब सती भी प्रतिदिन स्वयं भर्ग को प्राप्त करने की इच्छा रखती थीं; पिता के मन की बात जानकर वे माता के पास आईं।",
+   "en": "Sati too longed day by day to win Bharga herself; knowing her father's mind, she came to her mother."
+  },
+  {
+   "n": 12,
+   "sa": "पप्रच्छाज्ञां तपोहेतोः शङ्करस्य विशालधीः ।\nमातुः शिवाथ वीरिण्याः सा सती परमेश्वरी ॥",
+   "hi": "विशाल बुद्धि वाली परमेश्वरी सती ने अपनी माता वीरिणी से शंकर के लिए तप करने की आज्ञा माँगी।",
+   "en": "Sati, the Supreme Goddess of vast understanding, asked her mother Virini for permission to perform austerities for Shankara."
+  },
+  {
+   "n": 13,
+   "sa": "ततः सती महेशानं पतिं प्राप्तुं दृढव्रता ।\nसा तमाराधयामास गृहे मातुरनुज्ञया ॥",
+   "hi": "तब महेश को पति रूप में पाने के लिए दृढ़ व्रत वाली सती ने माता की अनुमति से घर में ही उनकी आराधना की।",
+   "en": "Then Sati, firm in her vow to win Mahesha as her husband, worshipped him at home with her mother's consent."
+  },
+  {
+   "n": 14,
+   "sa": "आश्विने मासि नन्दायां तिथावानर्च भक्तितः ।\nगुडौदनैः सलवणैर्हरं नत्वा निनाय तम् ॥",
+   "hi": "आश्विन मास में नन्दा तिथि को उन्होंने भक्तिपूर्वक गुड़ मिले भात और नमक से हर का पूजन किया और उन्हें प्रणाम करते हुए वह दिन बिताया।",
+   "en": "In the month of Ashvina, on the Nanda tithi, she worshipped Hara with devotion, offering rice with jaggery and salt, and spent the day bowing to him."
+  },
+  {
+   "n": 15,
+   "sa": "कार्तिकस्य चतुर्दश्यामपूपैः पायसैरपि ।\nसमाकीर्णैः समाराध्य सस्मार परमेश्वरम् ॥",
+   "hi": "कार्तिक की चतुर्दशी को पुओं और प्रचुर खीर से भली-भाँति आराधना करके उन्होंने परमेश्वर का स्मरण किया।",
+   "en": "On the fourteenth day of Kartika, she worshipped the Supreme Lord with cakes and plentiful payasa and kept him in her remembrance."
+  },
+  {
+   "n": 16,
+   "sa": "मार्गशीर्षेऽसिताष्टम्यां सतिलैः सयवौदनैः ।\nपूजयित्वा हरं कीलैर्निनाय दिवसान् सती ॥",
+   "hi": "मार्गशीर्ष की कृष्ण अष्टमी को तिल, जौ-भात और कील नामक पकवान से हर का पूजन करके सती ने दिन बिताए।",
+   "en": "In Margashirsha, on the eighth day of the dark fortnight, Sati worshipped Hara with sesame, barley-rice and kila cakes, and so spent her days."
+  },
+  {
+   "n": 17,
+   "sa": "पौषे तु शुक्लसप्तम्यां कृत्वा जागरणं निशि ।\nअपूजयच्छिवं प्रातः कृशरान्नेन सा सती ॥",
+   "hi": "पौष की शुक्ल सप्तमी को रात में जागरण करके सती ने प्रातःकाल कृशरान्न (खिचड़ी) से शिव का पूजन किया।",
+   "en": "In Pausha, on the seventh day of the bright fortnight, she kept vigil through the night and at dawn worshipped Shiva with krishara."
+  },
+  {
+   "n": 18,
+   "sa": "माघे तु पौर्णमास्यां सा कृत्वा जागरणं निशि ।\nआर्द्रवस्त्रा नदीतीरेऽकरोच्छङ्करपूजनम् ॥",
+   "hi": "माघ की पूर्णिमा को रात में जागरण करके, गीले वस्त्र पहने हुए, उन्होंने नदी के तट पर शंकर का पूजन किया।",
+   "en": "On the full moon of Magha, she kept vigil through the night and, in wet garments, worshipped Shankara on the bank of a river."
+  },
+  {
+   "n": 19,
+   "sa": "तपस्यासितभूतायां कृत्वा जागरणं निशि ।\nविशेषतः समानर्च शैलूषैः सर्वयामसु ॥",
+   "hi": "फाल्गुन की कृष्ण चतुर्दशी को रात में जागरण करके उन्होंने रात्रि के सभी प्रहरों में बिल्वफलों से विशेष रूप से पूजन किया।",
+   "en": "In Phalguna, on the fourteenth of the dark fortnight, she kept vigil and worshipped him with special care with bilva fruits in every watch of the night."
+  },
+  {
+   "n": 20,
+   "sa": "चैत्रे शुक्लचतुर्दश्यां पलाशैर्दमनैः शिवम् ।\nअपूजयद्दिवारात्रौ संस्मरन् सा निनाय तम् ॥",
+   "hi": "चैत्र की शुक्ल चतुर्दशी को उन्होंने पलाश और दमनक के फूलों से दिन-रात शिव का पूजन किया और उनका स्मरण करते हुए वह समय बिताया।",
+   "en": "In Chaitra, on the fourteenth of the bright fortnight, she worshipped Shiva day and night with palasha and damanaka flowers, spending the time in remembrance of him."
+  },
+  {
+   "n": 21,
+   "sa": "माघशुक्लतृतीयायां तिलाहारयवौदनैः ।\nपूजयित्वा सती रुद्रं गव्यैर्मासं निनाय तम् ॥",
+   "hi": "माघ शुक्ल तृतीया को तिल का आहार लेकर और जौ-भात से रुद्र का पूजन करके सती ने वह मास गव्य पदार्थों पर रहकर बिताया।",
+   "en": "On the third of the bright fortnight of Magha, living on sesame and worshipping Rudra with barley-rice, Sati passed the month sustained on the products of the cow."
+  },
+  {
+   "n": 22,
+   "sa": "ज्येष्ठस्य पूर्णिमायां वै रात्रौ सम्पूज्य शङ्करम् ।\nवसनैर्बृहतीपुष्पैर्निराहारा निनाय तम् ॥",
+   "hi": "ज्येष्ठ की पूर्णिमा को रात में वस्त्रों और बृहती के फूलों से शंकर का पूजन करके उन्होंने निराहार रहकर वह समय बिताया।",
+   "en": "On the full moon of Jyeshtha, she worshipped Shankara at night with garments and brihati flowers, and spent the time fasting."
+  },
+  {
+   "n": 23,
+   "sa": "आषाढस्य चतुर्दश्यां शुक्लायां कृष्णवाससा ।\nबृहतीकुसुमैः पूजा रुद्रस्याकारि वै तथा ॥",
+   "hi": "आषाढ़ की शुक्ल चतुर्दशी को काला वस्त्र धारण करके उन्होंने बृहती के फूलों से उसी प्रकार रुद्र का पूजन किया।",
+   "en": "On the fourteenth of the bright fortnight of Ashadha, clad in a black garment, she likewise worshipped Rudra with brihati flowers."
+  },
+  {
+   "n": 24,
+   "sa": "श्रावणस्य सिताष्टम्यां चतुर्दश्यां च सा शिवम् ।\nयज्ञोपवीतैर्वासोभिः पवित्रैरप्यपूजयत् ॥",
+   "hi": "श्रावण की शुक्ल अष्टमी और चतुर्दशी को उन्होंने यज्ञोपवीत, वस्त्र और पवित्रकों से शिव का पूजन किया।",
+   "en": "On the eighth and the fourteenth of the bright fortnight of Shravana, she worshipped Shiva with sacred threads, garments and pavitra rings."
+  },
+  {
+   "n": 25,
+   "sa": "भाद्रे कृष्णत्रयोदश्यां पुष्पैर्नानाविधैः फलैः ।\nसम्पूज्य च चतुर्दश्यां चकार जलभोजनम् ॥",
+   "hi": "भाद्रपद की कृष्ण त्रयोदशी को अनेक प्रकार के फूलों और फलों से पूजन करके उन्होंने चतुर्दशी को केवल जल ग्रहण किया।",
+   "en": "On the thirteenth of the dark fortnight of Bhadrapada, she worshipped with flowers and fruits of many kinds, and on the fourteenth took only water."
+  },
+  {
+   "n": 26,
+   "sa": "नानाविधैः फलैः पुष्पैः सस्यैस्तत्कालसम्भवैः ।\nचक्रे सुनियताहारा जपन्मासे शिवार्चनम् ॥",
+   "hi": "उस-उस समय में उत्पन्न होने वाले अनेक प्रकार के फलों, फूलों और अन्नों से, संयमित आहार लेते हुए और जप करते हुए, उन्होंने प्रत्येक मास शिव का पूजन किया।",
+   "en": "With fruits, flowers and grains of every kind that each season brought, keeping a strictly regulated diet and chanting, she worshipped Shiva every month."
+  },
+  {
+   "n": 27,
+   "sa": "सर्वमासे सर्वदिने शिवार्चनरता सती ।\nदृढव्रताभवद्देवी स्वेच्छाधृतनराकृतिः ॥",
+   "hi": "अपनी इच्छा से मनुष्य रूप धारण करने वाली देवी सती सभी महीनों और सभी दिनों में शिव-पूजन में लीन रहकर दृढ़ व्रत वाली बनी रहीं।",
+   "en": "Every month and every day, devoted to the worship of Shiva, the Goddess Sati, who had taken human form by her own will, remained firm in her vow."
+  },
+  {
+   "n": 28,
+   "sa": "इत्थं नन्दाव्रतं कृत्स्नं समाप्य सुसमाहिता ।\nदध्यौ शिवं सती प्रेम्णा निश्चलाभूदनन्यधीः ॥",
+   "hi": "इस प्रकार सम्पूर्ण नन्दा व्रत को पूरा करके, पूर्णतः एकाग्र होकर, सती ने प्रेम से शिव का ध्यान किया और अनन्य मन से निश्चल हो गईं।",
+   "en": "Having thus completed the entire Nanda vow, fully composed, Sati meditated on Shiva with love and became still, her mind fixed on nothing else."
+  },
+  {
+   "n": 29,
+   "sa": "एतस्मिन्नन्तरे देवा मुनयश्चाखिला मुने ।\nविष्णुं मां च पुरस्कृत्य ययुर्द्रष्टुं सतीतपः ॥",
+   "hi": "हे मुने, इसी बीच सब देवता और समस्त मुनि विष्णु और मुझे आगे करके सती का तप देखने गए।",
+   "en": "Meanwhile, O sage, the gods and all the sages, placing Vishnu and me at their head, went to behold Sati's austerity."
+  },
+  {
+   "n": 30,
+   "sa": "दृष्टागत्य सती देवैर्मूर्ता सिद्धिरिवापरा ।\nशिवध्यानमहामग्ना सिद्धावस्थां गता तदा ॥",
+   "hi": "वहाँ पहुँचकर देवताओं ने सती को देखा, जो मानो दूसरी साकार सिद्धि थीं, शिव के ध्यान में गहराई से डूबी हुई और सिद्ध अवस्था को प्राप्त।",
+   "en": "Arriving there, the gods saw Sati, like another Siddhi in bodily form, deeply immersed in meditation on Shiva and established in the state of perfection."
+  },
+  {
+   "n": 31,
+   "sa": "चक्रुः सर्वे सुराः सत्यै मुदा साञ्जलयो नतिम् ।\nमुनयश्च नतस्कन्धा विष्ण्वाद्याः प्रीतमानसाः ॥",
+   "hi": "सब देवताओं ने हाथ जोड़कर प्रसन्नता से सती को प्रणाम किया, और विष्णु आदि तथा मुनियों ने भी प्रसन्न मन से कंधे झुकाकर नमस्कार किया।",
+   "en": "All the gods joyfully bowed to Sati with folded hands, and the sages, with Vishnu and the others, bowed their shoulders with glad hearts."
+  },
+  {
+   "n": 32,
+   "sa": "अथ सर्वे सुप्रसन्नाः विष्ण्वाद्याश्च सुरर्षयः ।\nप्रशशंसुस्तपस्तस्याः सत्यास्तस्मात्सविस्मयाः ॥",
+   "hi": "तब विष्णु आदि सभी देवता और ऋषि अत्यन्त प्रसन्न होकर विस्मय के साथ सती के उस तप की प्रशंसा करने लगे।",
+   "en": "Then all of them, Vishnu and the gods and seers, greatly pleased and filled with wonder, praised Sati's austerity."
+  },
+  {
+   "n": 33,
+   "sa": "ततः प्रणम्य तां देवीं पुनस्ते मुनयः सुराः ।\nजग्मुर्गिरिवरं सद्यः कैलासं शिववल्लभम् ॥",
+   "hi": "फिर उन देवी को पुनः प्रणाम करके वे मुनि और देवता तुरन्त शिव के प्रिय पर्वतश्रेष्ठ कैलास को गए।",
+   "en": "Then, bowing once more to the Goddess, the sages and gods went at once to Kailasa, the best of mountains, dear to Shiva."
+  },
+  {
+   "n": 34,
+   "sa": "सावित्रीसहितश्चाहं सह लक्ष्म्या मुदान्वितः ।\nवासुदेवोऽपि भगवाञ्जगामाथ हरान्तिकम् ॥",
+   "hi": "मैं सावित्री के साथ और भगवान वासुदेव भी लक्ष्मी के साथ प्रसन्न होकर हर के समीप गए।",
+   "en": "I, with Savitri, and the Lord Vasudeva too, with Lakshmi, joyfully went into the presence of Hara."
+  },
+  {
+   "n": 35,
+   "sa": "गत्वा तत्र प्रभुं दृष्ट्वा सुप्रणम्य ससम्भ्रमाः ।\nतुष्टुवुर्विविधैः स्तोत्रैः करौ बद्ध्वा विनम्रकाः ॥",
+   "hi": "वहाँ जाकर प्रभु के दर्शन करके सबने आदरपूर्वक भली-भाँति प्रणाम किया और विनम्र होकर हाथ जोड़े अनेक प्रकार के स्तोत्रों से उनकी स्तुति की।",
+   "en": "Arriving there and beholding the Lord, they bowed deeply in reverent haste and, with folded hands and humble hearts, praised him with many hymns."
+  },
+  {
+   "n": 36,
+   "sa": "नमो भगवते तुभ्यं यत एतच्चराचरम् ।\nपुरुषाय महेशाय परेशाय महात्मने ॥",
+   "hi": "हे भगवन्, आपको नमस्कार है, जिनसे यह चर-अचर जगत उत्पन्न हुआ है; उन पुरुष, महेश, परमेश्वर और महात्मा को नमस्कार है।",
+   "en": "Salutations to you, O Lord, from whom this moving and unmoving world has come; to the Purusha, to Mahesha, the Supreme Lord, the great Soul.",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 37,
+   "sa": "आदिबीजाय सर्वेषां चिद्रूपाय पराय च ।\nब्रह्मणे निर्विकाराय प्रकृतेः पुरुषस्य च ॥",
+   "hi": "जो सबके आदि बीज हैं, चैतन्य स्वरूप हैं, परम हैं, निर्विकार ब्रह्म हैं और प्रकृति तथा पुरुष के भी मूल हैं, उन्हें नमस्कार है।",
+   "en": "To the primal seed of all, whose form is consciousness, the supreme, the changeless Brahman, the source of both Prakriti and Purusha."
+  },
+  {
+   "n": 38,
+   "sa": "य इदं प्रतिपच्येदं येनेदं विचकास्ति हि ।\nयस्मादिदं यतश्चेदं यस्येदं त्वं च यत्रतः ॥",
+   "hi": "जिसमें यह जगत स्थित है, जिससे यह प्रकाशित होता है, जिससे यह उत्पन्न होता है, जिसके द्वारा यह है, जिसका यह है और जिसमें यह लीन होता है — वह आप ही हैं।",
+   "en": "That in which this world rests, by which it shines, from which it arises, through which it exists, to which it belongs, and into which it returns — that is you."
+  },
+  {
+   "n": 39,
+   "sa": "योऽस्मात्परस्माच्च परो निर्विकारी महाप्रभुः ।\nईक्षते यः स्वात्मनीदं तं नताः स्म स्वयम्भुवम् ॥",
+   "hi": "जो इस (कार्य) से और उस (कारण) से भी परे हैं, निर्विकार महाप्रभु हैं, जो अपनी आत्मा में ही इस जगत को देखते हैं, उन स्वयम्भू को हम नमस्कार करते हैं।",
+   "en": "He who is beyond this and beyond even the beyond, the changeless great Lord, who beholds this world within his own Self — to that Self-born one we bow."
+  },
+  {
+   "n": 40,
+   "sa": "अविद्धदृक् परः साक्षी सर्वात्मानेकरूपधृक् ।\nआत्मभूतः परब्रह्म तपन्तं शरणं गताः ॥",
+   "hi": "जिनकी दृष्टि कहीं बाधित नहीं होती, जो परम साक्षी हैं, सबकी आत्मा हैं, अनेक रूप धारण करते हैं, जो अन्तरात्मा और परब्रह्म हैं, उन प्रकाशमान प्रभु की हम शरण में आए हैं।",
+   "en": "We take refuge in the radiant one, whose vision is unobstructed, the supreme witness, the Self of all who bears many forms, the inner Self, the Supreme Brahman."
+  },
+  {
+   "n": 41,
+   "sa": "न यस्य देवा ऋषयः सिद्धाश्च न विदुः पदम् ।\nकः पुनर्जन्तुरपरो ज्ञातुमर्हति वेदितुम् ॥",
+   "hi": "जिनके स्वरूप को देवता, ऋषि और सिद्ध भी नहीं जानते, उसे कोई अन्य प्राणी कैसे जान सकता है?",
+   "en": "Your true state is unknown even to the gods, the sages and the siddhas; how then could any other creature come to know it?"
+  },
+  {
+   "n": 42,
+   "sa": "दिदृक्षवो यस्य पदं मुक्तसङ्गाः सुसाधवः ।\nचरितं सुगतिर्नस्त्वं सलोकव्रतमव्रणम् ॥",
+   "hi": "आसक्ति से मुक्त श्रेष्ठ साधु जिनके स्वरूप के दर्शन की इच्छा करते हैं, जिनका चरित्र और व्रत निर्दोष है, वे आप ही हमारी उत्तम गति हैं।",
+   "en": "The holy ones, free from all attachment, long to behold your state; you, whose conduct and vows are without flaw, are our true goal."
+  },
+  {
+   "n": 43,
+   "sa": "त्वज्जन्मादिविकारा नो विद्यन्ते केऽपि दुःखदाः ।\nतथापि मायया त्वं हि गृह्णासि कृपया च तान् ॥",
+   "hi": "आप में जन्म आदि दुःख देने वाले कोई विकार नहीं हैं, फिर भी आप माया से और कृपा करके उन्हें ग्रहण करते हैं।",
+   "en": "In you there are none of the sorrowful changes such as birth; yet through your maya and out of compassion you take them on."
+  },
+  {
+   "n": 44,
+   "sa": "तस्मै नमः परेशाय तुभ्यमाश्चर्यकर्मणे ।\nनमो गिरां विदूराय ब्रह्मणे परमात्मने ॥",
+   "hi": "उन परमेश्वर, आश्चर्यमय कर्म करने वाले आपको नमस्कार है। वाणी से अत्यन्त दूर रहने वाले ब्रह्म और परमात्मा को नमस्कार है।",
+   "en": "Salutations to you, the Supreme Lord of wondrous deeds; salutations to Brahman, the Supreme Self, far beyond the reach of words."
+  },
+  {
+   "n": 45,
+   "sa": "अरूपायोरुरूपाय परायानन्तशक्तये ।\nत्रिलोकपतये सर्वसाक्षिणे सर्वगाय च ॥",
+   "hi": "जो रूपरहित होकर भी विशाल रूप वाले हैं, परम हैं, अनन्त शक्ति वाले हैं, तीनों लोकों के स्वामी, सबके साक्षी और सर्वव्यापी हैं, उन्हें नमस्कार है।",
+   "en": "To the formless one of vast forms, the supreme one of infinite power, the lord of the three worlds, the witness of all, the all-pervading."
+  },
+  {
+   "n": 46,
+   "sa": "नम आत्मप्रदीपाय निर्वाणसुखसम्पदे ।\nज्ञानात्मने नमस्तेऽस्तु व्यापकायेश्वराय च ॥",
+   "hi": "आत्मा को प्रकाशित करने वाले दीपक और निर्वाण-सुख की सम्पत्ति स्वरूप को नमस्कार है। ज्ञानस्वरूप, सर्वव्यापक ईश्वर, आपको नमस्कार है।",
+   "en": "Salutations to the lamp that illumines the Self, the treasure of the bliss of liberation; salutations to you, whose nature is knowledge, the all-pervading Lord."
+  },
+  {
+   "n": 47,
+   "sa": "नैष्कर्म्येण सुलभ्याय कैवल्यपतये नमः ।\nपुरुषाय परेशाय नमस्ते सर्वदाय च ॥",
+   "hi": "जो नैष्कर्म्य (कर्मत्याग) से सहज प्राप्त होते हैं, उन कैवल्य के स्वामी को नमस्कार है। सब कुछ देने वाले परमेश्वर पुरुष, आपको नमस्कार है।",
+   "en": "Salutations to the lord of liberation, easily reached through freedom from action; salutations to you, the Purusha, the Supreme Lord, the giver of all."
+  },
+  {
+   "n": 48,
+   "sa": "क्षेत्रज्ञायात्मरूपाय सर्वप्रत्ययहेतवे ॥",
+   "hi": "क्षेत्रज्ञ, आत्मस्वरूप और समस्त प्रतीतियों के कारण को नमस्कार है।",
+   "en": "To the knower of the field, whose form is the Self, the cause of all perception."
+  },
+  {
+   "n": 49,
+   "sa": "सर्वाध्यक्षाय महते मूलप्रकृतये नमः ।\nपुरुषाय परेशाय नमस्ते सर्वदाय च ॥",
+   "hi": "सबके अध्यक्ष, महान और मूल प्रकृति स्वरूप को नमस्कार है। सब कुछ देने वाले परमेश्वर पुरुष, आपको नमस्कार है।",
+   "en": "Salutations to the overseer of all, the great one, the primordial Prakriti; salutations to you, the Purusha, the Supreme Lord, the giver of all."
+  },
+  {
+   "n": 50,
+   "sa": "त्रिनेत्रायेषुवक्त्राय सदाभासाय ते नमः ।\nसर्वेन्द्रियगुणद्रष्ट्रे निष्कारण नमोऽस्तु ते ॥",
+   "hi": "तीन नेत्रों वाले, पाँच मुखों वाले, सदा प्रकाशमान आपको नमस्कार है। सब इन्द्रियों और गुणों के द्रष्टा, हे कारणरहित, आपको नमस्कार है।",
+   "en": "Salutations to you, three-eyed and five-faced, ever shining; salutations to you, O causeless one, the seer of all the senses and their qualities."
+  },
+  {
+   "n": 51,
+   "sa": "त्रिलोककारणायाथापवर्गाय नमो नमः ।\nअपवर्गप्रदायाशु शरणागततारिणे ॥",
+   "hi": "तीनों लोकों के कारण और स्वयं मोक्ष स्वरूप को बार-बार नमस्कार है। शीघ्र मोक्ष देने वाले और शरणागतों को तारने वाले को नमस्कार है।",
+   "en": "Salutations again and again to the cause of the three worlds and to liberation itself; to the one who swiftly grants liberation and carries across all who seek refuge."
+  },
+  {
+   "n": 52,
+   "sa": "सर्वाम्नायागमानां चोदधये परमेष्ठिने ।\nपरायणाय भक्तानां गुणानां च नमोऽस्तु ते ॥",
+   "hi": "समस्त वेदों और आगमों के सागर, परमेष्ठी, भक्तों के और गुणों के परम आश्रय, आपको नमस्कार है।",
+   "en": "Salutations to you, the ocean of all the Vedas and Agamas, the highest one, the final refuge of devotees and of the gunas."
+  },
+  {
+   "n": 53,
+   "sa": "नमो गुणारणिच्छन्नचिदूष्माय महेश्वर ।\nमूढदुष्प्राप्तरूपाय ज्ञानिहृद्वासिने सदा ॥",
+   "hi": "हे महेश्वर, गुणरूपी अरणि में छिपी चैतन्य-अग्नि वाले, मूढ़ों के लिए दुर्लभ रूप वाले और सदा ज्ञानियों के हृदय में वास करने वाले, आपको नमस्कार है।",
+   "en": "Salutations, O Maheshvara, whose fire of consciousness lies hidden in the kindling-wood of the gunas, whose form is hard for the deluded to reach, who ever dwells in the hearts of the wise."
+  },
+  {
+   "n": 54,
+   "sa": "पशुपाशविमोक्षाय भक्तसन्मुक्तिदाय च ।\nस्वप्रकाशाय नित्यायाव्ययायाजस्रसंविदे ॥",
+   "hi": "पशुओं (जीवों) को पाश से मुक्त करने वाले, भक्तों को सच्ची मुक्ति देने वाले, स्वयंप्रकाश, नित्य, अविनाशी और निरन्तर चेतना स्वरूप को नमस्कार है।",
+   "en": "To the one who frees bound souls from their fetters and grants true liberation to devotees, the self-luminous, eternal, imperishable, of unceasing awareness."
+  },
+  {
+   "n": 55,
+   "sa": "प्रत्यग्द्रष्टेऽविकाराय परमैश्वर्यधारिणे ।\nयं भजन्ति चतुर्वर्गं कामयन्तीष्टसद्गतिम् ॥\nसोऽभूदकरुणस्त्वं नः प्रसन्नो भव ते नमः ॥",
+   "hi": "अन्तर्द्रष्टा, निर्विकार, परम ऐश्वर्य धारण करने वाले, जिनका लोग चारों पुरुषार्थों के लिए भजन करते हैं और जिनसे अभीष्ट सद्गति की कामना करते हैं — वे आप, जो हमारे प्रति करुणारहित से हो गए हैं, प्रसन्न हों; आपको नमस्कार है।",
+   "en": "To the inner witness, the changeless, the bearer of supreme sovereignty, whom people worship for the four aims of life and from whom they seek the good end they desire — you who have seemed without compassion towards us, be gracious; salutations to you."
+  },
+  {
+   "n": 56,
+   "sa": "एकान्तिनः कञ्चनार्थं भक्ता वाञ्छन्ति यस्य न ।\nकेवलं चरितं ते ते गायन्ति परमङ्गलम् ॥",
+   "hi": "आपके एकनिष्ठ भक्त आपसे किसी भी वस्तु की इच्छा नहीं करते; वे केवल आपके परम मंगलमय चरित्र का गान करते हैं।",
+   "en": "Your single-minded devotees seek nothing whatever from you; they only sing of your supremely auspicious deeds."
+  },
+  {
+   "n": 57,
+   "sa": "अक्षरं परमं ब्रह्म तमव्यक्ताकृतिं विभुम् ।\nअध्यात्मयोगगम्यं त्वां परिपूर्णं स्तुमो वयम् ॥",
+   "hi": "अक्षर, परम ब्रह्म, अव्यक्त आकार वाले, सर्वव्यापी, अध्यात्मयोग से प्राप्त होने वाले, परिपूर्ण आपकी हम स्तुति करते हैं।",
+   "en": "We praise you, the imperishable, the Supreme Brahman, of unmanifest form, all-pervading, reached through the yoga of the Self, wholly complete."
+  },
+  {
+   "n": 58,
+   "sa": "अतीन्द्रियमनाधारं सर्वाधारमहेतुकम् ।\nअनन्तमाद्यं सूक्ष्मं त्वां प्रणमामोऽखिलेश्वरम् ॥",
+   "hi": "इन्द्रियों से परे, निराधार, सबके आधार, कारणरहित, अनन्त, आदि, सूक्ष्म और अखिलेश्वर आपको हम प्रणाम करते हैं।",
+   "en": "We bow to you, beyond the senses, without support yet the support of all, without cause, infinite, primal, subtle, the Lord of all."
+  },
+  {
+   "n": 59,
+   "sa": "हर्यादयोऽखिला देवास्तथा लोकाश्चराचराः ।\nनामरूपविभेदेन फल्ग्व्या च कलया कृताः ॥",
+   "hi": "हरि आदि सभी देवता तथा चर-अचर सभी लोक नाम और रूप के भेद से आपकी एक अत्यन्त छोटी कला द्वारा रचे गए हैं।",
+   "en": "Hari and all the gods, and all the worlds of moving and unmoving beings, have been fashioned by a tiny fraction of you, distinguished by name and form."
+  },
+  {
+   "n": 60,
+   "sa": "यथार्चिषोऽग्नेः सवितुर्यान्ति निर्यान्ति वासकृत् ।\nगभस्तयस्तथायं वै प्रवाहो गौण उच्यते ॥",
+   "hi": "जैसे अग्नि से लपटें और सूर्य से किरणें बार-बार निकलती और लौटती हैं, वैसे ही यह (सृष्टि का) प्रवाह गौण कहा जाता है।",
+   "en": "Just as flames from a fire and rays from the sun go forth and return again and again, so this stream of creation is called secondary."
+  },
+  {
+   "n": 61,
+   "sa": "न त्वं देवोऽसुरो मर्त्यो न तिर्यङ् न द्विजः प्रभो ।\nन स्त्री न षण्ढो न पुमान्सदसन्न च किञ्चन ॥",
+   "hi": "हे प्रभो, आप न देवता हैं, न असुर, न मनुष्य, न पशु-पक्षी और न द्विज; न स्त्री हैं, न नपुंसक, न पुरुष; न सत् हैं, न असत्, न कुछ और।",
+   "en": "O Lord, you are neither god nor asura nor mortal, neither beast nor twice-born; neither woman nor eunuch nor man; neither being nor non-being, nor anything at all."
+  },
+  {
+   "n": 62,
+   "sa": "निषेधशेषः सर्वं त्वं विश्वकृद्विश्वपालकः ।\nविश्वलयकृद्विश्वात्मा प्रणताः स्मः तमीश्वरम् ॥",
+   "hi": "सबका निषेध करने पर जो शेष रहता है वह आप हैं, और सब कुछ भी आप ही हैं। विश्व के रचयिता, पालक, संहारक और विश्वात्मा उन ईश्वर को हम प्रणाम करते हैं।",
+   "en": "You are what remains when all is negated, and you are everything; to that Lord, maker, preserver and dissolver of the universe, the Self of the universe, we bow."
+  },
+  {
+   "n": 63,
+   "sa": "योगरन्धितकर्माणो यं प्रपश्यन्ति योगिनः ।\nयोगसम्भाविते चित्ते योगेशं त्वां नता वयम् ॥",
+   "hi": "योग द्वारा जिनके कर्म दग्ध हो चुके हैं, वे योगी योग से शुद्ध हुए चित्त में जिनका दर्शन करते हैं, उन योगेश्वर आपको हम नमस्कार करते हैं।",
+   "en": "Yogis whose karma has been burnt away by yoga behold you in minds refined by yoga; to you, the Lord of yoga, we bow."
+  },
+  {
+   "n": 64,
+   "sa": "नमोऽस्तु तेऽसह्यवेग शक्तित्रय त्रयीमय ।\nनमः प्रसन्नपालाय नमस्ते भूरिशक्तये ॥",
+   "hi": "हे असह्य वेग वाले, तीन शक्तियों वाले, त्रयी (तीनों वेदों) स्वरूप, आपको नमस्कार है। शरणागतों के रक्षक को नमस्कार है, अपार शक्ति वाले आपको नमस्कार है।",
+   "en": "Salutations to you of irresistible force, of threefold power, embodiment of the three Vedas; salutations to the protector of those who come to you; salutations to you of boundless power."
+  },
+  {
+   "n": 65,
+   "sa": "कदिन्द्रियाणां दुर्गेशानवाप्य परवर्त्मने ।\nभक्तोद्धाररतायाथ नमस्ते गूढवर्चसे ॥",
+   "hi": "दुष्ट इन्द्रियों वाले जिन्हें प्राप्त नहीं कर सकते, जिनका मार्ग परे है, जो भक्तों के उद्धार में लगे रहते हैं, उन गूढ़ तेज वाले आपको नमस्कार है।",
+   "en": "Salutations to you of hidden splendour, unattainable by those ruled by wayward senses, whose path lies beyond, ever intent on uplifting your devotees."
+  },
+  {
+   "n": 66,
+   "sa": "यच्छक्त्याहन्धियात्मानं हन्त वेद न मूढधीः ।\nतं दुरत्ययमाहात्म्यं त्वां नताः स्मो महाप्रभुम् ॥",
+   "hi": "अहो, जिनकी शक्ति से अहंबुद्धि के कारण मूढ़ जीव अपनी आत्मा को नहीं जानता, उन दुर्लंघ्य महिमा वाले महाप्रभु आपको हम नमस्कार करते हैं।",
+   "en": "Alas, by whose power the deluded one, through the sense of 'I', does not know his own Self — to you, the great Lord of insurmountable glory, we bow."
+  },
+  {
+   "n": 67,
+   "sa": "इति स्तुत्वा महादेवं सर्वे विष्ण्वादिकाः सुराः ।\nतूष्णीमासन्प्रभोरग्रे सद्भक्तिनतकन्धराः ॥",
+   "hi": "इस प्रकार महादेव की स्तुति करके विष्णु आदि सभी देवता सच्ची भक्ति से गर्दन झुकाए प्रभु के सामने मौन खड़े रहे।",
+   "en": "Having thus praised Mahadeva, all the gods led by Vishnu stood silent before the Lord, their heads bowed in true devotion.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

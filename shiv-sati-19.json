@@ -1,0 +1,522 @@
+{
+ "chapter": 19,
+ "title_sa": "शिवलीलावर्णनम्",
+ "title_hi": "विवाह में ब्रह्मा का मोह और शिव का क्रोध",
+ "title_en": "Brahma's Delusion at the Wedding",
+ "summary_hi": "कन्यादान के बाद दक्ष उपहार देते हैं। विष्णु शिव और सती की स्तुति करते हैं और प्रार्थना करते हैं कि जो सती को कामभाव से देखे, शिव उसका वध करें; शिव स्वीकार करते हैं। विवाह-यज्ञ में अग्नि की प्रदक्षिणा के समय शिव की माया से मोहित ब्रह्मा सती के प्रति कामातुर हो जाते हैं, धुआँ उत्पन्न करके उनका मुख देखते हैं और उनका वीर्य स्खलित हो जाता है। शिव क्रोधित होकर त्रिशूल उठाते हैं। देवता, मुनि और दक्ष उन्हें रोकने का प्रयत्न करते हैं। अन्त में विष्णु समझाते हैं कि ब्रह्मा, विष्णु और शिव एक ही परमात्मा के अंश हैं, अतः ब्रह्मा शिव से भिन्न नहीं। यह सुनकर शिव प्रसन्न होते हैं और ब्रह्मा का वध नहीं करते।",
+ "summary_en": "After giving his daughter in marriage, Daksha bestows gifts. Vishnu praises Shiva and Sati and asks Shiva to slay anyone who looks upon Sati with desire; Shiva agrees. During the circumambulation of the sacred fire, Brahma, deluded by Shiva's maya, is overcome by desire for Sati, creates smoke to glimpse her face, and his seed falls. Enraged, Shiva raises his trident to kill him. The gods, sages and Daksha try to restrain him. Finally Vishnu explains that Brahma, Vishnu and Shiva are portions of the one Supreme Self, so Brahma is not separate from Shiva. Pleased, Shiva spares Brahma.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "कृत्वा दक्षः सुतादानं यौतकं विविधं ददौ ।\nहराय सुप्रसन्नश्च द्विजेभ्यो विविधं धनम् ॥",
+   "hi": "कन्यादान करके अत्यन्त प्रसन्न दक्ष ने हर को अनेक प्रकार के दहेज के उपहार दिए और ब्राह्मणों को भी विविध धन दिया।",
+   "en": "Having given away his daughter, Daksha, greatly pleased, bestowed many wedding gifts upon Hara and gave various riches to the brahmins.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 2,
+   "sa": "अथ शम्भुमुपागत्य समुत्थाय कृताञ्जलिः ।\nसार्धं कमलया चेदमुवाच गरुडध्वजः ॥",
+   "hi": "तब गरुड़ध्वज विष्णु लक्ष्मी के साथ उठकर शम्भु के पास आए और हाथ जोड़कर यह बोले।",
+   "en": "Then Vishnu, whose banner bears Garuda, rose with Lakshmi, approached Shambhu with folded hands, and said:"
+  },
+  {
+   "n": 3,
+   "sa": "देवदेव महादेव करुणासागर प्रभो ।\nत्वं पिता जगतां तात सती माताखिलस्य च ॥",
+   "hi": "हे देवदेव, हे महादेव, हे करुणासागर प्रभो! हे तात, आप जगत के पिता हैं और सती सबकी माता हैं।",
+   "en": "O God of gods, Mahadeva, ocean of compassion, Lord! Dear one, you are the father of the worlds, and Sati is the mother of all.",
+   "speaker_sa": "विष्णुरुवाच",
+   "speaker_hi": "विष्णु ने कहा",
+   "speaker_en": "Vishnu said"
+  },
+  {
+   "n": 4,
+   "sa": "युवां लीलावतारौ वै सतां क्षेमाय सर्वदा ।\nखलानां निग्रहार्थाय श्रुतिरेषा सनातनी ॥",
+   "hi": "आप दोनों सदा सज्जनों के कल्याण और दुष्टों के दमन के लिए लीला से अवतार लेते हैं — यही सनातन श्रुति है।",
+   "en": "You two take form in play, always for the welfare of the good and the restraint of the wicked — this is the eternal teaching of the Veda."
+  },
+  {
+   "n": 5,
+   "sa": "स्निग्धनीलाञ्जनश्यामशोभया शोभसे हर ।\nदाक्षायण्या यथा चाहं प्रतिलोमेन पद्मया ॥",
+   "hi": "हे हर, आप दाक्षायणी की चिकने नीले अंजन जैसी श्यामल शोभा से सुशोभित हैं, जैसे मैं इसके विपरीत पद्मा (लक्ष्मी) से सुशोभित होता हूँ।",
+   "en": "O Hara, you shine beside Dakshayani, dark and lovely as glossy blue collyrium, just as I, in the reverse way, shine beside the fair Padma."
+  },
+  {
+   "n": 6,
+   "sa": "देवानां वा नृणां रक्षां कुरु सत्यानया सताम् ।\nसंसारसारिणां शम्भो मङ्गलं सर्वदा तथा ॥",
+   "hi": "हे शम्भो, इन सती के साथ देवताओं, मनुष्यों और सज्जनों की रक्षा कीजिए, और संसार में विचरने वालों का सदा मंगल कीजिए।",
+   "en": "O Shambhu, together with Sati protect the gods, men and the good, and ever bring blessings to those who wander in the world."
+  },
+  {
+   "n": 7,
+   "sa": "य एनां साभिलाषो वै दृष्ट्वा श्रुत्वाथवा भवेत् ।\nतं हन्याः सर्वभूतेश विज्ञप्तिरिति मे प्रभो ॥",
+   "hi": "हे सर्वभूतेश्वर प्रभो, जो कोई इन्हें देखकर या इनके विषय में सुनकर कामभाव से युक्त हो, उसका आप वध करें — यह मेरी विनती है।",
+   "en": "O Lord of all beings, whoever, seeing her or hearing of her, is filled with desire for her — slay him. This is my request, O Lord."
+  },
+  {
+   "n": 8,
+   "sa": "इति श्रुत्वा वचो विष्णोर्विहस्य परमेश्वरः ।\nएवमस्त्विति सर्वज्ञः प्रोवाच मधुसूदनम् ॥",
+   "hi": "विष्णु के ये वचन सुनकर सर्वज्ञ परमेश्वर ने हँसकर मधुसूदन से कहा — ऐसा ही हो।",
+   "en": "Hearing Vishnu's words, the all-knowing Supreme Lord laughed and said to Madhusudana, 'So be it.'",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 9,
+   "sa": "स्वस्थानं हरिरागत्य स्थित आसीन्मुनीश्वर ।\nउत्सवं कारयामास जुगोप चरितं च तत् ॥",
+   "hi": "हे मुनीश्वर, हरि अपने स्थान पर लौटकर बैठ गए; उन्होंने उत्सव कराया और उस बात को गुप्त रखा।",
+   "en": "O lord of sages, Hari returned to his place and remained there; he had the festivities carried on and kept that matter secret."
+  },
+  {
+   "n": 10,
+   "sa": "अहं देवीं समागत्य गृह्योक्तविधिनाखिलम् ।\nअग्निकार्यं यथोद्दिष्टमकार्षं च सुविस्तरम् ॥",
+   "hi": "मैंने देवी के पास आकर गृह्यसूत्रों में कही गई विधि के अनुसार, जैसा निर्दिष्ट था, सम्पूर्ण अग्निकार्य विस्तार से सम्पन्न किया।",
+   "en": "I came to the Goddess and performed the entire fire ritual in full detail, as prescribed by the rules of the Grihya texts."
+  },
+  {
+   "n": 11,
+   "sa": "ततः शिवा शिवश्चैव यथाविधि प्रहृष्टवत् ।\nअग्नेः प्रदक्षिणं चक्रे मदाचार्यद्विजाज्ञया ॥",
+   "hi": "तब मुझ आचार्य और ब्राह्मणों की आज्ञा से शिवा और शिव ने प्रसन्न होकर विधिपूर्वक अग्नि की प्रदक्षिणा की।",
+   "en": "Then, at the bidding of me, the officiating priest, and of the brahmins, Shivaa and Shiva joyfully circled the fire according to the rite."
+  },
+  {
+   "n": 12,
+   "sa": "तदा महोत्सवस्तत्राद्भुतोऽभूद् द्विजसत्तम ।\nसर्वेषां सुखदं वाद्यं गीतनृत्यपुरःसरम् ॥",
+   "hi": "हे द्विजश्रेष्ठ, तब वहाँ अद्भुत महोत्सव हुआ, जिसमें गीत और नृत्य के साथ सबको सुख देने वाले वाद्य बजे।",
+   "en": "Then, O best of brahmins, a wondrous great festival took place there, with music delightful to all, accompanied by song and dance."
+  },
+  {
+   "n": 13,
+   "sa": "तदानीमद्भुतं तत्र चरितं समभूदति ।\nसुविस्मयकरं तात तच्छृणु त्वं वदामि ते ॥",
+   "hi": "हे तात, उसी समय वहाँ एक अत्यन्त अद्भुत और विस्मयकारी घटना हुई; उसे सुनो, मैं तुम्हें बताता हूँ।",
+   "en": "At that time, dear son, a most extraordinary and astonishing event took place there; listen, and I will tell you."
+  },
+  {
+   "n": 14,
+   "sa": "दुर्ज्ञेया शाम्भवी माया तया सम्मोहितं जगत् ।\nसचराचरमत्यन्तं सदेवासुरमानुषम् ॥",
+   "hi": "शम्भु की माया को जानना कठिन है; उससे देवता, असुर और मनुष्यों सहित सम्पूर्ण चर-अचर जगत अत्यन्त मोहित है।",
+   "en": "Shambhu's maya is hard to fathom; by it the whole world, moving and unmoving, with its gods, asuras and men, is utterly deluded."
+  },
+  {
+   "n": 15,
+   "sa": "योऽहं शम्भुं मोहयितुं पुरैच्छं कपटेन ह ।\nमां च तं शङ्करस्तात मोहयामास लीलया ॥",
+   "hi": "हे तात, मैं, जिसने पहले कपट से शम्भु को मोहित करना चाहा था, मुझे ही शंकर ने लीलापूर्वक मोहित कर दिया।",
+   "en": "I, who once sought to delude Shambhu by deceit — it was me, dear son, whom Shankara deluded in his play."
+  },
+  {
+   "n": 16,
+   "sa": "इच्छेत्परापकारं यः स तस्यैव भवेद् ध्रुवम् ।\nइति मत्वापकारं नो कुर्यादन्यस्य पूरुषः ॥",
+   "hi": "जो दूसरे का अपकार चाहता है, वह अपकार निश्चय ही उसी पर आ पड़ता है; ऐसा मानकर मनुष्य को किसी दूसरे का अहित नहीं करना चाहिए।",
+   "en": "Whoever wishes harm to another, that harm surely falls upon himself; knowing this, a man should do no harm to another."
+  },
+  {
+   "n": 17,
+   "sa": "प्रदक्षिणां प्रकुर्वन्त्या वह्नेः सत्याः पदद्वयम् ।\nआविर्बभूव वसनात्तदद्राक्षमहं मुने ॥",
+   "hi": "हे मुने, अग्नि की प्रदक्षिणा करती हुई सती के दोनों चरण वस्त्र के नीचे से प्रकट हुए, और मैंने उन्हें देखा।",
+   "en": "As Sati circled the fire, her two feet appeared from beneath her garment, O sage, and I saw them."
+  },
+  {
+   "n": 18,
+   "sa": "मदनाविष्टचेताश्च भूत्वाङ्गानि व्यलोकयम् ।\nअहं सत्या द्विजश्रेष्ठ शिवमायाविमोहितः ॥",
+   "hi": "हे द्विजश्रेष्ठ, शिव की माया से मोहित होकर, काम से आविष्ट चित्त वाला होकर मैंने सती के अंगों को देखा।",
+   "en": "O best of brahmins, deluded by Shiva's maya, my mind seized by desire, I gazed upon the limbs of Sati."
+  },
+  {
+   "n": 19,
+   "sa": "यथा यथाहं रम्याणि व्यैक्षमङ्गानि कौतुकात् ।\nसत्या बभूव संहृष्टः कामार्तो हि तथा तथा ॥",
+   "hi": "जैसे-जैसे मैं कौतूहल से सती के सुन्दर अंगों को देखता गया, वैसे-वैसे मैं अत्यन्त उत्तेजित और कामपीड़ित होता गया।",
+   "en": "The more I gazed out of curiosity at Sati's lovely limbs, the more aroused and stricken with desire I became."
+  },
+  {
+   "n": 20,
+   "sa": "अहमेवं तथा दृष्ट्वा दक्षजां च पतिव्रताम् ।\nस्मराविष्टमना वक्त्रं द्रष्टुकामोऽभवं मुने ॥",
+   "hi": "हे मुने, दक्षपुत्री पतिव्रता सती को इस प्रकार देखकर, काम से आविष्ट मन वाला मैं उनका मुख देखने को उत्सुक हो उठा।",
+   "en": "Seeing Daksha's devoted daughter in this way, O sage, my mind possessed by Kama, I longed to see her face."
+  },
+  {
+   "n": 21,
+   "sa": "न शम्भोर्लज्जया वक्त्रं प्रत्यक्षं च विलोकितम् ।\nन च सा लज्जयाविष्टा करोति प्रकटं मुखम् ॥",
+   "hi": "शम्भु के संकोच से मैं उनका मुख प्रत्यक्ष नहीं देख सका, और वे भी लज्जा से युक्त होने के कारण अपना मुख प्रकट नहीं करती थीं।",
+   "en": "Out of shame before Shambhu I could not look at her face openly, and she, overcome with modesty, did not reveal it."
+  },
+  {
+   "n": 22,
+   "sa": "ततस्तद्दर्शनार्थाय सदुपायं विचारयन् ।\nधूम्रघोरेण कामार्तोऽकार्षं तच्च ततः परम् ॥",
+   "hi": "तब उसे देखने के लिए उपाय सोचते हुए, कामपीड़ित मैंने घने धुएँ के द्वारा आगे यह किया।",
+   "en": "Then, pondering a way to see it, tormented by desire, I next contrived this by means of thick smoke."
+  },
+  {
+   "n": 23,
+   "sa": "आर्द्रेन्धनानि भूरीणि क्षिप्त्वा तत्र विभावसौ ।\nस्वल्पाज्याहुतिविन्यासादार्द्रद्रव्योद्भवस्तथा ॥",
+   "hi": "मैंने उस अग्नि में बहुत-सा गीला ईंधन डाला और थोड़ी-सी घी की आहुति दी, जिससे गीली वस्तुओं से (धुआँ) उठा।",
+   "en": "I threw a great deal of wet fuel into the fire and offered only a little ghee, so that smoke rose from the damp material."
+  },
+  {
+   "n": 24,
+   "sa": "प्रादुर्भूतस्ततो धूमो भूयांस्तत्र समन्ततः ।\nतादृग् येन तमोभूतं वेदीभूमिविनिर्मितम् ॥",
+   "hi": "तब वहाँ चारों ओर इतना घना धुआँ उत्पन्न हुआ कि वेदी की भूमि अन्धकारमय हो गई।",
+   "en": "Then dense smoke arose all around, so thick that the ground of the altar was plunged into darkness."
+  },
+  {
+   "n": 25,
+   "sa": "ततो धूमाकुले नेत्रे महेशः परमेश्वरः ।\nहस्ताभ्यां छादयामास बहुलीलाकरः प्रभुः ॥",
+   "hi": "तब अनेक लीलाएँ करने वाले प्रभु परमेश्वर महेश ने धुएँ से व्याकुल अपनी आँखों को हाथों से ढक लिया।",
+   "en": "Then Mahesha, the Supreme Lord, master of many plays, covered his smoke-stung eyes with his hands."
+  },
+  {
+   "n": 26,
+   "sa": "ततो वस्त्रं समुत्क्षिप्य सतीवक्त्रमहं मुने ।\nअवेक्षं किल कामार्तः प्रहृष्टेनान्तरात्मना ॥",
+   "hi": "हे मुने, तब मैंने वस्त्र हटाकर कामपीड़ित और भीतर से हर्षित होकर सती का मुख देखा।",
+   "en": "Then, O sage, lifting the veil, stricken with desire and delighted within, I looked upon Sati's face."
+  },
+  {
+   "n": 27,
+   "sa": "मुहुर्मुहुरहं तात पश्यामि स्म सतीमुखम् ।\nअथेन्द्रियविकारं च प्राप्तवानस्मि सोऽवशः ॥",
+   "hi": "हे तात, मैं बार-बार सती का मुख देखता रहा, और विवश होकर मेरी इन्द्रियों में विकार उत्पन्न हो गया।",
+   "en": "Again and again, dear son, I gazed at Sati's face, until, helpless, I was overcome by the arousal of my senses."
+  },
+  {
+   "n": 28,
+   "sa": "मम रेतः प्रचस्कन्द ततस्तद्वीक्षणाद् द्रुतम् ।\nचतुर्बिन्दुमितं भूमौ तुषारचयसन्निभम् ॥",
+   "hi": "उसे देखने से तुरन्त मेरा वीर्य भूमि पर गिर पड़ा — चार बूँदों के बराबर, पाले के ढेर के समान।",
+   "en": "From that gazing my seed swiftly fell upon the ground — four drops, like a little heap of frost."
+  },
+  {
+   "n": 29,
+   "sa": "ततोऽहं शङ्कितो मौनी तत्क्षणं विस्मितो मुने ।\nआच्छादये स्म तद्रेतो यथा कश्चिद् बुबोध न ॥",
+   "hi": "हे मुने, तब मैं शंकित और विस्मित होकर उसी क्षण मौन हो गया और उस वीर्य को ढक दिया ताकि कोई जान न पाए।",
+   "en": "Then, O sage, fearful and astonished, I fell silent at once and covered the seed so that no one would know."
+  },
+  {
+   "n": 30,
+   "sa": "अथ तद्भगवान् शम्भुर्ज्ञात्वा दिव्येन चक्षुषा ।\nरेतोऽवस्कन्दनात्तस्य कोपादेतदुवाच ह ॥",
+   "hi": "तब भगवान शम्भु ने दिव्य दृष्टि से उसके वीर्य-स्खलन को जानकर क्रोध से यह कहा।",
+   "en": "But Lord Shambhu, knowing of the fallen seed through his divine sight, spoke these words in anger:"
+  },
+  {
+   "n": 31,
+   "sa": "किमेतद्विहितं पाप त्वया कर्म विगर्हितम् ।\nविवाहे मम कान्ताया वक्त्रं दृष्टं न रागतः ॥",
+   "hi": "हे पापी, तूने यह कैसा निन्दनीय कर्म किया है? मेरे विवाह में तूने मेरी प्रिया का मुख कामभाव से देखा है, क्या नहीं?",
+   "en": "Sinner, what shameful deed is this you have done? At my own wedding you looked upon my beloved's face with lust, did you not?",
+   "speaker_sa": "रुद्र उवाच",
+   "speaker_hi": "रुद्र ने कहा",
+   "speaker_en": "Rudra said"
+  },
+  {
+   "n": 32,
+   "sa": "त्वं वेत्सि शङ्करेणैतत्कर्म ज्ञातं न किञ्चन ।\nत्रैलोक्येऽपि न मेऽज्ञातं गूढं तस्मात्कथं विधे ॥",
+   "hi": "हे विधाता, तू समझता है कि शंकर ने यह कर्म बिल्कुल नहीं जाना। तीनों लोकों में भी कोई गुप्त बात मुझसे अज्ञात नहीं है, तो यह कैसे रहती?",
+   "en": "You think, O Creator, that Shankara knows nothing of this deed. Nothing hidden in all the three worlds is unknown to me — how then could this be?"
+  },
+  {
+   "n": 33,
+   "sa": "यत्किञ्चित् त्रिषु लोकेषु जङ्गमं स्थावरं तथा ।\nतस्याहं मध्यगो मूढ तैलं यद्वत्तिलान्तिगम् ॥",
+   "hi": "हे मूढ़, तीनों लोकों में जो कुछ भी चर और अचर है, मैं उसके भीतर वैसे ही स्थित हूँ जैसे तिलों के भीतर तेल।",
+   "en": "Fool! Whatever exists in the three worlds, moving or unmoving, I dwell within it as oil dwells within sesame seeds."
+  },
+  {
+   "n": 34,
+   "sa": "इत्युक्त्वा प्रियविष्णुर्मां तदा विष्णुवचः स्मरन् ।\nइयेष हन्तुं ब्रह्माणं शूलमुद्यम्य शङ्करः ॥",
+   "hi": "ऐसा कहकर, विष्णु के प्रिय शंकर ने विष्णु के वचन को स्मरण करते हुए त्रिशूल उठाकर मुझ ब्रह्मा को मारना चाहा।",
+   "en": "Having said this, Shankara, to whom Vishnu is dear, remembering Vishnu's words, raised his trident, intending to slay me, Brahma.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 35,
+   "sa": "शम्भुनोद्यमिते शूले मां च हन्तुं द्विजोत्तम ।\nमरीचिप्रमुखास्ते वै हाहाकारं च चक्रिरे ॥",
+   "hi": "हे द्विजोत्तम, जब शम्भु ने मुझे मारने के लिए त्रिशूल उठाया, तब मरीचि आदि हाहाकार करने लगे।",
+   "en": "When Shambhu raised his trident to kill me, O best of brahmins, Marichi and the others cried out in dismay."
+  },
+  {
+   "n": 36,
+   "sa": "ततो देवगणाः सर्वे मुनयश्चाखिलास्तथा ।\nतुष्टुवुः शङ्करं तत्र प्रज्वलन्तं भयातुराः ॥",
+   "hi": "तब सभी देवगण और समस्त मुनि भय से व्याकुल होकर वहाँ प्रज्वलित हो रहे शंकर की स्तुति करने लगे।",
+   "en": "Then all the hosts of gods and all the sages, terrified, began to praise Shankara, who blazed there in fury."
+  },
+  {
+   "n": 37,
+   "sa": "देवदेव महादेव शरणागतवत्सल ।\nब्रह्माणं रक्ष रक्षेश कृपां कुरु महेश्वर ॥",
+   "hi": "हे देवदेव, हे महादेव, हे शरणागतवत्सल! हे ईश, ब्रह्मा की रक्षा कीजिए, रक्षा कीजिए; हे महेश्वर, कृपा कीजिए।",
+   "en": "O God of gods, Mahadeva, loving to all who seek refuge! Protect Brahma, protect him, O Lord; have mercy, Maheshvara.",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 38,
+   "sa": "जगत्पिता महेश त्वं जगन्माता सती मता ।\nहरिब्रह्मादयः सर्वे तव दासाः सुरप्रभो ॥",
+   "hi": "हे महेश, आप जगत के पिता हैं और सती जगत की माता मानी जाती हैं। हे देवप्रभो, हरि, ब्रह्मा आदि सभी आपके दास हैं।",
+   "en": "O Mahesha, you are the father of the world and Sati is held to be its mother. O Lord of the gods, Hari, Brahma and all the rest are your servants."
+  },
+  {
+   "n": 39,
+   "sa": "अद्भुताकृतिलीलस्त्वं तव मायाद्भुता प्रभो ।\nतया विमोहितं सर्वं विना त्वद्भक्तिमीश्वर ॥",
+   "hi": "हे प्रभो, आपका रूप और लीला अद्भुत है, आपकी माया अद्भुत है। हे ईश्वर, आपकी भक्ति के बिना सब उसी से मोहित हैं।",
+   "en": "Wondrous are your form and your play, O Lord, and wondrous is your maya; by it all are deluded, O Ishvara, save those devoted to you."
+  },
+  {
+   "n": 40,
+   "sa": "इत्थं बहुतरं दीना निर्जरा मुनयश्च ते ।\nतुष्टुवुर्देवदेवेशं क्रोधाविष्टं महेश्वरम् ॥",
+   "hi": "इस प्रकार उन दीन देवताओं और मुनियों ने क्रोध से भरे देवदेवेश्वर महेश्वर की बहुत प्रकार से स्तुति की।",
+   "en": "Thus those distressed gods and sages praised at length Maheshvara, Lord of the lords of gods, who was filled with wrath.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 41,
+   "sa": "दक्षो मैवं मैवमिति पाणिमुद्यम्य शङ्कितः ।\nवारयामास भूतेशं क्षिप्रमेत्य पुरोगतः ॥",
+   "hi": "दक्ष भी शंकित होकर 'ऐसा न करें, ऐसा न करें' कहते हुए हाथ उठाकर शीघ्र आगे आए और भूतेश्वर को रोकने लगे.",
+   "en": "Daksha too, alarmed, raised his hand crying 'Do not, do not!' and quickly came before the Lord of beings to restrain him."
+  },
+  {
+   "n": 42,
+   "sa": "अथाग्रे सङ्गतं वीक्ष्य तदा दक्षं महेश्वरः ।\nप्रत्युवाचाप्रियमिदं संस्मरन्प्रार्थनां हरेः ॥",
+   "hi": "तब सामने आए दक्ष को देखकर महेश्वर ने हरि की प्रार्थना का स्मरण करते हुए उन्हें यह अप्रिय उत्तर दिया।",
+   "en": "Seeing Daksha before him, Maheshvara, recalling Hari's request, gave him this unwelcome reply:"
+  },
+  {
+   "n": 43,
+   "sa": "विष्णुना मेऽतिभक्तेन यदिदानीमुदीरितम् ।\nमयाप्यङ्गीकृतं कर्तुं तदिहैव प्रजापते ॥",
+   "hi": "हे प्रजापते, मेरे परम भक्त विष्णु ने अभी जो कहा था, उसे करना मैंने भी स्वीकार किया था; उसे मैं यहीं करूँगा।",
+   "en": "O Prajapati, what Vishnu, my most devoted one, asked just now, I agreed to do — and I shall do it here and now.",
+   "speaker_sa": "महेश्वर उवाच",
+   "speaker_hi": "महेश्वर ने कहा",
+   "speaker_en": "Maheshvara said"
+  },
+  {
+   "n": 44,
+   "sa": "सतीं यः साभिलाषः सन् वीक्षेत वध तं प्रभो ।\nइति विष्णुवचः सत्यं विधिं हत्वा करोम्यहम् ॥",
+   "hi": "'हे प्रभो, जो कामभाव से सती को देखे, उसका वध कीजिए' — विष्णु के इस वचन को मैं विधाता का वध करके सत्य करूँगा।",
+   "en": "'Whoever looks upon Sati with desire, slay him, O Lord' — I shall make Vishnu's words true by slaying the Creator."
+  },
+  {
+   "n": 45,
+   "sa": "साभिलाषः कथं ब्रह्मा सतीं समवलोकयत् ।\nअभवत् त्यक्तरेतास्तु ततो हन्मि कृतागसम् ॥",
+   "hi": "ब्रह्मा ने कामभाव से सती को क्यों देखा? उनका वीर्य भी स्खलित हो गया; इसलिए मैं इस अपराधी का वध करूँगा।",
+   "en": "Why did Brahma look upon Sati with desire? His very seed has fallen; therefore I will slay this offender."
+  },
+  {
+   "n": 46,
+   "sa": "इत्युक्तवति देवेश महेशे क्रोधसङ्कुले ।\nचकम्पिरे जनाः सर्वे सदेवमुनिमानुषाः ॥",
+   "hi": "क्रोध से भरे देवेश्वर महेश के ऐसा कहने पर देवता, मुनि और मनुष्यों सहित सभी लोग काँप उठे।",
+   "en": "When Mahesha, Lord of the gods, filled with wrath, had spoken thus, all who were present — gods, sages and men — trembled.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 47,
+   "sa": "हाहाकारो महानासीदौदासीन्यं च सर्वशः ।\nअभूवं विकलोऽतीव तदाहं तद्विमोहितः ॥",
+   "hi": "बड़ा हाहाकार मच गया और चारों ओर उदासी छा गई। तब मैं भी उससे मोहित होकर अत्यन्त व्याकुल हो गया।",
+   "en": "A great outcry arose and gloom spread everywhere; and I, bewildered by it all, was utterly distraught."
+  },
+  {
+   "n": 48,
+   "sa": "अथ विष्णुर्महेशातिप्रियः कार्यविचक्षणः ।\nतमेवंवादिनं रुद्रं तुष्टाव प्रणतः सुधीः ॥",
+   "hi": "तब महेश के अत्यन्त प्रिय, कार्यकुशल और बुद्धिमान विष्णु ने ऐसा कहने वाले रुद्र को प्रणाम करके उनकी स्तुति की।",
+   "en": "Then Vishnu, most dear to Mahesha, wise and skilled in affairs, bowed and praised Rudra, who was speaking thus."
+  },
+  {
+   "n": 49,
+   "sa": "स्तुत्वा च विविधैः स्तोत्रैः शङ्करं भक्तवत्सलम् ।\nइदमूचे वारयंस्तं क्षिप्रं भूत्वा पुरः सरः ॥",
+   "hi": "भक्तवत्सल शंकर की अनेक स्तोत्रों से स्तुति करके वे शीघ्र आगे आए और उन्हें रोकते हुए यह बोले।",
+   "en": "Having praised Shankara, the lover of his devotees, with many hymns, he quickly stepped forward and, holding him back, said:"
+  },
+  {
+   "n": 50,
+   "sa": "विधिं न जहि भूतेश स्रष्टारं जगतां प्रभुम् ।\nअयं शरणगस्तेऽद्य शरणागतवत्सलः ॥",
+   "hi": "हे भूतेश, जगत के स्रष्टा और प्रभु विधाता का वध मत कीजिए। ये आज आपकी शरण में आए हैं, और आप शरणागतवत्सल हैं।",
+   "en": "Do not slay the Creator, O Lord of beings, the maker and master of the worlds. He has come to you for refuge today, and you cherish those who seek refuge.",
+   "speaker_sa": "विष्णुरुवाच",
+   "speaker_hi": "विष्णु ने कहा",
+   "speaker_en": "Vishnu said"
+  },
+  {
+   "n": 51,
+   "sa": "अहं तेऽतिप्रियो भक्तो भक्तराज इतीरितः ।\nविज्ञप्तिं हृदि मे मत्वा कृपां कुरु ममोपरि ॥",
+   "hi": "मैं आपका अत्यन्त प्रिय भक्त हूँ और भक्तराज कहलाता हूँ; मेरी विनती को हृदय में रखकर मुझ पर कृपा कीजिए।",
+   "en": "I am your most beloved devotee, called the king of devotees; keep my plea in your heart and be gracious to me."
+  },
+  {
+   "n": 52,
+   "sa": "अन्यच्च श‍ृणु मे नाथ वचनं हेतुगर्भितम् ।\nतन्मनुष्व महेशान कृपां कृत्वा ममोपरि ॥",
+   "hi": "हे नाथ, मेरी एक और युक्तिपूर्ण बात सुनिए; हे महेशान, मुझ पर कृपा करके उस पर विचार कीजिए।",
+   "en": "And hear, O Lord, another word of mine, full of reason; consider it, Maheshana, out of kindness to me."
+  },
+  {
+   "n": 53,
+   "sa": "प्रजाः स्रष्टुमयं शम्भो प्रादुर्भूतश्चतुर्मुखः ।\nअस्मिन् हते प्रजास्रष्टा नास्त्यन्यः प्राकृतोऽधुना ॥",
+   "hi": "हे शम्भो, ये चतुर्मुख प्रजा की सृष्टि करने के लिए प्रकट हुए हैं। इनके मारे जाने पर इस समय प्रकृति में कोई दूसरा प्रजा-स्रष्टा नहीं है।",
+   "en": "O Shambhu, this four-faced one came into being to create living beings. If he is slain, there is no other creator of beings in the natural order now."
+  },
+  {
+   "n": 54,
+   "sa": "सृष्टिस्थित्यन्तकर्माणि करिष्यामः पुनः पुनः ।\nत्रयो देवा वयं नाथ शिवरूप त्वदाज्ञया ॥",
+   "hi": "हे नाथ, हे शिवरूप, हम तीनों देवता आपकी आज्ञा से बार-बार सृष्टि, पालन और संहार के कर्म करेंगे।",
+   "en": "O Lord, whose form is Shiva, we three gods shall carry out creation, preservation and dissolution again and again at your command."
+  },
+  {
+   "n": 55,
+   "sa": "एतस्मिन्निहते शम्भो कस्त्वत्कर्म करिष्यति ।\nतस्मान्न वध्यो भवता सृष्टिकृल्लयकृद्विभो ॥",
+   "hi": "हे शम्भो, इनके मारे जाने पर आपका कार्य कौन करेगा? इसलिए हे विभो, सृष्टि और लय करने वाले, आपको इनका वध नहीं करना चाहिए।",
+   "en": "If he is slain, Shambhu, who will do your work? Therefore, O all-pervading one, maker of creation and dissolution, he should not be slain by you."
+  },
+  {
+   "n": 56,
+   "sa": "अनेनैव सती कन्या दक्षस्य च शिवा विभो ।\nसदुपायेन वै भार्या भवदर्थे प्रकल्पिता ॥",
+   "hi": "हे विभो, इन्हीं ने उत्तम उपाय से दक्ष की कन्या सती शिवा को आपकी पत्नी बनाने का प्रबन्ध किया।",
+   "en": "It was he, O Lord, who by a fitting means arranged that Sati, Shivaa, the daughter of Daksha, should become your wife."
+  },
+  {
+   "n": 57,
+   "sa": "इत्याकर्ण्य महेशस्तु विज्ञप्तिं विष्णुना कृताम् ।\nप्रत्युवाचाखिलांस्तांश्च श्रावयंश्च दृढव्रतः ॥",
+   "hi": "विष्णु द्वारा की गई यह विनती सुनकर दृढ़ संकल्प वाले महेश ने सबको सुनाते हुए उत्तर दिया।",
+   "en": "Hearing this plea made by Vishnu, Mahesha, firm in his resolve, replied so that all could hear:",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 58,
+   "sa": "देवदेव रमेशान विष्णो मत्प्राणवल्लभ ।\nन निवारय मां तात वधादस्य खलस्त्वयम् ॥",
+   "hi": "हे देवदेव, हे रमापति विष्णु, हे मेरे प्राणप्रिय! हे तात, मुझे इसके वध से मत रोको, यह दुष्ट है।",
+   "en": "O God of gods, lord of Rama, Vishnu, dear to me as my own life! Do not hold me back from slaying him, dear one; he is wicked.",
+   "speaker_sa": "महेश उवाच",
+   "speaker_hi": "महेश ने कहा",
+   "speaker_en": "Mahesha said"
+  },
+  {
+   "n": 59,
+   "sa": "पूरयिष्यामि विज्ञप्तिं पूर्वान्तेऽङ्गीकृतां मया ।\nमहापापकरं दुष्टं हन्म्येनं चतुराननम् ॥",
+   "hi": "पहले मैंने जो विनती स्वीकार की थी उसे मैं पूरा करूँगा; महापाप करने वाले इस दुष्ट चतुर्मुख का मैं वध करूँगा।",
+   "en": "I will fulfil the request I accepted earlier; I will slay this wicked four-faced one, the doer of a grievous sin."
+  },
+  {
+   "n": 60,
+   "sa": "अहमेव प्रजाः स्रक्ष्ये सर्वाः स्थिरचरा अपि ।\nअन्यं स्रक्ष्ये सृष्टिकरमथवाहं स्वतेजसा ॥",
+   "hi": "मैं स्वयं ही स्थावर और जंगम सारी प्रजा की सृष्टि करूँगा, अथवा अपने तेज से किसी दूसरे सृष्टिकर्ता को उत्पन्न करूँगा।",
+   "en": "I myself will create all beings, moving and unmoving; or else, by my own power, I will bring forth another creator."
+  },
+  {
+   "n": 61,
+   "sa": "हत्वैनं विधिमेवाहं स्वपणं पूरयन् कृतम् ।\nस्रष्टारमेकं स्रक्ष्यामि न निवारय मेश माम् ॥",
+   "hi": "इस विधाता का वध करके अपनी की हुई प्रतिज्ञा पूरी करते हुए मैं एक नया स्रष्टा उत्पन्न करूँगा; हे लक्ष्मीपति, मुझे मत रोको।",
+   "en": "Having slain this Creator and so fulfilled my pledge, I will bring forth a new creator; do not stop me, O lord of Lakshmi."
+  },
+  {
+   "n": 62,
+   "sa": "इति तस्य वचः श्रुत्वा गिरीशस्याह चाच्युतः ।\nस्मितप्रभिन्नहृदयः पुनर्मैवमितीरयन् ॥",
+   "hi": "गिरीश के ये वचन सुनकर, मुस्कान से खिले हृदय वाले अच्युत ने फिर 'ऐसा मत कीजिए' कहते हुए कहा।",
+   "en": "Hearing these words of Girisha, Achyuta, his heart breaking into a smile, again said 'Do not do so,' and spoke:",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 63,
+   "sa": "प्रतिज्ञापूरणं योग्यं परस्मिन्पुरुषेऽस्ति वै ।\nविचारयस्व वध्येश भवत्यात्मनि न प्रभो ॥",
+   "hi": "हे प्रभो, प्रतिज्ञा पूरी करना किसी दूसरे पुरुष के प्रति ही उचित है। हे ईश, विचार कीजिए — जिसका वध करना है वह तो आपकी अपनी ही आत्मा है।",
+   "en": "Fulfilling a vow is proper only against another person, O Lord. Consider, O Ishvara: the one you would slay is your own Self.",
+   "speaker_sa": "अच्युत उवाच",
+   "speaker_hi": "अच्युत ने कहा",
+   "speaker_en": "Achyuta said"
+  },
+  {
+   "n": 64,
+   "sa": "त्रयो देवा वयं शम्भो त्वदात्मानः परा नहि ।\nएकरूपा न भिन्नाश्च तत्त्वतः सुविचारय ॥",
+   "hi": "हे शम्भो, हम तीनों देवता आपकी ही आत्मा हैं, पराए नहीं। तत्त्व से हम एकरूप हैं, भिन्न नहीं — भली-भाँति विचार कीजिए।",
+   "en": "We three gods, Shambhu, are your own Self, not others. In truth we are of one form and not separate — reflect on this well."
+  },
+  {
+   "n": 65,
+   "sa": "ततस्तद्वचनं श्रुत्वा विष्णोः स्वातिप्रियस्य सः ।\nशम्भुरूचे पुनस्तं वै ख्यापयन्नात्मनो गतिम् ॥",
+   "hi": "तब अपने अत्यन्त प्रिय विष्णु के ये वचन सुनकर शम्भु ने अपनी स्थिति प्रकट करते हुए फिर उनसे कहा।",
+   "en": "Then, hearing these words of Vishnu, so very dear to him, Shambhu spoke to him again, to make his own position plain:"
+  },
+  {
+   "n": 66,
+   "sa": "हे विष्णो सर्वभक्तेश कथमात्मा विधिर्मम ।\nलक्ष्यते भिन्न एवायं प्रत्यक्षेणाग्रतः स्थितः ॥",
+   "hi": "हे विष्णो, हे सब भक्तों के स्वामी, विधाता मेरी आत्मा कैसे हैं? ये तो सामने खड़े हुए प्रत्यक्ष ही भिन्न दिखाई देते हैं।",
+   "en": "O Vishnu, lord of all devotees, how is the Creator my own Self? He plainly appears separate, standing right before me.",
+   "speaker_sa": "शम्भुरुवाच",
+   "speaker_hi": "शम्भु ने कहा",
+   "speaker_en": "Shambhu said"
+  },
+  {
+   "n": 67,
+   "sa": "इत्याज्ञप्तो महेशेन सर्वेषां पुरतस्तदा ।\nइदमूचे महादेवं तोषयन् गरुडध्वजः ॥",
+   "hi": "सबके सामने महेश के इस प्रकार पूछने पर गरुड़ध्वज विष्णु ने महादेव को प्रसन्न करते हुए यह कहा।",
+   "en": "Thus questioned by Mahesha before everyone, Vishnu, whose banner bears Garuda, spoke these words to please Mahadeva:",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 68,
+   "sa": "न ब्रह्मा भवतो भिन्नो न त्वं तस्मात्सदाशिव ।\nन वाहं भवतो भिन्नो न मत् त्वं परमेश्वर ॥",
+   "hi": "हे सदाशिव, ब्रह्मा आपसे भिन्न नहीं हैं, न आप उनसे भिन्न हैं। हे परमेश्वर, न मैं आपसे भिन्न हूँ, न आप मुझसे।",
+   "en": "O Sadashiva, Brahma is not different from you, nor are you different from him. Nor am I different from you, O Supreme Lord, nor you from me.",
+   "speaker_sa": "विष्णुरुवाच",
+   "speaker_hi": "विष्णु ने कहा",
+   "speaker_en": "Vishnu said"
+  },
+  {
+   "n": 69,
+   "sa": "सर्वं जानासि सर्वज्ञ परमेश सदाशिव ।\nमन्मुखादखिलान्सर्वं संश्रावयितुमिच्छसि ॥",
+   "hi": "हे सर्वज्ञ, हे परमेश, हे सदाशिव, आप सब कुछ जानते हैं; आप मेरे मुख से सबको सब कुछ सुनवाना चाहते हैं।",
+   "en": "You know everything, O all-knowing Supreme Lord Sadashiva; you wish all to hear it through my mouth."
+  },
+  {
+   "n": 70,
+   "sa": "त्वदाज्ञया वदामीश श‍ृण्वन्तु निखिलाः सुराः ।\nमुनयश्चापरे शैवं तत्त्वं सन्धार्य स्वं मनः ॥",
+   "hi": "हे ईश, आपकी आज्ञा से मैं कहता हूँ; सभी देवता और अन्य मुनि अपने मन को स्थिर करके शिव-तत्त्व को सुनें।",
+   "en": "By your command I speak, O Lord; let all the gods and the other sages listen, steadying their minds upon the truth of Shiva."
+  },
+  {
+   "n": 71,
+   "sa": "प्रधानस्याप्रधानस्य भागाभागस्य रूपिणः ।\nज्योतिर्मयस्य भागास्ते वयं देवाः प्रभोस्त्रयः ॥",
+   "hi": "जो प्रधान भी हैं और अप्रधान भी, अंशयुक्त भी हैं और अंशरहित भी, उन ज्योतिर्मय प्रभु के हम तीनों देवता अंश हैं।",
+   "en": "We three gods are portions of the luminous Lord, who is both the prime cause and beyond it, who has parts and yet is partless."
+  },
+  {
+   "n": 72,
+   "sa": "कस्त्वं कोऽहं च को ब्रह्मा तवैव परमात्मनः ।\nअंशत्रयमिदं भिन्नं सृष्टिस्थित्यन्तकारणम् ॥",
+   "hi": "आप कौन हैं, मैं कौन हूँ और ब्रह्मा कौन हैं? आप परमात्मा के ही ये तीन भिन्न अंश हैं, जो सृष्टि, पालन और संहार के कारण हैं।",
+   "en": "Who are you, who am I, and who is Brahma? These are three distinct portions of you alone, the Supreme Self, the causes of creation, preservation and dissolution."
+  },
+  {
+   "n": 73,
+   "sa": "चिन्तयस्वात्मनात्मानं स्वलीलाधृतविग्रहः ।\nएकस्त्वं ब्रह्म सगुणो ह्यंशभूता वयं त्रयः ॥",
+   "hi": "अपनी लीला से शरीर धारण करने वाले आप स्वयं ही अपनी आत्मा का चिन्तन कीजिए; आप एक सगुण ब्रह्म हैं और हम तीनों आपके अंश हैं।",
+   "en": "You who take a body in your own play, reflect upon your Self by yourself: you alone are Brahman with attributes, and we three are your portions."
+  },
+  {
+   "n": 74,
+   "sa": "शिरोग्रीवादिभेदेन यथैकस्यैव वर्ष्मणः ।\nअङ्गानि ते तथेशस्य तस्य भागत्रयं हर ॥",
+   "hi": "हे हर, जैसे सिर, गर्दन आदि भेद से एक ही शरीर के अंग होते हैं, वैसे ही हम तीनों उन ईश्वर के तीन भाग हैं।",
+   "en": "Just as the head, neck and so on are limbs of one and the same body, so, O Hara, are we three the portions of that one Lord."
+  },
+  {
+   "n": 75,
+   "sa": "यज्ज्योतिरभ्रं स्वपुरं पुराणं\nकूटस्थमव्यक्तमनन्तरूपम् ।\nनित्यं च दीर्घादिविशेषणाद्यै-\nर्हीनं शिवस्त्वं तत एव सर्वम् ॥",
+   "hi": "जो ज्योति आकाश के समान, अपने ही धाम वाली, पुरातन, कूटस्थ, अव्यक्त, अनन्त रूप वाली, नित्य और दीर्घ आदि विशेषणों से रहित है — वह शिव आप हैं, और उसी से सब कुछ है।",
+   "en": "That light which is like the sky, its own abode, ancient, immutable, unmanifest, of infinite form, eternal, and free of qualities such as long or short — that Shiva is you, and from it alone comes everything."
+  },
+  {
+   "n": 76,
+   "sa": "एतच्छ्रुत्वा वचस्तस्य महादेवो मुनीश्वर ॥\nबभूव सुप्रसन्नश्च न जघान स मां ततः ॥",
+   "hi": "हे मुनीश्वर, उनके ये वचन सुनकर महादेव अत्यन्त प्रसन्न हो गए, और इसलिए उन्होंने मेरा वध नहीं किया।",
+   "en": "Hearing these words of his, O lord of sages, Mahadeva became well pleased, and so he did not slay me.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

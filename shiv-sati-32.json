@@ -1,0 +1,390 @@
+{
+ "chapter": 32,
+ "title_sa": "वीरभद्रोत्पत्तिः शिवोपदेशश्च",
+ "title_hi": "वीरभद्र की उत्पत्ति और शिव का आदेश",
+ "title_en": "Virabhadra's Birth and Shiva's Command",
+ "summary_hi": "आकाशवाणी सुनकर देवता स्तब्ध रह गए। भृगु के मंत्रबल से पराजित बचे हुए शिवगण शिव की शरण में पहुँचे और सती के देहत्याग तथा दक्ष के अपमान का पूरा वृत्तांत सुनाया। शिव ने नारद को स्मरण किया और उनसे सब सुनकर क्रोध में अपनी एक जटा उखाड़कर पर्वत पर पटकी। उसके एक भाग से सहस्र भुजाओं वाले वीरभद्र और दूसरे भाग से महाकाली प्रकट हुईं, तथा शिव के क्रोध-श्वास से ज्वर उत्पन्न हुए। वीरभद्र ने अपनी शक्ति और भक्ति का वर्णन कर आज्ञा माँगी, और शिव ने उसे दक्ष के यज्ञ को उसके सहायकों सहित भस्म करने का आदेश दिया।",
+ "summary_en": "Hearing the voice from the sky, the gods stood stunned. The surviving Shiva-ganas, routed by the power of Bhrigu's mantras, took refuge with Shiva and told him of Sati's self-immolation and Daksha's insults. Shiva summoned Narada, heard the full account from him, and in rage tore out a matted lock and dashed it on the mountain. From one part arose the thousand-armed Virabhadra and from the other Mahakali, while fevers were born of Shiva's angry breath. Virabhadra declared his power and devotion and asked for orders, and Shiva commanded him to burn Daksha's sacrifice to ashes along with all who supported it.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "श्रुत्वा व्योमगिरं दक्षः किमकार्षीत्तदाबुधः ।\nअन्ये च कृतवन्तः किं ततश्च किमभूद् वद ॥",
+   "hi": "आकाशवाणी सुनकर उस मूर्ख दक्ष ने तब क्या किया? और दूसरों ने क्या किया, तथा उसके बाद क्या हुआ? यह बताइए।",
+   "en": "Having heard the voice from the sky, what did the foolish Daksha do then? What did the others do, and what happened after that? Tell me.",
+   "speaker_sa": "नारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 2,
+   "sa": "पराजिताः शिवगणा भृगुमन्त्रबलेन वै ।\nकिमकार्षुः कुत्र गतास्तत्त्वं वद महामते ॥",
+   "hi": "भृगु के मंत्रबल से पराजित हुए शिवगणों ने क्या किया और वे कहाँ गए? हे महामति, यह सब ठीक-ठीक बताइए।",
+   "en": "What did the Shiva-ganas, defeated by the power of Bhrigu's mantras, do, and where did they go? Tell me the truth of it, O wise one."
+  },
+  {
+   "n": 3,
+   "sa": "श्रुत्वा व्योमगिरं सर्वे विस्मिताश्च सुरादयः ।\nनावोचत्किञ्चिदपि ते तिष्ठन्तस्तु विमोहिताः ॥",
+   "hi": "आकाशवाणी सुनकर देवता आदि सभी विस्मित हो गए। वे मोहित होकर खड़े रहे और कुछ भी न बोले।",
+   "en": "Hearing the voice from the sky, the gods and all the others were astonished. They stood there bewildered and said nothing at all.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 4,
+   "sa": "पलायमाना ये वीरा भृगुमन्त्रबलेन ते ।\nअवशिष्टाः शिवगणाः शिवं शरणमाययुः ॥",
+   "hi": "भृगु के मंत्रबल से जो वीर भाग खड़े हुए थे, वे बचे हुए शिवगण शिव की शरण में आए।",
+   "en": "Those heroes who had fled before the power of Bhrigu's mantras, the surviving Shiva-ganas, came to Shiva for refuge."
+  },
+  {
+   "n": 5,
+   "sa": "सर्वं निवेदयामासू रुद्रायामिततेजसे ।\nचरित्रं च तथाभूतं सुप्रणम्यादराच्च ते ॥",
+   "hi": "उन्होंने आदरपूर्वक भली-भाँति प्रणाम करके अमित तेजस्वी रुद्र को जैसा घटित हुआ था, वह सारा वृत्तांत निवेदन किया।",
+   "en": "Bowing reverently, they reported everything to Rudra of boundless splendour, the whole account just as it had happened."
+  },
+  {
+   "n": 6,
+   "sa": "देवदेव महादेव पाहि नः शरणागतान् ।\nसंश‍ृण्वादरतो नाथ सतीवार्तां च विस्तरात् ॥",
+   "hi": "हे देवों के देव महादेव! हम शरणागतों की रक्षा कीजिए। हे नाथ, सती का समाचार आदरपूर्वक विस्तार से सुनिए।",
+   "en": "O God of gods, Mahadeva, protect us who have come to you for refuge. O Lord, listen with attention to the full account of Sati.",
+   "speaker_sa": "गणा ऊचुः",
+   "speaker_hi": "गणों ने कहा",
+   "speaker_en": "The ganas said"
+  },
+  {
+   "n": 7,
+   "sa": "गर्वितेन महेशान दक्षेण सुदुरात्मना ।\nअपमानः कृतः सत्यानादरो निर्जरैस्तथा ॥",
+   "hi": "हे महेशान! घमंडी और अत्यंत दुष्टात्मा दक्ष ने सती का अपमान किया, और देवताओं ने भी उनका अनादर किया।",
+   "en": "O Maheshana, the arrogant and utterly wicked Daksha insulted Sati, and the gods likewise showed her disrespect."
+  },
+  {
+   "n": 8,
+   "sa": "तुभ्यं भागमदान्नो स देवेभ्यश्च प्रदत्तवान् ।\nदुर्वचांस्यवदत्प्रोच्चैर्दुष्टो दक्षः सुगर्वितः ॥",
+   "hi": "उसने आपको भाग नहीं दिया, पर देवताओं को दे दिया। अत्यंत घमंडी दुष्ट दक्ष ने ऊँचे स्वर में कटु वचन कहे।",
+   "en": "He gave no share to you, yet gave shares to the gods. The wicked, swollen-headed Daksha spoke harsh words loudly."
+  },
+  {
+   "n": 9,
+   "sa": "ततो दृष्ट्वा न ते भागं यज्ञेऽकुप्यत्सती प्रभो ।\nविनिन्द्य बहुशस्तातमधाक्षीत्स्वतनुं तदा ॥",
+   "hi": "हे प्रभो! तब यज्ञ में आपका भाग न देखकर सती क्रोधित हुईं और पिता की बहुत निंदा करके उन्होंने अपना शरीर जला दिया।",
+   "en": "Then, O Lord, seeing no share for you in the sacrifice, Sati grew angry; having censured her father at length, she burned her own body."
+  },
+  {
+   "n": 10,
+   "sa": "गणास्त्वयुतसङ्ख्याका मृतास्तत्र विलज्जया ।\nस्वाङ्गान्याच्छिद्य शस्त्रैश्च क्रुध्याम ह्यपरे वयम् ॥",
+   "hi": "वहाँ दस हज़ार गण लज्जा के कारण शस्त्रों से अपने अंग काटकर मर गए, और हम शेष गण क्रोधित हो उठे।",
+   "en": "Ten thousand ganas died there out of shame, cutting off their own limbs with weapons, while the rest of us were filled with anger."
+  },
+  {
+   "n": 11,
+   "sa": "तद्यज्ञं ध्वंसितुं वेगात्सन्नद्धास्तु भयावहाः ।\nतिरस्कृता हि भृगुणा स्वप्रभावाद्विरोधिना ॥",
+   "hi": "हम भयंकर रूप धारण कर उस यज्ञ को नष्ट करने के लिए वेग से तैयार हुए, पर विरोधी भृगु ने अपने प्रभाव से हमें तिरस्कृत करके भगा दिया।",
+   "en": "Terrible to behold, we made ready in haste to destroy that sacrifice, but Bhrigu, our opponent, repelled us by his own power."
+  },
+  {
+   "n": 12,
+   "sa": "ते वयं शरणं प्राप्तास्तव विश्वम्भर प्रभो ।\nनिर्भयान् कुरु नस्तस्माद् दयमान भवाद्भयात् ॥",
+   "hi": "हे विश्व के पालनहार प्रभो! हम आपकी शरण में आए हैं। हे दयालु, उत्पन्न हुए इस भय से हमें निर्भय कीजिए।",
+   "en": "O sustainer of the universe, O Lord, we have come to your refuge. O compassionate one, free us from the fear that has arisen."
+  },
+  {
+   "n": 13,
+   "sa": "अपमानं विशेषेण तस्मिन् यज्ञे महाप्रभो ।\nदक्षाद्यास्तेऽखिला दुष्टा अकुर्वन् गर्विता अति ॥",
+   "hi": "हे महाप्रभो! उस यज्ञ में दक्ष आदि सभी अत्यंत घमंडी दुष्टों ने विशेष रूप से आपका अपमान किया।",
+   "en": "O great Lord, in that sacrifice Daksha and all those wicked ones, swollen with pride, insulted you in particular."
+  },
+  {
+   "n": 14,
+   "sa": "इत्युक्तं निखिलं वृत्तं स्वेषां सत्याश्च शङ्कर ।\nतेषां च मूढबुद्धीनां यथेच्छसि तथा कुरु ॥",
+   "hi": "हे शंकर! इस प्रकार हमारा और सती का पूरा वृत्तांत कह दिया गया। उन मूढ़बुद्धि लोगों के साथ जैसा आप चाहें, वैसा कीजिए।",
+   "en": "Thus, O Shankara, the whole account of what befell us and Sati has been told. Do with those dull-witted ones as you wish."
+  },
+  {
+   "n": 15,
+   "sa": "इत्याकर्ण्य वचस्तस्य स्वगणानां वचः प्रभुः ।\nसस्मार नारदं सर्वं ज्ञातुं तच्चरितं लघु ॥",
+   "hi": "अपने गणों के ये वचन सुनकर प्रभु ने उस पूरे प्रसंग को शीघ्र जानने के लिए नारद का स्मरण किया।",
+   "en": "Hearing these words of his ganas, the Lord remembered Narada, so as to learn quickly the whole of what had happened.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 16,
+   "sa": "आगतस्त्वं द्रुतं तत्र देवर्षे दिव्यदर्शनः ।\nप्रणम्य शङ्करं भक्त्या साञ्जलिस्तत्र तस्थिवान् ॥",
+   "hi": "हे दिव्यदृष्टि वाले देवर्षि! तुम तुरंत वहाँ आए और भक्तिपूर्वक शंकर को प्रणाम करके हाथ जोड़कर वहाँ खड़े हो गए।",
+   "en": "You came there at once, O divine sage of divine sight, and having bowed to Shankara with devotion, stood there with folded hands."
+  },
+  {
+   "n": 17,
+   "sa": "त्वां प्रशस्याथ स स्वामी सत्या वार्तां च पृष्टवान् ।\nदक्षयज्ञगताया वै परं च चरितं तथा ॥",
+   "hi": "तब स्वामी ने तुम्हारी प्रशंसा करके दक्ष के यज्ञ में गई सती का समाचार और उसके बाद का सारा वृत्तांत पूछा।",
+   "en": "Then the Lord, having praised you, asked for news of Sati, who had gone to Daksha's sacrifice, and for all that had happened afterwards."
+  },
+  {
+   "n": 18,
+   "sa": "पृष्टेन शम्भुना तात त्वयाश्वेव शिवात्मना ।\nतत्सर्वं कथितं वृत्तं जातं दक्षाध्वरे हि यत् ॥",
+   "hi": "हे तात! शम्भु के पूछने पर शिव में मन लगाए हुए तुमने दक्ष के यज्ञ में जो कुछ हुआ था, वह सब शीघ्र ही कह सुनाया।",
+   "en": "Dear son, when Shambhu asked, you, whose heart was fixed on Shiva, quickly related all that had taken place at Daksha's sacrifice."
+  },
+  {
+   "n": 19,
+   "sa": "तदाकर्ण्येश्वरो वाक्यं मुने तत् त्वन्मुखोदितम् ।\nचुकोपातिद्रुतं रुद्रो महारौद्रपराक्रमः ॥",
+   "hi": "हे मुने! तुम्हारे मुख से कहे गए उन वचनों को सुनकर महाभयंकर पराक्रम वाले ईश्वर रुद्र तुरंत अत्यंत क्रोधित हो उठे।",
+   "en": "Hearing those words from your mouth, O sage, the Lord Rudra, of most fearsome valour, at once flew into a great rage."
+  },
+  {
+   "n": 20,
+   "sa": "उत्पाट्यैकां जटां रुद्रो लोकसंहारकारकः ।\nआस्फालयामास रुषा पर्वतस्य तदोपरि ॥",
+   "hi": "लोकों का संहार करने वाले रुद्र ने अपनी एक जटा उखाड़ी और क्रोध में उसे पर्वत के ऊपर पटक दिया।",
+   "en": "Rudra, the destroyer of the worlds, tore out a single matted lock and in fury dashed it upon the mountain."
+  },
+  {
+   "n": 21,
+   "sa": "तोदनाच्च द्विधा भूता सा जटा च मुने प्रभोः ।\nसम्बभूव महारावो महाप्रलयभीषणः ॥",
+   "hi": "हे मुने! प्रहार से प्रभु की वह जटा दो भागों में बँट गई, और महाप्रलय के समान भयानक एक महान गर्जना हुई।",
+   "en": "From the blow, O sage, the Lord's lock split in two, and a great roar arose, terrible as the great dissolution."
+  },
+  {
+   "n": 22,
+   "sa": "तज्जटायाः समुद्भूतो वीरभद्रो महाबलः ।\nपूर्वभागेन देवर्षे महाभीमो गणाग्रणीः ॥",
+   "hi": "हे देवर्षि! उस जटा के पहले भाग से महाबली, अत्यंत भयंकर, गणों में अग्रणी वीरभद्र उत्पन्न हुए।",
+   "en": "O divine sage, from the first part of that lock arose Virabhadra, mighty and most terrible, foremost among the ganas."
+  },
+  {
+   "n": 23,
+   "sa": "स भूमिं विश्वतो वृत्य चात्यतिष्ठद्दशाङ्गुलम् ।\nप्रलयानलसङ्काशः प्रोन्नतो दोःसहस्रवान् ॥",
+   "hi": "वे पृथ्वी को चारों ओर से घेरकर भी दस अंगुल ऊपर स्थित हो गए। वे प्रलयाग्नि के समान, अत्यंत ऊँचे और सहस्र भुजाओं वाले थे।",
+   "en": "He enveloped the earth on every side and rose ten fingers' breadth beyond it, blazing like the fire of dissolution, towering, with a thousand arms."
+  },
+  {
+   "n": 24,
+   "sa": "कोपनिःश्वासतस्तत्र महारुद्रस्य चेशितुः ।\nजातं ज्वराणां शतकं सन्निपातास्त्रयोदश ॥",
+   "hi": "वहाँ महारुद्र ईश्वर के क्रोधपूर्ण श्वासों से सौ ज्वर और तेरह सन्निपात उत्पन्न हुए।",
+   "en": "There, from the angry breaths of the Lord, the great Rudra, a hundred fevers and thirteen sannipata fevers were born."
+  },
+  {
+   "n": 25,
+   "sa": "महाकाली समुत्पन्ना तज्जटापरभागतः ।\nमहाभयङ्करा तात भूतकोटिभिरावृता ॥",
+   "hi": "हे तात! उस जटा के दूसरे भाग से करोड़ों भूतों से घिरी हुई अत्यंत भयंकर महाकाली प्रकट हुईं।",
+   "en": "Dear son, from the other part of the lock arose Mahakali, most terrifying, surrounded by millions of bhutas."
+  },
+  {
+   "n": 26,
+   "sa": "सर्वे मूर्तिधराः क्रूराः ज्वरा लोकभयङ्कराः ।\nस्वतेजसा प्रज्वलन्तो दहन्त इव सर्वतः ॥",
+   "hi": "वे सभी ज्वर शरीरधारी, क्रूर और लोकों को भयभीत करने वाले थे। वे अपने तेज से प्रज्वलित होकर मानो चारों ओर सब कुछ जला रहे थे।",
+   "en": "All those fevers had bodily forms; cruel and terrifying to the worlds, they blazed with their own fire as though burning everything around."
+  },
+  {
+   "n": 27,
+   "sa": "अथ वीरो वीरभद्रः प्रणम्य परमेश्वरम् ।\nकृताञ्जलिपुटः प्राह वाक्यं वाक्यविशारदः ॥",
+   "hi": "तब वाणी में कुशल वीर वीरभद्र ने परमेश्वर को प्रणाम करके हाथ जोड़कर यह वचन कहा।",
+   "en": "Then the hero Virabhadra, skilled in speech, bowed to the Supreme Lord and, with joined palms, spoke these words."
+  },
+  {
+   "n": 28,
+   "sa": "महारुद्र महारौद्र सोमसूर्याग्निलोचन ।\nकिं कर्तव्यं मया कार्यं शीघ्रमाज्ञापय प्रभो ॥",
+   "hi": "हे महारुद्र! हे महाभयंकर! हे चंद्र, सूर्य और अग्नि रूपी नेत्रों वाले! मुझे क्या कार्य करना है? हे प्रभो, शीघ्र आज्ञा दीजिए।",
+   "en": "O great Rudra, O most fierce one, whose eyes are the moon, the sun and fire, what task must I perform? Command me quickly, O Lord.",
+   "speaker_sa": "वीरभद्र उवाच",
+   "speaker_hi": "वीरभद्र ने कहा",
+   "speaker_en": "Virabhadra said"
+  },
+  {
+   "n": 29,
+   "sa": "शोषणीयाः किमीशान क्षणार्धेनैव सिन्धवः ।\nपेषणीयाः किमीशान क्षणार्धेनैव पर्वताः ॥",
+   "hi": "हे ईशान! क्या आधे क्षण में ही समुद्रों को सुखा दूँ? हे ईशान! क्या आधे क्षण में ही पर्वतों को पीस डालूँ?",
+   "en": "O Ishana, shall I dry up the oceans in half a moment? O Ishana, shall I grind the mountains to dust in half a moment?"
+  },
+  {
+   "n": 30,
+   "sa": "क्षणेन भस्मसात्कुर्यां ब्रह्माण्डमुत किं हर ।\nक्षणेन भस्मसात्कुर्यां सुरान्वा किं मुनीश्वरान् ॥",
+   "hi": "हे हर! क्या क्षणभर में ब्रह्मांड को भस्म कर दूँ? या क्षणभर में देवताओं अथवा मुनीश्वरों को भस्म कर दूँ?",
+   "en": "O Hara, shall I reduce the whole cosmos to ashes in an instant? Or shall I burn the gods or the great sages to ashes in an instant?"
+  },
+  {
+   "n": 31,
+   "sa": "व्याश्वासः सर्वलोकानां किमु कार्यो हि शङ्कर ।\nकर्तव्यं किमुतेशान सर्वप्राणिविहिंसनम् ॥",
+   "hi": "हे शंकर! क्या सब लोकों को उलट-पुलट कर देना है? हे ईशान! क्या समस्त प्राणियों का संहार करना है?",
+   "en": "O Shankara, are all the worlds to be thrown into turmoil? Or, O Ishana, is every living being to be slain?"
+  },
+  {
+   "n": 32,
+   "sa": "ममाशक्यं न कुत्रापि त्वत्प्रसादान्महेश्वर ।\nपराक्रमेण मत्तुल्यो न भूतो न भविष्यति ॥",
+   "hi": "हे महेश्वर! आपकी कृपा से मेरे लिए कहीं कुछ भी असंभव नहीं है। पराक्रम में मेरे समान न कोई हुआ है, न होगा।",
+   "en": "O Maheshvara, by your grace nothing anywhere is impossible for me. In valour none like me has ever been, nor ever will be."
+  },
+  {
+   "n": 33,
+   "sa": "यत्र यत्कार्यमुद्दिश्य प्रेषयिष्यसि मां प्रभो ।\nतत्कार्यं साधयाम्येव सत्वरं त्वत्प्रसादतः ॥",
+   "hi": "हे प्रभो! आप जहाँ जिस कार्य के लिए मुझे भेजेंगे, आपकी कृपा से मैं वह कार्य शीघ्र ही अवश्य सिद्ध करूँगा।",
+   "en": "Wherever you send me, O Lord, and for whatever purpose, by your grace I will surely accomplish that task swiftly."
+  },
+  {
+   "n": 34,
+   "sa": "क्षुद्रास्तरन्ति लोकाब्धिं शासनाच्छङ्करस्य ते ।\nहरातोऽहं न किं तर्तुं महापत्सागरं क्षमः ॥",
+   "hi": "हे शंकर! आपकी आज्ञा से तुच्छ जीव भी संसार-सागर को पार कर लेते हैं। तो हे हर, क्या मैं विपत्ति के महासागर को पार करने में समर्थ नहीं हूँ?",
+   "en": "By your command, O Shankara, even the lowly cross the ocean of the world. Why then, O Hara, should I not be able to cross a great ocean of calamity?"
+  },
+  {
+   "n": 35,
+   "sa": "त्वत्प्रेषिततृणेनापि महत्कार्यमयत्नतः ।\nक्षणेन शक्यते कर्तुं शङ्करात्र न संशयः ॥",
+   "hi": "हे शंकर! आपके द्वारा भेजा गया एक तिनका भी बिना प्रयास के क्षणभर में महान कार्य कर सकता है, इसमें कोई संदेह नहीं।",
+   "en": "O Shankara, even a blade of grass sent by you can accomplish a great task effortlessly in a moment; of this there is no doubt."
+  },
+  {
+   "n": 36,
+   "sa": "लीलामात्रेण ते शम्भो कार्यं यद्यपि सिध्यति ।\nतथाप्यहं प्रेषणीयो तवैवानुग्रहो ह्ययम् ॥",
+   "hi": "हे शम्भो! यद्यपि आपका कार्य लीला मात्र से ही सिद्ध हो जाता है, तथापि मुझे भेजा जाए, यही आपका अनुग्रह है।",
+   "en": "O Shambhu, though your purpose is fulfilled by mere play, still let me be sent; that indeed is your grace."
+  },
+  {
+   "n": 37,
+   "sa": "शक्तिरेतादृशी शम्भो ममापि त्वदनुग्रहात् ।\nविना शक्तिर्न कस्यापि शङ्कर त्वदनुग्रहात् ॥",
+   "hi": "हे शम्भो! मुझमें भी ऐसी शक्ति आपके अनुग्रह से ही है। हे शंकर, आपके अनुग्रह के बिना किसी में भी शक्ति नहीं होती।",
+   "en": "O Shambhu, such power as mine comes only from your grace. Without your grace, O Shankara, no one has any power at all."
+  },
+  {
+   "n": 38,
+   "sa": "त्वदाज्ञया विना कोऽपि तृणादीनपि वस्तुतः ।\nनैव चालयितुं शक्तः सत्यमेतन्न संशयः ॥",
+   "hi": "वास्तव में आपकी आज्ञा के बिना कोई तिनके आदि को भी हिलाने में समर्थ नहीं है। यह सत्य है, इसमें संदेह नहीं।",
+   "en": "Truly, without your command no one can stir even a blade of grass. This is the truth; there is no doubt."
+  },
+  {
+   "n": 39,
+   "sa": "शम्भो नियम्याः सर्वेऽपि देवाद्यास्ते महेश्वर ।\nतथैवाहं नियम्यस्ते नियन्तुः सर्वदेहिनाम् ॥",
+   "hi": "हे शम्भो, हे महेश्वर! देवता आदि सभी आपके नियंत्रण में हैं। उसी प्रकार मैं भी आप, समस्त देहधारियों के नियंता, के अधीन हूँ।",
+   "en": "O Shambhu, O Maheshvara, the gods and all others are governed by you. In the same way I too am governed by you, the ruler of all embodied beings."
+  },
+  {
+   "n": 40,
+   "sa": "प्रणतोऽस्मि महादेव भूयोऽपि प्रणतोऽस्म्यहम् ।\nप्रेषय स्वेष्टसिद्ध्यर्थं मामद्य हर सत्वरम् ॥",
+   "hi": "हे महादेव! मैं आपको प्रणाम करता हूँ, बार-बार प्रणाम करता हूँ। हे हर, अपने इष्ट की सिद्धि के लिए आज मुझे शीघ्र भेजिए।",
+   "en": "I bow to you, Mahadeva; again and again I bow to you. O Hara, send me quickly today to accomplish what you desire."
+  },
+  {
+   "n": 41,
+   "sa": "स्पन्दोऽपि जायते शम्भोऽसव्याङ्गानां मुहुर्मुहुः ।\nभविष्यत्यद्य विजयो मामतः प्रेषय प्रभो ॥",
+   "hi": "हे शम्भो! मेरे दाहिने अंग बार-बार फड़क रहे हैं। आज विजय होगी, इसलिए हे प्रभो, मुझे भेजिए।",
+   "en": "O Shambhu, my right limbs are throbbing again and again. Victory will be mine today; therefore send me, O Lord."
+  },
+  {
+   "n": 42,
+   "sa": "हर्षोत्साहविशेषोऽपि जायते मम कश्चन ।\nशम्भो त्वत्पादकमले संसक्तश्च मनो मम ॥",
+   "hi": "हे शम्भो! मेरे भीतर कोई विशेष हर्ष और उत्साह उत्पन्न हो रहा है, और मेरा मन आपके चरणकमलों में लगा हुआ है।",
+   "en": "O Shambhu, a rare joy and eagerness is rising within me, and my mind is fixed upon your lotus feet."
+  },
+  {
+   "n": 43,
+   "sa": "भविष्यति प्रतिपदं शुभसन्तानसन्ततिः ॥",
+   "hi": "पग-पग पर शुभ परिणामों की परंपरा होगी।",
+   "en": "At every step there will be an unbroken stream of auspicious outcomes."
+  },
+  {
+   "n": 44,
+   "sa": "तस्यैव विजयो नित्यं तस्यैव शुभमन्वहम् ।\nयस्य शम्भौ दृढा भक्तिस्त्वयि शोभनसंश्रये ॥",
+   "hi": "जिसकी शम्भु में, शुभ आश्रय रूप आपमें दृढ़ भक्ति है, उसी की सदा विजय होती है और उसी का प्रतिदिन कल्याण होता है।",
+   "en": "Victory is ever his, and good fortune is his every day, whose devotion is firm in Shambhu, in you, the auspicious refuge."
+  },
+  {
+   "n": 45,
+   "sa": "इत्युक्तं तद्वचः श्रुत्वा सन्तुष्टो मङ्गलापतिः ।\nवीरभद्र जयेति त्वं प्रोक्ताशीः प्राह तं पुनः ॥",
+   "hi": "इस प्रकार कहे गए वचन सुनकर मंगल के स्वामी शिव प्रसन्न हुए और 'हे वीरभद्र, तुम्हारी जय हो' यह आशीर्वाद देकर उनसे फिर बोले।",
+   "en": "Hearing these words, Shiva, the lord of all auspiciousness, was pleased; blessing him with 'Victory to you, Virabhadra', he spoke to him again.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 46,
+   "sa": "श‍ृणु मद्वचनं तात वीरभद्र सुचेतसा ।\nकरणीयं प्रयत्नेन तद् द्रुतं मे प्रतोषकम् ॥",
+   "hi": "हे तात वीरभद्र! मेरी बात ध्यान से सुनो, और मुझे प्रसन्न करने वाला वह कार्य प्रयत्नपूर्वक शीघ्र करो।",
+   "en": "Dear Virabhadra, listen to my words with an attentive mind, and carry out with effort and speed the task that will please me.",
+   "speaker_sa": "महेश्वर उवाच",
+   "speaker_hi": "महेश्वर ने कहा",
+   "speaker_en": "Maheshvara said"
+  },
+  {
+   "n": 47,
+   "sa": "यागं कर्तुं समुद्युक्तो दक्षो विधिसुतः खलः ।\nमद्विरोधी विशेषेण महागर्वोऽबुधोऽधुना ॥",
+   "hi": "ब्रह्मा का पुत्र दुष्ट दक्ष यज्ञ करने में लगा हुआ है। वह विशेष रूप से मेरा विरोधी है और इस समय अत्यंत घमंडी और मूर्ख हो गया है।",
+   "en": "The wicked Daksha, son of Brahma, has set about performing a sacrifice. He is especially hostile to me, and is now grown utterly arrogant and foolish."
+  },
+  {
+   "n": 48,
+   "sa": "तन्मखं भस्मसात्कृत्वा सयागपरिवारकम् ।\nपुनरायाहि मत्स्थानं सत्वरं गणसत्तम ॥",
+   "hi": "हे श्रेष्ठ गण! उस यज्ञ को उसके सभी सहायकों सहित भस्म करके शीघ्र मेरे स्थान पर लौट आओ।",
+   "en": "Reduce that sacrifice to ashes together with all who attend it, and return swiftly to my abode, O best of ganas."
+  },
+  {
+   "n": 49,
+   "sa": "सुरा भवन्तु गन्धर्वा यक्षा वान्ये च केचन ।\nतानप्यद्यैव सहसा भस्मसात्कुरु सत्वरम् ॥",
+   "hi": "चाहे वे देवता हों, गंधर्व हों, यक्ष हों या कोई और, उन्हें भी आज ही अचानक शीघ्र भस्म कर दो।",
+   "en": "Whether they be gods, gandharvas, yakshas or any others, burn them too to ashes, suddenly and swiftly, this very day."
+  },
+  {
+   "n": 50,
+   "sa": "तत्रास्तु विष्णुर्ब्रह्मा वा शचीशो वा यमोऽपि वा ।\nअपि चाद्यैव तान्सर्वान्पातयस्व प्रयत्नतः ॥",
+   "hi": "वहाँ चाहे विष्णु हों, ब्रह्मा हों, शचीपति इंद्र हों या यम ही क्यों न हों, उन सबको भी आज ही प्रयत्नपूर्वक गिरा दो।",
+   "en": "Be it Vishnu there, or Brahma, or Indra the lord of Shachi, or even Yama, strike them all down this very day with all your might."
+  },
+  {
+   "n": 51,
+   "sa": "सुरा भवन्तु गन्धर्वा यक्षा वान्ये च केचन ।\nतानप्यद्यैव सहसा भस्मसात्कुरु सत्वरम् ॥",
+   "hi": "चाहे वे देवता हों, गंधर्व हों, यक्ष हों या कोई और, उन्हें भी आज ही अचानक शीघ्र भस्म कर दो।",
+   "en": "Whether they be gods, gandharvas, yakshas or any others, burn them too to ashes, suddenly and swiftly, this very day."
+  },
+  {
+   "n": 52,
+   "sa": "दधीचिकृतमुल्लङ्घ्य शपथं मयि तत्र ये ।\nतिष्ठन्ति ते प्रयत्नेन ज्वालनीयास्त्वया ध्रुवम् ॥",
+   "hi": "मेरे विषय में दधीचि द्वारा दिलाई गई शपथ का उल्लंघन करके जो वहाँ ठहरे हुए हैं, उन्हें तुम्हें निश्चित रूप से प्रयत्नपूर्वक जला देना है।",
+   "en": "Those who remain there in defiance of the oath Dadhichi made concerning me must certainly be burned by you, with all your effort."
+  },
+  {
+   "n": 53,
+   "sa": "प्रमथाश्चागमिष्यन्ति यदि विष्ण्वादयो भ्रमात् ।\nनानाकर्षणमन्त्रेण ज्वालयानीय सत्वरम् ॥",
+   "hi": "प्रमथगण तुम्हारे साथ जाएँगे। यदि विष्णु आदि भ्रमवश वहाँ आएँ, तो अनेक प्रकार के आकर्षण-मंत्रों से उन्हें खींचकर शीघ्र जला दो।",
+   "en": "The Pramathas will go with you. If Vishnu and the others come there in their delusion, draw them in with various mantras of attraction and burn them swiftly."
+  },
+  {
+   "n": 54,
+   "sa": "ये तत्रोल्लङ्घ्य शपथं मदीयं गर्विताः स्थिताः ।\nते हि मद्द्रोहिणोऽतस्तान् ज्वालयानलमालया ॥",
+   "hi": "जो मेरी शपथ का उल्लंघन करके घमंड में वहाँ बैठे हैं, वे मेरे द्रोही हैं; इसलिए उन्हें अग्नि की ज्वालाओं से जला दो।",
+   "en": "Those who sit there in arrogance, having broken the oath made in my name, are traitors to me; therefore burn them with garlands of fire."
+  },
+  {
+   "n": 55,
+   "sa": "सपत्नीकान्ससारांश्च दक्षयागस्थलस्थितान् ।\nप्रज्वाल्य भस्मसात्कृत्वा पुनरायाहि सत्वरम् ॥",
+   "hi": "दक्ष के यज्ञस्थल में स्थित लोगों को उनकी पत्नियों और संपत्ति सहित जलाकर भस्म कर दो और फिर शीघ्र लौट आओ।",
+   "en": "Burn to ashes all who are at Daksha's sacrificial ground, together with their wives and their possessions, and then return quickly."
+  },
+  {
+   "n": 56,
+   "sa": "तत्र त्वयि गते देवा विश्वाद्या अपि सादरम् ।\nस्तोष्यन्ति त्वां तदाप्याशु ज्वालया ज्वालयैव तान् ॥",
+   "hi": "तुम्हारे वहाँ पहुँचने पर विश्वेदेव आदि देवता भी आदरपूर्वक तुम्हारी स्तुति करेंगे, फिर भी तुम उन्हें शीघ्र ज्वाला से जला ही देना।",
+   "en": "When you arrive there, even the Vishvedevas and the other gods will praise you reverently; even so, burn them quickly with your flames."
+  },
+  {
+   "n": 57,
+   "sa": "देवानपि कृतद्रोहान् ज्वालामालासमाकुलैः ।\nज्वालय ज्वलनैः शीघ्रं माध्यायाध्यायपालकम् ॥",
+   "hi": "मुझ ध्यान करने वालों के रक्षक का ध्यान करते हुए, द्रोह करने वाले देवताओं को भी ज्वालाओं की मालाओं से घिरी अग्नियों से शीघ्र जला दो।",
+   "en": "Meditating on me, the protector of those who meditate, swiftly burn even the gods who have wronged me, with fires wreathed in garlands of flame."
+  },
+  {
+   "n": 58,
+   "sa": "दक्षादीन्सकलांस्तत्र सपत्नीकान्सबान्धवान् ।\nप्रज्वाल्य वीर दक्षं नु सलीलं सलिलं पिब ॥",
+   "hi": "हे वीर! वहाँ दक्ष आदि सभी को उनकी पत्नियों और बंधु-बांधवों सहित जलाकर, जैसे खेल-खेल में जल पी लिया जाता है, वैसे ही सहज रूप से यह कार्य पूरा करो।",
+   "en": "O hero, having burned Daksha and all the others there, with their wives and kinsmen, finish the deed as easily as one drinks water in play."
+  },
+  {
+   "n": 59,
+   "sa": "इत्युक्त्वा रोषताम्राक्षो वेदमर्यादपालकः ।\nविरराम महावीरं कालारिः सकलेश्वरः ॥",
+   "hi": "यह कहकर क्रोध से लाल नेत्रों वाले, वेद की मर्यादा के रक्षक, काल के शत्रु, सबके ईश्वर शिव उस महावीर से कहकर मौन हो गए।",
+   "en": "Having spoken thus to the great hero, Shiva, his eyes red with anger, the guardian of the bounds of the Veda, the foe of Kala, the Lord of all, fell silent.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

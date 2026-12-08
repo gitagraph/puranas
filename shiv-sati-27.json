@@ -1,0 +1,369 @@
+{
+ "chapter": 27,
+ "title_sa": "दक्षयज्ञारम्भः",
+ "title_hi": "दक्ष के यज्ञ का आरम्भ",
+ "title_en": "The Beginning of Daksha's Sacrifice",
+ "summary_hi": "दक्ष एक महान यज्ञ आरम्भ करता है, जिसमें शिव की माया से मोहित सभी देवता, ऋषि, ब्रह्मा और विष्णु आमन्त्रित होकर आते हैं। दक्ष शिव को कपाली मानकर और सती को कपाली की पत्नी मानकर आमन्त्रित नहीं करता। दधीचि शिव के बिना यज्ञ को अपूर्ण बताकर उन्हें बुलाने का आग्रह करते हैं, पर दक्ष शिव की निन्दा करता है। तब दधीचि विनाश की चेतावनी देकर चले जाते हैं, अन्य शिवभक्त मुनि भी शाप देकर चले जाते हैं, और दक्ष शेष देवताओं-ऋषियों से यज्ञ पूर्ण करने को कहता है।",
+ "summary_en": "Daksha begins a great sacrifice to which all the gods, sages, Brahma and Vishnu, deluded by Shiva's maya, are invited. Daksha does not invite Shiva, deeming him a skull-bearer, nor Sati, as the skull-bearer's wife. Dadhichi urges that Shiva be brought, since the sacrifice is incomplete without him, but Daksha reviles Shiva. Dadhichi leaves, warning of destruction; other devotees of Shiva also depart after pronouncing a curse, and Daksha asks the remaining gods and sages to complete his sacrifice.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "एकदा तु मुने तेन यज्ञः प्रारम्भितो महान् ।\nतत्राहूतास्तदा सर्वे दीक्षितेन सुरर्षयः ॥",
+   "hi": "हे मुने! एक बार उस दक्ष ने एक महान यज्ञ आरम्भ किया। तब दीक्षा ग्रहण किए हुए उसने वहाँ सभी देवर्षियों को आमन्त्रित किया।",
+   "en": "O sage, once Daksha began a great sacrifice. Having taken the consecration, he then invited all the celestial sages there.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 2,
+   "sa": "महर्षयोऽखिलास्तत्र निर्जराश्च समागताः ।\nयद्यज्ञकरणार्थं हि शिवमायाविमोहिताः ॥",
+   "hi": "शिव की माया से मोहित सभी महर्षि और देवता उस यज्ञ को सम्पन्न कराने के लिए वहाँ एकत्र हुए।",
+   "en": "All the great sages and the gods, deluded by Shiva's maya, assembled there to perform that sacrifice."
+  },
+  {
+   "n": 3,
+   "sa": "अगस्त्यः कश्यपोऽत्रिश्च वामदेवस्तथा भृगुः ।\nदधीचिर्भगवान् व्यासो भारद्वाजोऽथ गौतमः ॥",
+   "hi": "अगस्त्य, कश्यप, अत्रि, वामदेव, भृगु, दधीचि, भगवान व्यास, भारद्वाज और गौतम;",
+   "en": "Agastya, Kashyapa, Atri, Vamadeva, Bhrigu, Dadhichi, the venerable Vyasa, Bharadvaja and Gautama;"
+  },
+  {
+   "n": 4,
+   "sa": "पैलः पराशरो गर्गो भार्गवः ककुभः सितः ।\nसुमन्तुत्रिककङ्काश्च वैशम्पायन एव च ॥",
+   "hi": "पैल, पराशर, गर्ग, भार्गव, ककुभ, सित, सुमन्तु, त्रिक, कंक और वैशम्पायन भी;",
+   "en": "Paila, Parashara, Garga, Bhargava, Kakubha, Sita, Sumantu, Trika, Kanka and Vaishampayana as well;"
+  },
+  {
+   "n": 5,
+   "sa": "एते चान्ये च बहवो मुनयो हर्षिता ययुः ।\nमम पुत्रस्य दक्षस्य सदाराः ससुता मखम् ॥",
+   "hi": "ये तथा अन्य बहुत-से मुनि प्रसन्न होकर अपनी पत्नियों और पुत्रों सहित मेरे पुत्र दक्ष के यज्ञ में गए।",
+   "en": "These and many other sages went joyfully, with their wives and sons, to the sacrifice of my son Daksha."
+  },
+  {
+   "n": 6,
+   "sa": "तथा सर्वे सुरगणा लोकपाला महोदयाः ।\nतथोपनिर्जराः सर्वे स्वोपकारबलान्विताः ॥",
+   "hi": "इसी प्रकार सभी देवगण, महान ऐश्वर्यशाली लोकपाल तथा अपने-अपने उपकार और बल से युक्त सभी उपदेवता भी आए।",
+   "en": "Likewise all the hosts of gods, the illustrious guardians of the worlds, and all the lesser deities, each endowed with their own powers and benefits, came there."
+  },
+  {
+   "n": 7,
+   "sa": "सत्यलोकात्समानीतो नुतोऽहं विश्वकारकः ।\nससुतः सपरीवारो मूर्तवेदादिसंयुतः ॥",
+   "hi": "विश्व के रचयिता मुझे भी स्तुति करके सत्यलोक से लाया गया; मैं अपने पुत्रों, परिवार तथा मूर्तिमान वेदों आदि के साथ आया।",
+   "en": "I, the creator of the universe, was also praised and brought from Satyaloka, together with my sons, my retinue, and the embodied Vedas and others."
+  },
+  {
+   "n": 8,
+   "sa": "वैकुण्ठाच्च तथा विष्णुः सम्प्रार्थ्य विविधादरात् ।\nसपार्षदपरीवारः समानीतो मखं प्रति ॥",
+   "hi": "इसी प्रकार विष्णु को भी अनेक प्रकार से आदरपूर्वक प्रार्थना करके, उनके पार्षदों और परिवार सहित, वैकुण्ठ से यज्ञ में लाया गया।",
+   "en": "In the same way Vishnu, entreated with many marks of respect, was brought from Vaikuntha to the sacrifice along with his attendants and retinue."
+  },
+  {
+   "n": 9,
+   "sa": "एवमन्ये समायाता दक्षयज्ञं विमोहिताः ।\nसत्कृतास्तेन दक्षेण सर्वे ते हि दुरात्मना ॥",
+   "hi": "इस प्रकार मोहित हुए अन्य लोग भी दक्ष के यज्ञ में आए, और उस दुष्टात्मा दक्ष ने उन सबका सत्कार किया।",
+   "en": "Thus others too, deluded, came to Daksha's sacrifice, and all of them were honoured by that wicked Daksha."
+  },
+  {
+   "n": 10,
+   "sa": "भवनानि महार्हाणि सुप्रभाणि महान्ति च ।\nत्वष्ट्रा कृतानि दिव्यानि तेभ्यो दत्तानि तेन वै ॥",
+   "hi": "उसने उन्हें त्वष्टा द्वारा निर्मित अत्यन्त मूल्यवान, उज्ज्वल, विशाल और दिव्य भवन रहने के लिए दिए।",
+   "en": "He gave them very costly, radiant, spacious and divine mansions built by Tvashtr."
+  },
+  {
+   "n": 11,
+   "sa": "तेषु सर्वेषु धिष्ण्येषु यथायोग्यं च संस्थिताः ।\nसन्मानिता अराजंस्ते सकला विष्णुना मया ॥",
+   "hi": "उन सब निवासों में यथायोग्य ठहरकर, सम्मानित होकर, वे सब विष्णु और मेरे साथ शोभायमान हुए।",
+   "en": "Settled in all those abodes as befitted each of them, and duly honoured, they all shone there along with Vishnu and me."
+  },
+  {
+   "n": 12,
+   "sa": "वर्तमाने महायज्ञे तीर्थे कनखले तदा ।\nऋत्विजश्च कृतास्तेन भृग्वाद्याश्च तपोधनाः ॥",
+   "hi": "तब तीर्थ कनखल में वह महायज्ञ चल रहा था, और उसने भृगु आदि तपस्वियों को ऋत्विज बनाया।",
+   "en": "As the great sacrifice proceeded at the holy place of Kanakhala, he appointed Bhrigu and other ascetics as the officiating priests."
+  },
+  {
+   "n": 13,
+   "sa": "अधिष्ठाता स्वयं विष्णुः सह सर्वमरुद्गणैः ।\nअहं तत्राभवं ब्रह्मा त्रयीविधिनिदर्शकः ॥",
+   "hi": "स्वयं विष्णु सभी मरुद्गणों के साथ अधिष्ठाता बने, और मैं ब्रह्मा वहाँ तीनों वेदों की विधि का निर्देशक बना।",
+   "en": "Vishnu himself, with all the hosts of Maruts, was the presiding authority, and I, Brahma, was there as the one who directs the rites of the three Vedas."
+  },
+  {
+   "n": 14,
+   "sa": "तथैव सर्वे दिक्पाला द्वारपालाश्च रक्षकाः ।\nसायुधाः सपरीवाराः कुतूहलकराः सदा ॥",
+   "hi": "इसी प्रकार सभी दिक्पाल शस्त्रों और परिवार सहित द्वारपाल और रक्षक बने, जो सदा कौतूहल से भरे रहते थे।",
+   "en": "Likewise all the guardians of the directions, armed and with their retinues, served as door-keepers and protectors, ever full of eager interest."
+  },
+  {
+   "n": 15,
+   "sa": "उपतस्थे स्वयं यज्ञः सुरूपस्तस्य चाध्वरे ।\nसर्वे महामुनिश्रेष्ठाः स्वयं वेदधराभवन् ॥",
+   "hi": "उसके यज्ञ में स्वयं यज्ञदेव सुन्दर रूप धारण करके उपस्थित हुए, और सभी श्रेष्ठ महामुनि स्वयं वेदों के धारक बने।",
+   "en": "Yajna himself, in a beautiful form, attended his sacrifice, and all the foremost great sages themselves became the bearers of the Vedas."
+  },
+  {
+   "n": 16,
+   "sa": "तनूनपादपि निजं चक्रे रूपं सहस्रशः ।\nहविषां ग्रहणायाशु तस्मिन् यज्ञे महोत्सवे ॥",
+   "hi": "उस महोत्सवरूप यज्ञ में हविष्य को शीघ्र ग्रहण करने के लिए अग्निदेव ने भी अपने हजारों रूप बना लिए।",
+   "en": "Agni too assumed thousands of forms of his own to swiftly receive the oblations in that sacrifice, which was a great festival."
+  },
+  {
+   "n": 17,
+   "sa": "अष्टाशीतिसहस्राणि जुह्वति सह ऋत्विजः ।\nउद्गातारश्चतुःषष्टिसहस्राणि सुरर्षयः ॥",
+   "hi": "अठासी हजार ऋत्विज एक साथ आहुति देते थे, और चौंसठ हजार देवर्षि उद्गाता थे।",
+   "en": "Eighty-eight thousand priests offered oblations together, and sixty-four thousand celestial sages served as udgatas."
+  },
+  {
+   "n": 18,
+   "sa": "अध्वर्यवोऽथ होतारस्तावन्तो नारदादयः ।\nसप्तर्षयः समा गाथाः कुर्वन्ति स्म पृथक्पृथक् ॥",
+   "hi": "नारद आदि अध्वर्यु और होता भी उतने ही थे। सप्तर्षि अलग-अलग गाथाओं का गान कर रहे थे।",
+   "en": "The adhvaryus and hotas, Narada and others, were just as many. The seven sages each recited the sacred chants separately."
+  },
+  {
+   "n": 19,
+   "sa": "गन्धर्वविद्याधरसिद्धसङ्घा-\nनादित्यसङ्घान् सगणान् सयज्ञान् ।\nसङ्ख्यावतान्नागचरान् समस्तान्\nवव्रे स दक्षो हि महाध्वरे स्वे ॥",
+   "hi": "उस दक्ष ने अपने महायज्ञ में गन्धर्वों, विद्याधरों और सिद्धों के समूहों को, अपने गणों और यज्ञों सहित आदित्यों के समूहों को, तथा समस्त असंख्य नागों और आकाशचारियों को वरण किया।",
+   "en": "For his great sacrifice Daksha chose the hosts of Gandharvas, Vidyadharas and Siddhas, the hosts of Adityas with their attendants and sacrifices, and all the numerous Nagas and sky-wanderers."
+  },
+  {
+   "n": 20,
+   "sa": "द्विजर्षिराजर्षिसुरर्षिसङ्घा\nनृपाः समित्राः सचिवाः ससैन्याः ।\nवसुप्रमुख्या गणदेवताश्च\nसर्वे वृतास्तेन मखोपवेत्त्रा ॥",
+   "hi": "ब्रह्मर्षियों, राजर्षियों और देवर्षियों के समूह, मित्रों, मन्त्रियों और सेनाओं सहित राजा, तथा वसु आदि गणदेवता—इन सबको यज्ञ में बैठे उस दक्ष ने आमन्त्रित किया।",
+   "en": "Hosts of Brahmin sages, royal sages and divine sages, kings with their friends, ministers and armies, and the group-deities headed by the Vasus, were all invited by him who presided over the sacrifice."
+  },
+  {
+   "n": 21,
+   "sa": "दीक्षायुक्तस्तदा दक्षः कृतकौतुकमङ्गलः ।\nभार्यया सहितो रेजे कृतस्वस्त्ययनो भृशम् ॥",
+   "hi": "तब दीक्षा से युक्त, कौतुक-मंगल और स्वस्तिवाचन किए हुए दक्ष अपनी पत्नी के साथ अत्यन्त शोभायमान हुआ।",
+   "en": "Then Daksha, consecrated, having performed the auspicious rites and the blessings for well-being, shone greatly together with his wife."
+  },
+  {
+   "n": 22,
+   "sa": "तस्मिन् यज्ञे वृतः शम्भुर्न दक्षेण दुरात्मना ।\nकपालीति विनिश्चित्य तस्य यज्ञार्हता न हि ॥",
+   "hi": "उस यज्ञ में दुष्टात्मा दक्ष ने शम्भु का वरण नहीं किया, यह निश्चय करके कि वे कपाली हैं, अतः यज्ञ के योग्य नहीं हैं।",
+   "en": "In that sacrifice the wicked Daksha did not invite Shambhu, having decided that, being a skull-bearer, he was not fit for the sacrifice."
+  },
+  {
+   "n": 23,
+   "sa": "कपालिभार्येति सती दयिता स्वसुतापि च ।\nनाहूता यज्ञविषये दक्षेणागुणदर्शिना ॥",
+   "hi": "दोष ही देखने वाले दक्ष ने अपनी प्रिय पुत्री सती को भी, कपाली की पत्नी मानकर, यज्ञ में आमन्त्रित नहीं किया।",
+   "en": "Daksha, who saw only faults, did not invite even Sati, his own beloved daughter, to the sacrifice, regarding her as the wife of the skull-bearer."
+  },
+  {
+   "n": 24,
+   "sa": "एवं प्रवर्तमाने हि दक्षयज्ञे महोत्सवे ।\nस्वकार्यलग्नास्तत्रासन् सर्वे तेऽध्वरसम्मताः ॥",
+   "hi": "इस प्रकार दक्ष का वह महोत्सवरूप यज्ञ चलने लगा, और यज्ञ के लिए स्वीकृत वे सभी वहाँ अपने-अपने कार्यों में लगे रहे।",
+   "en": "As Daksha's festive sacrifice thus proceeded, all those approved for the sacrifice remained engaged in their respective tasks."
+  },
+  {
+   "n": 25,
+   "sa": "एतस्मिन्नन्तरेऽदृष्ट्वा तत्र वै शङ्करं प्रभुम् ।\nप्रोद्विग्नमानसः शैवो दधीचो वाक्यमब्रवीत् ॥",
+   "hi": "इसी बीच वहाँ प्रभु शंकर को न देखकर, अत्यन्त व्याकुल मन वाले शिवभक्त दधीचि ने यह वचन कहा।",
+   "en": "Meanwhile, not seeing Lord Shankara there, the Shaiva Dadhichi, deeply troubled in mind, spoke these words."
+  },
+  {
+   "n": 26,
+   "sa": "सर्वे श‍ृणुत मद्वाक्यं देवर्षिप्रमुखा मुदा ।\nकस्मान्नैवागतः शम्भुरस्मिन् यज्ञे महोत्सवे ॥",
+   "hi": "हे देवताओ और ऋषियो! आप सब प्रसन्नतापूर्वक मेरी बात सुनें। इस महोत्सवरूप यज्ञ में शम्भु क्यों नहीं आए?",
+   "en": "All of you, led by the gods and sages, listen gladly to my words: why has Shambhu not come to this great festive sacrifice?",
+   "speaker_sa": "दधीच उवाच",
+   "speaker_hi": "दधीचि ने कहा",
+   "speaker_en": "Dadhichi said"
+  },
+  {
+   "n": 27,
+   "sa": "एते सुरेशा मुनयो महत्तराः\nसलोकपालाश्च समागता हि ।\nतथापि यज्ञस्तु न शोभते भृशं\nपिनाकिना तेन महात्मना विना ॥",
+   "hi": "ये देवेश्वर, महान मुनि और लोकपाल सब एकत्र हुए हैं, फिर भी उन महात्मा पिनाकधारी के बिना यह यज्ञ तनिक भी शोभा नहीं पाता।",
+   "en": "These lords of the gods, eminent sages and guardians of the worlds have all assembled; yet without the great-souled wielder of the Pinaka this sacrifice has no splendour at all."
+  },
+  {
+   "n": 28,
+   "sa": "येनैव सर्वाण्यपि मङ्गलानि\nभवन्ति शंसन्ति महाविपश्चितः ।\nसोऽसौ न दृष्टोऽत्र पुमान् पुराणो\nवृषध्वजो नीलगलः परेशः ॥",
+   "hi": "महान ज्ञानी कहते हैं कि जिनसे ही सभी मंगल होते हैं, वे पुराणपुरुष, वृषभध्वज, नीलकण्ठ परमेश्वर यहाँ दिखाई नहीं दे रहे।",
+   "en": "He through whom all auspicious things come to be, as the great sages declare—that Primeval Person, the bull-bannered, blue-throated Supreme Lord—is not seen here."
+  },
+  {
+   "n": 29,
+   "sa": "अमङ्गलान्येव च मङ्गलानि\nभवन्ति येनाधिगतानि दक्ष ।\nत्रिपञ्चकेनाप्यथ मङ्गलानि\nभवन्ति सद्यः परतः पराणि ॥",
+   "hi": "हे दक्ष! जिनके द्वारा अपनाए जाने पर अमंगल भी मंगल बन जाते हैं, उन पंचमुख त्रिनेत्र प्रभु से तत्काल परम से भी परम मंगल प्राप्त होते हैं।",
+   "en": "O Daksha, even inauspicious things become auspicious when he adopts them; and through that five-faced, three-eyed Lord the highest blessings, surpassing all others, arise at once."
+  },
+  {
+   "n": 30,
+   "sa": "तस्मात्त्वयैव कर्तव्यमाह्वानं परमेशितुः ।\nत्वरितं ब्रह्मणा वापि विष्णुना प्रभुविष्णुना ॥",
+   "hi": "इसलिए तुम्हें स्वयं, अथवा ब्रह्मा या सर्वसमर्थ विष्णु के द्वारा, शीघ्र ही परमेश्वर को आमन्त्रित करना चाहिए।",
+   "en": "Therefore you yourself should quickly invite the Supreme Lord, or do so through Brahma or the mighty Lord Vishnu."
+  },
+  {
+   "n": 31,
+   "sa": "इन्द्रेण लोकपालैश्च द्विजैः सिद्धैः सहाधुना ।\nसर्वथानयनीयोऽसौ शङ्करो यज्ञपूर्तये ॥",
+   "hi": "इन्द्र, लोकपालों, ब्राह्मणों और सिद्धों के साथ अभी, यज्ञ की पूर्णता के लिए उन शंकर को सब प्रकार से लाना चाहिए।",
+   "en": "Now, together with Indra, the guardians of the worlds, the Brahmins and the Siddhas, Shankara must by all means be brought for the completion of the sacrifice."
+  },
+  {
+   "n": 32,
+   "sa": "सर्वैर्भवद्भिर्गन्तव्यं यत्र देवो महेश्वरः ।\nदाक्षायण्या समं शम्भुमानयध्वं त्वरान्विताः ॥",
+   "hi": "आप सबको वहाँ जाना चाहिए जहाँ देव महेश्वर हैं; शीघ्रतापूर्वक दाक्षायणी सहित शम्भु को ले आइए।",
+   "en": "All of you should go where Lord Maheshvara is, and quickly bring Shambhu here together with Dakshayani."
+  },
+  {
+   "n": 33,
+   "sa": "तेन सर्वं पवित्रं स्याच्छम्भुना परमात्मना ।\nअत्रागतेन देवेशाः साम्बेन परमात्मना ॥",
+   "hi": "हे देवेश्वरो! अम्बा सहित परमात्मा शम्भु के यहाँ आने से सब कुछ पवित्र हो जाएगा।",
+   "en": "O lords of the gods, everything will become pure when Shambhu, the Supreme Self, comes here with Amba."
+  },
+  {
+   "n": 34,
+   "sa": "यस्य स्मृत्या च नामोक्त्या समग्रं सुकृतं भवेत् ।\nतस्मात्सर्वप्रयत्नेन ह्यानेतव्यो वृषध्वजः ॥",
+   "hi": "जिनके स्मरण और नाम-उच्चारण से सम्पूर्ण पुण्य प्राप्त होता है, उन वृषभध्वज को सब प्रयत्न करके लाना चाहिए।",
+   "en": "By remembering him and uttering his name, all merit is attained in full; therefore the bull-bannered Lord must be brought with every effort."
+  },
+  {
+   "n": 35,
+   "sa": "समागते शङ्करेऽत्र पावनो हि भवेन्मखः ।\nभविष्यत्यन्यथापूर्णः सत्यमेतद् ब्रवीम्यहम् ॥",
+   "hi": "शंकर के यहाँ आने पर ही यज्ञ पवित्र होगा, अन्यथा यह अपूर्ण रहेगा—यह मैं सत्य कहता हूँ।",
+   "en": "When Shankara comes here, the sacrifice will become sacred; otherwise it will remain incomplete. This I declare as the truth."
+  },
+  {
+   "n": 36,
+   "sa": "तस्य तद्वचनं श्रुत्वा दक्षो रोषसमन्वितः ।\nउवाच त्वरितं मूढः प्रहसन्निव दुष्टधीः ॥",
+   "hi": "उनका यह वचन सुनकर क्रोध से भरा हुआ, मूढ़ और दुष्ट बुद्धि वाला दक्ष मानो हँसता हुआ शीघ्र बोला।",
+   "en": "Hearing his words, Daksha, filled with anger, foolish and evil-minded, quickly replied as though laughing.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 37,
+   "sa": "मूलं विष्णुर्देवतानां यत्र धर्मः सनातनः ।\nसमानीतो मया सम्यक् किमूनं यज्ञकर्मणि ॥",
+   "hi": "देवताओं के मूल विष्णु, जिनमें सनातन धर्म स्थित है, उन्हें मैं विधिपूर्वक लाया हूँ; फिर यज्ञकर्म में क्या कमी है?",
+   "en": "Vishnu, the root of the gods, in whom eternal dharma abides, has been duly brought by me; what then is lacking in the sacrificial rite?"
+  },
+  {
+   "n": 38,
+   "sa": "यस्मिन् वेदाश्च यज्ञाश्च कर्माणि विविधानि च ।\nप्रतिष्ठितानि सर्वाणि सोऽसौ विष्णुरिहागतः ॥",
+   "hi": "जिनमें वेद, यज्ञ और विविध कर्म सब प्रतिष्ठित हैं, वे विष्णु यहाँ आए हुए हैं।",
+   "en": "That Vishnu, in whom the Vedas, the sacrifices and all the various rites are established, has come here."
+  },
+  {
+   "n": 39,
+   "sa": "सत्यलोकात्समायातो ब्रह्मा लोकपितामहः ।\nवेदैः सोपनिषद्भिश्च विविधैरागमैः सह ॥",
+   "hi": "लोकपितामह ब्रह्मा वेदों, उपनिषदों और विविध आगमों के साथ सत्यलोक से आए हैं।",
+   "en": "Brahma, the grandsire of the worlds, has come from Satyaloka together with the Vedas, the Upanishads and various Agamas."
+  },
+  {
+   "n": 40,
+   "sa": "तथा सुरगणैः साकमागतः सुरराट् स्वयम् ।\nतथा यूयं समायाता ऋषयो वीतकल्मषाः ॥",
+   "hi": "इसी प्रकार देवगणों के साथ स्वयं देवराज आए हैं, और आप निष्पाप ऋषिगण भी आए हैं।",
+   "en": "Likewise the king of the gods himself has come with the hosts of gods, and you sages, free from sin, have also come."
+  },
+  {
+   "n": 41,
+   "sa": "ये ये यज्ञोचिताः शान्ताः पात्रभूताः समागताः ।\nवेदवेदार्थतत्त्वज्ञाः सर्वे यूयं दृढव्रताः ॥",
+   "hi": "जो-जो यज्ञ के योग्य, शान्त और सुपात्र हैं, वे सब आ गए हैं; आप सभी वेदों और वेदार्थ के तत्त्व को जानने वाले तथा दृढ़व्रती हैं।",
+   "en": "All who are fit for the sacrifice, tranquil and worthy recipients have come; all of you know the essence of the Vedas and their meaning and are firm in your vows."
+  },
+  {
+   "n": 42,
+   "sa": "अत्रैव च किमस्माकं रुद्रेणापि प्रयोजनम् ।\nकन्या दत्ता मया विप्र ब्रह्मणा नोदितेन हि ॥",
+   "hi": "यहाँ हमें रुद्र से भी क्या प्रयोजन है? हे विप्र! मैंने तो ब्रह्मा के कहने पर ही उसे कन्या दी थी।",
+   "en": "What need have we here even of Rudra? O Brahmin, I gave him my daughter only because Brahma urged me to."
+  },
+  {
+   "n": 43,
+   "sa": "हरोऽकुलीनोऽसौ विप्र पितृमातृविवर्जितः ।\nभूतप्रेतपिशाचानां पतिरेको दुरत्ययः ॥",
+   "hi": "हे विप्र! वह हर कुलहीन है, माता-पिता से रहित है, भूतों, प्रेतों और पिशाचों का अकेला स्वामी है और कठिनाई से पार पाने योग्य है।",
+   "en": "O Brahmin, Hara has no noble lineage, is without father or mother, is the sole lord of bhutas, pretas and pishachas, and is hard to deal with."
+  },
+  {
+   "n": 44,
+   "sa": "आत्मसम्भावितो मूढः स्तब्धो मौनी समत्सरः ।\nकर्मण्यस्मिन्न योग्योऽसौ नानीतो हि मयाधुना ॥",
+   "hi": "वह आत्मप्रशंसक, मूढ़, अहंकारी, मौनी और ईर्ष्यालु है। वह इस कर्म के योग्य नहीं है, इसीलिए मैंने उसे अभी नहीं बुलाया।",
+   "en": "He is self-conceited, foolish, stubborn, silent and envious. He is unfit for this rite, and that is why I have not brought him now."
+  },
+  {
+   "n": 45,
+   "sa": "तस्मात्त्वयेदृशं वाक्यं पुनर्वाच्यं न हि क्वचित् ।\nसर्वैर्भवद्भिः कर्तव्यो यज्ञो मे सफलो महान् ॥",
+   "hi": "इसलिए तुम्हें ऐसी बात फिर कभी नहीं कहनी चाहिए। आप सब मेरे इस महान यज्ञ को सफल बनाइए।",
+   "en": "Therefore you must never again speak such words. All of you should make this great sacrifice of mine a success."
+  },
+  {
+   "n": 46,
+   "sa": "एतच्छ्रुत्वा वचस्तस्य दधीचिर्वाक्यमब्रवीत् ।\nसर्वेषां श‍ृण्वतां देवमुनीनां सारसंयुतम् ॥",
+   "hi": "उसका यह वचन सुनकर दधीचि ने सब देवताओं और मुनियों के सुनते हुए सारगर्भित वचन कहा।",
+   "en": "Hearing these words of his, Dadhichi spoke words full of meaning while all the gods and sages listened.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 47,
+   "sa": "अयज्ञोऽयं महाजातो विना तेन शिवेन हि ।\nविनाशोऽपि विशेषेण ह्यत्र ते हि भविष्यति ॥",
+   "hi": "उन शिव के बिना यह यज्ञ वास्तव में अयज्ञ हो गया है; और यहाँ विशेष रूप से तुम्हारा विनाश भी होगा।",
+   "en": "Without Shiva this has truly become no sacrifice at all; and here, above all, your destruction will also come about.",
+   "speaker_sa": "दधीच उवाच",
+   "speaker_hi": "दधीचि ने कहा",
+   "speaker_en": "Dadhichi said"
+  },
+  {
+   "n": 48,
+   "sa": "एवमुक्त्वा दधीचोऽसावेक एव विनिर्गतः ।\nयज्ञवाटाच्च दक्षस्य त्वरितः स्वाश्रमं ययौ ॥",
+   "hi": "ऐसा कहकर दधीचि अकेले ही दक्ष की यज्ञशाला से निकल गए और शीघ्र अपने आश्रम चले गए।",
+   "en": "Having said this, Dadhichi alone departed from Daksha's sacrificial ground and went quickly to his own hermitage."
+  },
+  {
+   "n": 49,
+   "sa": "ततोऽन्ये शाङ्करा ये च मुख्याः शिवमतानुगाः ।\nनिर्ययुः स्वाश्रमान् सद्यः शापं दत्त्वा तथैव च ॥",
+   "hi": "तब शिवमत के अनुयायी अन्य प्रमुख शंकरभक्त भी उसी प्रकार शाप देकर तुरन्त अपने आश्रमों को चले गए।",
+   "en": "Then the other chief devotees of Shankara, followers of Shiva's path, likewise pronounced a curse and at once left for their hermitages."
+  },
+  {
+   "n": 50,
+   "sa": "मुनौ विनिर्गते तस्मिन् मखादन्येषु दुष्टधीः ।\nशिवद्रोही मुनीन् दक्षः प्रहसन्निदमब्रवीत् ॥",
+   "hi": "उस मुनि के यज्ञ से चले जाने पर दुष्ट बुद्धि वाले, शिवद्रोही दक्ष ने हँसते हुए अन्य मुनियों से यह कहा।",
+   "en": "When that sage had left the sacrifice, the evil-minded Daksha, enemy of Shiva, laughing, said this to the other sages."
+  },
+  {
+   "n": 51,
+   "sa": "गतः शिवप्रियो विप्रो दधीचो नाम नामतः ।\nअन्ये तथाविधा ये च गतास्ते मम चाध्वरात् ॥",
+   "hi": "शिव का प्रिय दधीचि नामक ब्राह्मण चला गया, और उसी प्रकार के जो अन्य थे वे भी मेरे यज्ञ से चले गए।",
+   "en": "The Brahmin dear to Shiva, Dadhichi by name, has gone, and the others of his kind have also gone from my sacrifice.",
+   "speaker_sa": "दक्ष उवाच",
+   "speaker_hi": "दक्ष ने कहा",
+   "speaker_en": "Daksha said"
+  },
+  {
+   "n": 52,
+   "sa": "एतच्छुभतरं जातं सम्मतं मे हि सर्वथा ।\nसत्यं ब्रवीमि देवेश सुराश्च मुनयस्तथा ॥",
+   "hi": "यह तो और भी शुभ हुआ, और मुझे सब प्रकार से स्वीकार्य है। हे देवेश, देवताओ और मुनियो! मैं सत्य कहता हूँ।",
+   "en": "This has turned out even better and is wholly agreeable to me. I speak the truth, O lord of the gods, O gods and sages."
+  },
+  {
+   "n": 53,
+   "sa": "विनष्टचित्ता मन्दाश्च मिथ्यावादरताः खलाः ।\nवेदबाह्या दुराचाराः त्याज्यास्ते मखकर्मणि ॥",
+   "hi": "जिनकी बुद्धि नष्ट हो चुकी है, जो मन्दबुद्धि, मिथ्यावाद में रत, दुष्ट, वेद से बाहर और दुराचारी हैं, वे यज्ञकर्म में त्याग देने योग्य हैं।",
+   "en": "Those whose minds are ruined, who are dull-witted, devoted to false doctrines, wicked, outside the Vedas and of evil conduct, deserve to be excluded from sacrificial rites."
+  },
+  {
+   "n": 54,
+   "sa": "वेदवादरता यूयं सर्वे विष्णुपुरोगमाः ।\nयज्ञं मे सफलं विप्राः सुराः कुर्वन्तु माचिरम् ॥",
+   "hi": "विष्णु को आगे रखकर आप सब वेदवाद में रत हैं। हे विप्रो और देवताओ! आप बिना विलम्ब मेरे यज्ञ को सफल करें।",
+   "en": "All of you, led by Vishnu, are devoted to the teachings of the Vedas. O Brahmins and gods, make my sacrifice successful without delay."
+  },
+  {
+   "n": 55,
+   "sa": "इत्याकर्ण्य वचस्तस्य शिवमायाविमोहिताः ।\nतन्मखे देवयजनं चक्रुः सर्वे सुरर्षयः ॥",
+   "hi": "उसका यह वचन सुनकर शिव की माया से मोहित सभी देवताओं और ऋषियों ने उस यज्ञ में देवपूजन किया।",
+   "en": "Hearing his words, all the gods and sages, deluded by Shiva's maya, performed the worship of the gods in that sacrifice.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 56,
+   "sa": "इति तन्मखशापो हि वर्णितो मे मुनीश्वर ।\nयज्ञविध्वंसयोगोऽपि प्रोच्यते श‍ृणु सादरम् ॥",
+   "hi": "हे मुनीश्वर! इस प्रकार मैंने उस यज्ञ को मिले शाप का वर्णन किया। अब यज्ञ के विध्वंस का प्रसंग भी कहा जाता है, उसे आदरपूर्वक सुनो।",
+   "en": "Thus, O lord of sages, I have described the curse upon that sacrifice. Now the account of the sacrifice's destruction is also told; listen to it with reverence."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

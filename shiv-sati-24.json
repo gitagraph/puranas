@@ -1,0 +1,417 @@
+{
+ "chapter": 24,
+ "title_sa": "रामपरीक्षावर्णनम्",
+ "title_hi": "सती द्वारा श्रीराम की परीक्षा",
+ "title_en": "Sati Tests Rama",
+ "summary_hi": "नारद के पूछने पर ब्रह्मा शिव और सती की कथा आरम्भ करते हैं। दण्डकारण्य में विचरते हुए शिव सीता के वियोग में व्याकुल श्रीराम को प्रणाम करते हैं। इससे विस्मित सती संशय करती हैं, और शिव की आज्ञा से सीता का रूप धारण कर राम की परीक्षा लेती हैं। राम उन्हें पहचानकर प्रणाम करते हैं, तब लज्जित सती अपना रूप लेकर उनसे शिव के प्रणाम का कारण पूछती हैं।",
+ "summary_en": "At Narada's request, Brahma begins the story of Shiva and Sati. Roaming the Dandaka forest, Shiva bows to Rama, who is grieving over the loss of Sita. Astonished and doubtful, Sati takes Sita's form at Shiva's bidding to test Rama. Rama recognizes her and bows; ashamed, Sati resumes her own form and asks him why Shiva bowed to him.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "ब्रह्मन् विधे प्रजानाथ महाप्राज्ञ कृपाकर ।\nश्रावितं शङ्करयशः सतीशङ्करयोः शुभम् ॥",
+   "hi": "हे ब्रह्मन्, हे विधाता, हे प्रजापति, हे महाप्राज्ञ, हे कृपानिधान! आपने मुझे शंकर का यश और सती-शंकर का मंगलमय चरित्र सुनाया।",
+   "en": "O Brahma, O Ordainer, Lord of creatures, greatly wise and compassionate one! You have told me of Shankara's glory and the auspicious story of Sati and Shankara.",
+   "speaker_sa": "नारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 2,
+   "sa": "इदानीं ब्रूहि सत्प्रीत्या परं तद्यश उत्तमम् ।\nकिमकार्ष्टां हि तत्स्थौ वै चरितं दम्पती शिवौ ॥",
+   "hi": "अब प्रेमपूर्वक उनके उस उत्तम यश को आगे कहिए। वहाँ रहते हुए उस दम्पती शिव और शिवा ने क्या-क्या किया?",
+   "en": "Now, out of kindness, tell me more of that supreme glory. What did the divine couple, Shiva and Shivaa, do while they lived there?"
+  },
+  {
+   "n": 3,
+   "sa": "सतीशिवचरित्रं च श‍ृणु मे प्रेमतो मुने ।\nलौकिकीं गतिमाश्रित्य चिक्रीडाते सदान्वहम् ॥",
+   "hi": "हे मुने! सती और शिव का चरित्र मुझसे प्रेमपूर्वक सुनो। लौकिक रीति को अपनाकर वे दोनों प्रतिदिन निरन्तर क्रीड़ा करते रहे।",
+   "en": "O sage, hear lovingly from me the story of Sati and Shiva. Adopting the ways of the world, the two of them sported together day after day.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 4,
+   "sa": "ततः सती महादेवी वियोगमलभन्मुने ।\nस्वपतः शङ्करस्येति वदन्त्येके सुबुद्धयः ॥",
+   "hi": "हे मुने! तत्पश्चात् महादेवी सती को अपने पति शंकर से वियोग प्राप्त हुआ — ऐसा कुछ बुद्धिमान लोग कहते हैं।",
+   "en": "Then, O sage, the great goddess Sati suffered separation from her own husband Shankara — so some wise ones say."
+  },
+  {
+   "n": 5,
+   "sa": "वागर्थाविव सम्पृक्तौ शक्तीशौ सर्वदा चितौ ।\nकथं घटेत च तयोर्वियोगस्तत्त्वतो मुने ॥",
+   "hi": "किन्तु वाणी और अर्थ के समान सदा जुड़े हुए, चैतन्यस्वरूप शक्ति और ईश्वर का वास्तव में वियोग कैसे हो सकता है, हे मुने?",
+   "en": "Yet Shakti and the Lord are ever united like word and meaning, pure consciousness always; how, O sage, could there truly be separation between them?"
+  },
+  {
+   "n": 6,
+   "sa": "लीलारुचित्वादथवा सङ्घटेताखिलं च तत् ।\nकुरुते यद्यदीशौ च सतीशौ भवरीतिगौ ॥",
+   "hi": "अथवा लीला में रुचि होने के कारण वह सब सम्भव है — संसार की रीति का अनुसरण करने वाले सती और ईश्वर जो-जो करते हैं।",
+   "en": "Or else, because they delight in divine play, all of it fits — whatever Sati and the Lord do while following the ways of the world."
+  },
+  {
+   "n": 7,
+   "sa": "सा त्यक्ता दक्षजा दृष्ट्वा पतिना जनकाध्वरे ।\nशम्भोरनादरात्तत्र देहं तत्याज सङ्गता ॥",
+   "hi": "पति द्वारा त्यागी गई वह दक्षकन्या अपने पिता के यज्ञ में गई और वहाँ शम्भु का अनादर देखकर उसने अपना शरीर त्याग दिया।",
+   "en": "Abandoned by her husband, Daksha's daughter went to her father's sacrifice, and seeing Shambhu dishonored there, she gave up her body."
+  },
+  {
+   "n": 8,
+   "sa": "पुनर्हिमालये सैवाविर्भूता नामतः सती ।\nपार्वतीति शिवं प्राप तप्त्वा भूरि विवाहतः ॥",
+   "hi": "फिर वही सती हिमालय के घर पार्वती नाम से प्रकट हुईं और बहुत तपस्या करके विवाह द्वारा शिव को प्राप्त किया।",
+   "en": "Then that same Sati appeared again in the house of Himalaya under the name Parvati, and after great austerities attained Shiva in marriage."
+  },
+  {
+   "n": 9,
+   "sa": "इत्याकर्ण्य वचस्तस्य ब्रह्मणः स तु नारदः ।\nपप्रच्छ च विधातारं शिवाशिवमहद्यशः ॥",
+   "hi": "ब्रह्मा के ये वचन सुनकर नारद ने विधाता से शिव और शिवा के महान यश के विषय में पूछा।",
+   "en": "Hearing these words of Brahma, Narada questioned the Creator about the great glory of Shiva and Shivaa.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 10,
+   "sa": "विष्णुशिष्य महाभाग विधे मे वद विस्तरात् ।\nशिवाशिवचरित्रं तद्भवाचारपरानुगम् ॥",
+   "hi": "हे विष्णु के शिष्य, हे महाभाग विधाता! लौकिक आचरण का अनुसरण करने वाला शिव और शिवा का वह चरित्र मुझे विस्तार से कहिए।",
+   "en": "O disciple of Vishnu, O fortunate Creator, tell me in detail that story of Shiva and Shivaa, in which they followed worldly conduct.",
+   "speaker_sa": "नारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 11,
+   "sa": "किमर्थं शङ्करो जायां तत्याज प्राणतः प्रियाम् ।\nतस्मादाचक्ष्व मे तात विचित्रमिति मन्महे ॥",
+   "hi": "शंकर ने प्राणों से भी प्यारी अपनी पत्नी को किस कारण त्याग दिया? हे तात! यह मुझे बताइए, हमें यह बड़ा विचित्र लगता है।",
+   "en": "For what reason did Shankara abandon his wife, dearer to him than life? Tell me this, dear father, for it seems most strange to us."
+  },
+  {
+   "n": 12,
+   "sa": "कुतोऽध्वरेऽजः पुत्रस्यानादरोऽभूच्छिवस्य ते ।\nकथं तत्याज सा देहं गत्वा तत्र पितुः क्रतौ ॥",
+   "hi": "हे अजन्मा! आपके पुत्र के यज्ञ में शिव का अनादर क्यों हुआ? और पिता के यज्ञ में जाकर सती ने अपना शरीर कैसे त्याग दिया?",
+   "en": "O Unborn One, why was Shiva dishonored at your son's sacrifice? And how did she give up her body after going to her father's sacrifice?"
+  },
+  {
+   "n": 13,
+   "sa": "ततः किमभवत्तत्र किमकार्षीन्महेश्वरः ।\nतत्सर्वं मे समाचक्ष्व श्रद्धायुक् तच्छ्रुतावहम् ॥",
+   "hi": "उसके बाद वहाँ क्या हुआ और महेश्वर ने क्या किया? वह सब मुझे बताइए, मैं श्रद्धा सहित उसे सुनने को उत्सुक हूँ।",
+   "en": "What happened there after that, and what did Maheshvara do? Tell me all of it; I am eager to hear it with faith."
+  },
+  {
+   "n": 14,
+   "sa": "श‍ृणु तात परप्रीत्या मुनिभिः सह नारद ।\nसुतवर्य महाप्राज्ञ चरितं शशिमौलिनः ॥",
+   "hi": "हे तात नारद, हे पुत्रश्रेष्ठ, हे महाप्राज्ञ! मुनियों के साथ परम प्रेम से चन्द्रमौलि शिव का चरित्र सुनो।",
+   "en": "Listen, dear Narada, best of sons, greatly wise one, together with the sages, with deep love, to the story of the moon-crowned Lord.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 15,
+   "sa": "नमस्कृत्य महेशानं हर्यादिसुरसेवितम् ।\nपरब्रह्म प्रवक्ष्यामि तच्चरित्रं महाद्भुतम् ॥",
+   "hi": "हरि आदि देवताओं द्वारा सेवित, परब्रह्मस्वरूप महेशान को नमस्कार करके मैं उनका वह अत्यन्त अद्भुत चरित्र कहूँगा।",
+   "en": "Bowing to Maheshana, the supreme Brahman, served by Hari and the other gods, I shall tell that most wondrous story of his."
+  },
+  {
+   "n": 16,
+   "sa": "सर्वेयं शिवलीला हि बहुलीलाकरः प्रभुः ।\nस्वतन्त्रो निर्विकारी च सती सापि हि तद्विधा ॥",
+   "hi": "यह सब शिव की लीला ही है; प्रभु अनेक लीलाएँ करने वाले हैं। वे स्वतन्त्र और निर्विकार हैं, और सती भी वैसी ही हैं।",
+   "en": "All this is Shiva's divine play; the Lord performs many such plays. He is independent and changeless, and Sati too is of the same nature."
+  },
+  {
+   "n": 17,
+   "sa": "अन्यथा कः समर्थो हि तत्कर्मकरणे मुने ।\nपरमात्मा परब्रह्म स एव परमेश्वरः ॥",
+   "hi": "अन्यथा, हे मुने, वैसे कर्म करने में कौन समर्थ है? वही परमात्मा हैं, वही परब्रह्म हैं, वही परमेश्वर हैं।",
+   "en": "Otherwise, O sage, who would be capable of such deeds? He alone is the Supreme Self, the supreme Brahman, the Supreme Lord."
+  },
+  {
+   "n": 18,
+   "sa": "यं सदा भजते श्रीशोऽहं चापि सकलाः सुराः ।\nमुनयश्च महात्मानः सिद्धाश्च सनकादयः ॥",
+   "hi": "जिनका लक्ष्मीपति विष्णु, मैं, समस्त देवता, मुनि, महात्मा, सिद्ध और सनक आदि सदा भजन करते हैं;",
+   "en": "He whom the Lord of Lakshmi, I myself, all the gods, the sages, the great souls, the Siddhas and Sanaka and the others ever worship;"
+  },
+  {
+   "n": 19,
+   "sa": "शेषः सदा यशो यस्य मुदा गायति नित्यशः ।\nपारं न लभते तात स प्रभुः शङ्करः शिवः ॥",
+   "hi": "जिनका यश शेषनाग सदा आनन्दपूर्वक गाते रहते हैं, फिर भी उसका पार नहीं पाते — हे तात, वे प्रभु शंकर ही शिव हैं।",
+   "en": "whose glory Shesha joyfully sings day after day and yet never reaches its end — that Lord, dear one, is Shankara, Shiva."
+  },
+  {
+   "n": 20,
+   "sa": "तस्यैव लीलया सर्वोऽयमिति तत्त्वविभ्रमः ।\nतत्र दोषो न कस्यापि सर्वव्यापी स प्रेरकः ॥",
+   "hi": "उन्हीं की लीला से यह सारा तत्त्व-भ्रम होता है। इसमें किसी का दोष नहीं है; वे सर्वव्यापी और सबके प्रेरक हैं।",
+   "en": "By his play alone arises all this confusion about the truth. No one is at fault in it; he is all-pervading and the mover of all."
+  },
+  {
+   "n": 21,
+   "sa": "एकस्मिन्समये रुद्रः सत्या त्रिभवने भवः ।\nवृषमारुह्य पर्याटद्रसां लीलाविशारदः ॥",
+   "hi": "एक समय लीला में निपुण रुद्र भव सती के साथ बैल पर सवार होकर त्रिलोकी में पृथ्वी पर विचरने लगे।",
+   "en": "Once Rudra, Bhava, skilled in divine play, mounted his bull with Sati and roamed the earth within the three worlds."
+  },
+  {
+   "n": 22,
+   "sa": "आगत्य दण्डकारण्यं पर्यटन् सागराम्बराम् ।\nदर्शयन् तत्रगां शोभां सत्यै सत्यपणः प्रभुः ॥",
+   "hi": "समुद्र से घिरी पृथ्वी पर घूमते हुए, सत्यप्रतिज्ञ प्रभु सती को वहाँ की शोभा दिखाते हुए दण्डकारण्य में आए।",
+   "en": "Wandering the ocean-girdled earth, the Lord who is true to his word came to the Dandaka forest, showing Sati the beauty of the place."
+  },
+  {
+   "n": 23,
+   "sa": "तत्र रामं ददर्शासौ लक्ष्मणेनान्वितं हरः ।\nअन्विष्यन्तं प्रियां सीतां रावणेन हृतां छलात् ॥",
+   "hi": "वहाँ हर ने लक्ष्मण के साथ राम को देखा, जो रावण द्वारा छल से हरी गई अपनी प्रिया सीता को खोज रहे थे।",
+   "en": "There Hara saw Rama with Lakshmana, searching for his beloved Sita, who had been carried off by Ravana through deceit."
+  },
+  {
+   "n": 24,
+   "sa": "हा सीतेति प्रोच्चरन्तं विरहाविष्टमानसम् ।\nयतस्ततश्च पश्यन्तं रुदन्तं हि मुहुर्मुहुः ॥",
+   "hi": "वे ‘हा सीते!’ पुकार रहे थे, उनका मन विरह से व्याकुल था; वे इधर-उधर देखते और बार-बार रोते थे।",
+   "en": "He was crying out 'Ah, Sita!', his mind overwhelmed by separation, looking this way and that and weeping again and again."
+  },
+  {
+   "n": 25,
+   "sa": "समिच्छन्तं च तत्प्राप्तिं पृच्छन्तं तद्गतिं हृदा ।\nकुजादिभ्यो नष्टधियमत्रपं शोकविह्वलम् ॥",
+   "hi": "वे उन्हें पाने की इच्छा करते हुए मन से वृक्षों आदि से उनका पता पूछ रहे थे; उनकी बुद्धि खो गई थी, वे संकोचरहित और शोक से विह्वल थे।",
+   "en": "Longing to find her, he was asking the trees and other things where she had gone; his reason was lost, he was beyond all shame, and overcome with grief."
+  },
+  {
+   "n": 26,
+   "sa": "सूर्यवंशोद्भवं वीरं भूपं दशरथात्मजम् ।\nभरताग्रजमानन्दरहितं विगतप्रभम् ॥",
+   "hi": "सूर्यवंश में उत्पन्न, वीर, राजा, दशरथ के पुत्र, भरत के बड़े भाई — आनन्द से रहित और कान्तिहीन।",
+   "en": "Born of the solar dynasty, a hero and a king, son of Dasharatha, elder brother of Bharata — he was bereft of joy and his radiance had faded."
+  },
+  {
+   "n": 27,
+   "sa": "पूर्णकामो वराधीनं प्राणमत्स्म मुदा हरः ।\nरामं भ्रमन्तं विपिने सलक्ष्मणमुदारधीः ॥",
+   "hi": "पूर्णकाम और उदारबुद्धि हर ने वरदान के अधीन होकर, लक्ष्मण सहित वन में भटकते राम को आनन्दपूर्वक प्रणाम किया।",
+   "en": "Hara, whose every desire is fulfilled and whose mind is noble, bound by a boon, joyfully bowed to Rama as he wandered the forest with Lakshmana."
+  },
+  {
+   "n": 28,
+   "sa": "जयेत्युक्त्वान्यतोऽगच्छन्नदात्तस्मै स्वदर्शनम् ।\nरामाय विपिने तस्मिन् शङ्करो भक्तवत्सलः ॥",
+   "hi": "‘जय हो’ कहकर भक्तवत्सल शंकर दूसरी ओर चले गए और उस वन में राम को अपना दर्शन नहीं दिया।",
+   "en": "Saying 'Victory!', Shankara, loving to his devotees, went off elsewhere and did not reveal himself to Rama in that forest."
+  },
+  {
+   "n": 29,
+   "sa": "इतीदृशीं सती दृष्ट्वा शिवलीलां विमोहनीम् ।\nसुविस्मिता शिवं प्राह शिवमायाविमोहिता ॥",
+   "hi": "शिव की ऐसी मोहित करने वाली लीला देखकर, शिव की माया से मोहित सती ने अत्यन्त विस्मित होकर शिव से कहा।",
+   "en": "Seeing this bewildering play of Shiva, Sati, deluded by Shiva's maya and greatly astonished, spoke to Shiva."
+  },
+  {
+   "n": 30,
+   "sa": "देवदेव परब्रह्म सर्वेश परमेश्वर ।\nसेवन्ते त्वां सदा सर्वे हरिब्रह्मादयः सुराः ॥",
+   "hi": "हे देवाधिदेव, हे परब्रह्म, हे सर्वेश्वर, हे परमेश्वर! हरि, ब्रह्मा आदि सभी देवता सदा आपकी सेवा करते हैं।",
+   "en": "O God of gods, supreme Brahman, Lord of all, Supreme Lord! Hari, Brahma and all the gods ever serve you.",
+   "speaker_sa": "सत्युवाच",
+   "speaker_hi": "सती ने कहा",
+   "speaker_en": "Sati said"
+  },
+  {
+   "n": 31,
+   "sa": "त्वं प्रणम्यो हि सर्वेषां सेव्यो ध्येयश्च सर्वदा ।\nवेदान्तवेद्यो यत्नेन निर्विकारी परप्रभुः ॥",
+   "hi": "आप सबके द्वारा प्रणाम करने योग्य, सदा सेवनीय और ध्यान करने योग्य हैं। आप यत्नपूर्वक वेदान्त से जानने योग्य, निर्विकार परम प्रभु हैं।",
+   "en": "You are the one all must bow to, serve and meditate upon at all times. You are known with effort through Vedanta, the changeless supreme Lord."
+  },
+  {
+   "n": 32,
+   "sa": "काविमौ पुरुषौ नाथ विरहव्याकुलाकृती ।\nविचरन्तौ वने क्लिष्टौ दीनौ वीरौ धनुर्धरौ ॥",
+   "hi": "हे नाथ! ये दोनों पुरुष कौन हैं, जिनकी आकृति विरह से व्याकुल है? ये वन में विचरते हुए दुःखी, दीन, वीर और धनुर्धारी हैं।",
+   "en": "Who are these two men, my lord, their faces stricken by separation, wandering the forest, afflicted and forlorn, heroic and bearing bows?"
+  },
+  {
+   "n": 33,
+   "sa": "तयोर्ज्येष्ठं कञ्जश्यामं दृष्ट्वा वै केन हेतुना ।\nमुदितः सुप्रसन्नात्माभवो भक्त इवाधुना ॥",
+   "hi": "उनमें से नीलकमल के समान श्याम बड़े भाई को देखकर आप किस कारण अभी भक्त की भाँति आनन्दित और अत्यन्त प्रसन्नचित्त हो गए?",
+   "en": "Seeing the elder of them, dark as a blue lotus, why did you just now become joyful and delighted at heart, like a devotee?"
+  },
+  {
+   "n": 34,
+   "sa": "इति मे संशयं स्वामिन् शङ्कर छेत्तुमर्हसि ।\nसेव्यस्य सेवके नैव घटते प्रणतिः प्रभो ॥",
+   "hi": "हे स्वामी शंकर! मेरे इस संशय को आप दूर करें। हे प्रभो! जिसकी सेवा की जाती है, उसका सेवक को प्रणाम करना उचित नहीं लगता।",
+   "en": "O master Shankara, please dispel this doubt of mine. O Lord, it is not fitting for the one who is served to bow to a servant."
+  },
+  {
+   "n": 35,
+   "sa": "आदिशक्तिः सती देवी शिवा सा परमेश्वरी ।\nशिवमायावशी भूत्वा पप्रच्छेत्थं शिवं प्रभुम् ॥",
+   "hi": "आदिशक्ति, परमेश्वरी शिवा देवी सती ने शिव की माया के वश होकर प्रभु शिव से इस प्रकार पूछा।",
+   "en": "Thus the goddess Sati — the primal Shakti, Shivaa, the Supreme Goddess — having come under Shiva's maya, questioned the Lord Shiva.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 36,
+   "sa": "तदाकर्ण्य वचः सत्याः शङ्करः परमेश्वरः ।\nतदा विहस्य स प्राह सतीं लीलाविशारदः ॥",
+   "hi": "सती के वचन सुनकर लीला में निपुण परमेश्वर शंकर ने तब हँसकर सती से कहा।",
+   "en": "Hearing Sati's words, Shankara, the Supreme Lord, skilled in divine play, laughed and spoke to Sati."
+  },
+  {
+   "n": 37,
+   "sa": "श‍ृणु देवि सति प्रीत्या यथार्थं वच्मि नच्छलम् ।\nवरदानप्रभावात्तु प्रणामं चैवमादरात् ॥",
+   "hi": "हे देवी सती! प्रेम से सुनो, मैं सत्य कहता हूँ, छल नहीं। वरदान के प्रभाव से ही मैंने इस प्रकार आदरपूर्वक प्रणाम किया।",
+   "en": "Listen lovingly, goddess Sati; I speak the truth, not deceit. It was by the power of a boon I had granted that I bowed thus with reverence.",
+   "speaker_sa": "परमेश्वर उवाच",
+   "speaker_hi": "परमेश्वर ने कहा",
+   "speaker_en": "The Supreme Lord said"
+  },
+  {
+   "n": 38,
+   "sa": "रामलक्ष्मणनामानौ भ्रातरौ वीरसम्मतौ ।\nसूर्यवंशोद्भवौ देवि प्राज्ञौ दशरथात्मजौ ॥",
+   "hi": "हे देवी! ये राम और लक्ष्मण नाम के दो भाई हैं, वीरों द्वारा सम्मानित, सूर्यवंश में उत्पन्न, बुद्धिमान, दशरथ के पुत्र।",
+   "en": "O goddess, these are two brothers named Rama and Lakshmana, honored by heroes, born of the solar dynasty, wise sons of Dasharatha."
+  },
+  {
+   "n": 39,
+   "sa": "गौरवर्णौ लघुर्बन्धुः शेषेशो लक्ष्मणाभिधः ।\nज्येष्ठो रामाभिधो विष्णुः पूर्णांशो निरुपद्रवः ॥",
+   "hi": "गौर वर्ण वाला छोटा भाई लक्ष्मण शेष का अंश है, और बड़ा, जिसका नाम राम है, निर्दोष, पूर्ण अंश वाला विष्णु है।",
+   "en": "The fair-complexioned younger brother, named Lakshmana, is a portion of Shesha; the elder, named Rama, is Vishnu himself in full, free of all flaw."
+  },
+  {
+   "n": 40,
+   "sa": "अवतीर्णः क्षितौ साधुरक्षणाय भवाय नः ।\nइत्युक्त्वा विररामासौ शम्भुः सूतिकरः प्रभुः ॥",
+   "hi": "वे सज्जनों की रक्षा और हमारे कल्याण के लिए पृथ्वी पर अवतरित हुए हैं। ऐसा कहकर सृष्टिकर्ता प्रभु शम्भु चुप हो गए।",
+   "en": "He has descended to earth to protect the virtuous and for our welfare. Having said this, Shambhu, the Lord who brings forth creation, fell silent."
+  },
+  {
+   "n": 41,
+   "sa": "श्रुत्वापीत्थं वचः शम्भोर्न विशश्वास तन्मनः ।\nशिवमाया बलवती सैव त्रैलोक्यमोहिनी ॥",
+   "hi": "शम्भु के ऐसे वचन सुनकर भी सती के मन को विश्वास नहीं हुआ। शिव की माया बड़ी प्रबल है, वही तीनों लोकों को मोहित करती है।",
+   "en": "Even after hearing Shambhu's words, her mind was not convinced. Shiva's maya is mighty; it is that which bewilders the three worlds."
+  },
+  {
+   "n": 42,
+   "sa": "अविश्वस्तं मनो ज्ञात्वा तस्याः शम्भुः सनातनः ।\nअवोचद्वचनं चेति प्रभुर्लीलाविशारदः ॥",
+   "hi": "उनके मन को अविश्वासी जानकर, लीला में निपुण सनातन प्रभु शम्भु ने यह वचन कहा।",
+   "en": "Knowing that her mind remained unconvinced, the eternal Lord Shambhu, skilled in divine play, spoke these words."
+  },
+  {
+   "n": 43,
+   "sa": "श‍ृणु मद्वचनं देवि न विश्वसिति चेन्मनः ।\nतव रामपरिक्षां हि कुरु तत्र स्वया धिया ॥",
+   "hi": "हे देवी! मेरी बात सुनो। यदि तुम्हारे मन को विश्वास नहीं होता, तो वहाँ जाकर अपनी बुद्धि से राम की परीक्षा कर लो।",
+   "en": "Hear my words, goddess. If your mind does not believe me, then go there and test Rama with your own understanding.",
+   "speaker_sa": "शिव उवाच",
+   "speaker_hi": "शिव ने कहा",
+   "speaker_en": "Shiva said"
+  },
+  {
+   "n": 44,
+   "sa": "विनश्यति यथा मोहस्तत्कुरु त्वं सति प्रिये ।\nगत्वा तत्र स्थितस्तावद् वटे भव परीक्षिका ॥",
+   "hi": "हे प्रिय सती! जिस प्रकार तुम्हारा मोह नष्ट हो, वैसा करो। वहाँ जाकर परीक्षा लो; तब तक मैं इस वटवृक्ष के नीचे ठहरा हूँ।",
+   "en": "Do whatever will end your delusion, beloved Sati. Go there and test him; meanwhile I shall wait beneath this banyan tree."
+  },
+  {
+   "n": 45,
+   "sa": "शिवाज्ञया सती तत्र गत्वाचिन्तयदीश्वरी ।\nकुर्यां परीक्षां च कथं रामस्य वनचारिणः ॥",
+   "hi": "शिव की आज्ञा से वहाँ जाकर देवी सती ने सोचा — वन में विचरने वाले राम की परीक्षा मैं कैसे करूँ?",
+   "en": "At Shiva's command the goddess Sati went there and pondered: how shall I test Rama, who roams the forest?",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 46,
+   "sa": "सीतारूपमहं धृत्वा गच्छेयं रामसन्निधौ ।\nयदि रामो हरिः सर्वं विज्ञास्यति न चान्यथा ॥",
+   "hi": "मैं सीता का रूप धारण करके राम के पास जाऊँ। यदि राम हरि हैं, तो वे सब जान लेंगे, अन्यथा नहीं।",
+   "en": "I shall take the form of Sita and go near Rama. If Rama is Hari, he will know everything; otherwise he will not."
+  },
+  {
+   "n": 47,
+   "sa": "इत्थं विचार्य सीता सा भूत्वा रामसमीपतः ।\nअगमत्तत्परीक्षार्थं सती मोहपरायणा ॥",
+   "hi": "ऐसा विचार करके मोह में पड़ी सती सीता बनकर उनकी परीक्षा के लिए राम के समीप गईं।",
+   "en": "Having thought this over, Sati, gripped by delusion, became Sita and went near Rama to test him."
+  },
+  {
+   "n": 48,
+   "sa": "सीतारूपां सतीं दृष्ट्वा जपन्नाम शिवेति च ।\nविहस्य तत्प्रविज्ञाय नत्वावोचद् रघूद्वहः ॥",
+   "hi": "सीता के रूप में सती को देखकर, ‘शिव’ नाम जपते हुए रघुकुलश्रेष्ठ राम ने हँसकर उन्हें पहचान लिया और प्रणाम करके कहा।",
+   "en": "Seeing Sati in the form of Sita, the best of the Raghus, chanting the name 'Shiva', smiled, recognized her, bowed and said:"
+  },
+  {
+   "n": 49,
+   "sa": "प्रेमतस्त्वं सति ब्रूहि क्व शम्भुस्ते नमो गतः ।\nएकाकी विपिने कस्मादागता पतिना विना ॥",
+   "hi": "हे सती! आपको प्रणाम है। प्रेमपूर्वक बताइए, शम्भु कहाँ गए? आप पति के बिना अकेली वन में क्यों आई हैं?",
+   "en": "Salutations to you, Sati! Tell me kindly, where has Shambhu gone? Why have you come alone into the forest without your husband?",
+   "speaker_sa": "श्रीराम उवाच",
+   "speaker_hi": "श्रीराम ने कहा",
+   "speaker_en": "Shri Rama said"
+  },
+  {
+   "n": 50,
+   "sa": "त्यक्त्वा स्वरूपं कस्मात्ते धृतं रूपमिदं सति ।\nब्रूहि तत्कारणं देवि कृपां कृत्वा ममोपरि ॥",
+   "hi": "हे सती! अपना रूप त्यागकर आपने यह रूप क्यों धारण किया है? हे देवी! मुझ पर कृपा करके उसका कारण बताइए।",
+   "en": "Why, Sati, have you set aside your own form and taken on this one? O goddess, be gracious to me and tell me the reason."
+  },
+  {
+   "n": 51,
+   "sa": "इति रामवचः श्रुत्वा चकितासीत्सती तदा ।\nस्मृत्वा शिवोक्तं मत्वा चावितथं लज्जिता भृशम् ॥",
+   "hi": "राम के ये वचन सुनकर सती तब चकित हो गईं। शिव की कही बात याद करके और उसे सत्य मानकर वे अत्यन्त लज्जित हुईं।",
+   "en": "Hearing Rama's words, Sati was astonished. Recalling what Shiva had said and knowing it to be true, she was deeply ashamed.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 52,
+   "sa": "रामं विज्ञाय विष्णुं तं स्वरूपं संविधाय च ।\nस्मृत्वा शिवपदं चित्ते सत्युवाच प्रसन्नधीः ॥",
+   "hi": "राम को विष्णु जानकर, अपना स्वरूप धारण करके और मन में शिव के चरणों का स्मरण करके सती ने प्रसन्नचित्त होकर कहा।",
+   "en": "Recognizing Rama as Vishnu, Sati resumed her own form, remembered Shiva's feet in her heart, and spoke with a serene mind."
+  },
+  {
+   "n": 53,
+   "sa": "शिवो मया गणैश्चैव पर्यटन् वसुधां प्रभुः ।\nइहागच्छच्च विपिने स्वतन्त्रः परमेश्वरः ॥",
+   "hi": "प्रभु शिव मेरे और गणों के साथ पृथ्वी पर विचरते हुए इस वन में आए; वे स्वतन्त्र परमेश्वर हैं।",
+   "en": "Lord Shiva, roaming the earth with me and his attendants, came here into this forest — he, the independent Supreme Lord."
+  },
+  {
+   "n": 54,
+   "sa": "अपश्यदत्र स त्वां हि सीतान्वेषणतत्परम् ।\nसलक्ष्मणं विरहिणं सीतया क्लिष्टमानसम् ॥",
+   "hi": "उन्होंने यहाँ आपको देखा — लक्ष्मण के साथ सीता की खोज में लगे, विरही, सीता के कारण दुःखी मन वाले।",
+   "en": "Here he saw you, intent on searching for Sita, with Lakshmana, parted from her, your mind afflicted on her account."
+  },
+  {
+   "n": 55,
+   "sa": "नत्वा त्वां स गतो मूले वटस्य स्थित एव हि ।\nप्रशंसन् महिमानं ते वैष्णवं परमं मुदा ॥",
+   "hi": "आपको प्रणाम करके वे चले गए और वटवृक्ष की जड़ के पास ठहरे हैं, आनन्दपूर्वक आपकी परम वैष्णवी महिमा की प्रशंसा करते हुए।",
+   "en": "Having bowed to you, he went away and is now waiting at the foot of the banyan, joyfully praising your supreme Vaishnava greatness."
+  },
+  {
+   "n": 56,
+   "sa": "चतुर्भुजं हरिं त्वां नो दृष्ट्वैव मुदितोऽभवत् ।\nयथेदं रूपममलं पश्यन्नानन्दमाप्तवान् ॥",
+   "hi": "आपको चतुर्भुज हरि के रूप में देखकर भी वे उतने प्रसन्न नहीं हुए, जितना आपके इस निर्मल रूप को देखकर उन्हें आनन्द प्राप्त हुआ।",
+   "en": "Even seeing you as the four-armed Hari did not delight him as much as the bliss he found in beholding this spotless form of yours."
+  },
+  {
+   "n": 57,
+   "sa": "तच्छ्रुत्वा वचनं शम्भोर्भ्रममानीय चेतसि ।\nतदाज्ञया परीक्षां ते कृतवत्यस्मि राघव ॥",
+   "hi": "शम्भु के वे वचन सुनकर मेरे मन में भ्रम उत्पन्न हुआ, और हे राघव, उन्हीं की आज्ञा से मैंने आपकी परीक्षा ली।",
+   "en": "Hearing those words of Shambhu, doubt arose in my mind, and with his permission, O Raghava, I put you to the test."
+  },
+  {
+   "n": 58,
+   "sa": "ज्ञातं मे राम विष्णुस्त्वं दृष्टा ते प्रभुताखिला ।\nनिःसंशया तदापि तच्छृणु त्वं च महामते ॥",
+   "hi": "हे राम! मैंने जान लिया कि आप विष्णु हैं, मैंने आपकी सम्पूर्ण प्रभुता देख ली। अब मैं संशयरहित हूँ, फिर भी हे महामति, मेरी बात सुनिए।",
+   "en": "I know now, Rama, that you are Vishnu; I have seen your full sovereignty. Though my doubt is gone, still hear me, great-minded one."
+  },
+  {
+   "n": 59,
+   "sa": "कथं प्रणम्यस्त्वं तस्य सत्यं ब्रूहि ममाग्रतः ।\nकुरु निःसंशयां त्वं मां शमलं प्राप्नुहि द्रुतम् ॥",
+   "hi": "आप उनके प्रणाम के योग्य कैसे हैं? मेरे सामने सत्य कहिए। मुझे संशयरहित कीजिए और शीघ्र मेरे मन को शान्ति दीजिए।",
+   "en": "How is it that you are worthy of his bowing? Tell me the truth here before me. Free me of all doubt and quickly set my mind at rest."
+  },
+  {
+   "n": 60,
+   "sa": "इत्याकर्ण्य वचस्तस्या रामश्चोत्फुल्ललोचनः ।\nअस्मरत्स्वं प्रभुं शम्भुं प्रेमाभूद् हृदि चाधिकम् ॥",
+   "hi": "उनके ये वचन सुनकर राम के नेत्र प्रफुल्लित हो उठे। उन्होंने अपने प्रभु शम्भु का स्मरण किया और उनके हृदय में अत्यधिक प्रेम उमड़ आया।",
+   "en": "Hearing her words, Rama's eyes opened wide with joy. He remembered his own Lord Shambhu, and great love welled up in his heart.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 61,
+   "sa": "सत्या विनाज्ञया शम्भुसमीपं नागमन्मुने ।\nसंवर्ण्य महिमानं च प्रावोचद्राघवः सतीम् ॥",
+   "hi": "हे मुने! सती की आज्ञा के बिना राम शम्भु के पास नहीं गए, और शिव की महिमा का वर्णन करके राघव ने सती से कहा।",
+   "en": "O sage, without Sati's leave Rama did not go to Shambhu; and after describing Shiva's greatness, Raghava spoke to Sati."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

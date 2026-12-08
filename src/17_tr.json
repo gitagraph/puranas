@@ -1,0 +1,520 @@
+{
+"chapter": 17,
+"title_hi": "सती को शिव से वर की प्राप्ति",
+"title_en": "Sati Receives Shiva's Boon",
+"summary_hi": "आश्विन शुक्ल अष्टमी को उपवास रखकर सती नन्दा व्रत पूर्ण करती हैं, और नवमी को शिव प्रत्यक्ष होकर उन्हें वर माँगने को कहते हैं। लज्जा के कारण सती का वाक्य पूरा होने से पहले ही शिव उन्हें अपनी पत्नी बनने का वर दे देते हैं। सती विधिपूर्वक विवाह के लिए पिता को बताने का आग्रह करती हैं। हिमालय पर वियोग से व्याकुल शिव ब्रह्मा को स्मरण करते हैं और उन्हें दक्ष के पास भेजते हैं। उधर सती के वर का समाचार सुनकर दक्ष और वीरिणी उत्सव मनाते हैं, और दक्ष सोचता है कि कन्या शिव को कैसे दे। ब्रह्मा आकर शिव का संदेश सुनाते हैं, दक्ष सहर्ष स्वीकार करता है, और ब्रह्मा शिव के पास लौट जाते हैं।",
+"summary_en": "Fasting on the bright eighth of Ashvin, Sati completes the Nanda vow, and on the ninth Shiva appears before her and asks her to choose a boon. Before her shy words are finished, Shiva grants that she will be his wife. Sati asks him to seek her through proper marriage rites with her father's knowledge. On the Himalaya, pained by separation, Shiva calls Brahma to mind and sends him to Daksha. Meanwhile Daksha and Virini rejoice at news of the boon, and Daksha wonders how to give his daughter to Shiva. Brahma arrives with Shiva's message, Daksha gladly agrees, and Brahma returns to Shiva.",
+"verses": [
+{
+"n": 1,
+"speaker_hi": "ब्रह्मा ने कहा",
+"speaker_en": "Brahma said",
+"hi": "ऐसा कहकर सभी देवताओं ने शम्भु की परम स्तुति की। हे मुने, अब आदरपूर्वक सुनो कि सती ने शिव से वर कैसे प्राप्त किया।",
+"en": "Having spoken thus, all the gods offered supreme praise to Shambhu. Now listen attentively, O sage, to how Sati obtained a boon from Shiva."
+},
+{
+"n": 2,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "फिर सती ने आश्विन मास के शुक्ल पक्ष की अष्टमी को उपवास रखकर भक्तिपूर्वक सर्वेश्वर की पूजा की।",
+"en": "Then Sati, fasting on the eighth day of the bright fortnight in the month of Ashvin, again worshipped the Lord of all with devotion."
+},
+{
+"n": 3,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "इस प्रकार नन्दा व्रत पूर्ण होने पर नवमी के दिन, जब वे ध्यान में मग्न थीं, हर उनके सामने प्रत्यक्ष प्रकट हुए।",
+"en": "When the Nanda vow was thus completed, on the ninth day, as she was absorbed in meditation, Hara appeared before her in person."
+},
+{
+"n": 4,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "वे सर्वांग सुंदर, गौर वर्ण, पाँच मुखों और तीन नेत्रों वाले थे; मस्तक पर चंद्रमा था, मन प्रसन्न था, कंठ नीला था और चार भुजाएँ थीं।",
+"en": "He was beautiful in every limb, fair in hue, five-faced and three-eyed, the moon on his brow, serene in spirit, blue-throated and four-armed."
+},
+{
+"n": 5,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "वे त्रिशूल, ब्रह्मकपाल, वरमुद्रा और अभयमुद्रा धारण किए थे, भस्म से दीप्त थे; उनका सिर स्वर्गंगा से शोभित था और सारे अंग मनोहर थे।",
+"en": "He held the trident and Brahma's skull and showed the gestures of granting boons and of fearlessness; he gleamed with ash, his head shone with the heavenly Ganga, and every limb was captivating."
+},
+{
+"n": 6,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "वे महान लावण्य के धाम थे, उनका मुख करोड़ों चंद्रमाओं के समान था, कांति करोड़ों कामदेवों के समान थी और उनका रूप हर प्रकार से स्त्रियों को प्रिय लगने वाला था।",
+"en": "He was the abode of great loveliness, his face like ten million moons, his radiance like ten million Kamas, his form in every way delightful to women."
+},
+{
+"n": 7,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "ऐसे प्रभु हर को प्रत्यक्ष देखकर सती ने लज्जा से मुख झुकाकर उनके चरणों की वंदना की।",
+"en": "Seeing the Lord Hara before her in such a form, Sati, her face bowed in shyness, worshipped his feet."
+},
+{
+"n": 8,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "तब तपस्या का फल देने वाले महादेव, उन्हें पत्नी के रूप में चाहते हुए भी, उस व्रत का पालन करने वाली सती से बोले।",
+"en": "Then Mahadeva, the giver of the fruit of austerity, though he desired her as his wife, spoke to Sati, who had kept that vow."
+},
+{
+"n": 9,
+"speaker_hi": "महादेव ने कहा",
+"speaker_en": "Mahadeva said",
+"hi": "हे दक्षनन्दिनी, हे उत्तम व्रत वाली, मैं इस व्रत से प्रसन्न हूँ। वर माँगो; जो तुम्हें अभीष्ट हो, वह मैं दूँगा।",
+"en": "Daughter of Daksha, you of excellent vows, I am pleased with this vow. Choose a boon; I will grant whatever you desire."
+},
+{
+"n": 10,
+"speaker_hi": "ब्रह्मा ने कहा",
+"speaker_en": "Brahma said",
+"hi": "जगत्पति महादेव उनके मन का भाव जानते हुए भी, उनकी बात सुनने की इच्छा से बोले, “वर माँगो।”",
+"en": "Though Mahadeva, lord of the world, knew what was in her heart, he said, “Choose a boon,” wishing to hear her speak."
+},
+{
+"n": 11,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "लज्जा के वश में होकर वे अपने हृदय की बात न कह सकीं; उनका अभीष्ट फिर लज्जा से ढँक गया।",
+"en": "Overcome by shyness, she could not say what was in her heart; her wish was once more veiled by modesty."
+},
+{
+"n": 12,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "शिव के प्रिय वचन सुनकर सती प्रेम में अत्यंत मग्न हो गईं। यह जानकर भक्तवत्सल शंकर बहुत प्रसन्न हुए।",
+"en": "Hearing Shiva's loving words, Sati was utterly immersed in love. Knowing this, Shankara, tender to his devotees, was greatly pleased."
+},
+{
+"n": 13,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "सती की भक्ति के वश में, सबके अंतर्यामी और सज्जनों की गति शम्भु ने फिर शीघ्रता से कहा, “वर बताओ, वर बताओ।”",
+"en": "Won over by Sati's devotion, Shambhu, the indweller of all and refuge of the good, quickly said again, “Name the boon, name the boon.”"
+},
+{
+"n": 14,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "तब सती ने अपनी लज्जा को संभालकर हर से कहा, “हे वरदाता, मुझे मेरी इच्छा के अनुसार ऐसा वर दीजिए जो कभी न टले।”",
+"en": "Then Sati, gathering herself despite her shyness, said to Hara, “O giver of boons, grant me the boon I desire, one that cannot be withdrawn.”"
+},
+{
+"n": 15,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "तब उनके वाक्य के पूरा होने की प्रतीक्षा किए बिना भक्तवत्सल वृषध्वज ने उनसे कहा, “तुम मेरी पत्नी बनो।”",
+"en": "Then, without waiting for her sentence to end, Vrishadhvaja, tender to his devotees, said to her, “Be my wife.”"
+},
+{
+"n": 16,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "उनके ये वचन सुनकर, जो उनके अभीष्ट फल को पूरा करने वाले थे, मनचाहा वर पाकर वे प्रसन्न होकर चुप खड़ी रहीं।",
+"en": "Hearing these words of his, which fulfilled the very wish she cherished, she stood silent in delight, having obtained the boon of her heart."
+},
+{
+"n": 17,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "कामना से युक्त हर के सामने खड़ी वह मधुर मुस्कान वाली सती अपने भाव और प्रेम बढ़ाने वाली चेष्टाएँ प्रकट करने लगीं।",
+"en": "Standing before Hara, who was filled with longing, Sati of the lovely smile displayed her feelings and the graceful gestures that kindle love."
+},
+{
+"n": 18,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "तब उन भावों को ग्रहण करके शृंगार नामक रस, अपनी कलाओं और हावों के साथ जैसा कहा गया है, शीघ्र ही दोनों के चित्त में प्रवेश कर गया।",
+"en": "Then the sentiment called shringara, taking up those feelings, swiftly entered the hearts of both, with its arts and graces as they are described."
+},
+{
+"n": 19,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "हे देवर्षि, उसके प्रवेश से लोक-लीला का अनुसरण करने वाले उन दोनों की ऐसी अनोखी शोभा हुई जैसी चित्रा नक्षत्र और चंद्रमा की होती है।",
+"en": "By its entering, O divine sage, the two, following the ways of the world, took on a wondrous beauty, like the star Chitra and the moon."
+},
+{
+"n": 20,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "चिकने, पिसे हुए अंजन जैसी आभा वाली सती, स्फटिक के समान उज्ज्वल शरीर वाले हर को पाकर ऐसी शोभित हुईं जैसे चंद्रमा के पास बादल की रेखा।",
+"en": "Sati, glowing like smooth, finely ground collyrium, shone beside Hara, whose body was bright as crystal, like a streak of cloud beside the moon."
+},
+{
+"n": 21,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "फिर अत्यंत प्रसन्न दाक्षायणी ने हाथ जोड़कर, झुककर, भक्तवत्सल हर से बार-बार यह कहा।",
+"en": "Then Dakshayani, greatly delighted, joined her palms, bowed, and spoke these words again and again to Hara, tender to his devotees."
+},
+{
+"n": 22,
+"speaker_hi": "सती ने कहा",
+"speaker_en": "Sati said",
+"hi": "हे देवों के देव, हे महादेव, हे प्रभो, हे जगत्पति! मेरे पिता को बताकर विवाह की विधि से मुझे ग्रहण कीजिए।",
+"en": "O God of gods, Mahadeva, O Lord, master of the world, make it known to my father and accept me through the rites of marriage."
+},
+{
+"n": 23,
+"speaker_hi": "ब्रह्मा ने कहा",
+"speaker_en": "Brahma said",
+"hi": "सती के ऐसे वचन सुनकर भक्तवत्सल महेश ने प्रेम से उनकी ओर देखकर कहा, “ऐसा ही हो।”",
+"en": "Hearing Sati's words, Mahesha, tender to his devotees, looked at her lovingly and said, “So be it.”"
+},
+{
+"n": 24,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "दाक्षायणी भी शम्भु को प्रणाम करके और भक्तिपूर्वक निवेदन करके, आज्ञा पाकर, मोह और आनंद से भरी हुई अपनी माता के पास चली गईं।",
+"en": "Dakshayani too bowed to Shambhu, addressed him devotedly, and having received his leave, went to her mother, filled with rapture and joy."
+},
+{
+"n": 25,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "हर भी हिमालय की चोटी पर अपने आश्रम में प्रवेश करके, दाक्षायणी के वियोग के कारण कठिनाई से ध्यान में लग पाए।",
+"en": "Hara too entered his own hermitage on the ridge of the Himalaya, and because of his separation from Dakshayani, it was only with difficulty that he settled into meditation."
+},
+{
+"n": 26,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "हे देवर्षि, मन को एकाग्र करके, लौकिक रीति का आश्रय लेकर वृषध्वज शम्भु ने मन में मेरा स्मरण किया।",
+"en": "Composing his mind and adopting the ways of the world, O divine sage, Shambhu Vrishadhvaja called me to mind."
+},
+{
+"n": 27,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "तब त्रिशूलधारी महेश द्वारा स्मरण किए जाने पर, हर की शक्ति से प्रेरित होकर मैं तुरंत उनके सामने पहुँच गया।",
+"en": "Then, being thought of by the trident-bearing Mahesha, I swiftly came before him, impelled by Hara's power."
+},
+{
+"n": 28,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "हे तात, हिमालय की चोटी पर जहाँ सती के वियोग में हर स्थित थे, मैं सरस्वती के साथ वहीं उपस्थित हुआ।",
+"en": "Dear son, I arrived with Sarasvati at the very spot on the Himalaya ridge where Hara remained, separated from her."
+},
+{
+"n": 29,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "हे देवर्षि, मुझे सरस्वती के साथ देखकर, सती के प्रेम में बँधे और उत्सुक प्रभु शम्भु बोले।",
+"en": "Seeing me with Sarasvati, O divine sage, the Lord Shambhu, eager and bound by love for Sati, spoke."
+},
+{
+"n": 30,
+"speaker_hi": "शम्भु ने कहा",
+"speaker_en": "Shambhu said",
+"hi": "हे ब्रह्मन्, पत्नी ग्रहण करने के विषय में अब मैं अपने स्वार्थ में लगा हूँ; अब मुझे अपने हित में ममत्व-सा प्रतीत होता है।",
+"en": "O Brahma, in the matter of taking a wife I have now become intent on my own interest; a sense of possessiveness now seems to arise in me."
+},
+{
+"n": 31,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "दक्ष की पुत्री सती ने भक्तिपूर्वक मेरी आराधना की, और नन्दा व्रत के प्रभाव से मैंने उसे वर दिया।",
+"en": "Sati, daughter of Daksha, worshipped me with devotion, and by the power of the Nanda vow I granted her a boon."
+},
+{
+"n": 32,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "हे ब्रह्मन्, उसने मुझसे यह वर माँगा कि मैं उसका पति बनूँ, और मैंने पूर्ण रूप से संतुष्ट होकर कहा, “तुम मेरी पत्नी बनो।”",
+"en": "O Brahma, she chose from me the boon that I become her husband, and I, wholly pleased, said, “Be my wife.”"
+},
+{
+"n": 33,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "तब दक्ष की पुत्री सती ने मुझसे कहा, “हे जगत्पति, मेरे पिता को बताकर मुझे ग्रहण कीजिए।”",
+"en": "Then Sati, Daksha's daughter, said to me, “O lord of the world, make it known to my father and accept me.”"
+},
+{
+"n": 34,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "हे ब्रह्मन्, उसकी भक्ति से संतुष्ट होकर मैंने वह भी स्वीकार कर लिया। हे विधाता, वह अपनी माता के घर चली गई और मैं यहाँ आ गया।",
+"en": "Pleased with her devotion, O Brahma, I agreed to that as well. She has gone to her mother's house, O Creator, and I have come here."
+},
+{
+"n": 35,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "इसलिए तुम मेरी आज्ञा से दक्ष के घर जाओ, और ऐसी बात कहो जिससे दक्ष अपनी वह कन्या शीघ्र मुझे दे दे।",
+"en": "Therefore, go to Daksha's house at my command, and speak in such a way that Daksha quickly gives me that daughter of his."
+},
+{
+"n": 36,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "तुम सब विद्याओं में निपुण हो; ऐसा करो जिससे सती से मेरा वियोग समाप्त हो, और उस दक्ष को भली-भाँति आश्वस्त करो।",
+"en": "You are skilled in all branches of knowledge; act so that my separation from Sati comes to an end, and reassure Daksha fully."
+},
+{
+"n": 37,
+"speaker_hi": "ब्रह्मा ने कहा",
+"speaker_en": "Brahma said",
+"hi": "मुझ प्रजापति के सामने ऐसा कहकर, सरस्वती की ओर देखते ही महादेव वियोग के वश में हो गए।",
+"en": "Having said this in my presence, Mahadeva glanced at Sarasvati and at once was overcome by the pain of separation."
+},
+{
+"n": 38,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "उनसे आज्ञा पाकर मैं भी कृतार्थ और प्रसन्न हुआ, और मैंने जगत् के स्वामी उन भक्तवत्सल से ऐसा कहा।",
+"en": "Commanded by him, I too felt my purpose fulfilled and was full of joy, and I spoke thus to that lord of the worlds, tender to his devotees."
+},
+{
+"n": 39,
+"speaker_hi": "ब्रह्मा ने कहा",
+"speaker_en": "Brahma said",
+"hi": "हे भगवन् शम्भो, आपने जो कहा, उस पर विचार करके मैंने निश्चय कर लिया है। हे वृषभध्वज, यही देवताओं का और मेरा भी मुख्य हित है।",
+"en": "O Lord Shambhu, I have weighed what you have said and am fully resolved. This, O Vrishabhadhvaja, is indeed the chief concern of the gods, and mine as well."
+},
+{
+"n": 40,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "दक्ष स्वयं ही अपनी पुत्री आपको दे देंगे, और मैं भी उनके सामने आपकी बात कहूँगा।",
+"en": "Daksha will himself give you his daughter, and I too will convey your words to him in person."
+},
+{
+"n": 41,
+"speaker_hi": "ब्रह्मा ने कहा",
+"speaker_en": "Brahma said",
+"hi": "सबके ईश्वर प्रभु महादेव से ऐसा कहकर मैं अत्यंत वेगवान रथ से दक्ष के निवास पर गया।",
+"en": "Having said this to Mahadeva, the Lord and master of all, I went to Daksha's dwelling in a very swift chariot."
+},
+{
+"n": 42,
+"speaker_hi": "नारद ने कहा",
+"speaker_en": "Narada said",
+"hi": "हे विधाता, हे बुद्धिमान, हे महाभाग, हे वक्ताओं में श्रेष्ठ, हमें बताइए कि घर लौटी सती के लिए दक्ष ने तब क्या किया?",
+"en": "O Creator, wise and greatly blessed, best of speakers, tell us: what did Daksha then do for Sati when she returned home?"
+},
+{
+"n": 43,
+"speaker_hi": "ब्रह्मा ने कहा",
+"speaker_en": "Brahma said",
+"hi": "तपस्या करके मनचाहा वर पाकर सती ने घर जाकर तब माता-पिता को प्रणाम किया।",
+"en": "Having performed austerity and obtained the boon her heart desired, Sati went home and bowed to her father and mother."
+},
+{
+"n": 44,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "फिर सती ने अपनी सखी के माध्यम से माता-पिता को सब बता दिया कि भक्ति से संतुष्ट महेश्वर से उन्हें वर प्राप्त हुआ है।",
+"en": "Then, through her friend, Sati told her mother and father everything: that she had received a boon from Maheshvara, who had been pleased by her devotion."
+},
+{
+"n": 45,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "सखी के मुख से सारा वृत्तांत सुनकर माता और पिता को परम आनंद हुआ और उन्होंने बड़ा उत्सव मनाया।",
+"en": "Hearing the whole account from her friend's lips, the mother and father felt supreme joy and held a great celebration."
+},
+{
+"n": 46,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "उदार बुद्धि वाले दक्ष ने और महामना वीरिणी ने ब्राह्मणों को उनकी इच्छा के अनुसार धन दिया, तथा दूसरों को और अंधों व दीनों को भी।",
+"en": "Generous-minded Daksha and great-hearted Virini gave wealth to the brahmins as they wished, and to others too, the blind and the poor."
+},
+{
+"n": 47,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "वीरिणी ने प्रेम बढ़ाने वाली अपनी पुत्री को गले लगाकर, प्रसन्न होकर उसका सिर सूँघा और बार-बार उसकी प्रशंसा की।",
+"en": "Virini embraced her daughter, who filled her with affection, joyfully kissed her head, and praised her again and again."
+},
+{
+"n": 48,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "फिर कुछ समय बीतने पर धर्म के श्रेष्ठ ज्ञाता दक्ष ने सोचा कि अपनी यह पुत्री शम्भु को कैसे दी जाए।",
+"en": "Then, after some time had passed, Daksha, foremost among those who know dharma, pondered how he might give this daughter of his to Shambhu."
+},
+{
+"n": 49,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "महादेव आए भी, प्रसन्न भी हुए, और चले गए। अब वे फिर मेरी पुत्री के लिए यहाँ कैसे आएँगे?",
+"en": "Mahadeva came, was pleased, and went away. How will he come here again for the sake of my daughter?"
+},
+{
+"n": 50,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "क्या मैं किसी को शीघ्र शम्भु के पास भेजूँ? यह उचित नहीं है; यदि उन्होंने स्वीकार न किया तो यह याचना व्यर्थ हो जाएगी।",
+"en": "Should I promptly send someone to Shambhu? That would not be fitting; if he did not accept, the request would be in vain."
+},
+{
+"n": 51,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "अथवा मैं उन्हीं वृषभध्वज की पूजा करूँगा, जिससे वे भक्ति से स्वयं ही मेरी पुत्री के हो जाएँ।",
+"en": "Or else I will worship Vrishabhadhvaja himself, so that through devotion he may of his own accord become my daughter's."
+},
+{
+"n": 52,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "उसी के द्वारा पूजित होकर वे भी उसके श्रेष्ठ प्रयत्न से यही चाहते हैं, क्योंकि उन्होंने वर दिया है कि शम्भु उसके पति हों।",
+"en": "Worshipped by her with noble effort, he too desires this, for he has granted her the boon: “Let Shambhu be my husband.”"
+},
+{
+"n": 53,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "जब दक्ष प्रतिदिन इस प्रकार सोच रहे थे, तभी मैं सरस्वती के साथ अचानक उनके सामने उपस्थित हुआ।",
+"en": "While Daksha was pondering this day after day, I suddenly appeared before him with Sarasvati."
+},
+{
+"n": 54,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "मुझ पिता को देखकर दक्ष प्रणाम करके नम्रता से खड़े हो गए और अपने जनक मुझे यथोचित आसन दिया।",
+"en": "Seeing me, his father, Daksha bowed and stood humbly, and offered me, his begetter, a fitting seat."
+},
+{
+"n": 55,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "फिर चिंता में डूबे होते हुए भी प्रसन्न दक्ष ने मुझ सर्वलोकेश्वर से शीघ्र ही वहाँ आने का कारण पूछा।",
+"en": "Then Daksha, though troubled by his thoughts, was glad, and he promptly asked me, lord of all the worlds, why I had come."
+},
+{
+"n": 56,
+"speaker_hi": "दक्ष ने कहा",
+"speaker_en": "Daksha said",
+"hi": "हे सृष्टिकर्ता, हे जगद्गुरु, आपके यहाँ आने का क्या कारण है? मुझ पर कृपा करके बताइए।",
+"en": "O Creator, teacher of the world, what is the reason for your coming here? Be gracious to me and tell me."
+},
+{
+"n": 57,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "हे लोकों के रचयिता, क्या आप पुत्र-स्नेह से या किसी कार्यवश मेरे आश्रम पधारे हैं? आपके दर्शन से मैं प्रसन्न हूँ।",
+"en": "O maker of the worlds, have you come to my hermitage out of love for your son, or on some business? I rejoice at the sight of you."
+},
+{
+"n": 58,
+"speaker_hi": "ब्रह्मा ने कहा",
+"speaker_en": "Brahma said",
+"hi": "हे मुनिश्रेष्ठ, अपने पुत्र दक्ष के इस प्रकार पूछने पर मैंने हँसते हुए उस प्रजापति को प्रसन्न करने वाली बात कही।",
+"en": "O best of sages, when my son Daksha asked me this, I smiled and spoke words that delighted that Prajapati."
+},
+{
+"n": 59,
+"speaker_hi": "ब्रह्मा ने कहा",
+"speaker_en": "Brahma said",
+"hi": "हे दक्ष, सुनो, मैं जिस प्रयोजन से तुम्हारे पास आया हूँ। वह मेरे लिए भी हितकर है और तुम्हें भी अभीष्ट है।",
+"en": "Listen, Daksha, to the purpose for which I have come to you. It is for my good, and it is what you desire as well."
+},
+{
+"n": 60,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "तुम्हारी पुत्री ने जगत्पति महादेव की आराधना करके जो वर माँगा था, उसका समय अब आ गया है।",
+"en": "The boon your daughter sought after worshipping Mahadeva, lord of the world, has now come due."
+},
+{
+"n": 61,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "शम्भु ने निश्चय ही तुम्हारी पुत्री के लिए मुझे तुम्हारे पास भेजा है; जो कल्याणकारी कर्तव्य है, उसे समझ लो।",
+"en": "Shambhu has surely sent me to you for your daughter's sake; understand what must be done for the good."
+},
+{
+"n": 62,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "वर देकर जब से रुद्र शंकर गए हैं, तभी से तुम्हारी पुत्री के वियोग के कारण उन्हें बिल्कुल शांति नहीं मिल रही है।",
+"en": "Ever since Rudra Shankara granted the boon and departed, he has found no peace at all, because of his separation from your daughter."
+},
+{
+"n": 63,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "जिस गिरीश को कामदेव अपने सारे पुष्प-बाणों से बहुत प्रयत्न करके भी, कोई छिद्र न पाकर, जीत नहीं सका था—",
+"en": "Girisha, whom Madana could not conquer, finding no opening, even after striving hard with all his flower-arrows—"
+},
+{
+"n": 64,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "वही अब काम के बाणों से विद्ध होकर, आत्मचिंतन छोड़कर, एक साधारण मनुष्य की तरह व्याकुल होकर सती का ही चिंतन करते रहते हैं।",
+"en": "—that same one, now pierced by Kama's arrows, has abandoned contemplation of the Self and remains thinking only of Sati, distraught like an ordinary man."
+},
+{
+"n": 65,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "वियोग के कारण गणों के सामने कही अपनी बात भूलकर, अपमान की परवाह किए बिना वे चारों ओर पूछते रहते हैं, “सती कहाँ है?”",
+"en": "In his separation he forgets the words he once declared before his ganas, and heedless even of indignity, he asks all around, “Where is Sati?”"
+},
+{
+"n": 66,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "हे पुत्र, मैंने, तुमने, कामदेव ने और मरीचि आदि श्रेष्ठ मुनियों ने पहले जो चाहा था, वह अब सिद्ध हो गया है।",
+"en": "My son, what I, you, Madana, and Marichi and the other great sages once wished for has now come to pass."
+},
+{
+"n": 67,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "तुम्हारी पुत्री द्वारा आराधित शम्भु भी उसी का चिंतन करते हुए उसे खोजने की इच्छा से हिमालय पर्वत पर रह रहे हैं।",
+"en": "Shambhu, worshipped by your daughter, now thinks of her in turn and stays on the Himalaya, longing to seek her out."
+},
+{
+"n": 68,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "जिस प्रकार उसने अनेक भावों, दृढ़ता और उस व्रत से शम्भु की आराधना की थी, उसी प्रकार अब शम्भु सती की आराधना कर रहे हैं।",
+"en": "Just as she worshipped Shambhu with many kinds of feeling, with steadfastness and with that vow, so now is Sati worshipped by him."
+},
+{
+"n": 69,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "इसलिए हे दक्ष, शम्भु के लिए ही रची गई अपनी पुत्री उन्हें बिना विलंब दे दो; इससे तुम कृतार्थ हो जाओगे।",
+"en": "Therefore, Daksha, give your daughter, who was destined for Shambhu, to him without delay; in that your purpose will be fulfilled."
+},
+{
+"n": 70,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "मैं नारद के साथ उन्हें तुम्हारे घर ले आऊँगा; तुम उन्हीं के लिए रची गई इस कन्या को उन्हें सौंप देना।",
+"en": "I will bring him to your home together with Narada; then give him this daughter, who was meant for him."
+},
+{
+"n": 71,
+"speaker_hi": "ब्रह्मा ने कहा",
+"speaker_en": "Brahma said",
+"hi": "मेरी यह बात सुनकर मेरा पुत्र दक्ष अत्यंत हर्षित हुआ और बड़ी प्रसन्नता से मुझसे बोला, “ऐसा ही होगा।”",
+"en": "Hearing my words, my son Daksha was overjoyed and, in great delight, said to me, “It shall be so.”"
+},
+{
+"n": 72,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "हे मुने, तब मैं अत्यंत प्रसन्न होकर वहाँ गया जहाँ लौकिक भाव में लगे, उत्सुक गिरीश ठहरे हुए थे।",
+"en": "Then, O sage, I went in great joy to where Girisha was staying, eager and absorbed in worldly feeling."
+},
+{
+"n": 73,
+"speaker_hi": "",
+"speaker_en": "",
+"hi": "हे नारद, मेरे चले जाने पर दक्ष भी अपनी पत्नी और संतानों सहित ऐसा पूर्णकाम हुआ मानो अमृत से भर गया हो।",
+"en": "When I had gone, Narada, Daksha too, with his wife and children, felt every wish fulfilled, as though filled with nectar."
+}
+]
+}
