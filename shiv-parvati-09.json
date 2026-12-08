@@ -1,0 +1,258 @@
+{
+ "chapter": 9,
+ "title_sa": "पित्रोः पार्वत्यै शिवाराधानोपदेशः तस्याः स्वप्ने शिवस्याविर्भावश्च",
+ "title_hi": "पार्वती को शिव-आराधना का उपदेश और स्वप्न",
+ "title_en": "Parvati Urged to Worship Shiva; Prophetic Dreams",
+ "summary_hi": "नारद के पूछने पर ब्रह्मा आगे की कथा सुनाते हैं। मेना हिमालय से पुत्री का विवाह किसी सुन्दर वर से करने का आग्रह करती हैं, पर हिमालय कहते हैं कि नारद के वचन कभी मिथ्या नहीं होते और पार्वती को शिव-प्राप्ति के लिए तप की शिक्षा देनी चाहिए। पुत्री के कोमल अंग देखकर मेना उपदेश नहीं दे पातीं। तब पार्वती अपना स्वप्न बताती हैं जिसमें एक ब्राह्मण तपस्वी ने उन्हें शिव का तप करने को कहा। हिमालय भी अपना स्वप्न सुनाते हैं जिसमें एक तपस्वी नगर के पास तप करने आया और पार्वती उसकी सेवा में रहीं। फिर ब्रह्मा संक्षेप में आगे की कथा बताते हैं: शिव का आगमन, पार्वती की सेवा, कामदहन, पार्वती का तप और अंततः शिव-पार्वती विवाह।",
+ "summary_en": "At Narada's request, Brahma continues the story. Mena urges Himalaya to marry their daughter to a handsome groom, but Himalaya says Narada's words are never false and that Parvati should be taught to perform penance to win Shiva. Seeing her daughter's tender body, Mena cannot bring herself to instruct her. Parvati then relates a dream in which a Brahmin ascetic told her to perform penance for Shiva. Himalaya too relates his dream of an ascetic who came near the city to do penance, with Parvati staying to serve him. Brahma then briefly narrates what followed: Shiva's arrival, Parvati's service, the burning of Kama, Parvati's penance, and finally the marriage of Shiva and Parvati.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "विधे तात त्वया शैववर प्राज्ञाद्भुता कथा ।\nवर्णिता करुणां कृत्वा प्रीतिर्मे वर्धिताधिका ॥",
+   "hi": "हे विधाता, हे तात, हे शिवभक्तों में श्रेष्ठ, हे प्राज्ञ! आपने करुणा करके यह अद्भुत कथा सुनाई है, जिससे मेरी प्रीति और भी अधिक बढ़ गई है।",
+   "en": "O Creator, dear father, best among the devotees of Shiva, O wise one! Out of compassion you have narrated this wondrous story, and my delight has grown all the more.",
+   "speaker_sa": "नारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 2,
+   "sa": "विधे गते स्वकं धाम मयि वै दिव्यदर्शने ।\nततः किमभवत्तात कृपया तद्वदाधुना ॥",
+   "hi": "हे विधाता, जब मैं दिव्यदृष्टि वाला अपने धाम को चला गया, तब हे तात, उसके बाद क्या हुआ? कृपा करके वह अब बताइए।",
+   "en": "O Creator, after I, gifted with divine sight, departed for my own abode, what happened then, dear father? Kindly tell me that now."
+  },
+  {
+   "n": 3,
+   "sa": "गते त्वयि मुने स्वर्गे कियत्काले गते सति ।\nमेना प्राप्यैकदा शैलनिकटं प्रणनाम सा ॥",
+   "hi": "हे मुनि, तुम्हारे स्वर्ग चले जाने के बाद जब कुछ समय बीत गया, तब एक दिन मेना पर्वतराज के पास आईं और उन्हें प्रणाम किया।",
+   "en": "O sage, after you had gone to heaven and some time had passed, Mena one day came to the mountain king and bowed to him.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 4,
+   "sa": "स्थित्वा सविनयं प्राह स्वनाथं गिरिकामिनी ।\nतत्र शैलाधिनाथं सा प्राणप्रियसुता सती ॥",
+   "hi": "वहाँ विनयपूर्वक खड़ी होकर पर्वत की पत्नी, वह साध्वी जिसकी पुत्री उसे प्राणों के समान प्रिय थी, अपने स्वामी पर्वतराज से बोलीं।",
+   "en": "Standing there humbly, the mountain's wife, that virtuous lady whose daughter was dear to her as life, spoke to her lord, the king of mountains."
+  },
+  {
+   "n": 5,
+   "sa": "मुनिवाक्यं न बुद्धं मे सम्यङ्नारीस्वभावतः ।\nविवाहं कुरु कन्यायाःसुन्दरेण वरेण ह ॥",
+   "hi": "स्त्री-स्वभाव के कारण मैं मुनि के वचन को ठीक से नहीं समझ सकी। आप कन्या का विवाह किसी सुन्दर वर के साथ कर दीजिए।",
+   "en": "Being a woman by nature, I did not properly understand the sage's words. Please marry our daughter to a handsome groom.",
+   "speaker_sa": "मेनोवाच",
+   "speaker_hi": "मेना ने कहा",
+   "speaker_en": "Mena said"
+  },
+  {
+   "n": 6,
+   "sa": "सर्वथा हि भवेत्तत्रोद्वाहोऽपूर्वसुखावहः ।\nवरश्च गिरिजायास्तु सुलक्षणकुलोद्भवः ॥",
+   "hi": "वह विवाह हर प्रकार से अपूर्व सुख देने वाला हो, और गिरिजा का वर उत्तम लक्षणों वाला तथा अच्छे कुल में उत्पन्न हो।",
+   "en": "May that marriage in every way bring unparalleled happiness, and may Girija's groom bear auspicious marks and be born of a noble family."
+  },
+  {
+   "n": 7,
+   "sa": "प्राणप्रिया सुता मे हि सुखिता स्याद्यथा प्रिया ।\nसद्वरं प्राप्य सुप्रीता तथा कुरु नमोऽस्तु ते ॥",
+   "hi": "मेरी पुत्री मुझे प्राणों के समान प्रिय है। जिस प्रकार वह प्यारी उत्तम वर पाकर अत्यन्त प्रसन्न और सुखी हो, वैसा ही कीजिए। आपको नमस्कार है।",
+   "en": "My daughter is dear to me as life itself. Do whatever will make my beloved child happy and delighted by gaining a worthy husband. Salutations to you."
+  },
+  {
+   "n": 8,
+   "sa": "इत्युक्त्वाश्रुमुखी मेना पत्यङ्घ्र्योः पतिता तदा ।\nतामुत्थाप्य गिरिः प्राह यथावत्प्राज्ञसत्तमः ॥",
+   "hi": "ऐसा कहकर आँसुओं से भरे मुख वाली मेना तब पति के चरणों में गिर पड़ीं। उन्हें उठाकर ज्ञानियों में श्रेष्ठ पर्वतराज ने यथोचित वचन कहे।",
+   "en": "Having said this, Mena, her face wet with tears, fell at her husband's feet. Raising her up, the mountain, foremost among the wise, spoke to her fittingly.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 9,
+   "sa": "श‍ृणु त्वं मेनके देवि यथार्थं वच्मि तत्त्वतः ।\nभ्रमं त्यज मुनेर्वाक्यं वितथं न कदाचन ॥",
+   "hi": "हे देवी मेनका, सुनो, मैं तुमसे यथार्थ और सत्य बात कहता हूँ। भ्रम छोड़ दो; मुनि का वचन कभी मिथ्या नहीं होता।",
+   "en": "Listen, O Goddess Menaka, I tell you the plain truth. Abandon your confusion; the sage's words are never false.",
+   "speaker_sa": "हिमालय उवाच",
+   "speaker_hi": "हिमालय ने कहा",
+   "speaker_en": "Himalaya said"
+  },
+  {
+   "n": 10,
+   "sa": "यदि स्नेहः सुतायास्ते सुतां शिक्षय सादरम् ।\nतपः कुर्याच्छङ्करस्य सा भक्त्या स्थिरचेतसा ॥",
+   "hi": "यदि तुम्हें पुत्री से स्नेह है तो उसे आदरपूर्वक शिक्षा दो कि वह भक्ति और स्थिर चित्त से शंकर के लिए तप करे।",
+   "en": "If you love your daughter, lovingly teach her to perform penance for Shankara with devotion and a steady mind."
+  },
+  {
+   "n": 11,
+   "sa": "चेत्प्रसन्नः शिवः काल्याः पाणिं गृह्णाति मेनके ।\nसर्वं भूयाच्छुभं नश्येन्नारदोक्तममङ्गलम् ॥",
+   "hi": "हे मेनका, यदि शिव प्रसन्न होकर काली का पाणिग्रहण कर लें, तो सब शुभ हो जाएगा और नारद द्वारा कहा गया अमंगल नष्ट हो जाएगा।",
+   "en": "O Menaka, if Shiva, pleased, takes Kali's hand in marriage, all will become auspicious and the inauspiciousness Narada spoke of will vanish."
+  },
+  {
+   "n": 12,
+   "sa": "अमङ्गलानि सर्वाणि मङ्गलानि सदा शिवे ।\nतस्मात्सुतां शिवप्राप्त्यै तपसे शिक्षय द्रुतम् ॥",
+   "hi": "शिव में सारे अमंगल भी सदा मंगल ही होते हैं। इसलिए शिव की प्राप्ति के लिए पुत्री को शीघ्र ही तप की शिक्षा दो।",
+   "en": "In Shiva, all that is inauspicious is ever auspicious. Therefore quickly instruct our daughter in penance so that she may attain Shiva."
+  },
+  {
+   "n": 13,
+   "sa": "इत्याकर्ण्य गिरेर्वाक्यं मेना प्रीततराभवत् ।\nसुतोपकण्ठमगमदुपदेष्टुं तपोरुचिम् ॥",
+   "hi": "पर्वतराज के ये वचन सुनकर मेना अत्यन्त प्रसन्न हुईं और पुत्री में तप के प्रति रुचि जगाने का उपदेश देने के लिए उसके पास गईं।",
+   "en": "Hearing the mountain's words, Mena became very pleased and went to her daughter to instruct her and awaken in her a desire for penance.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 14,
+   "sa": "सुताङ्गं सुकुमारं हि दृष्ट्वातीवाथ मेनका ।\nविव्यथे नेत्रयुग्मे चाश्रुपूर्णेऽभवतां द्रुतम् ॥",
+   "hi": "परन्तु पुत्री के अत्यन्त कोमल शरीर को देखकर मेनका व्यथित हो गईं और उनकी दोनों आँखें तुरन्त आँसुओं से भर आईं।",
+   "en": "But seeing her daughter's extremely delicate body, Menaka was pained, and both her eyes quickly filled with tears."
+  },
+  {
+   "n": 15,
+   "sa": "सुतां समुपदेष्टुं तन्न शशाक गिरिप्रिया ।\nबुबुधे पार्वती तद्वै जननीङ्गितमाशु सा ॥",
+   "hi": "पर्वतराज की प्रिया पुत्री को उपदेश न दे सकीं। पार्वती ने माता के उस मनोभाव को तुरन्त समझ लिया।",
+   "en": "The mountain's beloved could not bring herself to instruct her daughter. Parvati at once understood what her mother intended."
+  },
+  {
+   "n": 16,
+   "sa": "अथ सा कालिका देवी सर्वज्ञा परमेश्वरी ।\nउवाच जननीं सद्यः समाश्वास्य पुनः पुनः ॥",
+   "hi": "तब सर्वज्ञ परमेश्वरी देवी कालिका ने माता को बार-बार ढाढ़स बँधाकर तुरन्त उनसे कहा।",
+   "en": "Then the Goddess Kalika, all-knowing and supreme, consoled her mother again and again and immediately spoke to her."
+  },
+  {
+   "n": 17,
+   "sa": "मातः श‍ृणु महाप्राज्ञेऽद्यतनेऽजमुहूर्तके ।\nरात्रौ दृष्टो मया स्वप्नस्तं वदामि कृपां कुरु ॥",
+   "hi": "हे परम बुद्धिमती माता, सुनिए। आज रात ब्राह्म मुहूर्त में मैंने एक स्वप्न देखा है; वह मैं आपसे कहती हूँ, कृपा करके सुनिए।",
+   "en": "Mother, most wise, listen. Tonight, in the hour before dawn, I saw a dream. I shall tell it to you; please be kind and hear it.",
+   "speaker_sa": "पार्वत्युवाच",
+   "speaker_hi": "पार्वती ने कहा",
+   "speaker_en": "Parvati said"
+  },
+  {
+   "n": 18,
+   "sa": "विप्रश्चैव तपस्वी मां सदयः प्रीतिपूर्वकम् ।\nउपादिदेश सुतपः कर्तुं मातः शिवस्य वै ॥",
+   "hi": "हे माता, एक दयालु तपस्वी ब्राह्मण ने प्रेमपूर्वक मुझे शिव के लिए उत्तम तप करने का उपदेश दिया।",
+   "en": "Mother, a compassionate Brahmin ascetic lovingly instructed me to perform intense penance for Shiva."
+  },
+  {
+   "n": 19,
+   "sa": "तच्छ्रुत्वा मेनका शीघ्रं पतिमाहूय तत्र च ।\nतत्स्वप्नं कथयामास सुतादृष्टमशेषतः ॥",
+   "hi": "यह सुनकर मेनका ने शीघ्र ही पति को वहाँ बुलाया और पुत्री द्वारा देखा गया वह स्वप्न पूरा-पूरा कह सुनाया।",
+   "en": "Hearing this, Menaka quickly called her husband there and related to him in full the dream her daughter had seen.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 20,
+   "sa": "सुतास्वप्नमथाकर्ण्य मेनकातो गिरीश्वरः ।\nउवाच परमप्रीतः प्रियां सम्बोधयन्गिरा ॥",
+   "hi": "मेनका से पुत्री का स्वप्न सुनकर पर्वतराज अत्यन्त प्रसन्न हुए और अपनी प्रिया को सम्बोधित करते हुए बोले।",
+   "en": "Hearing his daughter's dream from Menaka, the lord of mountains was overjoyed and spoke, addressing his beloved."
+  },
+  {
+   "n": 21,
+   "sa": "हे प्रियेऽपररात्रान्ते स्वप्नो दृष्टो मयापि हि ।\nतं श‍ृणु त्वं महाप्रीत्या वच्म्यहं तं समादरात् ॥",
+   "hi": "हे प्रिये, रात्रि के अन्तिम प्रहर के अन्त में मैंने भी एक स्वप्न देखा है। उसे तुम बड़े प्रेम से सुनो; मैं उसे आदरपूर्वक कहता हूँ।",
+   "en": "O beloved, at the close of the last watch of the night I too saw a dream. Listen to it with great joy; I shall tell it to you with reverence.",
+   "speaker_sa": "गिरीश्वर उवाच",
+   "speaker_hi": "पर्वतराज ने कहा",
+   "speaker_en": "The lord of mountains said"
+  },
+  {
+   "n": 22,
+   "sa": "एकस्तपस्वी परमो नारदोक्तवराङ्गधृक् ।\nपुरोपकण्ठं सुप्रीत्या तपः कर्तुं समागतः ॥",
+   "hi": "नारद द्वारा बताए गए उत्तम अंग-लक्षणों को धारण करने वाला एक परम तपस्वी बड़ी प्रसन्नता से तप करने के लिए नगर के समीप आया।",
+   "en": "A supreme ascetic, bearing the excellent bodily marks that Narada had described, came gladly to the outskirts of the city to perform penance."
+  },
+  {
+   "n": 23,
+   "sa": "गृहीत्वा स्वसुतां तत्रागमं प्रीततरोऽप्यहम् ।\nमया ज्ञातः स वै शम्भुर्नारदोक्तवरः प्रभुः ॥",
+   "hi": "मैं अत्यन्त प्रसन्न होकर अपनी पुत्री को लेकर वहाँ गया। मैंने जान लिया कि वही शम्भु हैं, नारद द्वारा बताए गए वर, प्रभु।",
+   "en": "Overjoyed, I took my daughter and went there. I recognized that he was Shambhu, the Lord, the very groom Narada had spoken of."
+  },
+  {
+   "n": 24,
+   "sa": "सेवार्थं तस्य तनयामुपदिश्य तपस्विनः ।\nतं वै प्रार्थितवांस्तस्यां न तदाङ्गीचकार सः ॥",
+   "hi": "उस तपस्वी की सेवा के लिए पुत्री को उपदेश देकर मैंने उससे उसके विषय में प्रार्थना की, पर उस समय उसने उसे स्वीकार नहीं किया।",
+   "en": "Instructing my daughter to serve that ascetic, I entreated him regarding her, but at that time he did not accept her."
+  },
+  {
+   "n": 25,
+   "sa": "अभूद्विवादः सुमहान्साङ्ख्यवेदान्तसम्मतः ।\nततस्तदाज्ञया तत्र संस्थितासीत्सुता मम ॥",
+   "hi": "तब सांख्य और वेदान्त पर आधारित एक बहुत बड़ा विवाद हुआ। उसके बाद उनकी आज्ञा से मेरी पुत्री वहीं रहने लगी।",
+   "en": "Then a great debate took place, grounded in Samkhya and Vedanta. After that, by his command, my daughter remained there."
+  },
+  {
+   "n": 26,
+   "sa": "निधाय हृदि तं कामं सिषेवे भक्तितश्च सा ।\nइति दृष्टं मया स्वप्नं प्रोक्तवांस्ते वरानने ॥",
+   "hi": "हृदय में उसी कामना को रखकर वह भक्तिपूर्वक उनकी सेवा करने लगी। हे सुमुखी, ऐसा स्वप्न मैंने देखा और तुम्हें कह सुनाया।",
+   "en": "Holding that wish in her heart, she served him with devotion. This is the dream I saw, O fair-faced one, and I have told it to you."
+  },
+  {
+   "n": 27,
+   "sa": "ततो मेने कियत्कालं परीक्ष्यं तत्फलं प्रिये ।\nयोग्यमस्तीदमेवेह बुध्यस्व त्वं मम ध्रुवम् ॥",
+   "hi": "इसलिए हे प्रिय मेना, कुछ समय तक इसके फल की प्रतीक्षा करके परखना चाहिए। यहाँ यही उचित है; इसे मेरा निश्चित मत समझो।",
+   "en": "Therefore, dear Mena, we should wait for some time and watch for its outcome. This alone is proper here; know this as my firm resolve."
+  },
+  {
+   "n": 28,
+   "sa": "इत्युक्त्वा गिरिराजश्च मेनका वै मुनीश्वर ।\nसन्तस्थतुः परीक्षन्तौ तत्फलं शुद्धचेतसौ ॥",
+   "hi": "हे मुनीश्वर, ऐसा कहकर पर्वतराज और मेनका शुद्ध चित्त से उसके फल की प्रतीक्षा करते हुए रहने लगे।",
+   "en": "O lord of sages, having said this, the mountain king and Menaka waited with pure minds, watching for its outcome.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 29,
+   "sa": "इत्थं व्यतीतेऽल्पदिने परमेशः सतां गतिः ।\nसतीविरहसुव्यग्रो भ्रमन्सर्वत्र सूतिकृत् ॥",
+   "hi": "इस प्रकार कुछ ही दिन बीतने पर सज्जनों के आश्रय, सृष्टिकर्ता परमेश्वर, सती के वियोग से अत्यन्त व्याकुल होकर सब ओर भ्रमण करते हुए,",
+   "en": "When only a few days had passed in this way, the Supreme Lord, refuge of the righteous and maker of creation, deeply troubled by separation from Sati and wandering everywhere,"
+  },
+  {
+   "n": 30,
+   "sa": "तत्राजगाम सुप्रीत्या कियद्गणयुतः प्रभुः ।\nतपः कर्तुं सतीप्रेमविरहाकुलमानसः ॥",
+   "hi": "सती के प्रेम-वियोग से व्याकुल मन वाले वे प्रभु कुछ गणों के साथ बड़ी प्रसन्नता से तप करने के लिए वहाँ आ पहुँचे।",
+   "en": "that Lord, his mind distraught by separation from his beloved Sati, came there gladly with a few of his ganas to perform penance."
+  },
+  {
+   "n": 31,
+   "sa": "तपश्चकार स्वं तत्र पार्वती सेवने रता ।\nसखीभ्यां सहिता नित्यं प्रसन्नार्थमभूत्तदा ॥",
+   "hi": "वहाँ उन्होंने अपना तप आरम्भ किया, और पार्वती अपनी दो सखियों के साथ उन्हें प्रसन्न करने के लिए नित्य उनकी सेवा में लगी रहीं।",
+   "en": "There he performed his penance, and Parvati, together with her two companions, devoted herself daily to serving him in order to please him."
+  },
+  {
+   "n": 32,
+   "sa": "विद्धोऽपि मार्गणैः शम्भुर्विकृतिं नाप स प्रभुः ।\nप्रेषितेन सुरैः स्वात्ममोहनार्थं स्मरेण वै ॥",
+   "hi": "देवताओं द्वारा उन्हें मोहित करने के लिए भेजे गए कामदेव के बाणों से बिंधकर भी प्रभु शम्भु में कोई विकार नहीं आया।",
+   "en": "Though pierced by the arrows of Kama, whom the gods had sent to bewitch him, the Lord Shambhu underwent no change."
+  },
+  {
+   "n": 33,
+   "sa": "दग्ध्वा स्मरं च तत्रैव स्ववह्निनयनेन सः ।\nस्मृत्वा मम वचः क्रुद्धो मह्यमन्तर्दधे ततः ॥",
+   "hi": "उन्होंने वहीं अपने अग्निनेत्र से कामदेव को भस्म कर दिया, और मेरे वचन का स्मरण करके मुझ पर क्रुद्ध होकर फिर अन्तर्धान हो गए।",
+   "en": "He burned Kama to ashes right there with his fiery eye, and remembering my words, angry with me, he then vanished."
+  },
+  {
+   "n": 34,
+   "sa": "ततः कालेन कियता विनाश्य गिरिजामदम् ।\nप्रसादितः सुतपसा प्रसन्नोऽभून्महेश्वरः ॥",
+   "hi": "फिर कुछ समय बाद गिरिजा के अभिमान को नष्ट करके, उनके उत्तम तप से प्रसन्न किए गए महेश्वर प्रसन्न हो गए।",
+   "en": "Then, after some time, having dispelled Girija's pride, Maheshvara, propitiated by her great penance, was pleased."
+  },
+  {
+   "n": 35,
+   "sa": "लौकिकाचारमाश्रित्य रुद्रो विष्णुप्रसादितः ।\nकालीं विवाहयामास ततोऽभूद्बहुमङ्गलम् ॥",
+   "hi": "विष्णु द्वारा प्रसन्न किए गए रुद्र ने लौकिक रीति का आश्रय लेकर काली से विवाह किया, और तब बहुत मंगल हुआ।",
+   "en": "Rudra, entreated by Vishnu, followed worldly custom and married Kali, and great auspiciousness followed."
+  },
+  {
+   "n": 36,
+   "sa": "इत्येतत्कथितं तात समासाच्चरितं विभोः ।\nशङ्करस्य परं दिव्यं किं भूयः श्रोतुमिच्छसि ॥",
+   "hi": "हे तात, इस प्रकार मैंने संक्षेप में प्रभु शंकर का यह परम दिव्य चरित्र कहा। अब तुम और क्या सुनना चाहते हो?",
+   "en": "Thus, dear child, I have told you in brief this supremely divine account of Lord Shankara. What more do you wish to hear?"
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

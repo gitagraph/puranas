@@ -710,72 +710,72 @@
     {
      "n": 1,
      "sa": "हिमाचलविवाहवर्णनम्",
-     "title_hi": "हिमाचलविवाहवर्णनम्",
-     "title_en": "हिमाचलविवाहवर्णनम्",
-     "ready": false
+     "title_hi": "हिमाचल का विवाह",
+     "title_en": "The Marriage of Himachala",
+     "ready": true
     },
     {
      "n": 2,
      "sa": "मेनकादीनां सनकादिभ्यः शापप्राप्तिः",
-     "title_hi": "मेनकादीनां सनकादिभ्यः शापप्राप्तिः",
-     "title_en": "मेनकादीनां सनकादिभ्यः शापप्राप्तिः",
-     "ready": false
+     "title_hi": "मेना आदि बहनों को सनकादि का शाप",
+     "title_en": "The Curse on Mena and Her Sisters",
+     "ready": true
     },
     {
      "n": 3,
      "sa": "विष्ण्वादिदेवैः कृता शिवस्तुतिः",
-     "title_hi": "विष्ण्वादिदेवैः कृता शिवस्तुतिः",
-     "title_en": "विष्ण्वादिदेवैः कृता शिवस्तुतिः",
-     "ready": false
+     "title_hi": "विष्णु आदि देवों द्वारा शिवा की स्तुति",
+     "title_en": "The Gods' Hymn to Shivā",
+     "ready": true
     },
     {
      "n": 4,
      "sa": "शिवेन देवानां सान्त्वनम्",
-     "title_hi": "शिवेन देवानां सान्त्वनम्",
-     "title_en": "शिवेन देवानां सान्त्वनम्",
-     "ready": false
+     "title_hi": "देवी द्वारा देवताओं को सांत्वना",
+     "title_en": "The Goddess Consoles the Gods",
+     "ready": true
     },
     {
      "n": 5,
      "sa": "मेनकया वरप्राप्तिः",
-     "title_hi": "मेनकया वरप्राप्तिः",
-     "title_en": "मेनकया वरप्राप्तिः",
-     "ready": false
+     "title_hi": "मेनका को वर की प्राप्ति",
+     "title_en": "Menaka Receives a Boon",
+     "ready": true
     },
     {
      "n": 6,
      "sa": "पार्वतिजन्मवर्णनम्",
-     "title_hi": "पार्वतिजन्मवर्णनम्",
-     "title_en": "पार्वतिजन्मवर्णनम्",
-     "ready": false
+     "title_hi": "पार्वती के जन्म का वर्णन",
+     "title_en": "The Birth of Parvati",
+     "ready": true
     },
     {
      "n": 7,
      "sa": "पार्वत्या बाललीला",
-     "title_hi": "पार्वत्या बाललीला",
-     "title_en": "पार्वत्या बाललीला",
-     "ready": false
+     "title_hi": "पार्वती की बाललीला",
+     "title_en": "Parvati's Childhood Play",
+     "ready": true
     },
     {
      "n": 8,
      "sa": "नारदहिमालयसंवादः",
-     "title_hi": "नारदहिमालयसंवादः",
-     "title_en": "नारदहिमालयसंवादः",
-     "ready": false
+     "title_hi": "नारद और हिमालय का संवाद",
+     "title_en": "Narada's Conversation with Himalaya",
+     "ready": true
     },
     {
      "n": 9,
      "sa": "पित्रोः पार्वत्यै शिवाराधानोपदेशः तस्याः स्वप्ने शिवस्याविर्भावश्च",
-     "title_hi": "पित्रोः पार्वत्यै शिवाराधानोपदेशः तस्याः स्वप्ने शिवस्याविर्भावश्च",
-     "title_en": "पित्रोः पार्वत्यै शिवाराधानोपदेशः तस्याः स्वप्ने शिवस्याविर्भावश्च",
-     "ready": false
+     "title_hi": "पार्वती को शिव-आराधना का उपदेश और स्वप्न",
+     "title_en": "Parvati Urged to Worship Shiva; Prophetic Dreams",
+     "ready": true
     },
     {
      "n": 10,
      "sa": "भौमोत्पत्तिस्तस्य शिवकृपया ग्रहत्वप्राप्तिश्च",
-     "title_hi": "भौमोत्पत्तिस्तस्य शिवकृपया ग्रहत्वप्राप्तिश्च",
-     "title_en": "भौमोत्पत्तिस्तस्य शिवकृपया ग्रहत्वप्राप्तिश्च",
-     "ready": false
+     "title_hi": "भौम की उत्पत्ति और ग्रहत्व-प्राप्ति",
+     "title_en": "Birth of Bhauma and His Planethood",
+     "ready": true
     },
     {
      "n": 11,
