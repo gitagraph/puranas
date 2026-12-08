@@ -1,0 +1,519 @@
+{
+ "chapter": 54,
+ "title_sa": "पतिव्रताधर्मवर्णनम्",
+ "title_hi": "पतिव्रता धर्म का वर्णन",
+ "title_en": "The Dharma of the Devoted Wife",
+ "summary_hi": "सप्तर्षि हिमवान से पार्वती की विदाई कराने को कहते हैं। हिमवान और मेना प्रेम और वियोग के शोक से भर जाते हैं, फिर मेना कुलाचार के अनुसार उत्सव करके गिरिजा को सजाती हैं। एक ब्राह्मण-पत्नी पार्वती को पतिव्रता धर्म का विस्तार से उपदेश देती है: पत्नी के आचरण, उसके फल, पतिव्रताओं के चार भेद और उनकी महिमा। अंत में वह पार्वती को प्रणाम कर मौन हो जाती है और पार्वती अत्यंत प्रसन्न होती हैं।",
+ "summary_en": "The Seven Sages ask Himavan to arrange Parvati's departure. Himavan and Mena are overcome with love and the grief of parting; Mena performs the family customs and festivities and adorns Girija. A Brahmin woman then instructs Parvati at length in the dharma of the devoted wife: her conduct, its rewards, the four kinds of devoted wives, and their glory. She then bows to Parvati and falls silent, and Parvati is filled with joy.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "अथ सप्तर्षयस्ते च प्रोचुर्हिमगिरीश्वरम् ।\nकारय स्वात्मजादेव्या यात्रामद्योचितां गिरे ॥",
+   "hi": "तब उन सप्तर्षियों ने पर्वतराज हिमवान से कहा, “हे गिरिराज! आज अपनी पुत्री देवी की उचित विदाई कराइए।”",
+   "en": "Then the Seven Sages said to Himavan, lord of the mountains: “O mountain, have the departure of your daughter, the Goddess, arranged today as is fitting.”",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 2,
+   "sa": "इति श्रुत्वा गिरीशो हि बुद्ध्वा तद्विरहं परम् ।\nविषण्णोऽभून्महाप्रेम्णा कियत्कालं मुनीश्वर ॥",
+   "hi": "हे मुनीश्वर! यह सुनकर पर्वतराज उससे होने वाले गहरे वियोग को समझकर, अत्यधिक प्रेम के कारण कुछ समय तक दुखी रहे।",
+   "en": "Hearing this, O lord of sages, the lord of the mountains realized how deep the separation from her would be, and out of great love he remained dejected for some time."
+  },
+  {
+   "n": 3,
+   "sa": "कियत्कालेन सम्प्राप्य चेतनां शैलराट् ततः ।\nतथास्त्विति गिरामुक्त्वा मेनां सन्देशमब्रवीत् ॥",
+   "hi": "कुछ समय बाद चेतना लौटने पर शैलराज ने वाणी से कहा, “ऐसा ही हो,” और मेना को यह संदेश सुनाया।",
+   "en": "After a while the king of mountains regained his composure, said “So be it,” and gave the message to Mena."
+  },
+  {
+   "n": 4,
+   "sa": "शैलसन्देशमाकर्ण्य हर्षशोकवशा मुने ।\nमेना संयापयामास कर्तुमासीत्समुद्यता ॥",
+   "hi": "हे मुने! पर्वतराज का संदेश सुनकर हर्ष और शोक के वश में हुई मेना विदाई की तैयारी करने को उद्यत हो गईं।",
+   "en": "Hearing the mountain's message, O sage, Mena, torn between joy and sorrow, set about preparing for the send-off."
+  },
+  {
+   "n": 5,
+   "sa": "श्रुतिस्वकुलजाचारं चचार विधिवन्मुने ।\nउत्सवं विविधं तत्र सा मेना क्षितिभृत्प्रिया ॥",
+   "hi": "हे मुने! पर्वतराज की प्रिया मेना ने वेद और अपने कुल की रीति के अनुसार विधिपूर्वक आचार किए और वहाँ अनेक प्रकार के उत्सव किए।",
+   "en": "O sage, Mena, the beloved of the mountain king, duly performed the rites prescribed by the Vedas and by her own family's custom, and held many kinds of festivities there."
+  },
+  {
+   "n": 6,
+   "sa": "गिरिजां भूषयामास नानारत्नांशुकैर्वरैः ।\nद्वादशाभरणैश्चैव श‍ृङ्गारैर्नृपसम्मितैः ॥",
+   "hi": "उन्होंने गिरिजा को अनेक रत्नों, श्रेष्ठ वस्त्रों, बारह आभूषणों और राजसी श्रृंगारों से सजाया।",
+   "en": "She adorned Girija with many jewels and fine garments, with the twelve ornaments and with adornments befitting royalty."
+  },
+  {
+   "n": 7,
+   "sa": "मेनामनोगतिं बुद्ध्वा साध्व्येका द्विजकामिनी ।\nगिरिजां शिक्षयामास पातिव्रत्यव्रतं परम् ॥",
+   "hi": "मेना के मन का भाव समझकर एक साध्वी ब्राह्मण-पत्नी ने गिरिजा को परम पातिव्रत्य व्रत की शिक्षा दी।",
+   "en": "Understanding what was in Mena's mind, a virtuous Brahmin woman instructed Girija in the supreme vow of wifely devotion."
+  },
+  {
+   "n": 8,
+   "sa": "गिरिजे श‍ृणु सुप्रीत्या मद्वचो धर्मवर्धनम् ।\nइहामुत्रानन्दकरं श‍ृण्वतां च सुखप्रदम् ॥",
+   "hi": "हे गिरिजे! प्रेमपूर्वक मेरी बात सुनो, जो धर्म को बढ़ाने वाली, इस लोक और परलोक में आनंद देने वाली और सुनने वालों को सुख देने वाली है।",
+   "en": "O Girija, listen lovingly to my words, which increase dharma, bring joy in this world and the next, and give happiness to those who hear them.",
+   "speaker_sa": "द्विजपत्न्युवाच",
+   "speaker_hi": "ब्राह्मण-पत्नी ने कहा",
+   "speaker_en": "The Brahmin's wife said"
+  },
+  {
+   "n": 9,
+   "sa": "धन्या पतिव्रता नारी नान्या पूज्या विशेषतः ।\nपावनी सर्वलोकानां सर्वपापौघनाशिनी ॥",
+   "hi": "पतिव्रता नारी धन्य है; उसके समान कोई अन्य विशेष रूप से पूजनीय नहीं। वह सब लोकों को पवित्र करने वाली और समस्त पापों के समूह का नाश करने वाली है।",
+   "en": "Blessed is the woman devoted to her husband; no other is so especially worthy of honour. She purifies all the worlds and destroys the whole mass of sins."
+  },
+  {
+   "n": 10,
+   "sa": "सेवते या पतिं प्रेम्णा परमेश्वरवच्छिवे ।\nइह भुक्त्वाखिलान् भोगानन्ते पत्या शिवां गतिम् ॥",
+   "hi": "हे शिवे! जो पति की परमेश्वर के समान प्रेम से सेवा करती है, वह यहाँ सब भोग भोगकर अंत में पति के साथ कल्याणमयी गति पाती है।",
+   "en": "O Shiva, she who serves her husband with love as though he were the Supreme Lord enjoys all pleasures here and in the end attains, with her husband, the auspicious state."
+  },
+  {
+   "n": 11,
+   "sa": "पतिव्रता च सावित्री लोपामुद्रा ह्यरुन्धती ।\nशाण्डिल्या शतरूपानसूया लक्ष्मीः स्वधा सती ॥",
+   "hi": "सावित्री, लोपामुद्रा, अरुंधती, शांडिल्या, शतरूपा, अनसूया, लक्ष्मी, स्वधा, सती,",
+   "en": "Savitri, Lopamudra, Arundhati, Shandilya, Shatarupa, Anasuya, Lakshmi, Svadha, Sati,"
+  },
+  {
+   "n": 12,
+   "sa": "संज्ञा च सुमतिः श्रद्धा मेना स्वाहा तथैव च ।\nअन्या बह्व्योऽपि साध्व्यो हि नोक्ता विस्तारजाद्भयात् ॥",
+   "hi": "संज्ञा, सुमति, श्रद्धा, मेना और स्वाहा भी पतिव्रताएँ हैं। और भी बहुत सी साध्वी स्त्रियाँ हैं, जिनका विस्तार के भय से उल्लेख नहीं किया गया।",
+   "en": "Sanjna, Sumati, Shraddha, Mena and Svaha too are devoted wives. There are many other virtuous women as well, not named here for fear of length."
+  },
+  {
+   "n": 13,
+   "sa": "पातिव्रत्यवृषेणैव ता गताः सर्वपूज्यताम् ।\nब्रह्मविष्णुहरैश्चापि मान्या जाता मुनीश्वरैः ॥",
+   "hi": "पातिव्रत्य धर्म के बल से ही वे सबकी पूजनीय हुईं और ब्रह्मा, विष्णु, शिव तथा मुनीश्वरों द्वारा भी सम्मानित हुईं।",
+   "en": "By the virtue of wifely devotion alone they became worthy of worship by all, and were honoured even by Brahma, Vishnu, Hara and the great sages."
+  },
+  {
+   "n": 14,
+   "sa": "सेव्यस्त्वया पतिस्तस्मात्सर्वदा शङ्करः प्रभुः ।\nदीनानुग्रहकर्ता च सर्वसेव्यः सतां गतिः ॥",
+   "hi": "इसलिए तुम्हें सदा अपने पति प्रभु शंकर की सेवा करनी चाहिए, जो दीनों पर अनुग्रह करने वाले, सबके सेवनीय और सज्जनों की गति हैं।",
+   "en": "Therefore you should always serve your husband, Lord Shankara, who shows grace to the humble, is worthy of service by all, and is the refuge of the good."
+  },
+  {
+   "n": 15,
+   "sa": "महान्पतिव्रताधर्मः श्रुतिस्मृतिषु नोदितः ।\nयथैष वर्ण्यते श्रेष्ठो न तथान्योऽस्ति निश्चितम् ॥",
+   "hi": "श्रुति और स्मृतियों में बताया गया पतिव्रता धर्म महान है। जिस प्रकार इसे श्रेष्ठ बताया गया है, निश्चय ही वैसा कोई अन्य धर्म नहीं।",
+   "en": "Great is the dharma of the devoted wife, enjoined in the Shruti and Smriti. Surely there is no other dharma as excellent as this is described to be."
+  },
+  {
+   "n": 16,
+   "sa": "भुञ्ज्याद्भुक्ते प्रिये पत्यौ पातिव्रत्यपरायणा ।\nतिष्ठेत्तस्मिंञ्छिवे नारी सर्वथा सति तिष्ठति ॥",
+   "hi": "पातिव्रत्य में तत्पर नारी प्रिय पति के भोजन कर लेने पर भोजन करे। हे शिवे, हे सती! जब पति खड़ा हो, तब नारी भी सर्वथा खड़ी रहे।",
+   "en": "A woman devoted to her vow should eat after her beloved husband has eaten. O Shiva, O Sati, when he stands, she too should remain standing."
+  },
+  {
+   "n": 17,
+   "sa": "स्वप्यात्स्वपिति सा नित्यं बुध्येत्तु प्रथमं सुधीः ।\nसर्वदा तद्धितं कुर्यादकैतवगतिः प्रिया ॥",
+   "hi": "बुद्धिमती पत्नी सदा पति के सो जाने पर सोए और उससे पहले जागे। निष्कपट भाव वाली प्रिया सदा उसका हित करे।",
+   "en": "The wise wife should always sleep after he sleeps and wake before him. Free from all deceit, the beloved should always do what is good for him."
+  },
+  {
+   "n": 18,
+   "sa": "अनलङ्कृतमात्मानं दर्शयेन्न क्वचिच्छिवे ।\nकार्यार्थं प्रोषिते तस्मिन् भवेन्मण्डनवर्जिता ॥",
+   "hi": "हे शिवे! वह कभी अपने को बिना श्रृंगार के पति को न दिखाए। जब पति कार्यवश परदेश गया हो, तब वह श्रृंगार त्याग दे।",
+   "en": "O Shiva, she should never show herself to him unadorned. When he is away on business, she should go without adornment."
+  },
+  {
+   "n": 19,
+   "sa": "पत्युर्नाम न गृह्णीयात् कदाचन पतिव्रता ।\nआक्रुष्टापि न चाक्रोशेत्प्रसीदेत्ताडितापि च ॥\nहन्यतामिति च ब्रूयात्स्वामिन्निति कृपां कुरु ॥",
+   "hi": "पतिव्रता कभी पति का नाम न ले। कठोर वचन कहे जाने पर भी वह कठोर उत्तर न दे और मारी जाने पर भी प्रसन्न रहे; वह कहे, “स्वामी! भले मारिए, पर कृपा कीजिए।”",
+   "en": "A devoted wife should never utter her husband's name. Even when abused she should not abuse in return, and even when struck she should remain gracious, saying, “Strike me if you will, my lord, but show me kindness.”"
+  },
+  {
+   "n": 20,
+   "sa": "आहूता गृहकार्याणि त्यक्त्वा गच्छेत्तदन्तिकम् ।\nसत्वरं साञ्जलिः प्रीत्या सुप्रणम्य वदेदिति ॥",
+   "hi": "बुलाए जाने पर वह घर के काम छोड़कर शीघ्र पति के पास जाए और हाथ जोड़कर, प्रेम से भली-भाँति प्रणाम करके इस प्रकार कहे:",
+   "en": "When called, she should leave her household work and go to him at once, and with folded hands, bowing lovingly, she should say:"
+  },
+  {
+   "n": 21,
+   "sa": "किमर्थं व्याहृता नाथ स प्रसादो विधीयताम् ।\nतदादिष्टा चरेत्कर्म सुप्रसन्नेन चेतसा ॥",
+   "hi": "“हे नाथ! मुझे किसलिए बुलाया है? वह कृपा कीजिए।” फिर उनके आदेश के अनुसार प्रसन्न मन से कार्य करे।",
+   "en": "“My lord, why have you called me? Grant me that favour.” Then, as he instructs, she should carry out the task with a glad heart."
+  },
+  {
+   "n": 22,
+   "sa": "चिरं तिष्ठेन्न च द्वारे गच्छेन्नैव परालये ।\nआदाय तत्त्वं यत्किञ्चित्कस्मैचिन्नार्पयेत्क्वचित् ॥",
+   "hi": "वह देर तक द्वार पर न खड़ी रहे और न पराए घर जाए। पति की कोई भी वस्तु लेकर कभी किसी को न दे।",
+   "en": "She should not stand long at the door, nor go to another's house. She should never take anything of his and give it to anyone."
+  },
+  {
+   "n": 23,
+   "sa": "पूजोपकरणं सर्वमनुक्ता साधयेत्स्वयम् ।\nप्रतीक्षमाणावसरं यथाकालोचितं हितम् ॥",
+   "hi": "बिना कहे ही वह पूजा की सारी सामग्री स्वयं तैयार कर दे और अवसर की प्रतीक्षा करती हुई समयोचित हितकर कार्य करे।",
+   "en": "Without being asked, she should herself prepare all the requisites for worship, awaiting the right moment and doing what is timely and beneficial."
+  },
+  {
+   "n": 24,
+   "sa": "न गच्छेत्तीर्थयात्रां वै पत्याज्ञां न विना क्वचित् ।\nदूरतो वर्जयेत्सा हि समाजोत्सवदर्शनम् ॥",
+   "hi": "पति की आज्ञा के बिना वह कभी तीर्थयात्रा पर न जाए। सभाओं और उत्सवों को देखने से वह दूर ही रहे।",
+   "en": "She should never go on pilgrimage without her husband's permission. She should keep far away from watching gatherings and festivals."
+  },
+  {
+   "n": 25,
+   "sa": "तीर्थार्थिनी तु या नारी पतिपादोदकं पिबेत् ।\nतस्मिन्सर्वाणि तीर्थानि क्षेत्राणि च न संशयः ॥",
+   "hi": "जो नारी तीर्थ की इच्छा रखती हो, वह पति के चरणों का जल पिए; उसमें सब तीर्थ और पुण्य क्षेत्र हैं, इसमें संशय नहीं।",
+   "en": "A woman who desires pilgrimage should drink the water that has washed her husband's feet; in it are all sacred fords and holy places, without doubt."
+  },
+  {
+   "n": 26,
+   "sa": "भुञ्ज्यात्सा भर्तुरुच्छिष्टमिष्टमन्नादिकं च यत् ।\nमहाप्रसाद इत्युक्त्वा पतिदत्तं पतिव्रता ॥",
+   "hi": "पतिव्रता पति का उच्छिष्ट और पति द्वारा दिया गया जो भी प्रिय अन्न आदि हो, उसे ‘महाप्रसाद’ कहकर ग्रहण करे।",
+   "en": "The devoted wife should eat her husband's leftovers and whatever pleasing food he gives her, calling it great prasada."
+  },
+  {
+   "n": 27,
+   "sa": "अविभज्य न चाश्नीयाद्देवपित्रतिथिष्वपि ।\nपरिचारकवर्गेषु गोषु भिक्षुकुलेषु च ॥",
+   "hi": "देवताओं, पितरों, अतिथियों, सेवकों, गौओं और भिक्षुकों को भाग दिए बिना वह भोजन न करे।",
+   "en": "She should not eat without first giving a share to the gods, the ancestors, guests, servants, cows and mendicants."
+  },
+  {
+   "n": 28,
+   "sa": "संयतोपस्करा दक्षा हृष्टा व्ययपराङ्मुखी ।\nभवेत्सा सर्वदा देवी पतिव्रतपरायणा ॥",
+   "hi": "हे देवि! पतिव्रत में तत्पर स्त्री सदा घर की वस्तुओं को सँभालकर रखने वाली, कुशल, प्रसन्न और अपव्यय से विमुख रहे।",
+   "en": "O Goddess, the wife devoted to her vow should always keep the household goods in order, be skilful and cheerful, and shun extravagance."
+  },
+  {
+   "n": 29,
+   "sa": "कुर्यात्पत्यननुज्ञाता नोपवासव्रतादिकम् ।\nअन्यथा तत्फलं नास्ति परत्र नरकं व्रजेत् ॥",
+   "hi": "पति की अनुमति के बिना वह उपवास, व्रत आदि न करे; अन्यथा उसका फल नहीं मिलता और परलोक में वह नरक जाती है।",
+   "en": "She should not undertake fasts, vows and the like without her husband's consent; otherwise she gains no fruit from them and goes to hell in the next world."
+  },
+  {
+   "n": 30,
+   "sa": "सुखपूर्वं सुखासीनं रममाणं यदृच्छया ।\nआन्तरेष्वपि कार्येषु पतिं नोत्थापयेत्क्वचित् ॥",
+   "hi": "जब पति सुख से आराम से बैठा हो या अपनी इच्छा से आनंद ले रहा हो, तब घर के भीतरी कामों के लिए भी उसे कभी न उठाए।",
+   "en": "When her husband is sitting comfortably at ease or enjoying himself as he pleases, she should never make him get up, even for household matters."
+  },
+  {
+   "n": 31,
+   "sa": "क्लीबं वा दुरवस्थं वा व्याधितं वृद्धमेव च ।\nसुखितं दुःखितं वापि पतिमेकं न लङ्घयेत् ॥",
+   "hi": "पति चाहे नपुंसक हो, दुर्दशा में हो, रोगी हो, वृद्ध हो, सुखी हो या दुखी, वह अपने एकमात्र पति का कभी उल्लंघन न करे।",
+   "en": "Whether her husband is impotent, in misfortune, sick or old, happy or unhappy, she should never transgress against her one husband."
+  },
+  {
+   "n": 32,
+   "sa": "स्त्रीधर्मिणी त्रिरात्रं च स्वमुखं नैव दर्शयेत् ।\nस्ववाक्यं श्रावयेन्नापि यावत्स्नानान्न शुध्यति ॥",
+   "hi": "रजस्वला होने पर तीन रातों तक वह अपना मुख न दिखाए और जब तक स्नान से शुद्ध न हो, अपनी वाणी भी न सुनाए।",
+   "en": "During her monthly course, for three nights she should not show her face, nor let her voice be heard, until she is purified by bathing."
+  },
+  {
+   "n": 33,
+   "sa": "सुस्नाता भर्तृवदनमीक्षेतान्यस्य न क्वचित् ।\nअथवा मनसि ध्यात्वा पतिं भानुं विलोकयेत् ॥",
+   "hi": "भली-भाँति स्नान करके वह पति का मुख देखे, किसी अन्य का कभी नहीं; अथवा मन में पति का ध्यान करके सूर्य का दर्शन करे।",
+   "en": "Having bathed well, she should look upon her husband's face and never another's; or else, meditating on her husband in her mind, she should look at the sun."
+  },
+  {
+   "n": 34,
+   "sa": "हरिद्राकुङ्कुमं चैव सिन्दूरं कज्जलादिकम् ।\nकूर्पासकं च ताम्बूलं माङ्गल्याभरणादिकम् ॥",
+   "hi": "हल्दी, कुमकुम, सिंदूर, काजल आदि, चोली, ताम्बूल, मंगल-आभूषण आदि,",
+   "en": "Turmeric, kumkum, sindoor, kohl and the like, the bodice, betel, auspicious ornaments and so on,"
+  },
+  {
+   "n": 35,
+   "sa": "केशसंस्कारकबरीकरकर्णादिभूषणम् ।\nभर्तुरायुष्यमिच्छन्ती दूरयेन्न पतिव्रता ॥",
+   "hi": "केशों का संवारना, वेणी, हाथ और कान आदि के आभूषण—पति की दीर्घायु चाहने वाली पतिव्रता इन्हें स्वयं से दूर न करे।",
+   "en": "the dressing of the hair, the braid, and ornaments for the hands, ears and so on—a devoted wife who wishes her husband long life should never put these away."
+  },
+  {
+   "n": 36,
+   "sa": "न रजक्या न बन्धक्या तथा श्रमणया न च ।\nन च दुर्भगया क्वापि सखित्वं कारयेत् क्वचित् ॥",
+   "hi": "वह धोबिन, कुलटा, संन्यासिनी या दुर्भाग्यवती स्त्री से कभी कहीं मित्रता न करे।",
+   "en": "She should never anywhere make friends with a washerwoman, an unchaste woman, a female ascetic, or an ill-fated woman."
+  },
+  {
+   "n": 37,
+   "sa": "पतिविद्वेषिणीं नारीं न सा सम्भाषयेत् क्वचित् ।\nनैकाकिनी क्वचित्तिष्ठेन्नग्ना स्नायान्न च क्वचित् ॥",
+   "hi": "पति से द्वेष करने वाली स्त्री से वह कभी बात न करे। वह कभी अकेली न रहे और कभी नग्न होकर स्नान न करे।",
+   "en": "She should never converse with a woman who hates her husband. She should never stay alone, and never bathe naked."
+  },
+  {
+   "n": 38,
+   "sa": "नोलूखले न मुसले न वर्द्धन्यां दृषद्यपि ।\nन यन्त्रके न देहल्यां सती च प्रवसेत् क्वचित् ॥",
+   "hi": "सती स्त्री ओखली, मूसल, झाड़ू, सिल, चक्की या देहरी पर कभी न बैठे।",
+   "en": "A chaste woman should never sit on a mortar, a pestle, a broom, a grinding stone, a mill or a threshold."
+  },
+  {
+   "n": 39,
+   "sa": "विना व्यवायसमयं प्रागल्भ्यं नाचरेत् क्वचित् ।\nयत्र यत्र रुचिर्भर्तुस्तत्र प्रेमवती भवेत् ॥",
+   "hi": "समागम के समय के अतिरिक्त वह कभी धृष्टता न करे। जिस-जिस वस्तु में पति की रुचि हो, उसमें वह प्रेम रखे।",
+   "en": "Except at the time of union, she should never behave boldly. Whatever her husband takes delight in, she should love as well."
+  },
+  {
+   "n": 40,
+   "sa": "हृष्टाहृष्टे विषण्णा स्याद्विषण्णास्ये प्रिये प्रिया ।\nपतिव्रता भवेद्देवी सदा पतिहितैषिणी ॥",
+   "hi": "हे देवि! पति के प्रसन्न होने पर वह प्रसन्न रहे और प्रिय के मुख पर विषाद हो तो वह भी विषादग्रस्त हो। पतिव्रता सदा पति का हित चाहने वाली हो।",
+   "en": "O Goddess, she should be glad when he is glad and sorrowful when her beloved's face is sorrowful. The devoted wife should always seek her husband's welfare."
+  },
+  {
+   "n": 41,
+   "sa": "एकरूपा भवेत्पुण्या सम्पत्सु च विपत्सु च ।\nविकृतिं स्वात्मनः क्वापि न कुर्याद्धैर्यधारिणी ॥",
+   "hi": "पुण्यशीला स्त्री संपत्ति और विपत्ति में एक समान रहे; धैर्य धारण करते हुए वह कभी अपने भीतर विकार न आने दे।",
+   "en": "A virtuous woman should remain the same in prosperity and adversity; holding fast to patience, she should never show agitation of her own."
+  },
+  {
+   "n": 42,
+   "sa": "सर्पिर्लवणतैलादिक्षयेऽपि च पतिव्रता ।\nपतिं नास्तीति न ब्रूयादायासेषु न योजयेत् ॥",
+   "hi": "घी, नमक, तेल आदि समाप्त हो जाने पर भी पतिव्रता पति से ‘नहीं है’ न कहे और उसे परिश्रम में न डाले।",
+   "en": "Even when ghee, salt, oil and the like have run out, the devoted wife should not tell her husband “there is none,” nor burden him with trouble."
+  },
+  {
+   "n": 43,
+   "sa": "विधेर्विष्णोर्हराद्वापि पतिरेकोऽधिको मतः ।\nपतिव्रताया देवेशि स्वपतिश्शिव एव च ॥",
+   "hi": "हे देवेशि! पतिव्रता के लिए एकमात्र पति ही ब्रह्मा, विष्णु और शिव से भी बढ़कर माना गया है; उसका अपना पति ही शिव है।",
+   "en": "O Queen of the gods, for a devoted wife her husband alone is held to be greater than Brahma, Vishnu or Hara; her own husband is Shiva himself."
+  },
+  {
+   "n": 44,
+   "sa": "व्रतोपवासनियमं पतिमुल्लङ्घ्य याचरेत् ।\nआयुष्यं हरते भर्तुर्मृता निरयमृच्छति ॥",
+   "hi": "जो स्त्री पति की अवहेलना करके व्रत, उपवास और नियम करती है, वह पति की आयु हर लेती है और मरकर नरक में जाती है।",
+   "en": "A woman who observes vows, fasts and religious rules in disregard of her husband takes away his lifespan, and after death she goes to hell."
+  },
+  {
+   "n": 45,
+   "sa": "उक्ता प्रत्युत्तरं दद्याद्या नारी क्रोधतत्परा ।\nसरमा जायते ग्रामे श‍ृगाली निर्जने वने ॥",
+   "hi": "जो क्रोधी स्त्री कुछ कहे जाने पर पलटकर उत्तर देती है, वह गाँव में कुतिया और निर्जन वन में सियारिन होकर जन्म लेती है।",
+   "en": "A woman given to anger who retorts when spoken to is born as a bitch in a village or a she-jackal in a desolate forest."
+  },
+  {
+   "n": 46,
+   "sa": "उच्चासनं न सेवेत न व्रजेद्दुष्टसन्निधौ ।\nन च कातरवाक्यानि वदेन्नारी पतिं क्वचित् ॥",
+   "hi": "नारी ऊँचे आसन पर न बैठे, दुष्टों के पास न जाए और पति से कभी दीन वचन न बोले।",
+   "en": "A woman should not sit on a high seat, nor go near the wicked, nor ever speak plaintive words to her husband."
+  },
+  {
+   "n": 47,
+   "sa": "अपवादं न च ब्रूयात्कलहं दूरतस्त्यजेत् ।\nगुरूणां सन्निधौ क्वापि नोच्चैर्ब्रूयान्न वै हसेत् ॥",
+   "hi": "वह निंदा की बात न कहे, कलह को दूर से ही त्याग दे। गुरुजनों के सामने कभी ऊँचे स्वर में न बोले और न हँसे।",
+   "en": "She should not speak ill of others and should avoid quarrels from afar. In the presence of elders she should never speak loudly or laugh."
+  },
+  {
+   "n": 48,
+   "sa": "बाह्यादायान्तमालोक्य त्वरितान्नजलाशनैः ।\nताम्बूलैर्वसनैश्चापि पादसंवाहनादिभिः ॥",
+   "hi": "पति को बाहर से आता देखकर, शीघ्र अन्न, जल, भोजन, ताम्बूल, वस्त्र, पैर दबाने आदि से,",
+   "en": "Seeing him come home from outside, she should quickly attend to him with food, water and a meal, with betel and clothes, by massaging his feet and so on,"
+  },
+  {
+   "n": 49,
+   "sa": "तथैव चाटुवचनैः खेदसन्नोदनैः परैः ।\nया प्रियं प्रीणयेत्प्रीता त्रिलोकी प्रीणिता तया ॥",
+   "hi": "तथा मधुर वचनों और थकान मिटाने वाले अन्य उपायों से जो प्रसन्नचित्त स्त्री अपने प्रिय को प्रसन्न करती है, उसने मानो तीनों लोकों को प्रसन्न कर दिया।",
+   "en": "and likewise with sweet words and other means of relieving his weariness. She who joyfully pleases her beloved in this way has pleased the three worlds."
+  },
+  {
+   "n": 50,
+   "sa": "मितं ददाति जनको मितं भ्राता मितं सुतः ।\nअमितस्य हि दातारं भर्तारं पूजयेत्सदा ॥",
+   "hi": "पिता सीमित देता है, भाई सीमित देता है, पुत्र सीमित देता है; किंतु असीम देने वाले पति की सदा पूजा करनी चाहिए।",
+   "en": "A father gives in measure, a brother gives in measure, a son gives in measure; but the husband gives without measure, so she should always honour him."
+  },
+  {
+   "n": 51,
+   "sa": "भर्ता देवो गुरुर्भर्ता धर्मतीर्थव्रतानि च ।\nतस्मात्सर्वं परित्यज्य पतिमेकं समर्चयेत् ॥",
+   "hi": "पति ही देवता है, पति ही गुरु है, पति ही धर्म, तीर्थ और व्रत है। इसलिए सब कुछ छोड़कर एकमात्र पति की ही अर्चना करे।",
+   "en": "The husband is her god, the husband is her guru; he is her dharma, her pilgrimage and her vows. Therefore, setting all else aside, she should worship her husband alone."
+  },
+  {
+   "n": 52,
+   "sa": "या भर्तारं परित्यज्य रहश्चरति दुर्मतिः ।\nउलूकी जायते क्रूरा वृक्षकोटरशायिनी ॥",
+   "hi": "जो दुर्बुद्धि स्त्री पति को छोड़कर गुप्त रूप से विचरती है, वह पेड़ के खोखले में रहने वाली क्रूर उल्लू बनती है।",
+   "en": "The evil-minded woman who forsakes her husband and goes about in secret is born a cruel owl dwelling in the hollow of a tree."
+  },
+  {
+   "n": 53,
+   "sa": "ताडिता ताडितुं चेच्छेत्सा व्याघ्री वृषदंशिका ।\nकटाक्षयति यान्यं वै केकराक्षी तु सा भवेत् ॥",
+   "hi": "जो मारी जाने पर बदले में मारना चाहती है, वह बाघिन या बिल्ली बनती है। जो पराए पुरुष पर कटाक्ष करती है, वह भेंगी आँखों वाली होती है।",
+   "en": "She who, when struck, wishes to strike back becomes a tigress or a cat. She who casts glances at another man becomes cross-eyed."
+  },
+  {
+   "n": 54,
+   "sa": "या भर्तारं परित्यज्य मिष्टमश्नाति केवलम् ।\nग्रामे वा सूकरी भूयाद्वल्गुर्वापि स्वविड्भुजा ॥",
+   "hi": "जो पति को छोड़कर अकेले मिठाई खाती है, वह गाँव में सूअरी या अपनी ही विष्ठा खाने वाली चमगादड़ बनती है।",
+   "en": "She who leaves out her husband and eats sweet food by herself becomes a sow in a village, or a bat that eats its own droppings."
+  },
+  {
+   "n": 55,
+   "sa": "या तुं कृत्य प्रियं ब्रूयान् मूका सा जायते खलु ।\nया सपत्नीं सदेर्ष्येत दुर्भगा सा पुनः पुनः ॥",
+   "hi": "जो पति से ‘तू’ कहकर अनादर से बोलती है, वह निश्चय ही गूँगी जन्म लेती है। जो सौत से सदा ईर्ष्या करती है, वह बार-बार दुर्भाग्यवती होती है।",
+   "en": "She who addresses her beloved disrespectfully as “tu” is surely born mute. She who is always jealous of a co-wife becomes ill-fated again and again."
+  },
+  {
+   "n": 56,
+   "sa": "दृष्टिं विलुप्य भर्त्तुर्या कश्चिदन्यं समीक्षते ।\nकाणा च विमुखी चापि कुरूपापि च जायते ॥",
+   "hi": "जो पति की दृष्टि बचाकर किसी अन्य पुरुष को देखती है, वह कानी, टेढ़े मुख वाली और कुरूप जन्म लेती है।",
+   "en": "She who evades her husband's eye and gazes at another man is born one-eyed, with a twisted face, and ugly."
+  },
+  {
+   "n": 57,
+   "sa": "जीवहीनो यथा देहः क्षणादशुचितां व्रजेत् ।\nभर्तृहीना तथा योषित्सुस्नाताप्यशुचिः सदा ॥",
+   "hi": "जैसे प्राणहीन शरीर क्षणभर में अपवित्र हो जाता है, वैसे ही पतिहीन स्त्री भली-भाँति स्नान करके भी सदा अशुद्ध रहती है।",
+   "en": "Just as a body without life becomes impure in a moment, so a woman without her husband remains always impure, even after bathing well."
+  },
+  {
+   "n": 58,
+   "sa": "सा धन्या जननी लोके स धन्यो जनकः पिता ।\nधन्यःस च पतिर्यस्य गृहे देवी पतिव्रता ॥",
+   "hi": "संसार में वह माता धन्य है, वह जन्मदाता पिता धन्य है और वह पति धन्य है जिसके घर में पतिव्रता देवी है।",
+   "en": "Blessed in the world is that mother, blessed the father who begot her, and blessed the husband in whose home dwells a devoted wife."
+  },
+  {
+   "n": 59,
+   "sa": "पितृवंश्याः मातृवंश्याः पतिवंश्यास्त्रयस्त्रयः ।\nपतिव्रतायाः पुण्येन स्वर्गे सौख्यानि भुञ्जते ॥",
+   "hi": "पतिव्रता के पुण्य से पिता, माता और पति—तीनों के वंश की तीन-तीन पीढ़ियाँ स्वर्ग में सुख भोगती हैं।",
+   "en": "Through the merit of a devoted wife, three generations each of her father's, her mother's and her husband's lines enjoy happiness in heaven."
+  },
+  {
+   "n": 60,
+   "sa": "शीलभङ्गेन दुर्वृत्ताः पातयन्ति कुलत्रयम् ।\nपितुर्मातुस्तथा पत्युरिहामुत्रापि दुःखिता ॥",
+   "hi": "दुराचारिणी स्त्रियाँ शील भंग करके पिता, माता और पति—तीनों कुलों को गिरा देती हैं और इस लोक तथा परलोक में दुखी रहती हैं।",
+   "en": "Women of bad conduct, by breaking their virtue, bring down three families—their father's, their mother's and their husband's—and suffer both here and hereafter."
+  },
+  {
+   "n": 61,
+   "sa": "पतिव्रतायाश्चरणो यत्र यत्र स्पृशेद्भुवम् ।\nतत्र तत्र भवेत्सा हि पापहन्त्री सुपावनी ॥",
+   "hi": "पतिव्रता का चरण जहाँ-जहाँ पृथ्वी को छूता है, वह-वह स्थान पापों का नाश करने वाला और अत्यंत पवित्र हो जाता है।",
+   "en": "Wherever the foot of a devoted wife touches the earth, that place becomes a destroyer of sin and supremely holy."
+  },
+  {
+   "n": 62,
+   "sa": "विभुः पतिव्रतास्पर्शं कुरुते भानुमानपि ।\nसोमो गन्धवहश्चापि स्वपावित्र्याय नान्यथा ॥",
+   "hi": "सर्वव्यापी सूर्य, चंद्रमा और वायु भी अपनी पवित्रता के लिए ही पतिव्रता का स्पर्श करते हैं, अन्यथा नहीं।",
+   "en": "Even the mighty Sun, the Moon and the Wind touch a devoted wife only for the sake of their own purification, and for no other reason."
+  },
+  {
+   "n": 63,
+   "sa": "आपः पतिव्रतास्पर्शमभिलष्यन्ति सर्वदा ।\nअद्य जाड्यविनाशो नो जातस्त्वद्यान्यपावनाः ॥",
+   "hi": "जल सदा पतिव्रता के स्पर्श की अभिलाषा करते हैं, यह सोचकर कि ‘आज हमारी जड़ता नष्ट हुई, आज हम दूसरों को पवित्र करने वाले बने।’",
+   "en": "The waters ever long for the touch of a devoted wife, thinking: “Today our dullness is destroyed; today we have become purifiers of others.”"
+  },
+  {
+   "n": 64,
+   "sa": "भार्या मूलं गृहस्थस्य भार्या मूलं सुखस्य च ।\nभार्या धर्मफलावाप्त्यै भार्या सन्तानवृद्धये ॥",
+   "hi": "पत्नी गृहस्थ का मूल है, पत्नी सुख का मूल है; पत्नी धर्म का फल पाने के लिए और संतान की वृद्धि के लिए है।",
+   "en": "The wife is the root of the householder's life and the root of happiness; through the wife one gains the fruit of dharma, and through her the family line grows."
+  },
+  {
+   "n": 65,
+   "sa": "गृहे गृहे न किं नार्यो रूपलावण्यगर्विताः ।\nपरं विश्वेशभक्त्यैव लभ्यते स्त्री पतिव्रता ॥",
+   "hi": "क्या घर-घर में रूप और लावण्य पर गर्व करने वाली स्त्रियाँ नहीं हैं? परंतु पतिव्रता स्त्री विश्वेश्वर की भक्ति से ही प्राप्त होती है।",
+   "en": "Are there not, in house after house, women proud of their beauty and charm? Yet a devoted wife is obtained only through devotion to the Lord of the universe."
+  },
+  {
+   "n": 66,
+   "sa": "परलोकस्त्वयं लोको जीयते भार्यया द्वयम् ।\nदेवपित्रतिथीज्यादि नाभार्यः कर्म चार्हति ॥",
+   "hi": "यह लोक और परलोक—दोनों पत्नी के द्वारा जीते जाते हैं। पत्नी के बिना मनुष्य देव, पितर और अतिथि-पूजन आदि कर्मों का अधिकारी नहीं होता।",
+   "en": "Both this world and the next are won through a wife. A man without a wife is not fit to perform the worship of gods, ancestors, guests and the like."
+  },
+  {
+   "n": 67,
+   "sa": "गृहस्थः स हि विज्ञेयो यस्य गेहे पतिव्रता ।\nग्रस्यतेऽन्यान्प्रतिदिनं राक्षस्या जरया यथा ॥",
+   "hi": "गृहस्थ उसी को जानना चाहिए जिसके घर में पतिव्रता है; अन्य लोगों को तो बुढ़ापा राक्षसी की भाँति प्रतिदिन निगलता रहता है।",
+   "en": "He alone should be known as a true householder in whose home there is a devoted wife; others are devoured day by day by old age, as if by a demoness."
+  },
+  {
+   "n": 68,
+   "sa": "यथा गङ्गावगाहेन शरीरं पावनं भवेत् ।\nतथा पतिव्रतां दृष्ट्वा सकलं पावनं भवेत् ॥",
+   "hi": "जैसे गंगा में स्नान करने से शरीर पवित्र हो जाता है, वैसे ही पतिव्रता के दर्शन से सब कुछ पवित्र हो जाता है।",
+   "en": "Just as bathing in the Ganga purifies the body, so seeing a devoted wife purifies everything."
+  },
+  {
+   "n": 69,
+   "sa": "न गङ्गाया तया भेदो या नारी पतिदेवता ।\nउमाशिवसमौ साक्षात्तस्मात्तौ पूजयेद्बुधः ॥",
+   "hi": "जो नारी पति को देवता मानती है, उसमें और गंगा में कोई भेद नहीं। वे दंपति साक्षात् उमा और शिव के समान हैं, इसलिए बुद्धिमान उनका पूजन करे।",
+   "en": "There is no difference between the Ganga and the woman whose god is her husband. Such a couple are equal to Uma and Shiva themselves; therefore the wise should honour them."
+  },
+  {
+   "n": 70,
+   "sa": "तारः पतिः श्रुतिर्नारी क्षमा सा स स्वयं तपः ।\nफलं पतिः सत्क्रिया सा धन्यौ तौ दम्पती शिवे ॥",
+   "hi": "हे शिवे! पति प्रणव है और नारी वेद; वह क्षमा है और पति स्वयं तप; पति फल है और वह सत्कर्म—ऐसे दंपति धन्य हैं।",
+   "en": "O Shiva, the husband is the sacred syllable Om and the wife the Veda; she is forbearance and he is austerity itself; he is the fruit and she the good deed. Blessed is such a couple."
+  },
+  {
+   "n": 71,
+   "sa": "एवं पतिव्रताधर्मो वर्णितस्ते गिरीन्द्रजे ।\nतद्भेदान् श‍ृणु सुप्रीत्या सावधानतयाद्य मे ॥",
+   "hi": "हे गिरिराजपुत्री! इस प्रकार मैंने तुम्हें पतिव्रता धर्म बताया। अब आज उसके भेद प्रेम और ध्यान से मुझसे सुनो।",
+   "en": "Thus, O daughter of the mountain king, I have described to you the dharma of the devoted wife. Now listen to its divisions from me today, lovingly and attentively."
+  },
+  {
+   "n": 72,
+   "sa": "चतुर्विधास्ताः कथिता नार्यो देवि पतिव्रताः ।\nउत्तमादिविभेदेन स्मरतां पापहारिकाः ॥",
+   "hi": "हे देवि! उत्तम आदि भेद से पतिव्रता स्त्रियाँ चार प्रकार की बताई गई हैं, जो स्मरण करने वालों के पाप हर लेती हैं।",
+   "en": "O Goddess, devoted wives are said to be of four kinds, distinguished as the best and so on; they take away the sins of those who remember them."
+  },
+  {
+   "n": 73,
+   "sa": "उत्तमा मध्यमा चैव निकृष्टातिनिकृष्टिका ।\nब्रुवे तासां लक्षणानि सावधानतया श‍ृणु ॥",
+   "hi": "उत्तम, मध्यम, निकृष्ट और अतिनिकृष्ट—मैं उनके लक्षण कहती हूँ, ध्यान से सुनो।",
+   "en": "The best, the middling, the low and the lowest—I shall tell you their marks; listen carefully."
+  },
+  {
+   "n": 74,
+   "sa": "स्वप्नेऽपि यन्मनो नित्यं स्वपतिं पश्यति ध्रुवम् ।\nनान्यं परपतिं भद्रे उत्तमा सा प्रकीर्तिता ॥",
+   "hi": "हे भद्रे! जिसका मन स्वप्न में भी सदा निश्चय ही अपने पति को ही देखता है, किसी पराए पुरुष को नहीं, वह उत्तमा कही गई है।",
+   "en": "O gentle one, she whose mind, even in dreams, always sees only her own husband and never another man is declared the best."
+  },
+  {
+   "n": 75,
+   "sa": "या पितृभ्रातृसुतवत् परं पश्यति सद्धिया ।\nमध्यमा सा हि कथिता शैलजे वै पतिव्रता ॥",
+   "hi": "हे शैलजे! जो शुद्ध बुद्धि से पराए पुरुष को पिता, भाई या पुत्र के समान देखती है, वह मध्यमा पतिव्रता कही गई है।",
+   "en": "O daughter of the mountain, she who with a pure mind regards another man as a father, brother or son is called a middling devoted wife."
+  },
+  {
+   "n": 76,
+   "sa": "बुद्ध्वा स्वधर्मं मनसा व्यभिचारं करोति न ।\nनिकृष्टा कथिता सा हि सुचरित्रा च पार्वति ॥",
+   "hi": "हे पार्वती! जो मन में अपना धर्म समझकर व्यभिचार नहीं करती, वह निकृष्ट कही गई है, फिर भी वह सच्चरित्रा है।",
+   "en": "O Parvati, she who, mindful of her dharma, does not commit infidelity is called the low, yet she too is of good character."
+  },
+  {
+   "n": 77,
+   "sa": "पत्युः कुलस्य च भयाद्व्यभिचारं करोति न ।\nपतिव्रताऽधमा सा हि कथिता पूर्वसूरिभिः ॥",
+   "hi": "जो पति और कुल के भय से व्यभिचार नहीं करती, उसे प्राचीन विद्वानों ने अधम पतिव्रता कहा है।",
+   "en": "She who refrains from infidelity out of fear of her husband and his family has been called the lowest devoted wife by the sages of old."
+  },
+  {
+   "n": 78,
+   "sa": "चतुर्विधा अपि शिवे पापहन्त्र्यः पतिव्रताः ।\nपावनाः सर्वलोकानामिहामुत्रापि हर्षिताः ॥",
+   "hi": "हे शिवे! चारों प्रकार की पतिव्रताएँ पापों का नाश करने वाली, सब लोकों को पवित्र करने वाली और इस लोक तथा परलोक में आनंदित रहने वाली हैं।",
+   "en": "O Shiva, all four kinds of devoted wives destroy sin, purify all the worlds, and rejoice both here and hereafter."
+  },
+  {
+   "n": 79,
+   "sa": "पातिव्रत्यप्रभावेणात्रिस्त्रिया त्रिसुरार्थनात् ।\nजीवितो विप्र एको हि मृतो वाराहशापतः ॥",
+   "hi": "पातिव्रत्य के प्रभाव से अत्रि की पत्नी ने तीनों देवों की प्रार्थना पर वाराह के शाप से मरे एक ब्राह्मण को जीवित कर दिया था।",
+   "en": "Through the power of her wifely devotion, the wife of Atri, at the request of the three gods, brought back to life a Brahmin who had died by Varaha's curse."
+  },
+  {
+   "n": 80,
+   "sa": "एवं ज्ञात्वा शिवे नित्यं कर्तव्यं पतिसेवनम् ।\nत्वया शैलात्मजे प्रीत्या सर्वकामप्रदं सदा ॥",
+   "hi": "हे शिवे, हे शैलपुत्री! यह जानकर तुम्हें सदा प्रेमपूर्वक पति की सेवा करनी चाहिए, जो सदा सब कामनाएँ पूर्ण करने वाली है।",
+   "en": "Knowing this, O Shiva, daughter of the mountain, you should always lovingly serve your husband, for such service ever grants every wish."
+  },
+  {
+   "n": 81,
+   "sa": "जगदम्बा महेशी त्वं शिवः साक्षात्पतिस्तव ।\nतव स्मरणतो नार्यो भवन्ति हि पतिव्रताः ॥",
+   "hi": "तुम जगदंबा महेश्वरी हो और साक्षात् शिव तुम्हारे पति हैं। तुम्हारे स्मरण से ही स्त्रियाँ पतिव्रता बनती हैं।",
+   "en": "You are the Mother of the universe, the great Goddess, and Shiva himself is your husband. By remembering you, women become devoted wives."
+  },
+  {
+   "n": 82,
+   "sa": "त्वदग्रे कथनेनानेन किं देवि प्रयोजनम् ।\nतथापि कथितं मेऽद्य जगदाचारतः शिवे ॥",
+   "hi": "हे देवि! तुम्हारे सामने यह कहने का क्या प्रयोजन? फिर भी हे शिवे, संसार की रीति के अनुसार आज मैंने यह कहा है।",
+   "en": "O Goddess, what purpose is there in saying this before you? Yet, O Shiva, I have spoken it today in keeping with the custom of the world."
+  },
+  {
+   "n": 83,
+   "sa": "इत्युक्त्वा विररामासौ द्विजस्त्री सुप्रणम्य ताम् ।\nशिवां मुदमतिप्राप पार्वती शङ्करप्रिया ॥",
+   "hi": "ऐसा कहकर वह ब्राह्मण-पत्नी शिवा को भली-भाँति प्रणाम करके मौन हो गई, और शंकर की प्रिया पार्वती अत्यंत आनंदित हुईं।",
+   "en": "Having said this, the Brahmin woman bowed deeply to Shiva and fell silent, and Parvati, beloved of Shankara, was filled with great joy.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
