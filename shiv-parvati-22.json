@@ -1,0 +1,471 @@
+{
+ "chapter": 22,
+ "title_sa": "पार्वतीतपोवर्णनम्",
+ "title_hi": "पार्वती की तपस्या का वर्णन",
+ "title_en": "The Penance of Parvati",
+ "summary_hi": "नारद के चले जाने के बाद पार्वती शिव को तपस्या से प्राप्त करने का निश्चय करती हैं। सखियों जया और विजया के द्वारा वे पिता हिमवान से अनुमति लेती हैं। माता मेना पहले उन्हें रोकती हैं, जिससे उनका नाम 'उमा' पड़ता है, पर अंत में अनुमति दे देती हैं। पार्वती वल्कल और मृगचर्म धारण कर गंगावतरण शिखर पर जाती हैं, जहाँ शिव ने कामदेव को भस्म किया था। वे ग्रीष्म में पंचाग्नि, वर्षा में खुली शिला पर और शीत में जल में रहकर पंचाक्षर मंत्र जपती हैं। पत्तों का भी त्याग करने से वे 'अपर्णा' कहलाती हैं। तीन हज़ार वर्ष की कठोर तपस्या देखकर ऋषि चकित होते हैं, और उनके तप के प्रभाव से आश्रम के स्वाभाविक शत्रु जीव भी वैर छोड़ देते हैं तथा वन कैलास के समान हो जाता है।",
+ "summary_en": "After Narada departs, Parvati resolves to win Shiva through penance. Through her friends Jaya and Vijaya she seeks permission from her father Himavan, who gladly agrees. Her mother Mena at first forbids her, which gives her the name Uma, but finally consents. Wearing bark garments and a deerskin, Parvati goes to the Gangavatarana peak where Shiva had burnt Kama. She practices severe austerities: amid fires in summer, on bare rock in the rains, standing in water in winter, chanting the five-syllable mantra. Giving up even leaves as food, she becomes known as Aparna. Her three-thousand-year penance astonishes the sages, and by its power natural enemies in her hermitage live in peace and the forest becomes like Kailasa.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "त्वयि देवमुने याते पार्वती हृष्टमानसा ।\nतपःसाध्यं हरं मेने तपोऽर्थं मन आदधे ॥",
+   "hi": "हे देवमुनि! तुम्हारे चले जाने पर पार्वती का मन प्रसन्न हो गया। उन्होंने माना कि हर तपस्या से ही प्राप्त हो सकते हैं, और उन्होंने तपस्या में मन लगाया।",
+   "en": "O divine sage, when you had gone, Parvati was glad at heart. She considered that Hara could be won only through penance, and set her mind upon penance.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 2,
+   "sa": "ततः सख्यौ समादाय जयां च विजयां तथा ।\nमातरं पितरं चैव सखीभ्यां पर्यपृच्छत ॥",
+   "hi": "तब उन्होंने अपनी दोनों सखियों जया और विजया को साथ लिया और उन सखियों के द्वारा माता और पिता से अनुमति माँगी।",
+   "en": "Then, taking her two friends Jaya and Vijaya with her, she sought the leave of her mother and father through those two friends."
+  },
+  {
+   "n": 3,
+   "sa": "प्रथमं पितरं गत्वा हिमवन्तं नगेश्वरम् ।\nपर्यपृच्छत्सुप्रणम्य विनयेन समन्विता ॥",
+   "hi": "विनय से युक्त होकर वे पहले पर्वतों के स्वामी पिता हिमवान के पास गईं और उन्हें भली-भाँति प्रणाम करके अनुमति माँगी।",
+   "en": "Full of humility, she first went to her father Himavan, lord of the mountains, bowed to him deeply, and asked his permission."
+  },
+  {
+   "n": 4,
+   "sa": "हिमवन् श्रूयतां पुत्रीवचनं कथ्यतेऽधुना ॥\nसा स्वयं चैव देहस्य रूपस्यापि तथा पुनः ॥",
+   "hi": "हे हिमवान! सुनिए, अब आपकी पुत्री की बात कही जा रही है। वह स्वयं अपने शरीर और अपने रूप को भी सफल करना चाहती है,",
+   "en": "O Himavan, listen; your daughter's words are now being conveyed. She herself wishes to make her body and her beauty fruitful,",
+   "speaker_sa": "सख्यावूचतुः",
+   "speaker_hi": "सखियों ने कहा",
+   "speaker_en": "The two friends said"
+  },
+  {
+   "n": 5,
+   "sa": "भवतो हि कुलस्यास्य साफल्यं कर्तुमिच्छति ।\nतपसा साधनीयोऽसौ नान्यथा दृश्यतां व्रजेत् ॥",
+   "hi": "और आपके इस कुल को भी सफल करना चाहती है। वे (शिव) तपस्या से ही प्राप्त किए जा सकते हैं, अन्यथा वे दर्शन नहीं देंगे।",
+   "en": "and to bring fulfilment to this lineage of yours as well. He is to be attained only through penance; otherwise he will not become visible."
+  },
+  {
+   "n": 6,
+   "sa": "तस्माच्च पर्वतश्रेष्ठ देयाज्ञा भवताधुना ।\nतपः करोतु गिरिजा वनं गत्वेति सादरम् ॥",
+   "hi": "इसलिए हे पर्वतश्रेष्ठ! अब आप आदरपूर्वक आज्ञा दें कि गिरिजा वन में जाकर तपस्या करे।",
+   "en": "Therefore, O best of mountains, kindly grant your permission now, that Girija may go to the forest and perform penance."
+  },
+  {
+   "n": 7,
+   "sa": "इत्येवं च तदा पृष्टः सखीभ्यां मुनिसत्तम ।\nपार्वत्या सुविचार्याथ गिरिराजोऽब्रवीदिदम् ॥",
+   "hi": "हे मुनिश्रेष्ठ! पार्वती की ओर से सखियों द्वारा इस प्रकार पूछे जाने पर गिरिराज ने भली-भाँति विचार करके यह कहा।",
+   "en": "O best of sages, when he was thus asked by the two friends on Parvati's behalf, the king of mountains reflected carefully and said this.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 8,
+   "sa": "मह्यं च रोचतेऽत्यर्थं मेनायै रुच्यतां पुनः ।\nयथेदं भवितव्यं च किमतः परमुत्तमम् ॥",
+   "hi": "यह मुझे अत्यंत अच्छा लगता है; मेना को भी अच्छा लगना चाहिए। यदि ऐसा होना है, तो इससे उत्तम और क्या हो सकता है?",
+   "en": "This pleases me greatly; let it please Mena as well. If this is how it is to be, what could be better than this?",
+   "speaker_sa": "हिमालय उवाच",
+   "speaker_hi": "हिमालय ने कहा",
+   "speaker_en": "Himalaya said"
+  },
+  {
+   "n": 9,
+   "sa": "साफल्यं तु मदीयस्य कुलस्य च न संशयः ।\nमात्रे तु रुच्यते चेद्वै ततः शुभतरं नु किम् ॥",
+   "hi": "इससे निस्संदेह मेरे कुल की सफलता है। यदि माता को भी यह अच्छा लगे, तो इससे अधिक शुभ और क्या होगा?",
+   "en": "Without doubt it is the fulfilment of my lineage. If it pleases her mother too, what could be more auspicious?"
+  },
+  {
+   "n": 10,
+   "sa": "इत्येवं वचनं पित्रा प्रोक्तं श्रुत्वा तु ते तदा ।\nजग्मतुर्मातरं सख्यौ तदाज्ञप्ते तया सह ॥",
+   "hi": "पिता द्वारा कहे गए ये वचन सुनकर, उनकी आज्ञा पाकर वे दोनों सखियाँ पार्वती के साथ माता के पास गईं।",
+   "en": "Hearing these words spoken by her father, and having received his permission, the two friends went with her to her mother.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 11,
+   "sa": "गत्वा तु मातरं तस्याः पार्वत्यास्ते च नारद ।\nसुप्रणम्य करौ बध्वोचतुर्वचनमादरात् ॥",
+   "hi": "हे नारद! पार्वती की माता के पास जाकर उन्होंने भली-भाँति प्रणाम किया और हाथ जोड़कर आदरपूर्वक कहा।",
+   "en": "O Narada, going to Parvati's mother, they bowed deeply, joined their palms, and respectfully spoke."
+  },
+  {
+   "n": 12,
+   "sa": "मातस्त्वं वचनं पुत्र्याः श‍ृणु देवि नमोऽस्तु ते ॥\nसुप्रसन्नतया तद्वै श्रुत्वा कर्तुमिहार्हसि ॥",
+   "hi": "हे माता! हे देवी! आपको नमस्कार है। अपनी पुत्री की बात सुनिए, और उसे प्रसन्नतापूर्वक सुनकर पूरा कीजिए।",
+   "en": "Mother, O goddess, salutations to you. Hear your daughter's words, and having heard them with good grace, you should grant them.",
+   "speaker_sa": "सख्यावूचतुः",
+   "speaker_hi": "सखियों ने कहा",
+   "speaker_en": "The two friends said"
+  },
+  {
+   "n": 13,
+   "sa": "तप्तुकामा तु ते पुत्री शिवार्थं परमं तपः ।\nप्राप्तानुज्ञा पितुश्चैव तुभ्यं च परिपृच्छति ॥",
+   "hi": "आपकी पुत्री शिव के लिए परम तपस्या करना चाहती है। उसे पिता की अनुमति मिल चुकी है, और अब वह आपसे पूछ रही है।",
+   "en": "Your daughter wishes to perform supreme penance for the sake of Shiva. She has received her father's permission and now asks yours."
+  },
+  {
+   "n": 14,
+   "sa": "इयं स्वरूपसाफल्यं कर्तुकामा पतिव्रते ।\nत्वदाज्ञा यदि जायेत तप्यते च तथा तपः ॥",
+   "hi": "हे पतिव्रता! यह अपने रूप को सफल करना चाहती है। यदि आपकी आज्ञा हो, तो यह उसी प्रकार तपस्या करेगी।",
+   "en": "O devoted wife, she wishes to make her beauty fruitful. If your permission is given, she will perform penance accordingly."
+  },
+  {
+   "n": 15,
+   "sa": "इत्युक्त्वा च ततःसख्यौ तूष्णीमास्तां मुनीश्वर ।\nनाङ्गीचकार मेना सा तद्वाक्यं खिन्नमानसा ॥",
+   "hi": "हे मुनीश्वर! यह कहकर दोनों सखियाँ चुप हो गईं। खिन्न मन वाली मेना ने उनकी बात स्वीकार नहीं की।",
+   "en": "O lord of sages, having said this, the two friends fell silent. Mena, sad at heart, did not accept their words.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 16,
+   "sa": "ततः सा पार्वती प्राह स्वयमेवाथ मातरम् ।\nकरौ बद्ध्वा विनीतात्मा स्मृत्वा शिवपदाम्बुजम् ॥",
+   "hi": "तब पार्वती ने स्वयं ही, विनीत भाव से हाथ जोड़कर और शिव के चरणकमलों का स्मरण करके, माता से कहा।",
+   "en": "Then Parvati herself, humble in spirit, joined her palms and, remembering the lotus feet of Shiva, spoke to her mother."
+  },
+  {
+   "n": 17,
+   "sa": "मातस्तप्तुं गमिष्यामि प्रातः प्राप्तुं महेश्वरम् ।\nअनुजानीहि मां गन्तुं तपसेऽद्य तपोवनम् ॥",
+   "hi": "हे माता! महेश्वर को प्राप्त करने के लिए मैं प्रातःकाल तपस्या करने जाऊँगी। मुझे आज तपोवन में तपस्या के लिए जाने की अनुमति दीजिए।",
+   "en": "Mother, I shall go at dawn to perform penance to attain Maheshvara. Permit me today to go to the forest of penance for austerities.",
+   "speaker_sa": "पार्वत्युवाच",
+   "speaker_hi": "पार्वती ने कहा",
+   "speaker_en": "Parvati said"
+  },
+  {
+   "n": 18,
+   "sa": "इत्याकर्ण्य वचः पुत्र्या मेना दुःखमुपागता ।\nसोपाहूय तदा पुत्रीमुवाच विकला सती ॥",
+   "hi": "पुत्री के ये वचन सुनकर मेना दुखी हो गईं। व्याकुल होकर उन्होंने पुत्री को पास बुलाया और कहा।",
+   "en": "Hearing her daughter's words, Mena was grieved. Distressed, she called her daughter to her and said:",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 19,
+   "sa": "दुःखितासि शिवे पुत्री तपस्तप्तुं पुरा यदि ।\nतपश्चर गृहेऽद्य त्वं न बहिर्गच्छ पार्वति ॥",
+   "hi": "हे शिवे, पुत्री! यदि तुम दुखी हो और तपस्या करना चाहती हो, तो आज घर में ही तपस्या करो। हे पार्वती, बाहर मत जाओ।",
+   "en": "O auspicious daughter, if you are troubled and wish to perform penance, then do your penance here at home; do not go outside, Parvati.",
+   "speaker_sa": "मेनोवाच",
+   "speaker_hi": "मेना ने कहा",
+   "speaker_en": "Mena said"
+  },
+  {
+   "n": 20,
+   "sa": "कुत्र यासि तपः कर्तुं देवाः सन्ति गृहे मम ।\nतीर्थानि च समस्तानि क्षेत्राणि विविधानि च ॥",
+   "hi": "तपस्या करने कहाँ जाती हो? मेरे घर में ही देवता हैं, समस्त तीर्थ हैं और अनेक प्रकार के पवित्र क्षेत्र हैं।",
+   "en": "Where will you go to perform penance? The gods are in my house, and so are all the sacred fords and holy places of many kinds."
+  },
+  {
+   "n": 21,
+   "sa": "कर्तव्यो न हठः पुत्रि गन्तव्यं न बहिः क्वचित् ।\nसाधितं किं त्वया पूर्वं पुनः किं साधयिष्यसि ॥",
+   "hi": "हे पुत्री! हठ नहीं करना चाहिए, कहीं बाहर नहीं जाना चाहिए। पहले तुमने क्या साधा, और अब फिर क्या साध लोगी?",
+   "en": "Daughter, do not be obstinate; you must not go anywhere outside. What did you achieve before, and what more will you achieve now?"
+  },
+  {
+   "n": 22,
+   "sa": "शरीरं कोमलं वत्से तपस्तु कठिनं महत् ।\nएतस्मात्तु त्वया कार्यं तपोऽत्र न बहिर्व्रज ॥",
+   "hi": "हे वत्से! तुम्हारा शरीर कोमल है और तपस्या अत्यंत कठोर है। इसलिए तुम्हें यहीं तपस्या करनी चाहिए, बाहर मत जाओ।",
+   "en": "Your body is tender, my child, and penance is very harsh. So you should perform your penance here; do not go away."
+  },
+  {
+   "n": 23,
+   "sa": "स्त्रीणां तपोवनगतिर्न श्रुता कामनार्थिनी ।\nतस्मात्त्वं पुत्रि मा कार्षीः तपोऽर्थं गमनं प्रति ॥",
+   "hi": "स्त्रियों का कामना-पूर्ति के लिए तपोवन जाना कभी नहीं सुना गया। इसलिए हे पुत्री, तुम तपस्या के लिए जाने का विचार मत करो।",
+   "en": "It has never been heard that women go to a forest of penance to fulfil a wish. Therefore, daughter, do not set out for penance."
+  },
+  {
+   "n": 24,
+   "sa": "इत्येवं बहुधा पुत्री तन्मात्रा विनिवारिता ।\nसंवदे न सुखं किञ्चिद्विनाराध्य महेश्वरम् ॥",
+   "hi": "इस प्रकार माता ने पुत्री को अनेक प्रकार से रोका। (पार्वती ने कहा,) महेश्वर की आराधना के बिना मुझे कुछ भी सुख नहीं मिलता।",
+   "en": "Thus the daughter was dissuaded by her mother in many ways. But she said: without worshipping Maheshvara, I find no happiness at all.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 25,
+   "sa": "तपोनिषिद्धा तपसे वनं गन्तुं च मेनया ।\nहेतुना तेन सोमेति नाम प्राप शिवा तदा ॥",
+   "hi": "तपस्या के लिए वन जाने से मेना द्वारा 'उ मा' (अरे, मत जाओ) कहकर रोके जाने के कारण उस समय शिवा को 'उमा' नाम प्राप्त हुआ।",
+   "en": "Because Mena forbade her, saying 'U ma' (O, do not), from going to the forest for penance, Shiva's consort then received the name Uma."
+  },
+  {
+   "n": 26,
+   "sa": "अथ तां दुःखितां ज्ञात्वा मेना शैलप्रिया शिवाम् ।\nनिदेशं सा ददौ तस्याः पार्वत्यास्तपसे मुने ॥",
+   "hi": "हे मुनि! फिर उन्हें दुखी जानकर पर्वतराज की प्रिया मेना ने पार्वती को तपस्या के लिए आज्ञा दे दी।",
+   "en": "Then, O sage, seeing her so distressed, Mena, the beloved of the mountain king, gave Parvati permission to perform penance."
+  },
+  {
+   "n": 27,
+   "sa": "मातुराज्ञां च सम्प्राप्य सुव्रता मुनिसत्तम ।\nततः स्वान्ते सुखं लेभे पार्वती स्मृतशङ्करा ॥",
+   "hi": "हे मुनिश्रेष्ठ! माता की आज्ञा पाकर उत्तम व्रत वाली पार्वती ने शंकर का स्मरण करते हुए अपने हृदय में सुख का अनुभव किया।",
+   "en": "O best of sages, having received her mother's permission, Parvati of firm vows, remembering Shankara, felt joy in her heart."
+  },
+  {
+   "n": 28,
+   "sa": "मातरं पितरं साथ प्रणिपत्य मुदा शिवा ।\nसखीभ्यां च शिवं स्मृत्वा तपस्तप्तुं समुद्गता ॥",
+   "hi": "तब शिवा ने प्रसन्नतापूर्वक माता और पिता को प्रणाम किया और शिव का स्मरण करके दोनों सखियों के साथ तपस्या करने निकल पड़ीं।",
+   "en": "Then Shiva joyfully bowed down to her mother and father and, remembering Shiva, set out with her two friends to perform penance."
+  },
+  {
+   "n": 29,
+   "sa": "हित्वा मतान्यनेकानि वस्त्राणि विविधानि च ।\nवल्कलानि धृतान्याशु मौञ्जीं बद्ध्वा तु शोभनाम् ॥",
+   "hi": "अपने प्रिय अनेक प्रकार के वस्त्रों को त्यागकर उन्होंने शीघ्र ही वल्कल धारण कर लिए और सुंदर मूँज की मेखला बाँध ली।",
+   "en": "Casting off the many garments of various kinds that she loved, she quickly put on garments of bark and tied on a fine girdle of munja grass."
+  },
+  {
+   "n": 30,
+   "sa": "हित्वा हारं तथा चर्म मृगस्य परमं धृतम् ।\nजगाम तपसे तत्र गङ्गावतरणं प्रति ॥",
+   "hi": "हार को त्यागकर उन्होंने उत्तम मृगचर्म धारण किया और तपस्या के लिए गंगावतरण की ओर चली गईं।",
+   "en": "Removing her necklace, she wore an excellent deerskin and went to Gangavatarana to perform penance."
+  },
+  {
+   "n": 31,
+   "sa": "शम्भुना कुर्वता ध्यानं यत्र दग्धो मनोभवः ।\nगङ्गावतरणो नाम प्रस्थो हिमवतःस च ॥",
+   "hi": "गंगावतरण नाम का वह हिमवान का शिखर-प्रदेश है, जहाँ ध्यान करते हुए शम्भु ने कामदेव को भस्म किया था।",
+   "en": "Gangavatarana is that tableland of Himavan where Shambhu, while engaged in meditation, burnt Kama to ashes."
+  },
+  {
+   "n": 32,
+   "sa": "हरशून्योऽथ ददृशे स प्रस्थो हिमभूभृतः ।\nकाल्या तत्रेत्य भोस्तात पार्वत्या जगदम्बया ॥",
+   "hi": "हे तात! वहाँ पहुँचकर जगदम्बा काली पार्वती ने हिमालय के उस शिखर-प्रदेश को हर से शून्य देखा।",
+   "en": "Arriving there, dear one, Kali Parvati, Mother of the world, saw that tableland of the snowy mountain empty of Hara."
+  },
+  {
+   "n": 33,
+   "sa": "यत्र स्थित्वा पुरा शम्भुः तप्तवान्दुस्तरं तपः ।\nतत्र क्षणं तु सा स्थित्वा बभूव विरहार्दिता ॥",
+   "hi": "जहाँ पहले शम्भु ने बैठकर कठिन तपस्या की थी, वहाँ क्षण भर ठहरकर वे विरह से पीड़ित हो उठीं।",
+   "en": "Standing for a moment where Shambhu had once performed his arduous penance, she was overcome by the pain of separation."
+  },
+  {
+   "n": 34,
+   "sa": "हा हरेति शिवा तत्र रुदन्ती सा गिरेः सुता ।\nविललापातिदुःखार्ता चिन्ताशोकसमन्विता ॥",
+   "hi": "वहाँ पर्वतपुत्री शिवा 'हा हर!' कहकर रोती हुई, अत्यंत दुख से पीड़ित, चिंता और शोक से भरकर विलाप करने लगीं।",
+   "en": "There the mountain's daughter Shiva, weeping and crying 'Alas, Hara!', lamented, deeply anguished and filled with worry and grief."
+  },
+  {
+   "n": 35,
+   "sa": "ततश्चिरेण सा मोहं धैर्यात्संस्तभ्य पार्वती ।\nनियमायाभवत्तत्र दीक्षिता हिमवत्सुता ॥",
+   "hi": "फिर बहुत देर बाद धैर्य से अपने मोह को रोककर हिमवान की पुत्री पार्वती ने वहाँ नियमों के पालन की दीक्षा ली।",
+   "en": "Then, after a long while, restraining her distress with fortitude, Parvati, daughter of Himavan, took initiation there for her observances."
+  },
+  {
+   "n": 36,
+   "sa": "तपश्चकार सा तत्र श‍ृङ्गितीर्थे महोत्तमे ।\nगौरीशिखर नामासीत्तत्तपःकरणाद्धि तत् ॥",
+   "hi": "उन्होंने वहाँ अत्यंत उत्तम शृंगितीर्थ में तपस्या की। उनके तप करने के कारण ही वह स्थान 'गौरीशिखर' कहलाया।",
+   "en": "She performed her penance there at the most excellent Shringi Tirtha; because of her penance that place came to be called Gauri Shikhara."
+  },
+  {
+   "n": 37,
+   "sa": "सुन्दराश्च द्रुमास्तत्र पवित्राश्शिवया मुने ।\nआरोपिताः परीक्षार्थं तपसः फलभागिनः ॥",
+   "hi": "हे मुनि! शिवा ने वहाँ सुंदर और पवित्र वृक्ष लगाए, जो उनकी तपस्या की परीक्षा के लिए थे और उसके फल के भागी थे।",
+   "en": "O sage, Shiva planted beautiful and sacred trees there, as a test of her penance and as sharers in its fruit."
+  },
+  {
+   "n": 38,
+   "sa": "भूभिशुद्धिं ततः कृत्वा वेदीं निर्माय सुन्दरी ।\nतथा तपःसमारब्धं मुनीनामपि दुष्करम् ॥",
+   "hi": "फिर भूमि की शुद्धि करके और वेदी बनाकर उस सुंदरी ने ऐसी तपस्या आरंभ की जो मुनियों के लिए भी कठिन थी।",
+   "en": "Then, purifying the ground and building an altar, the beautiful one began a penance difficult even for sages."
+  },
+  {
+   "n": 39,
+   "sa": "विगृह्य मनसा सर्वाणीन्द्रियाणि सहाशु सा ।\nसमुपस्थानिके तत्र चकार परमं तपः ॥",
+   "hi": "उन्होंने मन से सभी इंद्रियों को शीघ्र वश में करके वहाँ समीप ही परम तपस्या की।",
+   "en": "Swiftly restraining all her senses with her mind, she performed supreme penance there, close by that spot."
+  },
+  {
+   "n": 40,
+   "sa": "ग्रीष्मे च परितो वह्निं प्रज्वलन्तं दिवानिशम् ।\nकृत्वा तस्थौ च तन्मध्ये सततं जपती मनुम् ॥",
+   "hi": "ग्रीष्म ऋतु में वे चारों ओर दिन-रात प्रज्वलित अग्नि जलाकर उसके बीच खड़ी रहतीं और निरंतर मंत्र जपती रहतीं।",
+   "en": "In summer she kept fires blazing all around her day and night and stood in their midst, continually repeating the mantra."
+  },
+  {
+   "n": 41,
+   "sa": "सततं चैव वर्षासु स्थण्डिले सुस्थिरासना ।\nशिलापृष्ठे च संसिक्ता बभूव जलधारया ॥",
+   "hi": "वर्षा ऋतु में वे निरंतर खुली भूमि पर एक शिला पर स्थिर आसन में बैठी रहतीं और जलधाराओं से भीगती रहतीं।",
+   "en": "In the rainy season she sat continually on the bare ground, firm in her posture upon a rock, drenched by streams of rain."
+  },
+  {
+   "n": 42,
+   "sa": "शीते जलान्तरे शश्वत्तस्थौ सा भक्तितत्परा ।\nअनाहारातपत्तत्र नीहारेषु निशासु च ॥",
+   "hi": "शीत ऋतु में भक्ति में लीन वे सदा जल के भीतर खड़ी रहीं। वहाँ हिमपात में और रातों में भी वे निराहार रहकर तप करती रहीं।",
+   "en": "In winter, intent on devotion, she stood constantly in water; without food she practised penance there through the frosts and the nights."
+  },
+  {
+   "n": 43,
+   "sa": "एवं तपः प्रकुर्वाणा पञ्चाक्षरजपे रता ।\nदध्यौ शिवं शिवा तत्र सर्वकामफलप्रदम् ॥",
+   "hi": "इस प्रकार तपस्या करती हुई और पंचाक्षर जप में लीन शिवा वहाँ सब कामनाओं का फल देने वाले शिव का ध्यान करती रहीं।",
+   "en": "Thus performing penance and absorbed in repeating the five-syllable mantra, Shiva meditated there on Shiva, giver of the fruit of all desires."
+  },
+  {
+   "n": 44,
+   "sa": "स्वारोपितान् शुभान्वृक्षान्सखीभिस्सिञ्चती मुदा ।\nप्रत्यहं सावकाशे सा तत्रातिथ्यमकल्पयत् ॥",
+   "hi": "वे सखियों के साथ अपने लगाए हुए सुंदर वृक्षों को प्रसन्नतापूर्वक सींचतीं, और प्रतिदिन अवकाश के समय वहाँ अतिथि-सत्कार करतीं।",
+   "en": "With her friends she joyfully watered the lovely trees she had planted, and every day, in her free time, she extended hospitality to guests there."
+  },
+  {
+   "n": 45,
+   "sa": "वातश्चैव तथा शीतवृष्टिश्च विविधा तथा ।\nदुस्सहोऽपि तथा घर्मस्तया सेहे सुचित्तया ॥",
+   "hi": "वायु, अनेक प्रकार की ठंड और वर्षा, तथा असहनीय गर्मी भी उन्होंने दृढ़ मन से सह ली।",
+   "en": "Wind, cold and rains of every kind, and even unbearable heat, she endured with a steadfast mind."
+  },
+  {
+   "n": 46,
+   "sa": "दुःखं च विविधं तत्र गणितं न तयागतम् ।\nकेवलं मन आधाय शिवे सासीत्स्थिता मुने ॥",
+   "hi": "हे मुनि! वहाँ आए अनेक प्रकार के कष्टों को उन्होंने कुछ नहीं गिना। केवल शिव में मन लगाकर वे स्थित रहीं।",
+   "en": "The many hardships that came upon her there she did not count, O sage; she remained there with her mind fixed on Shiva alone."
+  },
+  {
+   "n": 47,
+   "sa": "प्रथमं फलभोगेन द्वितीयं पर्णभोजनैः ।\nतपः प्रकुर्वती देवी क्रमान्निन्येऽमिताः समाः ॥",
+   "hi": "पहले फल खाकर, फिर पत्ते खाकर तपस्या करती हुई देवी ने क्रम से असंख्य वर्ष बिता दिए।",
+   "en": "First living on fruits and then on leaves, the goddess, performing penance, passed countless years in succession."
+  },
+  {
+   "n": 48,
+   "sa": "ततः पर्णान्यपि शिवा निरस्य हिमवत्सुता ।\nनिराहाराभवद्देवी तपश्चरणसंरता ॥",
+   "hi": "फिर हिमवान की पुत्री देवी शिवा पत्तों को भी त्यागकर निराहार हो गईं और तपस्या में पूरी तरह लीन रहीं।",
+   "en": "Then Shiva, the goddess and daughter of Himavan, gave up even leaves and lived without food, wholly devoted to her austerities."
+  },
+  {
+   "n": 49,
+   "sa": "आहारे त्यक्तपर्णाभूद्यस्माद्धिमवतः सुता ।\nतेन देवैरपर्णेति कथिता नामतः शिवा ॥",
+   "hi": "क्योंकि हिमवान की पुत्री ने आहार में पत्तों को भी त्याग दिया था, इसलिए देवताओं ने शिवा को 'अपर्णा' नाम से पुकारा।",
+   "en": "Because the daughter of Himavan gave up even leaves as food, the gods called Shiva by the name Aparna."
+  },
+  {
+   "n": 50,
+   "sa": "एकपादस्थिता सासीच्छिवं संस्मृत्य पार्वती ।\nपञ्चाक्षरं जपन्ती च मनुं तेपे तपो महत् ॥",
+   "hi": "पार्वती शिव का स्मरण करती हुई एक पैर पर खड़ी रहीं, और पंचाक्षर मंत्र का जप करती हुई उन्होंने महान तपस्या की।",
+   "en": "Parvati stood on one foot, remembering Shiva, and repeating the five-syllable mantra she performed great penance."
+  },
+  {
+   "n": 51,
+   "sa": "चीरवल्कलसंवीता जटासङ्घातधारिणी ।\nशिवचिन्तनसंसक्ता जिगाय तपसा मुनीन् ॥",
+   "hi": "चीर और वल्कल पहने, जटाओं का समूह धारण किए, शिव के चिंतन में लीन रहकर उन्होंने तपस्या से मुनियों को भी जीत लिया।",
+   "en": "Clad in rags and bark, wearing a mass of matted locks, and absorbed in contemplating Shiva, she surpassed even the sages in penance."
+  },
+  {
+   "n": 52,
+   "sa": "एवं तस्यास्तपस्यन्त्या चिन्तयन्त्या महेश्वरम् ।\nत्रीणि वर्षसहस्राणि जग्मुः काल्यास्तपोवने ॥",
+   "hi": "इस प्रकार महेश्वर का चिंतन करते हुए तपस्या करने वाली काली के तपोवन में तीन हज़ार वर्ष बीत गए।",
+   "en": "Thus, as Kali performed penance meditating on Maheshvara, three thousand years passed in the forest of penance."
+  },
+  {
+   "n": 53,
+   "sa": "षष्टिवर्षसहस्राणि यत्र तेपे तपो हरः ।\nतत्र क्षणमथोषित्वा चिन्तयामास सा शिवा ॥",
+   "hi": "जहाँ हर ने साठ हज़ार वर्ष तक तपस्या की थी, वहाँ क्षण भर रहकर शिवा ने विचार किया:",
+   "en": "Staying for a moment at the place where Hara had performed penance for sixty thousand years, Shiva reflected:"
+  },
+  {
+   "n": 54,
+   "sa": "नियमस्थां महादेव किं मां जानासि नाधुना ।\nयेनाहं सुचिरं तेन नानुयाता तपोरता ॥",
+   "hi": "हे महादेव! क्या आप नियम में स्थित मुझे अब नहीं जानते, जो तपस्या में लीन होने पर भी इतने लंबे समय से आप मेरे पास नहीं आए?",
+   "en": "O Mahadeva, do you not know me now, steadfast in my vows, that you have not come to me for so long while I am absorbed in penance?"
+  },
+  {
+   "n": 55,
+   "sa": "लोके वेदे च गिरिशो मुनिभिर्गीयते सदा ।\nशङ्करः स हि सर्वज्ञः सर्वात्मा सर्वदर्शनः ॥",
+   "hi": "लोक और वेद में मुनि सदा गिरिश का गुणगान करते हैं कि वे शंकर सर्वज्ञ, सबकी आत्मा और सब कुछ देखने वाले हैं,",
+   "en": "In the world and in the Vedas, the sages ever sing of Girisha: that Shankara is all-knowing, the Self of all, the seer of all,"
+  },
+  {
+   "n": 56,
+   "sa": "सर्वभूतिप्रदो देवः सर्वभावानुभावनः ।\nभक्ताभीष्टप्रदो नित्यं सर्वक्लेशनिवारणः ॥",
+   "hi": "सब प्रकार का ऐश्वर्य देने वाले देव, सबके भावों को जानने वाले, सदा भक्तों के मनोरथ पूरे करने वाले और सब क्लेशों को दूर करने वाले हैं।",
+   "en": "the god who bestows all prosperity, who knows every heart's feeling, who always grants his devotees' wishes and removes all afflictions."
+  },
+  {
+   "n": 57,
+   "sa": "सर्वकामान्परित्यज्य यदि चाहं वृषध्वजे ।\nअनुरक्ता तदा सोऽत्र सम्प्रसीदतु शङ्करः ॥",
+   "hi": "यदि मैं सब कामनाओं को त्यागकर वृषध्वज में अनुरक्त हूँ, तो वे शंकर यहाँ प्रसन्न हों।",
+   "en": "If, renouncing all desires, I am truly devoted to the bull-bannered lord, then may Shankara be pleased with me here."
+  },
+  {
+   "n": 58,
+   "sa": "यदि नारदतन्त्रोक्तमन्त्रो जप्तः शराक्षरः ।\nसुभक्त्या विधिना नित्यं सम्प्रसीदतु शङ्करः ॥",
+   "hi": "यदि नारद द्वारा बताए गए तंत्र में कहा गया पंचाक्षर मंत्र मैंने उत्तम भक्ति से विधिपूर्वक नित्य जपा है, तो शंकर प्रसन्न हों।",
+   "en": "If I have chanted daily, with true devotion and in the prescribed manner, the five-syllable mantra taught in Narada's tantra, then may Shankara be pleased."
+  },
+  {
+   "n": 59,
+   "sa": "यदि भक्त्या शिवस्याहं निर्विकारा यथोदितम् ।\nसर्वेश्वरस्य चात्यन्तं सम्प्रसीदतु शङ्करः ॥",
+   "hi": "यदि मैं जैसा कहा गया है, उसके अनुसार सर्वेश्वर शिव की भक्ति में पूर्णतः निर्विकार हूँ, तो शंकर भली-भाँति प्रसन्न हों।",
+   "en": "If, as has been taught, I am wholly unwavering in devotion to Shiva, the lord of all, then may Shankara be fully pleased."
+  },
+  {
+   "n": 60,
+   "sa": "एवं चिन्तयती नित्यं तेपे सा सुचिरं तपः ।\nअधोमुखी निर्विकारा जटावल्कलधारिणी ॥",
+   "hi": "इस प्रकार सदा चिंतन करती हुई, नीचे मुख किए, निर्विकार, जटा और वल्कल धारण किए उन्होंने बहुत लंबे समय तक तपस्या की।",
+   "en": "Ever reflecting thus, with her face lowered, unshaken, wearing matted locks and bark, she performed penance for a very long time."
+  },
+  {
+   "n": 61,
+   "sa": "तथा तया तपस्तप्तं मुनीनामपि दुष्करम् ।\nस्मृत्वा च पुरुषास्तत्र परमं विस्मयं गताः ॥",
+   "hi": "उनके द्वारा की गई मुनियों के लिए भी दुष्कर ऐसी तपस्या का स्मरण करके वहाँ के लोग अत्यंत विस्मित हो गए।",
+   "en": "Recalling the penance she had performed, difficult even for sages, people there were filled with the greatest wonder."
+  },
+  {
+   "n": 62,
+   "sa": "तत्तपोदर्शनार्थं हि समाजग्मुश्च तेऽखिलाः ।\nधन्यान्निजान्मन्यमाना जगदुश्चेति सम्मताः ॥",
+   "hi": "वे सब उस तपस्या को देखने के लिए वहाँ आए और स्वयं को धन्य मानते हुए एकमत होकर बोले:",
+   "en": "All of them came there to behold that penance, and, deeming themselves blessed, they said in agreement:"
+  },
+  {
+   "n": 63,
+   "sa": "महतां धर्मवृद्धेषु गमनं श्रेय उच्यते ।\nप्रमाणं तपसो नास्ति मान्यो धर्मःसदा बुधैः ॥",
+   "hi": "धर्म में बढ़े हुए महान जनों के पास जाना कल्याणकारी कहा गया है। तपस्या का कोई माप नहीं है; बुद्धिमानों को सदा धर्म का आदर करना चाहिए।",
+   "en": "It is said to be good to go to those who are great and advanced in dharma. Penance has no measure; dharma is always to be honoured by the wise."
+  },
+  {
+   "n": 64,
+   "sa": "श्रुत्वा दृष्ट्वा तपोऽस्यास्तु किमन्यैः क्रियते तपः ।\nअस्मात्तपोऽधिकं लोके न भूतं न भविष्यति ॥",
+   "hi": "इनकी तपस्या सुनकर और देखकर दूसरों की तपस्या का क्या मूल्य? संसार में इससे बढ़कर तपस्या न हुई है, न होगी।",
+   "en": "Having heard of and seen her penance, what is the penance done by others? Penance greater than this has never been in the world, nor will it ever be."
+  },
+  {
+   "n": 65,
+   "sa": "जल्पन्त इति ते सर्वे सुप्रशस्य शिवातपः ।\nजग्मुः स्वं धाम मुदिताः कठिनाङ्गाश्च ये ह्यपि ॥",
+   "hi": "इस प्रकार कहते हुए वे सब, जिनमें कठोर शरीर वाले तपस्वी भी थे, शिवा की तपस्या की भरपूर प्रशंसा करके प्रसन्न होकर अपने-अपने धाम चले गए।",
+   "en": "Speaking thus and greatly praising Shiva's penance, all of them, even those of hardened bodies, returned joyfully to their own abodes."
+  },
+  {
+   "n": 66,
+   "sa": "अन्यच्छृणु महर्षे त्वं प्रभावं तपसोऽधुना ।\nपार्वत्या जगदम्बायाः पराश्चर्यकरं महत् ॥",
+   "hi": "हे महर्षि! अब जगदम्बा पार्वती की तपस्या का एक और महान तथा परम आश्चर्यजनक प्रभाव सुनो।",
+   "en": "Now hear, O great sage, another great and supremely wondrous effect of the penance of Parvati, Mother of the world."
+  },
+  {
+   "n": 67,
+   "sa": "तदाश्रमगता ये च स्वभावेन विरोधिनः ।\nतेऽप्यासँस्तत्प्रभावेण विरोधरहितास्तदा ॥",
+   "hi": "उनके आश्रम में आए जो जीव स्वभाव से परस्पर विरोधी थे, वे भी उस तपस्या के प्रभाव से तब विरोध-रहित हो गए।",
+   "en": "Those creatures that came to her hermitage and were by nature hostile to one another became free of enmity by the power of her penance."
+  },
+  {
+   "n": 68,
+   "sa": "सिंहा गावश्च सततं रागादिदोषसंयुताः ।\nतन्महिम्ना च ते तत्र नाबाधन्त परस्परम् ॥",
+   "hi": "सिंह और गायें, जो सदा राग आदि दोषों से युक्त रहते हैं, उनकी महिमा से वहाँ एक-दूसरे को नहीं सताते थे।",
+   "en": "Lions and cows, ever subject to passion and other such faults, did not harm one another there, by the greatness of her penance."
+  },
+  {
+   "n": 69,
+   "sa": "अथान्ये च मुनिश्रेष्ठ मार्जारा मूषकादयः ।\nनिसर्गाद्वैरिणो यत्र विक्रियन्ते स्म न क्वचित् ॥",
+   "hi": "हे मुनिश्रेष्ठ! और बिल्ली, चूहे आदि अन्य जीव, जो स्वभाव से शत्रु हैं, वहाँ कभी विकार को प्राप्त नहीं होते थे।",
+   "en": "And other creatures too, O best of sages, such as cats and mice, natural enemies, never turned hostile there."
+  },
+  {
+   "n": 70,
+   "sa": "वृक्षाश्च सफलास्तत्र तृणानि विविधानि च ।\nपुष्पाणि च विचित्राणि तत्रासन्मुनिसत्तम ॥",
+   "hi": "हे मुनिश्रेष्ठ! वहाँ वृक्ष फलों से लदे थे, अनेक प्रकार की घास थी और विचित्र पुष्प खिले थे।",
+   "en": "The trees there were laden with fruit, there were grasses of many kinds, and wondrous flowers bloomed there, O best of sages."
+  },
+  {
+   "n": 71,
+   "sa": "तद्वनं च तदा सर्वं कैलासेनोपमान्वितम् ।\nजातं च तपसस्तस्याः सिद्धिरूपमभूत्तदा ॥",
+   "hi": "तब वह पूरा वन कैलास के समान हो गया, और वह उनकी तपस्या की सिद्धि का साक्षात रूप बन गया।",
+   "en": "That entire forest then became like Kailasa, and it became the very embodiment of the fulfilment of her penance."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

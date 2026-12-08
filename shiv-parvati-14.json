@@ -1,0 +1,297 @@
+{
+ "chapter": 14,
+ "title_sa": "तारकवज्राङ्गयोरुपत्तिस्तत्तपोवर्णनञ्च",
+ "title_hi": "तारक और वज्रांग की उत्पत्ति तथा तप",
+ "title_en": "Origin of Taraka and Vajranga's Penance",
+ "summary_hi": "नारद के पूछने पर ब्रह्मा तारकासुर की उत्पत्ति की कथा आरम्भ करते हैं। दिति के पुत्र हिरण्यकशिपु और हिरण्याक्ष विष्णु द्वारा मारे जाते हैं। इन्द्र दिति के गर्भ को काटता है, जिससे मरुद्गण उत्पन्न होते हैं। फिर दिति कठोर तप करके वज्रांग को जन्म देती है, जो माता की आज्ञा से इन्द्र को बंदी बनाता है। ब्रह्मा और कश्यप के कहने पर वह देवताओं को छोड़ देता है और सात्त्विक भाव अपनाता है। ब्रह्मा उसे वरांगी नामक पत्नी देते हैं। वरांगी देवताओं को पीड़ा देने वाला पुत्र माँगती है। धर्मसंकट में पड़कर वज्रांग तप करता है और ब्रह्मा से वैसे पुत्र का वर पाता है।",
+ "summary_en": "At Narada's request, Brahma begins the story of Tarakasura's origin. Diti's sons Hiranyakashipu and Hiranyaksha are slain by Vishnu. Indra cuts Diti's unborn child, which becomes the Maruts. Diti then performs a long penance and gives birth to Vajranga, who at his mother's command captures Indra. At the urging of Brahma and Kashyapa he releases the gods and adopts a sattvic disposition. Brahma gives him a wife, Varangi, who asks for a son who will trouble the gods. Caught in a moral dilemma, Vajranga performs penance and receives from Brahma the boon of such a son.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "विष्णुशिष्य महाशैव सम्यगुक्तं त्वया विधे ।\nचरितं परमं ह्येतच्छिवायाश्च शिवस्य च ॥",
+   "hi": "हे विष्णु के शिष्य, हे महान शिवभक्त, हे विधाता! आपने शिवा और शिव का यह परम चरित्र भली-भाँति सुनाया है।",
+   "en": "O disciple of Vishnu, great devotee of Shiva, O Creator, you have narrated well this supreme story of Shivaa and Shiva.",
+   "speaker_sa": "नारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 2,
+   "sa": "कस्तारकासुरो ब्रह्मन्येन देवाः प्रपीडिताः ।\nकस्य पुत्रस्य वै ब्रूहि तत्कथां च शिवाश्रयाम् ॥",
+   "hi": "हे ब्रह्मन्! वह तारकासुर कौन था, जिसने देवताओं को अत्यधिक पीड़ित किया? वह किसका पुत्र था? यह बताइए और शिव से सम्बन्धित उसकी कथा भी सुनाइए।",
+   "en": "O Brahman, who was Tarakasura, by whom the gods were so greatly oppressed? Whose son was he? Tell me, and also his story connected with Shiva."
+  },
+  {
+   "n": 3,
+   "sa": "भस्मीचकार स कथं शङ्करश्च स्मरं वशी ।\nतदपि ब्रूहि सुप्रीत्याऽद्भुतं तच्चरितं विभोः ॥",
+   "hi": "जितेन्द्रिय शंकर ने कामदेव को कैसे भस्म किया? प्रभु का वह अद्भुत चरित्र भी प्रेमपूर्वक कहिए।",
+   "en": "How did the self-controlled Shankara burn Kama to ashes? Tell me that too with great affection, that wondrous deed of the Lord."
+  },
+  {
+   "n": 4,
+   "sa": "कथं शिवा तपोऽत्युग्रं चकार सुखहेतवे ।\nकथं प्राप पतिं शम्भुमादिशक्तिर्जगत्परा ॥",
+   "hi": "शिवा ने सुख के लिए अत्यन्त उग्र तप कैसे किया? जगत् से परे आदिशक्ति ने शम्भु को पति के रूप में कैसे प्राप्त किया?",
+   "en": "How did Shivaa perform such extremely severe penance for the sake of happiness? How did the primordial Shakti, supreme beyond the world, obtain Shambhu as her husband?"
+  },
+  {
+   "n": 5,
+   "sa": "एतत्सर्वमशेषेण विशेषेण महाबुध ।\nब्रूहि मे श्रद्दधानाय स्वपुत्राय शिवात्मने ॥",
+   "hi": "हे महाज्ञानी! यह सब पूर्ण रूप से और विस्तारपूर्वक मुझ श्रद्धालु, शिवभक्त, अपने पुत्र को बताइए।",
+   "en": "O greatly wise one, tell all this completely and in detail to me, your faithful son, devoted to Shiva."
+  },
+  {
+   "n": 6,
+   "sa": "पुत्रवर्य महाप्राज्ञ सुरर्षे शंसितव्रत ।\nवच्म्यहं शङ्करं स्मृत्वा सर्वं तच्चरितं श‍ृणु ॥",
+   "hi": "हे श्रेष्ठ पुत्र, हे महाप्राज्ञ, हे प्रशंसनीय व्रत वाले देवर्षि! मैं शंकर का स्मरण करके वह सारा चरित्र कहता हूँ, सुनो।",
+   "en": "O best of sons, very wise one, divine sage of praiseworthy vows, remembering Shankara I shall tell the whole story; listen.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 7,
+   "sa": "प्रथमं तारकस्यैव भवं संश‍ृणु नारद ।\nयद्वधार्थं महायत्नः कृतो देवैः शिवाश्रयैः ॥",
+   "hi": "हे नारद! पहले तारक की उत्पत्ति सुनो, जिसके वध के लिए शिव के आश्रित देवताओं ने महान प्रयत्न किया था।",
+   "en": "O Narada, first hear of the origin of Taraka, for whose slaying the gods, who had taken refuge in Shiva, made great efforts."
+  },
+  {
+   "n": 8,
+   "sa": "मम पुत्रो मरीचिर्यः कश्यपस्तस्य चात्मजः ।\nत्रयोदशमितास्तस्य स्त्रियो दक्षसुताश्च याः ॥",
+   "hi": "मेरे पुत्र मरीचि हैं और उनके पुत्र कश्यप हैं। कश्यप की तेरह पत्नियाँ थीं, जो दक्ष की पुत्रियाँ थीं।",
+   "en": "My son is Marichi, and his son is Kashyapa. Kashyapa had thirteen wives, who were daughters of Daksha."
+  },
+  {
+   "n": 9,
+   "sa": "दितिर्ज्येष्ठा च तत्स्त्री हि सुषुवे सा सुतद्वयम् ।\nहिरण्यकशिपुर्ज्येष्ठो हिरण्याक्षोऽनुजस्ततः ॥",
+   "hi": "उनकी पत्नियों में सबसे बड़ी दिति थी। उसने दो पुत्रों को जन्म दिया — बड़ा हिरण्यकशिपु और उसके बाद छोटा हिरण्याक्ष।",
+   "en": "Diti was the eldest of his wives. She bore two sons: Hiranyakashipu the elder, and after him Hiranyaksha the younger."
+  },
+  {
+   "n": 10,
+   "sa": "तौ हतौ विष्णुना दैत्यौ नृसिंहक्रोडरूपतः ।\nसुदुःखदौ ततो देवाः सुखमापुश्च निर्भयाः ॥",
+   "hi": "अत्यन्त दुःख देने वाले उन दोनों दैत्यों को विष्णु ने नृसिंह और वराह रूप धारण करके मार डाला। तब देवता निर्भय होकर सुखी हुए।",
+   "en": "Those two daityas, who caused great suffering, were slain by Vishnu in the forms of Narasimha and the Boar. Then the gods became fearless and happy."
+  },
+  {
+   "n": 11,
+   "sa": "दितिश्च दुःखितासीत्सा कश्यपं शरणं गता ।\nपुनःसंसेव्य तं भक्त्या गर्भमाधत्त सुव्रता ॥",
+   "hi": "दिति दुःखी हुई और कश्यप की शरण में गई। उत्तम व्रत वाली उसने भक्तिपूर्वक उनकी फिर से सेवा करके गर्भ धारण किया।",
+   "en": "Diti was grief-stricken and went to Kashyapa for refuge. Serving him again with devotion, she of good vows conceived a child."
+  },
+  {
+   "n": 12,
+   "sa": "तद्विज्ञाय महेन्द्रोऽपि लब्धच्छिद्रो महोद्यमी ।\nतद्गर्भं व्यच्छिनत्तत्र प्रविश्य पविना मुहुः ॥",
+   "hi": "यह जानकर महान उद्यमी महेन्द्र ने अवसर पाकर उसके भीतर प्रवेश किया और वज्र से उस गर्भ को बार-बार काट डाला।",
+   "en": "Learning this, the ever-enterprising great Indra, finding an opening, entered her and cut that unborn child again and again with his thunderbolt."
+  },
+  {
+   "n": 13,
+   "sa": "तद्व्रतस्य प्रभावेण न तद्गर्भो ममार ह ।\nस्वपन्त्या दैवयोगेन सप्त सप्ताभवन्सुताः ॥",
+   "hi": "उसके व्रत के प्रभाव से वह गर्भ नहीं मरा। सोती हुई दिति के उस गर्भ से दैवयोग से सात-सात पुत्र (उनचास) उत्पन्न हुए।",
+   "en": "By the power of her vow the child did not die. As she slept, by destiny, it became seven times seven sons."
+  },
+  {
+   "n": 14,
+   "sa": "देवा आसन्सुतास्ते च नामतो मरुतोऽखिलाः ।\nस्वर्गं ययुस्तदेन्द्रेण देवराजात्मसात्कृताः ॥",
+   "hi": "वे सभी पुत्र देवता हुए और मरुत नाम से प्रसिद्ध हुए। देवराज इन्द्र ने उन्हें अपना बना लिया और वे स्वर्ग चले गए।",
+   "en": "Those sons all became gods, known by the name of Maruts. Indra, king of the gods, took them as his own, and they went to heaven."
+  },
+  {
+   "n": 15,
+   "sa": "पुनर्दितिः पतिं भेजेऽनुतप्ता निजकर्मतः ।\nचकार सुप्रसन्नं तं मुनिं परमसेवया ॥",
+   "hi": "तब अपने कर्म से पछताती हुई दिति फिर पति के पास गई और परम सेवा से उस मुनि को अत्यन्त प्रसन्न किया।",
+   "en": "Then Diti, repenting of her own deed, again approached her husband and pleased that sage greatly by her devoted service."
+  },
+  {
+   "n": 16,
+   "sa": "तपः कुरु शुचिर्भूत्वा ब्रह्मणश्चायुतं समाः ।\nचेद्भविष्यति तत्पूर्वं भविता ते सुतस्तदा ॥",
+   "hi": "पवित्र होकर ब्रह्मा के दस हज़ार वर्षों तक तप करो। यदि वह पूरा हो गया, तो तुम्हें पुत्र प्राप्त होगा।",
+   "en": "Become pure and perform penance for ten thousand years of Brahma. If that is completed, then you shall have a son.",
+   "speaker_sa": "कश्यप उवाच",
+   "speaker_hi": "कश्यप ने कहा",
+   "speaker_en": "Kashyapa said"
+  },
+  {
+   "n": 17,
+   "sa": "तथा दित्या कृतं पूर्णं तत्तपः श्रद्धया मुने ।\nततः पत्युः प्राप्य गर्भं सुषुवे तादृशं सुतम् ॥",
+   "hi": "हे मुने! दिति ने श्रद्धापूर्वक वह तप पूरा किया। तब पति से गर्भ प्राप्त करके उसने वैसे ही पुत्र को जन्म दिया।",
+   "en": "O sage, Diti completed that penance with faith. Then, conceiving from her husband, she gave birth to just such a son."
+  },
+  {
+   "n": 18,
+   "sa": "वज्राङ्गनामा सोऽभूद्वै दितिपुत्रोऽमरोपमः ।\nनामतुल्यतनुर्वीरः सुप्रताप्युद्भवाद्बली ॥",
+   "hi": "दिति का वह पुत्र वज्रांग नाम से प्रसिद्ध हुआ, जो देवताओं के समान था। उसका शरीर नाम के अनुरूप वज्र जैसा था; वह वीर, अत्यन्त प्रतापी और जन्म से ही बलवान था।",
+   "en": "That son of Diti was named Vajranga, and he was like an immortal. His body matched his name, hard as adamant; he was heroic, glorious, and mighty from birth."
+  },
+  {
+   "n": 19,
+   "sa": "जननीशासनात्सद्यः स सुतो निर्जराधिपम् ।\nबलाद्धृत्वा ददौ दण्डं विविधं निर्जरानपि ॥",
+   "hi": "माता की आज्ञा से उस पुत्र ने तुरन्त देवताओं के स्वामी इन्द्र को बलपूर्वक पकड़ लिया और देवताओं को भी नाना प्रकार के दण्ड दिए।",
+   "en": "At his mother's command, that son at once seized by force the lord of the gods, and inflicted various punishments on the gods as well."
+  },
+  {
+   "n": 20,
+   "sa": "दितिः सुखमतीवाप दृष्ट्वा शक्रादिदुर्दशाम् ।\nअमरा अपि शक्राद्या जग्मुर्दुःखं स्वकर्मतः ॥",
+   "hi": "इन्द्र आदि की दुर्दशा देखकर दिति को अत्यन्त सुख मिला। इन्द्र आदि देवता भी अपने ही कर्म के कारण दुःख को प्राप्त हुए।",
+   "en": "Seeing the plight of Indra and the others, Diti felt immense joy. Indra and the other immortals suffered because of their own deeds."
+  },
+  {
+   "n": 21,
+   "sa": "तदाहं कश्यपेनाशु तत्रागत्य सुसामगीः ।\nदेवानत्याजयंस्तस्मात्सदा देवहिते रतः ॥",
+   "hi": "तब सदा देवताओं के हित में लगा रहने वाला मैं कश्यप के साथ शीघ्र वहाँ आया और मधुर वचनों से समझाकर देवताओं को उससे छुड़वाया।",
+   "en": "Then I, ever devoted to the welfare of the gods, quickly came there with Kashyapa and, with conciliatory words, had the gods released from him."
+  },
+  {
+   "n": 22,
+   "sa": "देवान्मुक्त्वा स वज्राङ्गस्ततः प्रोवाच सादरम् ।\nशिवभक्तोऽतिशुद्धात्मा निर्विकारः प्रसन्नधीः ॥",
+   "hi": "देवताओं को छोड़कर वह वज्रांग आदरपूर्वक बोला। वह शिवभक्त, अत्यन्त शुद्ध हृदय वाला, विकाररहित और प्रसन्न बुद्धि वाला था।",
+   "en": "Having released the gods, Vajranga then spoke respectfully. He was a devotee of Shiva, very pure of soul, free of agitation, and serene of mind."
+  },
+  {
+   "n": 23,
+   "sa": "इन्द्रो दुष्टः प्रजाघाती मातुर्मे स्वार्थसाधकः ।\nस फलं प्राप्तवानद्य स्वराज्यं हि करोतु सः ॥",
+   "hi": "इन्द्र दुष्ट है, संतान का घातक है और मेरी माता के विरुद्ध अपना स्वार्थ साधने वाला है। आज उसे उसका फल मिल गया; अब वह अपना राज्य करे।",
+   "en": "Indra is wicked, a killer of offspring, who pursued his own ends against my mother. Today he has received the fruit of it; now let him rule his own kingdom.",
+   "speaker_sa": "वज्राङ्ग उवाच",
+   "speaker_hi": "वज्रांग ने कहा",
+   "speaker_en": "Vajranga said"
+  },
+  {
+   "n": 24,
+   "sa": "मातुराज्ञावशाद्ब्रह्मन्कृतमेतन्मयाखिलम् ।\nन मे भोगाभिलाषो वै कस्यचिद्भुवनस्य हि ॥",
+   "hi": "हे ब्रह्मन्! यह सब मैंने केवल माता की आज्ञा के वश होकर किया है। मुझे किसी भी लोक के भोग की इच्छा नहीं है।",
+   "en": "O Brahman, I did all this only in obedience to my mother's command. I have no desire to enjoy any world whatsoever."
+  },
+  {
+   "n": 25,
+   "sa": "तत्त्वसारं विधे ब्रूहि मह्यं वेदविदांवर ।\nयेन स्यां सुसुखी नित्यं निर्विकारः प्रसन्नधीः ॥",
+   "hi": "हे विधाता, हे वेदज्ञों में श्रेष्ठ! मुझे तत्त्व का सार बताइए, जिससे मैं सदा अत्यन्त सुखी, विकाररहित और प्रसन्न बुद्धि वाला रहूँ।",
+   "en": "O Creator, best among knowers of the Vedas, tell me the essence of truth, by which I may be ever happy, free of agitation, and serene of mind."
+  },
+  {
+   "n": 26,
+   "sa": "तच्छ्रुत्वाहं मुनेऽवोचं सात्त्विको भाव उच्यते ।\nतत्त्वसार इति प्रीत्या सृजाम्येकां वरां स्त्रियम् ॥",
+   "hi": "हे मुने! यह सुनकर मैंने कहा — सात्त्विक भाव ही तत्त्व का सार कहलाता है। फिर मैंने प्रेमपूर्वक एक श्रेष्ठ स्त्री की रचना की।",
+   "en": "Hearing this, O sage, I said: the sattvic disposition is called the essence of truth. Then, with affection, I created an excellent woman."
+  },
+  {
+   "n": 27,
+   "sa": "वराङ्गीं नाम तां दत्त्वा तस्मै दितिसुताय वै ।\nअयां स्वधाम सुप्रीतः कश्यपस्तत्पितापि च ॥",
+   "hi": "उसका नाम वरांगी रखकर मैंने उसे दिति के उस पुत्र को दे दिया और अत्यन्त प्रसन्न होकर अपने धाम चला गया; उसके पिता कश्यप भी चले गए।",
+   "en": "Naming her Varangi, I gave her to that son of Diti and, greatly pleased, went to my own abode; Kashyapa, his father, also departed."
+  },
+  {
+   "n": 28,
+   "sa": "ततो दैत्यः स वज्राङ्गः सात्त्विकं भावमाश्रितः ।\nआसुरं भावमुत्सृज्य निर्वैरः सुखमाप्तवान् ॥",
+   "hi": "तब वह दैत्य वज्रांग सात्त्विक भाव का आश्रय लेकर, आसुरी भाव को त्यागकर, वैररहित होकर सुख को प्राप्त हुआ।",
+   "en": "Then the daitya Vajranga, taking refuge in the sattvic disposition and abandoning the demonic one, became free of enmity and attained happiness."
+  },
+  {
+   "n": 29,
+   "sa": "न बभूव वराङ्ग्या हि हृदि भावोऽथ सात्त्विकः ।\nसकामा स्वपतिं भेजे श्रद्धया विविधं सती ॥",
+   "hi": "किन्तु वरांगी के हृदय में सात्त्विक भाव उत्पन्न नहीं हुआ। कामना से युक्त वह सती श्रद्धापूर्वक नाना प्रकार से अपने पति की सेवा करने लगी।",
+   "en": "But no sattvic feeling arose in Varangi's heart. Filled with desire, that faithful wife served her husband devotedly in many ways."
+  },
+  {
+   "n": 30,
+   "sa": "अथ तत्सेवनादाशु सन्तुष्टोऽभून्महाप्रभुः ।\nस वज्राङ्गः पतिस्तस्या उवाच वचनं तदा ॥",
+   "hi": "उसकी सेवा से उसका पति, वह महाप्रभु वज्रांग, शीघ्र ही संतुष्ट हो गया और तब उसने ये वचन कहे।",
+   "en": "Pleased by her service, her husband, the mighty lord Vajranga, was soon satisfied and then spoke these words."
+  },
+  {
+   "n": 31,
+   "sa": "किमिच्छसि प्रिये ब्रूहि किं ते मनसि वर्तते ।\nतच्छ्रुत्वानम्य तं प्राह सा पतिं स्वमनोरथम् ॥",
+   "hi": "प्रिये! तुम क्या चाहती हो, बताओ; तुम्हारे मन में क्या है? यह सुनकर उसने प्रणाम करके पति से अपनी मनोकामना कही।",
+   "en": "What do you wish, dear one? Tell me, what is in your mind? Hearing this, she bowed and told her husband the desire of her heart.",
+   "speaker_sa": "वज्राङ्ग्युवाच",
+   "speaker_hi": "वज्रांग ने कहा",
+   "speaker_en": "Vajranga said"
+  },
+  {
+   "n": 32,
+   "sa": "चेत् प्रसन्नोऽभवस्त्वं वै सुतं मे देहि सत्पते ।\nमहाबलं त्रिलोकस्य जेतारं हरिदुःखदम् ॥",
+   "hi": "हे सत्पते! यदि आप प्रसन्न हैं, तो मुझे ऐसा पुत्र दीजिए जो महाबलवान हो, तीनों लोकों को जीतने वाला हो और हरि को दुःख देने वाला हो।",
+   "en": "O noble husband, if you are pleased, give me a son of great might, a conqueror of the three worlds, who will bring grief to Hari.",
+   "speaker_sa": "वराङ्ग्युवाच",
+   "speaker_hi": "वरांगी ने कहा",
+   "speaker_en": "Varangi said"
+  },
+  {
+   "n": 33,
+   "sa": "इति श्रुत्वा प्रियावाक्यं विस्मितोऽभूत्स आकुलः ।\nउवाच हृदि स ज्ञानी सात्त्विको वैरवर्जितः ॥",
+   "hi": "प्रिया के ये वचन सुनकर वह विस्मित और व्याकुल हो गया। वह ज्ञानी, सात्त्विक और वैररहित दैत्य मन ही मन बोला —",
+   "en": "Hearing these words of his beloved, he was astonished and troubled. That wise one, sattvic and free of enmity, said within his heart:",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 34,
+   "sa": "प्रियेच्छति विरोधं वै सुरैर्मे न हि रोचते ।\nकिं कुर्यां हि क्व गच्छेयं कथं नश्येन्न मे पणः ॥",
+   "hi": "मेरी प्रिया देवताओं से विरोध चाहती है, पर यह मुझे अच्छा नहीं लगता। मैं क्या करूँ, कहाँ जाऊँ, किस प्रकार मेरा प्रण नष्ट न हो?",
+   "en": "My beloved desires enmity with the gods, but this does not please me. What shall I do, where shall I go, how may my vow not be broken?"
+  },
+  {
+   "n": 35,
+   "sa": "प्रियामनोरथश्चैव पूर्णः स्यात्त्रिजगद्भवेत् ।\nक्लेशयुङ्नितरां भूयो देवाश्च मुनयस्तथा ॥",
+   "hi": "यदि प्रिया की मनोकामना पूरी होती है, तो तीनों लोक फिर से अत्यन्त क्लेश में पड़ जाएँगे, और देवता तथा मुनि भी।",
+   "en": "If my beloved's wish is fulfilled, the three worlds will once again be gravely afflicted, and the gods and sages as well."
+  },
+  {
+   "n": 36,
+   "sa": "न पूर्णः स्यात्प्रियाकामस्तदा मे नरको भवेत् ।\nद्विधापि धर्महानिर्वै भवतीत्यनुशुश्रुवान् ॥",
+   "hi": "यदि प्रिया की कामना पूरी न हुई, तो मुझे नरक मिलेगा। दोनों ही प्रकार से धर्म की हानि होती है — ऐसा उसने सुन रखा था।",
+   "en": "If my beloved's desire is not fulfilled, then hell awaits me. Either way there is a loss of dharma — so he had heard."
+  },
+  {
+   "n": 37,
+   "sa": "वज्राङ्ग इत्थं बभ्राम स मुने धर्मसङ्कटे ।\nबलाबलं द्वयोस्तत्र विचिचिन्त च बुद्धितः ॥",
+   "hi": "हे मुने! इस प्रकार वज्रांग धर्मसंकट में पड़कर भटकता रहा और बुद्धि से दोनों पक्षों के बलाबल पर विचार करता रहा।",
+   "en": "Thus, O sage, Vajranga wavered in this dilemma of dharma, and weighed with his intellect the strength and weakness of both sides."
+  },
+  {
+   "n": 38,
+   "sa": "शिवेच्छया स हि मुने वाक्यं मेने स्त्रियो बुधः ।\nतथास्त्विति वचः प्राह प्रियां प्रति स दैत्यराट् ॥",
+   "hi": "हे मुने! शिव की इच्छा से उस बुद्धिमान ने स्त्री की बात मान ली, और उस दैत्यराज ने प्रिया से कहा — ऐसा ही हो।",
+   "en": "By Shiva's will, O sage, that wise one accepted his wife's words, and the king of daityas said to his beloved, 'So be it.'"
+  },
+  {
+   "n": 39,
+   "sa": "तदर्थमकरोत्तीव्रं तपोऽन्यद्दुष्करं स तु ।\nमां समुद्दिश्य सुप्रीत्या बहुवर्षं जितेन्द्रियः ॥",
+   "hi": "उसके लिए उस जितेन्द्रिय ने मुझे लक्ष्य करके अत्यन्त प्रेमपूर्वक बहुत वर्षों तक एक और तीव्र एवं दुष्कर तप किया।",
+   "en": "For that purpose, with his senses controlled, he performed another intense and arduous penance for many years, directed toward me with great devotion."
+  },
+  {
+   "n": 40,
+   "sa": "वरं दातुमगां तस्मै दृष्ट्वाहं तत्तपो महत् ।\nवरं ब्रूहि ह्यवोचं तं सुप्रसन्नेन चेतसा ॥",
+   "hi": "उसका वह महान तप देखकर मैं उसे वर देने गया और अत्यन्त प्रसन्न मन से उससे कहा — वर माँगो।",
+   "en": "Seeing his great penance, I went to grant him a boon and, with a most pleased mind, said to him, 'Ask for a boon.'"
+  },
+  {
+   "n": 41,
+   "sa": "वज्राङ्गस्तु तदा प्रीतं मां दृष्ट्वा खे स्थितं विभुम् ।\nसुप्रणम्य बहुस्तुत्वा वरं वव्रे प्रियाहितम् ॥",
+   "hi": "तब वज्रांग ने मुझ प्रभु को प्रसन्न होकर आकाश में स्थित देखा, भली-भाँति प्रणाम करके बहुत स्तुति की और प्रिया के हित का वर माँगा।",
+   "en": "Then Vajranga, seeing me, the Lord, pleased and standing in the sky, bowed deeply, offered much praise, and chose a boon for his beloved's good."
+  },
+  {
+   "n": 42,
+   "sa": "सुतं देहि स्वमातुर्मे महाहितकरं प्रभो ।\nमहाबलं सुप्रतापं सुसमर्थं तपोनिधिम् ॥",
+   "hi": "हे प्रभो! मुझे ऐसा पुत्र दीजिए जो मेरी माता का महान हित करने वाला हो, महाबलवान, अत्यन्त प्रतापी, समर्थ और तप का भण्डार हो।",
+   "en": "O Lord, grant me a son who will do great good to my mother — mighty, most glorious, highly capable, and a treasury of penance.",
+   "speaker_sa": "वज्राङ्ग उवाच",
+   "speaker_hi": "वज्रांग ने कहा",
+   "speaker_en": "Vajranga said"
+  },
+  {
+   "n": 43,
+   "sa": "इत्याकर्ण्य च तद्वाक्यं तथास्त्वित्यब्रवं मुने ।\nअयां स्वधाम तद्दत्त्वा विमनाः संस्मरच्छिवम् ॥",
+   "hi": "हे मुने! उसकी यह बात सुनकर मैंने कहा — ऐसा ही हो। वह वर देकर मैं उदास मन से शिव का स्मरण करता हुआ अपने धाम चला गया।",
+   "en": "O sage, hearing his words, I said, 'So be it.' Having granted that, I went to my abode with a troubled mind, remembering Shiva.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

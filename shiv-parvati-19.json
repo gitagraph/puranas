@@ -1,0 +1,372 @@
+{
+ "chapter": 19,
+ "title_sa": "शिवेन कामदेवविनाशः",
+ "title_hi": "शिव द्वारा कामदेव का दहन",
+ "title_en": "Shiva Burns Kamadeva",
+ "summary_hi": "तपस्या में विघ्न से विस्मित शिव चारों ओर देखते हैं और बाण चढ़ाए खड़े कामदेव को देखकर क्रुद्ध हो जाते हैं। काम का अमोघ अस्त्र निष्फल हो जाता है, और शिव के तीसरे नेत्र से निकली अग्नि उसे भस्म कर देती है। पार्वती अपने घर लौट जाती हैं, रति विलाप करती है, और देवता उसे भस्म सुरक्षित रखने को कहकर शिव से प्रार्थना करते हैं। शिव बताते हैं कि काम द्वापर में कृष्ण और रुक्मिणी के पुत्र प्रद्युम्न के रूप में जन्म लेगा, शम्बर का वध करके रति को पुनः प्राप्त करेगा, और वह शिव का गण बनकर विचरेगा। रति शिव द्वारा बताए गए नगर में जाकर उस समय की प्रतीक्षा करने लगती है।",
+ "summary_en": "Astonished at the disturbance of his meditation, Shiva looks around and, seeing Kama standing with bow drawn, grows angry. Kama's unfailing weapon proves futile, and fire from Shiva's third eye burns him to ashes. Parvati returns home, Rati laments, and the gods console her, telling her to keep some of the ash, then plead with Shiva. Shiva declares that Kama will be born as Pradyumna, son of Krishna and Rukmini, will slay Shambara and be reunited with Rati, and will also become one of Shiva's ganas. Rati goes to the appointed city to await that time.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "ब्रह्मन्विधे महाभाग किं जातं तदनन्तरम् ।\nकथय त्वं प्रसादेन तां कथां पापनाशिनीम् ॥",
+   "hi": "हे ब्रह्मन्, हे विधाता, हे महाभाग! उसके बाद क्या हुआ? कृपा करके वह पापों का नाश करने वाली कथा मुझे सुनाइए।",
+   "en": "O Brahma, O Creator, most fortunate one, what happened after that? Kindly tell me that story which destroys sin.",
+   "speaker_sa": "नारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 2,
+   "sa": "श्रूयतां सा कथा तात यज्जातं तदनन्तरम् ।\nतव स्नेहात्प्रवक्ष्यामि शिवलीलां मुदावहाम् ॥",
+   "hi": "हे तात, वह कथा सुनो कि उसके बाद क्या हुआ। तुम्हारे स्नेह के कारण मैं आनंद देने वाली शिव-लीला का वर्णन करूँगा।",
+   "en": "Listen, dear son, to the story of what happened after that. Out of affection for you I shall relate Shiva's joy-giving lila.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 3,
+   "sa": "धैर्यस्य व्यसनं दृष्ट्वा महायोगी महेश्वरः ।\nविचिचिन्त मनस्येवं विस्मितोऽति ततः परम् ॥",
+   "hi": "अपने धैर्य में विघ्न देखकर महायोगी महेश्वर अत्यंत विस्मित हुए और फिर मन में इस प्रकार विचार करने लगे।",
+   "en": "Seeing his composure disturbed, the great yogi Maheshwara was greatly astonished, and then reflected thus in his mind."
+  },
+  {
+   "n": 4,
+   "sa": "किमु विघ्नाः समुत्पन्नाः कुर्वतस्तप उत्तमम् ।\nकेन मे विकृतं चित्तं कृतमत्र कुकर्मिणा ॥",
+   "hi": "उत्तम तप करते हुए मेरे सामने ये विघ्न क्यों उत्पन्न हो गए? किस कुकर्मी ने यहाँ मेरे चित्त को विकृत कर दिया?",
+   "en": "Why have obstacles arisen while I perform supreme austerity? What evildoer has disturbed my mind here?",
+   "speaker_sa": "शिव उवाच",
+   "speaker_hi": "शिव ने कहा",
+   "speaker_en": "Shiva said"
+  },
+  {
+   "n": 5,
+   "sa": "कुवर्णनं मया प्रीत्या परस्त्र्युपरि वै कृतम् ।\nजातो धर्मविरोधोऽत्र श्रुतिसीमा विलङ्घिता ॥",
+   "hi": "मैंने प्रेमपूर्वक पराई स्त्री का अनुचित वर्णन किया है। यहाँ धर्म का विरोध हुआ है और वेदों की मर्यादा का उल्लंघन हो गया है।",
+   "en": "With fondness I have spoken improperly of another's woman. Dharma has been violated here, and the boundary set by the Vedas has been crossed."
+  },
+  {
+   "n": 6,
+   "sa": "विचिन्त्येत्थं महायोगी परमेशः सतां गतिः ।\nदिशो विलोकयामास परितः शङ्कितस्तदा ॥",
+   "hi": "इस प्रकार विचार करके सज्जनों के आश्रय, महायोगी परमेश्वर ने शंकित होकर चारों ओर सभी दिशाओं में देखा।",
+   "en": "Having reflected thus, the great yogi, the Supreme Lord, refuge of the virtuous, grew suspicious and looked around in every direction.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 7,
+   "sa": "वामभागे स्थितं कामं ददर्शाकृष्टबाणकम् ।\nस्वशरं क्षेप्तुकामं हि गर्वितं मूढचेतसम् ॥",
+   "hi": "उन्होंने अपने बाईं ओर कामदेव को खड़ा देखा, जो धनुष पर बाण खींचे हुए था और अपना बाण छोड़ने को उद्यत था—गर्व से भरा, मूढ़ बुद्धि वाला।",
+   "en": "On his left he saw Kama standing with his bow drawn, eager to loose his arrow, proud and deluded of mind."
+  },
+  {
+   "n": 8,
+   "sa": "तं दृष्ट्वा तादृशं कामं गिरीशस्य परात्मनः ।\nसञ्जातः क्रोधसम्मर्दस्तत्क्षणादपि नारद ॥",
+   "hi": "हे नारद, काम को उस दशा में देखकर परमात्मा गिरीश के भीतर उसी क्षण क्रोध का प्रबल आवेग उत्पन्न हो गया।",
+   "en": "O Narada, seeing Kama in that state, a surge of anger arose that very instant in Girisha, the Supreme Self."
+  },
+  {
+   "n": 9,
+   "sa": "कामः स्थितोऽन्तरिक्षे स धृत्वा तत्सशरं धनुः ।\nचिक्षेपास्त्रं दुर्निवारममोघं शङ्करे मुने ॥",
+   "hi": "हे मुने, आकाश में स्थित काम ने बाण सहित धनुष थामकर शंकर पर वह दुर्निवार और अमोघ अस्त्र छोड़ दिया।",
+   "en": "O sage, Kama, standing in the sky and holding his bow with its arrow, released that irresistible, unfailing weapon at Shankara."
+  },
+  {
+   "n": 10,
+   "sa": "बभूवामोघमस्त्रं तु मोघं तत्परमात्मनि ।\nसमशाम्यत्ततस्तस्मिन्सङ्क्रुद्धे परमेश्वरे ॥",
+   "hi": "परंतु वह अमोघ अस्त्र परमात्मा पर निष्फल हो गया और उन क्रुद्ध परमेश्वर में ही शांत हो गया।",
+   "en": "But that unfailing weapon became futile against the Supreme Self, and it subsided within the enraged Supreme Lord."
+  },
+  {
+   "n": 11,
+   "sa": "मोघीभूते शिवे स्वेऽस्त्रे भयमापाशु मन्मथः ।\nचकम्पे च पुरः स्थित्वा दृष्ट्वा मृत्युञ्जयं प्रभुम् ॥",
+   "hi": "शिव पर अपना अस्त्र निष्फल हो जाने पर मन्मथ शीघ्र ही भयभीत हो गया। सामने खड़े मृत्युंजय प्रभु को देखकर वह काँपने लगा।",
+   "en": "When his weapon failed against Shiva, Manmatha was quickly seized with fear. Standing before the Lord Mrityunjaya and beholding him, he trembled."
+  },
+  {
+   "n": 12,
+   "sa": "सस्मार त्रिदशान्सर्वान्शक्रादीन्भयविह्वलः ।\nस स्मरो मुनिशार्दूल स्वप्रयासे निरर्थके ॥",
+   "hi": "हे मुनिश्रेष्ठ, अपने प्रयास के व्यर्थ हो जाने पर भय से व्याकुल उस स्मर ने इंद्र आदि सभी देवताओं का स्मरण किया।",
+   "en": "O tiger among sages, his effort having proved fruitless, Smara, overcome with fear, called to mind all the gods, Indra and the rest."
+  },
+  {
+   "n": 13,
+   "sa": "कामेन सुस्मृता देवाः शक्राद्यास्ते मुनीश्वर ।\nआययुः सकलास्ते हि शम्भुं नत्वा च तुष्टुवुः ॥",
+   "hi": "हे मुनीश्वर, काम द्वारा स्मरण किए जाने पर इंद्र आदि सभी देवता वहाँ आ पहुँचे और शम्भु को प्रणाम करके उनकी स्तुति करने लगे।",
+   "en": "O lord of sages, summoned in thought by Kama, all the gods, Indra and the others, arrived, bowed to Shambhu, and began to praise him."
+  },
+  {
+   "n": 14,
+   "sa": "स्तुतिं कुर्वत्सु देवेषु क्रुद्धस्याति हरस्य हि ।\nतृतीयात्तस्य नेत्राद्वै निस्ससार ततो महान् ॥",
+   "hi": "देवता स्तुति कर ही रहे थे कि अत्यंत क्रुद्ध हर के तीसरे नेत्र से तब एक महान अग्नि निकल पड़ी।",
+   "en": "While the gods were offering praise, from the third eye of the furious Hara there then issued forth a mighty fire."
+  },
+  {
+   "n": 15,
+   "sa": "ललाटमध्यगात्तस्मात्सवह्निर्द्रुतसम्भवः ।\nजज्वालोर्ध्वशिखो दीप्तः प्रलयाग्निसमप्रभः ॥",
+   "hi": "ललाट के मध्य से शीघ्र प्रकट हुई वह अग्नि ऊपर उठती लपटों के साथ प्रज्वलित हुई, देदीप्यमान और प्रलयाग्नि के समान तेजस्वी।",
+   "en": "Arising swiftly from the middle of his forehead, that fire blazed with flames leaping upward, brilliant and radiant like the fire of cosmic dissolution."
+  },
+  {
+   "n": 16,
+   "sa": "उत्पत्य गगने तूर्णं निपत्य धरणी तले ।\nभ्रामं भ्रामं स्वपरितः पपात मेदिनीं परि ॥",
+   "hi": "वह तुरंत आकाश में उछली, फिर पृथ्वी पर आ गिरी, और अपने चारों ओर घूम-घूमकर समस्त भूमि पर फैल गई।",
+   "en": "It sprang swiftly into the sky, then plunged to the ground, and whirling round and round, fell all about upon the earth."
+  },
+  {
+   "n": 17,
+   "sa": "भस्मसात्कृतवान्साधो मदनं तावदेव हि ।\nयावच्च मरुतां वाचः क्षम्यतां क्षम्यतामिति ॥",
+   "hi": "हे साधो, देवता अभी 'क्षमा कीजिए, क्षमा कीजिए' कह ही रहे थे कि उतने में ही उसने मदन को भस्म कर दिया।",
+   "en": "O virtuous one, in the very moment the gods were crying, \"Forgive, forgive!\", it reduced Madana to ashes."
+  },
+  {
+   "n": 18,
+   "sa": "हते तस्मिन्स्मरे वीरे देव दुःखमुपागताः ।\nरुरुदुर्विह्वलाश्चातिक्रोशन्तः किमभूदिति ॥",
+   "hi": "उस वीर स्मर के मारे जाने पर देवता दुःख में डूब गए। वे व्याकुल होकर 'यह क्या हो गया!' कहते हुए ज़ोर-ज़ोर से रोने लगे।",
+   "en": "With the valiant Smara slain, the gods were plunged into grief. Distraught, they wept and cried aloud, \"What has happened!\""
+  },
+  {
+   "n": 19,
+   "sa": "श्वेताङ्गा विकृतात्मा च गिरिराजसुता तदा ।\nजगाम मन्दिरं स्वं च समादाय सखीजनम् ॥",
+   "hi": "तब पीले पड़े शरीर और व्याकुल मन वाली गिरिराज की पुत्री अपनी सखियों को साथ लेकर अपने भवन को चली गईं।",
+   "en": "Then the daughter of the king of mountains, pale of body and troubled in mind, gathered her companions and went to her own home."
+  },
+  {
+   "n": 20,
+   "sa": "क्षणमात्रं रतिस्तत्र विसंज्ञा साभवत्तदा ।\nभर्तृमृत्युजदुःखेन पतिता सा मृता इव ॥",
+   "hi": "वहाँ रति क्षण भर के लिए अचेत हो गई। पति की मृत्यु के दुःख से वह मृत के समान गिर पड़ी।",
+   "en": "Rati, there, lost consciousness for a moment. Struck by grief at her husband's death, she fell as though dead."
+  },
+  {
+   "n": 21,
+   "sa": "जातायां चैव संज्ञायां रतिरत्यन्तविह्वला ।\nविललाप तदा तत्रोच्चरन्ती विविधं वचः ॥",
+   "hi": "होश आने पर अत्यंत व्याकुल रति तब वहाँ अनेक प्रकार के वचन कहती हुई विलाप करने लगी।",
+   "en": "When she regained her senses, Rati, utterly distraught, began to lament there, crying out in many ways."
+  },
+  {
+   "n": 22,
+   "sa": "किं करोमि क्व गच्छामि किं कृतं दैवतैरिह ।\nमत्स्वामिनं समाहूय नाशयामासुरुद्धतम् ॥",
+   "hi": "मैं क्या करूँ, कहाँ जाऊँ? देवताओं ने यह क्या कर डाला? मेरे स्वामी को बुलाकर उन्होंने उस साहसी का नाश करवा दिया।",
+   "en": "What shall I do? Where shall I go? What have the gods done here? They summoned my bold husband and brought about his destruction.",
+   "speaker_sa": "रतिरुवाच",
+   "speaker_hi": "रति ने कहा",
+   "speaker_en": "Rati said"
+  },
+  {
+   "n": 23,
+   "sa": "हा हा नाथ स्मर स्वामिन्प्राणप्रिय सुखप्रद ।\nइदं तु किमभूदत्र हा हा प्रिय प्रियेति च ॥",
+   "hi": "हाय, हाय नाथ! हे स्मर, हे स्वामी, हे प्राणप्रिय, हे सुख देने वाले! यहाँ यह क्या हो गया? हाय प्रिय, हाय प्रिय!",
+   "en": "Alas, alas, my lord! O Smara, my master, dearer than life, giver of joy! What is this that has happened here? Alas, beloved, beloved!"
+  },
+  {
+   "n": 24,
+   "sa": "इत्थं विलपती सा तु वदन्ती बहुधा वचः ।\nहस्तौ पादौ तदास्फाल्य केशानत्रोटयत्तदा ॥",
+   "hi": "इस प्रकार अनेक वचन कहते हुए विलाप करती वह अपने हाथ-पैर पटकने लगी और अपने केश नोचने लगी।",
+   "en": "Lamenting thus and crying out in many words, she beat her hands and feet and tore at her hair.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 25,
+   "sa": "तद्विलापं तदा श्रुत्वा तत्र सर्वे वनेचराः ।\nअभवन्दुःखिताः सर्वे स्थावरा अपि नारद ॥",
+   "hi": "हे नारद, उसका विलाप सुनकर वहाँ के सभी वनचर प्राणी दुःखी हो गए, यहाँ तक कि स्थावर (वृक्ष आदि) भी।",
+   "en": "O Narada, hearing her lament, all the creatures of the forest there grew sorrowful, and even the unmoving beings as well."
+  },
+  {
+   "n": 26,
+   "sa": "एतस्मिन्नन्तरे तत्र देवाः शक्रादयोऽखिलाः ।\nरतिमूचुः समाश्वास्य संस्मरन्तो महेश्वरम् ॥",
+   "hi": "इसी बीच इंद्र आदि सभी देवताओं ने महेश्वर का स्मरण करते हुए रति को सांत्वना देकर उससे कहा।",
+   "en": "Meanwhile all the gods, Indra and the others, keeping Maheshwara in mind, comforted Rati and spoke to her."
+  },
+  {
+   "n": 27,
+   "sa": "किञ्चिद्भस्म गृहीत्वा तु रक्ष यत्नाद्भयं त्यज ।\nजीवयिष्यति स स्वामी लप्स्यसे त्वं पुनः प्रियम् ॥",
+   "hi": "थोड़ी-सी भस्म लेकर यत्नपूर्वक सुरक्षित रखो और भय त्याग दो। वे स्वामी (शिव) उसे जीवित कर देंगे, और तुम अपने प्रियतम को फिर से पा लोगी।",
+   "en": "Take a little of the ash and guard it with care, and cast off your fear. That Lord will restore him to life, and you will have your beloved again.",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 28,
+   "sa": "सुखदाता न कोऽप्यस्ति दुःखदाता न कश्चन ।\nसर्वोऽपि स्वकृतं भुङ्क्ते देवान् शोचसि वै वृथा ॥",
+   "hi": "न कोई सुख देने वाला है, न कोई दुःख देने वाला। सब अपने ही किए का फल भोगते हैं। तुम देवताओं को व्यर्थ ही दोष दे रही हो।",
+   "en": "No one is the giver of happiness, and no one the giver of sorrow; everyone reaps what they themselves have done. You lament against the gods in vain."
+  },
+  {
+   "n": 29,
+   "sa": "इत्याश्वास्य रतिं देवाः सर्वे शिवमुपागताः ।\nसुप्रसाद्य शिवं भक्त्या वचनं चेदमब्रुवन् ॥",
+   "hi": "इस प्रकार रति को सांत्वना देकर सभी देवता शिव के पास गए और भक्तिपूर्वक शिव को भली-भाँति प्रसन्न करके यह वचन बोले।",
+   "en": "Having thus consoled Rati, all the gods approached Shiva and, pleasing him well with devotion, spoke these words.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 30,
+   "sa": "भगवन् श्रूयतामेतद्वचनं नः शुभं प्रभो ।\nकृपां कृत्वा महेशान शरणागतवत्सल ॥",
+   "hi": "हे भगवन्, हे प्रभो, हे महेशान, हे शरणागतवत्सल! कृपा करके हमारा यह शुभ वचन सुनिए।",
+   "en": "O Bhagavan, O Lord, O Maheshana, tender to those who seek refuge, be gracious and hear these auspicious words of ours.",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 31,
+   "sa": "सुविचारय सुप्रीत्या कृतिं कामस्य शङ्कर ।\nकामेनैतत्कृतं यत्र न स्वार्थं तन्महेश्वर ॥",
+   "hi": "हे शंकर, प्रेमपूर्वक काम के इस कर्म पर भली-भाँति विचार कीजिए। हे महेश्वर, काम ने जो यह किया, वह अपने स्वार्थ के लिए नहीं किया।",
+   "en": "O Shankara, consider Kama's deed kindly and carefully. What Kama did here, O Maheshwara, was not done for his own sake."
+  },
+  {
+   "n": 32,
+   "sa": "दुष्टेन पीडितैर्देवैस्तारकेणाखिलैर्विभो ।\nकर्म तत्कारितं नाथ नान्यथा विद्धि शङ्कर ॥",
+   "hi": "हे विभो, हे नाथ, दुष्ट तारक से पीड़ित हम सब देवताओं ने ही उससे यह कर्म करवाया था। हे शंकर, इसे अन्यथा न समझिए।",
+   "en": "O all-pervading one, O Lord, it was all of us gods, tormented by the wicked Taraka, who had him do this. O Shankara, know it to be nothing else."
+  },
+  {
+   "n": 33,
+   "sa": "रतिरेकाकिनी देव विलापं दुःखिता सती ।\nकरोति गिरिश त्वं च तामाश्वासय सर्वद ॥",
+   "hi": "हे देव, अकेली रति दुःखी होकर विलाप कर रही है। हे गिरीश, हे सब कुछ देने वाले, आप उसे सांत्वना दीजिए।",
+   "en": "O god, Rati, left alone, laments in sorrow. O Girisha, giver of all, console her."
+  },
+  {
+   "n": 34,
+   "sa": "संहारं कर्तुकामोऽसि क्रोधेनानेन शङ्कर ।\nदैवतैः सह सर्वेषां हतवांस्तं यदि स्मरम् ॥",
+   "hi": "हे शंकर, यदि इस क्रोध से आपने उस स्मर को मार डाला है, तो लगता है आप देवताओं सहित सबका संहार करना चाहते हैं।",
+   "en": "O Shankara, if in this wrath you have slain Smara, then it seems you intend to destroy everyone, the gods included."
+  },
+  {
+   "n": 35,
+   "sa": "दुःखं तस्या रतेर्दृष्ट्वा नष्टप्रायाश्च देवताः ।\nतस्मात्त्वया च कर्तव्यं रत्याश्शोकापनोदनम् ॥",
+   "hi": "रति का दुःख देखकर देवता भी मानो नष्ट-से हो गए हैं। इसलिए आपको रति के शोक को दूर करना चाहिए।",
+   "en": "Seeing Rati's grief, the gods are nearly undone. Therefore you must remove Rati's sorrow."
+  },
+  {
+   "n": 36,
+   "sa": "इत्याकर्ण्य वचस्तेषां प्रसन्नो भगवान् शिवः ।\nदेवानां सकलानां च वचनं चेदमब्रवीत् ॥",
+   "hi": "उनके ये वचन सुनकर भगवान शिव प्रसन्न हुए और सभी देवताओं से यह वचन बोले।",
+   "en": "Hearing their words, Lord Shiva was pleased and spoke these words to all the gods.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 37,
+   "sa": "देवाश्च ऋषयः सर्वे मद्वचः श‍ृणुतादरात् ।\nमत्कोपेन च यज्जातं तत्तथा नान्यथा भवेत् ॥",
+   "hi": "हे देवताओं और समस्त ऋषियों, मेरी बात आदरपूर्वक सुनो। मेरे क्रोध से जो हुआ है, वह वैसा ही रहेगा, अन्यथा नहीं हो सकता।",
+   "en": "O gods and all you sages, listen with attention to my words. What has come about through my anger shall remain so; it cannot be otherwise.",
+   "speaker_sa": "शिव उवाच",
+   "speaker_hi": "शिव ने कहा",
+   "speaker_en": "Shiva said"
+  },
+  {
+   "n": 38,
+   "sa": "अनङ्गस्तावदेव स्यात्कामो रतिपतिः प्रभुः ।\nयावच्चावतरेत्कृष्णो धरण्यां रुक्मिणीपतिः ॥",
+   "hi": "रति के पति, सामर्थ्यवान काम तब तक अनंग (शरीर-रहित) रहेगा, जब तक रुक्मिणी के पति कृष्ण पृथ्वी पर अवतार नहीं लेते।",
+   "en": "Kama, the mighty husband of Rati, shall remain Ananga, without a body, until Krishna, husband of Rukmini, descends upon the earth."
+  },
+  {
+   "n": 39,
+   "sa": "द्वारकायां यदा स्थित्वा पुत्रानुत्पादयिष्यति ।\nतदा कृष्णस्तु रुक्मिण्यां काममुत्पादयिष्यति ॥",
+   "hi": "जब कृष्ण द्वारका में रहते हुए पुत्र उत्पन्न करेंगे, तब वे रुक्मिणी के गर्भ से काम को उत्पन्न करेंगे।",
+   "en": "When Krishna, dwelling in Dwaraka, begets sons, he will then beget Kama in Rukmini."
+  },
+  {
+   "n": 40,
+   "sa": "प्रद्युम्नं नाम तस्यैव भविष्यति न संशयः ।\nजातमात्रं तु तं पुत्रं शम्बरः संहरिष्यति ॥",
+   "hi": "उसका नाम प्रद्युम्न होगा, इसमें संदेह नहीं। जन्म लेते ही उस पुत्र को शम्बर हर ले जाएगा।",
+   "en": "His name shall be Pradyumna; of this there is no doubt. As soon as that son is born, Shambara will carry him off."
+  },
+  {
+   "n": 41,
+   "sa": "हृत्वा प्रास्य समुद्रं तं शम्बरो दानवोत्तमः ।\nमृतं ज्ञात्वा वृथा मूढो नगरं स्वं गमिष्यति ॥",
+   "hi": "दानवश्रेष्ठ शम्बर उसे हरकर समुद्र में फेंक देगा, और व्यर्थ ही उसे मरा हुआ समझकर वह मूढ़ अपने नगर को लौट जाएगा।",
+   "en": "Shambara, foremost of the demons, will seize him and cast him into the ocean, and the fool, wrongly believing him dead, will return to his own city."
+  },
+  {
+   "n": 42,
+   "sa": "तावच्च नगरं तस्य रते स्थेयं यथासुखम् ।\nतत्रैव स्वपतेः प्राप्तिः प्रद्युम्नस्य भविष्यति ॥",
+   "hi": "हे रति, तब तक तुम उसके नगर में सुखपूर्वक रहो। वहीं तुम्हें प्रद्युम्न के रूप में अपने पति की प्राप्ति होगी।",
+   "en": "Until then, O Rati, dwell at ease in his city. There itself you will regain your husband in the form of Pradyumna."
+  },
+  {
+   "n": 43,
+   "sa": "तत्र कामो मिलित्वा तं हत्वा शम्बरमाहवे ।\nभविष्यति सुखी देवाः प्रद्युम्नाख्यः स्वकामिनीम् ॥",
+   "hi": "हे देवताओं, वहाँ प्रद्युम्न नाम वाला काम उससे मिलकर, युद्ध में शम्बर का वध करके, अपनी प्रिया के साथ सुखी होगा।",
+   "en": "There, O gods, Kama, bearing the name Pradyumna, will be united with her, slay Shambara in battle, and be happy with his beloved."
+  },
+  {
+   "n": 44,
+   "sa": "तदीयं चैव यद् द्रव्यं नीत्वा स नगरं पुनः ।\nगमिष्यति तया सार्धं देवाः सत्यं वचो मम ॥",
+   "hi": "हे देवताओं, शम्बर का जो धन है उसे लेकर वह उसके साथ फिर अपने नगर को लौटेगा। मेरा वचन सत्य है।",
+   "en": "Taking Shambara's wealth, he will return with her once more to his city. O gods, my word is true."
+  },
+  {
+   "n": 45,
+   "sa": "इति श्रुत्वा वचः शम्भोर्देवा ऊचुः प्रणम्य तम् ।\nकिञ्चिदुच्छ्वसिताश्चित्ते करौ बद्ध्वा नताङ्गकाः ॥",
+   "hi": "शम्भु के ये वचन सुनकर मन में कुछ आश्वस्त हुए देवता हाथ जोड़कर और शरीर झुकाकर उन्हें प्रणाम करके बोले।",
+   "en": "Hearing Shambhu's words, the gods, somewhat relieved at heart, joined their palms, bowed low, paid homage to him, and spoke.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 46,
+   "sa": "देवदेव महादेव करुणासागर प्रभो ।\nशीघ्रं जीवय कामं त्वं रक्ष प्राणान् रतेर्हर ॥",
+   "hi": "हे देवदेव, हे महादेव, हे करुणासागर प्रभो! आप शीघ्र ही काम को जीवित कीजिए। हे हर, रति के प्राणों की रक्षा कीजिए।",
+   "en": "O God of gods, Mahadeva, ocean of compassion, O Lord! Revive Kama quickly. O Hara, save Rati's life.",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 47,
+   "sa": "इत्याकर्ण्यामरवचः प्रसन्नः परमेश्वरः ।\nपुनर्बभाषे करुणासागरः सकलेश्वरः ॥",
+   "hi": "देवताओं के ये वचन सुनकर करुणासागर, सबके स्वामी परमेश्वर प्रसन्न होकर फिर बोले।",
+   "en": "Hearing the words of the immortals, the Supreme Lord, ocean of compassion and lord of all, was pleased and spoke again.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 48,
+   "sa": "हे देवाः सुप्रसन्नोऽस्मि जीवयिष्यामि चान्तरे ।\nकामः स मद्गणो भूत्वा विहरिष्यति नित्यशः ॥",
+   "hi": "हे देवताओं, मैं अत्यंत प्रसन्न हूँ। मैं बीच में ही उसे जीवित कर दूँगा। वह काम मेरा गण बनकर सदा विचरण करेगा।",
+   "en": "O gods, I am well pleased. I shall revive him in the meantime. Kama, becoming one of my ganas, will roam freely for ever.",
+   "speaker_sa": "शिव उवाच",
+   "speaker_hi": "शिव ने कहा",
+   "speaker_en": "Shiva said"
+  },
+  {
+   "n": 49,
+   "sa": "नाख्येयमिदमाख्यानं कस्यचित्पुरतः सुराः ।\nगच्छत स्वस्थलं दुखं नाशयिष्यामि सर्वतः ॥",
+   "hi": "हे देवताओं, यह वृत्तांत किसी के सामने नहीं कहना चाहिए। अपने-अपने स्थान को जाओ; मैं सब प्रकार से दुःख का नाश करूँगा।",
+   "en": "O gods, this account is not to be told before anyone. Go to your own abodes; I shall destroy your sorrow in every way."
+  },
+  {
+   "n": 50,
+   "sa": "इत्युक्त्वान्तर्दधे रुद्रो देवानां स्तुवतां तदा ।\nसर्वे देवाः सुप्रसन्ना बभूवुर्गतविस्मयाः ॥",
+   "hi": "ऐसा कहकर रुद्र, देवताओं के स्तुति करते-करते ही, अंतर्धान हो गए। सभी देवता अत्यंत प्रसन्न हुए और उनका विस्मय दूर हो गया।",
+   "en": "Having said this, Rudra vanished even as the gods were praising him. All the gods were filled with joy, and their bewilderment was gone.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 51,
+   "sa": "ततस्तां च समाश्वास्य रुद्रस्य वचने स्थिताः ।\nउक्त्वा वचस्तदीयं च स्वं स्वं धाम ययुर्मुने ॥",
+   "hi": "हे मुने, फिर रुद्र के वचन पर स्थित रहते हुए देवताओं ने उसे (रति को) सांत्वना दी, उन्हें शिव के वचन बताए, और फिर वे अपने-अपने धाम को चले गए।",
+   "en": "Then, O sage, abiding by Rudra's word, the gods consoled her, conveyed his words to her, and departed each to his own abode."
+  },
+  {
+   "n": 52,
+   "sa": "कामपत्नी समादिष्टं नगरं सा गता तदा ।\nप्रतीक्षमाणा तं कालं रुद्रादिष्टं मुनीश्वर ॥",
+   "hi": "हे मुनीश्वर, तब काम की पत्नी उस बताए गए नगर को चली गई और रुद्र द्वारा बताए गए उस समय की प्रतीक्षा करने लगी।",
+   "en": "Then, O lord of sages, Kama's wife went to the city she had been told of, awaiting the time foretold by Rudra."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

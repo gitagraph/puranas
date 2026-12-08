@@ -780,86 +780,86 @@
     {
      "n": 11,
      "sa": "शिवहिमवत्समागमः",
-     "title_hi": "शिवहिमवत्समागमः",
-     "title_en": "शिवहिमवत्समागमः",
-     "ready": false
+     "title_hi": "शिव और हिमवान का समागम",
+     "title_en": "Shiva Meets Himavan",
+     "ready": true
     },
     {
      "n": 12,
      "sa": "शिवहिमवत्संवादः",
-     "title_hi": "शिवहिमवत्संवादः",
-     "title_en": "शिवहिमवत्संवादः",
-     "ready": false
+     "title_hi": "शिव और हिमवान का संवाद",
+     "title_en": "Dialogue of Shiva and Himavan",
+     "ready": true
     },
     {
      "n": 13,
      "sa": "शिवपार्वतीसंवादः",
-     "title_hi": "शिवपार्वतीसंवादः",
-     "title_en": "शिवपार्वतीसंवादः",
-     "ready": false
+     "title_hi": "शिव-पार्वती संवाद",
+     "title_en": "Dialogue of Shiva and Parvati",
+     "ready": true
     },
     {
      "n": 14,
      "sa": "तारकवज्राङ्गयोरुपत्तिस्तत्तपोवर्णनञ्च",
-     "title_hi": "तारकवज्राङ्गयोरुपत्तिस्तत्तपोवर्णनञ्च",
-     "title_en": "तारकवज्राङ्गयोरुपत्तिस्तत्तपोवर्णनञ्च",
-     "ready": false
+     "title_hi": "तारक और वज्रांग की उत्पत्ति तथा तप",
+     "title_en": "Origin of Taraka and Vajranga's Penance",
+     "ready": true
     },
     {
      "n": 15,
      "sa": "तारकासुरतपोराज्यम्",
-     "title_hi": "तारकासुरतपोराज्यम्",
-     "title_en": "तारकासुरतपोराज्यम्",
-     "ready": false
+     "title_hi": "तारकासुर का तप और राज्य",
+     "title_en": "Tarakasura's Penance and Reign",
+     "ready": true
     },
     {
      "n": 16,
      "sa": "तारकासुरभीतानां देवानां कृते शिवेन सान्त्वनादानम्",
-     "title_hi": "तारकासुरभीतानां देवानां कृते शिवेन सान्त्वनादानम्",
-     "title_en": "तारकासुरभीतानां देवानां कृते शिवेन सान्त्वनादानम्",
-     "ready": false
+     "title_hi": "तारक-पीड़ित देवताओं को ब्रह्मा का आश्वासन",
+     "title_en": "Brahma Consoles the Gods Oppressed by Taraka",
+     "ready": true
     },
     {
      "n": 17,
      "sa": "इन्द्रकामदेवसंवादः",
-     "title_hi": "इन्द्रकामदेवसंवादः",
-     "title_en": "इन्द्रकामदेवसंवादः",
-     "ready": false
+     "title_hi": "इन्द्र और कामदेव का संवाद",
+     "title_en": "Indra and Kamadeva Converse",
+     "ready": true
     },
     {
      "n": 18,
      "sa": "कामकृतविकारवर्णनम्",
-     "title_hi": "कामकृतविकारवर्णनम्",
-     "title_en": "कामकृतविकारवर्णनम्",
-     "ready": false
+     "title_hi": "कामदेव द्वारा उत्पन्न विकार",
+     "title_en": "The Disturbance Caused by Kama",
+     "ready": true
     },
     {
      "n": 19,
      "sa": "शिवेन कामदेवविनाशः",
-     "title_hi": "शिवेन कामदेवविनाशः",
-     "title_en": "शिवेन कामदेवविनाशः",
-     "ready": false
+     "title_hi": "शिव द्वारा कामदेव का दहन",
+     "title_en": "Shiva Burns Kamadeva",
+     "ready": true
     },
     {
      "n": 20,
      "sa": "वडवानलचरितम्",
-     "title_hi": "वडवानलचरितम्",
-     "title_en": "वडवानलचरितम्",
-     "ready": false
+     "title_hi": "वडवानल की कथा",
+     "title_en": "The Story of the Submarine Mare-Fire",
+     "ready": true
     },
     {
      "n": 21,
      "sa": "पार्वत्यै नारदोपदेशः",
-     "title_hi": "पार्वत्यै नारदोपदेशः",
-     "title_en": "पार्वत्यै नारदोपदेशः",
-     "ready": false
+     "title_hi": "पार्वती को नारद का उपदेश",
+     "title_en": "Narada's Counsel to Parvati",
+     "ready": true
     },
     {
      "n": 22,
      "sa": "पार्वतीतपोवर्णनम्",
-     "title_hi": "पार्वतीतपोवर्णनम्",
-     "title_en": "पार्वतीतपोवर्णनम्",
-     "ready": false
+     "title_hi": "पार्वती की तपस्या का वर्णन",
+     "title_en": "The Penance of Parvati",
+     "ready": true
     },
     {
      "n": 23,
