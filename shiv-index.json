@@ -632,72 +632,72 @@
     {
      "n": 34,
      "sa": "यज्ञवाटे देवानां दुःशकुनदर्शनम्",
-     "title_en": "Ill omens at the yagya",
-     "title_hi": "यज्ञशाला में अपशकुन",
-     "ready": false
+     "title_en": "Ill Omens at the Sacrificial Ground",
+     "title_hi": "यज्ञस्थल पर देवताओं को अपशकुन-दर्शन",
+     "ready": true
     },
     {
      "n": 35,
      "sa": "विष्णुवचनम्",
-     "title_en": "Vishnu speaks",
-     "title_hi": "विष्णु के वचन",
-     "ready": false
+     "title_en": "Vishnu's Counsel to Daksha",
+     "title_hi": "दक्ष को विष्णु का उपदेश",
+     "ready": true
     },
     {
      "n": 36,
      "sa": "विष्णुवीरभद्रसंवादः",
-     "title_en": "Vishnu and Veerabhadra",
-     "title_hi": "विष्णु–वीरभद्र संवाद",
-     "ready": false
+     "title_en": "Dialogue of Vishnu and Virabhadra",
+     "title_hi": "विष्णु और वीरभद्र का संवाद",
+     "ready": true
     },
     {
      "n": 37,
      "sa": "दक्षयज्ञविध्वंसः",
-     "title_en": "The destruction of Daksha's yagya",
+     "title_en": "The Destruction of Daksha's Sacrifice",
      "title_hi": "दक्ष-यज्ञ का विध्वंस",
-     "ready": false
+     "ready": true
     },
     {
      "n": 38,
      "sa": "क्षुवदधीचविवादः",
-     "title_en": "Kshuva and Dadhichi quarrel",
-     "title_hi": "क्षुव–दधीचि विवाद",
-     "ready": false
+     "title_en": "The Dispute of Kshuva and Dadhicha",
+     "title_hi": "क्षुव और दधीच का विवाद",
+     "ready": true
     },
     {
      "n": 39,
      "sa": "विष्णुदधीचयुद्धवर्णनम्",
-     "title_en": "Vishnu and Dadhichi fight",
-     "title_hi": "विष्णु–दधीचि युद्ध",
-     "ready": false
+     "title_en": "The Battle of Vishnu and Dadhicha",
+     "title_hi": "विष्णु और दधीच का युद्ध",
+     "ready": true
     },
     {
      "n": 40,
      "sa": "ब्रह्मादीनां कैलासयात्रा शिवदर्शनं च",
-     "title_en": "The gods go to Kailasa",
-     "title_hi": "देवताओं की कैलास-यात्रा",
-     "ready": false
+     "title_en": "Brahma and Others Journey to Kailasa",
+     "title_hi": "ब्रह्मा आदि की कैलास यात्रा और शिवदर्शन",
+     "ready": true
     },
     {
      "n": 41,
      "sa": "देवैः कृता शिवस्तुतिः",
-     "title_en": "The gods praise Shiva",
-     "title_hi": "देवों की शिव-स्तुति",
-     "ready": false
+     "title_en": "The Gods' Hymn to Shiva",
+     "title_hi": "देवताओं द्वारा की गई शिव-स्तुति",
+     "ready": true
     },
     {
      "n": 42,
      "sa": "दक्षदुःखनिराकरणम्",
-     "title_en": "Daksha restored",
-     "title_hi": "दक्ष का दुःख दूर होना",
-     "ready": false
+     "title_en": "Daksha's Sorrow Removed",
+     "title_hi": "दक्ष के दुःख का निवारण",
+     "ready": true
     },
     {
      "n": 43,
      "sa": "दक्षयज्ञानुसन्धानम्",
-     "title_en": "The yagya completed",
-     "title_hi": "दक्ष-यज्ञ की पूर्ति",
-     "ready": false
+     "title_en": "Completion of Daksha's Sacrifice",
+     "title_hi": "दक्ष के यज्ञ की पूर्ति",
+     "ready": true
     }
    ]
   },

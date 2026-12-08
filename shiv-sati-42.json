@@ -1,0 +1,366 @@
+{
+ "chapter": 42,
+ "title_sa": "दक्षदुःखनिराकरणम्",
+ "title_hi": "दक्ष के दुःख का निवारण",
+ "title_en": "Daksha's Sorrow Removed",
+ "summary_hi": "विष्णु, ब्रह्मा और देवताओं की प्रार्थना से प्रसन्न होकर शिव घायल देवताओं के अंगों को ठीक होने का वरदान देते हैं और दक्ष को बकरे का सिर देने की आज्ञा देते हैं। वे कनखल में ध्वस्त यज्ञ-स्थल पर जाते हैं। वहाँ वीरभद्र दक्ष का सिरहीन धड़ उनके सामने लाता है। बकरे का सिर जोड़ने पर दक्ष फिर से जीवित हो उठते हैं, उनका द्वेष मिट जाता है और वे लज्जित होकर शिव की स्तुति करते हैं। इसके बाद विष्णु, ब्रह्मा, इन्द्र आदि देवता, ऋषि और सभी सभासद भी शंकर की स्तुति करते हैं।",
+ "summary_en": "Pleased by the entreaties of Vishnu, Brahma and the gods, Shiva grants that the injured gods be restored and that Daksha receive a goat's head. He goes to the ruined sacrificial ground at Kanakhala, where Virabhadra brings Daksha's headless body before him. A goat's head is joined to it and Daksha rises to life. His hatred is cleansed, and he praises Shiva in shame and devotion. Vishnu, Brahma, Indra and the other gods, sages and assembled beings then praise Shankara as well.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "श्रीब्रह्मेशप्रजेशेन सदैव मुनिना च वै ।\nअनुनीतः शम्भुरासीत्प्रसन्नः परमेश्वरः ॥",
+   "hi": "इस प्रकार विष्णु, मुझ प्रजापति ब्रह्मा और मुनि के द्वारा मनाए जाने पर परमेश्वर शम्भु प्रसन्न हो गए।",
+   "en": "Thus propitiated by Vishnu, by me, Brahma the lord of creatures, and by the sage, Shambhu the Supreme Lord became pleased.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 2,
+   "sa": "आश्वास्य देवान् विष्ण्वादीन् विहस्य करुणानिधिः ।\nउवाच परमेशानः कुर्वन् परमनुग्रहम् ॥",
+   "hi": "करुणा के सागर परमेशान ने मुस्कुराकर विष्णु आदि देवताओं को आश्वासन दिया और परम अनुग्रह करते हुए कहा।",
+   "en": "Smiling, the Supreme Lord, ocean of compassion, reassured the gods led by Vishnu and spoke, bestowing his highest grace."
+  },
+  {
+   "n": 3,
+   "sa": "श‍ृणुतं सावधानेन मम वाक्यं सुरोत्तमौ ।\nयथार्थं वच्मि वां तात वां क्रोधं सर्वदासहम् ॥",
+   "hi": "हे श्रेष्ठ देवताओं, तुम दोनों सावधान होकर मेरी बात सुनो। तात, मैं तुमसे सच कहता हूँ, मैं तुम्हारा क्रोध सदा सहता आया हूँ।",
+   "en": "O best of gods, both of you, listen attentively to my words. Dear ones, I tell you truly that I have always borne your anger.",
+   "speaker_sa": "श्रीमहादेव उवाच",
+   "speaker_hi": "श्री महादेव ने कहा",
+   "speaker_en": "Shri Mahadeva said"
+  },
+  {
+   "n": 4,
+   "sa": "नाघं तनौ तु बालानां वर्णये नानुचिन्तये ।\nमम मायाभिभूतानां दण्डस्तत्र धृतो मया ॥",
+   "hi": "मैं नासमझ बालकों के अपराध का न वर्णन करता हूँ, न उस पर विचार करता हूँ। जो मेरी माया से मोहित थे, उन्हें मैंने दण्ड दिया है।",
+   "en": "I neither speak of nor dwell upon the faults of ignorant children. Those who were overcome by my maya were the ones I punished."
+  },
+  {
+   "n": 5,
+   "sa": "दक्षस्य यज्ञभङ्गोऽयं न कृतश्च मया क्वचित् ।\nपरं द्वेष्टि परेषां यदात्मनस्तद्भविष्यति ॥",
+   "hi": "दक्ष के यज्ञ का यह विनाश मैंने किसी भी प्रकार नहीं किया। जो दूसरों से द्वेष करता है, वह दूसरों के लिए जो चाहता है, वही उस पर आ पड़ता है।",
+   "en": "This destruction of Daksha's sacrifice was in no way my doing. Whoever hates others, what he wishes on others will fall upon himself."
+  },
+  {
+   "n": 6,
+   "sa": "परेषां क्लेदनं कर्म न कार्यं तत् कदाचन ।\nपरं द्वेष्टि परेषां यदात्मनस्तद्भविष्यति ॥",
+   "hi": "दूसरों को पीड़ा देने वाला कर्म कभी नहीं करना चाहिए। जो दूसरों से द्वेष करता है, वह दूसरों के लिए जो चाहता है, वही उस पर आ पड़ता है।",
+   "en": "One should never do a deed that torments others. Whoever hates others, what he wishes on others will fall upon himself."
+  },
+  {
+   "n": 7,
+   "sa": "दक्षस्य यज्ञशीर्ष्णो हि भवत्वजमुखं शिरः ।\nमित्रनेत्रेण सम्पश्येद्यज्ञभागं भगः सुरः ॥",
+   "hi": "यज्ञ में जिस दक्ष का सिर कट गया है, उसका सिर बकरे का हो जाए। भग देवता मित्र देवता के नेत्रों से अपना यज्ञ-भाग देखें।",
+   "en": "Let Daksha, whose head was severed at the sacrifice, have the head of a goat. Let the god Bhaga see his share of the sacrifice through the eyes of Mitra."
+  },
+  {
+   "n": 8,
+   "sa": "पूषाभिधः सुरस्तात दद्भिर्जक्षतु पिष्टभुक् ।\nयाजमानैर्भग्नदन्तः सत्यमेतन्मयोदितम् ॥",
+   "hi": "तात, पूषा नामक देवता के दाँत टूट गए हैं; वे पिसा हुआ अन्न खाने वाले बनें और यजमान के दाँतों से भोजन करें। यह मैंने सत्य कहा है।",
+   "en": "Dear one, the god named Pushan, whose teeth were broken, shall eat ground food and chew with the teeth of the sacrificer. This I have spoken truly."
+  },
+  {
+   "n": 9,
+   "sa": "बस्तश्मश्रुर्भवेदेव भृगुर्मम विरोधकृत् ।\nदेवाः प्रकृतिसर्वाङ्गा ये म उच्छेषणं ददुः ॥",
+   "hi": "मेरा विरोध करने वाले भृगु की दाढ़ी बकरे की दाढ़ी हो जाए। जिन देवताओं ने मुझे यज्ञ का शेष भाग दिया, उनके सारे अंग पहले जैसे हो जाएँ।",
+   "en": "Let Bhrigu, who opposed me, have a goat's beard. Let the gods who gave me the remnant of the sacrifice have all their limbs restored as before."
+  },
+  {
+   "n": 10,
+   "sa": "बाहुभ्यामश्विनौ पूष्णो हस्ताभ्यां कृतवाहकः ।\nभवन्त्वध्वर्यवश्चान्ये भवत्प्रीत्या मयोदितम् ॥",
+   "hi": "अध्वर्यु और अन्य ऋत्विज अश्विनीकुमारों की भुजाओं और पूषा के हाथों से अपना कार्य करें। यह मैंने तुम्हारी प्रसन्नता के लिए कहा है।",
+   "en": "Let the adhvaryus and the other priests do their work with the arms of the Ashvins and the hands of Pushan. This I have declared for your pleasure."
+  },
+  {
+   "n": 11,
+   "sa": "इत्युक्त्वा परमेशानो विरराम दयान्वितः ।\nचराचरपतिर्देवः सम्राट् वेदानुसारकृत् ॥",
+   "hi": "ऐसा कहकर दयालु परमेशान मौन हो गए। वे चर और अचर के स्वामी, सम्राट और वेदों के अनुसार चलने वाले देव हैं।",
+   "en": "Having said this, the compassionate Supreme Lord fell silent. He is the god, master of all that moves and does not move, the sovereign who acts in accordance with the Vedas.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 12,
+   "sa": "तदा सर्वे सुराद्यास्ते श्रुत्वा शङ्करभाषितम् ।\nसाधु साध्विति सम्प्रोचुः परितुष्टाः सविष्ण्वजाः ॥",
+   "hi": "तब शंकर के वचन सुनकर विष्णु और ब्रह्मा सहित सभी देवता आदि अत्यन्त संतुष्ट हुए और बोले, ‘साधु, साधु!’",
+   "en": "Then, hearing Shankara's words, all the gods and the others, together with Vishnu and Brahma, were fully satisfied and cried, ‘Well said, well said!’"
+  },
+  {
+   "n": 13,
+   "sa": "ततः शम्भुं समामन्त्र्य मया विष्णुः सुरर्षिभिः ।\nभूयस्तद्देवयजनं ययौ च परया मुदा ॥",
+   "hi": "फिर शम्भु को आमन्त्रित करके विष्णु, मैं और देवर्षि बड़े आनन्द के साथ फिर से उस यज्ञ-स्थल को गए।",
+   "en": "Then, having invited Shambhu, Vishnu, I and the divine sages went again to that place of sacrifice with great joy."
+  },
+  {
+   "n": 14,
+   "sa": "एवं तेषां प्रार्थनया विष्णुप्रभृतिभिः सुरैः ।\nययौ कनखलं शम्भुर्यज्ञवाटं प्रजापतेः ॥",
+   "hi": "इस प्रकार विष्णु आदि देवताओं की प्रार्थना पर शम्भु प्रजापति दक्ष की यज्ञशाला कनखल को गए।",
+   "en": "Thus, at the request of the gods led by Vishnu, Shambhu went to Kanakhala, the sacrificial ground of Prajapati Daksha."
+  },
+  {
+   "n": 15,
+   "sa": "रुद्रस्तदा ददर्शाथ वीरभद्रेण यत्कृतम् ।\nप्रध्वंसं तं क्रतोस्तत्र देवर्षीणां विशेषतः ॥",
+   "hi": "तब रुद्र ने वहाँ वीरभद्र द्वारा किया गया यज्ञ का विध्वंस देखा, और विशेष रूप से देवताओं और ऋषियों की दशा देखी।",
+   "en": "Then Rudra saw the ruin of the sacrifice that Virabhadra had wrought there, and above all what had befallen the gods and sages."
+  },
+  {
+   "n": 16,
+   "sa": "स्वहा स्वधा तथा पूषा तुष्टिर्धृतिः सरस्वती ।\nतथान्ये ऋषयः सर्वे पितरश्चाग्नयस्तथा ॥",
+   "hi": "स्वाहा, स्वधा, पूषा, तुष्टि, धृति, सरस्वती, अन्य सभी ऋषि, पितर और अग्नि,",
+   "en": "Svaha, Svadha, Pushan, Tushti, Dhriti, Sarasvati, all the other sages, the ancestors and the fires,"
+  },
+  {
+   "n": 17,
+   "sa": "येऽन्ये च बहवस्तत्र यक्षगन्धर्वराक्षसाः ।\nत्रोटिता लुञ्चिताश्चैव मृताः केचिद्रणाजिरे ॥",
+   "hi": "और वहाँ उपस्थित बहुत से अन्य यक्ष, गन्धर्व और राक्षस, ये सब टूटे-फूटे और नोचे-खसोटे पड़े थे, और कुछ रणभूमि में मरे पड़े थे।",
+   "en": "and the many other Yakshas, Gandharvas and Rakshasas there, all lay broken and torn, and some lay dead on the field of battle."
+  },
+  {
+   "n": 18,
+   "sa": "यज्ञं तथाविधं दृष्ट्वा समाहूय गणाधिपम् ।\nवीरभद्रं महावीर्यमुवाच प्रहसन् प्रभुः ॥",
+   "hi": "यज्ञ को ऐसी दशा में देखकर प्रभु ने गणों के स्वामी महापराक्रमी वीरभद्र को बुलाया और हँसते हुए कहा।",
+   "en": "Seeing the sacrifice in such a state, the Lord summoned Virabhadra, the mighty chief of the ganas, and laughing, said:"
+  },
+  {
+   "n": 19,
+   "sa": "वीरभद्र महाबाहो किं कृतं कर्म ते त्विदम् ।\nमहान् दण्डो धृतस्तात देवर्ष्यादिषु सत्वरम् ॥",
+   "hi": "हे महाबाहु वीरभद्र, तुमने यह कैसा काम किया है? तात, तुमने देवताओं, ऋषियों आदि को बहुत शीघ्र बड़ा भारी दण्ड दे डाला।",
+   "en": "O mighty-armed Virabhadra, what is this deed you have done? Dear one, you have swiftly inflicted a heavy punishment on the gods, the sages and the rest."
+  },
+  {
+   "n": 20,
+   "sa": "दक्षमानय शीघ्रं त्वं येनेदं कृतमीदृशम् ।\nयज्ञो विलक्षणस्तात यस्येदं फलमीदृशम् ॥",
+   "hi": "जिसने यह सब ऐसा करवाया, उस दक्ष को तुम शीघ्र ले आओ। तात, यह विचित्र यज्ञ था, जिसका फल ऐसा हुआ।",
+   "en": "Quickly bring Daksha, who brought all this about. Dear one, strange indeed was this sacrifice whose fruit has been such."
+  },
+  {
+   "n": 21,
+   "sa": "एवमुक्तः शङ्करेण वीरभद्रस्त्वरान्वितः ।\nकबन्धमानयित्वाग्रे तस्य शम्भोरथाक्षिपत् ॥",
+   "hi": "शंकर के ऐसा कहने पर वीरभद्र शीघ्रता से दक्ष का धड़ ले आया और उसे शम्भु के सामने डाल दिया।",
+   "en": "Thus addressed by Shankara, Virabhadra hastily brought the headless trunk and threw it down before Shambhu.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 22,
+   "sa": "विशिरस्कं च तं दृष्ट्वा शङ्करो लोकशङ्करः ।\nवीरभद्रमुवाचाग्रे विहसन् मुनिसत्तम ॥",
+   "hi": "हे मुनिश्रेष्ठ, उसे सिरहीन देखकर लोकों का कल्याण करने वाले शंकर ने मुस्कुराते हुए सामने खड़े वीरभद्र से कहा।",
+   "en": "O best of sages, seeing it headless, Shankara, benefactor of the worlds, smiled and spoke to Virabhadra standing before him."
+  },
+  {
+   "n": 23,
+   "sa": "शिरः कुत्रेति तेनोक्तं वीरभद्रोऽब्रवीत्प्रभुः ।\nमया शिरो हुतं चाग्नौ तदानीमेव शङ्कर ॥",
+   "hi": "जब प्रभु ने पूछा, ‘सिर कहाँ है?’, तब वीरभद्र बोला, ‘शंकर, मैंने उसी समय सिर को अग्नि में होम कर दिया था।’",
+   "en": "When the Lord asked, ‘Where is the head?’, Virabhadra replied, ‘Shankara, I offered the head into the fire at that very moment.’"
+  },
+  {
+   "n": 24,
+   "sa": "इति श्रुत्वा वचस्तस्य वीरभद्रस्य शङ्करः ।\nदेवान् तथाज्ञपत्प्रीत्या यदुक्तं तत्पुरा प्रभुः ॥",
+   "hi": "वीरभद्र की यह बात सुनकर प्रभु शंकर ने प्रेमपूर्वक देवताओं को वैसी ही आज्ञा दी, जैसी उन्होंने पहले कही थी।",
+   "en": "Hearing these words of Virabhadra, Lord Shankara lovingly commanded the gods to do as he had said before."
+  },
+  {
+   "n": 25,
+   "sa": "विधाय कार्त्स्न्येन च तद्यदाह भगवान् भवः ।\nमया विष्ण्वादयः सर्वे भृग्वादीनथ सत्वरम् ॥",
+   "hi": "भगवान भव ने जो कहा था, उसे पूरी तरह पूरा करते हुए मैंने, विष्णु आदि सबने और भृगु आदि ने शीघ्रता से,",
+   "en": "Carrying out in full what the blessed Bhava had said, I, Vishnu and all the others, along with Bhrigu and the rest, swiftly"
+  },
+  {
+   "n": 26,
+   "sa": "अथ प्रजापतेस्तस्य सवनीयपशोः शिरः ।\nबस्तस्य सन्दधुः शम्भोः कायेनारं सुशासनात् ॥",
+   "hi": "शम्भु की उत्तम आज्ञा से यज्ञ के पशु बकरे का सिर तुरन्त उस प्रजापति के शरीर से जोड़ दिया।",
+   "en": "joined at once, by Shambhu's gracious command, the head of the goat, the sacrificial animal, to the body of that Prajapati."
+  },
+  {
+   "n": 27,
+   "sa": "सन्धीयमाने शिरसि शम्भुसद्दृष्टिवीक्षितः ।\nसद्यः सुप्त इवोत्तस्थौ लब्धप्राणः प्रजापतिः ॥",
+   "hi": "सिर जुड़ते ही, शम्भु की कृपादृष्टि पड़ने पर, प्रजापति प्राण पाकर तुरन्त ऐसे उठ खड़े हुए मानो सोकर उठे हों।",
+   "en": "As the head was joined and Shambhu's gracious gaze fell upon him, Prajapati regained life and at once rose up as if from sleep."
+  },
+  {
+   "n": 28,
+   "sa": "उत्थितश्चाग्रतः शम्भुं ददर्श करुणानिधिम् ।\nदक्षः प्रीतमतिः प्रीत्या संस्थितः सुप्रसन्नधीः ॥",
+   "hi": "उठकर दक्ष ने अपने सामने करुणा के सागर शम्भु को देखा। उनका मन आनन्द से भर गया और वे प्रेम से प्रसन्नचित्त होकर खड़े रहे।",
+   "en": "Having risen, Daksha saw before him Shambhu, the ocean of compassion. His heart was filled with joy, and he stood there with love and a serene mind."
+  },
+  {
+   "n": 29,
+   "sa": "पुरा हरमहाद्वेषकलिलात्माभवद्धि सः ।\nशिवावलोकनात् सद्यः शरच्चन्द्र इवामलः ॥",
+   "hi": "पहले उनका मन हर के प्रति घोर द्वेष से मलिन था, पर शिव के दर्शन से वह तुरन्त शरद ऋतु के चन्द्रमा के समान निर्मल हो गया।",
+   "en": "Before, his soul had been clouded by fierce hatred of Hara; at the sight of Shiva it became at once as spotless as the autumn moon."
+  },
+  {
+   "n": 30,
+   "sa": "भवं स्तोतुमनाः सोऽथ नाशक्नोदनुरागतः ।\nउत्कण्ठाविकलत्वाच्च सम्परेतां सुतां स्मरन् ॥",
+   "hi": "वे भव की स्तुति करना चाहते थे, पर प्रेम के कारण और अपनी मृत पुत्री को याद करके व्याकुलता से विह्वल होने के कारण कर न सके।",
+   "en": "He wished to praise Bhava but could not, overcome by love and by the anguish of longing as he remembered his daughter who had died."
+  },
+  {
+   "n": 31,
+   "sa": "अथ दक्षः प्रसन्नात्मा शिवं लज्जासमन्वितः ।\nतुष्टाव प्रणतो भूत्वा शङ्करं लोकशङ्करम् ॥",
+   "hi": "फिर प्रसन्नचित्त दक्ष ने लज्जा से भरकर, प्रणाम करके लोकों का कल्याण करने वाले शंकर शिव की स्तुति की।",
+   "en": "Then Daksha, his mind at peace and filled with shame, bowed down and praised Shiva, Shankara, the benefactor of the worlds."
+  },
+  {
+   "n": 32,
+   "sa": "नमामि देव वरदं वरेण्यं\nमहेश्वरं ज्ञाननिधिं सनातनम् ।\nनमामि देवाधिपतीश्वरं हरं\nसदा सुखाढ्यं जगदेकबान्धवम् ॥",
+   "hi": "मैं वरदायक, सर्वश्रेष्ठ, ज्ञान के भण्डार, सनातन महेश्वर देव को नमस्कार करता हूँ। मैं देवताओं के अधिपतियों के भी ईश्वर, सदा आनन्द से पूर्ण, जगत के एकमात्र बन्धु हर को नमस्कार करता हूँ।",
+   "en": "I bow to the god who grants boons, the most worthy, Maheshvara, treasure of knowledge, the eternal. I bow to Hara, lord even of the lords of the gods, ever full of bliss, the one friend of the world.",
+   "speaker_sa": "दक्ष उवाच",
+   "speaker_hi": "दक्ष ने कहा",
+   "speaker_en": "Daksha said"
+  },
+  {
+   "n": 33,
+   "sa": "नमामि विश्वेश्वर विश्वरूपं\nपुरातनं ब्रह्मनिजात्मरूपम् ।\nनमामि शर्वं भवभावभावं\nपरात्परं शङ्करमानतोऽस्मि ॥",
+   "hi": "हे विश्वेश्वर, मैं आपको नमस्कार करता हूँ, जिनका रूप यह विश्व है, जो पुरातन हैं और ब्रह्म ही जिनका अपना स्वरूप है। मैं संसार की सत्ता के आधार, परात्पर शर्व को नमस्कार करता हूँ; मैं शंकर के आगे नतमस्तक हूँ।",
+   "en": "O Lord of the universe, I bow to you whose form is the universe, the ancient one whose very self is Brahman. I bow to Sharva, the ground of all existence, higher than the highest; before Shankara I bow my head."
+  },
+  {
+   "n": 34,
+   "sa": "देवदेव महादेव कृपां कुरु नमोऽस्तु ते ।\nअपराधं क्षमस्वाद्य मम शम्भो कृपानिधे ॥",
+   "hi": "हे देवों के देव महादेव, कृपा कीजिए, आपको नमस्कार है। हे कृपानिधान शम्भु, आज मेरे अपराध को क्षमा कीजिए।",
+   "en": "O God of gods, Mahadeva, have mercy; salutations to you. O Shambhu, treasure of compassion, forgive my offense today."
+  },
+  {
+   "n": 35,
+   "sa": "अनुग्रहः कृतस्ते हि दण्डव्याजेन शङ्कर ।\nखलोऽहं मूढधीर्देव ज्ञातं तत्त्वं मया न ते ॥",
+   "hi": "हे शंकर, आपने दण्ड के बहाने मुझ पर अनुग्रह ही किया है। हे देव, मैं दुष्ट और मूढ़बुद्धि हूँ; मैंने आपके तत्त्व को नहीं जाना।",
+   "en": "O Shankara, under the guise of punishment you have shown me grace. O God, I am wicked and dull-witted; I did not know your true nature."
+  },
+  {
+   "n": 36,
+   "sa": "अद्य ज्ञातं मया तत्त्वं सर्वोपरि भवान्मतः ।\nविष्णुब्रह्मादिभिः सेव्यो वेदवेद्यो महेश्वरः ॥",
+   "hi": "आज मैंने तत्त्व को जान लिया है कि आप सबसे ऊपर हैं। आप विष्णु, ब्रह्मा आदि द्वारा सेवनीय, वेदों द्वारा जानने योग्य महेश्वर हैं।",
+   "en": "Today I have understood the truth: you stand above all. You are Maheshvara, served by Vishnu, Brahma and the others, the one to be known through the Vedas."
+  },
+  {
+   "n": 37,
+   "sa": "साधूनां कल्पवृक्षस्त्वं दुष्टानां दण्डधृक् सदा ।\nस्वतन्त्रः परमात्मा हि भक्ताभीष्टवरप्रदः ॥",
+   "hi": "आप सज्जनों के लिए कल्पवृक्ष हैं और दुष्टों के लिए सदा दण्ड धारण करने वाले हैं। आप स्वतन्त्र परमात्मा हैं और भक्तों को मनचाहा वर देने वाले हैं।",
+   "en": "To the good you are the wish-fulfilling tree; to the wicked you are ever the bearer of the rod. You are the independent Supreme Self, granting devotees the boons they desire."
+  },
+  {
+   "n": 38,
+   "sa": "विद्यातपोव्रतधरानसृजः प्रथमं द्विजा ।\nआत्मतत्त्वं समावेत्तुं मुखतः परमेश्वरः ॥",
+   "hi": "हे परमेश्वर, आपने आत्मतत्त्व को जानने के लिए सबसे पहले अपने मुख से विद्या, तप और व्रत धारण करने वाले ब्राह्मणों को रचा।",
+   "en": "O Supreme Lord, you first created from your mouth the brahmins, bearers of learning, austerity and vows, so that the truth of the Self might be known."
+  },
+  {
+   "n": 39,
+   "sa": "सर्वापद्भ्यः पालयिता गोपतिस्तु पशूनिव ।\nगृहीतदण्डो दुष्टांस्तान् मर्यादापरिपालकः ॥",
+   "hi": "जैसे ग्वाला पशुओं की रक्षा करता है, वैसे ही आप सब विपत्तियों से रक्षा करते हैं। आप दुष्टों के लिए दण्ड धारण करके मर्यादा का पालन करते हैं।",
+   "en": "As a herdsman guards his cattle, you protect from every calamity; taking up the rod against the wicked, you uphold the bounds of right conduct."
+  },
+  {
+   "n": 40,
+   "sa": "मया दुरुक्तविशिखैः प्रविद्धः परमेश्वरः ।\nअमरानतिदीनाशान् मदनुग्रहकारकः ॥",
+   "hi": "मैंने कटु वचनों के बाणों से परमेश्वर को बींधा, फिर भी आपने अत्यन्त दीन और निराश देवताओं पर और मुझ पर अनुग्रह किया।",
+   "en": "I pierced the Supreme Lord with the arrows of harsh words, yet you have shown grace to the gods in their deep distress and to me."
+  },
+  {
+   "n": 41,
+   "sa": "स भवान् भगवान् शम्भो दीनबन्धो परात्परः ।\nस्वकृतेन महार्हेण सन्तुष्टो भक्तवत्सल ॥",
+   "hi": "हे भगवान शम्भु, दीनबन्धु, परात्पर, भक्तवत्सल, आप ऐसे ही हैं; अपने ही महान कार्य से आप प्रसन्न हों।",
+   "en": "Such are you, blessed Shambhu, friend of the lowly, higher than the highest, loving to your devotees; may you be pleased by your own noble deed."
+  },
+  {
+   "n": 42,
+   "sa": "इति स्तुत्वा महेशानं शङ्करं लोकशङ्करम् ।\nप्रजापतिर्विनीतात्मा विरराम महाप्रभुम् ॥",
+   "hi": "इस प्रकार लोकों का कल्याण करने वाले महाप्रभु महेशान शंकर की स्तुति करके विनम्र प्रजापति मौन हो गए।",
+   "en": "Having thus praised the great Lord Maheshana, Shankara, benefactor of the worlds, Prajapati fell silent in humility.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 43,
+   "sa": "अथ विष्णुः प्रसन्नात्मा तुष्टाव वृषभध्वजम् ।\nबाष्पगद्गदया वाण्या सुप्रणम्य कृताञ्जलिः ॥",
+   "hi": "तब प्रसन्नचित्त विष्णु ने भली-भाँति प्रणाम करके, हाथ जोड़कर, आँसुओं से रुँधी वाणी में वृषभध्वज की स्तुति की।",
+   "en": "Then Vishnu, his heart gladdened, bowed low with joined palms and praised the bull-bannered Lord in a voice choked with tears."
+  },
+  {
+   "n": 44,
+   "sa": "महादेव महेशान लोकानुग्रहकारक ।\nपरब्रह्म परात्मा त्वं दीनबन्धो दयानिधे ॥",
+   "hi": "हे महादेव, हे महेशान, हे लोकों पर अनुग्रह करने वाले, आप परब्रह्म और परमात्मा हैं, हे दीनबन्धु, हे दयानिधि।",
+   "en": "O Mahadeva, O Maheshana, who bestow grace on the worlds, you are the Supreme Brahman and the Supreme Self, O friend of the lowly, O treasure of mercy.",
+   "speaker_sa": "विष्णुरुवाच",
+   "speaker_hi": "विष्णु ने कहा",
+   "speaker_en": "Vishnu said"
+  },
+  {
+   "n": 45,
+   "sa": "सर्वव्यापी स्वैरवर्ती वेदवेद्ययशाः प्रभो ।\nअनुग्रहः कृतस्तेन कृताश्चासुकृता वयम् ॥",
+   "hi": "हे प्रभु, आप सर्वव्यापी हैं, अपनी इच्छा से चलने वाले हैं, और आपकी कीर्ति वेदों द्वारा जानी जाती है। आपने अनुग्रह किया है और हम सबको पुण्यशाली बना दिया है।",
+   "en": "O Lord, all-pervading, acting by your own will, whose glory is known through the Vedas, you have shown us grace and made us righteous."
+  },
+  {
+   "n": 46,
+   "sa": "दक्षोऽयं मम भक्तस्त्वां यन्निनिन्द खलः पुरा ।\nतत् क्षन्तव्यं महेशाद्य निर्विकारो यतो भवान् ॥",
+   "hi": "यह दक्ष मेरा भक्त है। इस दुष्ट ने पहले जो आपकी निन्दा की, हे महेश, आज उसे क्षमा कर दीजिए, क्योंकि आप विकाररहित हैं।",
+   "en": "This Daksha is my devotee. O Mahesha, forgive today the wicked slander he once spoke against you, for you are beyond all change."
+  },
+  {
+   "n": 47,
+   "sa": "कृतो मयापराधोऽपि तव शङ्कर मौढ्यतः ।\nत्वद्गणेन कृतं युद्धं वीरभद्रेण पक्षतः ॥",
+   "hi": "हे शंकर, मैंने भी मूर्खतावश आपका अपराध किया, क्योंकि उसका पक्ष लेकर मैंने आपके गण वीरभद्र से युद्ध किया।",
+   "en": "O Shankara, I too wronged you out of folly, for taking his side I fought against your gana Virabhadra."
+  },
+  {
+   "n": 48,
+   "sa": "त्वं मे स्वामी परब्रह्म दासोऽहं ते सदाशिव ।\nपोष्यश्चापि सदा ते हि सर्वेषां त्वं पिता यतः ॥",
+   "hi": "हे सदाशिव, आप मेरे स्वामी परब्रह्म हैं और मैं आपका दास हूँ। मैं सदा आपके द्वारा पालन किए जाने योग्य हूँ, क्योंकि आप सबके पिता हैं।",
+   "en": "O Sadashiva, you are my master, the Supreme Brahman, and I am your servant. I am ever to be sustained by you, for you are the father of all."
+  },
+  {
+   "n": 49,
+   "sa": "देवदेव महादेव करुणासागर प्रभो ।\nस्वतन्त्रः परमात्मा त्वं परमेशोऽद्वयोऽव्ययः ॥",
+   "hi": "हे देवों के देव महादेव, हे करुणा के सागर प्रभु, आप स्वतन्त्र परमात्मा, परमेश्वर, अद्वितीय और अविनाशी हैं।",
+   "en": "O God of gods, Mahadeva, ocean of compassion, O Lord, you are the independent Supreme Self, the Supreme Lord, the one without a second, the imperishable.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 50,
+   "sa": "मम पुत्रोपरि कृतो देवानुग्रह ईश्वर ।\nस्वापमानमगणयन् दक्षयज्ञं समुद्धर ॥",
+   "hi": "हे ईश्वर, हे देव, आपने मेरे पुत्र पर अनुग्रह किया है। अपने अपमान को न गिनते हुए दक्ष के यज्ञ का उद्धार कीजिए।",
+   "en": "O Lord, O God, you have shown grace to my son. Disregarding the insult to yourself, restore Daksha's sacrifice."
+  },
+  {
+   "n": 51,
+   "sa": "प्रसन्नो भव देवेश सर्वशापान्निराकुरु ।\nसबोधः प्रेरकस्त्वं मे त्वमेव विनिवारकः ॥",
+   "hi": "हे देवेश, प्रसन्न होइए और सारे शापों को दूर कीजिए। आप ही मुझे ज्ञान के साथ प्रेरित करने वाले हैं और आप ही मुझे रोकने वाले हैं।",
+   "en": "Be pleased, O Lord of the gods, and remove all the curses. You alone, with true understanding, are the one who moves me to act and the one who holds me back."
+  },
+  {
+   "n": 52,
+   "sa": "इति स्तुत्वा महेशानं परमं च महामुने ।\nकृताञ्जलिपुटो भूत्वा विनम्रीकृतमस्तकः ॥",
+   "hi": "हे महामुनि, इस प्रकार मैंने हाथ जोड़कर और सिर झुकाकर परम महेशान की स्तुति की।",
+   "en": "O great sage, thus I praised the supreme Maheshana with joined palms and head bowed low."
+  },
+  {
+   "n": 53,
+   "sa": "अथ शक्रादयो देवा लोकपालाः सुचेतसः ।\nतुष्टुवुः शङ्करं देवं प्रसन्नमुखपङ्कजम् ॥",
+   "hi": "फिर इन्द्र आदि देवताओं और शुद्ध मन वाले लोकपालों ने प्रसन्न कमल-मुख वाले देव शंकर की स्तुति की।",
+   "en": "Then the gods led by Indra and the guardians of the worlds, pure of heart, praised the god Shankara, whose lotus face shone with grace."
+  },
+  {
+   "n": 54,
+   "sa": "ततः प्रसन्नमनसः सर्वे देवास्तथा परे ।\nसिद्धर्षयः प्रजेशाश्च तुष्टुवुः शङ्करं मुदा ॥",
+   "hi": "तब प्रसन्न मन वाले सभी देवताओं, अन्य लोगों, सिद्धों, ऋषियों और प्रजापतियों ने आनन्द से शंकर की स्तुति की।",
+   "en": "Then, with joyful hearts, all the gods and the others, the Siddhas, the sages and the Prajapatis, gladly praised Shankara."
+  },
+  {
+   "n": 55,
+   "sa": "तथोपदेवनागाश्च सदस्या ब्राह्मणास्तथा ।\nप्रणम्य परया भक्त्या तुष्टुवुश्च पृथक् पृथक् ॥",
+   "hi": "इसी प्रकार उपदेवताओं, नागों, सभासदों और ब्राह्मणों ने परम भक्ति से प्रणाम करके अलग-अलग उनकी स्तुति की।",
+   "en": "Likewise the lesser gods, the Nagas, the members of the assembly and the brahmins bowed with supreme devotion and each praised him in turn."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

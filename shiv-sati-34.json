@@ -1,0 +1,177 @@
+{
+ "chapter": 34,
+ "title_sa": "यज्ञवाटे देवानां दुःशकुनदर्शनम्",
+ "title_hi": "यज्ञस्थल पर देवताओं को अपशकुन-दर्शन",
+ "title_en": "Ill Omens at the Sacrificial Ground",
+ "summary_hi": "वीरभद्र के गणों सहित प्रस्थान करते ही दक्ष के यज्ञस्थल पर भयंकर अपशकुन प्रकट होते हैं, जैसे भूकंप, दिन में तारे, रक्त-वर्षा और गिद्धों का मँडराना। दक्ष और देवता भय से मूर्छित होकर विलाप करते हैं। आकाशवाणी दक्ष को धिक्कारती है और शिव से उत्पन्न होने वाले महान दुःख की घोषणा करती है। भयभीत दक्ष भगवान विष्णु की शरण में जाता है।",
+ "summary_en": "As Virabhadra sets out with the ganas, terrible omens appear at Daksha's sacrificial site: an earthquake, stars at midday, a rain of blood and vultures circling overhead. Daksha and the gods faint and lament in terror. A heavenly voice rebukes Daksha and foretells great sorrow arising from Shiva. Terrified, Daksha goes to Vishnu for refuge.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "एवं प्रचलिते चास्मिन् वीरभद्रे गणान्विते ।\nदुष्टचिह्नानि दक्षेण दृष्टानि विबुधैरपि ॥",
+   "hi": "जब वीरभद्र इस प्रकार अपने गणों के साथ चल पड़े, तब दक्ष ने और देवताओं ने भी अशुभ चिह्न देखे।",
+   "en": "When Virabhadra had thus set out with his ganas, Daksha and the gods too beheld evil signs.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा जी ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 2,
+   "sa": "उत्पाता विविधाश्चासन् वीरभद्रे गणान्विते ।\nत्रिविधा अपि देवर्षे यज्ञविध्वंससूचकाः ॥",
+   "hi": "हे देवर्षि! गणों सहित वीरभद्र के चलने पर अनेक प्रकार के उत्पात होने लगे। वे तीनों प्रकार के उत्पात यज्ञ के विध्वंस की सूचना दे रहे थे।",
+   "en": "O divine sage, as Virabhadra advanced with his ganas, portents of many kinds arose. All three kinds of portents foretold the destruction of the sacrifice."
+  },
+  {
+   "n": 3,
+   "sa": "दक्षवामाक्षिबाहूरुविस्पन्दः समजायत ।\nनानाकष्टप्रदस्तात सर्वथाशुभसूचकः ॥",
+   "hi": "हे तात! दक्ष की बाईं आँख, बाईं भुजा और बाईं जाँघ फड़कने लगी, जो अनेक कष्टों को देने वाली और सब प्रकार से अमंगल की सूचक थी।",
+   "en": "Dear one, Daksha's left eye, left arm and left thigh began to throb, which brings many troubles and foretells ill fortune in every way."
+  },
+  {
+   "n": 4,
+   "sa": "भूकम्पः समभूत्तत्र दक्षयागस्थले तदा ।\nदक्षोऽपश्यच्च मध्याह्ने नक्षत्राण्यद्भुतानि च ॥",
+   "hi": "उस समय दक्ष के यज्ञस्थल पर भूकंप हुआ, और दक्ष ने दोपहर में ही अद्भुत तारे देखे।",
+   "en": "Then an earthquake struck Daksha's sacrificial ground, and at midday Daksha saw strange stars in the sky."
+  },
+  {
+   "n": 5,
+   "sa": "दिशश्चासन्सुमलिनाः कर्बुरोऽभूद्दिवाकरः ।\nपरिवेषसहस्रेण सङ्क्रान्तश्च भयङ्करः ॥",
+   "hi": "दिशाएँ अत्यंत मलिन हो गईं, सूर्य चितकबरा हो गया और हजारों घेरों से घिरकर भयंकर दिखाई देने लगा।",
+   "en": "The quarters grew murky and dim, and the sun turned mottled; ringed by a thousand halos, it looked fearsome."
+  },
+  {
+   "n": 6,
+   "sa": "नक्षत्राणि पतन्ति स्म विद्युदग्निप्रभाणि च ।\nनक्षत्राणामभूद्वक्रा गतिश्चाधोमुखी तदा ॥",
+   "hi": "बिजली और अग्नि के समान चमकते तारे गिरने लगे, और उस समय नक्षत्रों की गति टेढ़ी और नीचे की ओर हो गई।",
+   "en": "Stars blazing like lightning and fire began to fall, and the courses of the constellations turned crooked and downward."
+  },
+  {
+   "n": 7,
+   "sa": "गृध्रा दक्षशिरः स्पृष्ट्वा समुद्भूताः सहस्रशः ।\nआसीद् गृध्रपक्षच्छायैः सच्छायो यागमण्डपः ॥",
+   "hi": "हजारों गिद्ध दक्ष के सिर को छूते हुए ऊपर उड़ने लगे, और गिद्धों के पंखों की छाया से यज्ञमंडप ढक गया।",
+   "en": "Thousands of vultures rose up, brushing Daksha's head, and the sacrificial pavilion was darkened by the shadow of their wings."
+  },
+  {
+   "n": 8,
+   "sa": "ववाशिरे यागभूमौ क्रोष्टारो नेत्रकस्तदा ।\nउल्कावृष्टिरभूत्तत्र श्वेतवृश्चिकसम्भवा ॥",
+   "hi": "तब यज्ञभूमि में सियार हुआँ-हुआँ करने लगे, और वहाँ उल्काओं के साथ श्वेत बिच्छुओं की वर्षा होने लगी।",
+   "en": "Then jackals howled on the sacrificial ground, and a shower of meteors fell there along with white scorpions."
+  },
+  {
+   "n": 9,
+   "sa": "खरा वाता ववुस्तत्र पांशुवृष्टिसमन्विताः ।\nशलभाश्च समुद्भूता विवर्तानिलकम्पिताः ॥",
+   "hi": "वहाँ धूल की वर्षा के साथ प्रचंड आँधियाँ चलने लगीं, और बवंडर से उड़ाए हुए टिड्डी-दल उमड़ पड़े।",
+   "en": "Fierce winds blew there with showers of dust, and swarms of locusts rose up, tossed about by whirlwinds."
+  },
+  {
+   "n": 10,
+   "sa": "नीतश्च पवनैरूर्ध्वं स दक्षाध्वरमण्डपः ।\nदैवान्वितेन दक्षेण यः कृतो नूतनोऽद्भुतः ॥",
+   "hi": "दक्ष ने देवताओं के साथ मिलकर जो नया और अद्भुत यज्ञमंडप बनाया था, उसे आँधियाँ ऊपर उड़ा ले गईं।",
+   "en": "The new and wondrous pavilion of the sacrifice, which Daksha had built together with the gods, was lifted into the air by the winds."
+  },
+  {
+   "n": 11,
+   "sa": "वेमुर्दक्षादयः सर्वे तदा शोणितमद्भुतम् ।\nवेमुश्च मांसखण्डानि सशल्यानि मुहुर्मुहुः ॥",
+   "hi": "तब दक्ष आदि सभी विचित्र रूप से रक्त उगलने लगे, और बार-बार हड्डियों सहित मांस के टुकड़े उगलने लगे।",
+   "en": "Then Daksha and all the others strangely vomited blood, and again and again they vomited lumps of flesh with bits of bone."
+  },
+  {
+   "n": 12,
+   "sa": "सकम्पाश्च बभूवुस्ते दीपा वातहता इव ।\nदुःखिताश्चाभवन्सर्वे शस्त्रधाराहता इव ॥",
+   "hi": "वे सब हवा के झोंके से काँपते दीपकों की तरह काँपने लगे, और शस्त्र की धार से आहत लोगों के समान दुखी हो गए।",
+   "en": "They trembled like lamps buffeted by the wind, and all were stricken as though struck by the edges of weapons."
+  },
+  {
+   "n": 13,
+   "sa": "तदा निनादजातानि बाष्पवर्षाणि तत्क्षणे ।\nप्रातस्तुषारवर्षीणि पद्मानीव वनान्तरे ॥",
+   "hi": "उसी क्षण उनकी आँखों से क्रंदन के साथ आँसुओं की धाराएँ बह चलीं, जैसे वन में प्रातःकाल कमलों से ओस की बूँदें टपकती हैं।",
+   "en": "At that very moment tears streamed from them amid cries, like lotuses in a forest dripping dew at dawn."
+  },
+  {
+   "n": 14,
+   "sa": "दक्षाद्यक्षीणि जातानि ह्यकस्माद्विशदान्यपि ।\nनिशायां कमलाश्चैव कुमुदानीव सङ्गवे ॥",
+   "hi": "दक्ष आदि की आँखें, जो पहले निर्मल थीं, अचानक ऐसी हो गईं जैसे रात में कमल और दिन चढ़ने पर कुमुद मुरझा जाते हैं।",
+   "en": "The eyes of Daksha and the others, clear before, suddenly closed and dimmed, like lotuses at night and night-lilies in the morning."
+  },
+  {
+   "n": 15,
+   "sa": "असृग्ववर्ष देवश्च तिमिरेणावृता दिशः ।\nदिग्दाहोऽभूद्विशेषेण त्रासयन् सकलाञ्जनान् ॥",
+   "hi": "आकाश से रक्त की वर्षा होने लगी, दिशाएँ अंधकार से ढक गईं, और विशेष रूप से दिशाओं में दाह होने लगा, जिससे सब लोग भयभीत हो गए।",
+   "en": "The sky rained blood, the quarters were veiled in darkness, and the horizons blazed as if on fire, terrifying everyone."
+  },
+  {
+   "n": 16,
+   "sa": "एवंविधान्यरिष्टानि ददृशुर्विबुधादयः ।\nभयमापेदिरेऽत्यन्तं मुने विष्ण्वादिकास्तदा ॥",
+   "hi": "हे मुनि! देवता आदि ने इस प्रकार के अपशकुन देखे, और तब विष्णु आदि अत्यंत भयभीत हो गए।",
+   "en": "O sage, the gods and others beheld such evil omens, and Vishnu and the rest were then seized by great fear."
+  },
+  {
+   "n": 17,
+   "sa": "भुवि ते मूर्छिताः पेतुर्हा हताः स्म इतीरयन् ।\nतरवस्तीरसञ्जाता नदीवेगहता इव ॥",
+   "hi": "'हाय, हम मारे गए!' ऐसा कहते हुए वे मूर्छित होकर धरती पर गिर पड़े, जैसे नदी के किनारे उगे पेड़ नदी के वेग से उखड़कर गिर जाते हैं।",
+   "en": "Crying, 'Alas, we are slain!', they fell senseless to the ground, like trees on a riverbank struck down by the rushing current."
+  },
+  {
+   "n": 18,
+   "sa": "पतित्वा ते स्थिता भूमौ क्रूराः सर्पा हता इव ।\nकन्दुका इव ते भूयः पतिताः पुनरुत्थिताः ॥",
+   "hi": "गिरकर वे धरती पर ऐसे पड़े रहे जैसे चोट खाए हुए क्रूर सर्प पड़े हों। फिर गेंद की तरह वे बार-बार गिरते और फिर उठते रहे।",
+   "en": "Having fallen, they lay on the ground like fierce serpents that have been struck. Like balls, they fell again and again and rose once more."
+  },
+  {
+   "n": 19,
+   "sa": "ततस्ते तापसन्तप्ता रुरुदुः कुररी इव ।\nरोदनध्वनिसङ्क्रातोरुक्तिप्रत्युक्तिका इव ॥",
+   "hi": "फिर संताप से जलते हुए वे कुररी पक्षी की तरह रोने लगे, और उनके रोने की ध्वनियाँ आपस में ऐसे घुल-मिल गईं मानो बातचीत में कथन और प्रत्युत्तर चल रहे हों।",
+   "en": "Then, burning with anguish, they wailed like ospreys, and the sounds of their weeping mingled together like words and replies in a conversation."
+  },
+  {
+   "n": 20,
+   "sa": "सवैकुण्ठास्ततः सर्वे तदा कुण्ठितशक्तयः ।\nस्वस्वोपकण्ठमाकण्ठं लुलुठुः कमठा इव ॥",
+   "hi": "तब विष्णु सहित सभी, जिनकी शक्तियाँ कुंठित हो चुकी थीं, अपनी-अपनी जगह पर गर्दन तक सिकुड़कर कछुओं की तरह लोटने लगे।",
+   "en": "Then all of them, Vishnu included, their powers blunted, rolled about where they lay, shrinking in up to the neck like tortoises."
+  },
+  {
+   "n": 21,
+   "sa": "एतस्मिन्नन्तरे तत्र सञ्जाता चाशरीरवाक् ।\nश्रावयत्यखिलान् देवान् दक्षं चैव विशेषतः ॥",
+   "hi": "इसी बीच वहाँ एक आकाशवाणी हुई, जो सभी देवताओं को और विशेष रूप से दक्ष को सुनाई दे रही थी।",
+   "en": "Meanwhile a bodiless voice arose there, addressed to all the gods and to Daksha in particular."
+  },
+  {
+   "n": 22,
+   "sa": "धिक् जन्म तव दक्षाद्य महामूढोऽसि पापधीःस् ॥\nभविष्यति महद्दुःखमनिवार्यं हरोद्भवम् ॥",
+   "hi": "हे दक्ष! तुम्हारे जन्म को धिक्कार है! तुम महामूर्ख और पापबुद्धि हो। शिव से उत्पन्न होने वाला महान दुःख तुम पर आएगा, जिसे टाला नहीं जा सकता।",
+   "en": "Shame on your birth, Daksha! You are utterly deluded and sinful-minded. A great sorrow will befall you, arising from Hara, and it cannot be averted.",
+   "speaker_sa": "आकाशवाण्युवाच",
+   "speaker_hi": "आकाशवाणी ने कहा",
+   "speaker_en": "The heavenly voice said"
+  },
+  {
+   "n": 23,
+   "sa": "सहायिनोऽत्र ये मूढास्तव देवादयः स्थिताः ।\nतेषामपि महद्दुःखं भविष्यति न संशयः ॥",
+   "hi": "जो मूर्ख देवता आदि यहाँ तुम्हारे सहायक बनकर खड़े हैं, उन्हें भी महान दुःख भोगना पड़ेगा, इसमें कोई संदेह नहीं है।",
+   "en": "Those foolish gods and others who stand here as your allies will also suffer great sorrow; of this there is no doubt."
+  },
+  {
+   "n": 24,
+   "sa": "तच्छ्रुत्वाकाशवचनं दृष्ट्वारिष्टानि तानि च ।\nदक्षः प्रापद्भयं चाति परे देवादयोऽपि ह ॥",
+   "hi": "वह आकाशवाणी सुनकर और उन अपशकुनों को देखकर दक्ष अत्यंत भयभीत हो गया, और अन्य देवता आदि भी डर गए।",
+   "en": "Hearing the voice from the sky and seeing those ill omens, Daksha was gripped by intense fear, and so were the gods and the others.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा जी ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 25,
+   "sa": "वेपमानस्तदा दक्षो विकलश्चाति चेतसि ।\nअगच्छच्छरणं विष्णोः स्वप्रभोरिन्दिरापतेः ॥",
+   "hi": "तब काँपता हुआ और मन में अत्यंत व्याकुल दक्ष अपने स्वामी, लक्ष्मीपति विष्णु की शरण में गया।",
+   "en": "Then Daksha, trembling and deeply distraught at heart, went for refuge to Vishnu, his own lord, the husband of Lakshmi."
+  },
+  {
+   "n": 26,
+   "sa": "सुप्रणम्य भयाविष्टः संस्तूय च विचेतनः ।\nअवोचद्देवदेवं तं विष्णुं स्वजनवत्सलम् ॥",
+   "hi": "भय से ग्रस्त और सुध-बुध खोए हुए दक्ष ने भलीभाँति प्रणाम करके और स्तुति करके, अपने भक्तों पर स्नेह रखने वाले देवों के देव विष्णु से कहा।",
+   "en": "Overcome by fear and bewildered, Daksha bowed down humbly, praised him, and spoke to Vishnu, the god of gods, who is loving towards his own devotees."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

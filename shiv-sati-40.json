@@ -1,0 +1,303 @@
+{
+ "chapter": 40,
+ "title_sa": "ब्रह्मादीनां कैलासयात्रा शिवदर्शनं च",
+ "title_hi": "ब्रह्मा आदि की कैलास यात्रा और शिवदर्शन",
+ "title_en": "Brahma and Others Journey to Kailasa",
+ "summary_hi": "नारद के पूछने पर ब्रह्मा बताते हैं कि दक्षयज्ञ के विध्वंस के बाद पराजित देवता और मुनि उनके पास आए। ब्रह्मा उन्हें लेकर विष्णु के पास गए। विष्णु ने कहा कि शिव को प्रसन्न करके उनसे क्षमा माँगना ही एकमात्र उपाय है, और वे स्वयं सबके साथ कैलास चले। मार्ग में अलकापुरी, सौगन्धिक वन तथा नन्दा और अलकनन्दा नदियों को देखकर देवता महान वटवृक्ष के पास पहुँचे, जहाँ शिव योगमुद्रा में विराजमान होकर नारद को ज्ञान का उपदेश दे रहे थे। देवताओं ने उन्हें प्रणाम किया, शिव ने उठकर उनका अभिवादन किया और विष्णु से आदरपूर्वक बोले।",
+ "summary_en": "At Narada's request, Brahma relates how, after the destruction of Daksha's sacrifice, the defeated gods and sages came to him. Brahma took them to Vishnu, who declared that propitiating Shiva and seeking his forgiveness was the only remedy, and himself set out with them for Kailasa. Passing Alaka, the Saugandhika forest, and the rivers Nanda and Alakananda, the gods reached the great banyan tree where Shiva sat in yogic posture, teaching knowledge to Narada. The gods bowed to him; Shiva rose, returned their salutation, and addressed Vishnu respectfully.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "विधे विधे महाप्राज्ञ शैवतत्त्वप्रदर्शक ।\nश्राविता रमणीप्राया शिवलीला महाद्भुता ॥",
+   "hi": "हे विधाता, हे महाज्ञानी, शैव तत्त्व को प्रकट करने वाले! आपने मुझे शिव की अत्यन्त मनोहर और महान अद्भुत लीला सुनाई है।",
+   "en": "O Creator, O greatly wise one, revealer of the truth of Shiva! You have recounted to me the most delightful and wondrous lila of Shiva.",
+   "speaker_sa": "नारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 2,
+   "sa": "वीरेण वीरभद्रेण दक्षयज्ञं विनाश्य वै ।\nकैलासाद्रौ गते तात किमभूत्तद्वदाधुना ॥",
+   "hi": "हे तात, वीर वीरभद्र जब दक्ष के यज्ञ का विनाश करके कैलास पर्वत पर चले गए, तब क्या हुआ? वह अब मुझे बताइए।",
+   "en": "O dear father, after the heroic Virabhadra had destroyed Daksha's sacrifice and gone to Mount Kailasa, what happened then? Tell me that now."
+  },
+  {
+   "n": 3,
+   "sa": "अथ देवगणाः सर्वे मुनयश्च पराजिताः ।\nरुद्रानीकैर्विभिन्नाङ्गा मम लोकं ययुस्तदा ॥",
+   "hi": "तब पराजित हुए सभी देवगण और मुनि, जिनके अंग रुद्र की सेनाओं ने क्षत-विक्षत कर दिए थे, मेरे लोक में आए।",
+   "en": "Then all the hosts of gods and the sages, defeated, their limbs wounded by the armies of Rudra, came to my realm.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 4,
+   "sa": "स्वयम्भुवे नमस्कृत्य मह्यं संस्तूय भूरिशः ।\nतत्स्वक्लेशं विषेशेण कार्त्स्न्येनैव न्यवेदयन् ॥",
+   "hi": "मुझ स्वयम्भू को नमस्कार करके और मेरी बहुत प्रकार से स्तुति करके उन्होंने अपना कष्ट विशेष रूप से और पूर्ण रूप से निवेदन किया।",
+   "en": "Bowing to me, the Self-born, and praising me abundantly, they told me of their suffering in detail and in full."
+  },
+  {
+   "n": 5,
+   "sa": "तदाकर्ण्य ततोऽहं वै पुत्रशोकेन पीडितः ।\nअचिन्तयमतिव्यग्रो दूयमानेन चेतसा ॥",
+   "hi": "यह सुनकर मैं पुत्रशोक से पीड़ित हो गया और अत्यन्त व्याकुल होकर दुःखी मन से विचार करने लगा।",
+   "en": "Hearing this, I was stricken with grief for my son, and, greatly troubled, I pondered with an aching heart."
+  },
+  {
+   "n": 6,
+   "sa": "किं कार्यं कार्यमद्याशु मया देवसुखावहम् ।\nयेन जीवतु दक्षोऽसौ मखः पूर्णो भवेत्सुरः ॥",
+   "hi": "आज मुझे शीघ्र ऐसा कौन-सा कार्य करना चाहिए जो देवताओं को सुख देने वाला हो, जिससे यह दक्ष जीवित हो जाए और देवताओं का यज्ञ पूर्ण हो जाए?",
+   "en": "What must I do now, and quickly, that will bring happiness to the gods, so that Daksha may live again and the sacrifice of the gods be completed?"
+  },
+  {
+   "n": 7,
+   "sa": "एवं विचार्य बहुधा नालभं शमहं मुने ।\nविष्णुं तदा स्मरन् भक्त्या ज्ञानमाप तदोचितम् ॥",
+   "hi": "हे मुने, इस प्रकार बहुत तरह से विचार करने पर भी मुझे शान्ति नहीं मिली। तब भक्तिपूर्वक विष्णु का स्मरण करने पर मुझे उचित बुद्धि प्राप्त हुई।",
+   "en": "O sage, though I deliberated in many ways, I found no peace. Then, remembering Vishnu with devotion, I gained the right understanding."
+  },
+  {
+   "n": 8,
+   "sa": "अथ देवैश्च मुनिभिर्विष्णोर्लोकमहं गतः ।\nनत्वा नुत्वा च विविधैः स्तवैर्दुःखं न्यवदेयम् ॥",
+   "hi": "तब मैं देवताओं और मुनियों के साथ विष्णु के लोक में गया और उन्हें प्रणाम करके तथा अनेक प्रकार के स्तोत्रों से उनकी स्तुति करके अपना दुःख निवेदन किया।",
+   "en": "Then, together with the gods and sages, I went to the realm of Vishnu, and having bowed to him and praised him with many hymns, I told him of our sorrow."
+  },
+  {
+   "n": 9,
+   "sa": "यथाध्वरः प्रपूर्णः स्याद्देव यज्ञकरश्च सः ।\nसुखिनः स्युः सुराः सर्वे मुनयश्च तथा कुरु ॥",
+   "hi": "हे देव, ऐसा कीजिए जिससे यज्ञ पूर्ण हो, वह यज्ञकर्ता (दक्ष) जीवित हो, और सभी देवता तथा मुनि सुखी हों।",
+   "en": "O Lord, act so that the sacrifice may be completed, its performer may live, and all the gods and sages may be happy."
+  },
+  {
+   "n": 10,
+   "sa": "देवदेव रमानाथ विष्णो देवसुखावह ।\nवयं त्वच्छरणं प्राप्ताः सदेवमुनयो ध्रुवम् ॥",
+   "hi": "हे देवों के देव, हे रमानाथ, हे विष्णु, हे देवताओं को सुख देने वाले! हम देवताओं और मुनियों सहित निश्चय ही आपकी शरण में आए हैं।",
+   "en": "O God of gods, Lord of Rama, Vishnu, giver of happiness to the gods! We, together with the gods and sages, have surely come to you for refuge."
+  },
+  {
+   "n": 11,
+   "sa": "इत्याकर्ण्य वचो मे हि ब्रह्मणः स रमेश्वरः ।\nप्रत्युवाच शिवं स्मृत्वा शिवात्मा दीनमानसः ॥",
+   "hi": "मुझ ब्रह्मा के ये वचन सुनकर, शिव को अपनी आत्मा मानने वाले रमापति ने शिव का स्मरण करके विनम्र मन से उत्तर दिया।",
+   "en": "Hearing these words of mine, Brahma's, the Lord of Rama, whose very self is Shiva, remembered Shiva and replied with a humble heart.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 12,
+   "sa": "तेजीयसि न सा भूता कृतागसि बुभूषताम् ।\nतत्र क्षेमाय बहुधा बुभूषा हि कृतागसाम् ॥",
+   "hi": "जो अपना कल्याण चाहते हैं, उनके लिए अपने से अधिक तेजस्वी के प्रति—भले ही उसने अपराध किया हो—वैरभाव हितकर नहीं होता। ऐसे में अपराधियों का कल्याण तो अनेक प्रकार से उसी को प्रसन्न करने में है।",
+   "en": "For those who seek their own welfare, hostility toward one mightier than themselves, even if he has given offence, brings no good. In such a case, the offenders' welfare lies in every way in winning his favour.",
+   "speaker_sa": "विष्णुरुवाच",
+   "speaker_hi": "विष्णु ने कहा",
+   "speaker_en": "Vishnu said"
+  },
+  {
+   "n": 13,
+   "sa": "कृतपापाः सुराः सर्वे शिवे हि परमेश्वरे ।\nपराददुर्यज्ञभागं तस्य शम्भोर्विधे यतः ॥",
+   "hi": "हे विधाता, सभी देवताओं ने परमेश्वर शिव के प्रति पाप किया है, क्योंकि उन्होंने शम्भु का यज्ञभाग उन्हें नहीं दिया।",
+   "en": "O Creator, all the gods have sinned against Shiva, the Supreme Lord, for they withheld Shambhu's share of the sacrifice."
+  },
+  {
+   "n": 14,
+   "sa": "प्रसादयध्वं सर्वे हि यूयं शुद्धेन चेतसा ।\nअथापरप्रसादं तं गृहीताङ्घ्रियुगं शिवम् ॥",
+   "hi": "अतः तुम सब शुद्ध मन से उन शिव को प्रसन्न करो, जिनकी कृपा सबसे बढ़कर है; उनके दोनों चरणों को पकड़ लो।",
+   "en": "Therefore, all of you, propitiate with pure hearts that Shiva whose grace surpasses all other, clasping his two feet."
+  },
+  {
+   "n": 15,
+   "sa": "यस्मिन् प्रकुपिते देवे विनश्यत्यखिलं जगत् ।\nसलोकपालयज्ञस्य शासनाज्जीवितं द्रुतम् ॥",
+   "hi": "जिस देव के कुपित होने पर लोकपालों सहित सारा जगत् नष्ट हो जाता है, उन्हीं की आज्ञा से यज्ञ का जीवन शीघ्र लौट सकता है।",
+   "en": "When that god is enraged, the whole world perishes together with its guardians; by his command alone can the life of the sacrifice be swiftly restored."
+  },
+  {
+   "n": 16,
+   "sa": "तमाशु प्रियया देवं विहीनं च दुरुक्तिभिः ।\nक्षमापयध्वं हृद्विद्धं दक्षेण सुदुरात्मना ॥",
+   "hi": "जो देव अपनी प्रिया से वियुक्त हो गए हैं और जिनका हृदय अत्यन्त दुष्टात्मा दक्ष के कटु वचनों से बिंधा है, उनसे शीघ्र क्षमा माँगो।",
+   "en": "Quickly beg forgiveness of that god, who has been parted from his beloved and whose heart was pierced by the harsh words of the utterly wicked Daksha."
+  },
+  {
+   "n": 17,
+   "sa": "अयमेव महोपायस्तच्छान्त्यै केवलं विधे ।\nशम्भोः सन्तुष्टये मन्ये सत्यमेवोदितं मया ॥",
+   "hi": "हे विधाता, उनकी शान्ति के लिए और शम्भु को सन्तुष्ट करने के लिए मैं यही एकमात्र महान उपाय मानता हूँ। मैंने यह सत्य ही कहा है।",
+   "en": "O Creator, this alone, I believe, is the great means of appeasing him and pleasing Shambhu. What I have said is the truth."
+  },
+  {
+   "n": 18,
+   "sa": "नाहं न त्वं सुराश्चान्ये मुनयोऽपि तनूभृतः ।\nयस्य तत्त्वं प्रमाणं च न विदुर्बलवीर्ययोः ॥",
+   "hi": "न मैं, न तुम, न अन्य देवता, न मुनि और न कोई देहधारी—कोई भी उनके तत्त्व को और उनके बल तथा पराक्रम की सीमा को नहीं जानता।",
+   "en": "Neither I, nor you, nor the other gods, nor the sages, nor any embodied being knows his true nature or the measure of his strength and valour."
+  },
+  {
+   "n": 19,
+   "sa": "आत्मतन्त्रस्य तस्यापि परस्य परमात्मनः ।\nक उपायं विधित्सेद्वै परं मूढं विरोधिनम् ॥",
+   "hi": "उन स्वतन्त्र, परात्पर परमात्मा के विरुद्ध कौन उपाय करना चाहेगा, सिवाय किसी अत्यन्त मूढ़ विरोधी के?",
+   "en": "Who would seek to scheme against that self-dependent Supreme Self, beyond all, except a utterly deluded adversary?"
+  },
+  {
+   "n": 20,
+   "sa": "चलिष्येऽहमपि ब्रह्मन् सर्वैः सार्धं शिवालयम् ।\nक्षमापयामि गिरिशं कृतागश्च शिवे ध्रुवम् ॥",
+   "hi": "हे ब्रह्मन्, मैं भी सबके साथ शिव के धाम चलूँगा और गिरिश से क्षमा माँगूँगा, क्योंकि शिव के प्रति निश्चय ही अपराध हुआ है।",
+   "en": "O Brahma, I too will go with everyone to Shiva's abode and seek forgiveness from Girisha, for an offence has surely been committed against Shiva."
+  },
+  {
+   "n": 21,
+   "sa": "इत्थमादिश्य विष्णुर्मां ब्रह्माणं सामरादिकम् ।\nसार्धं देवैर्मतिं चक्रे तद्गिरौ गमनाय सः ॥",
+   "hi": "इस प्रकार मुझ ब्रह्मा और देवताओं आदि को आदेश देकर विष्णु ने देवताओं के साथ उस पर्वत पर जाने का निश्चय किया।",
+   "en": "Having thus instructed me, Brahma, and the gods, Vishnu resolved to go with the gods to that mountain.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 22,
+   "sa": "ययौ स्वधिष्ण्यनिलयं शिवस्याद्रिवरं शुभम् ।\nकैलासं सामरमुनिप्रजेशादिमयो हरिः ॥",
+   "hi": "देवताओं, मुनियों, प्रजापतियों आदि के साथ हरि शिव के निजधाम, श्रेष्ठ और शुभ पर्वत कैलास को गए।",
+   "en": "Together with the gods, sages, Prajapatis and others, Hari went to Kailasa, the auspicious and finest of mountains, Shiva's own abode."
+  },
+  {
+   "n": 23,
+   "sa": "अतिप्रियं प्रभोर्नित्यं सुजुष्टं किन्नरादिभिः ।\nनरेतरैरप्सरोभिर्योगसिद्धैर्महोन्नतम् ॥",
+   "hi": "वह पर्वत प्रभु को सदा अत्यन्त प्रिय है, किन्नरों, अन्य अमानवों, अप्सराओं और योगसिद्धों से भली-भाँति सेवित है, और अत्यन्त ऊँचा है।",
+   "en": "That mountain is ever most dear to the Lord, much frequented by Kinnaras, other non-human beings, Apsaras and those perfected in yoga, and it rises to a great height."
+  },
+  {
+   "n": 24,
+   "sa": "नानामणिमयैः श‍ृङ्गैः शोभमानं समन्ततः ।\nनानाधातुविचित्रं वै नानाद्रुमलताकुलम् ॥",
+   "hi": "वह चारों ओर अनेक प्रकार की मणियों से बने शिखरों से शोभित है, अनेक धातुओं से रंग-बिरंगा है और अनेक वृक्षों तथा लताओं से भरा है।",
+   "en": "It shines on every side with peaks made of many kinds of gems, is variegated with many minerals, and is thick with many trees and creepers."
+  },
+  {
+   "n": 25,
+   "sa": "नानामृगगणाकीर्णं नानापक्षिसमन्वितम् ।\nनानाजलप्रस्रवणैरमरैः सिद्धयोषिताम् ॥",
+   "hi": "वह अनेक मृगसमूहों से भरा, अनेक पक्षियों से युक्त और अनेक जलप्रपातों से सम्पन्न है; जहाँ सिद्धों की दिव्य स्त्रियाँ—",
+   "en": "It teems with herds of animals, is filled with many birds, and has many streams and waterfalls; there the divine wives of the Siddhas—"
+  },
+  {
+   "n": 26,
+   "sa": "रमणैर्विहरन्तीनां नानाकन्दरसानुभिः ।\nद्रुमजातिभिरन्याभी राजितं राजतप्रभम् ॥",
+   "hi": "अपने प्रियतमों के साथ अनेक गुफाओं और शिखर-तलों पर विहार करती हैं; वह अन्य प्रकार के वृक्षों से सुशोभित और रजत के समान कान्तिमान है।",
+   "en": "sport with their beloveds among its many caves and ridges; it is adorned with yet other kinds of trees and gleams with a silvery lustre."
+  },
+  {
+   "n": 27,
+   "sa": "व्याघ्रादिभिर्महासत्त्वैर्निर्घुष्टं क्रूरतोज्झितम् ।\nसर्वशोभान्वितं दिव्यं महाविस्मयकारकम् ॥",
+   "hi": "वह बाघ आदि महाबली प्राणियों की गर्जना से गूँजता है, फिर भी क्रूरता से रहित है; वह सब प्रकार की शोभा से युक्त, दिव्य और महान आश्चर्य उत्पन्न करने वाला है।",
+   "en": "It resounds with the roars of tigers and other mighty beasts, yet is free from cruelty; it is endowed with every beauty, divine, and a source of great wonder."
+  },
+  {
+   "n": 28,
+   "sa": "पर्यस्तं गङ्गया सत्या स्थानपुण्यतरोदया ।\nसर्वपावनसङ्कर्त्र्या विष्णुपद्या सुनिर्मलम् ॥",
+   "hi": "वह गंगा से घिरा है—वह अत्यन्त निर्मल विष्णुपदी, जो सबको पवित्र करने वाली है और जिसका जल सती के स्नान से और भी पुण्यमय हो गया है।",
+   "en": "It is encircled by the Ganga, the utterly pure Vishnupadi, purifier of all, whose waters were made holier still by Sati's bathing."
+  },
+  {
+   "n": 29,
+   "sa": "एवंविधं गिरिं दृष्ट्वा कैलासाख्यं शिवप्रियम् ।\nययुस्ते विस्मयं देवा विष्ण्वाद्याः समुनीश्वराः ॥",
+   "hi": "शिव को प्रिय, कैलास नामक ऐसे पर्वत को देखकर विष्णु आदि देवता और श्रेष्ठ मुनि विस्मित हो गए।",
+   "en": "Seeing such a mountain, named Kailasa and beloved of Shiva, the gods led by Vishnu, together with the foremost sages, were filled with wonder."
+  },
+  {
+   "n": 30,
+   "sa": "तत्समीपेऽलकां रम्यां ददृशुर्नाम ते पुरीम् ।\nकुबेरस्य महादिव्यां रुद्रमित्रस्य निर्जराः ॥",
+   "hi": "उसके समीप देवताओं ने रुद्र के मित्र कुबेर की अत्यन्त दिव्य और रमणीय अलका नामक पुरी देखी।",
+   "en": "Near it the gods beheld the lovely and most divine city named Alaka, belonging to Kubera, the friend of Rudra."
+  },
+  {
+   "n": 31,
+   "sa": "वनं सौगन्धिकं चापि ददृशुस्तत्समीपतः ।\nसर्वद्रुमान्वितं दिव्यं यत्र तन्नादमद्भुतम् ॥",
+   "hi": "उसके पास ही उन्होंने सौगन्धिक वन भी देखा, जो सब प्रकार के वृक्षों से युक्त और दिव्य था, और जहाँ अद्भुत ध्वनि गूँज रही थी।",
+   "en": "Close by they also saw the Saugandhika forest, divine and full of every kind of tree, where a wondrous sound resounded."
+  },
+  {
+   "n": 32,
+   "sa": "तद्बाह्यतस्तस्य दिव्ये सरितावतिपावने ।\nनन्दा चालकनन्दा च दर्शनात्पापहारिके ॥",
+   "hi": "उसके बाहर नन्दा और अलकनन्दा नामक दो दिव्य और अत्यन्त पवित्र नदियाँ हैं, जो दर्शन मात्र से पापों को हर लेती हैं।",
+   "en": "Beyond it flow two divine and most sacred rivers, the Nanda and the Alakananda, which take away sins by their mere sight."
+  },
+  {
+   "n": 33,
+   "sa": "पपुः सुरस्त्रियो नित्यमवगूह्य स्वलोकतः ।\nविगाह्य पुम्भिस्तास्तत्र क्रीडन्ति रतिकर्शिताः ॥",
+   "hi": "देवांगनाएँ अपने लोकों से उतरकर नित्य उनका जल पीती हैं, और उनमें स्नान करके अपने पतियों के साथ वहाँ क्रीड़ा करती हैं, प्रेम-क्रीड़ा से थकी हुई।",
+   "en": "Celestial women descend from their worlds and drink of their waters daily, and having bathed in them, they sport there with their husbands, wearied by love's delights."
+  },
+  {
+   "n": 34,
+   "sa": "हित्वा यक्षेश्वरपुरीं वनं सौगन्धिकं च यत् ।\nगच्छन्तस्ते सुरा आराद्ददृशुः शाङ्करं वटम् ॥",
+   "hi": "यक्षराज की पुरी और सौगन्धिक वन को पीछे छोड़कर आगे बढ़ते हुए देवताओं ने समीप ही शंकर का वटवृक्ष देखा।",
+   "en": "Leaving behind the city of the lord of the Yakshas and the Saugandhika forest, the gods went on and saw close at hand the banyan tree of Shankara."
+  },
+  {
+   "n": 35,
+   "sa": "पर्यक्कृताचलच्छायं पादोनविटपायतम् ।\nशतयोजनकोत्सेधं निर्नीडं तापवर्जितम् ॥",
+   "hi": "उसकी छाया चारों ओर स्थिर रूप से फैली थी, उसकी शाखाएँ उसकी ऊँचाई के तीन-चौथाई तक फैली थीं, वह सौ योजन ऊँचा था, उसमें कोई घोंसला नहीं था और वह ताप से रहित था।",
+   "en": "It cast a steady shade all around; its branches spread out to three-quarters of its height; it stood a hundred yojanas tall, bore no nests, and was free from all heat."
+  },
+  {
+   "n": 36,
+   "sa": "महापुण्यवतां दृश्यं सुरम्यं चातिपावनम् ।\nशम्भुयोगस्थलं दिव्यं योगिसेव्यं महोत्तमम् ॥",
+   "hi": "वह महान पुण्यात्माओं को ही दिखाई देता है, अत्यन्त रमणीय और परम पवित्र है; वह शम्भु का दिव्य योगस्थल है, योगियों द्वारा सेवित और सर्वश्रेष्ठ है।",
+   "en": "It is visible only to those of great merit, exceedingly lovely and supremely purifying; it is Shambhu's divine seat of yoga, frequented by yogis and most excellent."
+  },
+  {
+   "n": 37,
+   "sa": "मुमुक्षुशरणे तस्मिन् महायोगमये वटे ।\nआसीनं ददृशुः सर्वे शिवं विष्ण्वादयः सुराः ॥",
+   "hi": "मोक्ष चाहने वालों के आश्रय, महायोगमय उस वटवृक्ष के नीचे विष्णु आदि सभी देवताओं ने शिव को बैठे हुए देखा।",
+   "en": "Beneath that banyan, the refuge of seekers of liberation and filled with great yoga, all the gods led by Vishnu saw Shiva seated."
+  },
+  {
+   "n": 38,
+   "sa": "विधिपुत्रैर्महासिद्धैः शिवभक्तिरतैः सदा ।\nउपास्यमानं समुदा शान्तैः संशान्तविग्रहैः ॥",
+   "hi": "सदा शिवभक्ति में लीन, शान्त और प्रशान्त स्वरूप वाले महासिद्ध ब्रह्मपुत्र आनन्दपूर्वक उनकी उपासना कर रहे थे।",
+   "en": "He was joyfully worshipped by the sons of Brahma, great Siddhas ever devoted to Shiva, tranquil and serene in form."
+  },
+  {
+   "n": 39,
+   "sa": "तथा सख्या कुबेरेण भर्त्रा गुह्यकरक्षसाम् ।\nसेव्यमानं विशेषेण स्वगणैर्ज्ञातिभिः सदा ॥",
+   "hi": "साथ ही उनके मित्र, गुह्यकों और राक्षसों के स्वामी कुबेर अपने गणों और बन्धुओं के साथ विशेष रूप से सदा उनकी सेवा कर रहे थे।",
+   "en": "He was also especially attended at all times by his friend Kubera, lord of the Guhyakas and Rakshasas, together with his own followers and kinsmen."
+  },
+  {
+   "n": 40,
+   "sa": "तापसाभीष्टसद्रूपं बिभ्रतं परमेश्वरम् ।\nवात्सल्याद्विश्वसुहृदं भस्मादिसुविराजितम् ॥",
+   "hi": "वे परमेश्वर तपस्वियों को प्रिय सौम्य रूप धारण किए हुए थे, वात्सल्य के कारण समस्त विश्व के सुहृद् थे, और भस्म आदि से सुशोभित थे।",
+   "en": "The Supreme Lord bore the gentle form beloved of ascetics; out of his tenderness he was the friend of the whole universe, and he shone adorned with sacred ash and the like."
+  },
+  {
+   "n": 41,
+   "sa": "मुने तुभ्यं प्रवोचन्तं पृच्छते ज्ञानमुत्तमम् ।\nकुशासने सूपविष्टं सर्वेषां श‍ृण्वतां सताम् ॥",
+   "hi": "हे मुने, वे कुशासन पर भली-भाँति बैठे हुए, सब सत्पुरुषों के सुनते हुए, तुम्हारे पूछने पर तुम्हें उत्तम ज्ञान का उपदेश दे रहे थे।",
+   "en": "O sage, seated comfortably on a seat of kusha grass, he was imparting the highest knowledge to you at your request, while all the virtuous ones listened."
+  },
+  {
+   "n": 42,
+   "sa": "कृत्वोरौ दक्षिणे सव्यं चरणं चैव जानुनि ।\nबाहुप्रकोष्ठाक्षमालं स्थितं सत्तर्कमुद्रया ॥",
+   "hi": "उन्होंने अपना बायाँ चरण दाहिनी जंघा पर रखा था और बाँह घुटने पर, कलाई पर अक्षमाला थी, और वे तर्कमुद्रा में स्थित थे।",
+   "en": "He had placed his left foot upon his right thigh and his arm upon his knee, with a rosary at his wrist, and he sat holding the gesture of discourse."
+  },
+  {
+   "n": 43,
+   "sa": "एवंविधं शिवं दृष्ट्वा तदा विष्ण्वादयः सुराः ।\nप्रणेमुस्त्वरितं सर्वे करौ बध्वा विनम्रकाः ॥",
+   "hi": "शिव को इस प्रकार देखकर विष्णु आदि सभी देवताओं ने तुरन्त हाथ जोड़कर विनम्रतापूर्वक प्रणाम किया।",
+   "en": "Seeing Shiva thus, all the gods led by Vishnu at once joined their palms and humbly bowed down."
+  },
+  {
+   "n": 44,
+   "sa": "उपलभ्यागतं रुद्रो मया विष्णुं सतां गतिः ।\nउत्थाय चक्रे शिरसाभिवन्दनमपि प्रभुः ॥",
+   "hi": "सत्पुरुषों की गति प्रभु रुद्र ने मेरे साथ विष्णु को आया जानकर उठकर सिर झुकाकर उनका अभिवादन भी किया।",
+   "en": "Rudra, the Lord and refuge of the good, perceiving that Vishnu had come with me, rose and saluted him with a bow of his head."
+  },
+  {
+   "n": 45,
+   "sa": "वन्दिताङ्घ्रिस्तदा सर्वैर्दिव्यैर्विष्ण्वादिभिः शिवः ।\nननामाथ यथा विष्णुः कश्यपं लोकसद्गतिः ॥",
+   "hi": "तब विष्णु आदि सभी दिव्य देवताओं द्वारा जिनके चरणों की वन्दना की गई थी, उन शिव ने भी वैसे ही प्रणाम किया, जैसे लोकों के परम आश्रय विष्णु कश्यप को प्रणाम करते हैं।",
+   "en": "Then Shiva, whose feet had been honoured by all the divine beings led by Vishnu, bowed in return, just as Vishnu, the true refuge of the worlds, bows to Kashyapa."
+  },
+  {
+   "n": 46,
+   "sa": "सुरसिद्धगणाधीशमहर्षिसुनमस्कृतम् ।\nसमुवाच सुरैर्विष्णुं कृतसन्नतिमादरात् ॥",
+   "hi": "देवताओं, सिद्धों, गणों के स्वामियों और महर्षियों द्वारा भली-भाँति वन्दित, तथा देवताओं के साथ प्रणाम कर चुके विष्णु से शिव आदरपूर्वक बोले।",
+   "en": "To Vishnu, who is revered by the lords of the gods, Siddhas and Ganas and by the great sages, and who had bowed together with the gods, Shiva spoke with respect."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

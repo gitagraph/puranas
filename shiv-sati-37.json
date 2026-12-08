@@ -1,0 +1,423 @@
+{
+ "chapter": 37,
+ "title_sa": "दक्षयज्ञविध्वंसः",
+ "title_hi": "दक्ष-यज्ञ का विध्वंस",
+ "title_en": "The Destruction of Daksha's Sacrifice",
+ "summary_hi": "वीरभद्र और विष्णु के बीच भीषण युद्ध होता है, शिवगणों और लोकपालों में द्वंद्व-युद्ध छिड़ता है। वीरभद्र विष्णु के चक्र को स्तम्भित कर देते हैं और उनका शार्ङ्ग धनुष तोड़ देते हैं, तब विष्णु और ब्रह्मा अपने लोकों को चले जाते हैं। गण यज्ञ को नष्ट करते हैं, देवताओं और ऋषियों को दंड देते हैं, और वीरभद्र दक्ष का सिर काटकर अग्निकुंड में डाल देते हैं। कार्य पूर्ण कर वीरभद्र कैलास लौटते हैं और शिव उन्हें गणों का अध्यक्ष बनाते हैं।",
+ "summary_en": "A fierce battle rages between Virabhadra and Vishnu, while Shiva's ganas duel with the Lokapalas. Virabhadra paralyzes Vishnu's discus and shatters his Sharnga bow, after which Vishnu and Brahma withdraw to their own realms. The ganas wreck the sacrifice and punish the gods and sages, and Virabhadra severs Daksha's head and casts it into the fire-pit. His task done, Virabhadra returns to Kailasa, and Shiva makes him chief of the ganas.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "वीरभद्रोऽथ युद्धे वै विष्णुना स महाबलः ।\nसंस्मृत्य शङ्करं चित्ते सर्वापद्विनिवारणम् ॥",
+   "hi": "तब महाबली वीरभद्र ने विष्णु के साथ युद्ध में, समस्त विपत्तियों का निवारण करने वाले शंकर का मन में स्मरण किया,",
+   "en": "Then the mighty Virabhadra, in battle with Vishnu, remembered in his heart Shankara, the remover of all calamities,",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 2,
+   "sa": "आरुह्य स्यन्दनं दिव्यं सर्ववैरिविमर्दनः ।\nगृहीत्वा परमास्त्राणि सिंहनादं जगर्ज ह ॥",
+   "hi": "और सब शत्रुओं का मर्दन करने वाले उन्होंने दिव्य रथ पर चढ़कर, श्रेष्ठ अस्त्रों को लेकर सिंहनाद किया।",
+   "en": "and, crusher of all enemies, he mounted his divine chariot, took up supreme weapons, and roared a lion's roar."
+  },
+  {
+   "n": 3,
+   "sa": "विष्णुश्चापि महाघोषं पाञ्चजन्याभिधं निजम् ।\nदध्मौ बली महाशङ्खं स्वकीयान् हर्षयन्निव ॥",
+   "hi": "बलवान विष्णु ने भी मानो अपने पक्ष वालों को हर्षित करते हुए, पाञ्चजन्य नामक अपना महाशंख प्रचंड घोष के साथ बजाया।",
+   "en": "Mighty Vishnu too blew his own great conch named Panchajanya with a tremendous blast, as if to gladden his own side."
+  },
+  {
+   "n": 4,
+   "sa": "तच्छ्रुत्वा शङ्खनिर्ह्रादं देवा ये च पलायिताः ।\nरणं हित्वा गताः पूर्वं ते द्रुतं पुनराययुः ॥",
+   "hi": "उस शंखनाद को सुनकर जो देवता पहले रणभूमि छोड़कर भाग गए थे, वे शीघ्र ही फिर लौट आए।",
+   "en": "Hearing the sound of that conch, the gods who had earlier fled and left the battlefield quickly returned."
+  },
+  {
+   "n": 5,
+   "sa": "वीरभद्रगणैस्ते तु लोकपालाः सवासवाः ।\nयुद्धं चक्रुस्तथा सिंहनादं कृत्वा बलान्विताः ॥",
+   "hi": "इन्द्र सहित वे लोकपाल बल से युक्त होकर सिंहनाद करते हुए वीरभद्र के गणों के साथ युद्ध करने लगे।",
+   "en": "The Lokapalas, along with Indra, full of strength and roaring lion's roars, fought with Virabhadra's ganas."
+  },
+  {
+   "n": 6,
+   "sa": "गणानां लोकपालानां द्वन्द्वयुद्धं भयावहम् ।\nअभवत्तत्र तुमुलं गर्जतां सिंहनादतः ॥",
+   "hi": "वहाँ सिंहनाद से गर्जते हुए गणों और लोकपालों के बीच भयानक और घमासान द्वंद्व-युद्ध हुआ।",
+   "en": "There arose a dreadful, tumultuous duel between the ganas and the Lokapalas, who thundered with lion's roars."
+  },
+  {
+   "n": 7,
+   "sa": "नन्दिना युयुधे शक्रोऽनलो वै चाश्मना तथा ।\nकुबेरोऽपि हि कूष्माण्डपतिना युयुधे बली ॥",
+   "hi": "इन्द्र नन्दी से लड़े, अग्नि अश्मा से, और बलवान कुबेर कूष्माण्डों के स्वामी से युद्ध करने लगे।",
+   "en": "Indra fought with Nandi, Agni with Ashma, and mighty Kubera fought with the lord of the Kushmandas."
+  },
+  {
+   "n": 8,
+   "sa": "तदेन्द्रेण हतो नन्दी वज्रेण शतपर्वणा ॥",
+   "hi": "तब इन्द्र ने सौ पर्वों वाले वज्र से नन्दी पर प्रहार किया।",
+   "en": "Then Indra struck Nandi with his hundred-jointed thunderbolt."
+  },
+  {
+   "n": 9,
+   "sa": "नन्दिना च हतः शक्रस्त्रिशूलेन स्तनान्तरे ॥",
+   "hi": "और नन्दी ने त्रिशूल से इन्द्र की छाती के बीच प्रहार किया।",
+   "en": "And Nandi struck Indra in the middle of the chest with his trident."
+  },
+  {
+   "n": 10,
+   "sa": "बलिनौ द्वावपि प्रीत्या युयुधाते परस्परम् ।\nनानाघातांश्च कुर्वन्तौ नन्दिशक्रौ जिगीषया ॥",
+   "hi": "दोनों बलवान नन्दी और इन्द्र जीतने की इच्छा से उत्साहपूर्वक अनेक प्रकार के प्रहार करते हुए परस्पर युद्ध करते रहे।",
+   "en": "Both mighty ones, Nandi and Indra, fought each other with zeal, dealing many kinds of blows, each eager for victory."
+  },
+  {
+   "n": 11,
+   "sa": "शक्त्या जघान चाश्मानं शुचिः परमकोपनः ।\nसोऽपि शूलेन तं वेगाच्छितधारेण पावकम् ॥",
+   "hi": "अत्यंत क्रोधी अग्नि ने शक्ति से अश्मा पर प्रहार किया, और उसने भी तीक्ष्ण धार वाले शूल से वेगपूर्वक अग्नि पर वार किया।",
+   "en": "The fiercely wrathful Agni struck Ashma with a spear, and he in turn swiftly struck Agni with a sharp-edged trident."
+  },
+  {
+   "n": 12,
+   "sa": "यमेन सह सङ्ग्रामं महालोको गणाग्रणीः ।\nचकार तुमुलं वीरो महादेवं स्मरन्मुदा ॥",
+   "hi": "गणों में अग्रणी वीर महालोक ने प्रसन्नतापूर्वक महादेव का स्मरण करते हुए यम के साथ घमासान युद्ध किया।",
+   "en": "The hero Mahaloka, foremost among the ganas, joyfully remembering Mahadeva, waged a tumultuous battle with Yama."
+  },
+  {
+   "n": 13,
+   "sa": "नैरृतेन समागम्य चण्डश्च बलवत्तरः ।\nयुयुधे परमास्त्रैश्च नैरृतिं निविडम्बयन् ॥",
+   "hi": "अत्यंत बलवान चण्ड ने निर्ऋति से भिड़कर श्रेष्ठ अस्त्रों से युद्ध किया और निर्ऋति को बुरी तरह विडंबित किया।",
+   "en": "The exceedingly mighty Chanda, confronting Nirriti, fought with supreme weapons and harried Nirriti severely."
+  },
+  {
+   "n": 14,
+   "sa": "वरुणेन समं वीरो मुण्डश्चैव महाबलः ।\nयुयुधे परया शक्त्या त्रिलोकीं विस्मयन्निव ॥",
+   "hi": "महाबली वीर मुण्ड ने मानो तीनों लोकों को विस्मित करते हुए परम शक्ति से वरुण के साथ युद्ध किया।",
+   "en": "The heroic and mighty Munda fought Varuna with supreme power, as if astonishing the three worlds."
+  },
+  {
+   "n": 15,
+   "sa": "वायुना च हतो भृङ्गी स्वास्त्रेण परमौजसा ।\nभृङ्गिणा च हतो वायुस्त्रिशूलेन प्रतापिना ॥",
+   "hi": "वायु ने अपने परम तेजस्वी अस्त्र से भृंगी पर प्रहार किया, और भृंगी ने प्रतापी त्रिशूल से वायु पर प्रहार किया।",
+   "en": "Vayu struck Bhringi with his own weapon of supreme might, and Bhringi struck Vayu with his blazing trident."
+  },
+  {
+   "n": 16,
+   "sa": "कुबेरेणैव सङ्गम्य कूष्माण्डपतिरादरात् ।\nयुयुधे बलवान् वीरो ध्यात्वा हृदि महेश्वरम् ॥",
+   "hi": "बलवान वीर कूष्माण्डपति ने हृदय में महेश्वर का ध्यान करते हुए कुबेर से भिड़कर तत्परता से युद्ध किया।",
+   "en": "The mighty hero, lord of the Kushmandas, meditating on Maheshvara in his heart, engaged Kubera and fought earnestly."
+  },
+  {
+   "n": 17,
+   "sa": "योगिनीचक्रसंयुक्तो भैरवीनायको महान् ।\nविदार्य देवानखिलान् पपौ शोणितमद्भुतम् ॥",
+   "hi": "योगिनियों के मंडल के साथ भैरवियों के महान स्वामी ने समस्त देवताओं को चीरकर उनका रक्त पी लिया, जो अद्भुत था।",
+   "en": "The great lord of the Bhairavis, accompanied by the circle of Yoginis, tore apart all the gods and drank their blood, a wondrous sight."
+  },
+  {
+   "n": 18,
+   "sa": "क्षेत्रपालास्तथा तत्र बुभुक्षुः सुरपुङ्गवान् ।\nकाली चापि विदार्यैव तान्पपौ रुधिरं बहु ॥",
+   "hi": "उसी प्रकार वहाँ भूखे क्षेत्रपालों ने श्रेष्ठ देवताओं को फाड़ डाला, और काली ने भी उन्हें चीरकर बहुत-सा रक्त पिया।",
+   "en": "Likewise the hungry Kshetrapalas there tore into the foremost gods, and Kali too, ripping them apart, drank much blood."
+  },
+  {
+   "n": 19,
+   "sa": "अथ विष्णुर्महातेजा युयुधे तैश्च शत्रुहा ।\nचक्रं चिक्षेप वेगेन दहन्निव दिशो दश ॥",
+   "hi": "तब शत्रुओं का संहार करने वाले महातेजस्वी विष्णु उनसे युद्ध करने लगे और उन्होंने मानो दसों दिशाओं को जलाते हुए वेग से चक्र छोड़ा।",
+   "en": "Then Vishnu of great splendor, slayer of foes, fought with them, and he hurled his discus swiftly, as though burning the ten directions."
+  },
+  {
+   "n": 20,
+   "sa": "क्षेत्रपालः समायान्तं चक्रमालोक्य वेगतः ।\nतत्रागत्यागतो वीरश्चाग्रसत्सहसा बली ॥",
+   "hi": "वेग से आते हुए चक्र को देखकर वीर और बलवान क्षेत्रपाल वहाँ आगे आया और उसने सहसा उसे निगल लिया।",
+   "en": "Seeing the discus rushing toward him, the mighty hero Kshetrapala came forward and suddenly swallowed it."
+  },
+  {
+   "n": 21,
+   "sa": "चक्रं ग्रसितमालोक्य विष्णुः परपुरञ्जयः ।\nमुखं तस्य परामृज्य तमुद्गालितवानरिम् ॥",
+   "hi": "चक्र को निगला हुआ देखकर शत्रुओं के नगरों को जीतने वाले विष्णु ने उसका मुख मसलकर उस शत्रु से चक्र उगलवा लिया।",
+   "en": "Seeing his discus swallowed, Vishnu, conqueror of enemy cities, squeezed the foe's face and made him disgorge it."
+  },
+  {
+   "n": 22,
+   "sa": "स्वचक्रमादाय महानुभावः\nचुकोप चातीव भवैकभर्ता ।\nमहाबली तैर्युयुधे प्रवीरैः\nसङ्क्रुद्धनानायुधधारकोऽस्त्रैः ॥",
+   "hi": "अपना चक्र वापस लेकर संसार के एकमात्र पालनकर्ता महानुभाव विष्णु अत्यंत क्रोधित हुए, और वे महाबली क्रोध में अनेक आयुध धारण कर अस्त्रों से उन महावीरों से युद्ध करने लगे।",
+   "en": "Taking back his discus, the great-souled one, sole sustainer of the world, grew exceedingly angry; and the mighty one, bearing many weapons in his fury, fought those great heroes with his missiles."
+  },
+  {
+   "n": 23,
+   "sa": "चक्रे महारणं विष्णुः तैः सार्धं युयुधे मुदा ।\nनानायुधानि सङ्क्षिप्य तुमुलं भीमविक्रमम् ॥",
+   "hi": "विष्णु ने अनेक आयुध चलाते हुए उनके साथ प्रसन्नतापूर्वक महायुद्ध किया, जो घमासान और भयानक पराक्रम से भरा था।",
+   "en": "Vishnu waged a great battle, fighting them with zest and hurling many weapons, a tumultuous fight of terrible valor."
+  },
+  {
+   "n": 24,
+   "sa": "अथ ते भैरवाद्याश्च युयुधुस्तेन भूरिशः ।\nनानास्त्राणि विमुञ्चन्तः सङ्कुद्धाः परमौजसा ॥",
+   "hi": "तब भैरव आदि भी क्रोधित होकर परम पराक्रम से अनेक अस्त्र छोड़ते हुए उनसे बहुत युद्ध करने लगे।",
+   "en": "Then Bhairava and the others, enraged, fought him fiercely and at length, releasing many missiles with supreme might."
+  },
+  {
+   "n": 25,
+   "sa": "इत्थं तेषां रणं दृष्ट्वा हरिणातुलतेजसा ।\nविनिवृत्य समागम्य तान्स्वयं युयुधे बली ॥",
+   "hi": "अतुलनीय तेज वाले हरि के साथ उनका ऐसा युद्ध देखकर बलवान वीरभद्र ने उन्हें लौटाया और स्वयं आकर युद्ध करने लगे।",
+   "en": "Seeing their battle with Hari of incomparable splendor, the mighty Virabhadra turned them back, came forward, and fought him himself."
+  },
+  {
+   "n": 26,
+   "sa": "अथ विष्णुर्महातेजाश्चक्रमुद्यम्य मूर्च्छितः ।\nयुयुधे भगवांस्तेन वीरभद्रेण माधवः ॥",
+   "hi": "तब महातेजस्वी भगवान माधव विष्णु क्रोध से भरकर चक्र उठाए हुए उस वीरभद्र से युद्ध करने लगे।",
+   "en": "Then the glorious Lord Vishnu, Madhava, of great splendor, filled with fury, raised his discus and fought with Virabhadra."
+  },
+  {
+   "n": 27,
+   "sa": "तयोः समभवद्युद्धं सुघोरं रोमहर्षणम् ।\nमहावीराब्धिपत्योस्तु नानास्त्रधरयोर्मुने ॥",
+   "hi": "हे मुनि! अनेक अस्त्र धारण करने वाले उन दोनों, महावीर वीरभद्र और समुद्रपति विष्णु, के बीच अत्यंत भयंकर और रोमांचकारी युद्ध हुआ।",
+   "en": "O sage, between those two, the great hero and the lord of the ocean, both bearing many weapons, there arose a most terrible, hair-raising battle."
+  },
+  {
+   "n": 28,
+   "sa": "विष्णोर्योगबलात्तस्य देहादेव सुदारुणाः ।\nशङ्खचक्रगदाहस्ता असङ्ख्याताश्च जज्ञिरे ॥",
+   "hi": "विष्णु के योगबल से उनके शरीर से ही शंख, चक्र और गदा हाथ में लिए असंख्य भयंकर पुरुष उत्पन्न हो गए।",
+   "en": "By the power of Vishnu's yoga, countless fearsome beings holding conch, discus and mace sprang forth from his very body."
+  },
+  {
+   "n": 29,
+   "sa": "ते चापि युयुधुस्तेन वीरभद्रेण भाषता ।\nविष्णुवत् बलवन्तो हि नानायुधधरा गणाः ॥",
+   "hi": "विष्णु के समान बलवान और अनेक आयुध धारण करने वाले वे गण भी गर्जते हुए वीरभद्र से युद्ध करने लगे।",
+   "en": "Those hosts too, as mighty as Vishnu and bearing many weapons, fought with the shouting Virabhadra."
+  },
+  {
+   "n": 30,
+   "sa": "तान्सर्वानपि वीरोऽसौ नारायणसमप्रभान् ।\nभस्मीचकार शूलेन हत्वा स्मृत्वा शिवं प्रभुम् ॥",
+   "hi": "नारायण के समान तेजस्वी उन सबको उस वीर ने प्रभु शिव का स्मरण करते हुए शूल से मारकर भस्म कर दिया।",
+   "en": "All of them, radiant like Narayana, that hero slew with his trident and reduced to ashes, remembering Lord Shiva."
+  },
+  {
+   "n": 31,
+   "sa": "ततश्चोरसि तं विष्णुं लीलयैव रणाजिरे ।\nजघान वीरभद्रो हि त्रिशूलेन महाबली ॥",
+   "hi": "तब महाबली वीरभद्र ने रणभूमि में मानो खेल-खेल में त्रिशूल से विष्णु की छाती पर प्रहार किया।",
+   "en": "Then the mighty Virabhadra, as if in sport, struck Vishnu on the chest with his trident on the battlefield."
+  },
+  {
+   "n": 32,
+   "sa": "तेन घातेन सहसा विहतः पुरुषोत्तमः ।\nपपात च तदा भूमौ विसंज्ञोऽभून्मुने हरिः ॥",
+   "hi": "हे मुनि! उस प्रहार से सहसा आहत होकर पुरुषोत्तम हरि भूमि पर गिर पड़े और मूर्च्छित हो गए।",
+   "en": "Struck suddenly by that blow, O sage, Hari, the Supreme Person, fell to the ground and lost consciousness."
+  },
+  {
+   "n": 33,
+   "sa": "ततो जज्ञेऽद्भुतं तेजः प्रलयानलसन्निभम् ।\nत्रैलोक्यदाहकं तीव्रं वीराणामपि भीकरम् ॥",
+   "hi": "तब प्रलय की अग्नि के समान एक अद्भुत तेज उत्पन्न हुआ, जो तीव्र था, तीनों लोकों को जलाने वाला था और वीरों के लिए भी भयानक था।",
+   "en": "Then a wondrous radiance arose, like the fire of cosmic dissolution, intense, able to burn the three worlds, terrifying even to heroes."
+  },
+  {
+   "n": 34,
+   "sa": "क्रोधरक्तेक्षणः श्रीमान् पुनरुत्थाय स प्रभुः ।\nप्रहर्तुं चक्रमुद्यम्य ह्यतिष्ठत्पुरुषर्षभः ॥",
+   "hi": "क्रोध से लाल नेत्रों वाले वे श्रीमान प्रभु, पुरुषों में श्रेष्ठ, फिर उठकर प्रहार करने के लिए चक्र उठाकर खड़े हो गए।",
+   "en": "With eyes red with anger, the glorious lord, best among men, rose again and stood with his discus raised to strike."
+  },
+  {
+   "n": 35,
+   "sa": "तस्य चक्रं महारौद्रं कालादित्यसमप्रभम् ।\nव्यष्टम्भयददीनात्मा वीरभद्रः शिवः प्रभुः ॥",
+   "hi": "प्रलयकाल के सूर्य के समान प्रभा वाले उनके अत्यंत भयंकर चक्र को अदीन-चित्त वीरभद्र ने, जो स्वयं प्रभु शिव ही थे, स्तम्भित कर दिया।",
+   "en": "His most dreadful discus, blazing like the sun at the end of time, was paralyzed by the undaunted Virabhadra, who was Lord Shiva himself."
+  },
+  {
+   "n": 36,
+   "sa": "मुने शम्भोः प्रभावात्तु मायेशस्य महाप्रभोः ।\nन चचाल हरेश्चक्रं करस्थं स्तम्भितं ध्रुवम् ॥",
+   "hi": "हे मुनि! माया के स्वामी महाप्रभु शम्भु के प्रभाव से हरि के हाथ में स्थित चक्र निश्चय ही स्तम्भित हो गया और हिला तक नहीं।",
+   "en": "O sage, by the power of Shambhu, the great lord and master of Maya, the discus in Hari's hand was truly paralyzed and did not move."
+  },
+  {
+   "n": 37,
+   "sa": "अथ विष्णुर्गणेशेन वीरभद्रेण भाषता ।\nअतिष्ठत् स्तम्भितस्तेन श‍ृङ्गवानिव निश्चलः ॥",
+   "hi": "तब गणों के स्वामी, गर्जते हुए वीरभद्र द्वारा स्तम्भित विष्णु पर्वत के समान निश्चल खड़े रह गए।",
+   "en": "Then Vishnu, paralyzed by Virabhadra, lord of the ganas, who was roaring at him, stood motionless like a mountain."
+  },
+  {
+   "n": 38,
+   "sa": "ततो विष्णुः स्तम्भितो हि वीरभद्रेण नारद ।\nयज्वोपमन्त्रणमनुं निःस्तम्भनकरं जपन् ॥",
+   "hi": "हे नारद! तब वीरभद्र द्वारा स्तम्भित विष्णु ने स्तम्भन को दूर करने वाले मंत्र का जप किया।",
+   "en": "Then, O Narada, Vishnu, paralyzed by Virabhadra, chanted the mantra that releases one from paralysis."
+  },
+  {
+   "n": 39,
+   "sa": "ततः स्तम्भननिर्मुक्तः शार्ङ्गधन्वा रमेश्वरः ।\nशार्ङ्गं जग्राह स क्रुद्धः स्वधनुः सशरं मुने ॥",
+   "hi": "हे मुनि! तब स्तम्भन से मुक्त होकर शार्ङ्ग धनुषधारी रमापति ने क्रोधित होकर बाण सहित अपना शार्ङ्ग धनुष उठा लिया।",
+   "en": "Then, freed from the paralysis, O sage, the lord of Rama, wielder of the Sharnga bow, angrily took up his own bow Sharnga along with arrows."
+  },
+  {
+   "n": 40,
+   "sa": "त्रिभिश्च धर्षितं बाणैस्तेन शार्ङ्गधनुर्हरेः ।\nवीरभद्रेण तत्तात त्रिधाभूत्तत्क्षणान्मुने ॥",
+   "hi": "हे तात मुनि! वीरभद्र ने तीन बाणों से हरि के शार्ङ्ग धनुष पर प्रहार किया और वह उसी क्षण तीन टुकड़ों में टूट गया।",
+   "en": "Dear sage, Virabhadra struck Hari's Sharnga bow with three arrows, and that very instant it broke into three pieces."
+  },
+  {
+   "n": 41,
+   "sa": "अथ विष्णुर्महावाण्या बोधितस्तं महागणम् ।\nअसह्यवर्चसं ज्ञात्वा ह्यन्तर्धातुं मनो दधे ॥",
+   "hi": "तब महावाणी (आकाशवाणी) से बोध प्राप्त कर विष्णु ने उस महागण को असह्य तेज वाला जानकर अंतर्धान होने का मन बना लिया।",
+   "en": "Then Vishnu, enlightened by a great voice from the heavens, knowing that great gana to be of unbearable splendor, resolved to vanish."
+  },
+  {
+   "n": 42,
+   "sa": "ज्ञात्वा च तत्सर्वमिदं भविष्यं\nसतीकृतं दुष्प्रसहं परेषाम् ।\nगताः स्वलोकं स्वगणान्वितास्तु\nस्मृत्वा शिवं सर्वपतिं स्वतन्त्रम् ॥",
+   "hi": "और यह सब होने वाला है, सती के कारण हुआ है और दूसरों के लिए असहनीय है, यह जानकर वे सबके स्वामी स्वतंत्र शिव का स्मरण करते हुए अपने गणों सहित अपने-अपने लोक को चले गए।",
+   "en": "Knowing that all this was destined, brought about on account of Sati, and unbearable for others, they departed to their own realms with their followers, remembering Shiva, the independent lord of all."
+  },
+  {
+   "n": 43,
+   "sa": "सत्यलोकगतश्चाहं पुत्रशोकेन पीडितः ।\nअचिन्तयं सुदुःखार्तो मया किं कार्यमद्य वै ॥",
+   "hi": "मैं भी पुत्र-शोक से पीड़ित होकर सत्यलोक चला गया और अत्यंत दुःखी होकर सोचने लगा कि अब मुझे क्या करना चाहिए।",
+   "en": "I too went to Satyaloka, tormented by grief for my son, and in deep sorrow I wondered what I should do now."
+  },
+  {
+   "n": 44,
+   "sa": "विष्णौ मयि गते चैव देवाश्च मुनिभिः सह ।\nविनिर्जिता गणैः सर्वे ये ते यज्ञोपजीविनः ॥",
+   "hi": "विष्णु और मेरे चले जाने पर मुनियों सहित वे सब देवता, जो यज्ञ पर निर्भर रहते हैं, गणों द्वारा पराजित कर दिए गए।",
+   "en": "When Vishnu and I had gone, all the gods together with the sages, those who live on the sacrifice, were vanquished by the ganas."
+  },
+  {
+   "n": 45,
+   "sa": "तमुपद्रवमालक्ष्य विध्वस्तं च महामखम् ।\nमृगस्वरूपो यज्ञो हि महाभीतोऽपि दुद्रुवे ॥",
+   "hi": "उस उपद्रव को और महायज्ञ को नष्ट हुआ देखकर यज्ञ देवता अत्यंत भयभीत होकर मृग का रूप धारण कर भाग खड़े हुए।",
+   "en": "Seeing that havoc and the great sacrifice destroyed, Yajna, the deity of sacrifice, terrified, took the form of a deer and fled."
+  },
+  {
+   "n": 46,
+   "sa": "तं तदा मृगरूपेण धावन्तं गगनं प्रति ।\nवीरभद्रः समादाय विशिरस्कमथाकरोत् ॥",
+   "hi": "तब मृग रूप में आकाश की ओर दौड़ते हुए उन्हें वीरभद्र ने पकड़ लिया और उनका सिर काट डाला।",
+   "en": "As he ran toward the sky in the form of a deer, Virabhadra seized him and cut off his head."
+  },
+  {
+   "n": 47,
+   "sa": "ततः प्रजापतिं धर्मं कश्यपं च प्रगृह्य सः ।\nअरिष्टनेमिनं वीरो बहुपुत्रं मुनीश्वरम् ॥",
+   "hi": "फिर उस वीर ने प्रजापति धर्म, कश्यप और अनेक पुत्रों वाले मुनीश्वर अरिष्टनेमि को पकड़ लिया,",
+   "en": "Then the hero seized Prajapati Dharma, Kashyapa, and Arishtanemi, the lord of sages blessed with many sons,"
+  },
+  {
+   "n": 48,
+   "sa": "मुनिमङ्गिरसं चैव कृशाश्वं च महागणः ।\nजघान मूर्ध्नि पादेन दत्तं च मुनिपुङ्गवम् ॥",
+   "hi": "और महागण ने मुनि अंगिरा, कृशाश्व और मुनिश्रेष्ठ दत्त के सिर पर भी लात से प्रहार किया।",
+   "en": "as well as the sage Angiras and Krishashva, and the great gana kicked them on the head, and Datta, best of sages, too."
+  },
+  {
+   "n": 49,
+   "sa": "सरस्वत्याश्च नासाग्रं देवमातुस्तथैव च ।\nचिच्छेद करजाग्रेण वीरभद्रः प्रतापवान् ॥",
+   "hi": "प्रतापी वीरभद्र ने सरस्वती और देवमाता की नाक का अग्रभाग नख की नोक से काट डाला।",
+   "en": "The mighty Virabhadra cut off the tip of the nose of Sarasvati, and likewise of the mother of the gods, with the tip of his fingernail."
+  },
+  {
+   "n": 50,
+   "sa": "ततोऽन्यानपि देवादीन् विदार्य पृथिवीतले ।\nपातयामास सोऽयं वै क्रोधाक्रान्तातिलोचनः ॥",
+   "hi": "फिर क्रोध से भरे नेत्रों वाले उन्होंने अन्य देवताओं आदि को भी चीरकर पृथ्वी पर गिरा दिया।",
+   "en": "Then, his eyes overwhelmed with rage, he tore apart other gods and others too and flung them to the ground."
+  },
+  {
+   "n": 51,
+   "sa": "वीरभद्रो विदार्यापि देवान्मुख्यान्मुनीनपि ।\nनाभूच्छान्तो द्रुतक्रोधः फणिराडिव मण्डितः ॥",
+   "hi": "प्रमुख देवताओं और मुनियों को भी चीर डालने पर भी उग्र क्रोध वाले वीरभद्र फन फैलाए नागराज की भाँति शांत नहीं हुए।",
+   "en": "Even after tearing apart the chief gods and sages, Virabhadra, swift to wrath, was not appeased, like a king of serpents with hood spread."
+  },
+  {
+   "n": 52,
+   "sa": "वीरभद्रोद्धृतारातिः केसरीव वनद्विपान् ।\nदिशो विलोकयामास कः कुत्रास्तीत्यनुक्षणम् ॥",
+   "hi": "जंगली हाथियों को उखाड़ फेंकने वाले सिंह की भाँति शत्रुओं को उखाड़ फेंकने वाले वीरभद्र प्रतिक्षण दिशाओं में देखते रहे कि कौन कहाँ है।",
+   "en": "Having uprooted his foes as a lion does wild elephants, Virabhadra kept looking in every direction, moment by moment, to see who was where."
+  },
+  {
+   "n": 53,
+   "sa": "व्यपोथयद् भृगुं यावन्मणिभद्रः प्रतापवान् ।\nपदाक्रम्योरसि तदाकार्षीत्तच्छ्मश्रुलुञ्चनम् ॥",
+   "hi": "प्रतापी मणिभद्र ने भृगु को पटक दिया और उनकी छाती पर पैर रखकर उनकी दाढ़ी-मूँछ नोच डाली।",
+   "en": "The mighty Manibhadra threw Bhrigu down, and pressing his chest with his foot, tore out his beard."
+  },
+  {
+   "n": 54,
+   "sa": "चण्डश्चोत्पाटयामास पूष्णो दन्तान् प्रवेगतः ।\nशप्यमाने हरे पूर्वं योऽहसद्दर्शयन्दतः ॥",
+   "hi": "चण्ड ने बड़े वेग से पूषा के दाँत उखाड़ दिए, जो पहले शिव को शाप दिए जाते समय दाँत दिखाकर हँसा था।",
+   "en": "Chanda violently pulled out the teeth of Pushan, who earlier, when Hara was being cursed, had laughed showing his teeth."
+  },
+  {
+   "n": 55,
+   "sa": "नन्दी भगस्य नेत्रे हि पातितस्य रुषा भुवि ।\nउज्जहार दक्षमक्ष्णा यः शपन्तमसूसुचत् ॥",
+   "hi": "नन्दी ने क्रोधपूर्वक भूमि पर गिराए गए भग के नेत्र निकाल लिए, जिसने शाप देते हुए दक्ष को आँख से इशारा किया था।",
+   "en": "Nandi in anger tore out the eyes of Bhaga, who had been thrown to the ground, for he had signaled with his eyes to Daksha as Daksha uttered his curse."
+  },
+  {
+   "n": 56,
+   "sa": "विडम्बिता स्वधा तत्र सा स्वाहा दक्षिणा तथा ।\nमन्त्रास्तन्त्रास्तथा चान्ये तत्रस्था गणनायकैः ॥",
+   "hi": "वहाँ गणनायकों ने स्वधा, स्वाहा, दक्षिणा तथा वहाँ स्थित मंत्रों, तंत्रों और अन्यों का भी उपहास और अपमान किया।",
+   "en": "There the leaders of the ganas mocked and humiliated Svadha, Svaha and Dakshina, as well as the mantras, tantras and others present."
+  },
+  {
+   "n": 57,
+   "sa": "ववृषुस्ते पुरीषाणि वितानाग्नौ रुषा गणाः ।\nअनिर्वाच्यं तदा चक्रुर्गणा वीरास्तमध्वरम् ॥",
+   "hi": "क्रोधित गणों ने यज्ञ की अग्नि पर मल की वर्षा की; उन वीर गणों ने उस यज्ञ को ऐसी दशा में कर दिया जिसका वर्णन नहीं किया जा सकता।",
+   "en": "The enraged ganas rained excrement upon the sacrificial fire; those heroic ganas reduced that sacrifice to a state beyond description."
+  },
+  {
+   "n": 58,
+   "sa": "अन्तर्वेद्यन्तरगतं निलीनं तद्भयाद् बलात् ।\nआनिनाय समाज्ञाय वीरभद्रः स्वभूःसुतम् ॥",
+   "hi": "भय के कारण अंतर्वेदी के भीतर छिपे हुए ब्रह्मा के पुत्र दक्ष का पता लगाकर वीरभद्र उन्हें बलपूर्वक खींच लाए।",
+   "en": "Discovering the son of Brahma, Daksha, hiding in fear within the inner altar, Virabhadra dragged him out by force."
+  },
+  {
+   "n": 59,
+   "sa": "कपोलेऽस्य गृहीत्वा तु खड्गेनोपहृतं शिरः ।\nअभेद्यमभवत्तस्य तच्च योगप्रभावतः ॥",
+   "hi": "उनका कपोल पकड़कर तलवार से उनके सिर पर प्रहार किया गया, परंतु योग के प्रभाव से वह सिर अभेद्य हो गया।",
+   "en": "Seizing him by the cheek, he struck at his head with a sword, but by the power of yoga that head became impenetrable."
+  },
+  {
+   "n": 60,
+   "sa": "अभेद्यं तच्छिरो मत्वा शस्त्रास्त्रैश्च तु सर्वशः ।\nकरेण त्रोटयामास पद्भ्यामाक्रम्य चोरसि ॥",
+   "hi": "उस सिर को सब शस्त्रों और अस्त्रों से अभेद्य मानकर उन्होंने उसकी छाती पर पैरों से दबाकर हाथ से उसे तोड़ डाला।",
+   "en": "Finding the head impervious to every weapon and missile, he pressed down on his chest with his feet and wrenched it off with his hand."
+  },
+  {
+   "n": 61,
+   "sa": "तच्छिरस्तस्य दुष्टस्य दक्षस्य हरवैरिणः ।\nअग्निकुण्डे प्रचिक्षेप वीरभद्रो गणाग्रणीः ॥",
+   "hi": "गणों में अग्रणी वीरभद्र ने शिव के शत्रु उस दुष्ट दक्ष का वह सिर अग्निकुंड में फेंक दिया।",
+   "en": "Virabhadra, foremost of the ganas, hurled the head of that wicked Daksha, enemy of Hara, into the fire-pit."
+  },
+  {
+   "n": 62,
+   "sa": "रेजे तदा वीरभद्रस्त्रिशूलं भ्रामयन्करे ।\nक्रुद्धा रणाक्षसंवर्ताः प्रज्वाल्य पर्वतोपमाः ॥",
+   "hi": "तब हाथ में त्रिशूल घुमाते हुए वीरभद्र शोभायमान हुए; उनके सामने क्रोधित, पर्वत के समान शत्रु रण में प्रलयाग्नि की भाँति प्रज्वलित हो उठे थे।",
+   "en": "Then Virabhadra shone forth, whirling the trident in his hand, while the enraged, mountain-like foes blazed before him in battle like the fire of dissolution."
+  },
+  {
+   "n": 63,
+   "sa": "अनायासेन हत्वैतान् वीरभद्रस्ततोऽग्निना ।\nज्वालयामास सक्रोधो दीप्ताग्निः शलभानिव ॥",
+   "hi": "इन्हें बिना प्रयास के मारकर क्रोधित वीरभद्र ने उन्हें अग्नि से वैसे ही जला दिया जैसे प्रज्वलित अग्नि पतंगों को जला देती है।",
+   "en": "Slaying them without effort, the wrathful Virabhadra then burned them with fire, as a blazing fire consumes moths."
+  },
+  {
+   "n": 64,
+   "sa": "वीरभद्रस्ततो दग्धान् दृष्ट्वा दक्षपुरोगमान् ।\nअट्टाट्टहासमकरोत् पूरयंश्च जगत्त्रयम् ॥",
+   "hi": "दक्ष आदि को जला हुआ देखकर वीरभद्र ने तीनों लोकों को गुँजाते हुए प्रचंड अट्टहास किया।",
+   "en": "Seeing Daksha and the others burned, Virabhadra let out a thunderous laugh that filled the three worlds."
+  },
+  {
+   "n": 65,
+   "sa": "वीरश्रिया वृतस्तत्र ततो नन्दनसम्भवा ।\nपुष्पवृष्टिरभूद्दिव्या वीरभद्रे गणान्विते ॥",
+   "hi": "तब वहाँ वीर-शोभा से युक्त, गणों सहित वीरभद्र पर नंदनवन से उत्पन्न दिव्य पुष्पों की वर्षा हुई।",
+   "en": "Then, as Virabhadra stood there with his ganas, clothed in heroic glory, a divine shower of flowers from the Nandana garden rained upon him."
+  },
+  {
+   "n": 66,
+   "sa": "ववुर्गन्धवहाः शीताः सुगन्धाः सुखदाः शनैः ।\nदेवदुन्दुभयो नेदुः सममेव ततः परम् ॥",
+   "hi": "शीतल, सुगंधित और सुखद वायु धीरे-धीरे बहने लगी, और उसके बाद देवताओं की दुंदुभियाँ एक साथ बज उठीं।",
+   "en": "Cool, fragrant and pleasant breezes blew gently, and thereafter the drums of the gods resounded together."
+  },
+  {
+   "n": 67,
+   "sa": "कैलासं स ययौ वीरः कृतकार्यस्ततः परम् ।\nविनाशितदृढध्वान्तो भानुमानिव सत्वरम् ॥",
+   "hi": "इसके बाद कार्य पूर्ण कर वह वीर, घने अंधकार को नष्ट करने वाले सूर्य की भाँति, शीघ्र ही कैलास को चले गए।",
+   "en": "Then the hero, his task accomplished, swiftly went to Kailasa, like the sun that has dispelled dense darkness."
+  },
+  {
+   "n": 68,
+   "sa": "कृतकार्यं वीरभद्रं दृष्ट्वा सन्तुष्टमानसः ।\nशम्भुर्वीरगणाध्यक्षं चकार परमेश्वरः ॥",
+   "hi": "कार्य पूर्ण कर आए वीरभद्र को देखकर परमेश्वर शम्भु मन में संतुष्ट हुए और उन्हें वीर गणों का अध्यक्ष बना दिया।",
+   "en": "Seeing Virabhadra with his task accomplished, Shambhu, the Supreme Lord, was pleased at heart and made him chief of the heroic ganas."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
