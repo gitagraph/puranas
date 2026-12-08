@@ -1,0 +1,354 @@
+{
+ "chapter": 23,
+ "title_sa": "शिवेन पार्वतीसान्त्वनम्",
+ "title_hi": "शिव द्वारा पार्वती को सांत्वना",
+ "title_en": "Shiva Consoles Parvati",
+ "summary_hi": "पार्वती के दीर्घ तप के बाद भी शिव प्रकट नहीं हुए। हिमालय, मेना और अन्य पर्वतों ने उन्हें घर लौटने को समझाया, पर पार्वती ने अपना संकल्प दोहराया और सबको लौटा दिया। उनके और भी कठोर तप से तीनों लोक तप्त हो उठे। देवता ब्रह्मा के पास, फिर ब्रह्मा उन्हें लेकर क्षीरसागर में विष्णु के पास गए। विष्णु ने कारण बताया और शिव से पार्वती का पाणिग्रहण करने की प्रार्थना करने का प्रस्ताव रखा। भयभीत देवताओं को आश्वस्त कर वे सब पहले पार्वती के आश्रम और फिर शिव के पास गए। नारद के माध्यम से शिव को प्रसन्न जानकर सबने उनके दर्शन किए और वेद-उपनिषद् के सूक्तों से उनकी स्तुति की।",
+ "summary_en": "Though Parvati performed long austerities, Shiva did not appear. Himalaya, Mena and the other mountains urged her to return home, but she restated her vow and sent them away. Her even fiercer penance scorched the three worlds. The gods went to Brahma, who led them to Vishnu at the Ocean of Milk. Vishnu explained the cause and proposed that they entreat Shiva to accept Parvati in marriage. Reassuring the frightened gods, he went with them first to Parvati's hermitage and then to Shiva. Through Narada they learned Shiva was gracious, beheld him, and praised him with hymns from the Vedas and Upanishads.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "एवं तपत्यां पार्वत्यां शिवप्राप्तौ मुनीश्वर ।\nचिरकालो व्यतीयाय प्रादुर्भूतो हरो न हि ॥",
+   "hi": "हे मुनीश्वर! इस प्रकार पार्वती शिव की प्राप्ति के लिए तप करती रहीं और बहुत समय बीत गया, फिर भी हर प्रकट नहीं हुए।",
+   "en": "O lord of sages, while Parvati thus performed austerities to attain Shiva, a long time passed, yet Hara did not appear.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 2,
+   "sa": "हिमालयस्तदागत्य पार्वतीं कृतनिश्चयाम् ।\nसभार्यः ससुतामात्य उवाच परमेश्वरीम् ॥",
+   "hi": "तब हिमालय अपनी पत्नी, पुत्रों और मन्त्रियों के साथ वहाँ आए और दृढ़ निश्चय वाली परमेश्वरी पार्वती से बोले।",
+   "en": "Then Himalaya came there with his wife, his sons and his ministers, and spoke to Parvati, the supreme goddess, who was firm in her resolve."
+  },
+  {
+   "n": 3,
+   "sa": "मा खिद्यतां महाभागे तपसानेन पार्वती ।\nरुद्रो न दृश्यते बाले विरक्तो नात्र संशयः ॥",
+   "hi": "हे महाभागे पार्वती! इस तप से स्वयं को कष्ट मत दो। बेटी, रुद्र दिखाई नहीं देते; वे विरक्त हैं, इसमें संशय नहीं।",
+   "en": "O fortunate Parvati, do not torment yourself with this penance. Child, Rudra is not to be seen; he is detached from the world, of that there is no doubt.",
+   "speaker_sa": "हिमालय उवाच",
+   "speaker_hi": "हिमालय ने कहा",
+   "speaker_en": "Himalaya said"
+  },
+  {
+   "n": 4,
+   "sa": "त्वं तन्वी सुकुमाराङ्गी तपसा च विमोहिता ।\nभविष्यसि न सन्देहः सत्यं सत्यं वदामि ते ॥",
+   "hi": "तुम दुबली-पतली और कोमल अंगों वाली हो, इस तप से तुम मूर्छित हो जाओगी, इसमें सन्देह नहीं; मैं तुमसे सच-सच कहता हूँ।",
+   "en": "You are slender and delicate of limb, and this austerity will overwhelm you, there is no doubt; I tell you truly, truly."
+  },
+  {
+   "n": 5,
+   "sa": "तस्मादुत्तिष्ठ चैहि त्वं स्वगृहं वरवर्णिनि ।\nकिं तेन तव रुद्रेण येन दग्धः पुरा स्मरः ॥",
+   "hi": "इसलिए हे सुन्दरी, उठो और अपने घर चलो। उस रुद्र से तुम्हें क्या लेना, जिसने पहले कामदेव को भस्म कर दिया था?",
+   "en": "Therefore rise, O fair one, and come to your own home. What have you to do with that Rudra, by whom Smara was burnt long ago?"
+  },
+  {
+   "n": 6,
+   "sa": "अतो हि निर्विकारत्वात्त्वामादातुं वरां हरः ।\nनागमिष्यति देवेशि तं कथं प्रार्थयिष्यसि ॥",
+   "hi": "हे देवेशि, विकाररहित होने के कारण हर तुम जैसी श्रेष्ठ कन्या को ग्रहण करने नहीं आएँगे; तब तुम उनसे कैसे प्रार्थना करोगी?",
+   "en": "Being free of all passion, Hara will not come to take you, excellent maiden. O goddess, how then will you win him by entreaty?"
+  },
+  {
+   "n": 7,
+   "sa": "गगनस्थो यथा चन्द्रो ग्रहीतुं न हि शक्यते ।\nतथैव दुर्गमं शम्भुं जानीहि त्वमिहानघे ॥",
+   "hi": "हे निष्पाप! जैसे आकाश में स्थित चन्द्रमा को पकड़ा नहीं जा सकता, वैसे ही शम्भु को भी यहाँ दुर्लभ समझो।",
+   "en": "Just as the moon in the sky cannot be grasped, so know Shambhu to be beyond reach here, O sinless one."
+  },
+  {
+   "n": 8,
+   "sa": "तथैव मेनया चोक्ता तथा सह्याद्रिणा सती ।\nमेरुणा मन्दरेणैव मैनाकेन तथैव सा ॥",
+   "hi": "इसी प्रकार मेना ने, सह्याद्रि ने, मेरु, मन्दर और मैनाक ने भी उस सती से कहा।",
+   "en": "In the same way Mena spoke to that virtuous maiden, and so did Sahyadri, Meru, Mandara and Mainaka.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 9,
+   "sa": "एवमन्यैः क्षितिध्रैश्च क्रौञ्चादिभिरनातुरा ।\nतथैव गिरिजा प्रोक्ता नानावादविधायिभिः ॥",
+   "hi": "इसी तरह क्रौंच आदि अन्य पर्वतों ने भी तरह-तरह के तर्क देकर गिरिजा से कहा, परन्तु वे विचलित नहीं हुईं।",
+   "en": "Likewise other mountains such as Krauncha addressed Girija with many kinds of arguments, but she remained undisturbed."
+  },
+  {
+   "n": 10,
+   "sa": "एवं प्रोक्ता यदा तन्वी सा सर्वैः तपसि स्थिता ।\nउवाच प्रहसन्त्येव हिमवन्तं शुचिस्मिता ॥",
+   "hi": "जब तप में स्थित उस कृशांगी से सबने ऐसा कहा, तब पवित्र मुस्कान वाली पार्वती हँसते हुए हिमवान से बोलीं।",
+   "en": "When all of them had spoken thus to the slender maiden steadfast in penance, she, with a pure smile, laughed and said to Himavan:"
+  },
+  {
+   "n": 11,
+   "sa": "पुरा प्रोक्तं मया तात मातः किं विस्मृतं त्वया ।\nअधुनापि प्रतिज्ञां च श‍ृणुध्वं मम बान्धवाः ॥",
+   "hi": "हे पिता, हे माता! मैंने पहले ही कहा था, क्या आप भूल गए? हे मेरे बन्धुजनो, अब भी मेरी प्रतिज्ञा सुनो।",
+   "en": "Father, mother, I told you before; have you forgotten? Even now, my kinsmen, hear my vow.",
+   "speaker_sa": "पार्वत्युवाच",
+   "speaker_hi": "पार्वती ने कहा",
+   "speaker_en": "Parvati said"
+  },
+  {
+   "n": 12,
+   "sa": "विरक्तोऽसौ महादेवो येन दग्धो रुषा स्मरः ।\nतं तोषयामि तपसा शङ्करं भक्तवत्सलम् ॥",
+   "hi": "जिन्होंने क्रोध से कामदेव को भस्म किया, वे महादेव भले ही विरक्त हों, मैं भक्तवत्सल शंकर को तप से प्रसन्न करूँगी।",
+   "en": "That Mahadeva who in anger burnt Smara may be detached, yet I shall please Shankara, who is loving to his devotees, by my austerity."
+  },
+  {
+   "n": 13,
+   "sa": "सर्वे भवन्तो गच्छन्तु स्वं स्वं धाम प्रहर्षिताः ।\nभविष्यत्येव तुष्टोऽसौ नात्र कार्या विचारणा ॥",
+   "hi": "आप सब प्रसन्न होकर अपने-अपने धाम को जाइए। वे अवश्य प्रसन्न होंगे, इसमें कोई विचार करने की आवश्यकता नहीं।",
+   "en": "Let all of you go, well pleased, each to your own abode. He will certainly be pleased; there is no need to deliberate over it."
+  },
+  {
+   "n": 14,
+   "sa": "दग्धो हि मदनो येन येन दग्धं गिरेर्वनम् ।\nतमानयिष्ये चात्रैव तपसा केवलेन हि ॥",
+   "hi": "जिन्होंने मदन को भस्म किया और जिन्होंने पर्वत के वन को जला दिया, उन्हें मैं केवल तप के बल से यहीं ले आऊँगी।",
+   "en": "He who burnt Madana, he who burnt the mountain's forest, I shall bring him here itself by austerity alone."
+  },
+  {
+   "n": 15,
+   "sa": "तपोबलेन महता सुसेव्यो हि सदाशिवः ।\nजानीध्वं हि महाभागाः सत्यं सत्यं वदामि वः ॥",
+   "hi": "हे महाभागो, जान लो कि महान तपोबल से सदाशिव सहज ही प्राप्त हो जाते हैं; मैं तुमसे सच-सच कहती हूँ।",
+   "en": "By great power of penance Sadashiva is readily won; know this, O fortunate ones, I tell you truly, truly."
+  },
+  {
+   "n": 16,
+   "sa": "आभाष्य चैवं गिरिजा च मेनकां\nमैनाकबन्धुं पितरं हिमालयम् ।\nतूष्णीं बभूवाशु सुभाषिणी शिवा\nसमन्दरं पर्वतराजबालिका ॥",
+   "hi": "मेनका से, मैनाक के भाई अपने पिता हिमालय से और मन्दर से ऐसा कहकर, मधुरभाषिणी पर्वतराज की पुत्री शिवा तुरन्त मौन हो गईं।",
+   "en": "Having spoken thus to Menaka, to her father Himalaya the brother of Mainaka, and to Mandara, the sweet-spoken Shivaa, young daughter of the king of mountains, at once fell silent."
+  },
+  {
+   "n": 17,
+   "sa": "जग्मुस्तथोक्ताः शिवया हि पर्वता\nयथागतेनापि विचक्षणास्ते ।\nप्रशंसमाना गिरिजां मुहुर्मुहुः\nसुविस्मिता हेमनगेश्वराद्याः ॥",
+   "hi": "शिवा के ऐसा कहने पर स्वर्णपर्वतराज आदि वे विवेकी पर्वत अत्यन्त विस्मित होकर, बार-बार गिरिजा की प्रशंसा करते हुए, जैसे आए थे वैसे ही लौट गए।",
+   "en": "Thus addressed by Shivaa, those wise mountains, led by the lord of the golden peak, went back the way they had come, greatly astonished and praising Girija again and again."
+  },
+  {
+   "n": 18,
+   "sa": "गतेषु तेषु सूर्वेषु सखीभिः परिवारिता ।\nतपस्तेपे तदधिकं परमार्थसुनिश्चया ॥",
+   "hi": "उन सबके चले जाने पर, सखियों से घिरी हुई और परमार्थ में दृढ़ निश्चय वाली पार्वती ने और भी अधिक तप किया।",
+   "en": "When they had all gone, surrounded by her companions and firmly resolved on the supreme goal, she performed even greater austerities."
+  },
+  {
+   "n": 19,
+   "sa": "तपसा महता तेन तप्तमासीच्चराचरम् ।\nत्रैलोक्यं हि मुनिश्रेष्ठ सदेवासुरमानुषम् ॥",
+   "hi": "हे मुनिश्रेष्ठ! उस महान तप से देवता, असुर और मनुष्यों सहित सारा चराचर, तीनों लोक तप्त हो उठे।",
+   "en": "By that great penance, O best of sages, all that moves and does not move, the three worlds with gods, demons and humans, became scorched."
+  },
+  {
+   "n": 20,
+   "sa": "तदा सुरासुराः सर्वे यक्षकिन्नरचारणाः ।\nसिद्धाःसाध्याश्च मुनयो विद्याधरमहोरगाः ॥",
+   "hi": "तब समस्त देवता और असुर, यक्ष, किन्नर, चारण, सिद्ध, साध्य, मुनि, विद्याधर और महानाग,",
+   "en": "Then all the gods and demons, the yakshas, kinnaras and charanas, the siddhas, sadhyas and sages, the vidyadharas and great serpents,"
+  },
+  {
+   "n": 21,
+   "sa": "सप्रजापतयश्चैव गुह्यकाश्च तथापरे ।\nकष्टात् कष्टतरं प्राप्ताः कारणं न विदुः स्म तत् ॥",
+   "hi": "प्रजापतियों, गुह्यकों तथा अन्य सबके साथ, कष्ट से भी अधिक कष्ट को प्राप्त हुए, पर उसका कारण नहीं जान सके।",
+   "en": "together with the prajapatis, the guhyakas and others, fell into ever deeper distress, yet they did not know its cause."
+  },
+  {
+   "n": 22,
+   "sa": "सर्वे मिलित्वा शक्राद्या गुरुमामन्त्र्य विह्वलाः ।\nसुमेरौ तप्तसर्वाङ्गा विधिं मां शरणं ययुः ॥",
+   "hi": "तब इन्द्र आदि सब व्याकुल होकर एकत्र हुए और गुरु से परामर्श करके, सारे अंग तप्त होने पर, सुमेरु पर मुझ विधाता की शरण में आए।",
+   "en": "Then Indra and all the others, distraught, gathered together, consulted their preceptor, and with all their limbs scorched came for refuge to me, the Creator, on Sumeru."
+  },
+  {
+   "n": 23,
+   "sa": "तत्र गत्वा प्रणम्याशु विह्वला नष्टसुत्विषः ।\nऊचुःसर्वे च संस्तूय ह्यैकपद्येन मां हि ते ॥",
+   "hi": "वहाँ आकर, शीघ्र प्रणाम करके, व्याकुल और कान्तिहीन वे सब मेरी स्तुति करके एक स्वर में मुझसे बोले।",
+   "en": "Arriving there, they quickly bowed, distressed and bereft of their radiance, and having praised me, they all spoke to me with one voice."
+  },
+  {
+   "n": 24,
+   "sa": "त्वया सृष्टमिदं सर्वं जगदेतच्चराचरम् ।\nसन्तप्तमति कस्माद्वै न ज्ञातं कारणं विभो ॥",
+   "hi": "हे विभो! आपके द्वारा रचा गया यह सम्पूर्ण चराचर जगत अत्यन्त सन्तप्त हो रहा है; किस कारण से, यह हम नहीं जानते।",
+   "en": "O lord, this whole world of moving and unmoving beings, created by you, is intensely scorched; why, we do not know.",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 25,
+   "sa": "तद् ब्रूहि कारणं ब्रह्मन् ज्ञातुमर्हसि नः प्रभो ।\nदग्धीभूततनून्देवान् त्वत्तो नान्योऽस्ति रक्षकः ॥",
+   "hi": "हे ब्रह्मन्, हे प्रभो! आप वह कारण जानते हैं, उसे हमें बताइए। जिनके शरीर जल रहे हैं, उन देवताओं का आपके सिवा कोई रक्षक नहीं।",
+   "en": "So tell us the cause, O Brahma; you are able to know it, O lord. For us gods whose bodies are burning, there is no protector other than you."
+  },
+  {
+   "n": 26,
+   "sa": "इत्याकर्ण्य वचस्तेषामहं स्मृत्वा शिवं हृदा ।\nविचार्य मनसा सर्वं गिरिजायास्तपः फलम् ॥",
+   "hi": "उनके वचन सुनकर मैंने हृदय में शिव का स्मरण किया और मन में सब पर विचार करके जाना कि यह गिरिजा के तप का फल है।",
+   "en": "Hearing their words, I remembered Shiva in my heart and, reflecting on everything in my mind, understood it to be the fruit of Girija's penance.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 27,
+   "sa": "दग्धं विश्वमिति ज्ञात्वा तैः सर्वैरिह सादरात् ।\nहरये तत्कथयितुं क्षीराब्धिमगमं द्रुतम् ॥",
+   "hi": "संसार को दग्ध होता जानकर, उन सबके साथ आदरपूर्वक यह बात हरि को बताने के लिए मैं शीघ्र क्षीरसागर गया।",
+   "en": "Knowing that the universe was being burnt, I went in haste with all of them, respectfully, to the Ocean of Milk to tell Hari of it."
+  },
+  {
+   "n": 28,
+   "sa": "तत्र गत्वा हरिं दृष्ट्वा विलसन्तं सुखासने ।\nसुप्रणम्य सुसंस्तूय प्रावोचं साञ्जलिः सुरैः ॥",
+   "hi": "वहाँ जाकर सुखासन पर शोभायमान हरि को देखा, और भली-भाँति प्रणाम व स्तुति करके देवताओं सहित हाथ जोड़कर कहा।",
+   "en": "Going there, I saw Hari resplendent on his comfortable seat; bowing low and praising him well, with folded hands, I spoke together with the gods:"
+  },
+  {
+   "n": 29,
+   "sa": "त्राहि त्राहि महाविष्णो तप्तान्नः शरणागतान् ।\nतपसोग्रेण पार्वत्यास्तपन्त्याः परमेण हि ॥",
+   "hi": "हे महाविष्णु! रक्षा कीजिए, रक्षा कीजिए! तप करती हुई पार्वती के उग्र और परम तप से तप्त होकर हम आपकी शरण में आए हैं।",
+   "en": "Save us, save us, O Mahavishnu! We come to you for refuge, scorched by the fierce, supreme penance of Parvati as she performs her austerities."
+  },
+  {
+   "n": 30,
+   "sa": "इत्याकर्ण्य वचस्तेषामस्मदादिदिवौकसाम् ।\nशेषासने समाविष्टोऽस्मानुवाच रमेश्वरः ॥",
+   "hi": "हम आदि स्वर्गवासियों के ये वचन सुनकर शेषशय्या पर विराजमान रमापति ने हमसे कहा।",
+   "en": "Hearing these words of ours, the dwellers of heaven, the lord of Rama, seated upon Shesha, spoke to us."
+  },
+  {
+   "n": 31,
+   "sa": "ज्ञातं सर्वं निदानं मे पार्वतीतपसोऽद्य वै ।\nयुष्माभिः सहितस्त्वद्य व्रजामि परमेश्वरम् ॥",
+   "hi": "मैंने आज इसका सारा कारण जान लिया है, यह पार्वती का तप है। आज ही मैं तुम सबके साथ परमेश्वर के पास चलता हूँ।",
+   "en": "I know the whole cause now: it is Parvati's penance. Today itself I shall go with you all to the Supreme Lord.",
+   "speaker_sa": "विष्णुरुवाच",
+   "speaker_hi": "विष्णु ने कहा",
+   "speaker_en": "Vishnu said"
+  },
+  {
+   "n": 32,
+   "sa": "महादेवं प्रार्थयामो गिरिजाप्रापणाय तम् ।\nपाणिग्रहार्थमधुना लोकानां स्वस्तयेऽमराः ॥",
+   "hi": "हे देवताओ! लोकों के कल्याण के लिए हम महादेव से प्रार्थना करेंगे कि वे अब गिरिजा को स्वीकार करें और उनका पाणिग्रहण करें।",
+   "en": "O immortals, for the welfare of the worlds we shall entreat Mahadeva to accept Girija and take her hand in marriage now."
+  },
+  {
+   "n": 33,
+   "sa": "वरं दातुं शिवायै हि देवदेवः पिनाकधृक् ।\nयथा चेष्यति तत्रैव करिष्यामोऽधुना हि तत् ॥",
+   "hi": "हम अभी वही करेंगे जिससे देवाधिदेव पिनाकधारी शिवा को वर देने के लिए स्वयं वहाँ जाएँ।",
+   "en": "We shall now do whatever is needed so that the god of gods, the wielder of Pinaka, goes there himself to grant Shivaa her boon."
+  },
+  {
+   "n": 34,
+   "sa": "तस्माद् वयं गमिष्यामो यत्र रुद्रो महाप्रभुः ।\nतपसोग्रेण संयुक्तोऽद्यास्ते परममङ्गलः ॥",
+   "hi": "इसलिए हम वहाँ चलेंगे जहाँ परम मंगलमय महाप्रभु रुद्र आज उग्र तप में लीन विराजमान हैं।",
+   "en": "Therefore we shall go to where Rudra, the great lord, supremely auspicious, sits today absorbed in fierce austerity."
+  },
+  {
+   "n": 35,
+   "sa": "विष्णोस्तद्वचनं श्रुत्वा सर्व ऊचुः सुरादयः ।\nमहाभीता हठात् कुद्धाद्दग्धुकामात् लयङ्करात् ॥",
+   "hi": "विष्णु के वे वचन सुनकर सब देवता आदि, उस क्रुद्ध, भस्म करने को उद्यत, प्रलयकारी से अत्यन्त भयभीत होकर बोले।",
+   "en": "Hearing those words of Vishnu, all the gods and others, gripped by great fear of that wrathful destroyer, ready to burn, spoke:",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 36,
+   "sa": "महाभयङ्करं क्रुद्धं कालानलसमप्रभम् ।\nन यास्यामो वयं सर्वे विरूपाक्षं महाप्रभुम् ॥",
+   "hi": "हम सब उन महाभयंकर, क्रुद्ध, कालाग्नि के समान तेजस्वी महाप्रभु विरूपाक्ष के पास नहीं जाएँगे।",
+   "en": "We will not go, any of us, to Virupaksha, the great lord, most terrifying, wrathful, blazing like the fire of universal destruction.",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 37,
+   "sa": "यथा दग्धः पुरा तेन मदनो दुरतिक्रमः ।\nतथैव क्रोधयुक्तो नः स धक्ष्यति न संशयः ॥",
+   "hi": "जैसे उन्होंने पहले दुर्जय मदन को भस्म किया था, वैसे ही क्रोध में भरकर वे हमें भी भस्म कर देंगे, इसमें संशय नहीं।",
+   "en": "Just as he once burnt the invincible Madana, so, filled with anger, he will burn us too; there is no doubt."
+  },
+  {
+   "n": 38,
+   "sa": "तदाकर्ण्य वचस्तेषां शक्रादीनां रमेश्वरः ।\nसान्त्वयंस्तान्सुरान्सर्वान्प्रोवाच स हरिर्मुने ॥",
+   "hi": "हे मुने! इन्द्र आदि के वे वचन सुनकर रमापति हरि ने उन सब देवताओं को सान्त्वना देते हुए कहा।",
+   "en": "Hearing these words of Indra and the others, Hari, the lord of Rama, consoled all the gods and spoke, O sage.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 39,
+   "sa": "हे सुरा मद्वचः प्रीत्या श‍ृणुतादरतोऽखिलाः ।\nन वो धक्ष्यति स स्वामी देवानां भयनाशनः ॥",
+   "hi": "हे देवताओ! तुम सब प्रेम और आदर से मेरी बात सुनो। देवताओं का भय नष्ट करने वाले वे स्वामी तुम्हें भस्म नहीं करेंगे।",
+   "en": "O gods, all of you, listen with love and respect to my words. That lord, who destroys the fear of the gods, will not burn you.",
+   "speaker_sa": "हरिरुवाच",
+   "speaker_hi": "हरि ने कहा",
+   "speaker_en": "Hari said"
+  },
+  {
+   "n": 40,
+   "sa": "तस्माद्भवद्भिर्गन्तव्यं मया सार्धं विचक्षणैः ।\nशम्भुं शुभकरं मत्वा शरणं तस्य सुप्रभोः ॥",
+   "hi": "इसलिए तुम बुद्धिमानों को शम्भु को कल्याणकारी मानकर, उन महाप्रभु की शरण लेने के लिए मेरे साथ चलना चाहिए।",
+   "en": "Therefore you wise ones should go with me, knowing Shambhu to be the bestower of good, to take refuge in that great lord."
+  },
+  {
+   "n": 41,
+   "sa": "शिवं पुराणं पुरुषं ह्यधीशं\nवरेण्यरूपं हि परं पुराणम् ।\nतपो जुषाणं परमात्मरूपं\nपरात्परं तं शरणं व्रजामः ॥",
+   "hi": "हम उन शिव की शरण में चलते हैं जो पुराणपुरुष, अधीश्वर, वरणीय स्वरूप वाले, परम सनातन, तप में रत, परमात्मस्वरूप और परात्पर हैं।",
+   "en": "Let us go for refuge to Shiva, the primeval Person, the supreme ruler, of adorable form, the highest and most ancient, devoted to austerity, the very form of the Supreme Self, higher than the highest."
+  },
+  {
+   "n": 42,
+   "sa": "एवमुक्तास्तदा देवा विष्णुना प्रभविष्णुना ।\nजग्मुः सर्वे तेन सह द्रष्टुकामाः पिनाकिनम् ॥",
+   "hi": "सर्वसमर्थ विष्णु के ऐसा कहने पर सब देवता पिनाकधारी के दर्शन की इच्छा से उनके साथ चल पड़े।",
+   "en": "Thus addressed by the mighty Vishnu, all the gods set out with him, eager to behold the wielder of Pinaka.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 43,
+   "sa": "प्रथमं शैलपुत्र्यास्तत्तपो द्रष्टुं तदाश्रमम् ।\nजग्मुर्मार्गवशात्सर्वे विष्ण्वाद्याः सकुतूहलाः ॥",
+   "hi": "मार्ग में होने के कारण विष्णु आदि सब कौतूहलवश पहले शैलपुत्री का तप देखने उनके आश्रम में गए।",
+   "en": "As it lay on their way, Vishnu and all the others, full of curiosity, went first to the hermitage of the mountain's daughter to see her penance."
+  },
+  {
+   "n": 44,
+   "sa": "पार्वत्याः सुतपो दृष्ट्वा तेजसा व्यापृतास्तदा ।\nप्रणेमुस्तां जगद्धात्रीं तेजोरूपां तपःस्थिताम् ॥",
+   "hi": "पार्वती का श्रेष्ठ तप देखकर और उनके तेज से व्याप्त होकर, उन्होंने तप में स्थित तेजोमयी जगज्जननी को प्रणाम किया।",
+   "en": "Beholding Parvati's excellent penance and enveloped by her radiance, they bowed to her, the mother of the world, radiant in form and established in austerity."
+  },
+  {
+   "n": 45,
+   "sa": "प्रशंसन्तस्तपस्तस्याः साक्षात्सिद्धितनोः सुराः ।\nजग्मुस्तत्र तदा ते च यत्रास्ते वृषभध्वजः ॥",
+   "hi": "साक्षात् सिद्धि की मूर्ति उन पार्वती के तप की प्रशंसा करते हुए देवता तब वहाँ गए जहाँ वृषभध्वज विराजमान थे।",
+   "en": "Praising the penance of her who was perfection embodied, the gods then went to where the bull-bannered lord was seated."
+  },
+  {
+   "n": 46,
+   "sa": "तत्र गत्वा च ते देवास्त्वां मुने प्रैषयंस्तदा ।\nपश्यन्तो दूरतस्तस्थुः कामभस्मकृतो हरात् ॥",
+   "hi": "हे मुने! वहाँ पहुँचकर देवताओं ने तुम्हें आगे भेजा और कामदेव को भस्म करने वाले हर से डरकर दूर से ही देखते हुए खड़े रहे।",
+   "en": "Having reached there, O sage, the gods sent you ahead, and themselves stood watching from afar, in fear of Hara who had reduced Kama to ashes."
+  },
+  {
+   "n": 47,
+   "sa": "नारद त्वं शिवस्थानं तदा गत्वाभयः सदा ।\nशिवभक्तो विशेषेण प्रसन्नं दृष्टवान् प्रभुम् ॥",
+   "hi": "हे नारद! तुम सदा निर्भय और विशेष रूप से शिवभक्त हो; तब तुमने शिव के स्थान पर जाकर प्रभु को प्रसन्न देखा।",
+   "en": "Narada, ever fearless and a devotee of Shiva above all, you then went to Shiva's abode and found the Lord gracious."
+  },
+  {
+   "n": 48,
+   "sa": "पुनरागत्य यत्नेन देवानाहूय तांस्ततः ।\nनिनाय शङ्करस्थानं तदा विष्ण्वादिकान्मुने ॥",
+   "hi": "हे मुने! फिर लौटकर तुमने यत्नपूर्वक उन देवताओं को बुलाया और विष्णु आदि को शंकर के स्थान पर ले गए।",
+   "en": "Then, O sage, you returned, carefully summoned the gods, and led Vishnu and the others to Shankara's abode."
+  },
+  {
+   "n": 49,
+   "sa": "अथ विष्ण्वादयः सर्वे तत्र गत्वा शिवं प्रभुम् ।\nददृशुः सुखमासीनं प्रसन्नं भक्तवत्सलम् ॥",
+   "hi": "तब विष्णु आदि सबने वहाँ जाकर सुखपूर्वक बैठे हुए, प्रसन्न, भक्तवत्सल प्रभु शिव के दर्शन किए।",
+   "en": "Then Vishnu and all the others went there and beheld Lord Shiva seated at ease, gracious and loving to his devotees."
+  },
+  {
+   "n": 50,
+   "sa": "योगपट्टस्थितं शम्भुं गणैश्च परिवारितम् ।\nतपोरूपं दधानं च परमेश्वररूपिणम् ॥",
+   "hi": "शम्भु योगपट्ट धारण किए बैठे थे, गणों से घिरे हुए, तपस्वी रूप धारण किए, परमेश्वर स्वरूप।",
+   "en": "Shambhu sat bound in the yoga band, surrounded by his ganas, bearing the form of austerity, the very form of the Supreme Lord."
+  },
+  {
+   "n": 51,
+   "sa": "ततो विष्णुर्मयान्ये च सुरसिद्धमुनीश्वराः ।\nप्रणम्य तुष्टुवुः सूक्तैर्वेदोपनिषदन्वितैः ॥",
+   "hi": "तब विष्णु ने, मैंने और अन्य देवताओं, सिद्धों तथा मुनीश्वरों ने प्रणाम करके वेद और उपनिषदों से युक्त सूक्तों द्वारा उनकी स्तुति की।",
+   "en": "Then Vishnu, I, and the others, gods, siddhas and great sages, bowed and praised him with hymns drawn from the Vedas and Upanishads."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

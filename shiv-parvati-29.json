@@ -1,0 +1,288 @@
+{
+ "chapter": 29,
+ "title_sa": "शिवाशिवसंवादः",
+ "title_hi": "शिव-पार्वती संवाद",
+ "title_en": "The Dialogue of Shiva and Parvati",
+ "summary_hi": "नारद के पूछने पर ब्रह्मा आगे की कथा सुनाते हैं। पार्वती शिव से प्रार्थना करती हैं कि वे हिमवान के पास जाकर भिक्षुक रूप में उन्हें माँगें और विधिपूर्वक विवाह करें, क्योंकि पूर्वजन्म में दक्ष ने विवाह यथाविधि नहीं किया था। शिव पहले अपने निर्गुण स्वरूप और याचना की लघुता की बात कहकर मना करते हैं, पर पार्वती के पुनः विनयपूर्वक आग्रह करने पर लोकाचार के लिए स्वीकार कर लेते हैं। फिर वे अंतर्धान होकर कैलास जाते हैं और गणों को सारा वृत्तांत सुनाते हैं, जिससे वहाँ महान उत्सव होता है।",
+ "summary_en": "At Narada's request, Brahma continues the story. Parvati asks Shiva to go to Himavan, beg for her hand in the guise of a mendicant, and marry her with full rites, since in her former birth Daksha had not performed the marriage properly. Shiva first declines, speaking of his attributeless nature and of how asking diminishes even the great, but when Parvati humbly insists again, he agrees for the sake of worldly custom. He then vanishes, returns to Kailasa and tells the ganas everything, and a great celebration follows.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "ब्रह्मन् विधे महाभाग किं जातं तदनन्तरम् ।\nतत्सर्वं श्रोतुमिच्छामि कथय त्वं शिवायशः ॥",
+   "hi": "हे ब्रह्मन्, हे विधाता, हे महाभाग! उसके बाद क्या हुआ? वह सब मैं सुनना चाहता हूँ; आप मुझे शिव का यश सुनाइए।",
+   "en": "O Brahma, O Creator, O most fortunate one, what happened after that? I wish to hear all of it; tell me the glory of Shiva.",
+   "speaker_sa": "नारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 2,
+   "sa": "देवर्षे श्रूयतां सम्यक् कथयामि कथां मुदा ।\nतां महापापसंहर्त्रीं शिवभक्तिविवर्धिनीम् ॥",
+   "hi": "हे देवर्षि! भली-भाँति सुनो। मैं प्रसन्नतापूर्वक वह कथा कहता हूँ जो महापापों का नाश करने वाली और शिवभक्ति को बढ़ाने वाली है।",
+   "en": "O divine sage, listen carefully. I gladly narrate that story which destroys great sins and increases devotion to Shiva.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 3,
+   "sa": "पार्वती वचनं श्रुत्वा हरस्स परमात्मनः ।\nदृष्ट्वानन्दकरं रूपं जहर्षातीव च द्विज ॥",
+   "hi": "हे द्विज! परमात्मा हर के वचन सुनकर और उनका आनंददायक रूप देखकर पार्वती अत्यंत हर्षित हुईं।",
+   "en": "O twice-born one, having heard the words of Hara, the Supreme Self, and seeing his joy-giving form, Parvati rejoiced greatly."
+  },
+  {
+   "n": 4,
+   "sa": "प्रत्युवाच महासाध्वी स्वोपकण्ठस्थितं विभुम् ।\nअतीव सुखिता देवी प्रीत्युत्फुल्लानना शिवा ॥",
+   "hi": "तब अत्यंत सुखी, प्रेम से खिले हुए मुख वाली महासाध्वी देवी शिवा ने अपने समीप खड़े प्रभु को उत्तर दिया।",
+   "en": "Then the great and virtuous goddess Shivaa, deeply happy, her face blossoming with love, replied to the Lord who stood near her."
+  },
+  {
+   "n": 5,
+   "sa": "त्वं नाथो मम देवेश त्वया किं विस्मृतं पुरा ।\nदक्षयज्ञविनाशं हि यदर्थं कृतवान्हठात् ॥",
+   "hi": "हे देवेश! आप मेरे स्वामी हैं। क्या आप पहले की बात भूल गए, जिसके कारण आपने हठपूर्वक दक्ष के यज्ञ का विनाश किया था?",
+   "en": "O Lord of the gods, you are my master. Have you forgotten what happened before, for whose sake you forcibly destroyed Daksha's sacrifice?",
+   "speaker_sa": "पार्वत्युवाच",
+   "speaker_hi": "पार्वती ने कहा",
+   "speaker_en": "Parvati said"
+  },
+  {
+   "n": 6,
+   "sa": "स त्वं साहं समुत्पन्ना मेनायां कार्यसिद्धये ।\nदेवानां देवदेवेश तारकाप्तासुखात्मनाम् ॥",
+   "hi": "हे देवदेवेश! आप वही हैं और मैं भी वही हूँ, जो तारकासुर से दुःखी देवताओं का कार्य सिद्ध करने के लिए मेना के गर्भ से उत्पन्न हुई हूँ।",
+   "en": "O God of gods, you are the same one, and I am the same one, now born of Mena to accomplish the purpose of the gods, who are afflicted by Taraka."
+  },
+  {
+   "n": 7,
+   "sa": "यदि प्रसन्नो देवेश करोषि च कृपां यदि ।\nपतिर्भव ममेशान मम वाक्यं कुरु प्रभो ॥",
+   "hi": "हे देवेश! यदि आप प्रसन्न हैं और यदि मुझ पर कृपा करते हैं, तो हे ईशान, मेरे पति बनिए; हे प्रभो, मेरी बात मानिए।",
+   "en": "O Lord of the gods, if you are pleased and if you show me grace, then become my husband, O Ishana; do as I ask, O Lord."
+  },
+  {
+   "n": 8,
+   "sa": "पितुर्गेहे मया सम्यग्गम्यते त्वदनुज्ञया ।\nप्रसिद्धं क्रियतां तद्वै विशुद्धं परमं यशः ॥",
+   "hi": "आपकी आज्ञा से मैं भली-भाँति अपने पिता के घर जाती हूँ। आप अपने उस पवित्र और परम यश को प्रसिद्ध कीजिए।",
+   "en": "With your permission I shall go properly to my father's house. Let your pure and supreme glory be made known."
+  },
+  {
+   "n": 9,
+   "sa": "गन्तव्यं भवता नाथ हिमवत्पार्श्वतः प्रभो ।\nयाचस्व मां ततो भिक्षुर्भूत्वा लीलाविशारदः ॥",
+   "hi": "हे नाथ, हे प्रभो! आप हिमवान के पास जाइए और लीला में निपुण आप भिक्षुक बनकर उनसे मुझे माँगिए।",
+   "en": "O Lord, O Master, you should go to Himavan, and then, skilled in divine play as you are, take the form of a mendicant and ask him for me."
+  },
+  {
+   "n": 10,
+   "sa": "तथा त्वया प्रकर्तव्यं लोकेषु ख्यापयन् यशः ।\nपितुर्मे सफलं सर्वं कुरुष्वैवं गृहाश्रमम् ॥",
+   "hi": "लोकों में अपना यश फैलाते हुए आपको ऐसा ही करना चाहिए। इस प्रकार मेरे पिता के गृहस्थाश्रम को सब प्रकार से सफल कीजिए।",
+   "en": "You should act in this way, spreading your fame through the worlds. Thus make my father's life as a householder fruitful in every way."
+  },
+  {
+   "n": 11,
+   "sa": "ऋषिभिर्बोधितः प्रीत्या स्वबन्धुपरिवारितः ।\nकरिष्यति न सन्देहस्तव वाक्यं पिता मम ॥",
+   "hi": "ऋषियों द्वारा प्रेमपूर्वक समझाए जाने पर और अपने बंधु-बांधवों से घिरे मेरे पिता निःसंदेह आपकी बात मानेंगे।",
+   "en": "Lovingly counselled by the sages and surrounded by his kinsmen, my father will without doubt do as you say."
+  },
+  {
+   "n": 12,
+   "sa": "दक्षकन्या पुराहं वै पित्रा दत्ता यदा तव ।\nयथोक्तविधिना तत्र विवाहो न कृतस्त्वया ॥",
+   "hi": "पूर्वकाल में जब मैं दक्ष की कन्या थी और पिता ने मुझे आपको दिया था, तब आपने वहाँ शास्त्रोक्त विधि से विवाह नहीं किया था।",
+   "en": "Formerly, when I was Daksha's daughter and my father gave me to you, the marriage was not performed by you according to the prescribed rites."
+  },
+  {
+   "n": 13,
+   "sa": "न ग्रहाः पूजितास्तेन दक्षेण जनकेन मे ।\nग्रहाणां विषयस्तेन सच्छिद्रोऽयं महानभूत् ॥",
+   "hi": "मेरे पिता दक्ष ने ग्रहों की पूजा नहीं की थी; इस कारण ग्रहों के विषय में यह बड़ा दोष रह गया।",
+   "en": "My father Daksha did not worship the planets, and so, in the matter of the planets, a great flaw remained."
+  },
+  {
+   "n": 14,
+   "sa": "तस्माद्यथोक्तविधिना कर्तुमर्हसि मे प्रभो ।\nविवाहं त्वं महादेव देवानां कार्यसिद्धये ॥",
+   "hi": "इसलिए हे प्रभो, हे महादेव! देवताओं के कार्य की सिद्धि के लिए आप मेरे साथ शास्त्रोक्त विधि से विवाह कीजिए।",
+   "en": "Therefore, O Lord, O Mahadeva, for the accomplishment of the gods' purpose, you should marry me according to the prescribed rites."
+  },
+  {
+   "n": 15,
+   "sa": "विवाहस्य यथा रीतिः कर्तव्या सा तथा ध्रुवम् ।\nजानातु हिमवान् सम्यक् कृतं पुत्र्या शुभं तपः ॥",
+   "hi": "विवाह की जो रीति है, वह निश्चय ही वैसे ही की जानी चाहिए। हिमवान भी भली-भाँति जानें कि उनकी पुत्री ने शुभ तप किया है।",
+   "en": "The custom of marriage must certainly be followed as it is meant to be. Let Himavan also know well that his daughter has performed auspicious penance."
+  },
+  {
+   "n": 16,
+   "sa": "इत्येवं वचनं श्रुत्वा सुप्रसन्नः सदाशिवः ।\nप्रोवाच वचनं प्रीत्या गिरिजां प्रहसन्निव ॥",
+   "hi": "ये वचन सुनकर अत्यंत प्रसन्न सदाशिव ने मानो मुस्कुराते हुए गिरिजा से प्रेमपूर्वक कहा।",
+   "en": "Hearing these words, Sadashiva, greatly pleased, spoke lovingly to Girija, as if smiling.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 17,
+   "sa": "श‍ृणु देवि महेशानि परमं वचनं मम ।\nयथोचितं सुमाङ्गल्यमविकारि तथा कुरु ॥",
+   "hi": "हे देवि, हे महेशानि! मेरी उत्तम बात सुनो, और जो उचित, मंगलमय और विकाररहित हो, वही करो।",
+   "en": "Listen, O Goddess, O Maheshani, to my supreme words, and do what is proper, auspicious and free from change.",
+   "speaker_sa": "शिव उवाच",
+   "speaker_hi": "शिव ने कहा",
+   "speaker_en": "Shiva said"
+  },
+  {
+   "n": 18,
+   "sa": "ब्रह्मादिकानि भूतानि त्वनित्यानि वरानने ।\nदृष्टं यत्सर्वमेतच्च नश्वरं विद्धि भामिनि ॥",
+   "hi": "हे सुमुखि! ब्रह्मा आदि सभी प्राणी अनित्य हैं। हे भामिनि, जो कुछ भी दिखाई देता है, उस सबको नश्वर जानो।",
+   "en": "O fair-faced one, all beings beginning with Brahma are impermanent. O beautiful one, know that everything that is seen is perishable."
+  },
+  {
+   "n": 19,
+   "sa": "एकोऽनेकत्वमापन्नो निर्गुणो हि गुणान्वितः ।\nस्वज्योत्स्नया यो विभाति परज्योत्स्नान्वितोऽभवत् ॥",
+   "hi": "जो एक था वह अनेक हो गया, जो निर्गुण था वह सगुण हो गया, और जो अपने ही प्रकाश से प्रकाशित होता है, वह दूसरे के प्रकाश से युक्त हो गया।",
+   "en": "The One became many; the attributeless became endowed with attributes; he who shines by his own light became joined with the light of another."
+  },
+  {
+   "n": 20,
+   "sa": "स्वतन्त्रः परतन्त्रश्च त्वया देवि कृतो ह्यहम् ।\nसर्वकर्त्री च प्रकृतिर्महामाया त्वमेव हि ॥",
+   "hi": "हे देवि! मैं स्वतंत्र हूँ, फिर भी तुमने मुझे परतंत्र बना दिया है। सब कुछ करने वाली प्रकृति और महामाया तुम ही हो।",
+   "en": "O Goddess, I am independent, yet you have made me dependent as well. You alone are Prakriti, the doer of all, the great Maya."
+  },
+  {
+   "n": 21,
+   "sa": "मायामयं कृतमिदं च जगत्समग्रं\nसर्वात्मना हि विधृतं परया स्वबुद्ध्या ।\nसर्वात्मभिः सुकृतिभिः परमात्मभावैः\nसंसिक्तमात्मनि गुणैः परिवेष्टितञ्च ॥",
+   "hi": "यह समस्त जगत मायामय रचा गया है, जिसे सबकी आत्मा ने अपनी परम बुद्धि से धारण किया है। यह परमात्मभाव से युक्त पुण्यात्मा जीवों द्वारा आत्मा में सिंचित है और गुणों से घिरा हुआ है।",
+   "en": "This entire world has been made of Maya and is upheld by the Self of all through its supreme intelligence. It is nourished within the Self by virtuous souls who share the nature of the Supreme Self, and it is enveloped by the gunas."
+  },
+  {
+   "n": 22,
+   "sa": "के ग्रहाः के ऋतुगणाः के वान्येऽपि त्वया ग्रहाः ।\nकिमुक्तं चाधुना देवि शिवार्थं वरवर्णिनि ॥",
+   "hi": "हे देवि, हे सुंदर वर्ण वाली! कौन-से ग्रह, कौन-से ऋतुगण, और कौन-से अन्य ग्रह तुमने कहे? शिव के लिए तुमने अभी यह क्या कहा?",
+   "en": "O Goddess, O fair-complexioned one, what planets, what hosts of seasons, what other planets have you spoken of? What is this you have just said for Shiva's sake?"
+  },
+  {
+   "n": 23,
+   "sa": "गुणकार्यप्रभेदेनावाभ्यां प्रादुर्भवः कृतः ।\nभक्तहेतोर्जगत्यस्मिन्भक्तवत्सलभावतः ॥",
+   "hi": "गुण और कर्म के भेद से हम दोनों ने भक्तवत्सलता के कारण भक्तों के लिए इस जगत में प्रकट होना स्वीकार किया है।",
+   "en": "Through the distinction of gunas and actions, we two have manifested in this world for the sake of devotees, out of love for them."
+  },
+  {
+   "n": 24,
+   "sa": "त्वं हि वै प्रकृतिः सूक्ष्मा रजः सत्त्वतमोमयी ।\nव्यापारदक्षा सततं सगुणा निर्गुणापि च ॥",
+   "hi": "तुम ही रज, सत्त्व और तम से युक्त सूक्ष्म प्रकृति हो, जो सदा कार्य करने में दक्ष है, सगुण भी है और निर्गुण भी।",
+   "en": "You are indeed subtle Prakriti, made of rajas, sattva and tamas, ever skilled in activity, possessed of attributes and yet also beyond them."
+  },
+  {
+   "n": 25,
+   "sa": "सर्वेषामिह भूतानामहमात्मा सुमध्यमे ।\nनिर्विकारी निरीहश्च भक्तेच्छोपात्तविग्रहः ॥",
+   "hi": "हे सुमध्यमे! मैं यहाँ सभी प्राणियों की आत्मा हूँ, निर्विकार और इच्छारहित, और भक्तों की इच्छा से शरीर धारण करता हूँ।",
+   "en": "O slender-waisted one, I am the Self of all beings here, changeless and free of desire, taking on a form at the wish of my devotees."
+  },
+  {
+   "n": 26,
+   "sa": "हिमालयं न गच्छेयं जनकं तव शैलजे ।\nततस्त्वां भिक्षुको भूत्वा न याचेयं कथञ्चन ॥",
+   "hi": "हे शैलजे! मैं तुम्हारे पिता हिमालय के पास नहीं जाऊँगा, और भिक्षुक बनकर किसी भी प्रकार तुम्हें नहीं माँगूँगा।",
+   "en": "O daughter of the mountain, I will not go to your father Himalaya, nor will I in any way become a beggar and ask for you."
+  },
+  {
+   "n": 27,
+   "sa": "महागुणैर्गरिष्ठोऽपि महात्मापि गिरीन्द्रजे ।\nदेहीति वचनात्सद्यः पुरुषो याति लाघवम् ॥",
+   "hi": "हे गिरिराजपुत्री! महान गुणों से श्रेष्ठ और महात्मा पुरुष भी ‘दो’ कहते ही तत्काल छोटा हो जाता है।",
+   "en": "O daughter of the king of mountains, even a man exalted by great virtues, even a great soul, at once becomes small the moment he says, ‘Give.’"
+  },
+  {
+   "n": 28,
+   "sa": "इत्थं ज्ञात्वा तु कल्याणि किमस्माकं वदस्यथ ।\nकार्यं त्वदाज्ञया भद्रे यथेच्छसि तथा कुरु ॥",
+   "hi": "हे कल्याणि! यह जानकर भी तुम हमसे क्या कहती हो? हे भद्रे, कार्य तुम्हारी आज्ञा से ही होगा; जैसा चाहो वैसा करो।",
+   "en": "Knowing this, O auspicious one, what is it you tell us? O gentle one, the task rests on your command; do as you wish."
+  },
+  {
+   "n": 29,
+   "sa": "तेनोक्तापि महादेवी सा साध्वी कमलेक्षणा ।\nजगाद शङ्करं भक्त्या सुप्रणम्य पुनः पुनः ॥",
+   "hi": "उनके ऐसा कहने पर भी वह कमलनयनी साध्वी महादेवी बार-बार प्रणाम करके भक्तिपूर्वक शंकर से बोलीं।",
+   "en": "Though he had spoken thus, the virtuous, lotus-eyed great Goddess bowed to him again and again and spoke to Shankara with devotion.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 30,
+   "sa": "त्वमात्मा प्रकृतिश्चाहं नात्र कार्या विचारणा ।\nस्वतन्त्रौ भक्तवशगौ निर्गुणौ सगुणावपि ॥",
+   "hi": "आप आत्मा हैं और मैं प्रकृति हूँ, इसमें विचार करने की कोई आवश्यकता नहीं। हम दोनों स्वतंत्र होते हुए भी भक्तों के वश में हैं, और निर्गुण होते हुए भी सगुण हैं।",
+   "en": "You are the Self and I am Prakriti; there is nothing here to deliberate. We two are independent yet subject to our devotees, attributeless yet also with attributes.",
+   "speaker_sa": "पार्वत्युवाच",
+   "speaker_hi": "पार्वती ने कहा",
+   "speaker_en": "Parvati said"
+  },
+  {
+   "n": 31,
+   "sa": "प्रयत्नेन त्वया शम्भो कार्यं वाक्यं मम प्रभो ।\nयाचस्व मां हिमगिरेः सौभाग्यं देहि शङ्कर ॥",
+   "hi": "हे शम्भो, हे प्रभो! आपको प्रयत्नपूर्वक मेरी बात माननी चाहिए। हिमगिरि से मुझे माँगिए और हे शंकर, मुझे सौभाग्य प्रदान कीजिए।",
+   "en": "O Shambhu, O Lord, you must make the effort to do as I ask. Ask Himagiri for me, and grant me good fortune, O Shankara."
+  },
+  {
+   "n": 32,
+   "sa": "कृपां कुरु महेशान तव भक्तास्मि नित्यशः ।\nतव पत्नी सदा नाथ ह्यहं जन्मनि जन्मनि ॥",
+   "hi": "हे महेशान! कृपा कीजिए, मैं सदा आपकी भक्त हूँ। हे नाथ, मैं जन्म-जन्मांतर तक सदा आपकी पत्नी हूँ।",
+   "en": "Be gracious, O Maheshana; I am forever your devotee. O Lord, birth after birth I am always your wife."
+  },
+  {
+   "n": 33,
+   "sa": "त्वं ब्रह्म परमात्मा हि निर्गुणः प्रकृतेः परः ।\nनिर्विकारी निरीहश्च स्वतन्त्रः परमेश्वरः ॥",
+   "hi": "आप ब्रह्म हैं, परमात्मा हैं, निर्गुण हैं, प्रकृति से परे हैं, निर्विकार, इच्छारहित, स्वतंत्र और परमेश्वर हैं।",
+   "en": "You are Brahman, the Supreme Self, without attributes and beyond Prakriti, changeless, free of desire, independent, the Supreme Lord."
+  },
+  {
+   "n": 34,
+   "sa": "तथापि सगुणोऽपीह भक्तोद्धारपरायणः ।\nविहारी स्वात्मनि रतो नानालीलाविशारदः ॥",
+   "hi": "फिर भी आप यहाँ सगुण भी हैं, भक्तों के उद्धार में तत्पर, विहार करने वाले, अपनी आत्मा में रमण करने वाले और अनेक लीलाओं में निपुण हैं।",
+   "en": "Yet here you are also with attributes, devoted to uplifting your devotees, a sportive one who delights in his own Self and is skilled in many divine plays."
+  },
+  {
+   "n": 35,
+   "sa": "सर्वथा त्वामहं जाने महादेव महेश्वर ।\nकिमुक्तेन च सर्वज्ञ बहुना हि दयां कुरु ॥",
+   "hi": "हे महादेव, हे महेश्वर! मैं आपको सब प्रकार से जानती हूँ। हे सर्वज्ञ, बहुत कहने से क्या लाभ? मुझ पर दया कीजिए।",
+   "en": "O Mahadeva, O Maheshvara, I know you in every way. O all-knowing one, what use is saying more? Show me compassion."
+  },
+  {
+   "n": 36,
+   "sa": "विस्तारय यशो लोके कृत्वा लीलां महाद्भुताम् ।\nयत्सुगीय जना नाथाञ्जसोत्तीर्णा भवाम्बुधिम् ॥",
+   "hi": "हे नाथ! अत्यंत अद्भुत लीला करके संसार में अपना यश फैलाइए, जिसका गान करके लोग सहज ही भवसागर से पार हो जाएँ।",
+   "en": "O Lord, perform a most wondrous divine play and spread your fame in the world, so that by singing of it people may easily cross the ocean of worldly existence."
+  },
+  {
+   "n": 37,
+   "sa": "इत्येवमुक्त्वा गिरिजा सुप्रणम्य पुनः पुनः ।\nविरराम महेशानं नतस्कन्धा कृताञ्जलिः ॥",
+   "hi": "ऐसा कहकर गिरिजा ने महेशान को बार-बार प्रणाम किया और कंधे झुकाए, हाथ जोड़े हुए मौन हो गईं।",
+   "en": "Having spoken thus, Girija bowed to Maheshana again and again and fell silent, her shoulders bent and her palms joined.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 38,
+   "sa": "इत्येवमुक्तः स तया महात्मा\nमहेश्वरो लोकविडम्बनाय ।\nतथेति मत्वा प्रहसन् बभूव\nमुदान्वितः कर्तुमनास्तदेव ॥",
+   "hi": "उनके ऐसा कहने पर महात्मा महेश्वर ने लोकाचार का अनुसरण करने के लिए ‘ऐसा ही हो’ मानकर हँसते हुए आनंदित हो वैसा ही करने का मन बना लिया।",
+   "en": "Addressed thus by her, the great-souled Maheshvara, in order to follow worldly custom, thought, ‘So be it,’ and laughing with joy, resolved to do just that."
+  },
+  {
+   "n": 39,
+   "sa": "ततो ह्यन्तर्हितश्शम्भुर्बभूव सुप्रहर्षितः ।\nकैलासं प्रययौ काल्या विरहाकृष्टमानसः ॥",
+   "hi": "तब अत्यंत प्रसन्न शम्भु अंतर्धान हो गए और काली के विरह से खिंचे हुए मन के साथ कैलास चले गए।",
+   "en": "Then Shambhu, greatly delighted, vanished and went to Kailasa, his mind drawn by separation from Kali."
+  },
+  {
+   "n": 40,
+   "sa": "तत्र गत्वा महेशानो नन्द्यादिभ्यः स ऊचिवान् ।\nवृत्तान्तं सकलं तं वै परमानन्दनिर्भरः ॥",
+   "hi": "वहाँ जाकर परम आनंद से भरे महेशान ने नंदी आदि को वह सारा वृत्तांत कह सुनाया।",
+   "en": "Having gone there, Maheshana, brimming with supreme bliss, told Nandi and the others the whole account."
+  },
+  {
+   "n": 41,
+   "sa": "तेऽपि श्रुत्वा गणाः सर्वे भैरवाद्याश्च सर्वशः ।\nबभूवुः सुखिनोऽत्यन्तं विदधुः परमोत्सवम् ॥",
+   "hi": "उसे सुनकर भैरव आदि सभी गण अत्यंत सुखी हुए और उन्होंने बड़ा उत्सव मनाया।",
+   "en": "Hearing it, all the ganas, Bhairava and the rest, became exceedingly happy and held a grand festival."
+  },
+  {
+   "n": 42,
+   "sa": "महत्सुमङ्गलं तत्र बभूवातीव नारद ।\nसर्वेषां दुःखनाशोऽभूद्रुद्रः प्रापापि सम्मुदम् ॥",
+   "hi": "हे नारद! वहाँ अत्यंत महान मंगल हुआ। सबके दुःखों का नाश हो गया और रुद्र को भी बड़ा आनंद प्राप्त हुआ।",
+   "en": "O Narada, great auspiciousness arose there. The sorrows of all were destroyed, and Rudra too attained great joy."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

@@ -1,0 +1,404 @@
+{
+"chapter": 25,
+"title_hi": "सप्तर्षियों द्वारा पार्वती की परीक्षा",
+"title_en": "The Seven Sages Test Parvati",
+"summary_hi": "पार्वती के कठोर तप से प्रसन्न होकर शिव सप्तर्षियों को स्मरण करते हैं और उन्हें छलपूर्ण वचनों से पार्वती के निश्चय की परीक्षा लेने भेजते हैं। ऋषि नारद की निंदा करते हैं, शिव के दोष गिनाते हैं और विष्णु से विवाह का प्रस्ताव रखते हैं। पार्वती गुरु-वचन की महिमा बताकर, शिव के निर्गुण स्वरूप का वर्णन करके अपने अटल निश्चय की घोषणा करती हैं। ऋषि उन्हें आशीर्वाद देकर शिव को वृत्तांत सुनाते हैं और स्वर्गलोक लौट जाते हैं।",
+"summary_en": "Pleased by Parvati's severe penance, Shiva summons the Seven Sages and sends them to test her resolve with deceptive words. The sages disparage Narada, list Shiva's faults and propose marriage to Vishnu instead. Parvati, upholding the word of her guru and describing Shiva's attributeless nature, declares her unshakable resolve. The sages bless her, report everything to Shiva and return to heaven.",
+"verses": [
+{
+"n": 1,
+"speaker_hi": "नारद ने कहा",
+"speaker_en": "Narada said",
+"hi": "जब ब्रह्मा, विष्णु आदि वे सब देवता और समस्त मुनि प्रसन्नतापूर्वक चले गए, तब उसके बाद क्या हुआ?",
+"en": "When all those gods, Brahma, Vishnu and the others, and all the sages had gone away contentedly, what happened after that?"
+},
+{
+"n": 2,
+"hi": "हे तात! वर देने के लिए आए शम्भु ने क्या किया? कितने समय में और किस प्रकार—यह बताकर मुझे आनंदित कीजिए।",
+"en": "O dear father, what did Shambhu do when he came to grant the boon? After how long, and in what manner? Tell me this and give me delight."
+},
+{
+"n": 3,
+"speaker_hi": "ब्रह्मा ने कहा",
+"speaker_en": "Brahma said",
+"hi": "जब ब्रह्मा आदि वे देवता अपने-अपने धाम चले गए, तब भव (शिव) उस तप की भली-भाँति परीक्षा के लिए समाधि में स्थित हो गए।",
+"en": "When those gods, Brahma and the rest, had gone to their own abodes, Bhava (Shiva) entered into samadhi in order to test that penance thoroughly."
+},
+{
+"n": 4,
+"hi": "उन्होंने स्वयं से स्वयं को स्थिर करके अपने ही आत्मस्वरूप में उस परात्पर, स्वस्थ, माया से रहित और बंधनरहित तत्त्व का चिंतन किया।",
+"en": "Composing his self by his own self, he contemplated, within his own self, that which is higher than the highest, self-abiding, free of illusion and unrestrained."
+},
+{
+"n": 5,
+"hi": "वे ही भगवान ईश्वर वृषभध्वज उस परम तत्त्व स्वरूप हैं; वे हर परमेश्वर हैं, जिनकी गति और उत्पत्ति अज्ञात है।",
+"en": "The blessed Lord, the bull-bannered Ishvara, is himself that very Reality; he is Hara, the Supreme Lord, whose course and origin are unknown."
+},
+{
+"n": 6,
+"speaker_hi": "ब्रह्मा ने कहा",
+"speaker_en": "Brahma said",
+"hi": "हे तात! उस समय गिरिजा परम तप कर रही थीं। उस तप से रुद्र भी अत्यंत विस्मित हो गए।",
+"en": "O dear one, at that time Girija was performing supreme penance. By that penance even Rudra was filled with great wonder."
+},
+{
+"n": 7,
+"hi": "भक्तों के अधीन होने के कारण वे समाधि से विचलित हो गए, अन्यथा नहीं। तब सृष्टिकर्ता हर ने वसिष्ठ आदि सात मुनियों का स्मरण किया।",
+"en": "He was stirred from his samadhi because he is subject to his devotees, and for no other reason. Then Hara, the creator, called to mind the seven sages, Vasishtha and the others."
+},
+{
+"n": 8,
+"hi": "स्मरण मात्र से सातों मुनि शीघ्र आ पहुँचे। वे सब प्रसन्नमुख थे और अपने सौभाग्य का बहुत वर्णन कर रहे थे।",
+"en": "At the mere act of remembrance, all seven sages arrived at once, their faces radiant, each greatly extolling his good fortune."
+},
+{
+"n": 9,
+"hi": "उन महेश्वर को प्रणाम करके, हर्ष से भरे हुए, हाथ जोड़े और सिर झुकाए, वे गद्गद वाणी से उनकी स्तुति करने लगे।",
+"en": "Bowing to that great Lord, brimming with joy, with folded hands and bowed necks, they praised him in voices choked with emotion."
+},
+{
+"n": 10,
+"speaker_hi": "सप्तर्षियों ने कहा",
+"speaker_en": "The Seven Sages said",
+"hi": "हे देवों के देव, महादेव, करुणासागर प्रभो! आपने अभी हमें स्मरण किया, इससे हम अत्यंत धन्य हो गए।",
+"en": "O God of gods, Mahadeva, ocean of compassion, O Lord! We have become truly blessed, since you have now remembered us."
+},
+{
+"n": 11,
+"hi": "हे नाथ! हमें किस प्रयोजन से स्मरण किया? वह आज्ञा हमें दीजिए। हे स्वामी! अपने दासों के योग्य कृपा कीजिए; आपको नमस्कार है।",
+"en": "O Master, for what purpose have you remembered us? Give us that command. O Lord, show us the grace befitting your servants. Salutations to you."
+},
+{
+"n": 12,
+"speaker_hi": "ब्रह्मा ने कहा",
+"speaker_en": "Brahma said",
+"hi": "मुनियों की यह विनती सुनकर करुणानिधि शिव, जिनके कमल-नेत्र खिल उठे थे, प्रेमपूर्वक हँसते हुए बोले।",
+"en": "Hearing this request of the sages, the treasure of compassion, his lotus eyes blooming, laughed affectionately and spoke."
+},
+{
+"n": 13,
+"speaker_hi": "महेश्वर ने कहा",
+"speaker_en": "Maheshvara said",
+"hi": "हे सप्तमुनियो, प्रिय वत्सो! मेरा वचन सुनो। तुम लोग मेरा हित करने वाले और समस्त ज्ञान में निपुण हो।",
+"en": "O seven sages, dear ones, listen to my words. You are well-wishers of mine and skilled in all knowledge."
+},
+{
+"n": 14,
+"hi": "देवेश्वरी गिरिजा पार्वती इस समय गौरीशिखर नामक पर्वत पर दृढ़ मन से तपस्या कर रही हैं।",
+"en": "The divine queen Parvati, daughter of the mountain, is now performing penance with a resolute mind on the mountain called Gaurishikhara."
+},
+{
+"n": 15,
+"hi": "हे द्विजो! मुझे पति रूप में पाने की इच्छा से, सखियों से सेवित वह अन्य सब कामनाओं को त्यागकर परम निश्चय पर पहुँच गई हैं।",
+"en": "O twice-born ones, wishing to obtain me as her husband, attended by her companions, she has abandoned every other desire and come to a supreme resolve."
+},
+{
+"n": 16,
+"hi": "हे श्रेष्ठ मुनियो! मेरी आज्ञा से तुम वहाँ जाओ और प्रेम से भरे उसके चित्त की दृढ़ता की परीक्षा लो।",
+"en": "O best of sages, go there at my command and test the firmness of her love-filled heart."
+},
+{
+"n": 17,
+"hi": "हे सुव्रतो! तुम्हें सर्वथा छलयुक्त वचन ही कहने हैं। मेरी आज्ञा होने से इसमें कोई संकोच मत करना।",
+"en": "O you of noble vows, the words you speak must be wholly filled with deceit. Since this is my command, have no hesitation in it."
+},
+{
+"n": 18,
+"speaker_hi": "ब्रह्मा ने कहा",
+"speaker_en": "Brahma said",
+"hi": "इस प्रकार आज्ञा पाकर वे मुनि शीघ्र ही वहाँ गए, जहाँ वह तेजस्विनी जगन्माता पर्वतपुत्री विराजमान थीं।",
+"en": "Thus commanded, the sages went swiftly to the place where that radiant Mother of the World, the daughter of the mountain, shone."
+},
+{
+"n": 19,
+"hi": "वहाँ उन्होंने शिवा को देखा, मानो साक्षात् दूसरी तपःसिद्धि ही मूर्त रूप में हो—परम तेजस्विनी और अपने उत्तम तेज से दीप्तिमान।",
+"en": "There they saw Shiva (Parvati), like another embodiment of the perfection of penance itself, supremely radiant and gleaming with her splendid brilliance."
+},
+{
+"n": 20,
+"hi": "उत्तम व्रत वाले उन सातों ऋषियों ने मन ही मन उन्हें प्रणाम किया और उनके द्वारा विशेष रूप से पूजित होकर विनम्रतापूर्वक यह वचन कहा।",
+"en": "Those seven sages of noble vows bowed to her in their hearts, and, having been especially honoured by her, humbly spoke these words."
+},
+{
+"n": 21,
+"speaker_hi": "ऋषियों ने कहा",
+"speaker_en": "The sages said",
+"hi": "हे शैलपुत्री देवी! सुनो, तुम किसलिए तप कर रही हो? तुम किस देवता को चाहती हो और इसका क्या फल चाहती हो? यह अभी बताओ।",
+"en": "Listen, O goddess, daughter of the mountain: why are you performing this penance? Which god do you desire, and what fruit do you seek? Tell us now."
+},
+{
+"n": 22,
+"speaker_hi": "ब्रह्मा ने कहा",
+"speaker_en": "Brahma said",
+"hi": "द्विजों द्वारा ऐसा कहे जाने पर गिरिराज की पुत्री शिवा देवी ने उनके सामने सत्य वचन कहा, यद्यपि वह अत्यंत गूढ़ था।",
+"en": "Thus addressed by the twice-born, the goddess Shiva, daughter of the king of mountains, replied before them with the truth, though it was a deeply hidden matter."
+},
+{
+"n": 23,
+"speaker_hi": "पार्वती ने कहा",
+"speaker_en": "Parvati said",
+"hi": "हे मुनीश्वरो! प्रेमपूर्वक हृदय से मेरी बात सुनिए। मैंने अपनी बुद्धि से जो विचार किया है, वही अपना विचार कहती हूँ।",
+"en": "O lords among sages, listen to my words with a loving heart. I shall tell you my own intention, which I have pondered with my own mind."
+},
+{
+"n": 24,
+"hi": "मेरी असंभव-सी बातें सुनकर आप मेरी हँसी उड़ाएँगे। हे विप्रो! कहने में संकोच तो होता ही है, पर मैं क्या करूँ?",
+"en": "Hearing my words, which seem impossible, you will laugh at me. O brahmins, I do feel shy to speak of it, but what can I do?"
+},
+{
+"n": 25,
+"hi": "यह मन अत्यंत दृढ़ है, वश में नहीं है और दूसरे के कहे पर चलता है; यह जल के ऊपर एक बहुत ऊँची विशाल दीवार बनाना चाहता है।",
+"en": "This mind of mine is very firm, beyond my control, and acts at another's bidding; it wishes to build a great, towering wall upon water."
+},
+{
+"n": 26,
+"hi": "देवर्षि (नारद) की आज्ञा पाकर, 'रुद्र मेरे पति हों'—यह मनोरथ करके मैं दृढ़ तप कर रही हूँ।",
+"en": "Having received the instruction of the divine sage (Narada), I am performing steadfast penance with this one wish: may Rudra become my husband."
+},
+{
+"n": 27,
+"hi": "मेरा मन रूपी पंखहीन पक्षी हठपूर्वक आकाश में उड़ रहा है। करुणानिधि स्वामी शंकर उसकी आशा पूर्ण करें।",
+"en": "The wingless bird of my mind is stubbornly flying in the sky. May the compassionate Lord Shankara fulfil its hope."
+},
+{
+"n": 28,
+"speaker_hi": "ब्रह्मा ने कहा",
+"speaker_en": "Brahma said",
+"hi": "उनके ये वचन सुनकर वे मुनि हँस पड़े और गिरिजा का प्रेमपूर्वक सम्मान करके झूठे, छलपूर्ण वचन बोले।",
+"en": "Hearing her words, the sages laughed, and, honouring Girija affectionately, spoke false and deceptive words."
+},
+{
+"n": 29,
+"speaker_hi": "ऋषियों ने कहा",
+"speaker_en": "The sages said",
+"hi": "हे पर्वतपुत्री! बुद्धिमती होकर भी तुमने उस व्यर्थ ही स्वयं को पंडित मानने वाले, क्रूर मन वाले देवर्षि का चरित्र नहीं जाना।",
+"en": "O daughter of the mountain, though you are wise, you have not understood the conduct of that cruel-minded divine sage who vainly thinks himself learned."
+},
+{
+"n": 30,
+"hi": "नारद कपटपूर्ण बातें करने वाले और दूसरों के मन को मथ डालने वाले हैं। उनकी बातें सुनने से सब प्रकार से हानि ही होती है।",
+"en": "Narada speaks deceitfully and churns up the minds of others. Listening to his talk brings harm in every way."
+},
+{
+"n": 31,
+"hi": "इस विषय में तुम सद्बुद्धि से एक सुंदर इतिहास सुनो। हम क्रम से तुम्हें समझाते हैं; प्रेमपूर्वक उसे ग्रहण करो।",
+"en": "On this matter, listen with a sound mind to a fine account. We shall explain it to you step by step; take it to heart with goodwill."
+},
+{
+"n": 32,
+"hi": "ब्रह्मा के पुत्र दक्ष ने पिता की आज्ञा से अपनी पत्नी से दस हज़ार पुत्र उत्पन्न किए और उन प्रिय पुत्रों को तप में लगाया।",
+"en": "Daksha, the son of Brahma, at his father's command begot ten thousand sons in his wife and engaged those beloved sons in penance."
+},
+{
+"n": 33,
+"hi": "वे पुत्र तप करने की प्रतिज्ञा करके पश्चिम दिशा में नारायण सरोवर गए। नारद भी वहाँ जा पहुँचे।",
+"en": "Those sons, having vowed to perform penance, went to the Narayana lake in the west. Narada too went there."
+},
+{
+"n": 34,
+"hi": "नारद मुनि ने वहाँ उन्हें कपटपूर्ण उपदेश सुनाया, और उनकी आज्ञा मानकर वे सब फिर पिता के घर नहीं लौटे।",
+"en": "There the sage Narada made them hear his deceptive teaching, and, following his direction, none of them returned to their father's house."
+},
+{
+"n": 35,
+"hi": "यह सुनकर दक्ष क्रोधित हुए; फिर पिता (ब्रह्मा) द्वारा सांत्वना दिए जाने पर उन्होंने एक हज़ार पुत्र उत्पन्न करके उन्हें भी (तप में) लगाया।",
+"en": "Hearing this, Daksha was enraged; then, consoled by his father, he begot a thousand more sons and sent them forth as well."
+},
+{
+"n": 36,
+"hi": "वे पुत्र भी पिता की आज्ञा से तप के लिए वहीं गए। अपना उपदेश देने वाले नारद भी फिर वहाँ गए।",
+"en": "Those sons too went to that same place for penance at their father's command. And Narada, giver of his own teaching, went there again."
+},
+{
+"n": 37,
+"hi": "उन्होंने उन्हें भी वही उपदेश दिया; वे अपने भाइयों के मार्ग पर चले गए, भिक्षुवृत्ति में लीन हो गए और पिता के घर नहीं लौटे।",
+"en": "He gave them the same teaching; they followed the path of their brothers, became devoted to the life of mendicants, and did not return to their father's house."
+},
+{
+"n": 38,
+"hi": "हे शैलकन्या! इस प्रकार नारद का 'सदाचरण' प्रसिद्ध है। अब मनुष्यों में वैराग्य उत्पन्न करने वाला उनका एक और आचरण सुनो।",
+"en": "Thus, O daughter of the mountain, is Narada's 'good conduct' renowned. Now hear another of his deeds, one that produces renunciation in people."
+},
+{
+"n": 39,
+"hi": "प्राचीन काल में चित्रकेतु नाम का जो विद्याधर था, उसे इन्होंने अपना उपदेश देकर उसका घर सूना कर दिया।",
+"en": "In ancient times there was a Vidyadhara named Chitraketu; giving him his own teaching, Narada left his home empty."
+},
+{
+"n": 40,
+"hi": "दूसरों की बुद्धि में भेद डालने वाले इन्होंने हिरण्यकशिपु के पुत्र प्रह्लाद को अपने उपदेश देकर (उनके पिता को) बहुत दुःख दिया।",
+"en": "This divider of others' minds gave his teachings to Prahlada, son of Hiranyakashipu, and thereby caused great grief."
+},
+{
+"n": 41,
+"hi": "मुनि ने जिसे भी अपनी कानों को प्रिय लगने वाली विद्या सुनाई, वह प्रायः शीघ्र ही अपना घर छोड़कर भिक्षा माँगता फिरता है।",
+"en": "Whoever has been made to hear the sage's ear-pleasing doctrine usually leaves his home at once and wanders about begging for alms."
+},
+{
+"n": 42,
+"hi": "नारद का शरीर तो सदा उज्ज्वल रहता है, पर उनका अंतःकरण मलिन है। हम उनके साथ रहने वाले हैं, इसलिए उन्हें विशेष रूप से जानते हैं।",
+"en": "Narada is always bright of body but dark of soul. We know him particularly well, for we live in his company."
+},
+{
+"n": 43,
+"hi": "लोग बगुले को साधु बताते हैं, पर क्या वह मछलियाँ नहीं खाता? साथ रहने वाला ही साथ रहने वालों के चरित्र को जानता है।",
+"en": "People call the heron a saint, yet does it not eat fish? Only one who lives alongside others truly knows their character."
+},
+{
+"n": 44,
+"hi": "बुद्धिमानों द्वारा सम्मानित होकर भी तुम उनका उपदेश पाकर व्यर्थ ही मूर्ख बन गई हो और दुष्कर तप कर रही हो।",
+"en": "Though esteemed by the wise, you, having received his teaching, have needlessly become foolish and are performing this arduous penance."
+},
+{
+"n": 45,
+"hi": "हे बाला! जिसके लिए तुम ऐसा कठोर तप कर रही हो, वह उदासीन, निर्विकार और कामदेव का शत्रु है—इसमें संदेह नहीं।",
+"en": "O young girl, the one for whom you perform such vast penance is indifferent, changeless and the enemy of Kama, without a doubt."
+},
+{
+"n": 46,
+"hi": "वह अमंगल शरीर धारण करने वाला, निर्लज्ज, गृहहीन, कुलहीन, बुरे वेश वाला, प्रेत-भूत आदि का साथी, नग्न और त्रिशूलधारी है।",
+"en": "He bears an inauspicious form; he is shameless, homeless and without lineage, poorly attired, a companion of ghosts and spirits, naked, a bearer of the trident."
+},
+{
+"n": 47,
+"hi": "उस धूर्त ने अपनी माया से तुम्हारे विवेक को नष्ट करके चतुर युक्तियों से तुम्हें मोहित कर दिया और तुमसे तप करवाया।",
+"en": "That rogue destroyed your discernment by his wiles, deluded you with clever reasoning, and made you undertake this penance."
+},
+{
+"n": 48,
+"hi": "ऐसा वर पाकर कौन-सा सुख मिलेगा? हे देवेश्वरी, गिरिराजपुत्री! तुम स्वयं ही विचार करो।",
+"en": "What happiness can come from obtaining such a bridegroom? O divine lady, daughter of the mountain king, consider this yourself."
+},
+{
+"n": 49,
+"hi": "पहले उसने सद्बुद्धि से दक्ष की साध्वी पुत्री सती से विवाह किया, पर वह मूढ़ कुछ दिन भी उसका निर्वाह न कर सका।",
+"en": "First he married Sati, the virtuous daughter of Daksha, with good intent, but the fool could not keep her even for a few days."
+},
+{
+"n": 50,
+"hi": "उस प्रभु ने उसी प्रकार उस पर दोष लगाकर स्वयं उसे त्याग दिया, और अपने अखंड, शोकरहित स्वरूप का ध्यान करते हुए सुखपूर्वक रमण करता रहा।",
+"en": "That lord, laying blame on her in that way, abandoned her himself, and, meditating on his own partless, sorrowless nature, he continued to delight contentedly."
+},
+{
+"n": 51,
+"hi": "वह अकेला, परम निर्वाण में स्थित, असंग और अद्वितीय है। हे देवी! उसके साथ किसी स्त्री का निर्वाह कैसे होगा?",
+"en": "He is solitary, absorbed in supreme liberation, unattached and without a second. O goddess, how could a woman make a life with him?"
+},
+{
+"n": 52,
+"hi": "हे महाभागा! अब भी हमारी बात मानकर घर लौट आओ और यह दुर्बुद्धि छोड़ दो; इसी में तुम्हारा कल्याण होगा।",
+"en": "O fortunate one, even now accept our counsel and come home; give up this misguided notion, and it will be for your good."
+},
+{
+"n": 53,
+"hi": "तुम्हारे योग्य वर तो विष्णु हैं—वे सभी सद्गुणों से युक्त, प्रभु, वैकुंठवासी, लक्ष्मीपति और नाना क्रीड़ाओं में निपुण हैं।",
+"en": "The bridegroom worthy of you is Vishnu: the Lord endowed with every virtue, dweller in Vaikuntha, husband of Lakshmi, skilled in many pastimes."
+},
+{
+"n": 54,
+"hi": "हम उनसे तुम्हारा विवाह कराएँगे जो सब प्रकार का सुख देने वाला होगा। हे पार्वती! ऐसा हठ छोड़ दो और सुखी हो जाओ।",
+"en": "We shall arrange your marriage with him, which will bring you every happiness. O Parvati, give up such obstinacy and be happy."
+},
+{
+"n": 55,
+"speaker_hi": "ब्रह्मा ने कहा",
+"speaker_en": "Brahma said",
+"hi": "ऐसे वचन सुनकर जगदंबा पार्वती हँसीं और ज्ञान में निपुण उन मुनियों से फिर बोलीं।",
+"en": "Hearing these words, Parvati, Mother of the World, laughed and spoke again to those sages well versed in knowledge."
+},
+{
+"n": 56,
+"speaker_hi": "पार्वती ने कहा",
+"speaker_en": "Parvati said",
+"hi": "हे मुनीश्वरो! आपने अपने ज्ञान के अनुसार सत्य कहा है; परंतु हे द्विजो! मेरा हठ छूटता नहीं है।",
+"en": "O lords among sages, you have spoken the truth according to your understanding; but, O twice-born ones, my resolve will not be released."
+},
+{
+"n": 57,
+"hi": "मेरा शरीर पर्वत से उत्पन्न होने के कारण उसमें कठोरता स्वाभाविक रूप से स्थित है। सद्बुद्धि से ऐसा विचार करके आप मुझे रोकने योग्य नहीं हैं।",
+"en": "Since my body was born of a mountain, hardness is natural to it. Considering this wisely, you should not try to dissuade me."
+},
+{
+"n": 58,
+"hi": "देवर्षि के हितकारी वचन को मैं कभी नहीं त्यागूँगी। वेद जानने वाले जानते हैं कि गुरुओं का वचन हितकारी होता है।",
+"en": "I shall never abandon the beneficial words of the divine sage. The knowers of the Veda know that the words of one's gurus are beneficial."
+},
+{
+"n": 59,
+"hi": "जिनकी यह दृढ़ बुद्धि है कि गुरुओं का वचन सत्य है, उन्हें इस लोक और परलोक में परम सुख मिलता है, कहीं भी दुःख नहीं।",
+"en": "Those who firmly hold that the words of their gurus are true find supreme happiness in this world and the next, and never sorrow."
+},
+{
+"n": 60,
+"hi": "जिनके हृदय में यह बुद्धि नहीं है कि गुरुओं का वचन सत्य है, उन्हें इस लोक और परलोक में भी दुःख ही मिलता है, कभी सुख नहीं।",
+"en": "Those in whose hearts there is no conviction that the words of their gurus are true meet only sorrow, here and hereafter, and never happiness."
+},
+{
+"n": 61,
+"hi": "हे द्विजो! गुरुओं का वचन किसी भी प्रकार त्यागने योग्य नहीं है। मैं घर में रहूँ या मेरा घर सूना रहे, मेरा यह हठ मुझे सदा सुख देने वाला है।",
+"en": "O twice-born ones, the word of one's gurus must never be abandoned in any way. Whether I live in a home or my home stays empty, this resolve of mine will always bring me joy."
+},
+{
+"n": 62,
+"hi": "हे श्रेष्ठ मुनियो! आपने जो वचन भली-भाँति कहे हैं, वे वास्तव में अन्यथा हैं। उसका विवेक मैं संक्षेप में बताती हूँ।",
+"en": "O best of sages, the words you have so elegantly spoken are in truth otherwise. I shall briefly explain the discernment behind this."
+},
+{
+"n": 63,
+"hi": "यह सत्य है कि विष्णु गुणों के आलय और लीलाविहारी कहे गए हैं, जबकि सदाशिव निर्गुण कहे गए हैं। इसका कारण बताया जाता है।",
+"en": "It is true that Vishnu is proclaimed the abode of qualities and one who sports in play, while Sadashiva is declared to be beyond qualities. The reason for this is now told."
+},
+{
+"n": 64,
+"hi": "शिव निर्विकार ब्रह्म हैं; उन्होंने भक्तों के लिए आकार धारण किया है। वे लौकिक प्रभुता दिखाना नहीं चाहते।",
+"en": "Shiva is the changeless Brahman, who has taken form for the sake of his devotees. He has no wish to display worldly lordship."
+},
+{
+"n": 65,
+"hi": "इसीलिए परमानंदस्वरूप शम्भु अवधूत रूप में परमहंसों की अत्यंत प्रिय गति को धारण करते हैं।",
+"en": "Therefore Shambhu, who is supreme bliss, adopts in the form of an avadhuta the way of life most dear to the paramahamsas."
+},
+{
+"n": 66,
+"hi": "आभूषण आदि की रुचि माया से लिप्त जीवों में होती है, ब्रह्म में नहीं। वे प्रभु निर्गुण, अजन्मा, मायारहित, अलक्ष्य गति वाले और विराट हैं।",
+"en": "A taste for ornaments and the like belongs to those smeared with illusion, not to Brahman. That Lord is beyond qualities, unborn, free of illusion, of imperceptible course, the cosmic being."
+},
+{
+"n": 67,
+"hi": "हे द्विजो! शम्भु धर्म, जाति आदि के आधार पर अनुग्रह नहीं करते। गुरु की कृपा से ही मैं शिव को तत्त्वतः जानती हूँ।",
+"en": "O twice-born ones, Shambhu does not bestow grace on the basis of dharma, caste or the like. Only by the grace of my guru do I know Shiva in truth."
+},
+{
+"n": 68,
+"hi": "हे विप्रो! यदि वे शिव मुझसे विवाह नहीं करेंगे, तो मैं सदा अविवाहित ही रहूँगी—यह मैं सत्य-सत्य कहती हूँ।",
+"en": "O brahmins, if Shiva does not marry me, I shall remain unmarried forever. This I declare truly, truly."
+},
+{
+"n": 69,
+"hi": "यदि सूर्य पश्चिम दिशा में उदय हो जाए, यदि मेरु पर्वत डोल जाए, यदि अग्नि शीतल हो जाए, यदि पर्वत की चोटी पर शिला पर कमल खिल जाए—तब भी मेरा हठ नहीं डिगेगा; यह मैं सत्य कहती हूँ।",
+"en": "Should the sun rise in the western quarter, should Mount Meru move, should fire turn cold, should a lotus bloom on a rock at a mountain's peak, still my resolve will not waver. This I speak as truth."
+},
+{
+"n": 70,
+"speaker_hi": "ब्रह्मा ने कहा",
+"speaker_en": "Brahma said",
+"hi": "ऐसा कहकर पर्वतपुत्री ने उन मुनियों को शीघ्र प्रणाम किया और निर्विकार चित्त से शिव का स्मरण करती हुई मौन हो गईं।",
+"en": "Having spoken thus, the mountain's daughter quickly bowed to the sages and fell silent, remembering Shiva with an unperturbed mind."
+},
+{
+"n": 71,
+"hi": "ऋषियों ने भी इस प्रकार गिरिजा का दृढ़ निश्चय जानकर वहाँ जयघोष किया और उन्हें उत्तम आशीर्वाद दिया।",
+"en": "The sages, recognising Girija's firm resolve in this way, raised cries of victory there and gave her their highest blessings."
+},
+{
+"n": 72,
+"hi": "हे मुने! तब परीक्षा लेने वाले वे मुनि प्रसन्नचित्त होकर देवी को प्रणाम करके शीघ्र शिव के स्थान को गए।",
+"en": "Then, O sage, the sages who had conducted the test bowed to the goddess with joyful hearts and went swiftly to Shiva's abode."
+},
+{
+"n": 73,
+"hi": "वहाँ जाकर उन्होंने शिव को नमस्कार किया, सारा वृत्तांत निवेदन किया और उनकी आज्ञा प्राप्त करके आदरपूर्वक स्वर्गलोक को चले गए।",
+"en": "Arriving there, they bowed to Shiva and related the whole account; then, receiving his leave, they respectfully departed for the heavenly world."
+}
+]
+}
