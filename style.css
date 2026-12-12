@@ -84,3 +84,8 @@ html[lang=hi] .note .tag{text-transform:none;letter-spacing:0;font-size:13px}
 .v{padding:22px 0}
 .v .no{font:600 13px var(--ui);color:var(--teal);margin-bottom:4px}
 .v + .speaker, .speaker{margin-top:28px}
+/* language switch is a link to the other language's page (static pages, 12 Dec) */
+.ctrl .btn{width:34px;height:34px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);
+  font:600 13px var(--ui);display:grid;place-items:center}
+.label a{color:inherit}
+.sub b{color:var(--ink);font-weight:500}

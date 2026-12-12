@@ -1,0 +1,210 @@
+#!/usr/bin/env python3
+"""Static, indexable pages for the Puranas reader (12 Dec 2026).
+
+Reads shiv-index.json and shiv-<khanda>-NN.json and writes one plain HTML page per chapter,
+in Hindi (/puranas/shiv-purana/...) and English (/puranas/en/shiv-purana/...), plus a page per
+khanda, two home pages, sitemap.xml and 404.html. Run: python3 build.py
+"""
+import json, html, re, time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+SITE = "https://gitagraph.com/puranas/"
+P = "shiv-purana"
+# url slug, short Hindi name, short English name (as people search them)
+KH = {
+    "mahatmya": ("mahatmya", "माहात्म्य", "Mahatmya"),
+    "vidyeshvara": ("vidyeshvara-samhita", "विद्येश्वर संहिता", "Vidyeshvara Samhita"),
+    "srishti": ("srishti-khand", "रुद्र संहिता सृष्टि खंड", "Rudra Samhita Srishti Khand"),
+    "sati": ("sati-khand", "रुद्र संहिता सती खंड", "Rudra Samhita Sati Khand"),
+    "parvati": ("parvati-khand", "रुद्र संहिता पार्वती खंड", "Rudra Samhita Parvati Khand"),
+    "kumara": ("kumara-khand", "रुद्र संहिता कुमार खंड", "Rudra Samhita Kumara Khand"),
+    "yuddha": ("yuddha-khand", "रुद्र संहिता युद्ध खंड", "Rudra Samhita Yuddha Khand"),
+    "shatarudra": ("shatarudra-samhita", "शतरुद्र संहिता", "Shatarudra Samhita"),
+    "kotirudra": ("kotirudra-samhita", "कोटिरुद्र संहिता", "Kotirudra Samhita"),
+    "uma": ("uma-samhita", "उमा संहिता", "Uma Samhita"),
+    "kailasa": ("kailasa-samhita", "कैलास संहिता", "Kailasa Samhita"),
+    "vayaviya1": ("vayaviya-samhita-purva", "वायवीय संहिता पूर्व भाग", "Vayaviya Samhita Purva Bhaga"),
+    "vayaviya2": ("vayaviya-samhita-uttara", "वायवीय संहिता उत्तर भाग", "Vayaviya Samhita Uttara Bhaga"),
+}
+UI = {
+    "hi": dict(name="शिव पुराण", ch="अध्याय", prev="← पिछला अध्याय", next="अगला अध्याय →", start="पढ़ना शुरू करें",
+               cont="जहाँ छोड़ा था, वहाँ से पढ़ें", soon="जल्द", map="मानचित्र पर देखें", other="EN", eyebrow="पुराण · मूल और अनुवाद",
+               suffix="संस्कृत श्लोक और हिंदी अर्थ", all="सभी अध्याय", home="शिव महापुराण",
+               tag={"purana": "पुराण में", "tradition": "व्यापक परम्परा", "place": "आज वह स्थान"}),
+    "en": dict(name="Shiv Purana", ch="Chapter", prev="← Previous", next="Next →", start="Start reading",
+               cont="Continue where you left off", soon="soon", map="View on map", other="हिं", eyebrow="Puranas · text and translation",
+               suffix="Sanskrit with English meaning", all="All chapters", home="Shiv Mahapurana",
+               tag={"purana": "In the Purana", "tradition": "Wider tradition", "place": "The place today"}),
+}
+e = lambda s: html.escape(str(s or ""), quote=True)
+T = lambda o, k, l: o.get(f"{k}_{l}") or o.get(f"{k}_en") or ""
+pad = lambda n: f"{int(n):02d}"
+
+
+def clip(s, n):
+    s = re.sub(r"\s+", " ", str(s or "")).strip()
+    return s if len(s) <= n else s[: n - 1].rsplit(" ", 1)[0] + "…"
+
+
+def rel(lang, *parts):
+    """path below /puranas/ for a page; Hindi is the main language"""
+    return ("" if lang == "hi" else "en/") + "".join(p + "/" for p in parts)
+
+
+ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>'
+
+
+def page(lang, path, other_path, title, desc, body, crumbs, extra_ld=None):
+    depth = path.count("/")
+    up = "../" * depth
+    url, alt = SITE + path, SITE + other_path
+    hi_url, en_url = (url, alt) if lang == "hi" else (alt, url)
+    ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "name": n, "item": SITE + p} for i, (n, p) in enumerate(crumbs)]}]
+    if extra_ld:
+        ld.append(extra_ld)
+    return f"""<!DOCTYPE html>
+<html lang="{lang}" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(title)}</title>
+<meta name="description" content="{e(desc)}">
+<link rel="canonical" href="{url}">
+<link rel="alternate" hreflang="hi" href="{hi_url}">
+<link rel="alternate" hreflang="en" href="{en_url}">
+<link rel="alternate" hreflang="x-default" href="{hi_url}">
+<meta property="og:type" content="article"><meta property="og:title" content="{e(title)}">
+<meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:site_name" content="Gitagraph">
+<script>try{{document.documentElement.dataset.theme=localStorage.getItem('theme')||'light'}}catch(e){{}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&family=Literata:opsz,wght@7..72,400;7..72,500&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{up}style.css">
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="{up}{rel(lang)}"><span class="mark">पु</span>Puranas</a>
+  <div class="ctrl">
+    <a class="btn" id="lang" href="{up}{other_path}" hreflang="{'en' if lang == 'hi' else 'hi'}" aria-label="Language">{UI[lang]['other']}</a>
+    <button id="theme" aria-label="Theme">{ICON}</button>
+  </div>
+</header>
+<main id="app">
+{body}
+</main>
+<script>
+(function(){{var S={{get:function(k,d){{try{{return localStorage.getItem(k)||d}}catch(e){{return d}}}},set:function(k,v){{try{{localStorage.setItem(k,v)}}catch(e){{}}}}}};
+document.getElementById('theme').onclick=function(){{var t=S.get('theme','light')==='light'?'dark':'light';S.set('theme',t);document.documentElement.dataset.theme=t}};
+document.getElementById('lang').onclick=function(){{S.set('lang','{'en' if lang == 'hi' else 'hi'}')}};
+var here=document.body.getAttribute('data-last');if(here)S.set('last2',here);
+var c=document.getElementById('cont');if(c){{var l=S.get('last2','');if(l){{c.href='{up}'+('{lang}'==='hi'?'':'en/')+l;c.textContent=c.getAttribute('data-cont')}}}}
+}})();
+</script>
+</body>
+</html>
+"""
+
+
+def note_html(n, lang):
+    m = n.get("map")
+    link = f'<div><a href="https://www.google.com/maps/search/?api=1&amp;query={html.escape(m)}" target="_blank" rel="noopener">{UI[lang]["map"]} ↗</a></div>' if m else ""
+    return f'<aside class="note"><div class="tag">{UI[lang]["tag"].get(n.get("tag"), "")}</div><b>{e(T(n, "title", lang))}</b>{e(T(n, "text", lang))}{link}</aside>'
+
+
+def main():
+    idx = json.loads((ROOT / "shiv-index.json").read_text(encoding="utf-8"))
+    urls, n_ch = [], 0
+    for lang in ("hi", "en"):
+        L, oth = UI[lang], ("en" if lang == "hi" else "hi")
+        # home
+        toc = ""
+        first = None
+        for k in idx["khandas"]:
+            slug = KH[k["id"]][0]
+            rows = ""
+            for c in k["chapters"]:
+                lab = f'<span class="num">{c["n"]}</span><span class="t">{e(c.get("sa") or L["ch"] + " " + str(c["n"]))}</span>'
+                if c.get("ready"):
+                    first = first or f"{P}/{slug}/{c['n']}/"
+                    rows += f'<a href="{P}/{slug}/{c["n"]}/">{lab}<span></span><small>{e(T(c, "title", lang))}</small></a>'
+                else:
+                    rows += f'<a class="soon">{lab}<span class="badge">{L["soon"]}</span><small>{e(T(c, "title", lang))}</small></a>'
+            head = f'<a href="{P}/{slug}/">{e(T(k, "title", lang))}</a>' if any(c.get("ready") for c in k["chapters"]) else e(T(k, "title", lang))
+            toc += f'<p class="label">{head}</p><div class="toc">{rows}</div>'
+        body = (f'<p class="eyebrow">{L["eyebrow"]}</p><h1>{e(T(idx, "title", lang))}</h1><p class="lede">{e(T(idx, "about", lang))}</p>'
+                f'<a class="pill" id="cont" data-cont="{L["cont"]} →" href="{first}">{L["start"]} →</a>' + toc)
+        # old links were #/shiv/<khanda>/<n>: send them to the new page
+        body += "<script>(function(){var m=location.hash.match(/^#\\/shiv\\/(\\w+)\\/(\\d+)/),s=" + json.dumps({k: v[0] for k, v in KH.items()}) + ";if(m&&s[m[1]])location.replace('" + P + "/'+s[m[1]]+'/'+m[2]+'/')})()</script>"
+        home_rel = rel(lang)
+        title = ("शिव पुराण: संपूर्ण शिव महापुराण संस्कृत श्लोक, हिंदी अर्थ के साथ" if lang == "hi"
+                 else "Shiv Purana: the complete Shiv Mahapurana in Sanskrit with English meaning")
+        desc = ("शिव महापुराण आरम्भ से, अध्याय दर अध्याय: हर मूल संस्कृत श्लोक के नीचे उसका हिंदी अर्थ। माहात्म्य, विद्येश्वर संहिता और रुद्र संहिता।" if lang == "hi"
+                else "The Shiv Mahapurana from the beginning, chapter by chapter: every Sanskrit shloka with its English meaning. Mahatmya, Vidyeshvara Samhita and Rudra Samhita.")
+        (ROOT / home_rel).mkdir(parents=True, exist_ok=True)
+        (ROOT / home_rel / "index.html").write_text(page(lang, home_rel, rel(oth), title, desc, body, [(L["name"], home_rel)]), encoding="utf-8")
+        urls.append(home_rel)
+        for k in idx["khandas"]:
+            slug, sh_hi, sh_en = KH[k["id"]]
+            short = sh_hi if lang == "hi" else sh_en
+            ready = [c for c in k["chapters"] if c.get("ready")]
+            if not ready:
+                continue
+            kp = rel(lang, P, slug)
+            crumbs = [(L["name"], home_rel), (short, kp)]
+            rows = "".join(f'<a href="{c["n"]}/"><span class="num">{c["n"]}</span><span class="t">{e(c.get("sa"))}</span><span></span><small>{e(T(c, "title", lang))}</small></a>' for c in ready)
+            body = (f'<div class="crumb"><a href="../../">{e(L["home"])}</a><span>{len(ready)} {L["ch"]}</span></div>'
+                    f'<p class="eyebrow">{e(L["name"])}</p><h1>{e(T(k, "title", lang))}</h1><div class="toc">{rows}</div>')
+            title = (f"शिव पुराण {short}: सभी {len(ready)} अध्याय | {L['suffix']}" if lang == "hi"
+                     else f"Shiv Purana {short}: all {len(ready)} chapters | {L['suffix']}")
+            desc = clip(" ".join(T(c, "title", lang) for c in ready[:8]) and
+                        (f"शिव पुराण {short} के अध्याय: " if lang == "hi" else f"Chapters of the Shiv Purana {short}: ") + "; ".join(T(c, "title", lang) for c in ready[:10]), 158)
+            (ROOT / kp).mkdir(parents=True, exist_ok=True)
+            (ROOT / kp / "index.html").write_text(page(lang, kp, rel(oth, P, slug), title, desc, body, crumbs), encoding="utf-8")
+            urls.append(kp)
+            for c in ready:
+                n = c["n"]
+                d = json.loads((ROOT / f"shiv-{k['id']}-{pad(n)}.json").read_text(encoding="utf-8"))
+                notes = {}
+                for x in d.get("notes", []):
+                    notes.setdefault(x.get("after", 0), []).append(x)
+                parts = [] if d["verses"] and d["verses"][0].get("n") == 0 else [note_html(x, lang) for x in notes.get(0, [])]
+                for v in d["verses"]:
+                    sp = f'<span class="speaker">{e(T(v, "speaker", lang))}</span>' if v.get("speaker_en") else ""
+                    sa = e(v.get("sa"))
+                    parts.append(f'{sp}<div class="v"><div class="no">{v.get("n") or "॥"}</div><div class="sa" lang="sa">{sa}</div><div class="tr">{e(v.get(lang))}</div></div>')
+                    parts += [note_html(x, lang) for x in notes.get(v.get("n"), [])] if v.get("n") else []
+                prev = next((x for x in ready if x["n"] == n - 1), None)
+                nxt = next((x for x in ready if x["n"] == n + 1), None)
+                pa = ('<a href="../%d/">%s</a>' % (n - 1, L["prev"])) if prev else ""
+                na = ('<a class="next" href="../%d/">%s</a>' % (n + 1, L["next"])) if nxt else ""
+                pager = f'<nav class="pager"><span>{pa}</span><span>{na}</span></nav>'
+                cp = rel(lang, P, slug, str(n))
+                body = (f'<div class="crumb"><a href="../">{e(T(k, "title", lang))}</a><span>{L["ch"]} {n} / {len(k["chapters"])}</span></div>'
+                        f'<p class="chnum">{k["num"]}.{n}</p><h1 class="chtitle" lang="sa">{e(d.get("title_sa"))}</h1>'
+                        f'<p class="sub"><b>{e(T(d, "title", lang))}</b> — {e(T(d, "summary", lang))}</p>' + "".join(parts) + pager)
+                ctitle = T(d, "title", lang)
+                title = (f"शिव पुराण {short} अध्याय {n}: {ctitle} | {L['suffix']}" if lang == "hi"
+                         else f"Shiv Purana {short} Chapter {n}: {ctitle} | {L['suffix']}")
+                desc = clip(T(d, "summary", lang), 158)
+                art = {"@context": "https://schema.org", "@type": "Article", "headline": clip(title, 110), "description": desc,
+                       "inLanguage": lang, "url": SITE + cp, "isPartOf": {"@type": "Book", "name": "Shiv Mahapurana"},
+                       "publisher": {"@type": "Organization", "name": "Gitagraph", "url": "https://gitagraph.com/"}}
+                out = page(lang, cp, rel(oth, P, slug, str(n)), title, desc, body,
+                           crumbs + [(f"{L['ch']} {n}", cp)], art)
+                out = out.replace("<body>", f'<body data-last="{P}/{slug}/{n}/">', 1)
+                (ROOT / cp).mkdir(parents=True, exist_ok=True)
+                (ROOT / cp / "index.html").write_text(out, encoding="utf-8")
+                urls.append(cp)
+                n_ch += 1
+    today = time.strftime("%Y-%m-%d")
+    (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                                      + "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
+    (ROOT / "robots.txt").write_text("User-agent: *\nAllow: /\n", encoding="utf-8")
+    print(f"{n_ch} chapter pages, {len(urls)} URLs in sitemap.xml")
+
+
+if __name__ == "__main__":
+    main()
