@@ -1,0 +1,506 @@
+{
+ "chapter": 9,
+ "title_sa": "भैरवावतारलीलावर्णनम्",
+ "title_hi": "भैरव की भिक्षा और कपालमोचन",
+ "title_en": "Bhairava's Wanderings and Kapalamochana",
+ "summary_hi": "ब्रह्मा का कपाल हाथ में लिए भैरव तीनों लोकों में भिक्षा माँगते घूमते हैं, पर ब्रह्महत्या उन्हें नहीं छोड़ती। विष्णु के धाम पहुँचने पर विष्णु उन्हें प्रणाम करके लक्ष्मी से उनकी महिमा कहते हैं और स्तुति करते हैं; लक्ष्मी भिक्षा देती हैं। भैरव वर देते हैं और विष्णु शिव के चरणों से कभी अलग न होने का वर माँगते हैं। भैरव के काशी में प्रवेश करते ही ब्रह्महत्या पाताल में चली जाती है और कपाल हाथ से गिर पड़ता है; वह स्थान कपालमोचन तीर्थ बनता है। मार्गशीर्ष कृष्ण अष्टमी को भैरव प्रकट हुए; उस दिन व्रत और जागरण का फल और काशी में कालभैरव की पूजा का महत्त्व बताया गया है।",
+ "summary_en": "Carrying Brahma's skull, Bhairava wanders the three worlds begging, but the sin of slaying a Brahmin does not leave him. Reaching Vishnu's abode, Vishnu bows to him, tells Lakshmi of his greatness and praises him; Lakshmi gives him alms. Bhairava offers a boon, and Vishnu asks never to be parted from Shiva's feet. The moment Bhairava enters Kashi, the sin vanishes into the underworld and the skull falls from his hand; the spot becomes the holy Kapalamochana. Bhairava appeared on the eighth day of the dark half of Margashirsha; the chapter tells the merit of fasting and keeping vigil that day and of worshipping Kalabhairava in Kashi.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "सनत्कुमार सर्वज्ञ भैरवीमपरां कथाम् ।\nश‍ृणु प्रीत्या महादोषसंहर्त्रीं भक्तिवर्द्धिनीम् ॥",
+   "hi": "हे सर्वज्ञ सनत्कुमार, महादोषों का नाश करने वाली और भक्ति बढ़ाने वाली भैरव की दूसरी कथा प्रेम से सुनो।",
+   "en": "All-knowing Sanatkumara, hear lovingly another story of Bhairava, which destroys great faults and increases devotion.",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 2,
+   "sa": "तत्सान्निध्यं भैरवोऽपि कालोऽभूत्कालकालनः ।\nस देवदेववाक्येन बिभ्रत्कापालिकं व्रतम् ॥",
+   "hi": "काल के भी काल, वे भैरव देवदेव के वचन से कापालिक व्रत धारण करके उसके (ब्रह्महत्या के) साथ रहे।",
+   "en": "Bhairava, Time that ends even Time, kept the skull-bearer's vow at the word of the god of gods and lived with her beside him."
+  },
+  {
+   "n": 3,
+   "sa": "कपालपाणिर्विश्वात्मा चचार भुवनत्रयम् ।\nनात्याक्षीच्चापि तं देवं ब्रह्महत्यापि दारुणा ॥",
+   "hi": "विश्वात्मा, हाथ में कपाल लिए तीनों भुवनों में घूमते रहे, पर दारुण ब्रह्महत्या ने उन देव को नहीं छोड़ा।",
+   "en": "The Self of the universe, skull in hand, wandered through the three worlds, but the dreadful Brahmahatya did not leave that god."
+  },
+  {
+   "n": 4,
+   "sa": "प्रतितीर्थं भ्रमन् नापि विमुक्तो ब्रह्महत्यया ।\nअतः कामारिमहिमा सर्वोऽपि ह्यवगम्यताम् ॥",
+   "hi": "हर तीर्थ में घूमते हुए भी वे ब्रह्महत्या से मुक्त नहीं हुए; इससे काम के शत्रु की सारी महिमा समझनी चाहिए।",
+   "en": "Though he went from one holy place to another, he was not freed from Brahmahatya; from this the whole greatness of Kama's foe should be understood."
+  },
+  {
+   "n": 5,
+   "sa": "प्रमथैः सेव्यमानोऽपि ह्येकदा विहरन्हरः ।\nकापालिको ययौ स्वैरी नारायणनिकेतनम् ॥",
+   "hi": "प्रमथों से सेवित होते हुए भी एक बार विहार करते हुए स्वेच्छाचारी कापालिक हर नारायण के धाम गए।",
+   "en": "Once, wandering at will, Hara the skull-bearer, though served by the Pramathas, went to Narayana's abode."
+  },
+  {
+   "n": 6,
+   "sa": "अथायान्तं महाकालं त्रिनेत्रं सर्पकुण्डलम् ।\nमहादेवांशसम्भूतं पूर्णाकारं च भैरवम् ॥",
+   "hi": "तीन नेत्रों वाले, सर्प-कुंडलों वाले, महादेव के अंश से उत्पन्न, पूर्ण रूप वाले महाकाल भैरव को आते देखकर,",
+   "en": "Seeing Bhairava approach, the great Time, three-eyed, wearing serpent earrings, born of a portion of Mahadeva, complete in form,"
+  },
+  {
+   "n": 7,
+   "sa": "पपात दण्डवद्भूमौ तं दृष्ट्वा गरुडध्वजः ।\nदेवाश्च मुनयश्चैव देवनार्य्यः समन्ततः ॥",
+   "hi": "गरुड़ध्वज (विष्णु) दंड की भाँति भूमि पर गिर पड़े, और सब ओर से देवता, मुनि और देवांगनाएँ भी।",
+   "en": "Vishnu, whose banner bears Garuda, fell to the ground like a staff, and so did the gods, the sages and the goddesses all around."
+  },
+  {
+   "n": 8,
+   "sa": "अथ विष्णुः प्रणम्यैनं प्रयातः कमलापतिः ।\nशिरस्यञ्जलिमाधाय तुष्टाव विविधैः स्तवैः ॥",
+   "hi": "फिर कमलापति विष्णु ने उन्हें प्रणाम करके, आगे बढ़कर, सिर पर अंजलि रखकर नाना स्तोत्रों से स्तुति की।",
+   "en": "Then Vishnu, lord of Kamala, bowed to him, went forward, placed his joined hands on his head and praised him with many hymns."
+  },
+  {
+   "n": 9,
+   "sa": "सानन्दोऽथ हरिः प्राह प्रसन्नात्मा महामुने ।\nक्षीरोदमथनोद्भूतां पद्मां पद्मालयां मुदा ॥",
+   "hi": "हे महामुनि, फिर आनंदित, प्रसन्न मन वाले हरि ने क्षीरसागर के मंथन से उत्पन्न कमलवासिनी पद्मा से हर्ष से कहा।",
+   "en": "Then, great sage, Hari, joyful and glad at heart, said happily to Padma, who dwells in the lotus and was born from the churning of the ocean of milk:"
+  },
+  {
+   "n": 10,
+   "sa": "प्रिये पश्याब्जनयने धन्यासि सुभगेऽनघे ।\nधन्योऽहं देवि सुश्रोणि यत्पश्यावो जगत्पतिम् ॥",
+   "hi": "हे प्रिये, हे कमल-नयनी, हे सुभगे, हे निष्पाप, देखो, तुम धन्य हो; हे देवी, हे सुश्रोणी, मैं धन्य हूँ कि हम जगत्पति को देख रहे हैं।",
+   "en": "Beloved, lotus-eyed, fortunate, sinless one, look, you are blessed; goddess, fair-hipped one, I am blessed that we behold the Lord of the world.",
+   "speaker_sa": "विष्णुरुवाच",
+   "speaker_hi": "विष्णु ने कहा",
+   "speaker_en": "Vishnu said"
+  },
+  {
+   "n": 11,
+   "sa": "अयं धाता विधाता च लोकानां प्रभुरीश्वरः ।\nअनादिः शरणः शान्तः पुरः षड्विंशसम्मितः ॥",
+   "hi": "ये लोकों के धाता, विधाता, प्रभु, ईश्वर, अनादि, शरण, शांत, परम, छब्बीसवें तत्त्व से मापे जाने वाले हैं।",
+   "en": "He is the creator and ordainer of the worlds, their master and Lord, without beginning, the refuge, the tranquil, the highest, counted as the twenty-sixth principle."
+  },
+  {
+   "n": 12,
+   "sa": "सर्वज्ञः सर्वयोगीशः सर्वभूतैकनायकः ।\nसर्वभूतान्तरात्माऽयं सर्वेषां सर्वदः सदा ॥",
+   "hi": "ये सर्वज्ञ, सब योगियों के ईश, सब भूतों के एक नायक, सब भूतों के अंतरात्मा और सदा सबको सब कुछ देने वाले हैं।",
+   "en": "He knows all, lord of all yogis, sole leader of all beings, the inner Self of all beings, ever giving all to all."
+  },
+  {
+   "n": 13,
+   "sa": "ये विनिद्रा विनिःश्वासाः शान्ताः ध्यानपरायणाः ।\nधिया पश्यन्ति हृदये सोऽयं पद्मे समीक्षताम् ॥",
+   "hi": "हे पद्मे, निद्रा-रहित, श्वास रोके, शांत, ध्यान में लगे (योगी) जिन्हें बुद्धि से हृदय में देखते हैं, उन्हीं को देखो।",
+   "en": "Padma, behold him whom the sleepless, breath-stilled, tranquil ones devoted to meditation see with the mind in the heart."
+  },
+  {
+   "n": 14,
+   "sa": "यं विदुर्वेदतत्त्वज्ञा योगिनो यतमानसाः ।\nअरूपो रूपवान्भूत्वा सोऽयमायाति सर्वगः ॥",
+   "hi": "वेद-तत्त्व जानने वाले, संयमित मन वाले योगी जिन्हें जानते हैं, वे सर्वव्यापी अरूप होकर भी रूपवान होकर आ रहे हैं।",
+   "en": "He whom the knowers of the Veda's essence and yogis of restrained mind know, the all-pervading one, formless yet now in form, is coming."
+  },
+  {
+   "n": 15,
+   "sa": "अहो विचित्रं देवस्य चेष्टितं परमेष्ठिनः ।\nयस्याख्यां ब्रुवतो नित्यं न देहः सोऽपि देहभृत् ॥",
+   "hi": "अहो, परमेष्ठी देव की चेष्टा विचित्र है! जिनका नाम नित्य लेने वाले को (फिर) देह नहीं मिलती, वे भी देह धारण किए हैं।",
+   "en": "Ah, how wondrous are the doings of the supreme god! He, whose name, if one says it always, frees one from ever having a body again, himself bears a body."
+  },
+  {
+   "n": 16,
+   "sa": "तं दृष्ट्वा न पुनर्जन्म लभ्यते मानवैर्भुवि ।\nसोऽयमायाति भगवांस्त्र्यम्बकः शशिभूषणः ॥",
+   "hi": "जिन्हें देखकर पृथ्वी पर मनुष्यों को फिर जन्म नहीं मिलता, वे चंद्र-भूषण भगवान त्र्यंबक आ रहे हैं।",
+   "en": "He, the sight of whom frees people on earth from rebirth, the blessed Tryambaka, adorned with the moon, is coming."
+  },
+  {
+   "n": 17,
+   "sa": "पुण्डरीकदलायामे धन्ये मेऽद्य विलोचने ।\nयद् दृश्यते महादेवो ह्याभ्यां लक्ष्मि महेश्वरः ॥",
+   "hi": "हे लक्ष्मी, कमल-दल जैसी विशाल मेरी आँखें आज धन्य हैं, कि इनसे महादेव महेश्वर दिखाई दे रहे हैं।",
+   "en": "Lakshmi, my eyes, long as lotus petals, are blessed today, for with them I see Mahadeva, the great Lord."
+  },
+  {
+   "n": 18,
+   "sa": "धिग्धिक्पदं तु देवानां परं दृष्ट्वा न शङ्करम् ।\nलभ्यते यत्र निर्वाणं सर्वदुःखान्तकृत्तु यत् ॥",
+   "hi": "धिक्कार है देवताओं के उस पद को, जहाँ परम शंकर को देखकर भी सब दुःखों का अंत करने वाला निर्वाण नहीं मिलता।",
+   "en": "Shame on the station of the gods, where even after seeing Shankara, the highest, one does not win the release that ends all sorrow."
+  },
+  {
+   "n": 19,
+   "sa": "देवत्वादशुभं किञ्चिद्देवलोके न विद्यते ।\nदृष्ट्वापि सर्वे देवेशं यन्मुक्तिं न लभामहे ॥",
+   "hi": "देवलोक में देवत्व से बढ़कर कुछ अशुभ नहीं है, कि हम सब देवेश को देखकर भी मुक्ति नहीं पाते।",
+   "en": "In the world of the gods there is nothing more unfortunate than godhood, for though we all see the Lord of the gods, we do not gain liberation."
+  },
+  {
+   "n": 20,
+   "sa": "एवमुक्त्वा हृषीकेशः सम्प्रहृष्टतनूरुहः ।\nप्रणिपत्य महादेवमिदमाह वृषध्वजम् ॥",
+   "hi": "ऐसा कहकर रोमांचित हृषीकेश ने वृषध्वज महादेव को प्रणाम करके यह कहा।",
+   "en": "Having said this, Hrishikesha, his hair standing on end with joy, bowed to Mahadeva, the bull-bannered Lord, and said:",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 21,
+   "sa": "किमिदं देवदेवेन सर्वज्ञेन त्वया विभो ।\nक्रियते जगतां धात्रा सर्वपापहराव्यय ॥",
+   "hi": "हे विभु, हे सब पापों को हरने वाले अव्यय, देवदेव, सर्वज्ञ, जगतों के धाता आप यह क्या कर रहे हैं?",
+   "en": "Mighty one, imperishable remover of all sins, god of gods, all-knowing creator of the worlds, what is this you are doing?",
+   "speaker_sa": "विष्णुरुवाच",
+   "speaker_hi": "विष्णु ने कहा",
+   "speaker_en": "Vishnu said"
+  },
+  {
+   "n": 22,
+   "sa": "क्रीडेयं तव देवेश त्रिलोचन महामते ।\nकिं कारणं विरूपाक्ष चेष्टितं ते स्मरार्दन ॥",
+   "hi": "हे देवेश, हे त्रिलोचन, हे महामति, हे विरूपाक्ष, हे काम का नाश करने वाले, यह आपकी क्रीड़ा है; आपकी इस चेष्टा का क्या कारण है?",
+   "en": "Lord of the gods, three-eyed one, wise one, odd-eyed one, crusher of Kama, this is your play; what is the reason for what you do?"
+  },
+  {
+   "n": 23,
+   "sa": "किमर्थं भगवञ्छम्भो भिक्षां चरसि शक्तिप ।\nसंशयो मे जगन्नाथ एष त्रैलोक्यराज्यद ॥",
+   "hi": "हे भगवन् शम्भु, हे शक्ति के स्वामी, आप भिक्षा क्यों माँगते हैं? हे जगन्नाथ, हे त्रिलोक का राज्य देने वाले, यह मेरा संशय है।",
+   "en": "Blessed Shambhu, lord of Shakti, why do you go begging? Lord of the world, giver of the kingdom of the three worlds, this is my doubt."
+  },
+  {
+   "n": 24,
+   "sa": "एवमुक्तस्ततः शम्भुर्विष्णुना भैरवो हरः ।\nप्रत्युवाचाद्भुतोतिः स विष्णुं हि विहसन्प्रभुः ॥",
+   "hi": "विष्णु के ऐसा कहने पर अद्भुत चरित्र वाले प्रभु शम्भु भैरव हर ने हँसते हुए विष्णु को उत्तर दिया।",
+   "en": "Thus addressed by Vishnu, the Lord Shambhu, Bhairava, Hara, of wondrous deeds, laughed and replied to Vishnu:",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 25,
+   "sa": "ब्रह्मणस्तु शिरश्छिन्नमङ्गुल्याग्रनखेन ह ।\nतदघं प्रतिहन्तुं हि चराम्येतद् व्रतं शुभम् ॥",
+   "hi": "मैंने उँगली के नख की नोक से ब्रह्मा का सिर काटा था; उस पाप को नष्ट करने के लिए मैं यह शुभ व्रत कर रहा हूँ।",
+   "en": "I cut off Brahma's head with the tip of my fingernail; to destroy that sin I am keeping this holy vow.",
+   "speaker_sa": "भैरव उवाच",
+   "speaker_hi": "भैरव ने कहा",
+   "speaker_en": "Bhairava said"
+  },
+  {
+   "n": 26,
+   "sa": "एवमुक्तो महेशेन भैरवेण रमापतिः ।\nस्मृत्वा किञ्चिन्नतशिराः पुनरेवमजिज्ञपत् ॥",
+   "hi": "महेश भैरव के ऐसा कहने पर रमापति ने कुछ याद करके सिर झुकाकर फिर ऐसा निवेदन किया।",
+   "en": "Told this by the great Lord Bhairava, the husband of Rama recalled something, bowed his head a little and said again:",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 27,
+   "sa": "यथेच्छसि तथा क्रीड सर्वविघ्नापनोदक ।\nमायया मां महादेव नाच्छादयितुमर्हसि ॥",
+   "hi": "हे सब विघ्नों को दूर करने वाले, जैसी इच्छा हो वैसी क्रीड़ा कीजिए; हे महादेव, पर मुझे माया से ढकना उचित नहीं।",
+   "en": "Remover of every obstacle, play as you please; but, great god, you should not veil me with illusion.",
+   "speaker_sa": "विष्णुरुवाच",
+   "speaker_hi": "विष्णु ने कहा",
+   "speaker_en": "Vishnu said"
+  },
+  {
+   "n": 28,
+   "sa": "नाभीकमलकोशात्तु कोटिशः कमलासनाः ।\nकल्पे कल्पे पुरा ह्यासंस्त्वन्नियोगबलाद्विभो ॥",
+   "hi": "हे विभु, आपकी आज्ञा के बल से पहले हर कल्प में मेरे नाभि-कमल के कोश से करोड़ों ब्रह्मा उत्पन्न हुए।",
+   "en": "Mighty one, by the power of your command, in every past aeon millions of Brahmas have sprung from the bud of the lotus at my navel."
+  },
+  {
+   "n": 29,
+   "sa": "त्यज मायामिमां देव दुस्तरामकृतात्मभिः ।\nब्रह्मादयो महादेव मायया तव मोहिताः ॥",
+   "hi": "हे देव, अपनी आत्मा को न साध पाने वालों के लिए दुस्तर इस माया को छोड़िए; हे महादेव, ब्रह्मा आदि आपकी माया से मोहित हैं।",
+   "en": "Lord, put aside this illusion, so hard to cross for those who have not mastered themselves; great god, Brahma and the others are deluded by your illusion."
+  },
+  {
+   "n": 30,
+   "sa": "यथावदनुगच्छामि चेष्टितं ते शिवापते ।\nतवैवानुग्रहाच्छम्भो सर्वेश्वर सताङ्गते ॥",
+   "hi": "हे शिवापति, हे शम्भु, हे सर्वेश्वर, हे सज्जनों की गति, आपकी ही कृपा से मैं आपकी चेष्टा को ठीक-ठीक समझता हूँ।",
+   "en": "Husband of Shiva, Shambhu, Lord of all, refuge of the good, by your grace alone I understand your doings rightly."
+  },
+  {
+   "n": 31,
+   "sa": "संहारकाले सम्प्राप्ते सदेवान्निखिलान्मुनीन् ।\nलोकान्वर्णाश्रमवतो हरिष्यसि यदा हर ॥",
+   "hi": "हे हर, संहार का समय आने पर जब आप देवताओं, सब मुनियों और वर्णाश्रम वाले लोकों का हरण करेंगे,",
+   "en": "Hara, when the time of dissolution comes and you take away the gods, all the sages and the worlds with their classes and stages of life,"
+  },
+  {
+   "n": 32,
+   "sa": "तदा कृते महादेव पापं ब्रह्मवधादिकम् ।\nपारतन्त्र्यं न ते शम्भो स्वैरं क्रीडत्यतो भवान् ॥",
+   "hi": "तब हे महादेव, ब्रह्मवध आदि पाप किया जाने पर भी, हे शम्भु, आपकी पराधीनता नहीं होती; इसलिए आप स्वेच्छा से क्रीड़ा करते हैं।",
+   "en": "then, great god, even if a sin like slaying a Brahmin is done, Shambhu, you are bound by nothing; so you play as you please."
+  },
+  {
+   "n": 33,
+   "sa": "अतीत ब्रह्मणां ह्यस्थ्नां स्रक्कण्ठे तव भासते ।\nतथाप्यनुगता शम्भो ब्रह्महत्या तवानघ ॥",
+   "hi": "हे शम्भु, बीते हुए ब्रह्माओं की हड्डियों की माला आपके गले में चमकती है; फिर भी हे निष्पाप, ब्रह्महत्या आपके पीछे चली आई।",
+   "en": "Shambhu, a garland of the bones of past Brahmas gleams at your throat; and yet, sinless one, Brahmahatya has followed you."
+  },
+  {
+   "n": 34,
+   "sa": "कृत्वापि सुमहत्पापं यस्त्वां स्मरति मानवः ।\nआधारं जगतामीश तस्य पापं विलीयते ॥",
+   "hi": "हे ईश, जगतों के आधार, जो मनुष्य बहुत बड़ा पाप करके भी आपका स्मरण करता है, उसका पाप नष्ट हो जाता है।",
+   "en": "Lord, support of the worlds, whoever remembers you, even after committing a great sin, sees that sin dissolve."
+  },
+  {
+   "n": 35,
+   "sa": "यथा तमो न तिष्ठेत सन्निधावंशुमालिनः ।\nतथैव तव यो भक्तः पापं तस्य व्रजेत्क्षयम् ॥",
+   "hi": "जैसे सूर्य के पास अंधकार नहीं टिकता, वैसे ही जो आपका भक्त है, उसका पाप नष्ट हो जाता है।",
+   "en": "As darkness cannot stay near the sun, so the sin of one who is your devotee is destroyed."
+  },
+  {
+   "n": 36,
+   "sa": "यश्चिन्तयति पुण्यात्मा तव पादाम्बुजद्वयम् ।\nब्रह्महत्याकृतमपि पापं तस्य व्रजेत्क्षयम् ॥",
+   "hi": "जो पुण्यात्मा आपके दोनों चरणकमलों का चिंतन करता है, उसका ब्रह्महत्या से हुआ पाप भी नष्ट हो जाता है।",
+   "en": "The sin of a righteous soul who meditates on your two lotus feet is destroyed, even if it came from slaying a Brahmin."
+  },
+  {
+   "n": 37,
+   "sa": "तव नामानुरक्ता वाग्यस्य पुंसो जगत्पते ।\nअप्यद्रिकूटतुलितं नैनस्तमनुबाधते ॥",
+   "hi": "हे जगत्पति, जिस पुरुष की वाणी आपके नाम में अनुरक्त है, उसे पर्वत-शिखर के बराबर पाप भी नहीं सताता।",
+   "en": "Lord of the world, the person whose speech delights in your name is not troubled even by sin as heavy as a mountain peak."
+  },
+  {
+   "n": 38,
+   "sa": "परमात्मन्परं धाम स्वेच्छाभिधृतविग्रह ।\nकुतूहलं तवेशेदं कृपणाधीनतेश्वर ॥",
+   "hi": "हे परमात्मा, हे परम धाम, हे इच्छा से शरीर धारण करने वाले, हे ईश, हे ईश्वर, दीनों के अधीन होना यह आपका कौतुक है।",
+   "en": "Supreme Self, highest abode, you who take a body at will, Lord, master, this submitting yourself to the lowly is your sport."
+  },
+  {
+   "n": 39,
+   "sa": "अद्य धन्योऽस्मि देवेश यन्न पश्यन्ति योगिनः ।\nपश्यामि तं जगन्मूर्त्तिं परमेश्वरमव्ययम् ॥",
+   "hi": "हे देवेश, आज मैं धन्य हूँ कि जिन्हें योगी (भी) नहीं देखते, उन जगन्मूर्ति, अव्यय परमेश्वर को मैं देख रहा हूँ।",
+   "en": "Lord of the gods, today I am blessed, for I see the imperishable supreme Lord whose form is the world, whom even yogis do not see."
+  },
+  {
+   "n": 40,
+   "sa": "अद्य मे परमो लाभस्त्वद्य मे मङ्गलं परम् ।\nतं दृष्ट्वामृततृप्तस्य तृणं स्वर्गापवर्गकम् ॥",
+   "hi": "आज मेरा परम लाभ है, आज मेरा परम मंगल है; उन्हें देखकर अमृत से तृप्त (मेरे लिए) स्वर्ग और मोक्ष भी तिनके के समान हैं।",
+   "en": "Today is my greatest gain, today my highest blessing; having seen him and drunk my fill of nectar, I count heaven and liberation as straw."
+  },
+  {
+   "n": 41,
+   "sa": "इत्थं वदति गोविन्दे विमला पद्मया तया ।\nमनोरथवती नाम भिक्षा पात्रे समर्पिता ॥",
+   "hi": "गोविंद के ऐसा कहते हुए उन निर्मल पद्मा (लक्ष्मी) ने मनोरथवती नाम की भिक्षा (भैरव के) पात्र में अर्पित की।",
+   "en": "As Govinda spoke, the spotless Padma placed in his bowl an offering of alms called Manorathavati, the Wish-fulfilling."
+  },
+  {
+   "n": 42,
+   "sa": "भिक्षाटनाय देवोऽपि निरगात्परया मुदा ।\nअन्यत्रापि महादेवो भैरवश्चात्तविग्रहः ॥",
+   "hi": "देव भी परम आनंद से भिक्षा के लिए निकले; शरीर धारण किए महादेव भैरव दूसरी जगहों पर भी (गए)।",
+   "en": "The god too went off joyfully to beg; Mahadeva, embodied as Bhairava, went to other places as well."
+  },
+  {
+   "n": 43,
+   "sa": "दृष्ट्वानुयायिनीं तां तु समाहूय जनार्दनः ।\nसम्प्रार्थयद् ब्रह्महत्यां विमुञ्च त्वं त्रिशूलिनम् ॥",
+   "hi": "उनके पीछे चलती उस (ब्रह्महत्या) को देखकर जनार्दन ने उसे बुलाकर प्रार्थना की: तुम त्रिशूली को छोड़ दो।",
+   "en": "Seeing her following him, Janardana called her and entreated: release the trident-bearer."
+  },
+  {
+   "n": 44,
+   "sa": "अनेनापि मिषेणाहं संसेव्यामुं वृषध्वजम् ।\nआत्मानं पावयिष्यामि त्वपुनर्भवदर्शनम् ॥",
+   "hi": "इस बहाने से मैं इन वृषध्वज की सेवा करके अपने को पवित्र करूँगी, जिनके दर्शन से फिर जन्म नहीं होता।",
+   "en": "By this pretext I serve the bull-bannered Lord and will purify myself, for to see him is to be free of rebirth.",
+   "speaker_sa": "ब्रह्महत्योवाच",
+   "speaker_hi": "ब्रह्महत्या ने कहा",
+   "speaker_en": "Brahmahatya said"
+  },
+  {
+   "n": 45,
+   "sa": "सा तत्याज न तत्पार्श्वं व्याहृतापि मुरारिणा ।\nतमूचेऽथ हरिं शम्भुः स्मेरास्यो भैरवो वचः ॥",
+   "hi": "मुरारि के कहने पर भी उसने उनका साथ नहीं छोड़ा; तब मुस्कुराते मुख वाले शम्भु भैरव ने हरि से यह वचन कहा।",
+   "en": "Even when Murari asked, she did not leave his side; then Shambhu Bhairava, smiling, said to Hari:",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 46,
+   "sa": "त्वद्वाक्पीयूषपानेन तृप्तोऽस्मि बहुमानद ।\nस्वभावोऽयं हि साधूनां यत्त्वं वदसि मापते ॥",
+   "hi": "हे बहुत सम्मान देने वाले, तुम्हारी वाणी का अमृत पीकर मैं तृप्त हूँ; हे लक्ष्मीपति, तुम जो कहते हो, वह सज्जनों का स्वभाव ही है।",
+   "en": "Giver of great honour, I am satisfied by drinking the nectar of your words; lord of Lakshmi, what you say is the very nature of the good.",
+   "speaker_sa": "भैरव उवाच",
+   "speaker_hi": "भैरव ने कहा",
+   "speaker_en": "Bhairava said"
+  },
+  {
+   "n": 47,
+   "sa": "वरं वृणीष्व गोविन्द वरदोऽस्मि तवानघ ।\nअग्रणीर्मम भक्तानां त्वं हरे निर्विकारवान् ॥",
+   "hi": "हे गोविंद, वर माँगो; हे निष्पाप, मैं तुम्हें वर देने वाला हूँ; हे हरि, तुम मेरे भक्तों में अग्रणी और निर्विकार हो।",
+   "en": "Govinda, choose a boon; sinless one, I will grant it; Hari, you are foremost among my devotees and unchanging."
+  },
+  {
+   "n": 48,
+   "sa": "नो माद्यन्ति तथा भैक्ष्यैर्भिक्षवोऽप्यतिसंस्कृतैः ।\nयथा मानसुधापानैर्ननु भिक्षाटनज्वराः ॥",
+   "hi": "भिक्षु अत्यंत सुसंस्कृत भिक्षा से भी उतने मतवाले नहीं होते, जितने भिक्षाटन से पीड़ित (भिक्षु) सम्मान का अमृत पीकर।",
+   "en": "Mendicants are not so gladdened even by the most refined alms as those wearied by begging are by drinking the nectar of respect."
+  },
+  {
+   "n": 49,
+   "sa": "इत्याकर्ण्य वचः शम्भोर्भैरवस्य परात्मनः ।\nसुप्रसन्नतरो भूत्वा समवोचन्महेश्वरम् ॥",
+   "hi": "परमात्मा शम्भु भैरव का यह वचन सुनकर (विष्णु ने) अत्यंत प्रसन्न होकर महेश्वर से कहा।",
+   "en": "Hearing these words of Shambhu Bhairava, the supreme Self, Vishnu, greatly pleased, said to the great Lord:",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 50,
+   "sa": "एष एव वरः श्लाघ्यो यदहं देवताधिपम् ।\nपश्यामि त्वान्देवदेव मनोवाणीपथातिगम् ॥",
+   "hi": "हे देवदेव, यही वर प्रशंसनीय है कि मैं मन और वाणी के मार्ग से परे, देवताओं के अधिपति आपको देख रहा हूँ।",
+   "en": "God of gods, this is the boon to be prized: that I see you, sovereign of the gods, beyond the reach of mind and speech.",
+   "speaker_sa": "विष्णुरुवाच",
+   "speaker_hi": "विष्णु ने कहा",
+   "speaker_en": "Vishnu said"
+  },
+  {
+   "n": 51,
+   "sa": "अदभ्रेयं सुधादृष्टिरनया मे महोत्सवः ।\nअयत्ननिधिलाभोऽयं वीक्षणं हर ते सताम् ॥",
+   "hi": "यह अमृत-दृष्टि महान है; इससे मेरा महोत्सव है; हे हर, सज्जनों के लिए आपका दर्शन बिना प्रयत्न के निधि का मिलना है।",
+   "en": "This nectar-like sight is great; it is a great festival for me; Hara, for the good, to see you is to find treasure without effort."
+  },
+  {
+   "n": 52,
+   "sa": "अवियोगोऽस्तु मे देव त्वदङ्घ्रियुगलेन वै ।\nएष एव वरः शम्भो नान्यं कञ्चिद् वृणे वरम् ॥",
+   "hi": "हे देव, आपके दोनों चरणों से मेरा कभी वियोग न हो; हे शम्भु, यही वर है; मैं कोई दूसरा वर नहीं माँगता।",
+   "en": "Lord, may I never be parted from your two feet; Shambhu, this is the boon; I ask for no other."
+  },
+  {
+   "n": 53,
+   "sa": "एवं भवतु ते तात यत्त्वयोक्तं महामते ।\nसर्वेषामपि देवानां वरदस्त्वं भविष्यसि ॥",
+   "hi": "हे तात, हे महामति, तुमने जो कहा, वैसा ही हो; तुम सब देवताओं के भी वरदाता होगे।",
+   "en": "My son, wise one, let it be as you have said; you will be the giver of boons even to all the gods.",
+   "speaker_sa": "श्रीभैरव उवाच",
+   "speaker_hi": "श्रीभैरव ने कहा",
+   "speaker_en": "Shri Bhairava said"
+  },
+  {
+   "n": 54,
+   "sa": "अनुगृह्येति दैत्यारिं केन्द्राद्रिभुवने चरन् ।\nभेजेऽविमुक्तनगरीं नाम्ना वाराणसीं पुरीम् ॥",
+   "hi": "इस प्रकार दैत्यों के शत्रु (विष्णु) पर अनुग्रह करके, लोकों और पर्वतों में घूमते हुए वे अविमुक्त नगरी, वाराणसी नाम की पुरी पहुँचे।",
+   "en": "Having blessed the foe of the demons in this way, he wandered through the worlds and mountains and came to the city of Avimukta, named Varanasi.",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 55,
+   "sa": "क्षेत्रे प्रविष्टमात्रेऽथ भैरवे भीषणाकृतौ ।\nहाहेत्युक्त्वा ब्रह्महत्या पातालं चाविशत्तदा ॥",
+   "hi": "भीषण आकृति वाले भैरव के क्षेत्र में प्रवेश करते ही ब्रह्महत्या \"हाय\" कहकर तब पाताल में चली गई।",
+   "en": "The moment Bhairava of terrible form entered that sacred field, Brahmahatya cried \"Alas!\" and sank into the underworld."
+  },
+  {
+   "n": 56,
+   "sa": "कपालं ब्राह्मणः सद्यो भैरवस्य कराम्बुजात् ।\nपपात भुवि तत्तीर्थमभूत्कापालमोचनम् ॥",
+   "hi": "ब्रह्मा का कपाल तुरंत भैरव के कर-कमल से भूमि पर गिर पड़ा; वह तीर्थ कपालमोचन हुआ।",
+   "en": "At once Brahma's skull fell from Bhairava's lotus hand to the ground; that spot became the holy place of Kapalamochana, the Release of the Skull."
+  },
+  {
+   "n": 57,
+   "sa": "कपालं ब्रह्मणो रुद्रः सर्वेषामेव पश्यताम् ।\nहस्तात्पतन्तमालोक्य ननर्त परया मुदा ॥",
+   "hi": "सबके देखते हुए ब्रह्मा के कपाल को हाथ से गिरता देखकर रुद्र परम आनंद से नाचने लगे।",
+   "en": "Seeing Brahma's skull fall from his hand as everyone looked on, Rudra danced in supreme joy."
+  },
+  {
+   "n": 58,
+   "sa": "विधेः कपालं नामुञ्चत्करमत्यन्तदुस्सहम् ।\nपरस्य भ्रमतः क्वापि तत्काश्यां क्षणतोऽपतत् ॥",
+   "hi": "ब्रह्मा का अत्यंत दुःसह कपाल जिसका हाथ नहीं छोड़ता था, कहीं भी घूमते हुए उस परम (भैरव) का वह (कपाल) काशी में क्षण भर में गिर गया।",
+   "en": "Brahma's unbearable skull, which would not leave his hand wherever the supreme one wandered, fell in an instant in Kashi."
+  },
+  {
+   "n": 59,
+   "sa": "शूलिनो ब्रह्मणो हत्या नापैति स्म च या क्वचित् ।\nसा काश्यां क्षणतो नष्टा तस्मात्सेव्या हि काशिका ॥",
+   "hi": "त्रिशूली की ब्रह्महत्या, जो कहीं नहीं छूटी, काशी में क्षण भर में नष्ट हो गई; इसलिए काशी का सेवन करना चाहिए।",
+   "en": "The trident-bearer's sin of slaying a Brahmin, which left him nowhere else, vanished in Kashi in a moment; therefore Kashi should be sought out."
+  },
+  {
+   "n": 60,
+   "sa": "कपालमोचनं काश्यां यः स्मरेत्तीर्थमुत्तमम् ।\nइहान्यत्रापि यत्पापं क्षिप्रं तस्य प्रणश्यति ॥",
+   "hi": "जो काशी में उत्तम कपालमोचन तीर्थ का स्मरण करता है, उसका यहाँ और दूसरी जगह किया पाप शीघ्र नष्ट होता है।",
+   "en": "Whoever remembers the excellent holy place of Kapalamochana in Kashi has his sins, committed here or elsewhere, swiftly destroyed."
+  },
+  {
+   "n": 61,
+   "sa": "आगत्य तीर्थप्रवरे स्नानं कृत्वा विधानतः ।\nतर्पयित्वा पितॄन्देवान्मुच्यते ब्रह्महत्यया ॥",
+   "hi": "उस श्रेष्ठ तीर्थ में आकर विधिपूर्वक स्नान करके, पितरों और देवताओं का तर्पण करके (मनुष्य) ब्रह्महत्या से मुक्त होता है।",
+   "en": "Coming to that best of holy places, bathing according to rule and offering water to the ancestors and the gods, one is freed even from the sin of slaying a Brahmin."
+  },
+  {
+   "n": 62,
+   "sa": "कपालमोचनं तीर्थं पुरस्कृत्वा तु भैरवः ।\nतत्रैव तस्थौ भक्तानां भक्षयन्नघसन्ततिम् ॥",
+   "hi": "कपालमोचन तीर्थ को आगे रखकर भैरव भक्तों के पापों की परंपरा को खाते हुए वहीं स्थित हो गए।",
+   "en": "With Kapalamochana before him, Bhairava stayed right there, devouring the stream of his devotees' sins."
+  },
+  {
+   "n": 63,
+   "sa": "कृष्णाष्टम्यां तु मार्गस्य मासस्य परमेश्वरः ।\nआविर्बभूव सल्लीलो भैरवात्मा सतां प्रियः ॥",
+   "hi": "मार्गशीर्ष मास की कृष्ण अष्टमी को सुंदर लीला वाले, सज्जनों के प्रिय परमेश्वर भैरव-रूप में प्रकट हुए।",
+   "en": "On the eighth day of the dark half of the month of Margashirsha, the supreme Lord, of lovely play and dear to the good, appeared in the form of Bhairava."
+  },
+  {
+   "n": 64,
+   "sa": "मार्गशीर्षासिताष्टम्यां कालभैरवसन्निधौ ।\nउपोष्य जागरं कुर्वन्महापापैः प्रमुच्यते ॥",
+   "hi": "मार्गशीर्ष कृष्ण अष्टमी को कालभैरव के सान्निध्य में उपवास करके जागरण करने वाला महापापों से मुक्त होता है।",
+   "en": "One who fasts and keeps vigil near Kalabhairava on the eighth of the dark half of Margashirsha is freed from great sins."
+  },
+  {
+   "n": 65,
+   "sa": "अन्यत्रापि नरो भक्त्या तद् व्रतं यः करिष्यति ।\nसजागरं महापापैर्मुक्तो यास्यति सद्गतिम् ॥",
+   "hi": "जो मनुष्य दूसरी जगह भी भक्ति से जागरण सहित वह व्रत करेगा, वह महापापों से मुक्त होकर उत्तम गति को जाएगा।",
+   "en": "Whoever keeps that vow with vigil and devotion elsewhere too will be freed from great sins and reach a good state."
+  },
+  {
+   "n": 66,
+   "sa": "अनेकजन्मनियुतैर्यत्कृतं जन्तुभिस्त्वघम् ।\nतत्सर्वं विलयं याति कालभैरवदर्शनात् ॥",
+   "hi": "प्राणियों ने अनेक लाख जन्मों में जो पाप किया है, वह सब कालभैरव के दर्शन से नष्ट हो जाता है।",
+   "en": "Whatever sin creatures have done through countless births is wholly destroyed by the sight of Kalabhairava."
+  },
+  {
+   "n": 67,
+   "sa": "कालभैरवभक्तानां पातकानि करोति यः ।\nस मूढो दुःखितो भूत्वा पुनर्दुर्गतिमाप्नुयात् ॥",
+   "hi": "जो कालभैरव के भक्तों के साथ पाप (अपराध) करता है, वह मूढ़ दुःखी होकर फिर दुर्गति पाता है।",
+   "en": "The fool who wrongs the devotees of Kalabhairava suffers and comes again to a wretched state."
+  },
+  {
+   "n": 68,
+   "sa": "विश्वेश्वरेऽपि ये भक्ता नो भक्ताः कालभैरवे ।\nते लभन्ते महादुःखं काश्यां चैव विशेषतः ॥",
+   "hi": "जो विश्वेश्वर के भक्त हैं पर कालभैरव के भक्त नहीं, वे महादुःख पाते हैं, विशेषकर काशी में।",
+   "en": "Those devoted to Vishveshvara but not to Kalabhairava meet great sorrow, especially in Kashi."
+  },
+  {
+   "n": 69,
+   "sa": "वाराणस्यामुषित्वा यो भैरवं न भजेन्नरः ।\nतस्य पापानि वर्द्धन्ते शुक्लपक्षे यथा शशी ॥",
+   "hi": "जो मनुष्य वाराणसी में रहकर भैरव को नहीं भजता, उसके पाप शुक्ल पक्ष के चंद्रमा की भाँति बढ़ते हैं।",
+   "en": "The person who lives in Varanasi but does not worship Bhairava sees his sins grow like the moon in its bright fortnight."
+  },
+  {
+   "n": 70,
+   "sa": "कालराजं न यः काश्यां प्रतिभूताष्टमीकुजम् ।\nभजेत्तस्य क्षयं पुण्यं कृष्णपक्षे यथा शशी ॥",
+   "hi": "जो काशी में हर अष्टमी और मंगलवार को कालराज को नहीं भजता, उसका पुण्य कृष्ण पक्ष के चंद्रमा की भाँति क्षीण होता है।",
+   "en": "The one who does not worship the King of Time in Kashi on every eighth day and Tuesday sees his merit wane like the moon in its dark fortnight."
+  },
+  {
+   "n": 71,
+   "sa": "श्रुत्वाख्यानमिदं पुण्यं ब्रह्महत्यापनोदकम् ।\nभैरवोत्पत्तिसंज्ञं च सर्वपापैः प्रमुच्यते ॥",
+   "hi": "ब्रह्महत्या दूर करने वाले, भैरव की उत्पत्ति नाम के इस पवित्र आख्यान को सुनकर (मनुष्य) सब पापों से मुक्त होता है।",
+   "en": "Hearing this holy tale called the Origin of Bhairava, which removes even the sin of slaying a Brahmin, one is freed from all sins."
+  },
+  {
+   "n": 72,
+   "sa": "बन्धनागारसंस्थोऽपि प्राप्तोऽपि विपदं पराम् ।\nप्रादुर्भावं भैरवस्य श्रुत्वा मुच्येत सङ्कटात् ॥",
+   "hi": "कारागार में पड़ा हुआ या परम विपत्ति में पड़ा हुआ भी भैरव के प्राकट्य (की कथा) सुनकर संकट से छूट जाता है।",
+   "en": "Even one held in prison or fallen into the direst trouble is released from danger by hearing of Bhairava's appearance."
+  }
+ ],
+ "notes": [
+  {
+   "after": 56,
+   "tag": "place",
+   "title_hi": "कपालमोचन और कालभैरव मंदिर, वाराणसी",
+   "title_en": "Kapalamochana and the Kalabhairava Temple, Varanasi",
+   "text_hi": "वाराणसी में कपालमोचन कुंड आज भी तीर्थ माना जाता है। विशेश्वरगंज के पास भैरवनाथ मोहल्ले में स्थित कालभैरव मंदिर काशी के प्रमुख मंदिरों में है, और कालभैरव को परंपरा से \"काशी का कोतवाल\" कहा जाता है।",
+   "text_en": "The Kapalamochana tank in Varanasi is still visited as a holy site. The Kalabhairava temple in the Bhaironath area near Vishweshwarganj is among Kashi's chief temples, and Kalabhairava is traditionally called the \"Kotwal\", the guardian, of Kashi."
+  },
+  {
+   "after": 64,
+   "tag": "tradition",
+   "title_hi": "कालभैरव जयंती",
+   "title_en": "Kalabhairava Jayanti",
+   "text_hi": "मार्गशीर्ष (अगहन) कृष्ण अष्टमी को आज भी कालभैरव जयंती या भैरव अष्टमी के रूप में मनाया जाता है, जिसमें उपवास और रात्रि-जागरण किया जाता है।",
+   "text_en": "The eighth day of the dark half of Margashirsha is still observed as Kalabhairava Jayanti or Bhairava Ashtami, with fasting and an all-night vigil."
+  }
+ ],
+ "folds": []
+}

@@ -1672,65 +1672,65 @@
     {
      "n": 1,
      "sa": "शिवस्य पञ्चब्रह्मावतारवर्णनम्",
-     "title_hi": "शिवस्य पञ्चब्रह्मावतारवर्णनम्",
-     "title_en": "शिवस्य पञ्चब्रह्मावतारवर्णनम्",
-     "ready": false
+     "title_hi": "शिव के पाँच ब्रह्म-अवतार",
+     "title_en": "Shiva's Five Brahman Forms",
+     "ready": true
     },
     {
      "n": 2,
      "sa": "शिवाष्टमूर्त्तिवर्णनम्",
-     "title_hi": "शिवाष्टमूर्त्तिवर्णनम्",
-     "title_en": "शिवाष्टमूर्त्तिवर्णनम्",
-     "ready": false
+     "title_hi": "शिव की आठ मूर्तियाँ",
+     "title_en": "Shiva's Eight Forms",
+     "ready": true
     },
     {
      "n": 3,
      "sa": "शिवस्यार्द्धनारीश्वरावतारवर्णनम्",
-     "title_hi": "शिवस्यार्द्धनारीश्वरावतारवर्णनम्",
-     "title_en": "शिवस्यार्द्धनारीश्वरावतारवर्णनम्",
-     "ready": false
+     "title_hi": "अर्धनारीश्वर अवतार",
+     "title_en": "The Half-Woman Lord",
+     "ready": true
     },
     {
      "n": 4,
      "sa": "ऋषभचरित्रवर्णनम्",
-     "title_hi": "ऋषभचरित्रवर्णनम्",
-     "title_en": "ऋषभचरित्रवर्णनम्",
-     "ready": false
+     "title_hi": "ऋषभ अवतार",
+     "title_en": "The Rishabha Incarnation",
+     "ready": true
     },
     {
      "n": 5,
      "sa": "एकोनविंशतिशिवावतारवर्णनम्",
-     "title_hi": "एकोनविंशतिशिवावतारवर्णनम्",
-     "title_en": "एकोनविंशतिशिवावतारवर्णनम्",
-     "ready": false
+     "title_hi": "शिव के योगेश्वर अवतार",
+     "title_en": "Shiva's Incarnations as Master Yogis",
+     "ready": true
     },
     {
      "n": 6,
      "sa": "नन्दिकेशावतारवर्णनम्",
-     "title_hi": "नन्दिकेशावतारवर्णनम्",
-     "title_en": "नन्दिकेशावतारवर्णनम्",
-     "ready": false
+     "title_hi": "नंदी का अवतार",
+     "title_en": "The Birth of Nandi",
+     "ready": true
     },
     {
      "n": 7,
      "sa": "नन्दिकेश्वरावताराभिषेक विवाहवर्णनम्",
-     "title_hi": "नन्दिकेश्वरावताराभिषेक विवाहवर्णनम्",
-     "title_en": "नन्दिकेश्वरावताराभिषेक विवाहवर्णनम्",
-     "ready": false
+     "title_hi": "नंदी का अभिषेक और विवाह",
+     "title_en": "Nandi Crowned and Wed",
+     "ready": true
     },
     {
      "n": 8,
      "sa": "भैरवावतारवर्णनम्",
-     "title_hi": "भैरवावतारवर्णनम्",
-     "title_en": "भैरवावतारवर्णनम्",
-     "ready": false
+     "title_hi": "भैरव अवतार",
+     "title_en": "The Bhairava Incarnation",
+     "ready": true
     },
     {
      "n": 9,
      "sa": "भैरवावतारलीलावर्णनम्",
-     "title_hi": "भैरवावतारलीलावर्णनम्",
-     "title_en": "भैरवावतारलीलावर्णनम्",
-     "ready": false
+     "title_hi": "भैरव की भिक्षा और कपालमोचन",
+     "title_en": "Bhairava's Wanderings and Kapalamochana",
+     "ready": true
     },
     {
      "n": 10,
