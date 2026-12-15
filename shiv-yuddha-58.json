@@ -1,0 +1,336 @@
+{
+ "chapter": 58,
+ "title_sa": "दुन्दुभिनिर्ह्राददैत्यवधवर्णनम्",
+ "title_hi": "दुंदुभि-निर्ह्राद का वध",
+ "title_en": "The Slaying of Dundubhi-Nirhrada",
+ "summary_hi": "हिरण्याक्ष के वध से दुःखी दिति को उसका भाई दुंदुभि-निर्ह्राद सांत्वना देता है और देवताओं को हराने का उपाय सोचता है: देवता यज्ञ पर, यज्ञ वेदों पर और वेद ब्राह्मणों पर टिके हैं, इसलिए ब्राह्मणों को मार दो। वह काशी जाकर छिपे रूपों में ब्राह्मणों को खाने लगता है। एक शिवरात्रि को वह बाघ बनकर ध्यान में बैठे एक शिवभक्त पर झपटता है, पर उसे छू नहीं पाता। शिव उस भक्त के पूजे लिंग से प्रकट होकर बाघ को बगल में दबाकर मुक्के से मार डालते हैं। ब्राह्मणों की प्रार्थना पर शिव वहाँ व्याघ्रेश्वर नाम से रहकर ज्येष्ठ स्थान की रक्षा का वचन देते हैं।",
+ "summary_en": "Diti, grieving for Hiranyaksha, is comforted by the demon Dundubhi-Nirhrada, who then plots to defeat the gods: the gods depend on sacrifice, sacrifice on the Vedas and the Vedas on Brahmins, so the Brahmins must die. He goes to Kashi and devours Brahmins in hidden forms. One Shivaratri, as a tiger, he lunges at a devotee absorbed in meditation but cannot touch him. Shiva emerges from the linga the devotee worshipped, crushes the tiger under his arm and kills it with his fist. At the Brahmins' prayer, Shiva agrees to remain there as Vyaghreshvara and guard the Jyeshtha shrine.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "श‍ृणु व्यास प्रवक्ष्यामि चरितं शशिमौलिनः ।\nयथा दुन्दुभिनिर्ह्रादमवधीद्दितिजं हरः ॥",
+   "hi": "हे व्यास, सुनो, मैं चंद्रमौलि का वह चरित्र कहता हूँ कि हर ने दिति-पुत्र दुंदुभि-निर्ह्राद का वध कैसे किया।",
+   "en": "Listen, Vyasa, I will tell the deed of the moon-crowned Lord: how Hara slew Dundubhi-Nirhrada, a son of Diti's line.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 2,
+   "sa": "हिरण्याक्षे हते दैत्ये दितिपुत्रे महाबले ।\nविष्णुदेवेन कालेन प्राप दुखं महद्दितिः ॥",
+   "hi": "विष्णु देव द्वारा समय आने पर दिति के महाबली पुत्र दैत्य हिरण्याक्ष के मारे जाने पर दिति को बड़ा दुःख हुआ।",
+   "en": "When in time the god Vishnu slew the mighty demon Hiranyaksha, Diti's son, Diti was deeply grieved."
+  },
+  {
+   "n": 3,
+   "sa": "दैत्यो दुन्दुभिनिर्ह्रादो दुष्टः प्रह्लादमातुलः ।\nसान्त्वयामास तां वाग्भिर्दुःखितां देवदुःखदः ॥",
+   "hi": "प्रह्लाद के मामा, दुष्ट, देवताओं को दुःख देने वाले दैत्य दुंदुभि-निर्ह्राद ने वचनों से उस दुःखी (दिति) को सांत्वना दी।",
+   "en": "The wicked demon Dundubhi-Nirhrada, Prahlada's maternal uncle, tormentor of the gods, comforted the grieving Diti with words."
+  },
+  {
+   "n": 4,
+   "sa": "अथ दैत्यः स मायावी दितिमाश्वास्य दैत्यराट् ।\nदेवाः कथं सुजेयाः स्युरित्युपायमचिन्तयत् ॥",
+   "hi": "फिर दिति को आश्वासन देकर वह मायावी दैत्यराज सोचने लगा कि देवताओं को सहज ही कैसे जीता जाए।",
+   "en": "Then, having consoled Diti, that wizard demon king began to ponder how the gods might easily be beaten."
+  },
+  {
+   "n": 5,
+   "sa": "देवैश्च घातितो वीरो हिरण्याक्षो महासुरः ।\nविष्णुना च सह भ्रात्रा सच्छलैर्दैत्यवैरिभिः ॥",
+   "hi": "(उसने सोचा:) दैत्यों के शत्रु, छलियों, देवताओं ने भाई विष्णु के साथ महासुर वीर हिरण्याक्ष को मरवा दिया।",
+   "en": "He thought: the gods, the demons' enemies, those cheats, together with their brother Vishnu, have had the great demon hero Hiranyaksha killed."
+  },
+  {
+   "n": 6,
+   "sa": "किं बलाश्च किमाहारा किमाधारा हि निर्जराः ।\nमया कथं सुजेयाः स्युरित्युपायमचिन्तयत् ॥",
+   "hi": "देवताओं का बल क्या है, आहार क्या है, आधार क्या है? मैं उन्हें सहज ही कैसे जीतूँ? ऐसा उपाय वह सोचने लगा।",
+   "en": "What is the gods' strength, what is their food, what is their support? How can I beat them easily? So he pondered a plan."
+  },
+  {
+   "n": 7,
+   "sa": "विचार्य बहुशो दैत्यस्तत्त्वं विज्ञाय निश्चितम् ।\nअवश्यमग्रजन्मानो हेतवोऽत्र विचारतः ॥",
+   "hi": "बहुत विचार करके दैत्य ने निश्चित तत्त्व जान लिया: विचार करने पर यहाँ ब्राह्मण ही अवश्य कारण हैं।",
+   "en": "After much thought the demon grasped the plain truth: on reflection, the Brahmins are surely the key here."
+  },
+  {
+   "n": 8,
+   "sa": "ब्राह्मणान्हन्तुमसकृदन्वधावत वै ततः ।\nदैत्यो दुन्दुभिनिर्ह्रादो देववैरी महाखलः ॥",
+   "hi": "तब देवताओं का शत्रु, महादुष्ट दैत्य दुंदुभि-निर्ह्राद बार-बार ब्राह्मणों को मारने के लिए दौड़ने लगा।",
+   "en": "So the demon Dundubhi-Nirhrada, foe of the gods and utterly wicked, set out again and again to kill Brahmins."
+  },
+  {
+   "n": 9,
+   "sa": "यतः क्रतुभुजो देवाः क्रतवो वेदसम्भवाः ।\nते वेदा ब्राह्मणाधारास्ततो देवबलं द्विजाः ॥",
+   "hi": "क्योंकि देवता यज्ञ-भोजी हैं, यज्ञ वेदों से उत्पन्न हैं, और वे वेद ब्राह्मणों पर टिके हैं, इसलिए ब्राह्मण ही देवताओं का बल हैं।",
+   "en": "For the gods feed on sacrifice, sacrifices spring from the Vedas, and the Vedas rest on the Brahmins; so the Brahmins are the gods' strength."
+  },
+  {
+   "n": 10,
+   "sa": "निश्चितं ब्राह्मणाधाराः सर्वे वेदाः सवासवाः ।\nगीर्वाणा ब्राह्मणबला नात्र कार्या विचारणा ॥",
+   "hi": "निश्चय ही इंद्र सहित सब वेद ब्राह्मणों पर टिके हैं, और देवताओं का बल ब्राह्मण हैं; इसमें विचार करने की आवश्यकता नहीं।",
+   "en": "Surely all the Vedas, and Indra with them, rest on the Brahmins, and the gods' strength is the Brahmins; there is nothing to debate."
+  },
+  {
+   "n": 11,
+   "sa": "ब्राह्मणा यदि नष्टाः स्युर्वेदा नष्टास्ततः स्वयम् ।\nअतस्तेषु प्रणष्टेषु विनष्टाः सततं सुराः ॥",
+   "hi": "यदि ब्राह्मण नष्ट हो जाएँ तो वेद अपने आप नष्ट हो जाएँगे; और उनके नष्ट होने पर देवता सदा के लिए नष्ट हो जाएँगे।",
+   "en": "If the Brahmins perish, the Vedas perish of themselves; and when they are gone, the gods are finished for ever."
+  },
+  {
+   "n": 12,
+   "sa": "यज्ञेषु नाशं गच्छत्सु हताहारास्ततः सुराः ।\nनिर्बलाःसुखजय्याः स्युर्निर्जितेषु सुरेष्वथ ॥",
+   "hi": "यज्ञों के नष्ट होने पर देवताओं का आहार छिन जाएगा; वे निर्बल होकर सहज जीते जा सकेंगे; और देवताओं के जीते जाने पर,",
+   "en": "With the sacrifices destroyed, the gods will lose their food; grown weak, they will be easy to beat; and once the gods are beaten,"
+  },
+  {
+   "n": 13,
+   "sa": "अहमेव भविष्यामि मान्यस्त्रिजगतीपतिः ।\nआहरिष्यामि देवानामक्षयाः सर्वसम्पदः ॥",
+   "hi": "मैं ही तीनों लोकों का माननीय स्वामी होऊँगा और देवताओं की सारी अक्षय संपत्ति छीन लूँगा।",
+   "en": "I alone will be the honoured lord of the three worlds and seize all the gods' imperishable wealth."
+  },
+  {
+   "n": 14,
+   "sa": "निर्वेक्ष्यामि सुखान्येव राज्ये निहतकण्टके ।\nइति निश्चित्य दुर्बुद्धिः पुनश्चिन्तितवान्खलः ॥",
+   "hi": "काँटों से रहित राज्य में मैं सुख ही सुख भोगूँगा। ऐसा निश्चय करके उस दुर्बुद्धि दुष्ट ने फिर सोचा:",
+   "en": "I will enjoy nothing but pleasure in a kingdom cleared of thorns. Having resolved this, the evil-minded villain thought again:"
+  },
+  {
+   "n": 15,
+   "sa": "द्विजाः क्व सन्ति भूयांसो ब्रह्मतेजोऽतिबृंहिता ।\nश्रुत्यध्ययनसम्पन्नास्तपोबलसमन्विताः ॥",
+   "hi": "ब्रह्मतेज से अत्यंत बढ़े हुए, वेदाध्ययन से संपन्न, तपोबल से युक्त ब्राह्मण सबसे अधिक कहाँ हैं?",
+   "en": "Where are the Brahmins most numerous, swollen with Brahmin radiance, accomplished in study of the Veda, endowed with the power of penance?"
+  },
+  {
+   "n": 16,
+   "sa": "भूयसां ब्राह्मणानां तु स्थानं वाराणसी खलु ।\nतामादावुपसंहृत्य यायां तीर्थान्तरं ततः ॥",
+   "hi": "अधिकतर ब्राह्मणों का स्थान निश्चय ही वाराणसी है; पहले उसका संहार करके फिर दूसरे तीर्थ में जाऊँ।",
+   "en": "Surely Varanasi is the home of most Brahmins; I will lay waste to it first and then go on to other holy places."
+  },
+  {
+   "n": 17,
+   "sa": "यत्र यत्र हि तीर्थेषु यत्र यत्राश्रमेषु च ।\nसन्ति सर्वेऽग्रजन्मानस्ते मयाद्याः समन्ततः ॥",
+   "hi": "जिन-जिन तीर्थों और जिन-जिन आश्रमों में सब ब्राह्मण हैं, वे सब ओर मेरे भोजन होंगे।",
+   "en": "In every holy place and every hermitage where Brahmins live, they will all be my food, wherever they are."
+  },
+  {
+   "n": 18,
+   "sa": "इति दुन्दुभिनिर्ह्रादो मतिं कृत्वा कुलोचिताम् ।\nप्राप्यापि काशीं दुर्वृत्तो मायावी न्यवधीद् द्विजान् ॥",
+   "hi": "अपने कुल के योग्य ऐसी बुद्धि बनाकर, काशी पहुँचकर भी दुराचारी मायावी दुंदुभि-निर्ह्राद ब्राह्मणों को मारने लगा।",
+   "en": "Having made up his mind in a way fitting his race, the wicked wizard Dundubhi-Nirhrada came even to Kashi and began killing Brahmins."
+  },
+  {
+   "n": 19,
+   "sa": "समित्कुशान्समादातुं यत्र यान्ति द्विजोत्तमाः ।\nअरण्ये तत्र तान्सर्वान्स भक्षयति दुर्मतिः ॥",
+   "hi": "जिस वन में श्रेष्ठ ब्राह्मण समिधा और कुश लेने जाते थे, वहाँ वह दुर्मति उन सबको खा जाता था।",
+   "en": "In the forest where the best of Brahmins went to gather firewood and kusha grass, the wicked one devoured them all."
+  },
+  {
+   "n": 20,
+   "sa": "यथा कोऽपि न वेत्त्येवं तथाऽऽच्छन्नोऽभवत्पुनः ।\nवने वनेचरो भूत्वा यादोरूपो जलाशये ॥",
+   "hi": "वह फिर ऐसा छिप जाता कि कोई न जाने: वन में वनचर बनकर, जलाशय में जलचर के रूप में।",
+   "en": "Then he would hide again so that no one knew: as a forest creature in the woods, as a water beast in the lakes."
+  },
+  {
+   "n": 21,
+   "sa": "अदृश्यरूपी मायावी देवानामप्यगोचरः ।\nदिवा ध्यानपरस्तिष्ठेन्मुनिवन्मुनिमध्यगः ॥",
+   "hi": "अदृश्य रूप वाला वह मायावी देवताओं की भी पहुँच से परे था; दिन में वह मुनियों के बीच मुनि की भाँति ध्यान में बैठा रहता।",
+   "en": "Invisible, the wizard was beyond even the gods' sight; by day he sat among the sages like a sage, as if in meditation."
+  },
+  {
+   "n": 22,
+   "sa": "प्रवेशमुटजानां च निर्गमं हि विलोकयन् ।\nयामिन्यां व्याघ्ररूपेणाभक्षयद् ब्राह्मणान् बहून् ॥",
+   "hi": "कुटियों में आने-जाने वालों को देखते हुए रात में वह बाघ के रूप में बहुत से ब्राह्मणों को खा जाता।",
+   "en": "Watching who went in and out of the huts, at night, in the form of a tiger, he devoured many Brahmins."
+  },
+  {
+   "n": 23,
+   "sa": "निःशङ्कं भक्षयत्येवं न त्यजत्यपि कीकशम् ।\nइत्थं निपातितास्तेन विप्रा दुष्टेन भूरिशः ॥",
+   "hi": "वह निःशंक होकर ऐसे खाता कि हड्डी भी न छोड़ता; इस प्रकार उस दुष्ट ने बहुत से ब्राह्मणों को मार डाला।",
+   "en": "He ate them without a qualm, leaving not even a bone; thus that villain killed great numbers of Brahmins."
+  },
+  {
+   "n": 24,
+   "sa": "एकदा शिवरात्रौ तु भक्तस्त्वेको निजोटजे ।\nसपर्यां देवदेवस्य कृत्वा ध्यानस्थितोऽभवत् ॥",
+   "hi": "एक बार शिवरात्रि को एक भक्त अपनी कुटिया में देवाधिदेव की पूजा करके ध्यान में बैठा था।",
+   "en": "Once, on Shivaratri, a devotee in his hut had worshipped the god of gods and sat in meditation."
+  },
+  {
+   "n": 25,
+   "sa": "स च दुन्दुभिनिर्ह्रादो दैत्येन्द्रो बलदर्पितः ।\nव्याघ्ररूपं समास्थाय तमादातुं मतिं दधे ॥",
+   "hi": "बल के घमंड से भरे दैत्येंद्र दुंदुभि-निर्ह्राद ने बाघ का रूप धारण करके उसे पकड़ने का मन बनाया।",
+   "en": "Dundubhi-Nirhrada, lord of demons, proud of his strength, took the form of a tiger and set his mind on seizing him."
+  },
+  {
+   "n": 26,
+   "sa": "तं भक्तं ध्यानमापन्नं दृढचित्तं शिवेक्षणे ।\nकृतास्त्रमन्त्रविन्यासं तं क्रान्तुमशकन्न सः ॥",
+   "hi": "शिव के दर्शन में दृढ़ चित्त वाले, ध्यान में लीन, अस्त्र-मंत्रों का न्यास किए हुए उस भक्त पर वह आक्रमण नहीं कर सका।",
+   "en": "But he could not attack that devotee, absorbed in meditation, his mind fixed on beholding Shiva, guarded by the placing of protective mantras."
+  },
+  {
+   "n": 27,
+   "sa": "अथ सर्वगतः शम्भुर्ज्ञात्वा तस्याशयं हरः ।\nदैत्यस्य दुष्टरूपस्य वधाय विदधे धियम् ॥",
+   "hi": "तब सर्वव्यापी शम्भु हर ने उसका आशय जानकर उस दुष्ट रूप वाले दैत्य के वध का निश्चय किया।",
+   "en": "Then all-pervading Shambhu, Hara, knowing his intent, resolved to kill that demon in his evil form."
+  },
+  {
+   "n": 28,
+   "sa": "यावदादित्सति व्याघ्रस्तावदाविरभूद्धरः ।\nजगद्रक्षामणिस्त्र्यक्षो भक्तरक्षणदक्षधीः ॥",
+   "hi": "जैसे ही बाघ (भक्त को) पकड़ना चाहता था, वैसे ही जगत की रक्षा के मणि, भक्तों की रक्षा में कुशल बुद्धि वाले त्रिनेत्र हर प्रकट हो गए।",
+   "en": "Just as the tiger was about to seize him, Hara appeared, the three-eyed jewel who guards the world, quick-witted in protecting his devotees."
+  },
+  {
+   "n": 29,
+   "sa": "रुद्रमायान्तमालोक्य तद्भक्तार्चितलिङ्गतः ।\nदैत्यस्तेनैव रूपेण ववृधे भूधरोपमः ॥",
+   "hi": "उस भक्त के पूजे हुए लिंग से रुद्र को आते देखकर दैत्य उसी (बाघ के) रूप में पर्वत के समान बढ़ गया।",
+   "en": "Seeing Rudra emerge from the linga the devotee had worshipped, the demon, in that same tiger form, swelled to the size of a mountain."
+  },
+  {
+   "n": 30,
+   "sa": "सावज्ञमथ सर्वज्ञं यावत्पश्यति दानवः ।\nतावदायान्तमादाय कक्षायन्त्रे न्यपीडयत् ॥",
+   "hi": "जैसे ही दानव ने तिरस्कार से उन सर्वज्ञ को देखा, वैसे ही (शिव ने) आते हुए उसे पकड़कर बगल के शिकंजे में दबा लिया।",
+   "en": "As soon as the Danava looked with contempt at the all-knowing Lord, Shiva seized him as he came and crushed him in the vice of his armpit."
+  },
+  {
+   "n": 31,
+   "sa": "पञ्चास्यस्त्वथ पञ्चास्यं मुष्ट्या मूर्द्धन्यताडयत् ।\nभक्तवत्सलनामासौ वज्रादपि कठोरया ॥",
+   "hi": "तब भक्तवत्सल नाम वाले पंचमुख (शिव) ने वज्र से भी कठोर मुक्के से उस पंचमुख (बाघ) के सिर पर प्रहार किया।",
+   "en": "Then the five-faced Lord, called Tender to Devotees, struck that five-faced beast on the head with a fist harder than a thunderbolt."
+  },
+  {
+   "n": 32,
+   "sa": "स तेन मुष्टिघातेन कक्षानिष्पेषणेन च ।\nअत्यार्तमारटद्व्याघ्रो रोदसीं पूरयन्मृतः ॥",
+   "hi": "उस मुक्के की चोट और बगल में पिसने से वह बाघ अत्यंत आर्त होकर, आकाश और पृथ्वी को भरते हुए चीत्कार करके मर गया।",
+   "en": "At that blow of the fist and the crushing under the arm, the tiger gave a scream of agony that filled heaven and earth, and died."
+  },
+  {
+   "n": 33,
+   "sa": "तेन नादेन महता सम्प्रवेपितमानसाः ।\nतपोधनाः समाजग्मुर्निशि शब्दानुसारतः ॥",
+   "hi": "उस महान नाद से काँपते मन वाले तपस्वी रात में शब्द के पीछे-पीछे वहाँ आ पहुँचे।",
+   "en": "Their hearts trembling at that great cry, the ascetics followed the sound through the night and gathered there."
+  },
+  {
+   "n": 34,
+   "sa": "तत्रेश्वरं समालोक्य कक्षीकृतमृगेश्वरम् ।\nतुष्टुवुः प्रणताः सर्वे शर्वं जयजयाक्षरैः ॥",
+   "hi": "वहाँ ईश्वर को बगल में मृगराज (बाघ) को दबाए देखकर सबने प्रणाम करके \"जय, जय\" शब्दों से शर्व की स्तुति की।",
+   "en": "Seeing the Lord there with the king of beasts clamped under his arm, they all bowed and praised Sharva with cries of \"Victory, victory!\""
+  },
+  {
+   "n": 35,
+   "sa": "त्रायतां त्रायतां देव प्रत्यूहाद्दारुणादितः ।\nअनुग्रहं कुरुष्वेश तिष्ठात्रैव जगद्गुरो ॥",
+   "hi": "हे देव, इस दारुण विघ्न से रक्षा कीजिए, रक्षा कीजिए; हे ईश, कृपा कीजिए; हे जगद्गुरु, यहीं रहिए।",
+   "en": "Lord, save us, save us from this dreadful menace; be gracious, Lord; teacher of the world, stay right here.",
+   "speaker_sa": "ब्राह्मणा ऊचुः",
+   "speaker_hi": "ब्राह्मणों ने कहा",
+   "speaker_en": "The Brahmins said"
+  },
+  {
+   "n": 36,
+   "sa": "अनेनैव स्वरूपेण व्याघ्रेश इति नामतः ।\nकुरु रक्षां महादेव ज्येष्ठस्थानस्य सर्वदा ॥",
+   "hi": "हे महादेव, इसी रूप में व्याघ्रेश नाम से ज्येष्ठ-स्थान की सदा रक्षा कीजिए।",
+   "en": "Great god, in this very form, under the name Vyaghreshvara, guard the Jyeshtha shrine for ever."
+  },
+  {
+   "n": 37,
+   "sa": "अन्येभ्यो ह्युपसर्गेभ्यो रक्ष नस्तीर्थवासिनः ।\nदुष्टानपास्य गौरीश भक्तेभ्यो देहि चाभयम् ॥",
+   "hi": "हे गौरीश, दूसरे उपद्रवों से भी हम तीर्थवासियों की रक्षा कीजिए; दुष्टों को दूर करके भक्तों को अभय दीजिए।",
+   "en": "Lord of Gauri, protect us who dwell at this holy place from other calamities too; drive away the wicked and give your devotees freedom from fear."
+  },
+  {
+   "n": 38,
+   "sa": "इत्याकर्ण्य वचस्तेषां भक्तानां चन्द्रशेखरः ।\nतथेत्युक्त्वा पुनः प्राह स भक्तान्भक्तवत्सलः ॥",
+   "hi": "उन भक्तों की यह बात सुनकर भक्तवत्सल चंद्रशेखर ने \"ऐसा ही हो\" कहकर फिर भक्तों से कहा।",
+   "en": "Hearing these words of his devotees, the moon-crowned Lord, tender to devotees, said \"So be it\" and spoke to them again:",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 39,
+   "sa": "यो मामनेन रूपेण द्रक्ष्यति श्रद्धयात्र वै ।\nतस्योपसर्गसन्धानं पातयिष्याम्यसंशयम् ॥",
+   "hi": "जो यहाँ श्रद्धा से मुझे इस रूप में देखेगा, उसके उपद्रवों की शृंखला को मैं निःसंदेह गिरा दूँगा।",
+   "en": "Whoever sees me here in this form with faith, I will surely bring down the whole chain of his troubles.",
+   "speaker_sa": "महेश्वर उवाच",
+   "speaker_hi": "महेश्वर ने कहा",
+   "speaker_en": "Maheshvara said"
+  },
+  {
+   "n": 40,
+   "sa": "मच्चरित्रमिदं श्रुत्वा स्मृत्वा लिङ्गमिदं हृदि ।\nसङ्ग्रामे प्रविशन्मर्त्यो जयमाप्नोत्यसंशयम् ॥",
+   "hi": "मेरा यह चरित्र सुनकर और हृदय में इस लिंग का स्मरण करके युद्ध में प्रवेश करने वाला मनुष्य निःसंदेह विजय पाता है।",
+   "en": "One who hears this deed of mine and keeps this linga in his heart as he enters battle surely wins victory."
+  },
+  {
+   "n": 41,
+   "sa": "एतस्मिन्नन्तरे देवाः समाजग्मुः सवासवाः ।\nजयेति शब्दं कुर्वन्तो महोत्सवपुरःसरम् ॥",
+   "hi": "इसी बीच इंद्र सहित देवता \"जय\" शब्द करते हुए महोत्सव के साथ वहाँ आ पहुँचे।",
+   "en": "Meanwhile the gods, with Indra, arrived there amid great festivity, shouting \"Victory!\""
+  },
+  {
+   "n": 42,
+   "sa": "प्रणम्य शङ्करं प्रेम्णा सर्वे साञ्जलयः सुराः ।\nनतस्कन्धाः सुवाग्भिस्ते तुष्टुवुर्भक्तवत्सलम् ॥",
+   "hi": "सब देवताओं ने प्रेम से हाथ जोड़कर, कंधे झुकाकर शंकर को प्रणाम किया और सुंदर वचनों से भक्तवत्सल की स्तुति की।",
+   "en": "All the gods lovingly bowed to Shankara with joined hands and lowered shoulders, and praised the Lord tender to devotees with fine words."
+  },
+  {
+   "n": 43,
+   "sa": "जय शङ्कर देवेश प्रणतार्तिहर प्रभो ।\nएतद्दुन्दुभिनिर्ह्रादवधात् त्राता वयं सुराः ॥",
+   "hi": "हे शंकर, देवेश, शरणागतों का दुःख हरने वाले प्रभु, आपकी जय हो; इस दुंदुभि-निर्ह्राद के वध से हम देवताओं की रक्षा हुई।",
+   "en": "Victory to you, Shankara, Lord of the gods, master who removes the pain of those who bow to you; by slaying this Dundubhi-Nirhrada you have saved us gods.",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 44,
+   "sa": "सदा रक्षा प्रकर्तव्या भक्तानां भक्तवत्सल ।\nवध्याः खलाश्च देवेश त्वया सर्वेश्वर प्रभो ॥",
+   "hi": "हे भक्तवत्सल, आपको सदा भक्तों की रक्षा करनी चाहिए; हे देवेश, हे सर्वेश्वर प्रभु, दुष्टों का वध भी आपको करना चाहिए।",
+   "en": "Tender to devotees, you must always protect your devotees; Lord of the gods, master of all, you must also slay the wicked."
+  },
+  {
+   "n": 45,
+   "sa": "इत्याकर्ण्य वचस्तेषां सुराणां परमेश्वरः ।\nतथेत्युक्त्वा प्रसन्नात्मा तस्मिंल्लिङ्गे लयं ययौ ॥",
+   "hi": "उन देवताओं की यह बात सुनकर परमेश्वर \"ऐसा ही हो\" कहकर प्रसन्न मन से उस लिंग में लीन हो गए।",
+   "en": "Hearing these words of the gods, the supreme Lord said \"So be it\" and, with a glad heart, merged into that linga."
+  },
+  {
+   "n": 46,
+   "sa": "सविस्मयास्ततो देवाः स्वं स्वं धाम ययुर्मुदा ।\nतेऽपि विप्रा महाहर्षात्पुनर्याता यथागतम् ॥",
+   "hi": "तब विस्मित देवता प्रसन्नता से अपने-अपने धाम गए, और वे ब्राह्मण भी बड़े हर्ष से जैसे आए थे वैसे लौट गए।",
+   "en": "Then the gods, filled with wonder, went happily to their own abodes, and the Brahmins too returned as they had come, overjoyed."
+  },
+  {
+   "n": 47,
+   "sa": "इदं चरित्रं परमं व्याघ्रेश्वरसमुद्भवम् ।\nश‍ृणुयाच्छ्रावयेद्वापि पठेद्वा पाठयेत्तथा ॥",
+   "hi": "व्याघ्रेश्वर के प्रकट होने के इस परम चरित्र को जो सुनता है, सुनाता है, पढ़ता है या पढ़ाता है,",
+   "en": "Whoever hears or recites, reads or teaches this supreme story of how Vyaghreshvara came to be,"
+  },
+  {
+   "n": 48,
+   "sa": "सर्वान्कामानवाप्नोति नरःस्वमनसेप्सितान् ।\nपरत्र लभते मोक्षं सर्वदुःखविवर्जितः ॥",
+   "hi": "वह मनुष्य अपने मन की सब इच्छाएँ पाता है और परलोक में सब दुःखों से रहित होकर मोक्ष पाता है।",
+   "en": "gains every wish of his heart, and in the world beyond, free of all sorrow, attains liberation."
+  },
+  {
+   "n": 49,
+   "sa": "इदमाख्यानमतुलं शिवलीलामृताक्षरम् ।\nस्वर्ग्यं यशस्यमायुष्यं पुत्रपौत्रप्रवर्द्धनम् ॥",
+   "hi": "शिव-लीला के अमृत-अक्षरों वाला यह अतुलनीय आख्यान स्वर्ग, यश, आयु देने वाला और पुत्र-पौत्र बढ़ाने वाला है।",
+   "en": "This matchless tale, its syllables the nectar of Shiva's play, brings heaven, fame and long life and increases sons and grandsons."
+  },
+  {
+   "n": 50,
+   "sa": "परं भक्तिप्रदं धन्यं शिवप्रीतिकरं शिवम् ।\nपरमज्ञानदं रम्यं विकारहरणं परम् ॥",
+   "hi": "यह परम भक्ति देने वाला, धन्य, शिव को प्रसन्न करने वाला, मंगलमय, परम ज्ञान देने वाला, रमणीय और विकारों को हरने वाला श्रेष्ठ (आख्यान) है।",
+   "en": "It is supreme, granting devotion, blessed, pleasing to Shiva, auspicious, giving the highest knowledge, delightful, and removing all inner disorder."
+  }
+ ],
+ "notes": [
+  {
+   "after": 36,
+   "tag": "place",
+   "title_hi": "व्याघ्रेश्वर और ज्येष्ठेश्वर, वाराणसी",
+   "title_en": "Vyaghreshvara and Jyeshtheshvara, Varanasi",
+   "text_hi": "काशी की परंपरा में व्याघ्रेश्वर लिंग ज्येष्ठेश्वर क्षेत्र (आज का काशीपुरा-सप्तसागर मोहल्ला) के पास माना जाता है, जहाँ ज्येष्ठेश्वर मंदिर आज भी है।",
+   "text_en": "In Kashi tradition the Vyaghreshvara linga is placed near the Jyeshtheshvara area (around today's Kashipura and Saptasagar neighbourhood), where a Jyeshtheshvara temple still stands."
+  }
+ ],
+ "folds": []
+}
