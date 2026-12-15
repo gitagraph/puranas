@@ -1,0 +1,465 @@
+{
+ "chapter": 37,
+ "title_sa": "व्यासोपदेशवर्णनम्",
+ "title_hi": "व्यास का उपदेश",
+ "title_en": "Vyasa's Counsel to the Pandavas",
+ "summary_hi": "किरात अवतार की कथा का आरंभ। दुर्योधन से हारकर पांडव द्रौपदी के साथ द्वैतवन में रहते हैं; दुर्योधन के भेजे दुर्वासा भोजन माँगते हैं और कृष्ण एक पत्ते के साग से सबको तृप्त करके संकट टालते हैं। कृष्ण बताते हैं कि उन्होंने उपमन्यु के उपदेश से शिव की आराधना करके सब सामर्थ्य पाया, और पांडवों को भी शिव की सेवा करने को कहते हैं। दुखी पांडवों के पास व्यास आते हैं, उन्हें आश्वासन देते हैं और अर्जुन को शिव-आराधना के योग्य चुनकर पहले इंद्र-विद्या देते हैं और गंगा के पास इंद्रकील पर्वत पर तप करने भेजते हैं।",
+ "summary_en": "The story of the Kirata incarnation begins. Defeated by Duryodhana, the Pandavas live in the Dvaita forest with Draupadi; Durvasa, sent by Duryodhana, demands a meal, and Krishna averts the crisis by eating a leaf of greens so that all are satisfied. Krishna tells them he won all his power by worshipping Shiva on Upamanyu's advice, and urges the Pandavas to serve Shiva too. Vyasa comes to the despondent Pandavas, comforts them, chooses Arjuna as fit to worship Shiva, first gives him the lore of Indra and sends him to do penance on Mount Indrakila near the Ganga.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "श‍ृणु प्राज्ञ किराताख्यमवतारं पिनाकिनः ।\nमूकं च हतवान्प्रीतो योऽर्जुनाय वरं ददौ ॥",
+   "hi": "हे प्राज्ञ, पिनाकी का किरात नाम का अवतार सुनो, जिसने प्रसन्न होकर मूक (दैत्य) को मारा और अर्जुन को वर दिया।",
+   "en": "Wise one, hear of the Pinaka-bearer's incarnation called Kirata, the Hunter, in which he gladly slew the demon Muka and granted Arjuna a boon.",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 2,
+   "sa": "सुयोधनजितास्ते वै पाण्डवाः प्रवराश्च ते ।\nद्रौपद्या च तया साध्व्या द्वैताख्यं वनमाययुः ॥",
+   "hi": "दुर्योधन द्वारा जीते गए वे श्रेष्ठ पांडव उस साध्वी द्रौपदी के साथ द्वैत नाम के वन में आए।",
+   "en": "Defeated by Duryodhana, those excellent Pandavas came with the virtuous Draupadi to the forest called Dvaita."
+  },
+  {
+   "n": 3,
+   "sa": "तत्रैव सूर्यदत्तां वै स्थालीं चाश्रित्य ते तदा ।\nकालं च वाहयामासुः सुखेन किल पाण्डवाः ॥",
+   "hi": "वहीं सूर्य द्वारा दी गई थाली का आश्रय लेकर पांडवों ने सुखपूर्वक समय बिताया।",
+   "en": "There, relying on the vessel given by the Sun, the Pandavas passed their time in comfort."
+  },
+  {
+   "n": 4,
+   "sa": "छलार्थं प्रेरितस्तेन दुर्वासा मुनिपुङ्गवः ।\nसुयोधनेन विप्रेन्द्र पाण्डवान्तिकमादरात् ॥",
+   "hi": "हे विप्रेंद्र, दुर्योधन ने छल के लिए मुनिश्रेष्ठ दुर्वासा को आदरपूर्वक पांडवों के पास भेजा।",
+   "en": "Prince of Brahmins, for the sake of a trick Duryodhana respectfully sent Durvasa, foremost of sages, to the Pandavas."
+  },
+  {
+   "n": 5,
+   "sa": "छात्रैः स्वैर्वायुतैः सार्धं ययाचे तत्र तान्मुदा ।\nभोज्यं चित्तेप्सितं वै स तेभ्यश्चैव समागतः ॥",
+   "hi": "अपने दस हज़ार शिष्यों के साथ आकर उन्होंने वहाँ प्रसन्नता से उनसे मनचाहा भोजन माँगा।",
+   "en": "Arriving with his ten thousand disciples, he cheerfully asked them there for whatever food he fancied."
+  },
+  {
+   "n": 6,
+   "sa": "स्वीकृत्य पाण्डवैस्तैस्तैः स्नानार्थं प्रेषितास्तदा ।\nदुर्वासःप्रमुखाश्चैव मुनयश्च तपस्विनः ॥",
+   "hi": "पांडवों ने स्वीकार करके तब दुर्वासा आदि तपस्वी मुनियों को स्नान के लिए भेजा।",
+   "en": "The Pandavas agreed and then sent Durvasa and the other ascetic sages to bathe."
+  },
+  {
+   "n": 7,
+   "sa": "अथ ते पाण्डवाः सर्वे अन्नाभावान्मुनीश्वर ।\nदुःखिताश्च तदा प्राणांस्त्यक्तुं चित्ते समादधुः ॥",
+   "hi": "हे मुनीश्वर, फिर अन्न के अभाव से दुःखी सब पांडवों ने तब मन में प्राण त्यागने का निश्चय किया।",
+   "en": "Then, lord of sages, all the Pandavas, distressed for want of food, resolved in their hearts to give up their lives."
+  },
+  {
+   "n": 8,
+   "sa": "द्रौपद्या च स्मृतः कृष्ण आगतस्तत्क्षणादपि ।\nशाकं च भक्षयित्वा तु तेषां तृप्तिं समादधत् ॥",
+   "hi": "द्रौपदी द्वारा स्मरण किए गए कृष्ण उसी क्षण आ गए और साग खाकर उन्होंने उनकी तृप्ति कर दी।",
+   "en": "Remembered by Draupadi, Krishna came that very instant and, by eating a bit of greens, satisfied all the sages."
+  },
+  {
+   "n": 9,
+   "sa": "दुर्वासाश्च तदा शिष्यांस्तृप्तान् ज्ञात्वा ययौ पुनः ।\nपाण्डवाः कृच्छ्रनिर्मुक्ताः कृष्णस्य कृपया तदा ॥",
+   "hi": "तब दुर्वासा शिष्यों को तृप्त जानकर चले गए; कृष्ण की कृपा से पांडव तब संकट से मुक्त हुए।",
+   "en": "Then Durvasa, finding his disciples full, went away; by Krishna's grace the Pandavas were freed from their trouble."
+  },
+  {
+   "n": 10,
+   "sa": "अथ ते पाण्डवाः कृष्णं पप्रच्छुः किं भविष्यति ।\nबलवान् शत्रुरुत्पन्नः किं कार्यं तद्वद प्रभो ॥",
+   "hi": "फिर उन पांडवों ने कृष्ण से पूछा: क्या होगा? बलवान शत्रु उत्पन्न हुआ है; हे प्रभु, क्या करना चाहिए, बताइए।",
+   "en": "Then the Pandavas asked Krishna: what will happen? A powerful enemy has risen against us; Lord, tell us what we should do."
+  },
+  {
+   "n": 11,
+   "sa": "इति पृष्टस्तदा तैस्तु श्रीकृष्णः पाण्डवैर्मुने ।\nस्मृत्वा शिवपदाम्भोजौ पाण्डवानिदमब्रवीत् ॥",
+   "hi": "हे मुनि, पांडवों के ऐसा पूछने पर श्रीकृष्ण ने शिव के चरणकमलों का स्मरण करके पांडवों से यह कहा:",
+   "en": "Asked thus by the Pandavas, O sage, Shri Krishna remembered Shiva's lotus feet and said to them:",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 12,
+   "sa": "श्रूयतां पाण्डवाः श्रेष्ठाः श्रुत्वा कर्तव्यमेव हि ।\nमद्वृत्तान्तं विशेषेण शिवसेवासमन्वितम् ॥",
+   "hi": "हे श्रेष्ठ पांडवो, शिव की सेवा से युक्त मेरा वृत्तांत विशेष रूप से सुनो, और सुनकर (वही) करो।",
+   "en": "Excellent Pandavas, hear in particular my own story, bound up with the service of Shiva, and having heard it, do likewise.",
+   "speaker_sa": "श्रीकृष्ण उवाच",
+   "speaker_hi": "श्रीकृष्ण ने कहा",
+   "speaker_en": "Shri Krishna said"
+  },
+  {
+   "n": 13,
+   "sa": "द्वारकां च मया गत्वा शत्रूणां विजिगीषया ।\nविचार्य चोपदेशांश्च ह्युपमन्योर्महात्मनः ॥",
+   "hi": "शत्रुओं को जीतने की इच्छा से द्वारका जाकर, महात्मा उपमन्यु के उपदेशों पर विचार करके,",
+   "en": "Going to Dvaraka, wishing to conquer my enemies, and reflecting on the teachings of the great-souled Upamanyu,"
+  },
+  {
+   "n": 14,
+   "sa": "मया ह्याराधितः शम्भुः प्रसन्नः परमेश्वरः ।\nबटुके पर्वतश्रेष्ठे सप्तमासं सुसेवितः ॥",
+   "hi": "मैंने पर्वतश्रेष्ठ बटुक पर सात महीने भली-भाँति सेवा करके परमेश्वर शम्भु की आराधना की और वे प्रसन्न हुए।",
+   "en": "I worshipped Shambhu, the supreme Lord, serving him faithfully for seven months on Batuka, finest of mountains, and he was pleased."
+  },
+  {
+   "n": 15,
+   "sa": "इष्टान्कामानदान्मह्यं विश्वेशश्च स्वयं स्थितः ।\nतत्प्रभावान्मया सर्वसामर्थ्यं लब्धमुत्तमम् ॥",
+   "hi": "विश्वेश ने स्वयं (प्रकट होकर) मुझे इच्छित कामनाएँ दीं; उनके प्रभाव से मैंने सारा उत्तम सामर्थ्य पाया।",
+   "en": "The Lord of the universe himself appeared and granted me my wishes; by his power I gained all my supreme strength."
+  },
+  {
+   "n": 16,
+   "sa": "इदानीं सेव्यते देवो भुक्तिमुक्तिफलप्रदः ।\nयूयं सेवत तं शम्भुमपि सर्वसुखावहम् ॥",
+   "hi": "अब भी मैं भोग और मोक्ष का फल देने वाले उन देव की सेवा करता हूँ; तुम भी सब सुख देने वाले उन शम्भु की सेवा करो।",
+   "en": "Even now I serve that god, who grants the fruit of enjoyment and liberation; you too should serve Shambhu, who brings every happiness."
+  },
+  {
+   "n": 17,
+   "sa": "इत्युक्त्वान्तर्दधे कृष्ण आश्वास्याथ च पाण्डवान् ।\nद्वारकामगमच्छीघ्रं स्मरन् शिवपदाम्बुजम् ॥",
+   "hi": "ऐसा कहकर, पांडवों को आश्वासन देकर, शिव के चरणकमलों का स्मरण करते हुए कृष्ण अंतर्धान होकर शीघ्र द्वारका गए।",
+   "en": "Having said this and reassured the Pandavas, Krishna vanished and went quickly to Dvaraka, remembering Shiva's lotus feet.",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 18,
+   "sa": "पाण्डवा अथ भिल्लं च प्रेषयामासुरोजसा ।\nगुणानां च परीक्षार्थं तस्य दुर्योधनस्य च ॥",
+   "hi": "फिर पांडवों ने दुर्योधन के गुणों की परीक्षा के लिए बलपूर्वक एक भील को भेजा।",
+   "en": "Then the Pandavas sent a Bhil as a spy to find out about Duryodhana's strengths."
+  },
+  {
+   "n": 19,
+   "sa": "सोऽपि सर्वं च तत्रत्यं दुर्योधनगुणोदयम् ।\nसमीचीनं च तज्ज्ञात्वा पुनः प्राप प्रभून्प्रति ॥",
+   "hi": "वह भी वहाँ का दुर्योधन के गुणों का सारा उत्कर्ष अच्छा जानकर फिर स्वामियों के पास लौटा।",
+   "en": "He learned that Duryodhana's affairs there were flourishing in every way and returned to his masters."
+  },
+  {
+   "n": 20,
+   "sa": "तदुक्तं ते निशम्यैवं दुःखं प्रापुर्मुनीश्वर ।\nपरस्परं समूचुस्ते पाण्डवा अतिदुःखिताः ॥",
+   "hi": "हे मुनीश्वर, उसकी कही बात सुनकर वे दुःखी हुए और अत्यंत दुःखी पांडव आपस में बोले:",
+   "en": "Hearing his report, lord of sages, they were grieved, and the Pandavas, deeply distressed, said to one another:"
+  },
+  {
+   "n": 21,
+   "sa": "किं कर्तव्यं क्व गन्तव्यमस्माभिरधुना युधि ।\nसमर्था अपि वै सर्वे सत्यपाशेन यन्त्रिताः ॥",
+   "hi": "अब युद्ध के लिए हमें क्या करना चाहिए, कहाँ जाना चाहिए? हम सब समर्थ होते हुए भी सत्य के पाश से बँधे हैं।",
+   "en": "What are we to do now about the war, where are we to go? Capable as we all are, we are bound by the noose of our word."
+  },
+  {
+   "n": 22,
+   "sa": "एतस्मिन्समये व्यासो भस्मभूषितमस्तकः ।\nरुद्राक्षाभरणश्चायाज्जटाजूटविभूषितः ॥",
+   "hi": "इसी समय भस्म से विभूषित सिर वाले, रुद्राक्ष के आभूषणों वाले, जटाजूट से सजे व्यास आए,",
+   "en": "At that moment Vyasa arrived, his head adorned with ash, wearing rudraksha, his hair piled in matted locks,",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 23,
+   "sa": "पञ्चाक्षरं जपन्मन्त्रं शिवप्रेमसमाकुलः ।\nतेजसां च स्वयंराशिः साक्षाद्धर्म इवापरः ॥",
+   "hi": "पंचाक्षर मंत्र जपते हुए, शिव-प्रेम से भरे, स्वयं तेज के पुंज, मानो साक्षात दूसरा धर्म।",
+   "en": "chanting the five-syllable mantra, overflowing with love for Shiva, himself a mass of radiance, like a second Dharma in person."
+  },
+  {
+   "n": 24,
+   "sa": "तं दृष्ट्वा ते तदा प्रीता उत्थाय पुरतः स्थिताः ।\nदत्त्वासनं तदा तस्मै कुशाजिनसुशोभितम् ॥",
+   "hi": "उन्हें देखकर वे प्रसन्न होकर उठे और सामने खड़े होकर उन्हें कुश और मृगचर्म से सुशोभित आसन दिया।",
+   "en": "Seeing him, they rose joyfully, stood before him and gave him a seat adorned with kusha grass and deerskin."
+  },
+  {
+   "n": 25,
+   "sa": "तत्रोपविष्टं तं व्यासं पूजयन्ति स्म हर्षिताः ।\nस्तुतिं च विविधां कृत्वा धन्याः स्म इति वादिनः ॥",
+   "hi": "वहाँ बैठे उन व्यास की हर्षित होकर पूजा करते हुए, नाना प्रकार की स्तुति करके \"हम धन्य हैं\" कहने लगे।",
+   "en": "As Vyasa sat there they joyfully worshipped him, praised him in many ways and said, \"We are blessed.\""
+  },
+  {
+   "n": 26,
+   "sa": "तपश्चैव सुसन्तप्तं दानानि विविधानि च ।\nतत्सर्वं सफलं जातं तृप्तास्ते दर्शनात्प्रभो ॥",
+   "hi": "हे प्रभु, हमने जो भली-भाँति तप किया और नाना प्रकार के दान दिए, वह सब सफल हुआ; आपके दर्शन से हम तृप्त हैं।",
+   "en": "Lord, all the penance we performed and all the gifts we gave have borne fruit; we are fulfilled by the sight of you."
+  },
+  {
+   "n": 27,
+   "sa": "दुःखं च दूरतो जातं दर्शनात्ते पितामह ।\nदुष्टैश्चैव महादुःखं दत्तं नः क्रूरकर्मभिः ॥",
+   "hi": "हे पितामह, आपके दर्शन से दुःख दूर हो गया; क्रूर कर्म करने वाले दुष्टों ने हमें महान दुःख दिया है।",
+   "en": "Grandsire, at the sight of you our sorrow has gone far away; wicked men of cruel deeds have caused us great suffering."
+  },
+  {
+   "n": 28,
+   "sa": "श्रीमतां दर्शने जाते दुःखं चैव गमिष्यति ।\nकदाचिन्न गतं तत्र निश्चयोऽयं विचारितः ॥",
+   "hi": "श्रीमानों के दर्शन होने पर दुःख चला ही जाता है; ऐसा कभी नहीं हुआ कि न गया हो; यह विचारा हुआ निश्चय है।",
+   "en": "When one sees the glorious, sorrow surely departs; it has never failed to do so; this is a settled conviction."
+  },
+  {
+   "n": 29,
+   "sa": "महतामाश्रमे प्राप्ते समर्थे सर्वकर्मणि ।\nयदि दुःखं न गच्छेत्तु दैवमेवात्र कारणम् ॥",
+   "hi": "सब कर्मों में समर्थ महापुरुषों के आश्रम में पहुँचने पर भी यदि दुःख न जाए, तो इसमें दैव ही कारण है।",
+   "en": "If sorrow does not leave even when one reaches the hermitage of great beings capable of all things, then fate alone is the cause."
+  },
+  {
+   "n": 30,
+   "sa": "निश्चयेनैव गच्छेत्तु दारिद्यं दुःखकारणम् ।\nमहतां च स्वभावोऽयं कल्पवृक्षसमो मतः ॥",
+   "hi": "दुःख की कारण दरिद्रता निश्चय ही चली जाती है; महापुरुषों का यह स्वभाव कल्पवृक्ष के समान माना गया है।",
+   "en": "Poverty, the cause of sorrow, surely departs; the nature of great beings is held to be like the wish-granting tree."
+  },
+  {
+   "n": 31,
+   "sa": "तद्गुणानेव गणयन्महतो वस्तुमात्रतः ।\nआश्रयस्य वशादेव पुंसो वै जायते प्रभो ॥",
+   "hi": "हे प्रभु, महापुरुषों के गुणों को गिनते हुए, केवल आश्रय के कारण ही पुरुष को (लाभ) होता है।",
+   "en": "Lord, counting the virtues of the great, a person gains simply by being sheltered by them."
+  },
+  {
+   "n": 32,
+   "sa": "लघुत्वं च महत्त्वं च नात्र कार्या विचारणा ।\nउत्तमानां स्वभावोऽयं यद्दीनप्रतिपालनम् ॥",
+   "hi": "छोटापन और बड़प्पन (आश्रय से ही होते हैं), इसमें विचार की आवश्यकता नहीं; दीनों का पालन करना उत्तम लोगों का स्वभाव है।",
+   "en": "Smallness and greatness come from where one takes shelter, there is no doubt; to care for the lowly is the nature of the noble."
+  },
+  {
+   "n": 33,
+   "sa": "रङ्कस्य लक्षणं लोके ह्यतिश्रेयस्करं मतम् ।\nपुरोऽस्य परयत्नो वै सुजनानां च सेवनम् ॥",
+   "hi": "लोक में दरिद्र का यह लक्षण अत्यंत कल्याणकारी माना गया है कि वह (महापुरुषों के) सामने प्रयत्न करे और सज्जनों की सेवा करे।",
+   "en": "In the world it is held most beneficial for one in need to strive before the great and to serve good people."
+  },
+  {
+   "n": 34,
+   "sa": "अतः परं च भाग्यं वै दोषश्चैव न दीयताम् ।\nएतस्मात्कारणात्स्वामिंस्त्वयि दृष्टो शुभं तदा ॥",
+   "hi": "इससे आगे भाग्य है, किसी को दोष न दिया जाए; इसी कारण, हे स्वामी, आपके दर्शन होने पर तब शुभ हुआ।",
+   "en": "Beyond that lies fortune, and no one should be blamed; for this reason, master, good has come now that we have seen you."
+  },
+  {
+   "n": 35,
+   "sa": "त्वदागमनमात्रेण सन्तुष्टानि मनांसि नः ।\nदिशोपदेशं येनाशु दुःखं नष्टं भवेच्च नः ॥",
+   "hi": "आपके आने मात्र से हमारे मन संतुष्ट हैं; ऐसा उपदेश दीजिए जिससे हमारा दुःख शीघ्र नष्ट हो।",
+   "en": "Your mere coming has contented our hearts; give us counsel by which our sorrow may quickly end."
+  },
+  {
+   "n": 36,
+   "sa": "इत्येतद्वचनं श्रुत्वा पाण्डवानां महामुनिः ।\nप्रसन्नमानसो भूत्वा व्यासश्चैवाब्रवीदिदम् ॥",
+   "hi": "पांडवों का यह वचन सुनकर प्रसन्न मन वाले महामुनि व्यास ने यह कहा:",
+   "en": "Hearing these words of the Pandavas, the great sage Vyasa, glad at heart, said:",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 37,
+   "sa": "हे पाण्डवाश्च यूयं वै न कष्टं कर्तुमर्हथ ।\nधन्याः स्थ कृतकृत्याः स्थ सत्यं नैव विलोपितम् ॥",
+   "hi": "हे पांडवो, तुम्हें दुःख नहीं करना चाहिए; तुम धन्य हो, कृतकृत्य हो; तुमने सत्य का लोप नहीं किया।",
+   "en": "Pandavas, you should not grieve; you are blessed, you have done your duty; you have not abandoned the truth."
+  },
+  {
+   "n": 38,
+   "sa": "सुजनानां स्वभावोऽयं प्राणान्तेऽपि सुशोभनः ।\nधर्मं त्यजन्ति नैवात्र सत्यं सफलभाजनम् ॥",
+   "hi": "सज्जनों का यह स्वभाव है जो प्राणांत तक भी शोभा देता है कि वे धर्म नहीं छोड़ते; यहाँ सत्य ही फल का पात्र है।",
+   "en": "This is the nature of the good, which adorns them even at the cost of their lives: they do not forsake dharma; here truth is what bears fruit."
+  },
+  {
+   "n": 39,
+   "sa": "अस्माकं चैव यूयं च ते चापि समतां गताः ।\nतथापि पक्षपातो वै धर्मिष्ठानां मतो बुधैः ॥",
+   "hi": "हमारे लिए तुम और वे (कौरव) समान हैं; फिर भी बुद्धिमानों ने धर्मात्माओं का पक्ष लेना उचित माना है।",
+   "en": "To us, you and they are alike; yet the wise hold it right to take the side of the righteous."
+  },
+  {
+   "n": 40,
+   "sa": "धृतराष्ट्रेन दुष्टेन प्रथमं च ह्यचक्षुषा ।\nधर्मस्त्यक्तः स्वयं लोभाद्युष्माकं राज्यमाहृतम् ॥",
+   "hi": "पहले दुष्ट, अंधे धृतराष्ट्र ने स्वयं लोभ से धर्म छोड़ा और तुम्हारा राज्य छीन लिया।",
+   "en": "First the wicked, blind Dhritarashtra himself gave up dharma out of greed and seized your kingdom."
+  },
+  {
+   "n": 41,
+   "sa": "तस्य यूयं च ते चापि पुत्रा एव न संशयः ।\nपितर्यपरते बाला अनुकम्प्या महात्मनः ॥",
+   "hi": "तुम और वे दोनों उसके पुत्र ही हैं, इसमें संशय नहीं; पिता के न रहने पर बालक महात्मा के लिए दया के पात्र होते हैं।",
+   "en": "You and they are alike his sons, without doubt; when the father is gone, children deserve the compassion of a great soul."
+  },
+  {
+   "n": 42,
+   "sa": "पश्चात्पुत्रश्च तेनैव वारितो न कदाचन ।\nअनर्थो नैव जायेत यच्चैवं च कृतं तदा ॥",
+   "hi": "बाद में उसने अपने पुत्र को कभी रोका नहीं; यदि ऐसा किया होता तो यह अनर्थ न होता।",
+   "en": "Later he never restrained his son; had he done so, this calamity would not have happened."
+  },
+  {
+   "n": 43,
+   "sa": "अतः परं च यज्जातं तज्जातं नान्यथा भवेत् ।\nअयं दुष्टो भवन्तश्च धर्मिष्ठाः सत्यवादिनः ॥",
+   "hi": "उसके बाद जो हुआ, वह हुआ, अन्यथा नहीं हो सकता; यह दुष्ट है और आप धर्मात्मा तथा सत्यवादी हैं।",
+   "en": "What happened after that happened and could not have been otherwise; he is wicked, and you are righteous and truthful."
+  },
+  {
+   "n": 44,
+   "sa": "तस्मादन्ते च तस्यैवाशुभं हि भविता ध्रुवम् ।\nयच्चैव वापितं बीजं तत्प्ररोहो भवेदिह ॥",
+   "hi": "इसलिए अंत में निश्चय ही उसी का अशुभ होगा; जो बीज बोया गया है, वही यहाँ उगेगा।",
+   "en": "So in the end misfortune will surely come to him; whatever seed is sown will sprout here."
+  },
+  {
+   "n": 45,
+   "sa": "तस्माद्दुःखं न कर्तव्यं भवद्भिः सर्वथा ध्रुवम् ।\nभविष्यति शुभं वो हि नात्र कार्या विचारणा ॥",
+   "hi": "इसलिए आपको सर्वथा दुःख नहीं करना चाहिए; निश्चय ही आपका कल्याण होगा, इसमें विचार की आवश्यकता नहीं।",
+   "en": "Therefore you must not grieve at all; good will surely come to you, there is no doubt."
+  },
+  {
+   "n": 46,
+   "sa": "इत्युक्त्वा पाण्डवाः सर्वे तेन व्यासेन प्रीणिताः ।\nयुधिष्ठिरमुखास्ते च पुनरेवाब्रुवन्वचः ॥",
+   "hi": "ऐसा कहे जाने पर उन व्यास से प्रसन्न हुए युधिष्ठिर आदि सब पांडवों ने फिर कहा:",
+   "en": "Comforted by Vyasa's words, all the Pandavas, led by Yudhishthira, spoke again:",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 47,
+   "sa": "सत्यमुक्तं त्वया नाथ दुष्टैर्दुःखं निरन्तरम् ।\nदुष्टात्मभिर्वने चापि दीयते हि मुहुर्मुहुः ॥",
+   "hi": "हे नाथ, आपने सच कहा; दुष्ट आत्मा वाले दुष्ट वन में भी निरंतर बार-बार दुःख देते हैं।",
+   "en": "Lord, you speak the truth; wicked men of wicked heart keep tormenting us again and again, even in the forest.",
+   "speaker_sa": "पाण्डवा ऊचुः",
+   "speaker_hi": "पांडवों ने कहा",
+   "speaker_en": "The Pandavas said"
+  },
+  {
+   "n": 48,
+   "sa": "तन्नाशयाशुभं मेंऽद्य किञ्चिद्देयं शुभं विभो ।\nकृष्णेन कथितं पूर्वमाराध्यः शङ्करः सदा ॥",
+   "hi": "हे विभु, आज हमारा अशुभ नष्ट कीजिए, कुछ शुभ दीजिए; कृष्ण ने पहले कहा था कि शंकर सदा आराधना के योग्य हैं।",
+   "en": "Mighty one, destroy our misfortune today and grant us some good; Krishna told us before that Shankara is always to be worshipped."
+  },
+  {
+   "n": 49,
+   "sa": "प्रमादश्च कृतोऽस्माभिस्तद्वचः शिथिलीकृतम् ।\nस देवमार्गस्तु पुनरिदानीमुपदिश्यताम् ॥",
+   "hi": "हमसे प्रमाद हुआ और हमने वह वचन ढीला कर दिया; अब फिर वह देव-मार्ग हमें बताइए।",
+   "en": "We were careless and let his words slip; now teach us again that way to the god."
+  },
+  {
+   "n": 50,
+   "sa": "इत्येतद्वचनं श्रुत्वा व्यासो हर्षसमन्वितः ।\nउवाच पाण्डवान्प्रीत्या स्मृत्वा शिवपदाम्बुजम् ॥",
+   "hi": "यह वचन सुनकर हर्ष से भरे व्यास ने शिव के चरणकमलों का स्मरण करके प्रेम से पांडवों से कहा:",
+   "en": "Hearing this, Vyasa, full of joy, remembered Shiva's lotus feet and said lovingly to the Pandavas:",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 51,
+   "sa": "श्रूयतां वचनं मेऽद्य पाण्डवा धर्मबुद्धयः ।\nसत्यमुक्तं तु कृष्णेन मया संसेव्यते शिवः ॥",
+   "hi": "हे धर्म-बुद्धि वाले पांडवो, आज मेरा वचन सुनो: कृष्ण ने सच कहा; मैं भी शिव की सेवा करता हूँ।",
+   "en": "Pandavas of righteous mind, hear my word today: Krishna spoke the truth; I too serve Shiva.",
+   "speaker_sa": "व्यास उवाच",
+   "speaker_hi": "व्यास ने कहा",
+   "speaker_en": "Vyasa said"
+  },
+  {
+   "n": 52,
+   "sa": "भवद्भिः सेव्यतां प्रीत्या सुखं स्यादतुलं सदा ।\nसर्वदुःखं भवत्येव शिवासेवात एव हि ॥",
+   "hi": "तुम प्रेम से (उनकी) सेवा करो, तो सदा अतुलनीय सुख होगा; सब दुःख शिव की सेवा न करने से ही होता है।",
+   "en": "Serve him with love, and you will always have matchless happiness; all sorrow comes only from not serving Shiva."
+  },
+  {
+   "n": 53,
+   "sa": "अथ पञ्चसु तेष्वेव विचार्य शिवपूजने ।\nअर्जुनं योग्यमुच्चार्य व्यासो मुनिवरस्तथा ॥",
+   "hi": "फिर मुनिश्रेष्ठ व्यास ने उन पाँचों में शिव-पूजा के लिए विचार करके अर्जुन को योग्य कहा।",
+   "en": "Then Vyasa, best of sages, considering which of the five was fit to worship Shiva, named Arjuna.",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 54,
+   "sa": "तपःस्थानं विचार्यैवं ततः स मुनिसत्तमः ।\nपाण्डवान्धर्मसन्निष्ठान्पुनरेवाब्रवीदिदम् ॥",
+   "hi": "फिर तप के स्थान का विचार करके उन मुनिश्रेष्ठ ने धर्म में स्थित पांडवों से फिर यह कहा:",
+   "en": "Then, having thought about the place for the penance, that best of sages spoke again to the Pandavas, steadfast in dharma:"
+  },
+  {
+   "n": 55,
+   "sa": "श्रूयतां पाण्डवाः सर्वे कथयामि हितं सदा ।\nशिवं सर्वं परं दृष्ट्वा परं ब्रह्म सतां गतिम् ॥",
+   "hi": "हे सब पांडवो, सुनो, मैं सदा हित की बात कहता हूँ: शिव को सब कुछ, परम, परब्रह्म और सज्जनों की गति जानकर (उनकी सेवा करो)।",
+   "en": "Hear, all you Pandavas, I tell you what is always for your good: know Shiva as all things, the highest, the supreme Brahman and refuge of the good, and serve him.",
+   "speaker_sa": "व्यास उवाच",
+   "speaker_hi": "व्यास ने कहा",
+   "speaker_en": "Vyasa said"
+  },
+  {
+   "n": 56,
+   "sa": "ब्रह्मादित्रिपरार्द्धान्तं यत्किञ्चिद् दृश्यते जगत् ।\nतत्सर्वं शिवरूपं च पूज्यं ध्येयं च तत्पुनः ॥",
+   "hi": "ब्रह्मा से लेकर (उनकी आयु के) दो परार्ध तक जो कुछ जगत दिखता है, वह सब शिव-रूप है और पूजने तथा ध्यान करने योग्य है।",
+   "en": "Whatever world is seen, from Brahma to the end of his two halves of life, all of it is Shiva's form and to be worshipped and meditated on."
+  },
+  {
+   "n": 57,
+   "sa": "सर्वेषां चैव सेव्योऽसौ शङ्करः सर्वदुःखहा ।\nशिवः स्वल्पेन कालेन सम्प्रसीदति भक्तितः ॥",
+   "hi": "सब दुःखों को हरने वाले वे शंकर सबके सेवनीय हैं; शिव भक्ति से थोड़े ही समय में प्रसन्न हो जाते हैं।",
+   "en": "Shankara, who takes away all sorrow, is to be served by all; Shiva is pleased by devotion in a very short time."
+  },
+  {
+   "n": 58,
+   "sa": "सुप्रसन्नो महेशो हि भक्तेभ्यः सकलप्रदः ।\nभुक्तिं मुक्तिमिहामुत्र यच्छतीति सुनिश्चितम् ॥",
+   "hi": "अत्यंत प्रसन्न महेश भक्तों को सब कुछ देते हैं; यहाँ और परलोक में भोग और मोक्ष देते हैं, यह निश्चित है।",
+   "en": "When well pleased, the great Lord gives his devotees everything; he grants enjoyment and liberation, here and hereafter: this is certain."
+  },
+  {
+   "n": 59,
+   "sa": "तस्मात्सेव्यः सदा शम्भुर्भुक्तिमुक्तिफलेप्सुभिः ।\nपुरुषः शङ्करः साक्षाद् दृष्टहन्ता सतां गतिः ॥",
+   "hi": "इसलिए भोग और मोक्ष का फल चाहने वालों को सदा शम्भु की सेवा करनी चाहिए; पुरुष शंकर साक्षात दुष्टों का नाश करने वाले और सज्जनों की गति हैं।",
+   "en": "So those who want the fruit of enjoyment and liberation should always serve Shambhu; Shankara, the Person, is the very destroyer of the wicked and refuge of the good."
+  },
+  {
+   "n": 60,
+   "sa": "परन्तु प्रथमं शक्रविद्यां दृढमना जपेत् ।\nक्षत्रियस्य पराख्यस्य चेदमेव समाहितम् ॥",
+   "hi": "परंतु पहले दृढ़ मन से इंद्र-विद्या का जप करना चाहिए; श्रेष्ठ कहे जाने वाले क्षत्रिय के लिए यही विधान है।",
+   "en": "But first, with a firm mind, one should chant the lore of Indra; this is what is prescribed for a Kshatriya of the highest kind."
+  },
+  {
+   "n": 61,
+   "sa": "अतोऽर्जुनश्च प्रथमं शक्रविद्यां जपेद् दृढः ।\nकरिष्यति परीक्षां प्राक् सन्तुष्टस्तद्भविष्यति ॥",
+   "hi": "इसलिए अर्जुन पहले दृढ़ होकर इंद्र-विद्या का जप करे; वे (इंद्र) पहले परीक्षा करेंगे, फिर संतुष्ट होंगे।",
+   "en": "So let Arjuna first chant the lore of Indra with firmness; Indra will test him first and then be pleased."
+  },
+  {
+   "n": 62,
+   "sa": "सुप्रसन्नश्च विघ्नानि संहरिष्यति सर्वदा ।\nपुनश्चैवं शिवस्यैव वरं मन्त्रं प्रदास्यति ॥",
+   "hi": "अत्यंत प्रसन्न होकर वे सदा विघ्नों को दूर करेंगे और फिर शिव का ही श्रेष्ठ मंत्र देंगे।",
+   "en": "Well pleased, he will always remove obstacles and then give him Shiva's own excellent mantra."
+  },
+  {
+   "n": 63,
+   "sa": "इत्युक्त्वार्जुनमाहूयोपेन्द्रविद्यामुपादिशत् ।\nस्नात्वा च प्राङ्मुखो भूत्वा जग्राहार्जुन उग्रधीः ॥",
+   "hi": "ऐसा कहकर अर्जुन को बुलाकर (व्यास ने) उपेंद्र-विद्या का उपदेश दिया; स्नान करके पूर्व की ओर मुख करके उग्र बुद्धि वाले अर्जुन ने उसे ग्रहण किया।",
+   "en": "Having said this, Vyasa called Arjuna and taught him the lore of Indra; Arjuna, of keen mind, bathed, faced east and received it.",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 64,
+   "sa": "पार्थिवस्य विधानं च तस्मै मुनिवरो ददौ ।\nप्रत्युवाच च तं व्यासो धनञ्जयमुदारधीः ॥",
+   "hi": "मुनिश्रेष्ठ ने उसे पार्थिव (लिंग-पूजा) का विधान भी दिया, और उदार बुद्धि वाले व्यास ने धनंजय से कहा:",
+   "en": "The great sage also taught him the rite of worshipping an earthen linga, and Vyasa, generous of mind, said to Dhananjaya:"
+  },
+  {
+   "n": 65,
+   "sa": "इतो गच्छाधुना पार्थ इन्द्रकीले सुशोभने ।\nजाह्नव्याश्च समीपे वै स्थित्वा सम्यक् तपः कुरु ॥",
+   "hi": "हे पार्थ, अब यहाँ से अत्यंत सुंदर इंद्रकील (पर्वत) पर जाओ और गंगा के पास रहकर भली-भाँति तप करो।",
+   "en": "Partha, go now from here to the beautiful Mount Indrakila and, staying near the Ganga, perform your penance well.",
+   "speaker_sa": "व्यास उवाच",
+   "speaker_hi": "व्यास ने कहा",
+   "speaker_en": "Vyasa said"
+  },
+  {
+   "n": 66,
+   "sa": "अदृश्या चैव विद्या स्यात्सदा ते हितकारिणी ।\nइत्याशिषं ददौ तस्मै ततः प्रोवाच तान्मुनिः ॥",
+   "hi": "यह अदृश्य विद्या सदा तुम्हारा हित करने वाली हो। ऐसा आशीर्वाद उसे देकर मुनि ने फिर उनसे कहा:",
+   "en": "May this hidden lore always do you good. Having given him this blessing, the sage then said to them all:"
+  },
+  {
+   "n": 67,
+   "sa": "धर्ममास्थाय सर्वे वै तिष्ठन्तु नृपसत्तमाः ।\nसिद्धिः स्यात्सर्वथा श्रेष्ठा नात्र कार्या विचारणा ॥",
+   "hi": "हे श्रेष्ठ राजाओ, तुम सब धर्म का आश्रय लेकर रहो; सब प्रकार से श्रेष्ठ सिद्धि होगी, इसमें विचार की आवश्यकता नहीं।",
+   "en": "Best of kings, all of you, abide in dharma; the finest success will surely come, there is no doubt."
+  },
+  {
+   "n": 68,
+   "sa": "इति दत्त्वाशिषं तेभ्यः पाण्डवेभ्यो मुनीश्वरः ।\nस्मृत्वा शिवपदाम्भोजं व्यासश्चान्तर्दधे क्षणात् ॥",
+   "hi": "इस प्रकार पांडवों को आशीर्वाद देकर मुनीश्वर व्यास शिव के चरणकमलों का स्मरण करते हुए क्षण भर में अंतर्धान हो गए।",
+   "en": "Having blessed the Pandavas thus, Vyasa, lord of sages, remembered Shiva's lotus feet and vanished in an instant.",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

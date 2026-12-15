@@ -1882,65 +1882,65 @@
     {
      "n": 31,
      "sa": "भिक्षुवर्याह्वशिवावतार चरित्रवर्णनम्",
-     "title_hi": "भिक्षुवर्याह्वशिवावतार चरित्रवर्णनम्",
-     "title_en": "भिक्षुवर्याह्वशिवावतार चरित्रवर्णनम्",
-     "ready": false
+     "title_hi": "भिक्षुवर्य अवतार",
+     "title_en": "The Bhikshuvarya Incarnation",
+     "ready": true
     },
     {
      "n": 32,
      "sa": "नन्दीश्वर उवाच",
-     "title_hi": "नन्दीश्वर उवाच",
-     "title_en": "नन्दीश्वर उवाच",
-     "ready": false
+     "title_hi": "सुरेश्वर अवतार: उपमन्यु",
+     "title_en": "The Sureshvara Incarnation: Upamanyu",
+     "ready": true
     },
     {
      "n": 33,
      "sa": "ब्रह्मचारिशिवावतारवर्णनम्",
-     "title_hi": "ब्रह्मचारिशिवावतारवर्णनम्",
-     "title_en": "ब्रह्मचारिशिवावतारवर्णनम्",
-     "ready": false
+     "title_hi": "ब्रह्मचारी अवतार",
+     "title_en": "The Brahmachari Incarnation",
+     "ready": true
     },
     {
      "n": 34,
      "sa": "सुनर्तकनटाह्वशिवावतारवर्णनम्",
-     "title_hi": "सुनर्तकनटाह्वशिवावतारवर्णनम्",
-     "title_en": "सुनर्तकनटाह्वशिवावतारवर्णनम्",
-     "ready": false
+     "title_hi": "सुनर्तक नट अवतार",
+     "title_en": "The Sunartaka Nata Incarnation",
+     "ready": true
     },
     {
      "n": 35,
      "sa": "साधुद्विजशिवावतारवर्णनम्",
-     "title_hi": "साधुद्विजशिवावतारवर्णनम्",
-     "title_en": "साधुद्विजशिवावतारवर्णनम्",
-     "ready": false
+     "title_hi": "साधु-वेश द्विज अवतार",
+     "title_en": "The Incarnation as a Holy Brahmin",
+     "ready": true
     },
     {
      "n": 36,
      "sa": "अश्वत्थामशिवावतारवर्णनम्",
-     "title_hi": "अश्वत्थामशिवावतारवर्णनम्",
-     "title_en": "अश्वत्थामशिवावतारवर्णनम्",
-     "ready": false
+     "title_hi": "अश्वत्थामा अवतार",
+     "title_en": "The Ashvatthama Incarnation",
+     "ready": true
     },
     {
      "n": 37,
      "sa": "व्यासोपदेशवर्णनम्",
-     "title_hi": "व्यासोपदेशवर्णनम्",
-     "title_en": "व्यासोपदेशवर्णनम्",
-     "ready": false
+     "title_hi": "व्यास का उपदेश",
+     "title_en": "Vyasa's Counsel to the Pandavas",
+     "ready": true
     },
     {
      "n": 38,
      "sa": "किरातावतारवर्णनप्रसङ्गेऽर्जुनतपोवर्णनम्",
-     "title_hi": "किरातावतारवर्णनप्रसङ्गेऽर्जुनतपोवर्णनम्",
-     "title_en": "किरातावतारवर्णनप्रसङ्गेऽर्जुनतपोवर्णनम्",
-     "ready": false
+     "title_hi": "अर्जुन का तप",
+     "title_en": "Arjuna's Penance",
+     "ready": true
     },
     {
      "n": 39,
      "sa": "किरातावतारवर्णने मूकदैत्यवधः",
-     "title_hi": "किरातावतारवर्णने मूकदैत्यवधः",
-     "title_en": "किरातावतारवर्णने मूकदैत्यवधः",
-     "ready": false
+     "title_hi": "किरात अवतार: मूक दैत्य का वध",
+     "title_en": "The Kirata Incarnation: The Slaying of Muka",
+     "ready": true
     },
     {
      "n": 40,
