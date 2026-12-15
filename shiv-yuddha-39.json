@@ -1,0 +1,288 @@
+{
+ "chapter": 39,
+ "title_sa": "शङ्खचूडसैन्यवधवर्णनम्",
+ "title_hi": "शंखचूड़ की सेना का संहार",
+ "title_en": "The Destruction of Shankhachuda's Army",
+ "summary_hi": "काली की बात सुनकर शिव स्वयं वृषभ पर चढ़कर गणों, भैरवों और क्षेत्रपालों के साथ युद्ध में उतरते हैं। शंखचूड़ उन्हें प्रणाम करके युद्ध करता है; सौ वर्ष तक दोनों में युद्ध चलता है। शिव उसके खड्ग, ढाल, शक्ति, चक्र, गदा और फरसे को नष्ट करते हैं और त्रिशूल से उसे मूर्च्छित कर देते हैं। शिव के गण, काली, क्षेत्रपाल, वीरभद्र और नंदी दानव-सेना का संहार करते हैं, और बचे हुए भाग जाते हैं।",
+ "summary_en": "Hearing Kali's report, Shiva himself rides into battle on his bull with his ganas, Bhairavas and field-guardians. Shankhachuda bows to him and then fights; their duel lasts a hundred years. Shiva destroys his sword, shield, spear, discus, mace and axe and strikes him senseless with his trident. Shiva's ganas, Kali, the field-guardian, Virabhadra and Nandi slaughter the Danava army, and the survivors flee.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "श्रुत्वा काल्युक्तमीशानो किं चकार किमुक्तवान् ।\nतत्त्वं वद महाप्राज्ञ परं कौतूहलं मम ॥",
+   "hi": "हे महाप्राज्ञ, काली की बात सुनकर ईशान ने क्या किया और क्या कहा? ठीक बताइए, मुझे बड़ा कौतूहल है।",
+   "en": "Wise one, when the Lord heard what Kali said, what did he do and what did he say? Tell me truly; I am most curious.",
+   "speaker_sa": "व्यास उवाच",
+   "speaker_hi": "व्यास ने कहा",
+   "speaker_en": "Vyasa said"
+  },
+  {
+   "n": 2,
+   "sa": "काल्युक्तं वचनं श्रुत्वा शङ्करः परमेश्वरः ।\nमहालीलाकरः शम्भुर्जहासाश्वासयञ्च ताम् ॥",
+   "hi": "काली की बात सुनकर महान लीला करने वाले परमेश्वर शम्भु शंकर हँसे और उन्हें सांत्वना दी।",
+   "en": "Hearing Kali's words, Shankara, the Supreme Lord, Shambhu, worker of great plays, laughed and comforted her.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 3,
+   "sa": "व्योमवाणीं समाकर्ण्य तत्त्वज्ञानविशारदः ।\nययौ स्वयं च समरे स्वगणैः सह शङ्करः ॥",
+   "hi": "आकाशवाणी सुनकर तत्त्वज्ञान में निपुण शंकर अपने गणों के साथ स्वयं युद्ध में गए।",
+   "en": "Having heard the voice from the sky, Shankara, master of the knowledge of truth, went into battle himself with his ganas."
+  },
+  {
+   "n": 4,
+   "sa": "महावृषभमारूढो वीरभद्रादिसंयुतः ।\nभैरवैः क्षेत्रपालैश्च स्वसमानैः समन्वितः ॥",
+   "hi": "वीरभद्र आदि और अपने ही समान भैरवों और क्षेत्रपालों के साथ वे महावृषभ पर सवार थे।",
+   "en": "He rode his great bull, accompanied by Virabhadra and the rest, and by Bhairavas and field-guardians as mighty as himself."
+  },
+  {
+   "n": 5,
+   "sa": "रणं प्राप्तो महेशश्च वीररूपं विधाय च ।\nविरराजाधिकं तत्र रुद्रो मूर्त इवान्तकः ॥",
+   "hi": "युद्ध में पहुँचकर वीर-रूप धारण किए महेश रुद्र वहाँ मूर्तिमान यम की भाँति और अधिक शोभित हुए।",
+   "en": "Reaching the field and taking on a warrior's form, the great Lord Rudra shone there all the more, like Death made flesh."
+  },
+  {
+   "n": 6,
+   "sa": "शङ्खचूडः शिवं दृष्ट्वा विमानादवरुह्य सः ।\nननाम परया भक्त्या शिरसा दण्डवद्भुवि ॥",
+   "hi": "शिव को देखकर शंखचूड़ विमान से उतरा और परम भक्ति से भूमि पर दंडवत होकर सिर झुकाकर प्रणाम किया।",
+   "en": "Seeing Shiva, Shankhachuda stepped down from his aerial car and, with the deepest devotion, prostrated himself full length on the ground and bowed his head."
+  },
+  {
+   "n": 7,
+   "sa": "तं प्रणम्य तु योगेन विमानमारुरोह सः ।\nतूर्णं चकार सन्नाहं धनुर्जग्राह सेषुकम् ॥",
+   "hi": "उन्हें प्रणाम करके वह योग (-बल) से विमान पर चढ़ा, शीघ्र कवच पहना और बाण सहित धनुष उठाया।",
+   "en": "Having bowed to him, he mounted his car again by his yogic power, quickly put on his armour and took up his bow and arrows."
+  },
+  {
+   "n": 8,
+   "sa": "शिवदानवयोर्युद्धं शतमब्दं बभूव ह ।\nबाणवर्षमिवोग्रं तद्वर्षतोर्मोघयोस्तदा ॥",
+   "hi": "शिव और दानव में सौ वर्ष तक युद्ध हुआ, मानो दो मेघ उग्र बाण-वर्षा कर रहे हों।",
+   "en": "Shiva and the Danava fought for a hundred years, like two clouds pouring down a fierce rain of arrows."
+  },
+  {
+   "n": 9,
+   "sa": "शङ्खचूडो महावीरः शरांश्चिक्षेप दारुणान् ।\nचिच्छेद शङ्करस्तान्वै लीलया स्वशरोत्करैः ॥",
+   "hi": "महावीर शंखचूड़ ने भयंकर बाण छोड़े; शंकर ने लीला से अपने बाणों के समूहों से उन्हें काट दिया।",
+   "en": "The great hero Shankhachuda loosed terrible arrows; Shankara playfully cut them down with volleys of his own."
+  },
+  {
+   "n": 10,
+   "sa": "तदङ्गेषु च शस्त्रौघैस्ताडयामास कोपतः ।\nमहारुद्रो विरूपाक्षो दुष्टदण्डः सतां गतिः ॥",
+   "hi": "दुष्टों को दंड देने वाले, सज्जनों की गति, विरूपाक्ष महारुद्र ने क्रोध से शस्त्रों के समूहों से उसके अंगों पर प्रहार किया।",
+   "en": "The great Rudra, uneven-eyed, punisher of the wicked and refuge of the good, struck his limbs in anger with showers of weapons."
+  },
+  {
+   "n": 11,
+   "sa": "दानवो निशितं खड्गं चर्म चादाय वेगवान् ।\nवृषं जघान शिरसि शिवस्य वरवाहनम् ॥",
+   "hi": "वेगवान दानव ने तीखा खड्ग और ढाल लेकर शिव के श्रेष्ठ वाहन वृषभ के सिर पर प्रहार किया।",
+   "en": "The swift Danava took a sharp sword and shield and struck Shiva's noble mount, the bull, on the head."
+  },
+  {
+   "n": 12,
+   "sa": "ताडिते वाहने रुद्रस्तं क्षुरप्रेण लीलया ।\nखड्गं चिच्छेद तस्याशु चर्म चापि महोज्ज्वलम् ॥",
+   "hi": "वाहन पर प्रहार होने पर रुद्र ने लीला से क्षुरप्र बाण से शीघ्र उसका खड्ग और अत्यंत उज्ज्वल ढाल भी काट दी।",
+   "en": "When his mount was struck, Rudra playfully cut his sword and gleaming shield with a razor-headed arrow."
+  },
+  {
+   "n": 13,
+   "sa": "छिन्नेऽसौ चर्मणि तदा शक्तिं चिक्षेप सोऽसुरः ।\nद्विधा चक्रे स्वबाणेन हरस्तां सम्मुखागताम् ॥",
+   "hi": "ढाल कटने पर उस असुर ने शक्ति फेंकी; सामने आती उस (शक्ति) के हर ने अपने बाण से दो टुकड़े कर दिए।",
+   "en": "When his shield was cut, the demon hurled a spear; Hara split it in two with his arrow as it came at him."
+  },
+  {
+   "n": 14,
+   "sa": "कोपाध्मातः शङ्खचूडः चक्रं चिक्षेप दानवः ।\nमुष्टिपातेन तच्चाप्यचूर्णयत्सहसा हरः ॥",
+   "hi": "क्रोध से भरे दानव शंखचूड़ ने चक्र फेंका; हर ने मुक्के के प्रहार से उसे भी अचानक चूर कर दिया।",
+   "en": "Swollen with fury, the Danava Shankhachuda hurled a discus; Hara suddenly smashed that too with a blow of his fist."
+  },
+  {
+   "n": 15,
+   "sa": "गदामाविध्य तरसा सञ्चिक्षेप हरं प्रति ।\nशम्भुना सापि सहसा भिन्ना भस्मत्वमागता ॥",
+   "hi": "उसने वेग से गदा घुमाकर हर पर फेंकी; शम्भु द्वारा अचानक तोड़ी गई वह भी भस्म हो गई।",
+   "en": "He whirled his mace and hurled it at Hara; struck suddenly by Shambhu, it too was shattered and turned to ash."
+  },
+  {
+   "n": 16,
+   "sa": "ततः परशुमादाय हस्तेन दानवेश्वरः ।\nधावति स्म हरं वेगाच्छङ्खचूडः क्रुधाकुलः ॥",
+   "hi": "तब क्रोध से व्याकुल दानवेश्वर शंखचूड़ हाथ में फरसा लेकर वेग से हर की ओर दौड़ा।",
+   "en": "Then Shankhachuda, lord of the Danavas, beside himself with rage, seized an axe and charged at Hara."
+  },
+  {
+   "n": 17,
+   "sa": "समाहृत्य स्वबाणौघैरपातयत शङ्करः ।\nद्रुतं परशुहस्तं तं भूतले लीलयासुरम् ॥",
+   "hi": "शंकर ने अपने बाणों की बौछार से प्रहार करके फरसा लिए उस असुर को लीला से शीघ्र भूमि पर गिरा दिया।",
+   "en": "Shankara struck him with volleys of arrows and playfully brought down the axe-wielding demon to the ground."
+  },
+  {
+   "n": 18,
+   "sa": "ततः क्षणेन सम्प्राप्य संज्ञामारुह्य सद्रथम् ।\nधृतदिव्यायुधशरो बभौ व्याप्याखिलं नभः ॥",
+   "hi": "फिर क्षण भर में होश में आकर, अच्छे रथ पर चढ़कर, दिव्य आयुध और बाण धारण किए वह सारे आकाश को व्याप्त करता हुआ शोभित हुआ।",
+   "en": "Then, coming to in a moment and mounting a fine chariot, holding divine weapons and arrows, he shone, filling the whole sky."
+  },
+  {
+   "n": 19,
+   "sa": "आयान्तं तं निरीक्ष्यैव डमरुध्वनिमादरात् ।\nचकार ज्यारवं चापि धनुषो दुःसहं हरः ॥",
+   "hi": "उसे आते देखकर हर ने आदर से डमरू बजाया और धनुष की प्रत्यंचा का दुःसह टंकार भी किया।",
+   "en": "Seeing him come, Hara deliberately sounded his damaru and twanged his bowstring with an unbearable sound."
+  },
+  {
+   "n": 20,
+   "sa": "पूरयामास ककुभः श‍ृङ्गनादेन च प्रभुः ।\nस्वयं जगर्ज गिरिशस्त्रासयन्नसुरांस्तदा ॥",
+   "hi": "प्रभु ने सींग के नाद से दिशाएँ भर दीं, और गिरीश स्वयं असुरों को डराते हुए गरजे।",
+   "en": "The Lord filled the directions with the blast of his horn, and the Lord of the mountain himself roared, terrifying the demons."
+  },
+  {
+   "n": 21,
+   "sa": "त्याजितेभमहागर्वैर्महानादैर्वृषेश्वरः ।\nपूरयामास सहसा खं गां वसुदिशस्तथा ॥",
+   "hi": "हाथियों का बड़ा गर्व छुड़ा देने वाले महानादों से वृषराज ने अचानक आकाश, पृथ्वी और दिशाओं को भर दिया।",
+   "en": "With mighty bellows that shamed the pride of great elephants, the lord of bulls suddenly filled the sky, the earth and every direction."
+  },
+  {
+   "n": 22,
+   "sa": "महाकालः समुत्पत्य ताडयद् गां तथा नभः ।\nकराभ्यां तन्निनादेन क्षिप्ता आसन्पुरा रवाः ॥",
+   "hi": "महाकाल ने उछलकर हाथों से पृथ्वी और आकाश को पीटा; उस नाद के आगे पहले के सब शब्द दब गए।",
+   "en": "Mahakala leapt up and beat the earth and sky with his hands; before that thunder all earlier sounds were drowned."
+  },
+  {
+   "n": 23,
+   "sa": "अट्टाट्टहासमशिवं क्षेत्रपालश्चकार ह ।\nभैरवोऽपि महानादं स चकार महाहवे ॥",
+   "hi": "क्षेत्रपाल ने अमंगल अट्टहास किया, और भैरव ने भी महायुद्ध में महानाद किया।",
+   "en": "The field-guardian let out a fearful, ill-omened laugh, and the Bhairava too gave a mighty roar in the great battle."
+  },
+  {
+   "n": 24,
+   "sa": "महाकोलाहलो जातो रणमध्ये भयङ्करः ।\nवीरशब्दो बभूवाथ गणमध्ये समन्ततः ॥",
+   "hi": "युद्ध के बीच भयंकर महाकोलाहल हुआ, और गणों के बीच सब ओर वीर-नाद होने लगा।",
+   "en": "A terrible tumult arose in the midst of the battle, and battle cries rang out on every side among the ganas."
+  },
+  {
+   "n": 25,
+   "sa": "सन्त्रेसुर्दानवाःसर्वे तैः शब्दैर्भयदैः खरैः ।\nचुकोपातीव तच्छ्रुत्वा दानवेन्द्रो महाबलः ॥",
+   "hi": "उन भयंकर, कर्कश शब्दों से सब दानव डर गए; यह सुनकर महाबली दानवेंद्र अत्यंत क्रुद्ध हुआ।",
+   "en": "All the Danavas were terrified by those fearful, harsh sounds; hearing them, the mighty lord of the Danavas grew furious."
+  },
+  {
+   "n": 26,
+   "sa": "तिष्ठ तिष्ठेति दुष्टात्मन् व्याजहार यदा हरः ।\nदेवैर्गणैश्च तैः शीघ्रमुक्तं जय जयेति च ॥",
+   "hi": "जब हर ने कहा \"अरे दुष्टात्मा, ठहर, ठहर\", तब देवताओं और गणों ने शीघ्र \"जय, जय\" कहा।",
+   "en": "When Hara cried, \"Stop, stop, wicked one!\", the gods and ganas at once shouted, \"Victory, victory!\""
+  },
+  {
+   "n": 27,
+   "sa": "अथागत्य स दम्भस्य तनयः सुप्रतापवान् ।\nशक्तिं चिक्षेप रुद्राय ज्वालामालातिभीषणाम् ॥",
+   "hi": "तब दंभ के अत्यंत प्रतापी पुत्र ने आकर रुद्र पर ज्वालाओं की माला से अत्यंत भयंकर शक्ति फेंकी।",
+   "en": "Then Dambha's mighty son came on and hurled at Rudra a spear most terrible, wreathed in flames."
+  },
+  {
+   "n": 28,
+   "sa": "वह्निकूटप्रभायान्ती क्षेत्रपालेन सत्वरम् ।\nनिरस्तागत्य साजौ वै मुखोत्पन्नमहोल्कया ॥",
+   "hi": "अग्नि के पहाड़ जैसी चमकती आती उस (शक्ति) को क्षेत्रपाल ने युद्ध में आकर मुख से निकली बड़ी उल्का से शीघ्र रोक दिया।",
+   "en": "As it came blazing like a mountain of fire, the field-guardian stepped into the fight and quickly stopped it with a great meteor that shot from his mouth."
+  },
+  {
+   "n": 29,
+   "sa": "पुनः प्रववृते युद्धं शिवदानवयोर्महत् ।\nचकम्पे धरणी द्यौश्च सनगाब्धिजलाशया ॥",
+   "hi": "शिव और दानव में फिर महान युद्ध छिड़ गया; पृथ्वी, आकाश, पर्वत, समुद्र और जलाशय काँप उठे।",
+   "en": "The great battle between Shiva and the Danava broke out again; the earth and sky shook, with mountains, oceans and lakes."
+  },
+  {
+   "n": 30,
+   "sa": "दाम्भिमुक्तान् शरान् शम्भुः शरांस्तत्प्रहितान्स च ।\nसहस्रशः शरैरुग्रैश्चिच्छेद शतशस्तदा ॥",
+   "hi": "शम्भु ने दंभ-पुत्र के छोड़े बाणों को, और उसने उनके छोड़े बाणों को, हज़ारों उग्र बाणों से सैकड़ों टुकड़ों में काट दिया।",
+   "en": "Shambhu cut down the arrows loosed by Dambha's son, and he cut down Shambhu's, with thousands of fierce arrows, into hundreds of pieces."
+  },
+  {
+   "n": 31,
+   "sa": "ततः शम्भुस्त्रिशूलेन सङ्क्रुद्धस्तं जघान ह ।\nतत्प्रहारमसह्याशु कौ पपात स मूर्च्छितः ॥",
+   "hi": "तब क्रुद्ध शम्भु ने त्रिशूल से उस पर प्रहार किया; उस असह्य प्रहार से वह शीघ्र मूर्च्छित होकर भूमि पर गिर पड़ा।",
+   "en": "Then Shambhu, enraged, struck him with his trident; unable to bear the blow, he fell senseless to the ground."
+  },
+  {
+   "n": 32,
+   "sa": "ततः क्षणेन सम्प्राप संज्ञां स च तदासुरः ।\nआजघान शरै रुद्रं तान्सर्वानात्तकार्मुकः ॥",
+   "hi": "फिर क्षण भर में होश में आकर उस असुर ने धनुष उठाकर रुद्र और उन सब पर बाणों से प्रहार किया।",
+   "en": "Then in a moment the demon came to, took up his bow and struck Rudra and all the others with arrows."
+  },
+  {
+   "n": 33,
+   "sa": "बाहूनामयुतं कृत्वा छादयामास शङ्करम् ।\nचक्रायुतेन सहसा शङ्खचूडः प्रतापवान् ॥",
+   "hi": "प्रतापी शंखचूड़ ने दस हज़ार भुजाएँ बनाकर अचानक दस हज़ार चक्रों से शंकर को ढक दिया।",
+   "en": "Mighty Shankhachuda grew ten thousand arms and suddenly covered Shankara with ten thousand discuses."
+  },
+  {
+   "n": 34,
+   "sa": "ततो दुर्गापतिः क्रुद्धो रुद्रो दुर्गार्तिनाशनः ।\nतानि चक्राणि चिच्छेद स्वशरैरुत्तमैर्द्रुतम् ॥",
+   "hi": "तब दुर्गा के दुःख का नाश करने वाले, दुर्गापति रुद्र ने क्रुद्ध होकर अपने उत्तम बाणों से उन चक्रों को शीघ्र काट दिया।",
+   "en": "Then Rudra, lord of Durga, who ends Durga's sorrow, grew angry and quickly cut those discuses down with his excellent arrows."
+  },
+  {
+   "n": 35,
+   "sa": "ततो वेगेन सहसा गदामादाय दानवः ।\nअभ्यधावत वै हन्तुं बहुसेनावृतो हरम् ॥",
+   "hi": "तब दानव अचानक वेग से गदा लेकर बड़ी सेना से घिरा हर को मारने दौड़ा।",
+   "en": "Then the Danava suddenly seized a mace and, surrounded by a great army, rushed at Hara to kill him."
+  },
+  {
+   "n": 36,
+   "sa": "गदां चिच्छेद तस्याश्वापततः सोऽसिना हरः ।\nशितधारेण सङ्क्रुद्धो दुष्टगर्वापहारकः ॥",
+   "hi": "दुष्टों का गर्व हरने वाले हर ने क्रुद्ध होकर तीखी धार वाली तलवार से आते हुए उसकी गदा शीघ्र काट दी।",
+   "en": "Hara, who humbles the pride of the wicked, in his anger quickly cut the mace with a sharp-edged sword as he came on."
+  },
+  {
+   "n": 37,
+   "sa": "छिन्नायां स्वगदायां च चुकोपातीव दानवः ।\nशूलं जग्राह तेजस्वी परेषां दुःसहं ज्वलत् ॥",
+   "hi": "अपनी गदा कटने पर दानव अत्यंत क्रुद्ध हुआ और उस तेजस्वी ने दूसरों के लिए दुःसह, जलता हुआ शूल उठाया।",
+   "en": "With his mace cut, the Danava grew furious, and the radiant one took up a blazing spear that others could not withstand."
+  },
+  {
+   "n": 38,
+   "sa": "सुदर्शनं शूलहस्तमायान्तं दानवेश्वरम् ।\nस्वत्रिशूलेन विव्याध हृदि तं वेगतो हरः ॥",
+   "hi": "सुंदर रूप वाले, शूल हाथ में लिए आते दानवेश्वर की छाती में हर ने वेग से अपने त्रिशूल से प्रहार किया।",
+   "en": "As the handsome lord of the Danavas came at him spear in hand, Hara struck him swiftly in the heart with his trident."
+  },
+  {
+   "n": 39,
+   "sa": "त्रिशूलभिन्नहृदयान्निष्क्रान्तः पुरुषः परः ।\nतिष्ठ तिष्ठेति चोवाच शङ्खचूडस्य वीर्यवान् ॥",
+   "hi": "त्रिशूल से फटे हृदय से एक पराक्रमी, श्रेष्ठ पुरुष निकला और शंखचूड़ (की ओर से) बोला: ठहरो, ठहरो।",
+   "en": "From the heart split by the trident there came out a mighty being, who cried on Shankhachuda's behalf, \"Stop, stop!\""
+  },
+  {
+   "n": 40,
+   "sa": "निष्क्रामतो हि तस्याशु प्रहस्य स्वनवत्ततः ।\nचिच्छेद च शिरो भीममसिना सोऽपतद्भुवि ॥",
+   "hi": "निकलते हुए उसे देखकर (हर ने) गरजती हँसी हँसकर तलवार से उसका भयंकर सिर काट दिया और वह भूमि पर गिर पड़ा।",
+   "en": "As it emerged, Hara laughed with a roar and cut off its terrible head with his sword, and it fell to the ground."
+  },
+  {
+   "n": 41,
+   "sa": "ततः कालीं चखादोग्रं दंष्ट्राक्षुण्णशिरोधरान् ।\nअसुरांस्तान् बहून् क्रोधात् प्रसार्य स्वमुखं तदा ॥",
+   "hi": "तब काली ने क्रोध से अपना मुख फैलाकर दाँतों से कुचले गले वाले उन बहुत से उग्र असुरों को खा लिया।",
+   "en": "Then Kali, in her fury, opened her mouth wide and devoured many of those fierce demons, crushing their necks between her teeth."
+  },
+  {
+   "n": 42,
+   "sa": "क्षेत्रपालश्चखादान्यान्बहून्दैत्यान्क्रुधाकुलः ।\nकेचिन्नेशुर्भैरवास्त्रच्छिन्ना भिन्नास्तथापरे ॥",
+   "hi": "क्रोध से व्याकुल क्षेत्रपाल ने दूसरे बहुत से दैत्यों को खा लिया; कुछ भैरवास्त्र से कटकर, और दूसरे बिंधकर नष्ट हुए।",
+   "en": "The field-guardian, wild with anger, ate many other demons; some perished cut down by the Bhairava weapon, and others pierced."
+  },
+  {
+   "n": 43,
+   "sa": "वीरभद्रोऽपरान् वीरान् बहून् क्रोधादनाशयत् ।\nनन्दीश्वरो जघानान्यान् बहूनमरमर्दकान् ॥",
+   "hi": "वीरभद्र ने क्रोध से दूसरे बहुत से वीरों का नाश किया; नंदीश्वर ने देवताओं को कुचलने वाले दूसरे बहुत से (दैत्यों) को मारा।",
+   "en": "Virabhadra in his wrath destroyed many other heroes; Nandishvara killed many more who had crushed the gods."
+  },
+  {
+   "n": 44,
+   "sa": "एवं बहुगणा वीरास्तदा सन्नह्य कोपतः ।\nव्यनाशयन्बहून्दैत्यानसुरान् देवमर्दकान् ॥",
+   "hi": "इस प्रकार बहुत से वीर गणों ने तब क्रोध से कवच पहनकर देवताओं को कुचलने वाले बहुत से दैत्यों और असुरों का नाश किया।",
+   "en": "So many heroic ganas, armoured and enraged, destroyed many Daityas and demons who had crushed the gods."
+  },
+  {
+   "n": 45,
+   "sa": "इत्थं बहुतरं तत्र तस्य सैन्यं ननाश तत् ।\nविद्रुताश्चापरे वीरा बहवो भयकातराः ॥",
+   "hi": "इस प्रकार वहाँ उसकी सेना का बहुत बड़ा भाग नष्ट हो गया, और भय से कातर दूसरे बहुत से वीर भाग गए।",
+   "en": "Thus the greater part of his army perished there, and many other warriors fled in terror."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

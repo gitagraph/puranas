@@ -1,0 +1,336 @@
+{
+ "chapter": 35,
+ "title_sa": "शङ्खचूडयात्रावर्णनम्",
+ "title_hi": "शंखचूड़ के दूत से शिव का संवाद",
+ "title_en": "Shiva and Shankhachuda's Envoy",
+ "summary_hi": "शंखचूड़ अपना दूत शिव के पास भेजता है, जो वट-वृक्ष के नीचे योगासन में बैठे हैं। शिव दूत से कहते हैं कि शंखचूड़ वास्तव में दानव नहीं, राधा के शाप से दानव बना कृष्ण का पार्षद है; वह देवताओं से वैर छोड़कर उनका राज्य लौटा दे, क्योंकि सगे-संबंधियों से द्रोह सबसे बड़ा पाप है। दूत तर्क देता है कि देवताओं ने भी मधु-कैटभ, बलि, हिरण्याक्ष और त्रिपुर के साथ यही किया, और शिव का पक्ष लेना उचित नहीं। शिव उत्तर देते हैं कि वे भक्तों के अधीन हैं और देवताओं की प्रार्थना पर ही आए हैं।",
+ "summary_en": "Shankhachuda sends his envoy to Shiva, who sits in yogic posture beneath the banyan tree. Shiva tells the envoy that Shankhachuda is not truly a Danava but Krishna's attendant made one by Radha's curse; let him drop his enmity and give the gods back their kingdom, for betraying one's own kin is the gravest sin. The envoy argues that the gods did the same to Madhu and Kaitabha, Bali, Hiranyaksha and Tripura, and that it ill becomes Shiva to take sides. Shiva replies that he is ruled by his devotees and has come only at the gods' prayer.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "तत्र स्थित्वा दानवेन्द्रो महान्तं दानवेश्वरम् ।\nदूतं कृत्वा महाविज्ञं प्रेषयामास शङ्करम् ॥",
+   "hi": "वहाँ ठहरकर दानवेंद्र ने एक बड़े, अत्यंत ज्ञानी दानवराज को दूत बनाकर शंकर के पास भेजा।",
+   "en": "Halting there, the lord of the Danavas made a great and very learned Danava chief his envoy and sent him to Shankara.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 2,
+   "sa": "स तत्र गत्वा दूतश्च चन्द्रभालं ददर्श ह ।\nवटमूले समासीनं सूर्यकोटिसमप्रभम् ॥",
+   "hi": "वहाँ जाकर दूत ने वट-वृक्ष के मूल में बैठे, करोड़ों सूर्यों जैसी कांति वाले चंद्रभाल (शिव) को देखा,",
+   "en": "Going there, the envoy saw the moon-browed Lord seated at the foot of the banyan, shining like ten million suns,"
+  },
+  {
+   "n": 3,
+   "sa": "कृत्वा योगासनं दृष्ट्या मुद्रायुक्तं च सस्मितम् ।\nशुद्धस्फटिकसङ्काशं ज्वलन्तं ब्रह्मतेजसा ॥",
+   "hi": "योगासन लगाए, दृष्टि और मुद्रा से युक्त, मुस्कुराते, शुद्ध स्फटिक जैसे, ब्रह्मतेज से जलते हुए,",
+   "en": "seated in yogic posture, gaze fixed, hands in a sacred gesture, smiling, clear as pure crystal, blazing with spiritual radiance,"
+  },
+  {
+   "n": 4,
+   "sa": "त्रिशूलपट्टिशधरं व्याघ्रचर्माम्बरावृतम् ।\nभक्तमृत्युहरं शान्तं गौरीकान्तं त्रिलोचनम् ॥",
+   "hi": "त्रिशूल और पट्टिश धारण किए, बाघंबर ओढ़े, भक्तों की मृत्यु हरने वाले, शांत, गौरीकांत, त्रिनेत्र,",
+   "en": "bearing trident and sword-axe, clad in tiger skin, who removes his devotees' death, calm, beloved of Gauri, three-eyed,"
+  },
+  {
+   "n": 5,
+   "sa": "तपसां फलदातारं कर्त्तारं सर्वसम्पदाम् ।\nआशुतोषं प्रसन्नास्यं भक्तानुग्रहकारकम् ॥",
+   "hi": "तपों का फल देने वाले, सब संपत्तियों के कर्ता, शीघ्र प्रसन्न होने वाले, प्रसन्न मुख वाले, भक्तों पर अनुग्रह करने वाले,",
+   "en": "giver of the fruit of austerities, maker of all wealth, quickly pleased, of gracious face, who shows favour to his devotees,"
+  },
+  {
+   "n": 6,
+   "sa": "विश्वनाथं विश्वबीजं विश्वरूपं च विश्वजम् ।\nविश्वेस्वरं विश्वकरं विश्वसंहारकारणम् ॥",
+   "hi": "विश्वनाथ, विश्व के बीज, विश्वरूप, विश्व से प्रकट, विश्वेश्वर, विश्व के कर्ता और विश्व के संहार के कारण,",
+   "en": "Lord of the universe, seed of the universe, whose form is the universe, born as the universe, its ruler, its maker and the cause of its dissolution,"
+  },
+  {
+   "n": 7,
+   "sa": "कारणं कारणानां च नरकार्णवतारकम् ।\nज्ञानप्रदं ज्ञानबीजं ज्ञानानन्दं सनातनम् ॥",
+   "hi": "कारणों के भी कारण, नरक-सागर से तारने वाले, ज्ञान देने वाले, ज्ञान के बीज, ज्ञानानंद, सनातन।",
+   "en": "cause of all causes, who carries beings across the ocean of hell, giver of knowledge, seed of knowledge, bliss of knowledge, eternal."
+  },
+  {
+   "n": 8,
+   "sa": "अवरुह्य रथाद् दूतस्तं दृष्ट्वा दानवेश्वरः ।\nशङ्करं सकुमारं च शिरसा प्रणनाम सः ॥",
+   "hi": "उन्हें देखकर रथ से उतरकर दानवराज दूत ने कुमार सहित शंकर को सिर झुकाकर प्रणाम किया,",
+   "en": "Seeing him, the envoy, a Danava chief, stepped down from his chariot and bowed his head to Shankara and his son,"
+  },
+  {
+   "n": 9,
+   "sa": "वामतो भद्रकालीं च स्कन्दं तत्पुरतः स्थितम् ।\nलोकाशिषं ददौ तस्मै काली स्कन्दश्च शङ्करः ॥",
+   "hi": "और बाईं ओर भद्रकाली तथा सामने खड़े स्कंद को भी; काली, स्कंद और शंकर ने उसे शुभ आशीर्वाद दिया।",
+   "en": "and to Bhadrakali on his left and Skanda standing before him; Kali, Skanda and Shankara gave him their customary blessing."
+  },
+  {
+   "n": 10,
+   "sa": "अथासौ शङ्खचूडस्य दूतः परमशास्त्रवित् ।\nउवाच शङ्करं नत्वा करौ बद्ध्वा शुभं वचः ॥",
+   "hi": "तब परम शास्त्रज्ञ, शंखचूड़ के उस दूत ने शंकर को प्रणाम करके हाथ जोड़कर शुभ वचन कहा।",
+   "en": "Then Shankhachuda's envoy, deeply versed in the scriptures, bowed to Shankara and spoke courteously with joined hands."
+  },
+  {
+   "n": 11,
+   "sa": "शङ्खचूडस्य दूतोऽहं त्वत्सकाशमिहागतः ।\nवर्तते ते किमिच्छाद्य तत्त्वं ब्रूहि महेश्वर ॥",
+   "hi": "मैं शंखचूड़ का दूत हूँ, यहाँ आपके पास आया हूँ। हे महेश्वर, आज आपकी क्या इच्छा है, ठीक-ठीक बताइए।",
+   "en": "I am Shankhachuda's envoy and have come here to you. Great Lord, tell me truly what you intend today.",
+   "speaker_sa": "दूत उवाच",
+   "speaker_hi": "दूत ने कहा",
+   "speaker_en": "The envoy said"
+  },
+  {
+   "n": 12,
+   "sa": "इति श्रुत्वा च वचनं शङ्खचूडस्य शङ्करः ।\nप्रसन्नात्मा महादेवो भगवांस्तमुवाच ह ॥",
+   "hi": "शंखचूड़ (के दूत) की यह बात सुनकर प्रसन्न-मन भगवान महादेव शंकर ने उससे कहा।",
+   "en": "Hearing these words from Shankhachuda's envoy, Lord Mahadeva, Shankara, well pleased, said to him:",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 13,
+   "sa": "श‍ृणु दूत महाप्राज्ञ वचो मम सुखावहम् ।\nकथनीयमिदं तस्मै निर्विवादं विचार्य च ॥",
+   "hi": "हे महाप्राज्ञ दूत, मेरी सुखद बात सुनो; विचार करके निर्विवाद रूप से उससे यह कहना।",
+   "en": "Wise envoy, hear my words, which mean you well; consider them and tell him plainly.",
+   "speaker_sa": "महादेव उवाच",
+   "speaker_hi": "महादेव ने कहा",
+   "speaker_en": "Mahadeva said"
+  },
+  {
+   "n": 14,
+   "sa": "विधाता जगतां ब्रह्मा पिता धर्मस्य धर्मवित् ।\nमरीचिस्तस्य पुत्रश्च कश्यपस्तत्सुतः स्मृतः ॥",
+   "hi": "जगत के विधाता ब्रह्मा धर्म के पिता और धर्मज्ञ हैं; मरीचि उनके पुत्र हैं और कश्यप उनके पुत्र कहे गए हैं।",
+   "en": "Brahma, creator of the worlds, is the father of dharma and knows it well; Marichi is his son, and Kashyapa is Marichi's son."
+  },
+  {
+   "n": 15,
+   "sa": "दक्षः प्रीत्या ददौ तस्मै निजकन्यास्त्रयोदश ।\nतास्वेका च दनुः साध्वी तत्सौभाग्यविवर्द्धिनी ॥",
+   "hi": "दक्ष ने प्रेम से उन्हें अपनी तेरह कन्याएँ दीं; उनमें एक साध्वी दनु थी, जो उनका सौभाग्य बढ़ाती थी।",
+   "en": "Daksha gladly gave him thirteen of his daughters; among them was the virtuous Danu, who added to his good fortune."
+  },
+  {
+   "n": 16,
+   "sa": "चत्वारस्ते दनोः पुत्रा दानवास्तेजसोल्बणाः ।\nतेष्वेको विप्रचित्तिस्तु महाबलपराक्रमः ॥",
+   "hi": "दनु के चार पुत्र तेज से प्रचंड दानव थे; उनमें एक विप्रचित्ति महाबल-पराक्रमी था।",
+   "en": "Danu had four sons, Danavas fierce with power; one of them was Viprachitti, of great strength and valour."
+  },
+  {
+   "n": 17,
+   "sa": "तत्पुत्रो धार्मिको दम्भो दानवेन्द्रो महामतिः ।\nतस्य त्वं तनयः श्रेष्ठो धर्मात्मा दानवेश्वरः ॥",
+   "hi": "उसका पुत्र धर्मात्मा, महाबुद्धि दानवेंद्र दंभ था; तुम उसके श्रेष्ठ पुत्र, धर्मात्मा दानवेश्वर हो।",
+   "en": "His son was Dambha, righteous and wise, a lord of Danavas; and you are Dambha's excellent son, a righteous lord of Danavas."
+  },
+  {
+   "n": 18,
+   "sa": "पुरा त्वं पार्षदो गोपो गोपेष्वेव च धार्मिकः ।\nअधुना राधिकाशापाज्जातस्त्वं दानवेश्वरः ॥",
+   "hi": "पहले तुम पार्षद गोप थे, गोपों में धर्मात्मा; अब राधिका के शाप से दानवेश्वर बनकर जन्मे हो।",
+   "en": "Once you were an attendant, a cowherd, righteous among cowherds; now, through Radhika's curse, you have been born a lord of Danavas."
+  },
+  {
+   "n": 19,
+   "sa": "दानवीं योनिमायातस्तत्त्वतो न हि दानवः ।\nनिजवृत्तं पुरा ज्ञात्वा दैववैरं त्यजाधुना ॥",
+   "hi": "तुम दानव-योनि में आए हो, पर वास्तव में दानव नहीं हो। अपना पूर्व वृत्तांत जानकर अब देवताओं से वैर छोड़ दो।",
+   "en": "You have come into a Danava birth, but you are not truly a Danava. Knowing your own past, give up your feud with the gods now."
+  },
+  {
+   "n": 20,
+   "sa": "द्रोहं न कुरु तैः सार्द्धं स्वपदं भुङ्क्ष्व सादरम् ।\nनाधिकं सविकारं च कुरु राज्यं विचार्य च ॥",
+   "hi": "उनसे द्रोह मत करो, अपने पद को आदर से भोगो; विचार करके विकार-रहित राज्य करो, अधिक (की इच्छा) मत करो।",
+   "en": "Do not wrong them; enjoy your own station with dignity; consider well and rule without excess, seeking no more than is yours."
+  },
+  {
+   "n": 21,
+   "sa": "देहि राज्यं च देवानां मत्प्रीतिं रक्ष दानव ।\nनिजराज्ये सुखं तिष्ठ तिष्ठन्तु स्वपदे सुराः ॥",
+   "hi": "हे दानव, देवताओं को राज्य दे दो और मेरी प्रसन्नता रखो; अपने राज्य में सुख से रहो, और देवता अपने पदों पर रहें।",
+   "en": "Danava, give the gods back their kingdom and keep my goodwill; live happily in your own realm, and let the gods keep their places."
+  },
+  {
+   "n": 22,
+   "sa": "अलं भूतविरोधेन देवद्रोहेण किं पुनः ।\nकुलीनाः शुद्धकर्माणः सर्वे कश्यपवंशजाः ॥",
+   "hi": "प्राणियों से विरोध पर्याप्त है, देवताओं से द्रोह का तो कहना ही क्या? सब कश्यप-वंशी कुलीन और शुद्ध कर्म वाले हैं।",
+   "en": "Enough of quarrelling with living beings, let alone betraying the gods! All of you born of Kashyapa's line are noble and pure in deed."
+  },
+  {
+   "n": 23,
+   "sa": "यानि कानि च पापानि ब्रह्महत्यादिकानि च ।\nज्ञातिद्रोहजपापस्य कलां नार्हन्ति षोडशीम् ॥",
+   "hi": "ब्रह्महत्या आदि जितने भी पाप हैं, वे सगे-संबंधियों से द्रोह के पाप के सोलहवें अंश के बराबर भी नहीं।",
+   "en": "All the sins there are, the killing of a Brahmin and the rest, are not worth a sixteenth part of the sin of betraying one's own kin."
+  },
+  {
+   "n": 24,
+   "sa": "इत्यादिबहुवार्त्तां च श्रुतिस्मृतिपरां शुभाम् ।\nप्रोवाच शङ्करः तस्मै बोधयन् ज्ञानमुत्तमम् ॥",
+   "hi": "इस प्रकार श्रुति-स्मृति पर आधारित बहुत सी शुभ बातें कहकर शंकर ने उसे उत्तम ज्ञान समझाया।",
+   "en": "Speaking thus at length in fine words grounded in scripture and tradition, Shankara instructed him in the highest wisdom.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 25,
+   "sa": "शिक्षितः शङ्खचूडेन स दूतस्तर्कवित्तमः ।\nउवाच वचनं नम्रो भवितव्यविमोहितः ॥",
+   "hi": "शंखचूड़ द्वारा सिखाया गया, तर्क में अत्यंत निपुण वह दूत होनी से मोहित होकर नम्रता से बोला।",
+   "en": "The envoy, schooled by Shankhachuda and highly skilled in argument, deluded by what was fated, spoke humbly."
+  },
+  {
+   "n": 26,
+   "sa": "त्वया यत्कथितं देव नान्यथा तत्तथा वचः ।\nतथ्यं किञ्चिद्यथार्थं च श्रूयतां मे निवेदनम् ॥",
+   "hi": "हे देव, आपने जो कहा, वह वैसा ही है, अन्यथा नहीं; पर उसमें कुछ बातें विचारने योग्य हैं, मेरा निवेदन सुनिए।",
+   "en": "Lord, what you have said is indeed so, and not otherwise; yet some of it bears examining; hear my submission.",
+   "speaker_sa": "दूत उवाच",
+   "speaker_hi": "दूत ने कहा",
+   "speaker_en": "The envoy said"
+  },
+  {
+   "n": 27,
+   "sa": "ज्ञातिद्रोहे महत्पापं त्वयोक्तमधुना च यत् ।\nतत्किमीशासुराणां च न सुराणां वद प्रभो ॥",
+   "hi": "आपने अभी कहा कि सगे-संबंधियों से द्रोह में महापाप है; हे प्रभो, बताइए, क्या वह केवल असुरों के लिए है, देवताओं के लिए नहीं?",
+   "en": "You have just said that betraying one's kin is a great sin; tell me, Lord, does that apply only to demons and not to gods?"
+  },
+  {
+   "n": 28,
+   "sa": "सर्वेषामिति चेत्तद्वै तदा वच्मि विचार्य च ।\nनिर्णयं ब्रूहि तत्राद्य कुरु सन्देहभञ्जनम् ॥",
+   "hi": "यदि सबके लिए है, तो मैं विचारकर कहता हूँ; आज इस पर निर्णय दीजिए और संदेह दूर कीजिए।",
+   "en": "If it applies to all, then I will speak after due thought; give your judgement on it today and dispel my doubt."
+  },
+  {
+   "n": 29,
+   "sa": "मधुकैटभयोर्दैत्यवरयोः प्रलयार्णवे ।\nशिरश्छेदं चकारासौ कस्माच्चक्री महेश्वर ॥",
+   "hi": "हे महेश्वर, प्रलय-सागर में श्रेष्ठ दैत्य मधु और कैटभ का सिर चक्रधारी (विष्णु) ने क्यों काटा?",
+   "en": "Great Lord, why did the bearer of the discus cut off the heads of Madhu and Kaitabha, those chief demons, in the ocean of dissolution?"
+  },
+  {
+   "n": 30,
+   "sa": "त्रिपुरैःसह संयुद्धं भस्मत्वकरणं कुतः ।\nभवाञ्चकार गिरिश सुरपक्षीति विश्रुतम् ॥",
+   "hi": "हे गिरीश, आपने त्रिपुर के साथ युद्ध करके उन्हें भस्म क्यों किया? आप देवताओं के पक्षधर प्रसिद्ध हैं।",
+   "en": "Lord of the mountain, why did you fight Tripura and burn it to ash? You are known to take the gods' side."
+  },
+  {
+   "n": 31,
+   "sa": "गृहीत्वा तस्य सर्वस्वं कुतः प्रस्थापितो बलिः ।\nसुतलादि समुद्धर्तुं तद्द्वारे च गदाधरः ॥",
+   "hi": "उसका सब कुछ लेकर बलि को सुतल आदि में क्यों भेजा गया, और गदाधर उसके द्वार पर क्यों (बैठे)?",
+   "en": "Why was Bali stripped of everything and sent down to Sutala and the other nether worlds, with the mace-bearer posted at his door?"
+  },
+  {
+   "n": 32,
+   "sa": "सभ्रातृको हिरण्याक्षः कथं देवैश्च हिंसितः ।\nशुम्भादयोऽसुराश्चैव कथं देवैर्निपातिताः ॥",
+   "hi": "भाई सहित हिरण्याक्ष को देवताओं ने कैसे मारा, और शुंभ आदि असुरों को देवताओं ने कैसे गिराया?",
+   "en": "How was Hiranyaksha with his brother slain by the gods, and how did the gods bring down Shumbha and the other demons?"
+  },
+  {
+   "n": 33,
+   "sa": "पुरा समुद्रमथने पीयूषं भक्षितं सुरैः ।\nक्लेशभाजो वयं तत्र ते सर्वे फलभोगिनः ॥",
+   "hi": "पहले समुद्र-मंथन में देवताओं ने अमृत पिया; हमने वहाँ कष्ट उठाया और वे सब फल भोगने वाले बने।",
+   "en": "Long ago, at the churning of the ocean, the gods drank the nectar; we did the toil there, and they all enjoyed the fruit."
+  },
+  {
+   "n": 34,
+   "sa": "क्रीडाभाण्डमिदं विश्वं कालस्य परमात्मनः ।\nस ददाति यदा यस्मै तस्यैश्वर्यं भवेत्तदा ॥",
+   "hi": "यह विश्व परमात्मा काल का खिलौना है; वह जब जिसे देता है, तब उसका ऐश्वर्य होता है।",
+   "en": "This universe is a plaything of Time, the Supreme Self; whenever he gives sovereignty to someone, then it is theirs."
+  },
+  {
+   "n": 35,
+   "sa": "देवदानवयोर्वैरं शश्वन्नैमित्तिकं सदा ।\nपराजयो जयस्तेषां कालाधीनः क्रमेण च ॥",
+   "hi": "देवताओं और दानवों का वैर सदा से निमित्त-जनित (स्वाभाविक) है; उनकी हार और जीत क्रम से काल के अधीन है।",
+   "en": "The feud between gods and Danavas is age-old and arises from circumstance; their defeats and victories come in turn, ruled by Time."
+  },
+  {
+   "n": 36,
+   "sa": "तवानयोर्विरोधे च गमनं निष्फलं भवेत् ।\nसमसम्बन्धिनां तद्वै रोचते नेश्वरस्य ते ॥",
+   "hi": "इन दोनों के विरोध में आपका आना व्यर्थ है; यह (झगड़ा) बराबर के संबंधियों को शोभा देता है, आप ईश्वर को नहीं।",
+   "en": "Your coming into this quarrel between the two is pointless; it suits kinsmen who are equals, not you, the Lord."
+  },
+  {
+   "n": 37,
+   "sa": "सुरासुराणां सर्वेषामीश्वरस्य महात्मनः ।\nइयं ते रहिता लज्जा स्पर्धास्माभिः सहाधुना ॥",
+   "hi": "देवताओं और असुरों सब के ईश्वर, महात्मा आपको अब हमसे होड़ करने में लज्जा नहीं आती?",
+   "en": "You are the great Lord of all gods and demons; is it not beneath you now to compete with us?"
+  },
+  {
+   "n": 38,
+   "sa": "यतोऽधिका चैव कीर्तिर्हानिश्चैव पराजये ।\nतवैतद्विपरीतं च मनसा संविचार्यताम् ॥",
+   "hi": "क्योंकि (हमारी जीत में हमारी) अधिक कीर्ति है और हार में हानि; आपके लिए यह उलटा है, मन से विचारिए।",
+   "en": "For us victory brings great glory and defeat only loss; for you it is the reverse; consider this in your heart."
+  },
+  {
+   "n": 39,
+   "sa": "इत्येतद्वचनं श्रुत्वा सम्प्रहस्य त्रिलोचनः ।\nयथोचितं च मधुरमुवाच दानवेश्वरम् ॥",
+   "hi": "यह बात सुनकर त्रिनेत्र खूब हँसे और दानवराज (दूत) से उचित और मधुर वचन बोले।",
+   "en": "Hearing these words, the three-eyed Lord laughed heartily and answered the Danava envoy fittingly and gently.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 40,
+   "sa": "वयं भक्तपराधीना न स्वतन्त्राः कदापि हि ।\nतदिच्छया तत्कर्माणो न कस्यापि च पक्षिणः ॥",
+   "hi": "हम भक्तों के अधीन हैं, कभी स्वतंत्र नहीं; उनकी इच्छा से उनका कार्य करते हैं, किसी के पक्षधर नहीं।",
+   "en": "I am ruled by my devotees and never act on my own; I do their work at their wish, taking no one's side.",
+   "speaker_sa": "महेश उवाच",
+   "speaker_hi": "महेश ने कहा",
+   "speaker_en": "Mahesha said"
+  },
+  {
+   "n": 41,
+   "sa": "पुरा विधिप्रार्थनया युद्धमादौ हरेरपि ।\nमधुकैटभयोर्दैत्यवरयोः प्रलयार्णवे ॥",
+   "hi": "पहले ब्रह्मा की प्रार्थना पर प्रलय-सागर में हरि ने श्रेष्ठ दैत्य मधु-कैटभ से युद्ध किया था।",
+   "en": "Long ago, at Brahma's prayer, Hari fought the chief demons Madhu and Kaitabha in the ocean of dissolution."
+  },
+  {
+   "n": 42,
+   "sa": "देवप्रार्थनया तेन हिरण्यकशिपोः पुरा ।\nप्रह्रादार्थं वधोऽकारि भक्तानां हितकारिणा ॥",
+   "hi": "पहले देवताओं की प्रार्थना पर भक्तों का हित करने वाले उन (विष्णु) ने प्रह्लाद के लिए हिरण्यकशिपु का वध किया।",
+   "en": "Long ago, at the gods' prayer, he who works for his devotees' good slew Hiranyakashipu for Prahlada's sake."
+  },
+  {
+   "n": 43,
+   "sa": "त्रिपुरैः सह संयुद्धं भस्मत्वकरणं ततः ।\nदेवप्रार्थनयाकारि मयापि च पुरा श्रुतम् ॥",
+   "hi": "देवताओं की प्रार्थना पर मैंने भी त्रिपुर से युद्ध करके उन्हें भस्म किया, यह (तुमने) पहले सुना है।",
+   "en": "At the gods' prayer I too fought Tripura and burned it to ash; you have heard of it."
+  },
+  {
+   "n": 44,
+   "sa": "सर्वैश्वर्याः सर्वमातुर्देवप्रार्थनया पुरा ।\nआसीच्छुम्भादिभिर्युद्धं वधस्तेषां तया कृतः ॥",
+   "hi": "पहले देवताओं की प्रार्थना पर सब ऐश्वर्यों वाली सबकी माता का शुंभ आदि से युद्ध हुआ और उन्होंने उनका वध किया।",
+   "en": "Long ago, at the gods' prayer, the Mother of all, possessed of every power, fought Shumbha and the rest and slew them."
+  },
+  {
+   "n": 45,
+   "sa": "अद्यापि त्रिदशाः सर्वे ब्रह्माणं शरणं ययुः ।\nस सदेवो हरिर्मां च देवः शरणमागतः ॥",
+   "hi": "आज भी सब देवता ब्रह्मा की शरण गए; वे देवताओं सहित, और देव हरि भी, मेरी शरण में आए।",
+   "en": "Today too all the gods went to Brahma for refuge; he, with the gods, and the god Hari as well, came to me for refuge."
+  },
+  {
+   "n": 46,
+   "sa": "हरिब्रह्मादिकानां च प्रार्थनावशतोऽप्यहम् ।\nसुराणामीश्वरो दूत युद्धार्थमगमं खलु ॥",
+   "hi": "हे दूत, हरि, ब्रह्मा आदि की प्रार्थना के वश होकर ही मैं देवताओं का स्वामी युद्ध के लिए आया हूँ।",
+   "en": "Envoy, it is at the prayer of Hari, Brahma and the others that I, the Lord of the gods, have come to fight."
+  },
+  {
+   "n": 47,
+   "sa": "पार्षदप्रवरस्त्वं हि कृष्णस्य च महात्मनः ।\nये ये हताश्च दैतेया न हि केऽपि त्वया समाः ॥",
+   "hi": "तुम महात्मा कृष्ण के श्रेष्ठ पार्षद हो; जितने दैत्य मारे गए, उनमें कोई तुम्हारे समान नहीं।",
+   "en": "You are the chief attendant of the great Krishna; of all the demons who have been slain, none was your equal."
+  },
+  {
+   "n": 48,
+   "sa": "का लज्जा महती राजन् मम युद्धे त्वया सह ।\nदेवकार्यार्थमीशोऽहं विनयेन च प्रेषितः ॥",
+   "hi": "हे राजन्, तुमसे युद्ध करने में मुझे क्या बड़ी लज्जा? देवताओं के कार्य के लिए मुझ ईश्वर को विनय से भेजा गया है।",
+   "en": "O king, what great shame is there for me in fighting you? I, the Lord, have been humbly entreated to come for the gods' sake."
+  },
+  {
+   "n": 49,
+   "sa": "गच्छ त्वं शङ्खचूडं वै कथनीयं च मे वचः ।\nस च युक्तं करोत्वत्र सुरकार्यं करोम्यहम् ॥",
+   "hi": "तुम शंखचूड़ के पास जाओ और मेरी बात उससे कहो; वह यहाँ जो उचित हो, करे; मैं देवताओं का कार्य करूँगा।",
+   "en": "Go to Shankhachuda and tell him my words; let him do here what he thinks right; I will do the work of the gods."
+  },
+  {
+   "n": 50,
+   "sa": "इत्युक्त्वा शङ्करस्तत्र विरराम महेश्वरः ।\nउत्तस्थौ शङ्खचूडस्य दूतोऽगच्छत्तदन्तिकम् ॥",
+   "hi": "ऐसा कहकर महेश्वर शंकर वहाँ चुप हो गए, और शंखचूड़ का दूत उठकर उसके पास चला गया।",
+   "en": "Having said this, Shankara, the great Lord, fell silent there, and Shankhachuda's envoy rose and went back to him."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
