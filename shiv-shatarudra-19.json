@@ -1,0 +1,459 @@
+{
+ "chapter": 19,
+ "title_sa": "दुर्वासश्चरितवर्णनम्",
+ "title_hi": "दुर्वासा का चरित्र",
+ "title_en": "The Story of Durvasa",
+ "summary_hi": "अत्रि पत्नी अनसूया के साथ ऋक्ष पर्वत पर निर्विंध्या नदी के तट पर पुत्र के लिए सौ वर्ष तप करते हैं; उनके तप की ज्वाला से लोक तपने लगते हैं। ब्रह्मा, विष्णु और शिव तीनों आकर वर देते हैं कि उनके अंशों से तीन पुत्र होंगे: ब्रह्मा के अंश से चंद्रमा, विष्णु के अंश से दत्तात्रेय और शिव के अंश से दुर्वासा। दुर्वासा अनेक लोगों के धर्म की परीक्षा लेते हैं: एकादशी व्रत के पारण पर अंबरीष की, जहाँ सुदर्शन चक्र उनके पीछे पड़ता है पर आकाशवाणी से शांत होता है; राम की; रथ में जुतकर ले चलने वाले कृष्ण की, जिन्हें वज्र जैसे अंगों का वर मिलता है; और द्रौपदी की, जिसके आँचल का टुकड़ा देने पर उसे अक्षय वस्त्र का वर मिलता है।",
+ "summary_en": "With his wife Anasuya, Atri performs penance for a son for a hundred years on the bank of the Nirvindhya river; the fire of his penance scorches the worlds. Brahma, Vishnu and Shiva come together and promise him three sons from their portions: the Moon from Brahma's, Dattatreya from Vishnu's and Durvasa from Shiva's. Durvasa tests the dharma of many: of Ambarisha at the breaking of his Ekadashi fast, where the Sudarshana discus pursues him until a heavenly voice calms it; of Rama; of Krishna, who yokes himself to the chariot and wins the boon of a body hard as adamant; and of Draupadi, who gives him a strip of her garment and is granted a cloth that never runs out.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "अथान्यच्चरितं शम्भोः श‍ृणु प्रीत्या महामुने ।\nयथा बभूव दुर्वासाः शङ्करो धर्महेतवे ॥",
+   "hi": "हे महामुनि, अब शम्भु का दूसरा चरित्र प्रेम से सुनो कि धर्म के लिए शंकर दुर्वासा कैसे हुए।",
+   "en": "Now, great sage, hear lovingly another deed of Shambhu: how Shankara became Durvasa for the sake of dharma.",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 2,
+   "sa": "ब्रह्मपुत्रो बभूवातितपस्वी ब्रह्मवित्प्रभुः ।\nअनसूयापतिर्धीमान्ब्रह्माज्ञाप्रतिपालकः ॥",
+   "hi": "ब्रह्मा के पुत्र, अत्यंत तपस्वी, ब्रह्म को जानने वाले प्रभु, अनसूया के पति, बुद्धिमान, ब्रह्मा की आज्ञा का पालन करने वाले (अत्रि) थे।",
+   "en": "There was Atri, son of Brahma, a great ascetic, master and knower of Brahman, husband of Anasuya, wise and obedient to Brahma's command."
+  },
+  {
+   "n": 3,
+   "sa": "सुनिर्देशाद् ब्रह्मणो हि सस्त्रीकः पुत्रकाम्यया ।\nस त्र्यक्षकुलनामानं ययौ च तपसे गिरिम् ॥",
+   "hi": "ब्रह्मा के निर्देश से पत्नी सहित पुत्र की कामना से वे त्र्यक्ष-कुल नाम के पर्वत पर तप के लिए गए।",
+   "en": "At Brahma's direction, with his wife and wishing for a son, he went to perform penance on the mountain called Tryakshakula."
+  },
+  {
+   "n": 4,
+   "sa": "प्राणानायम्य विधिवन्निर्विन्ध्यातटिनीतटे ।\nतपश्चचार सुमहद् अद्वन्द्वोऽब्दशतं मुनिः ॥",
+   "hi": "निर्विंध्या नदी के तट पर विधिपूर्वक प्राणायाम करके, द्वंद्वों से परे होकर मुनि ने सौ वर्ष तक महान तप किया,",
+   "en": "On the bank of the Nirvindhya river, duly restraining his breath and beyond all pairs of opposites, the sage practised great austerities for a hundred years,"
+  },
+  {
+   "n": 5,
+   "sa": "य एक ईश्वरः कश्चिदविकारी महाप्रभुः ।\nस मे पुत्रवरं दद्यादिति निश्चितमानसः ॥",
+   "hi": "इस निश्चय के साथ कि जो एक निर्विकार महाप्रभु ईश्वर है, वह मुझे श्रेष्ठ पुत्र दे।",
+   "en": "with this resolve: may the one Lord, unchanging and supreme, whoever he may be, grant me an excellent son."
+  },
+  {
+   "n": 6,
+   "sa": "बहुकालो व्यतीयाय तस्मिंस्तपति सत्तपः ।\nआविर्बभूव तस्मात्तु शुचिर्ज्वाला महीयसी ॥",
+   "hi": "उनके उत्तम तप करते हुए बहुत समय बीता, तब उनसे एक पवित्र, महान ज्वाला प्रकट हुई।",
+   "en": "A long time passed as he practised his fine penance, and then a great, pure flame burst forth from him."
+  },
+  {
+   "n": 7,
+   "sa": "तयासन्निखिला लोका दग्धप्राया मुनीश्वराः ।\nतथा सुरर्षयः सर्वे पीडिता वासवादयः ॥",
+   "hi": "हे मुनीश्वरो, उससे सब लोक लगभग जल गए, और इंद्र आदि सब देवता और ऋषि पीड़ित हुए।",
+   "en": "Lords of sages, all the worlds were nearly burned by it, and Indra and all the gods and seers were tormented."
+  },
+  {
+   "n": 8,
+   "sa": "अथ सर्वे वासवाद्या सुराश्च मुनयो मुने ।\nब्रह्मस्थानं ययुः शीघ्रं तज्ज्वालातिप्रपीडिताः ॥",
+   "hi": "हे मुनि, तब उस ज्वाला से अत्यंत पीड़ित इंद्र आदि सब देवता और मुनि शीघ्र ब्रह्मा के धाम गए।",
+   "en": "Then, O sage, Indra and all the gods and sages, sorely afflicted by that flame, went quickly to Brahma's abode."
+  },
+  {
+   "n": 9,
+   "sa": "नत्वा नुत्वा विधिं देवाः तत्स्वदुःखं न्यवेदयन् ।\nब्रह्मा सह सुरैस्तात विष्णुलोकं ययावरम् ॥",
+   "hi": "ब्रह्मा को प्रणाम और स्तुति करके देवताओं ने अपना दुःख निवेदन किया; हे तात, ब्रह्मा देवताओं के साथ शीघ्र विष्णुलोक गए।",
+   "en": "Bowing to Brahma and praising him, the gods told him their sorrow; and, my son, Brahma went quickly with the gods to Vishnu's world."
+  },
+  {
+   "n": 10,
+   "sa": "तत्र गत्वा रमानाथं नत्वा नुत्वा विधिः सुरैः ।\nस्वदुःखं तत्समाचख्यौ विष्णवेऽनन्तकं मुने ॥",
+   "hi": "हे मुनि, वहाँ जाकर ब्रह्मा ने देवताओं के साथ रमानाथ को प्रणाम और स्तुति करके अनंत विष्णु को अपना दुःख बताया।",
+   "en": "Going there, O sage, Brahma with the gods bowed to the lord of Rama, praised him and told the infinite Vishnu their sorrow."
+  },
+  {
+   "n": 11,
+   "sa": "विष्णुश्च विधिना देवै रुद्रस्थानं ययौ द्रुतम् ।\nहरं प्रणम्य तत्रैत्य तुष्टाव परमेश्वरम् ॥",
+   "hi": "विष्णु भी ब्रह्मा और देवताओं के साथ शीघ्र रुद्र के धाम गए और वहाँ पहुँचकर हर को प्रणाम करके परमेश्वर की स्तुति की।",
+   "en": "Vishnu too went swiftly with Brahma and the gods to Rudra's abode and, arriving there, bowed to Hara and praised the supreme Lord."
+  },
+  {
+   "n": 12,
+   "sa": "स्तुत्वा बहुतया विष्णुः स्वदुःखं च न्यवेदयत् ।\nशर्वं ज्वालासमुद्भूतमत्रेश्च तपसः परम् ॥",
+   "hi": "बहुत स्तुति करके विष्णु ने शर्व को अपना दुःख और अत्रि के तप से उत्पन्न भारी ज्वाला (की बात) निवेदन की।",
+   "en": "Having praised him at length, Vishnu told Sharva of their sorrow and of the great flame born of Atri's penance."
+  },
+  {
+   "n": 13,
+   "sa": "अथ तत्र समेतास्तु ब्रह्मविष्णुमहेश्वराः ।\nमुने सम्मन्त्रयाञ्चक्रुरन्योऽन्यं जगतां हितम् ॥",
+   "hi": "हे मुनि, फिर वहाँ एकत्र ब्रह्मा, विष्णु और महेश्वर ने जगतों के हित के लिए आपस में सलाह की।",
+   "en": "Then, O sage, Brahma, Vishnu and Maheshvara, gathered there, took counsel together for the good of the worlds."
+  },
+  {
+   "n": 14,
+   "sa": "तदा ब्रह्मादयो देवास्त्रयस्ते वरदर्षभाः ।\nजग्मुस्तदाश्रमं शीघ्रं वरं दातुं तदर्षये ॥",
+   "hi": "तब वरदाताओं में श्रेष्ठ ब्रह्मा आदि वे तीनों देव उस ऋषि को वर देने के लिए शीघ्र उनके आश्रम गए।",
+   "en": "Then those three gods, Brahma and the others, foremost of boon-givers, went swiftly to the hermitage to grant the seer a boon."
+  },
+  {
+   "n": 15,
+   "sa": "स्वचिह्नचिह्नितांस्तान्स दृष्ट्वात्रिर्मुनिसत्तमः ।\nप्रणनाम च तुष्टाव वाग्भिरिष्टाभिरादरात् ॥",
+   "hi": "अपने-अपने चिह्नों से चिह्नित उन्हें देखकर मुनिश्रेष्ठ अत्रि ने प्रणाम किया और प्रिय वचनों से आदरपूर्वक स्तुति की।",
+   "en": "Seeing them, each marked with his own emblems, Atri, best of sages, bowed and praised them respectfully with pleasing words."
+  },
+  {
+   "n": 16,
+   "sa": "ततः स विस्मितो विप्रस्तानुवाच कृताञ्जलिः ।\nब्रह्मपुत्रो विनीतात्मा ब्रह्मविष्णुहराभिधान् ॥",
+   "hi": "फिर विस्मित, विनम्र ब्रह्मपुत्र ब्राह्मण ने हाथ जोड़कर ब्रह्मा, विष्णु और हर नाम वालों से कहा।",
+   "en": "Then the astonished Brahmin, Brahma's humble son, joined his hands and said to those named Brahma, Vishnu and Hara:"
+  },
+  {
+   "n": 17,
+   "sa": "हे ब्रह्मन् हे हरे रुद्र पूज्यास्त्रिजगतां मताः ।\nप्रभवश्चेश्वराः सृष्टिरक्षासंहारकारकाः ॥",
+   "hi": "हे ब्रह्मा, हे हरि, हे रुद्र, आप तीनों लोकों के पूज्य माने गए हैं, प्रभु, ईश्वर, सृष्टि, रक्षा और संहार करने वाले हैं।",
+   "en": "Brahma, Hari, Rudra, you are held worthy of worship by the three worlds; you are masters and lords, makers, protectors and destroyers of creation.",
+   "speaker_sa": "अत्रिरुवाच",
+   "speaker_hi": "अत्रि ने कहा",
+   "speaker_en": "Atri said"
+  },
+  {
+   "n": 18,
+   "sa": "एक एव मया ध्यात ईश्वरः पुत्रहेतवे ।\nयः कश्चिदीश्वरः ख्यातो जगतां स्वस्त्रिया सह ॥",
+   "hi": "पुत्र के लिए मैंने एक ही ईश्वर का ध्यान किया था, जो कोई भी अपनी पत्नी सहित जगतों का ईश्वर प्रसिद्ध है।",
+   "en": "For a son I meditated on one Lord alone, whoever is known as Lord of the worlds together with his consort."
+  },
+  {
+   "n": 19,
+   "sa": "यूयं त्रयस्सुराः कस्मादागता वरदर्षभाः ।\nएतन्मे संशयं छित्त्वा ततो दत्तेप्सितं वरम् ॥",
+   "hi": "हे वरदाताओं में श्रेष्ठ, आप तीनों देवता क्यों आए हैं? मेरा यह संशय दूर करके फिर इच्छित वर दीजिए।",
+   "en": "Foremost of boon-givers, why have you three gods come? Resolve this doubt of mine and then grant the boon I desire."
+  },
+  {
+   "n": 20,
+   "sa": "इति श्रुत्वा वचस्तस्य प्रत्यूचुस्ते सुरास्त्रयः ।\nयादृक्कृतस्ते सङ्कल्पस्तथैवाभून्मुनीश्वर ॥",
+   "hi": "उनका यह वचन सुनकर तीनों देवताओं ने उत्तर दिया: हे मुनीश्वर, जैसा तुमने संकल्प किया था वैसा ही हुआ।",
+   "en": "Hearing his words, the three gods answered: Lord of sages, it has turned out just as you resolved."
+  },
+  {
+   "n": 21,
+   "sa": "वयं त्रयो भवेशानाः समाना वरदर्षभाः ।\nअस्मदंशभवास्तस्माद्भविष्यन्ति सुतास्त्रयः ॥",
+   "hi": "हम तीनों ही संसार के ईश्वर, समान और वरदाताओं में श्रेष्ठ हैं; इसलिए हमारे अंशों से तीन पुत्र होंगे,",
+   "en": "We three are the lords of the world, equal and foremost among boon-givers; so from our portions three sons will be born to you,"
+  },
+  {
+   "n": 22,
+   "sa": "विदिता भुवने सर्वे पित्रोः कीर्तिविवर्द्धनाः ।\nइत्युक्त्वा ते त्रयो देवाः स्वधामानि ययुर्मुदा ॥",
+   "hi": "जो संसार में प्रसिद्ध और माता-पिता की कीर्ति बढ़ाने वाले होंगे। ऐसा कहकर वे तीनों देव प्रसन्नता से अपने धामों को गए।",
+   "en": "famed throughout the world and adding to their parents' glory. Having said this, the three gods went happily to their own abodes."
+  },
+  {
+   "n": 23,
+   "sa": "वरं लब्ध्वा मुनिः सोऽथ जगाम स्वाश्रमं मुदा ।\nयुतोऽनुसूयया प्रीतो ब्रह्मानन्दप्रदो मुने ॥",
+   "hi": "हे मुनि, वर पाकर ब्रह्मानंद देने वाले वे मुनि प्रसन्न होकर अनसूया के साथ अपने आश्रम गए।",
+   "en": "Having received the boon, O sage, the sage who gives the bliss of Brahman returned joyfully to his hermitage with Anasuya."
+  },
+  {
+   "n": 24,
+   "sa": "अथ ब्रह्मा हरिः शम्भुरवतेरुः स्त्रियां ततः ।\nपुत्ररूपैः प्रसन्नास्ते नानालीलाप्रकाशकाः ॥",
+   "hi": "फिर प्रसन्न ब्रह्मा, हरि और शम्भु नाना लीलाएँ प्रकट करते हुए पुत्र रूपों में उस स्त्री (अनसूया) से अवतरित हुए।",
+   "en": "Then Brahma, Hari and Shambhu, well pleased, descended through that woman in the form of sons, revealing many kinds of play."
+  },
+  {
+   "n": 25,
+   "sa": "विधेरंशाद्विधुर्जज्ञेऽनसूयायां मुनीश्वरात् ।\nआविर्बभूवोदधितः क्षिप्तो देवैः स एव हि ॥",
+   "hi": "ब्रह्मा के अंश से मुनीश्वर द्वारा अनसूया से चंद्रमा उत्पन्न हुए; वही देवताओं द्वारा (मंथन के समय) समुद्र में डाले जाकर उससे प्रकट हुए।",
+   "en": "From Brahma's portion the Moon was born to Anasuya by the lord of sages; it was he who, cast into the ocean by the gods, emerged from it."
+  },
+  {
+   "n": 26,
+   "sa": "विष्णोरंशात् स्त्रियां तस्यामत्रेर्दत्तो व्यजायत ।\nसंन्यासपद्धतिर्येन वर्द्धिता परमा मुने ॥",
+   "hi": "हे मुनि, विष्णु के अंश से उसी स्त्री से अत्रि के (पुत्र) दत्त उत्पन्न हुए, जिन्होंने संन्यास की परम पद्धति को बढ़ाया।",
+   "en": "From Vishnu's portion Datta was born to Atri by the same woman, O sage, who greatly advanced the supreme path of renunciation."
+  },
+  {
+   "n": 27,
+   "sa": "दुर्वासा मुनिशार्दूलः शिवांशान्मुनिसत्तम ।\nजज्ञे तस्यां स्त्रियामत्रेर्वरधर्मप्रवर्तकः ॥",
+   "hi": "हे मुनिश्रेष्ठ, शिव के अंश से उसी स्त्री से अत्रि के (पुत्र) मुनिश्रेष्ठ दुर्वासा उत्पन्न हुए, जो श्रेष्ठ धर्म के प्रवर्तक थे।",
+   "en": "Best of sages, from Shiva's portion Durvasa, tiger among sages, was born to Atri by that same woman, a promoter of the highest dharma."
+  },
+  {
+   "n": 28,
+   "sa": "भूत्वा रुद्रश्च दुर्वासा ब्रह्मतेजोविवर्द्धनः ।\nचक्रे धर्मपरीक्षां च बहूनां स दयापरः ॥",
+   "hi": "रुद्र (के अंश से) दुर्वासा होकर ब्रह्मतेज बढ़ाने वाले, दयालु उन्होंने बहुत से लोगों के धर्म की परीक्षा की।",
+   "en": "Born of Rudra as Durvasa, increasing Brahmin radiance, compassionate, he tested the dharma of many."
+  },
+  {
+   "n": 29,
+   "sa": "सूर्यवंशे समुत्पन्नो योऽम्बरीषो नृपोऽभवत् ।\nतत्परीक्षामकार्षीत्स तां श‍ृणु त्वं मुनीश्वर ॥",
+   "hi": "हे मुनीश्वर, सूर्यवंश में उत्पन्न जो राजा अंबरीष हुए, उनकी उन्होंने परीक्षा ली; वह सुनो।",
+   "en": "Lord of sages, he tested King Ambarisha, born in the solar dynasty; hear of it."
+  },
+  {
+   "n": 30,
+   "sa": "सोऽम्बरीषो नृपवरः सप्तद्वीपरसापतिः ।\nनियमं हि चकारासावेकादश्यां व्रते दृढम् ॥",
+   "hi": "सात द्वीपों वाली पृथ्वी के स्वामी, राजाओं में श्रेष्ठ उन अंबरीष ने एकादशी व्रत का दृढ़ नियम किया था।",
+   "en": "That Ambarisha, best of kings, lord of the earth of seven continents, had made a firm vow to keep the fast of Ekadashi."
+  },
+  {
+   "n": 31,
+   "sa": "एकादश्या व्रतं कृत्वा द्वादश्यां चैव पारणाम् ।\nकरिष्यामीति सुदृढसङ्कल्पस्तु नराधिपः ॥",
+   "hi": "\"एकादशी का व्रत करके द्वादशी को ही पारण करूँगा\", ऐसा उस राजा का अत्यंत दृढ़ संकल्प था।",
+   "en": "\"I will keep the fast of the eleventh day and break it only on the twelfth\": such was the king's firm resolve."
+  },
+  {
+   "n": 32,
+   "sa": "ज्ञात्वा तन्नियमं तस्य दुर्वासा मुनिसत्तमः ।\nतदन्तिकं गतः शिष्यैर्बहुभिः शङ्करांशजः ॥",
+   "hi": "उनका वह नियम जानकर शंकर के अंश से उत्पन्न मुनिश्रेष्ठ दुर्वासा बहुत से शिष्यों के साथ उनके पास गए।",
+   "en": "Knowing of his vow, Durvasa, best of sages, born of Shankara's portion, went to him with many disciples."
+  },
+  {
+   "n": 33,
+   "sa": "पारणे द्वादशीं स्वल्पां ज्ञात्वा यावत्स भोजनम् ।\nकर्त्तुं व्यवसितस्तावदागतं स न्यमन्त्रयत् ॥",
+   "hi": "पारण के लिए द्वादशी थोड़ी (बची) जानकर जैसे ही वे भोजन करने को उद्यत हुए, वैसे ही उन्होंने आए हुए (दुर्वासा) को निमंत्रित किया।",
+   "en": "Knowing that little of the twelfth day remained for breaking the fast, just as he was about to eat, he invited Durvasa, who had arrived."
+  },
+  {
+   "n": 34,
+   "sa": "ततः स्नानार्थमगमद्दुर्वासाः शिष्यसंयुतः ।\nविलम्बं कृतवांस्तत्र परीक्षार्थं मुनिर्बहु ॥",
+   "hi": "फिर दुर्वासा शिष्यों सहित स्नान के लिए गए और परीक्षा के लिए मुनि ने वहाँ बहुत देर कर दी।",
+   "en": "Then Durvasa went with his disciples to bathe, and to test the king the sage lingered there a long time."
+  },
+  {
+   "n": 35,
+   "sa": "धर्मविघ्नं तदा ज्ञात्वा स नृपः शास्त्रशासनात् ।\nजलं प्राश्यास्थितस्तत्र तदागमनकाङ्क्षया ॥",
+   "hi": "तब धर्म में विघ्न जानकर उस राजा ने शास्त्र के आदेश से जल पीकर उनके आने की प्रतीक्षा में वहीं रहा।",
+   "en": "Then, seeing that his dharma was at risk, the king, following the scriptures, sipped water and waited there for him to come."
+  },
+  {
+   "n": 36,
+   "sa": "एतस्मिन्नन्तरे तत्र दुर्वासा मुनिरागतः ।\nकृताशनं नृपं ज्ञात्वा परीक्षार्थं धृताकृतिः ॥",
+   "hi": "इसी बीच मुनि दुर्वासा वहाँ आए और परीक्षा के लिए (क्रोधी) आकार धारण करके राजा को भोजन किया हुआ जानकर,",
+   "en": "Meanwhile the sage Durvasa arrived and, taking on an angry guise to test him, knowing the king had taken something,"
+  },
+  {
+   "n": 37,
+   "sa": "चुक्रोधाति नृपे तस्मिन्परीक्षार्थं वृषस्य सः ।\nप्रोवाच वचनं तूग्रं स मुनिः शङ्करांशजः ॥",
+   "hi": "धर्म की परीक्षा के लिए शंकर के अंश से उत्पन्न उन मुनि ने उस राजा पर अत्यंत क्रोध करके उग्र वचन कहा।",
+   "en": "that sage, born of Shankara's portion, flew into a rage at the king to test his dharma and spoke harshly."
+  },
+  {
+   "n": 38,
+   "sa": "मां निमन्त्र्य नृपाभोज्य जलं पीतं त्वयाधम ।\nदर्शयामि फलं तस्य दुष्टदण्डधरो ह्यहम् ॥",
+   "hi": "हे नीच राजा, मुझे निमंत्रित करके, मुझे भोजन कराए बिना तुमने जल पी लिया; मैं दुष्टों को दंड देने वाला हूँ; मैं तुम्हें उसका फल दिखाता हूँ।",
+   "en": "Base king, you invited me and then drank water without feeding me; I punish the wicked; I will show you the fruit of this.",
+   "speaker_sa": "दुर्वासा उवाच",
+   "speaker_hi": "दुर्वासा ने कहा",
+   "speaker_en": "Durvasa said"
+  },
+  {
+   "n": 39,
+   "sa": "इत्युक्त्वा क्रोधताम्राक्षो नृपं दग्धुं समुद्यतः ।\nसमुत्तस्थौ द्रुतं चक्रं तत्स्थं रक्षार्थमैश्वरम् ॥",
+   "hi": "ऐसा कहकर क्रोध से लाल आँखों वाले वे राजा को जलाने को उद्यत हुए; तब वहाँ रक्षा के लिए स्थित ईश्वरीय चक्र शीघ्र उठा।",
+   "en": "Saying this, his eyes red with anger, he made ready to burn the king; at once the divine discus stationed there to protect him rose up."
+  },
+  {
+   "n": 40,
+   "sa": "प्रजज्वालाति तं चक्रं मुनिं दग्धुं सुदर्शनम् ।\nशिवरूपं तमज्ञात्वा शिवमायाविमोहितम् ॥",
+   "hi": "शिव की माया से मोहित, उन्हें शिव-रूप न जानकर वह सुदर्शन चक्र मुनि को जलाने के लिए अत्यंत प्रज्वलित हुआ।",
+   "en": "Deluded by Shiva's illusion and not knowing him to be Shiva's form, the Sudarshana discus blazed up fiercely to burn the sage."
+  },
+  {
+   "n": 41,
+   "sa": "एतस्मिन्नन्तरे व्योमवाण्युवाचाशरीरिणी ।\nअम्बरीषं महात्मानं ब्रह्मभक्तं च वैष्णवम् ॥",
+   "hi": "इसी बीच बिना शरीर की आकाशवाणी ने ब्रह्म-भक्त, वैष्णव, महात्मा अंबरीष से कहा।",
+   "en": "Meanwhile a bodiless voice from the sky spoke to the great-souled Ambarisha, devoted to Brahmins and to Vishnu:"
+  },
+  {
+   "n": 42,
+   "sa": "सुदर्शनमिदं चक्रं हरये शम्भुनार्पितम् ।\nशान्तं कुरु प्रज्वलितमद्य दुर्वाससे नृप ॥",
+   "hi": "हे राजा, यह सुदर्शन चक्र शम्भु ने हरि को दिया है; दुर्वासा के लिए जलते इस (चक्र) को आज शांत करो।",
+   "en": "King, this Sudarshana discus was given to Hari by Shambhu; calm it now as it blazes against Durvasa.",
+   "speaker_sa": "व्योमवाण्युवाच",
+   "speaker_hi": "आकाशवाणी ने कहा",
+   "speaker_en": "The voice from the sky said"
+  },
+  {
+   "n": 43,
+   "sa": "दुर्वासायं शिवः साक्षात्स चक्रं हरयेऽर्पितम् ।\nएवं साधारणमुनिं न जानीहि नृपोत्तम ॥",
+   "hi": "ये दुर्वासा साक्षात शिव हैं, जिन्होंने हरि को चक्र दिया; हे श्रेष्ठ राजा, इन्हें साधारण मुनि मत समझो।",
+   "en": "This Durvasa is Shiva himself, who gave the discus to Hari; best of kings, do not take him for an ordinary sage."
+  },
+  {
+   "n": 44,
+   "sa": "तव धर्मपरीक्षार्थमागतोऽयं मुनीश्वरः ।\nशरणं याहि तस्याशु भविष्यत्यन्यथा लयः ॥",
+   "hi": "ये मुनीश्वर तुम्हारे धर्म की परीक्षा के लिए आए हैं; शीघ्र इनकी शरण जाओ, नहीं तो प्रलय होगा।",
+   "en": "This lord of sages has come to test your dharma; go quickly to him for refuge, or there will be ruin."
+  },
+  {
+   "n": 45,
+   "sa": "इत्युक्त्वा च नभोवाणी विरराम मुनीश्वर ।\nअस्तावीत्स हरांशं तमम्बरीषोऽपि चादरात् ॥",
+   "hi": "हे मुनीश्वर, ऐसा कहकर आकाशवाणी चुप हो गई; और अंबरीष ने भी हर के उस अंश की आदर से स्तुति की।",
+   "en": "Having said this, lord of sages, the voice fell silent; and Ambarisha too reverently praised that portion of Hara.",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 46,
+   "sa": "यद्यस्ति दत्तमिष्टं च स्वधर्मो वा स्वनुष्ठितः ।\nकुलं नो विप्रदैवं चेद्धरेरस्त्रं प्रशाम्यतु ॥",
+   "hi": "यदि मैंने दान और यज्ञ किया है, या अपना धर्म भली-भाँति निभाया है, और यदि हमारा कुल ब्राह्मणों को देवता मानता है, तो हरि का अस्त्र शांत हो जाए।",
+   "en": "If I have given gifts and performed sacrifices, or kept my own dharma well, and if our family holds Brahmins as gods, then let Hari's weapon be calmed.",
+   "speaker_sa": "अम्बरीष उवाच",
+   "speaker_hi": "अंबरीष ने कहा",
+   "speaker_en": "Ambarisha said"
+  },
+  {
+   "n": 47,
+   "sa": "यदि नो भगवान्प्रीतो मद्भक्तो भक्तवत्सलः ।\nसुदर्शनमिदं चास्त्रं प्रशाम्यतु विशेषतः ॥",
+   "hi": "यदि भक्तवत्सल भगवान, जिनका मैं भक्त हूँ, हम पर प्रसन्न हैं, तो यह सुदर्शन अस्त्र विशेष रूप से शांत हो जाए।",
+   "en": "If the blessed Lord, tender to devotees, whose devotee I am, is pleased with us, then let this Sudarshana weapon be wholly calmed."
+  },
+  {
+   "n": 48,
+   "sa": "इति स्तुवति रुद्राग्रे शैवं चक्रं सुदर्शनम् ।\nअशाम्यत्सर्वथा ज्ञात्वा तं शिवांशं सुलब्धधीः ॥",
+   "hi": "रुद्र (के अंश) के सामने इस प्रकार स्तुति करने पर, उन्हें शिव का अंश जानकर, बुद्धि पाया हुआ शिव का सुदर्शन चक्र सर्वथा शांत हो गया।",
+   "en": "As he praised thus before Rudra's portion, Shiva's own Sudarshana discus, having come to understanding and knowing him to be Shiva's portion, was entirely stilled.",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 49,
+   "sa": "अथाम्बरीषः स नृपः प्रणनाम च तं मुनिम् ।\nशिवावतारं संज्ञाय स्वपरीक्षार्थमागतम् ॥",
+   "hi": "फिर अपनी परीक्षा के लिए आए उन मुनि को शिव का अवतार जानकर राजा अंबरीष ने उन्हें प्रणाम किया।",
+   "en": "Then King Ambarisha, knowing that the sage who had come to test him was an incarnation of Shiva, bowed to him."
+  },
+  {
+   "n": 50,
+   "sa": "सुप्रसन्नो बभूवाथ स मुनिः शङ्करांशजः ।\nभुक्त्वा तस्मै वरं दत्त्वा स्वाभीष्टं स्वालयं ययौ ॥",
+   "hi": "फिर शंकर के अंश से उत्पन्न वे मुनि अत्यंत प्रसन्न हुए और भोजन करके, उसे इच्छित वर देकर अपने धाम गए।",
+   "en": "Then the sage, born of Shankara's portion, was well pleased; he ate, granted the king the boon he desired and went to his abode."
+  },
+  {
+   "n": 51,
+   "sa": "अम्बरीषपरीक्षायां दुर्वासश्चरितं मुने ।\nप्रोक्तामन्यच्चरित्रं त्वं श‍ृणु तस्य मुनीश्वर ॥",
+   "hi": "हे मुनि, अंबरीष की परीक्षा में दुर्वासा का चरित्र कहा गया; हे मुनीश्वर, अब उनका दूसरा चरित्र सुनो।",
+   "en": "O sage, Durvasa's deed in testing Ambarisha has been told; now, lord of sages, hear another of his deeds."
+  },
+  {
+   "n": 52,
+   "sa": "पुनर्दाशरथेश्चक्रे परीक्षां नियमेन वै ।\nमुनिरूपेण कालेन यः कृतो नियमो मुने ॥",
+   "hi": "फिर उन्होंने दशरथ-पुत्र (राम) के नियम की परीक्षा ली; हे मुनि, (वह नियम) जो मुनि-रूप काल के साथ किया गया था।",
+   "en": "Again he tested the vow of Dasharatha's son, O sage, a vow that Rama had made with Time, who came in the form of a sage."
+  },
+  {
+   "n": 53,
+   "sa": "तदैव मुनिना तेन सौमित्रिः प्रेषितो हठात् ।\nतं तत्याज द्रुतं रामो बन्धुं पणवशान्मुने ॥",
+   "hi": "हे मुनि, तभी उन मुनि ने हठपूर्वक सौमित्रि (लक्ष्मण) को भेज दिया, और राम ने वचन के कारण शीघ्र अपने भाई को त्याग दिया।",
+   "en": "O sage, at that very moment the sage insisted and made Saumitri go in, and Rama, bound by his pledge, at once gave up his brother."
+  },
+  {
+   "n": 54,
+   "sa": "सा कथा विदिता लोके मुनिभिर्बहुधोदिता ।\nनातो मे विस्तरात्प्रोक्ता ज्ञाता यत्सर्वथा बुधैः ॥",
+   "hi": "वह कथा लोक में प्रसिद्ध है और मुनियों ने बहुत प्रकार से कही है; इसलिए मैंने विस्तार से नहीं कही, क्योंकि बुद्धिमान उसे सब प्रकार से जानते हैं।",
+   "en": "That story is well known in the world and has been told by sages in many ways; so I have not told it at length, for the wise know it fully."
+  },
+  {
+   "n": 55,
+   "sa": "नियमं सुदृढं दृष्ट्वा सुप्रसन्नोऽभवन्मुनिः ।\nदुर्वासाः सप्रसन्नात्मा वरं तस्मै प्रदत्तवान् ॥",
+   "hi": "अत्यंत दृढ़ नियम देखकर मुनि दुर्वासा अत्यंत प्रसन्न हुए और प्रसन्न मन से उन्हें वर दिया।",
+   "en": "Seeing his unshakeable vow, the sage Durvasa was well pleased and, with a glad heart, granted him a boon."
+  },
+  {
+   "n": 56,
+   "sa": "श्रीकृष्णनियमस्यापि परीक्षां स चकार ह ।\nतां श‍ृणु त्वं मुनिश्रेष्ठ कथयामि कथां च ताम् ॥",
+   "hi": "उन्होंने श्रीकृष्ण के नियम की भी परीक्षा ली; हे मुनिश्रेष्ठ, वह कथा मैं कहता हूँ, सुनो।",
+   "en": "He also tested Shri Krishna's vow; best of sages, I will tell you that story; listen."
+  },
+  {
+   "n": 57,
+   "sa": "ब्रह्मप्रार्थनया विष्णुर्वसुदेवसुतोऽभवत् ।\nधराभारावतारार्थं साधूनां रक्षणाय च ॥",
+   "hi": "ब्रह्मा की प्रार्थना पर पृथ्वी का भार उतारने और सज्जनों की रक्षा के लिए विष्णु वसुदेव के पुत्र हुए।",
+   "en": "At Brahma's request, to lighten the earth's burden and protect the good, Vishnu was born as Vasudeva's son."
+  },
+  {
+   "n": 58,
+   "sa": "हत्वा दुष्टान्महापापान् ब्रह्मद्रोहकरान्खलान् ।\nररक्ष निखिलान्साधून्ब्राह्मणान्कृष्णनामभाक् ॥",
+   "hi": "कृष्ण नाम वाले उन्होंने ब्राह्मणों से द्रोह करने वाले महापापी दुष्टों को मारकर सब सज्जनों और ब्राह्मणों की रक्षा की।",
+   "en": "Bearing the name Krishna, he killed the wicked, great sinners who harmed Brahmins, and protected all good people and Brahmins."
+  },
+  {
+   "n": 59,
+   "sa": "ब्रह्मभक्तिं चकाराति स कृष्णो वसुदेवजः ।\nनित्यं हि भोजयामास सुरसान्ब्राह्मणान्बहून् ॥",
+   "hi": "वसुदेव से जन्मे उन कृष्ण ने ब्राह्मणों की बहुत भक्ति की और नित्य बहुत से ब्राह्मणों को स्वादिष्ट भोजन कराया।",
+   "en": "That Krishna, born of Vasudeva, was greatly devoted to Brahmins and daily fed many Brahmins with delicious food."
+  },
+  {
+   "n": 60,
+   "sa": "ब्रह्मभक्तो विशेषेण कृष्णश्चेति प्रथामगात् ।\nसन्द्रष्टुकामः स मुनिः कृष्णान्तिकमगान्मुने ॥",
+   "hi": "\"कृष्ण विशेष रूप से ब्राह्मण-भक्त हैं\", यह प्रसिद्धि फैली; हे मुनि, उन्हें देखने की इच्छा से वे मुनि कृष्ण के पास गए।",
+   "en": "His fame spread: \"Krishna is especially devoted to Brahmins\"; wishing to see this for himself, O sage, the sage went to Krishna."
+  },
+  {
+   "n": 61,
+   "sa": "रुक्मिणीसहितं कृष्णं सन्नं कृत्वा रथे स्वयम् ।\nसंयोज्य संस्थितो वाहं सुप्रसन्न उवाह तम् ॥",
+   "hi": "(मुनि ने) रुक्मिणी सहित कृष्ण को स्वयं रथ में जुतवा दिया; वे (कृष्ण) घोड़े की जगह जुतकर अत्यंत प्रसन्न होकर उन्हें ले चले।",
+   "en": "The sage had Krishna, together with Rukmini, yoke themselves to his chariot; standing in the place of the horses, Krishna drew him along most gladly."
+  },
+  {
+   "n": 62,
+   "sa": "मुनी रथात्समुत्तीर्य दृष्ट्वा तां दृढतां पराम् ।\nतस्मै भूत्वा सुप्रसन्नो वज्राङ्गत्ववरं ददौ ॥",
+   "hi": "रथ से उतरकर, उनकी परम दृढ़ता देखकर मुनि अत्यंत प्रसन्न हुए और उन्हें वज्र जैसे अंगों का वर दिया।",
+   "en": "Stepping down from the chariot and seeing his supreme steadfastness, the sage was well pleased and granted him the boon of a body hard as adamant."
+  },
+  {
+   "n": 63,
+   "sa": "द्युनद्यामेकदा स्नानं कुर्वन्नग्नो बभूव ह ।\nलज्जितोऽभून्मुनिश्रेष्ठो दुर्वासाः कौतुकी मुने ॥",
+   "hi": "हे मुनि, एक बार आकाश-गंगा में स्नान करते हुए कौतुकी मुनिश्रेष्ठ दुर्वासा नग्न हो गए और लज्जित हुए।",
+   "en": "O sage, once, while bathing in the heavenly Ganga, the playful Durvasa, best of sages, found himself naked and was ashamed."
+  },
+  {
+   "n": 64,
+   "sa": "तज्ज्ञात्वा द्रौपदी स्नानं कुर्वती तत्र चादरात् ।\nतल्लज्जां छादयामास भिन्नस्वाञ्चलदानतः ॥",
+   "hi": "यह जानकर वहाँ आदर से स्नान करती द्रौपदी ने अपने आँचल का टुकड़ा फाड़कर देकर उनकी लज्जा ढक दी।",
+   "en": "Knowing this, Draupadi, who was bathing there, respectfully tore a strip from the end of her garment and covered his shame."
+  },
+  {
+   "n": 65,
+   "sa": "तदादाय प्रवाहेनागतं स्वनिकटं मुनिः ।\nतेनाच्छाद्य स्वगुह्यं च तस्यै तुष्टो बभूव सः ॥",
+   "hi": "प्रवाह के साथ अपने पास आए उस (टुकड़े) को लेकर, उससे अपना गुप्त अंग ढककर मुनि उस पर प्रसन्न हुए।",
+   "en": "Taking the strip as it floated to him on the current, the sage covered his private parts with it and was pleased with her."
+  },
+  {
+   "n": 66,
+   "sa": "द्रौपद्यै च वरं प्रादात्तदञ्चलविवर्द्धनम् ।\nपाण्डवान्सुखिनश्चक्रे द्रौपदी तद्वरात्पुनः ॥",
+   "hi": "उन्होंने द्रौपदी को उसका आँचल बढ़ने का वर दिया; उस वर से द्रौपदी ने फिर पांडवों को सुखी किया।",
+   "en": "He granted Draupadi the boon that her garment would never run short; by that boon Draupadi later brought happiness to the Pandavas."
+  },
+  {
+   "n": 67,
+   "sa": "हंसडिम्भौ नृपौ कौचित्स्वावमानकरौ खलौ ।\nदत्त्वा निदेशं च हरेर्नाशयामास स प्रभुः ॥",
+   "hi": "अपना अपमान करने वाले हंस और डिंभक नाम के दो दुष्ट राजाओं को उन प्रभु ने हरि को आदेश देकर नष्ट करवा दिया।",
+   "en": "The two wicked kings Hamsa and Dimbhaka, who had insulted him, that mighty sage had destroyed by commanding Hari."
+  },
+  {
+   "n": 68,
+   "sa": "ब्रह्मतेजो विशेषेण स्थापयामास भूतले ।\nसंन्यासपद्धतिं चैव यथाशास्त्रविधिक्रमम् ॥",
+   "hi": "उन्होंने पृथ्वी पर विशेष रूप से ब्रह्मतेज स्थापित किया और शास्त्र की विधि के क्रम से संन्यास-पद्धति भी।",
+   "en": "He firmly established Brahmin radiance on earth, and the path of renunciation in the order laid down by scripture."
+  },
+  {
+   "n": 69,
+   "sa": "बहूनुद्धारयामास सूपदेशं विबोध्य च ।\nज्ञानं दत्त्वा विशेषेण बहून्मुक्तांश्चकार सः ॥",
+   "hi": "उन्होंने उत्तम उपदेश देकर बहुतों का उद्धार किया और विशेष रूप से ज्ञान देकर बहुतों को मुक्त किया।",
+   "en": "He rescued many by his sound teaching, and above all, by giving knowledge, he set many free."
+  },
+  {
+   "n": 70,
+   "sa": "इत्थं चक्रे स दुर्वासा विचित्रं चरितं बहु ।\nधन्यं यशस्यमायुष्यं श‍ृण्वतः सर्वकामदम् ॥",
+   "hi": "इस प्रकार दुर्वासा ने बहुत से विचित्र चरित्र किए; ये धन्य, यश और आयु देने वाले और सुनने वाले की सब कामनाएँ पूरी करने वाले हैं।",
+   "en": "Thus Durvasa did many wondrous deeds; they are blessed, bringing fame and long life and fulfilling every wish of those who hear them."
+  },
+  {
+   "n": 71,
+   "sa": "य इदं श‍ृणुयाद्भक्त्या दुर्वासश्चरितं मुदा ।\nश्रावयेद्वा परान् यश्च स सुखीह परत्र च ॥",
+   "hi": "जो दुर्वासा के इस चरित्र को भक्ति और आनंद से सुनता या दूसरों को सुनाता है, वह यहाँ और परलोक में सुखी होता है।",
+   "en": "Whoever hears this story of Durvasa with devotion and joy, or recites it to others, is happy here and hereafter."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

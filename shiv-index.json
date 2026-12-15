@@ -1735,79 +1735,79 @@
     {
      "n": 10,
      "sa": "नृसिंहचरितवर्णनम्",
-     "title_hi": "नृसिंहचरितवर्णनम्",
-     "title_en": "नृसिंहचरितवर्णनम्",
-     "ready": false
+     "title_hi": "नृसिंह का चरित्र",
+     "title_en": "The Story of Narasimha",
+     "ready": true
     },
     {
      "n": 11,
      "sa": "शरभावतारवर्णनम् १",
-     "title_hi": "शरभावतारवर्णनम् १",
-     "title_en": "शरभावतारवर्णनम् १",
-     "ready": false
+     "title_hi": "शरभ अवतार (१): वीरभद्र और नृसिंह",
+     "title_en": "The Sharabha Incarnation, Part 1: Virabhadra and Narasimha",
+     "ready": true
     },
     {
      "n": 12,
      "sa": "शरभावतारवर्णनम् २",
-     "title_hi": "शरभावतारवर्णनम् २",
-     "title_en": "शरभावतारवर्णनम् २",
-     "ready": false
+     "title_hi": "शरभ अवतार (२)",
+     "title_en": "The Sharabha Incarnation, Part 2",
+     "ready": true
     },
     {
      "n": 13,
      "sa": "गृहपत्यवतारवर्णनम् १",
-     "title_hi": "गृहपत्यवतारवर्णनम् १",
-     "title_en": "गृहपत्यवतारवर्णनम् १",
-     "ready": false
+     "title_hi": "गृहपति अवतार (१)",
+     "title_en": "The Grihapati Incarnation, Part 1",
+     "ready": true
     },
     {
      "n": 14,
      "sa": "गृहपत्यवतारवर्णनम् २",
-     "title_hi": "गृहपत्यवतारवर्णनम् २",
-     "title_en": "गृहपत्यवतारवर्णनम् २",
-     "ready": false
+     "title_hi": "गृहपति अवतार (२): जन्म",
+     "title_en": "The Grihapati Incarnation, Part 2: The Birth",
+     "ready": true
     },
     {
      "n": 15,
      "sa": "गृहपत्यवतारवर्णनम् ३",
-     "title_hi": "गृहपत्यवतारवर्णनम् ३",
-     "title_en": "गृहपत्यवतारवर्णनम् ३",
-     "ready": false
+     "title_hi": "गृहपति अवतार (३): अग्नीश्वर",
+     "title_en": "The Grihapati Incarnation, Part 3: Agnishvara",
+     "ready": true
     },
     {
      "n": 16,
      "sa": "यक्षेश्वरावतारवर्णनम्",
-     "title_hi": "यक्षेश्वरावतारवर्णनम्",
-     "title_en": "यक्षेश्वरावतारवर्णनम्",
-     "ready": false
+     "title_hi": "यक्षेश्वर अवतार",
+     "title_en": "The Yaksheshvara Incarnation",
+     "ready": true
     },
     {
      "n": 17,
      "sa": "शिवदशावतारवर्णनम्",
-     "title_hi": "शिवदशावतारवर्णनम्",
-     "title_en": "शिवदशावतारवर्णनम्",
-     "ready": false
+     "title_hi": "शिव के दस अवतार",
+     "title_en": "Shiva's Ten Incarnations",
+     "ready": true
     },
     {
      "n": 18,
      "sa": "एकादशावतारवर्णनम्",
-     "title_hi": "एकादशावतारवर्णनम्",
-     "title_en": "एकादशावतारवर्णनम्",
-     "ready": false
+     "title_hi": "ग्यारह रुद्र अवतार",
+     "title_en": "The Eleven Rudras",
+     "ready": true
     },
     {
      "n": 19,
      "sa": "दुर्वासश्चरितवर्णनम्",
-     "title_hi": "दुर्वासश्चरितवर्णनम्",
-     "title_en": "दुर्वासश्चरितवर्णनम्",
-     "ready": false
+     "title_hi": "दुर्वासा का चरित्र",
+     "title_en": "The Story of Durvasa",
+     "ready": true
     },
     {
      "n": 20,
      "sa": "हनुमदवतारचरित्रवर्णनम्",
-     "title_hi": "हनुमदवतारचरित्रवर्णनम्",
-     "title_en": "हनुमदवतारचरित्रवर्णनम्",
-     "ready": false
+     "title_hi": "हनुमान अवतार",
+     "title_en": "The Hanuman Incarnation",
+     "ready": true
     },
     {
      "n": 21,
