@@ -1,0 +1,426 @@
+{
+ "chapter": 26,
+ "title_sa": "जलन्धरवधानन्तरदेवीस्तुतिविष्णुमोहविध्वंसवर्णनम्",
+ "title_hi": "विष्णु का मोह-भंग",
+ "title_en": "Vishnu's Delusion Lifted",
+ "summary_hi": "जलंधर-वध के बाद देवता शिव को बताते हैं कि वृंदा के सौंदर्य में मोहित विष्णु उसकी चिता की भस्म लपेटे बैठे हैं। शिव उन्हें मूल-प्रकृति उमा की शरण जाने को कहते हैं। देवताओं की स्तुति पर आकाशवाणी होती है, और गौरी, लक्ष्मी और स्वरा (सरस्वती) प्रकट होकर बीज देती हैं। चिता-भूमि में बोए बीजों से धात्री (आँवला), मालती और तुलसी उगती हैं; उन्हें देखकर विष्णु का शोक मिट जाता है और वे धात्री और तुलसी के साथ वैकुंठ लौट जाते हैं।",
+ "summary_en": "After Jalandhara's death, the gods tell Shiva that Vishnu, bewitched by Vrinda's beauty, sits smeared with the ash of her pyre. Shiva tells them to seek refuge with Uma, primal Nature. When the gods praise her, a voice speaks from the sky, and Gauri, Lakshmi and Svara (Sarasvati) appear and give them seeds. Sown on the ground of the pyre, the seeds grow into the amla tree, the malati jasmine and the tulsi; seeing them, Vishnu forgets his grief and returns to Vaikuntha with the amla and the tulsi.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "ब्रह्मपुत्र नमस्तेऽस्तु धन्यस्त्वं शैवसत्तम ।\nयच्छ्राविता महादिव्या कथेयं शाङ्करी शुभा ॥",
+   "hi": "हे ब्रह्मपुत्र, शैवश्रेष्ठ, आपको नमस्कार, आप धन्य हैं, क्योंकि आपने शंकर की यह महादिव्य, शुभ कथा सुनाई।",
+   "en": "Son of Brahma, best of Shiva's devotees, salutations to you; you are blessed, for you have told this most divine and auspicious story of Shankara.",
+   "speaker_sa": "व्यास उवाच",
+   "speaker_hi": "व्यास ने कहा",
+   "speaker_en": "Vyasa said"
+  },
+  {
+   "n": 2,
+   "sa": "इदानीं ब्रूहि सुप्रीत्या चरितं वैष्णवं मुने ।\nस वृन्दां मोहयित्वा तु किमकार्षीत्कुतो गतः ॥",
+   "hi": "हे मुनि, अब प्रेम से विष्णु का चरित्र बताइए: वृंदा को मोहित करके उन्होंने क्या किया और कहाँ गए?",
+   "en": "Now, sage, gladly tell me the story of Vishnu: having beguiled Vrinda, what did he do and where did he go?"
+  },
+  {
+   "n": 3,
+   "sa": "श‍ृणु व्यास महाप्राज्ञ शैवप्रवर सत्तम ।\nवैष्णवं चरितं शम्भुचरिताढ्यं सुनिर्मलम् ॥",
+   "hi": "हे महाप्राज्ञ, शैवश्रेष्ठ व्यास, शम्भु के चरित्र से भरा विष्णु का निर्मल चरित्र सुनो।",
+   "en": "Listen, wise Vyasa, best of Shiva's devotees, to the pure story of Vishnu, rich with the deeds of Shambhu.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 4,
+   "sa": "मौनीभूतेषु देवेषु ब्रह्मादिषु महेश्वरः ।\nसुप्रसन्नोऽवदच्छम्भुः शरणागतवत्सलः ॥",
+   "hi": "ब्रह्मा आदि देवताओं के मौन हो जाने पर शरणागतवत्सल महेश्वर शम्भु अत्यंत प्रसन्न होकर बोले।",
+   "en": "When Brahma and the gods had fallen silent, Shambhu, the great Lord, lover of those who seek refuge, spoke, well pleased."
+  },
+  {
+   "n": 5,
+   "sa": "ब्रह्मन्देववराः सर्वे भवदर्थे मया हतः ।\nजलन्धरो मदंशोऽपि सत्यं सत्यं वदाम्यहम् ॥",
+   "hi": "हे ब्रह्मा और श्रेष्ठ देवताओ, आप सबके लिए मैंने जलंधर को मारा, यद्यपि वह मेरा अंश था, यह मैं सच-सच कहता हूँ।",
+   "en": "Brahma, best of gods, for all your sakes I have slain Jalandhara, though he was a portion of me; I tell you truly.",
+   "speaker_sa": "शम्भुरुवाच",
+   "speaker_hi": "शम्भु ने कहा",
+   "speaker_en": "Shambhu said"
+  },
+  {
+   "n": 6,
+   "sa": "सुखमापुर्न वा ताताः सत्यं ब्रूतामराः खलु ।\nभवत्कृते हि मे लीला निर्विकारस्य सर्वदा ॥",
+   "hi": "हे तात देवताओ, सच बताओ, तुम्हें सुख मिला या नहीं? विकार-रहित मेरी लीला सदा तुम्हारे लिए ही होती है।",
+   "en": "Dear gods, tell me truly, have you found peace or not? My play, though I am beyond change, is always for your sake."
+  },
+  {
+   "n": 7,
+   "sa": "अथ ब्रह्मादयो देवा हर्षादुत्फुल्ललोचनाः ।\nप्रणम्य शिरसा रुद्रं शशंसुर्विष्णुचेष्टितम् ॥",
+   "hi": "तब हर्ष से खिले नेत्रों वाले ब्रह्मा आदि देवताओं ने सिर झुकाकर रुद्र को प्रणाम करके विष्णु की करनी बताई।",
+   "en": "Then Brahma and the gods, their eyes shining with joy, bowed their heads to Rudra and told him what Vishnu had done.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 8,
+   "sa": "महादेव त्वया देव रक्षिताः शत्रुजाद् भयात् ।\nकिञ्चिदन्यत्समुद्भूतं तत्र किं करवामहै ॥",
+   "hi": "हे महादेव, हे देव, आपने हमें शत्रु से उत्पन्न भय से बचाया; पर कुछ और (संकट) उत्पन्न हुआ है, उसमें हम क्या करें?",
+   "en": "Mahadeva, Lord, you have saved us from the fear our enemy caused; but something else has arisen, and what are we to do about it?",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 9,
+   "sa": "वृन्दा विमोहिता नाथ विष्णुना हि प्रयत्नतः ।\nभस्मीभूता द्रुतं वह्नौ परमां गतिमागता ॥",
+   "hi": "हे नाथ, विष्णु ने यत्नपूर्वक वृंदा को मोहित किया; वह शीघ्र अग्नि में भस्म होकर परम गति को प्राप्त हुई।",
+   "en": "Lord, Vishnu took great pains to beguile Vrinda; she was quickly burned to ash in the fire and reached the supreme goal."
+  },
+  {
+   "n": 10,
+   "sa": "वृन्दालावण्यसम्भ्रान्तो विष्णुस्तिष्ठति मोहितः ।\nतच्चिताभस्मसन्धारी तव मायाविमोहितः ॥",
+   "hi": "वृंदा के सौंदर्य से भ्रमित, आपकी माया से मोहित विष्णु उसकी चिता की भस्म धारण किए (वहीं) बैठे हैं।",
+   "en": "Bewildered by Vrinda's beauty and beguiled by your Maya, Vishnu sits there smeared with the ash of her pyre."
+  },
+  {
+   "n": 11,
+   "sa": "स सिद्धमुनिसङ्घैश्च बोधितोऽस्माभिरादरात् ।\nन बुध्यते हरिः सोऽथ तव मायाविमोहितः ॥",
+   "hi": "सिद्धों, मुनियों के समूहों और हमने आदर से उन्हें समझाया, पर आपकी माया से मोहित वे हरि नहीं समझते।",
+   "en": "The Siddhas, the hosts of sages and we ourselves have tried earnestly to rouse him, but Hari, beguiled by your Maya, will not come to his senses."
+  },
+  {
+   "n": 12,
+   "sa": "कृपां कुरु महेशान विष्णुं बोधय बोधय ।\nत्वदधीनमिदं सर्वं प्राकृतं सचराचरम् ॥",
+   "hi": "हे महेशान, कृपा कीजिए, विष्णु को जगाइए, जगाइए; चर-अचर सहित यह सारा प्राकृत (जगत) आपके अधीन है।",
+   "en": "Great Lord, have mercy; wake Vishnu, wake him; this whole world of nature, moving and unmoving, is in your power."
+  },
+  {
+   "n": 13,
+   "sa": "इत्याकर्ण्य महेशो हि वचनं त्रिदिवौकसाम् ।\nप्रत्युवाच महालीलः स्वच्छन्दस्तान्कृताञ्जलीन् ॥",
+   "hi": "स्वर्गवासियों की यह बात सुनकर महान लीला वाले, स्वतंत्र महेश ने हाथ जोड़े उन (देवताओं) को उत्तर दिया।",
+   "en": "Hearing these words of the dwellers of heaven, the great Lord, mighty in play and wholly free, answered them as they stood with joined hands.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 14,
+   "sa": "हे ब्रह्मन्हे सुराः सर्वे मद्वाक्यं श‍ृणुतादरात् ।\nमोहिनी सर्वलोकानां मम माया दुरत्यया ॥",
+   "hi": "हे ब्रह्मा, हे सब देवताओ, मेरी बात आदर से सुनो: सब लोकों को मोहित करने वाली मेरी माया को पार करना कठिन है।",
+   "en": "Brahma and all you gods, listen carefully to my words: my Maya, which bewilders all the worlds, is hard to cross.",
+   "speaker_sa": "महेश उवाच",
+   "speaker_hi": "महेश ने कहा",
+   "speaker_en": "Mahesha said"
+  },
+  {
+   "n": 15,
+   "sa": "तदधीनं जगत्सर्वं यद्देवासुरमानुषम् ।\nतयैव मोहितो विष्णुः कामाधीनोऽभवद्धरिः ॥",
+   "hi": "देवता, असुर और मनुष्य, सारा जगत उसी के अधीन है; उसी से मोहित होकर विष्णु हरि काम के अधीन हो गए।",
+   "en": "The whole world, gods, demons and men, is under her sway; bewildered by her, Vishnu, Hari, has fallen under the power of desire."
+  },
+  {
+   "n": 16,
+   "sa": "उमाख्या सा महादेवी त्रिदेवजननी परा ।\nमूलप्रकृतिराख्याता सुरामा गिरिजात्मिका ॥",
+   "hi": "उमा नाम की वह महादेवी, तीनों देवों की जननी, परा, मूल-प्रकृति कहलाती है, सुंदर, गिरिजा-स्वरूप।",
+   "en": "She is the great Goddess named Uma, mother of the three gods, the supreme, called primal Nature, the lovely one who is Girija herself."
+  },
+  {
+   "n": 17,
+   "sa": "गच्छध्वं शरणं देवा विष्णुमोहापनुत्तये ।\nशरण्यां मोहिनीं मायां शिवाख्यां सर्वकामदाम् ॥",
+   "hi": "हे देवताओ, विष्णु का मोह दूर करने के लिए शरण देने वाली, मोहिनी, सब कामनाएँ पूरी करने वाली शिवा नाम की माया की शरण में जाओ।",
+   "en": "Gods, to dispel Vishnu's delusion, go for refuge to that Maya named Shiva, giver of refuge, enchantress, granter of every wish."
+  },
+  {
+   "n": 18,
+   "sa": "स्तुतिं कुरुत तस्याश्च मच्छक्तेस्तोषकारिणीम् ।\nसुप्रसन्ना यदि च सा सर्वं कार्यं करिष्यति ॥",
+   "hi": "मेरी शक्ति को संतुष्ट करने वाली उसकी स्तुति करो; यदि वह अत्यंत प्रसन्न हुई, तो सब कार्य कर देगी।",
+   "en": "Sing a hymn to her that will please my Shakti; if she is truly pleased, she will accomplish everything."
+  },
+  {
+   "n": 19,
+   "sa": "इत्युक्त्वा तान्सुरान् शम्भुः पञ्चास्यो भगवान्हरः ।\nअन्तर्दधे द्रुतं व्यास सर्वैश्च स्वगणैः सह ॥",
+   "hi": "हे व्यास, उन देवताओं से ऐसा कहकर पाँच मुखों वाले भगवान शम्भु हर अपने सब गणों के साथ शीघ्र अंतर्धान हो गए।",
+   "en": "Having said this to the gods, O Vyasa, the five-faced Lord Shambhu, Hara, quickly vanished with all his ganas.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 20,
+   "sa": "देवाश्च शासनाच्छम्भोर्ब्रह्माद्या हि सवासवाः ।\nमनसा तुष्टुवुर्मूलप्रकृतिं भक्तवत्सलाम् ॥",
+   "hi": "शम्भु की आज्ञा से इंद्र सहित ब्रह्मा आदि देवताओं ने मन से भक्तवत्सला मूल-प्रकृति की स्तुति की।",
+   "en": "At Shambhu's command Brahma and the gods with Indra praised in their minds primal Nature, lover of devotees."
+  },
+  {
+   "n": 21,
+   "sa": "यदुद्भवाः सत्त्वरजस्तमोगुणाः\nसर्गस्थितिध्वंसविधानकारकाः ।\nयदिच्छया विश्वमिदं भवाभवौ\nतनोति मूलप्रकृतिं नताः स्म ताम् ॥",
+   "hi": "जिनसे सत्त्व, रज और तम गुण उत्पन्न हुए हैं, जो सृष्टि, स्थिति और संहार करने वाले हैं, जिनकी इच्छा से यह विश्व बनता और मिटता है, उन मूल-प्रकृति को हम नमस्कार करते हैं।",
+   "en": "We bow to primal Nature, from whom arise the qualities of goodness, passion and darkness that create, sustain and dissolve, and by whose will this universe comes to be and ceases to be.",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 22,
+   "sa": "पाहि त्रयोविंशगुणान् सुशब्दितान्\nजगत्यशेषे समधिष्ठिता परा ।\nयद्रूपकर्माणि जगत्त्रयोऽपि ते\nविदुर्न मूलप्रकृतिं नताः स्म ताम् ॥",
+   "hi": "हे परा, समस्त जगत में अधिष्ठित, प्रसिद्ध तेईस तत्त्वों की रक्षा कीजिए; जिनके रूप और कर्मों को तीनों लोक नहीं जानते, उन मूल-प्रकृति को हम नमस्कार करते हैं।",
+   "en": "Supreme one, presiding over all the world, protect the twenty-three renowned principles; we bow to primal Nature, whose forms and deeds the three worlds do not know."
+  },
+  {
+   "n": 23,
+   "sa": "यद्भक्तियुक्ताः पुरुषास्तु नित्यं\nदारिद्र्यमोहात्ययसम्भवादीन् ।\nन प्राप्नुवन्त्येव हि भक्तवत्सलां\nसदैव मूलप्रकृतिं नताः स्म ताम् ॥",
+   "hi": "जिनकी भक्ति से युक्त पुरुष कभी दरिद्रता, मोह और विपत्ति आदि नहीं पाते, उन भक्तवत्सला मूल-प्रकृति को हम सदा नमस्कार करते हैं।",
+   "en": "We ever bow to primal Nature, lover of devotees; those devoted to her never meet poverty, delusion, calamity and the like."
+  },
+  {
+   "n": 24,
+   "sa": "कुरु कार्यं महादेवि देवानां नः परेश्वरि ।\nविष्णुमोहं हर शिवे दुर्गे देवि नमोऽस्तु ते ॥",
+   "hi": "हे महादेवी, हे परमेश्वरी, हम देवताओं का कार्य कीजिए; हे शिवे, हे दुर्गे, विष्णु का मोह हरिए; हे देवी, आपको नमस्कार।",
+   "en": "Great Goddess, supreme sovereign, accomplish the work of us gods; Shiva's consort, Durga, take away Vishnu's delusion; Goddess, salutations to you."
+  },
+  {
+   "n": 25,
+   "sa": "जलन्धरस्य शम्भोश्च रणे कैलासवासिनः ।\nप्रवृत्ते तद्वधार्थाय गौरीशासनतः शिवे ॥",
+   "hi": "हे शिवे, कैलासवासी शम्भु और जलंधर का युद्ध छिड़ने पर, उसके वध के लिए गौरी की आज्ञा से,",
+   "en": "Auspicious one, when the battle broke out between Shambhu, dweller on Kailasa, and Jalandhara, to bring about his death, at Gauri's command,"
+  },
+  {
+   "n": 26,
+   "sa": "वृन्दा विमोहिता देवि विष्णुना हि प्रयत्नतः ।\nस्ववृषात्त्याजिता वह्नौ भस्मीभूता गतिं गता ॥",
+   "hi": "हे देवी, विष्णु ने यत्नपूर्वक वृंदा को मोहित किया; अपने धर्म से छुड़ाई गई वह अग्नि में भस्म होकर गति पा गई।",
+   "en": "Goddess, Vishnu took pains to beguile Vrinda; robbed of her dharma, she was burned to ash in the fire and reached her goal."
+  },
+  {
+   "n": 27,
+   "sa": "जलन्धरो हतो युद्धे तद्भयान्मोचिता वयम् ।\nगिरिशेन कृपां कृत्वा भक्तानुग्रहकारिणा ॥",
+   "hi": "भक्तों पर अनुग्रह करने वाले गिरीश ने कृपा करके युद्ध में जलंधर को मारा और उसके भय से हमें छुड़ाया।",
+   "en": "The Lord of the mountain, who favours his devotees, slew Jalandhara in battle out of mercy and freed us from our fear of him."
+  },
+  {
+   "n": 28,
+   "sa": "तदाज्ञया वयं सर्वे शरणं ते समागताः ।\nत्वं हि शम्भुर्युवां देवि भक्तोद्धारपरायणौ ॥",
+   "hi": "उनकी आज्ञा से हम सब आपकी शरण में आए हैं; हे देवी, आप और शम्भु दोनों भक्तों के उद्धार में लगे रहते हैं।",
+   "en": "At his command we have all come to you for refuge; Goddess, you and Shambhu are both ever intent on raising your devotees."
+  },
+  {
+   "n": 29,
+   "sa": "वृन्दालावण्यसम्भ्रान्तो विष्णुस्तिष्ठति तत्र वै ।\nतच्चिताभस्मसन्धारी ज्ञानभ्रष्टो विमोहितः ॥",
+   "hi": "वृंदा के सौंदर्य से भ्रमित, ज्ञान से भ्रष्ट, मोहित विष्णु उसकी चिता की भस्म धारण किए वहीं बैठे हैं।",
+   "en": "Bewildered by Vrinda's beauty, his wisdom lost, beguiled, Vishnu sits there smeared with the ash of her pyre."
+  },
+  {
+   "n": 30,
+   "sa": "संसिद्धसुरसङ्घैश्च बोधितोऽपि महेश्वरि ।\nन बुध्यते हरिः सोऽथ तव मायाविमोहितः ॥",
+   "hi": "हे महेश्वरी, सिद्धों और देवताओं के समूहों के समझाने पर भी आपकी माया से मोहित वे हरि नहीं समझते।",
+   "en": "Great Goddess, though the hosts of Siddhas and gods have tried to rouse him, Hari, beguiled by your Maya, does not come to his senses."
+  },
+  {
+   "n": 31,
+   "sa": "कृपां कुरु महादेवि हरिं बोधय बोधय ।\nयथा स्वलोकं पायात्स सुचित्तः सुरकार्यकृत् ॥",
+   "hi": "हे महादेवी, कृपा कीजिए, हरि को जगाइए, जगाइए, जिससे वे सुचित्त होकर देवताओं का कार्य करते हुए अपने लोक की रक्षा करें।",
+   "en": "Great Goddess, have mercy; wake Hari, wake him, so that, clear of mind, doing the gods' work, he may protect his own world."
+  },
+  {
+   "n": 32,
+   "sa": "इति स्तुवन्तस्ते देवाः तेजोमण्डलमास्थितम् ।\nददृशुर्गगने तत्र ज्वालाव्याप्तदिगन्तरम् ॥",
+   "hi": "ऐसी स्तुति करते हुए देवताओं ने आकाश में दिशाओं को ज्वालाओं से भरता एक तेजोमंडल देखा।",
+   "en": "As they praised her thus, the gods saw in the sky a circle of radiance whose flames filled all the directions."
+  },
+  {
+   "n": 33,
+   "sa": "तन्मध्याद्भारतीं सर्वे ब्रह्माद्याश्च सवासवाः ।\nअमराः शुश्रुवुर्व्यास कामदां व्योमचारिणीम् ॥",
+   "hi": "हे व्यास, उसके बीच से इंद्र सहित ब्रह्मा आदि सब देवताओं ने कामनाएँ पूरी करने वाली, आकाश में विचरने वाली वाणी सुनी।",
+   "en": "From its midst, O Vyasa, Brahma and all the gods with Indra heard a wish-granting voice moving through the sky."
+  },
+  {
+   "n": 34,
+   "sa": "अहमेव त्रिधा भिन्ना तिष्ठामि त्रिविधैर्गुणैः ।\nगौरी लक्ष्मीः सुरा ज्योती रजःसत्त्वतमोगुणैः ॥",
+   "hi": "मैं ही तीन गुणों से तीन रूपों में विभक्त होकर रहती हूँ: रज, सत्त्व और तम गुणों से गौरी, लक्ष्मी और स्वरा (सरस्वती) की ज्योति।",
+   "en": "I alone abide divided into three through the three qualities: through passion, goodness and darkness, as the light of Gauri, Lakshmi and Svara.",
+   "speaker_sa": "आकाशवाण्युवाच",
+   "speaker_hi": "आकाशवाणी ने कहा",
+   "speaker_en": "The voice from the sky said"
+  },
+  {
+   "n": 35,
+   "sa": "तत्र गच्छत यूयं वै तासामन्तिक आदरात् ।\nमदाज्ञया प्रसन्नास्ता विधास्यन्ते तदीप्सितम् ॥",
+   "hi": "तुम आदर से उनके पास जाओ; मेरी आज्ञा से प्रसन्न होकर वे तुम्हारा मनचाहा करेंगी।",
+   "en": "Go to them with reverence; at my command they will be pleased and do what you desire."
+  },
+  {
+   "n": 36,
+   "sa": "श‍ृण्वतामिति तां वाचमन्तर्द्धानमगान्महः ।\nदेवानां विस्मयोत्फुल्लनेत्राणां तत्तदा मुने ॥",
+   "hi": "हे मुनि, उनके सुनते-सुनते वह तेज विस्मय से खिली आँखों वाले देवताओं के सामने तब अंतर्धान हो गया।",
+   "en": "O sage, even as they listened, that radiance vanished before the gods, whose eyes were wide with wonder.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 37,
+   "sa": "ततः सर्वेऽपि ते देवाः श्रुत्वा तद्वाक्यमादरात् ।\nगौरीं लक्ष्मीं सुरां चैव नेमुस्तद्वाक्यचोदिताः ॥",
+   "hi": "तब उस वाणी को आदर से सुनकर, उससे प्रेरित होकर सब देवताओं ने गौरी, लक्ष्मी और स्वरा को नमस्कार किया।",
+   "en": "Then all the gods, having heard those words with reverence and moved by them, bowed to Gauri, Lakshmi and Svara."
+  },
+  {
+   "n": 38,
+   "sa": "तुष्टुवुश्च महाभक्त्या देवीस्ताः सकलाःसुराः ।\nनानाविधाभिर्वाग्भिस्ते ब्रह्माद्या नतमस्तकाः ॥",
+   "hi": "सिर झुकाए ब्रह्मा आदि सब देवताओं ने बड़ी भक्ति से नाना प्रकार की वाणी से उन सब देवियों की स्तुति की।",
+   "en": "With heads bowed, Brahma and all the gods praised all those goddesses with great devotion in many kinds of words."
+  },
+  {
+   "n": 39,
+   "sa": "ततोऽरं व्यास देव्यस्ता आविर्भूताश्च तत्पुरः ।\nमहाद्भुतैः स्वतेजोभिर्भासयन्त्यो दिगन्तरम् ॥",
+   "hi": "हे व्यास, तब शीघ्र ही वे देवियाँ अपने महा-अद्भुत तेज से दिशाओं को प्रकाशित करती हुई उनके सामने प्रकट हुईं।",
+   "en": "Then, O Vyasa, the goddesses quickly appeared before them, lighting up the directions with their wondrous radiance."
+  },
+  {
+   "n": 40,
+   "sa": "अथ ता अमरा दृष्ट्वा सुप्रसन्नेन चेतसा ।\nप्रणम्य तुष्टुवुर्भक्त्या स्वकार्यं च न्यवेदयन् ॥",
+   "hi": "उन्हें देखकर देवताओं ने अत्यंत प्रसन्न मन से प्रणाम करके भक्ति से स्तुति की और अपना कार्य निवेदन किया।",
+   "en": "Seeing them, the gods, with glad hearts, bowed, praised them devoutly and laid their purpose before them."
+  },
+  {
+   "n": 41,
+   "sa": "ततश्चैताः सुरान्दृष्ट्वा प्रणतान्भक्तवत्सलाः ।\nबीजानि प्रददुस्तेभ्यो वाक्यमूचुश्च सादरम् ॥",
+   "hi": "तब भक्तवत्सला उन (देवियों) ने प्रणाम करते देवताओं को देखकर उन्हें बीज दिए और आदर से वचन कहा।",
+   "en": "Then those goddesses, who love their devotees, seeing the gods bow before them, gave them seeds and spoke kindly."
+  },
+  {
+   "n": 42,
+   "sa": "इमानि तत्र बीजानि विष्णुर्यत्रावतिष्ठति ।\nनिर्वपध्वं ततः कार्यं भवतां सिद्धिमेष्यति ॥",
+   "hi": "ये बीज वहाँ बोओ जहाँ विष्णु बैठे हैं; तब तुम्हारा कार्य सिद्ध होगा।",
+   "en": "Sow these seeds where Vishnu is staying; then your purpose will be achieved.",
+   "speaker_sa": "देव्य ऊचुः",
+   "speaker_hi": "देवियों ने कहा",
+   "speaker_en": "The goddesses said"
+  },
+  {
+   "n": 43,
+   "sa": "इत्युक्त्वा तास्ततो देव्योऽन्तर्हिता अभवन्मुने ।\nरुद्रविष्णुविधीनां हि शक्तयस्त्रिगुणात्मिकाः ॥",
+   "hi": "हे मुनि, ऐसा कहकर रुद्र, विष्णु और ब्रह्मा की त्रिगुणात्मक शक्तियाँ, वे देवियाँ अंतर्धान हो गईं।",
+   "en": "O sage, having said this, those goddesses, the threefold powers of Rudra, Vishnu and Brahma, vanished.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 44,
+   "sa": "ततस्तुष्टाः सुराःसर्वे ब्रह्माद्याश्च सवासवाः ।\nतानि बीजानि सङ्गृह्य ययुर्यत्र हरिः स्थितः ॥",
+   "hi": "तब संतुष्ट होकर इंद्र सहित ब्रह्मा आदि सब देवता उन बीजों को लेकर वहाँ गए जहाँ हरि थे।",
+   "en": "Then, well satisfied, Brahma and all the gods with Indra took those seeds and went to where Hari was."
+  },
+  {
+   "n": 45,
+   "sa": "वृन्दाचिताभूमितले चिक्षिपुस्तानि ते सुराः ।\nस्मृत्वा ताः संस्थितास्तत्र शिवशक्त्यंशका मुने ॥",
+   "hi": "हे मुनि, शिव-शक्ति के अंशों वाली उन (देवियों) का स्मरण करके देवताओं ने वे बीज वृंदा की चिता की भूमि पर डाल दिए।",
+   "en": "O sage, remembering those goddesses, portions of Shiva's Shakti, the gods scattered the seeds on the ground of Vrinda's pyre."
+  },
+  {
+   "n": 46,
+   "sa": "निक्षिप्तेभ्यश्च बीजेभ्यो वनस्पत्यस्त्रयोऽभवन् ।\nधात्री च मालती चैव तुलसी च मुनीश्वर ॥",
+   "hi": "हे मुनीश्वर, डाले गए बीजों से तीन वनस्पतियाँ उत्पन्न हुईं: धात्री (आँवला), मालती और तुलसी।",
+   "en": "From the seeds they had sown, chief of sages, three plants sprang up: the dhatri, the malati and the tulsi."
+  },
+  {
+   "n": 47,
+   "sa": "धात्र्युद्भवा स्मृता धात्री माभवा मालती स्मृता ।\nगौरीभवा च तुलसी तमःसत्त्वरजोगुणाः ॥",
+   "hi": "धात्री (सरस्वती) से उत्पन्न धात्री, मा (लक्ष्मी) से उत्पन्न मालती और गौरी से उत्पन्न तुलसी, क्रमशः तम, सत्त्व और रज गुण वाली मानी गईं।",
+   "en": "The dhatri, born of Dhatri, the malati, born of Ma, Lakshmi, and the tulsi, born of Gauri, are held to embody darkness, goodness and passion."
+  },
+  {
+   "n": 48,
+   "sa": "विष्णुर्वनस्पतीर्दृष्ट्वा तदा स्त्रीरूपिणीर्मुने ।\nउदतिष्ठत्तदा तासु रागातिशयविभ्रमः ॥",
+   "hi": "हे मुनि, स्त्री-रूप वाली उन वनस्पतियों को देखकर विष्णु उनके प्रति अत्यधिक राग से विह्वल होकर उठ खड़े हुए।",
+   "en": "Seeing those plants in the form of women, O sage, Vishnu rose up, swept away by intense desire for them."
+  },
+  {
+   "n": 49,
+   "sa": "दृष्ट्वा स याचते मोहात्कामासक्तेन चेतसा ।\nतं चापि तुलसी धात्री रागेणैवावलोकताम् ॥",
+   "hi": "उन्हें देखकर वे मोह से, काम में आसक्त मन से (उनकी) याचना करने लगे; तुलसी और धात्री ने भी उन्हें प्रेम से देखा।",
+   "en": "Seeing them, he begged for them out of infatuation, his mind clinging to desire; and the tulsi and the dhatri too looked upon him with love."
+  },
+  {
+   "n": 50,
+   "sa": "यच्च बीजं पुरा लक्ष्म्या माययैव समर्पितम् ।\nतस्मात्तदुद्भवा नारी तस्मिन्नीर्ष्यापराभवत् ॥",
+   "hi": "पर जो बीज पहले लक्ष्मी ने माया से ही दिया था, उससे उत्पन्न स्त्री (मालती) उनके प्रति ईर्ष्या से भर गई।",
+   "en": "But the woman born of the seed that Lakshmi had given through her Maya was filled with jealousy towards him."
+  },
+  {
+   "n": 51,
+   "sa": "अतः सा बर्बरीत्याख्यामवापातीव गर्हिताम् ।\nधात्रीतुलस्यौ तद्रागात्तस्य प्रीतिप्रदे सदा ॥",
+   "hi": "इसलिए उसने \"बर्बरी\" नाम पाया, जो अत्यंत निंदित है; धात्री और तुलसी अपने प्रेम के कारण सदा उन्हें प्रिय हैं।",
+   "en": "So she came to be called Barbari, a name held in great contempt; the dhatri and the tulsi, because of their love, are ever dear to him."
+  },
+  {
+   "n": 52,
+   "sa": "ततो विस्मृतदुःखोऽसौ विष्णुस्ताभ्यां सहैव तु ।\nवैकुण्ठमगमत्तुष्टः सर्वदेवैर्नमस्कृतः ॥",
+   "hi": "तब अपना दुःख भूलकर, सब देवताओं से नमस्कृत, संतुष्ट विष्णु उन दोनों के साथ वैकुंठ चले गए।",
+   "en": "Then Vishnu, his grief forgotten, saluted by all the gods, went contentedly to Vaikuntha with those two."
+  },
+  {
+   "n": 53,
+   "sa": "कार्तिके मासि विप्रेन्द्र धात्री च तुलसी सदा ।\nसर्वदेवप्रिया ज्ञेया विष्णोश्चैव विशेषतः ॥",
+   "hi": "हे विप्रेंद्र, कार्तिक मास में धात्री और तुलसी को सदा सब देवताओं की, और विशेष रूप से विष्णु की प्रिय जानना चाहिए।",
+   "en": "Chief of Brahmins, in the month of Kartika know the dhatri and the tulsi to be ever dear to all the gods, and above all to Vishnu."
+  },
+  {
+   "n": 54,
+   "sa": "तत्रापि तुलसी धन्यातीव श्रेष्ठा महामुने ।\nत्यक्त्वा गणेशं सर्वेषां प्रीतिदा सर्वकामदा ॥",
+   "hi": "हे महामुनि, उनमें भी तुलसी धन्य और अत्यंत श्रेष्ठ है; गणेश को छोड़कर वह सबको प्रसन्न करने वाली और सब कामनाएँ पूरी करने वाली है।",
+   "en": "And of the two, great sage, the tulsi is blessed and most excellent; except to Ganesha, she is pleasing to all and fulfils every wish."
+  },
+  {
+   "n": 55,
+   "sa": "वैकुण्ठस्थं हरिं दृष्ट्वा ब्रह्मेन्द्राद्याश्च तेऽमराः ।\nनत्वा स्तुत्वा महाविष्णुं स्वस्वधामानि वै ययुः ॥",
+   "hi": "वैकुंठ में स्थित हरि को देखकर ब्रह्मा, इंद्र आदि देवता महाविष्णु को नमस्कार और उनकी स्तुति करके अपने-अपने धाम चले गए।",
+   "en": "Seeing Hari established in Vaikuntha, Brahma, Indra and the other gods bowed to the great Vishnu, praised him and went to their own abodes."
+  },
+  {
+   "n": 56,
+   "sa": "वैकुण्ठोऽपि स्वलोकस्थो भ्रष्टमोहः सुबोधवान् ।\nसुखी चाभून्मुनिश्रेष्ठ पूर्ववत्संस्मरन् शिवम् ॥",
+   "hi": "हे मुनिश्रेष्ठ, अपने लोक में स्थित वैकुंठनाथ भी मोह से मुक्त, सुबुद्ध और सुखी हो गए और पहले की भाँति शिव का स्मरण करने लगे।",
+   "en": "And the Lord of Vaikuntha, back in his own world, freed from delusion and clear of mind, was happy, best of sages, and remembered Shiva as before."
+  },
+  {
+   "n": 57,
+   "sa": "इत्याख्यानमघौघघ्नं सर्वकामप्रदं नृणाम् ।\nसर्वकामविकारघ्नं सर्वविज्ञानवर्द्धनम् ॥",
+   "hi": "यह आख्यान पाप-समूहों का नाश करने वाला, मनुष्यों की सब कामनाएँ पूरी करने वाला, सब कामजनित विकारों को मिटाने वाला और सब ज्ञान बढ़ाने वाला है।",
+   "en": "This tale destroys masses of sin, grants every wish to men, removes all the disturbances that desire brings and increases all knowledge."
+  },
+  {
+   "n": 58,
+   "sa": "य इदं हि पठेन्नित्यं पाठयेद्वापि भक्तिमान् ।\nश‍ृणुयाच्छ्रावयेद्वापि स याति परमां गतिम् ॥",
+   "hi": "जो भक्तिमान इसे नित्य पढ़ता या पढ़वाता है, सुनता या सुनवाता है, वह परम गति को जाता है।",
+   "en": "Whoever, full of devotion, reads this daily or has it read, hears it or has it heard, reaches the supreme goal."
+  },
+  {
+   "n": 59,
+   "sa": "पठित्वा य इदं धीमानाख्यानं परमोत्तमम् ।\nसङ्ग्रामं प्रविशेद्वीरो विजयी स्यान्न संशयः ॥",
+   "hi": "जो बुद्धिमान वीर इस परम उत्तम आख्यान को पढ़कर युद्ध में प्रवेश करता है, वह विजयी होता है, इसमें संशय नहीं।",
+   "en": "The wise warrior who reads this supreme tale and then enters battle will be victorious, without doubt."
+  },
+  {
+   "n": 60,
+   "sa": "विप्रानां ब्रह्मविद्यादं क्षत्रियाणां जयप्रदम् ।\nवैश्यानां सर्वधनदं शूद्राणां सुखदं त्विदम् ॥",
+   "hi": "यह ब्राह्मणों को ब्रह्मविद्या देने वाला, क्षत्रियों को विजय देने वाला, वैश्यों को सब धन देने वाला और शूद्रों को सुख देने वाला है।",
+   "en": "To Brahmins it gives knowledge of Brahman, to Kshatriyas victory, to Vaishyas every kind of wealth and to Shudras happiness."
+  },
+  {
+   "n": 61,
+   "sa": "शम्भुभक्तिप्रदं व्यास सर्वेषां पापनाशनम् ।\nइहलोके परत्रापि सदा सद्गतिदायकम् ॥",
+   "hi": "हे व्यास, यह सबको शम्भु-भक्ति देने वाला, पापों का नाश करने वाला और इस लोक तथा परलोक में सदा सद्गति देने वाला है।",
+   "en": "O Vyasa, it gives all devotion to Shambhu, destroys sin, and always grants a blessed state in this world and the next."
+  }
+ ],
+ "notes": [
+  {
+   "after": 53,
+   "tag": "tradition",
+   "title_hi": "कार्तिक में तुलसी और आँवला",
+   "title_en": "Tulsi and Amla in Kartika",
+   "text_hi": "धात्री आँवले का पेड़ है। कार्तिक मास में तुलसी की पूजा और दीपदान की परंपरा आज भी प्रचलित है, और इसी महीने तुलसी-विवाह मनाया जाता है। कार्तिक शुक्ल नवमी को आँवला नवमी (अक्षय नवमी) पर आँवले के पेड़ की पूजा होती है।",
+   "text_en": "Dhatri is the amla, or Indian gooseberry, tree. Worshipping the tulsi plant and lighting lamps before it in the month of Kartika is still widely practised, and Tulsi Vivah is celebrated in this month. On Amla Navami (Akshaya Navami), the ninth day of Kartika's bright fortnight, the amla tree is worshipped."
+  }
+ ],
+ "folds": []
+}

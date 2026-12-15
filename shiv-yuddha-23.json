@@ -1,0 +1,348 @@
+{
+ "chapter": 23,
+ "title_sa": "जलन्धरवधोपाख्याने वृन्दापातिव्रतभङ्गदेहत्यागवर्णनम्",
+ "title_hi": "वृंदा का पातिव्रत्य-भंग और देह-त्याग",
+ "title_en": "Vrinda's Fidelity Broken",
+ "summary_hi": "विष्णु जलंधर के नगर जाकर वृंदा को बुरे सपने दिखाते हैं। व्याकुल वृंदा वन में भटकती है, जहाँ एक तपस्वी (विष्णु) उसे दो राक्षसों से बचाता है और अपनी माया से जलंधर का कटा सिर और शरीर दिखाता है। वृंदा की प्रार्थना पर वह \"जलंधर\" को जीवित करता है; वृंदा उसे पति मानकर उसके साथ रहती है। सत्य जानकर वृंदा विष्णु को शाप देती है कि उनकी पत्नी को राक्षस हर लेंगे और वे वानरों की सहायता से वन में भटकेंगे; फिर वह अग्नि में प्रवेश कर जाती है और उसका तेज पार्वती में लीन हो जाता है।",
+ "summary_en": "Vishnu goes to Jalandhara's city and sends Vrinda evil dreams. Distraught, Vrinda wanders into a forest, where an ascetic, Vishnu himself, saves her from two Rakshasas and by illusion shows her Jalandhara's severed head and body. At her plea he restores \"Jalandhara\" to life, and Vrinda, taking him for her husband, lives with him. Discovering the truth, Vrinda curses Vishnu: Rakshasas will carry off his wife and he will wander the forest with monkeys for allies. Then she enters the fire, and her radiance merges into Parvati.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "सनत्कुमार सर्वज्ञ वद त्वं वदतां वर ।\nकिमकार्षीद्धरिस्तत्र धर्मं तत्याज सा कथम् ॥",
+   "hi": "हे सर्वज्ञ सनत्कुमार, वक्ताओं में श्रेष्ठ, बताइए कि वहाँ हरि ने क्या किया और उस (वृंदा) ने धर्म कैसे छोड़ा।",
+   "en": "All-knowing Sanatkumara, best of speakers, tell me what Hari did there and how she came to lose her dharma.",
+   "speaker_sa": "व्यास उवाच",
+   "speaker_hi": "व्यास ने कहा",
+   "speaker_en": "Vyasa said"
+  },
+  {
+   "n": 2,
+   "sa": "विष्णुर्जालन्धरं गत्वा दैत्यस्य पुटभेदनम् ॥\nपातिव्रत्यस्य भङ्गाय वृन्दायाश्चाकरोन्मतिम् ॥",
+   "hi": "विष्णु ने दैत्य के नगर जालंधर जाकर वृंदा के पातिव्रत्य को भंग करने का निश्चय किया।",
+   "en": "Vishnu went to the demon's city of Jalandhara and set his mind on breaking Vrinda's fidelity.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 3,
+   "sa": "वृन्दां स दर्शयामास स्वप्नं मायाविनां वरः ।\nस्वयं तन्नगरोद्यानमास्थितोऽद्भुतविग्रहः ॥",
+   "hi": "मायावियों में श्रेष्ठ (विष्णु) ने अद्भुत रूप में स्वयं उस नगर के उद्यान में ठहरकर वृंदा को स्वप्न दिखाया।",
+   "en": "The foremost of illusionists, staying himself in wondrous form in the city's garden, sent Vrinda a dream."
+  },
+  {
+   "n": 4,
+   "sa": "अथ वृन्दा तदा देवी तत्पत्नी निशि सुव्रता ।\nहरेर्मायाप्रभावात्तु दुस्स्वप्नं सा ददर्श ह ॥",
+   "hi": "तब रात में उस (जलंधर) की सुव्रता पत्नी देवी वृंदा ने हरि की माया के प्रभाव से बुरा स्वप्न देखा।",
+   "en": "Then that night Vrinda, his virtuous wife, by the power of Hari's illusion, had an evil dream."
+  },
+  {
+   "n": 5,
+   "sa": "स्वप्नमध्ये हि सा विष्णुमायया प्रददर्श ह ।\nभर्त्तारं महिषारूढं तैलाभ्यक्तं दिगम्बरम् ॥",
+   "hi": "स्वप्न में विष्णु की माया से उसने पति को भैंसे पर सवार, तेल से सना हुआ, नग्न देखा,",
+   "en": "In the dream, by Vishnu's illusion, she saw her husband riding a buffalo, smeared with oil and naked,"
+  },
+  {
+   "n": 6,
+   "sa": "कृष्णप्रसूनभूषाढ्यं क्रव्यादगणसेवितम् ।\nदक्षिणाशां गतं मुण्डं तमसा च वृतं तदा ॥",
+   "hi": "काले फूलों से सजा, मांसभक्षी गणों से सेवित, मुंडित सिर, अंधकार से घिरा, दक्षिण दिशा की ओर जाता हुआ,",
+   "en": "decked with black flowers, attended by flesh-eating hordes, head shaven, wrapped in darkness, going towards the south."
+  },
+  {
+   "n": 7,
+   "sa": "स्वपुरं सागरे मग्नं सहसैवात्मना सह ।\nइत्यादि बहुदुःस्वप्नान्निशान्ते सा ददर्श ह ॥",
+   "hi": "और अपने नगर को अपने सहित अचानक सागर में डूबता हुआ; रात के अंत में उसने ऐसे बहुत से बुरे स्वप्न देखे।",
+   "en": "She saw her city suddenly sink into the ocean with her in it; many such evil dreams she saw towards the end of the night."
+  },
+  {
+   "n": 8,
+   "sa": "ततः प्रबुध्य सा बाला तं स्वप्नं स्वं विचिन्वती ।\nददर्शोदितमादित्यं सच्छिद्रं निष्प्रभं मुहुः ॥",
+   "hi": "तब जागकर वह बाला उस स्वप्न पर विचार करती हुई उगते सूर्य को बार-बार छिद्रयुक्त और कांतिहीन देखने लगी।",
+   "en": "Then, waking and pondering the dream, the young woman saw the rising sun again and again, pierced with holes and without lustre."
+  },
+  {
+   "n": 9,
+   "sa": "तदनिष्टमिदं ज्ञात्वा रुदन्ती भयविह्वला ।\nकुत्रचिन्नाप सा शर्म गोपुराट्टालभूमिषु ॥",
+   "hi": "इसे अनिष्ट जानकर भय से विह्वल होकर रोती हुई उसे गोपुरों, अटारियों और भूमि पर कहीं चैन नहीं मिला।",
+   "en": "Knowing this to be ill-omened, she wept, shaken with fear, and found no peace anywhere, on gate towers, terraces or ground."
+  },
+  {
+   "n": 10,
+   "sa": "ततःसखीद्वययुता नगरोद्यानमागमत् ।\nतत्रापि सा गता बाला न प्राप कुत्रचित्सुखम् ॥",
+   "hi": "तब वह दो सखियों के साथ नगर के उद्यान में आई; वहाँ जाकर भी उस बाला को कहीं सुख नहीं मिला।",
+   "en": "Then she came with two friends to the city garden; but even there the young woman found no comfort."
+  },
+  {
+   "n": 11,
+   "sa": "ततो जलन्धरस्त्री सा निर्विण्णोद्विग्नमानसा ।\nवनाद्वनान्तरं याता नैव वेदात्मना तदा ॥",
+   "hi": "तब उदास और उद्विग्न मन वाली जलंधर की वह स्त्री एक वन से दूसरे वन में चली गई, उसे अपनी सुध भी न रही।",
+   "en": "Then Jalandhara's wife, dejected and anxious, wandered from forest to forest, hardly aware of herself."
+  },
+  {
+   "n": 12,
+   "sa": "भ्रमती सा ततो बाला ददर्शातीव भीषणौ ।\nराक्षसौ सिंहवदनौ दृष्ट्वा दशनभासुरौ ॥",
+   "hi": "भटकती हुई उस बाला ने सिंह जैसे मुख वाले, चमकते दाँतों वाले दो अत्यंत भीषण राक्षस देखे।",
+   "en": "Wandering thus, the young woman saw two terrifying Rakshasas with lions' faces and gleaming teeth."
+  },
+  {
+   "n": 13,
+   "sa": "तौ दृष्ट्वा विह्वलातीव पलायनपरा तदा ।\nददर्श तापसं शान्तं सशिष्यं मौनमास्थितम् ॥",
+   "hi": "उन्हें देखकर अत्यंत व्याकुल होकर भागते हुए उसने शिष्यों के साथ मौन धारण किए एक शांत तपस्वी को देखा।",
+   "en": "Seeing them, panic-stricken, she fled and came upon a calm ascetic with his disciples, keeping silence."
+  },
+  {
+   "n": 14,
+   "sa": "ततस्तत्कण्ठमासाद्य निजां बाहुलतां भयात् ।\nमुने मां रक्ष शरणमागतास्मीत्यभाषत ॥",
+   "hi": "तब भय से उसके गले में अपनी बाहें डालकर वह बोली: हे मुनि, मेरी रक्षा कीजिए, मैं आपकी शरण में आई हूँ।",
+   "en": "Then in her fear she threw her arms around his neck and said: Sage, protect me; I have come to you for refuge."
+  },
+  {
+   "n": 15,
+   "sa": "मुनिस्तां विह्वलां दृष्ट्वा राक्षसानुगतां तदा ।\nहुङ्कारेणैव तौ घोरौ चकार विमुखौ द्रुतम् ॥",
+   "hi": "उसे व्याकुल और राक्षसों से पीछा की जाती देखकर मुनि ने हुंकार मात्र से उन दोनों भयंकर (राक्षसों) को शीघ्र भगा दिया।",
+   "en": "Seeing her distraught and pursued by the Rakshasas, the sage drove off the two terrible creatures at once with a single roar."
+  },
+  {
+   "n": 16,
+   "sa": "तद् हुङ्कारभयत्रस्तौ दृष्ट्वा तौ विमुखौ गतौ ।\nविस्मितातीव दैत्येन्द्रपत्नी साभून्मुने हृदि ॥",
+   "hi": "हे मुनि, उस हुंकार के भय से डरकर उन दोनों को भागते देखकर दैत्येंद्र की पत्नी मन में अत्यंत विस्मित हुई।",
+   "en": "Seeing the two flee in terror of that roar, O sage, the demon lord's wife was astonished in her heart."
+  },
+  {
+   "n": 17,
+   "sa": "ततस्सा मुनिनाथं तं भयान्मुक्ता कृताञ्जलिः ।\nप्रणम्य दण्डवद्भूमौ वृन्दा वचनमब्रवीत् ॥",
+   "hi": "तब भय से मुक्त होकर वृंदा ने हाथ जोड़कर, भूमि पर दंडवत प्रणाम करके उन मुनिनाथ से कहा।",
+   "en": "Then Vrinda, freed from fear, joined her hands, prostrated herself on the ground and said to that lord of sages:"
+  },
+  {
+   "n": 18,
+   "sa": "मुनिनाथ दयासिन्धो परपीडानिवारक ।\nरक्षिताहं त्वया घोराद्भयादस्मात्खलोद्भवात् ॥",
+   "hi": "हे मुनिनाथ, दयासिंधु, दूसरों की पीड़ा दूर करने वाले, आपने मुझे दुष्टों से उत्पन्न इस घोर भय से बचाया।",
+   "en": "Lord of sages, ocean of mercy, remover of others' pain, you have saved me from this dreadful danger from the wicked.",
+   "speaker_sa": "वृन्दोवाच",
+   "speaker_hi": "वृंदा ने कहा",
+   "speaker_en": "Vrinda said"
+  },
+  {
+   "n": 19,
+   "sa": "समर्थः सर्वथा त्वं हि सर्वज्ञोऽपि कृपानिधे ।\nकिञ्चिद्विज्ञप्तुमिच्छामि कृपया तन्निशामय ॥",
+   "hi": "हे कृपानिधि, आप सब प्रकार से समर्थ और सर्वज्ञ हैं। मैं कुछ निवेदन करना चाहती हूँ, कृपा करके सुनिए।",
+   "en": "Treasury of mercy, you are able in every way and all-knowing. I wish to ask something; kindly listen."
+  },
+  {
+   "n": 20,
+   "sa": "जलन्धरो हि मद्भर्त्ता रुद्रं योद्धुं गतः प्रभो ।\nस तत्रास्ते कथं युद्धे तन्मे कथय सुव्रत ॥",
+   "hi": "हे प्रभो, मेरे पति जलंधर रुद्र से युद्ध करने गए हैं। हे सुव्रत, बताइए, वे वहाँ युद्ध में कैसे हैं।",
+   "en": "Lord, my husband Jalandhara has gone to fight Rudra. Man of good vows, tell me how he fares in that battle."
+  },
+  {
+   "n": 21,
+   "sa": "मुनिस्तद्वाक्यमाकर्ण्य मौनं कपटमास्थितः ।\nकर्त्तुं स्वार्थं विधानज्ञः कृपयोर्ध्वमवैक्षत ॥",
+   "hi": "उसकी बात सुनकर, अपना कार्य साधने के लिए कपट से मौन धारण किए, विधान जानने वाले मुनि ने करुणा से ऊपर देखा।",
+   "en": "Hearing her words, the sage, who knew how things are ordained, keeping a deceitful silence to gain his end, looked up as if in pity.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 22,
+   "sa": "तावत्कपीशावायातौ तं प्रणम्याग्रतः स्थितौ ।\nततस्तद्भ्रूलतासंज्ञानियुक्तौ गगनं गतौ ॥",
+   "hi": "तभी दो वानरराज आए और उन्हें प्रणाम करके सामने खड़े हो गए; फिर उनकी भौंहों के संकेत से नियुक्त होकर आकाश में चले गए।",
+   "en": "Just then two monkey chiefs arrived, bowed to him and stood before him; then, directed by a sign of his brows, they rose into the sky."
+  },
+  {
+   "n": 23,
+   "sa": "नीत्वा क्षणार्द्धमागत्य पुनस्तस्याग्रतः स्थितौ ।\nतस्यैव कं कबन्धं च हस्तावास्तां मुनीश्वर ॥",
+   "hi": "हे मुनीश्वर, आधे क्षण में लौटकर वे फिर उनके सामने खड़े हो गए; (उनके हाथों में) उसी (जलंधर) का सिर, धड़ और हाथ थे।",
+   "en": "Returning within half a moment, O chief of sages, they stood before him again, holding the head, the trunk and the hands of that very Jalandhara."
+  },
+  {
+   "n": 24,
+   "sa": "शिरः कबन्धं हस्तौ तौ दृष्ट्वाब्धितनयस्य सा ।\nपपात मूर्च्छिता भूमौ भर्तृव्यसनदुःखिता ॥",
+   "hi": "समुद्र-पुत्र का सिर, धड़ और हाथ देखकर पति की विपत्ति से दुःखी वह मूर्च्छित होकर भूमि पर गिर पड़ी।",
+   "en": "Seeing the head, trunk and hands of the Ocean's son, she fell senseless to the ground, stricken by her husband's fate."
+  },
+  {
+   "n": 25,
+   "sa": "यः पुरा सुखसंवादैर्विनोदयसि मां प्रभो ।\nस कथं न वदस्यद्य वल्लभां मामनागसम् ॥",
+   "hi": "हे प्रभो, जो पहले सुखद बातों से मेरा मन बहलाते थे, वे आज मुझ निर्दोष प्रिया से क्यों नहीं बोलते?",
+   "en": "My lord, you who used to delight me with happy talk, why do you not speak today to me, your innocent beloved?",
+   "speaker_sa": "वृन्दोवाच",
+   "speaker_hi": "वृंदा ने कहा",
+   "speaker_en": "Vrinda said"
+  },
+  {
+   "n": 26,
+   "sa": "येन देवाः सगन्धर्वा निर्जिता विष्णुना सह ।\nकथं स तापसेनाद्य त्रैलोक्यविजयी हतः ॥",
+   "hi": "जिसने विष्णु सहित देवताओं और गंधर्वों को जीत लिया, वह त्रिलोक-विजयी आज एक तपस्वी से कैसे मारा गया?",
+   "en": "How has he who conquered the gods and Gandharvas, Vishnu included, conqueror of the three worlds, been killed today by an ascetic?"
+  },
+  {
+   "n": 27,
+   "sa": "नाङ्गीकृतं हि मे वाक्यं रुद्रतत्त्वमजानता ।\nपरं ब्रह्म शिवश्चेति वदन्त्या दैत्यसत्तम ॥",
+   "hi": "हे दैत्यश्रेष्ठ, रुद्र के तत्त्व को न जानने वाले तुमने मेरी बात नहीं मानी, जब मैंने कहा था कि शिव परब्रह्म हैं।",
+   "en": "Best of demons, not knowing Rudra's true nature, you would not accept my words when I said that Shiva is the Supreme Brahman."
+  },
+  {
+   "n": 28,
+   "sa": "ततस्त्वं हि मया ज्ञातस्तव सेवाप्रभावतः ।\nगर्वितेन त्वया नैव कुसङ्गवशगेन हि ॥",
+   "hi": "तुम्हारी सेवा के प्रभाव से मैंने तुम्हें जान लिया था, (पर) गर्वित और कुसंग के वश में होकर तुमने (मेरी बात) नहीं मानी।",
+   "en": "Through serving you I came to know you, but you, proud and led by bad company, would not listen."
+  },
+  {
+   "n": 29,
+   "sa": "इत्थं प्रभाष्य बहुधा स्वधर्मस्था च तत्प्रिया ।\nविललाप विचित्रं सा हृदयेन विदूयता ॥",
+   "hi": "इस प्रकार बहुत तरह से कहकर, अपने धर्म में स्थित वह प्रिया व्यथित हृदय से तरह-तरह से विलाप करने लगी।",
+   "en": "Saying such things in many ways, that beloved wife, steadfast in her dharma, lamented bitterly with an aching heart."
+  },
+  {
+   "n": 30,
+   "sa": "ततःसा धैर्यमालम्ब्य दुःखोच्छ्वासान्विमुञ्चती ।\nउवाच मुनिवर्यं तं सुप्रणम्य कृताञ्जलिः ॥",
+   "hi": "फिर धैर्य धरकर, दुःख की आहें भरती हुई उसने हाथ जोड़कर, भली-भाँति प्रणाम करके उन मुनिश्रेष्ठ से कहा।",
+   "en": "Then, gathering her courage and heaving sighs of grief, she bowed deeply with joined hands and spoke to that best of sages."
+  },
+  {
+   "n": 31,
+   "sa": "कृपानिधे मुनिश्रेष्ठ परोपकरणादर ।\nमयि कृत्वा कृपां साधो जीवयैनं मम प्रभुम् ॥",
+   "hi": "हे कृपानिधि, मुनिश्रेष्ठ, परोपकार के प्रेमी, हे साधु, मुझ पर कृपा करके मेरे इन स्वामी को जीवित कीजिए।",
+   "en": "Treasury of mercy, best of sages, lover of helping others, good one, take pity on me and bring my lord back to life."
+  },
+  {
+   "n": 32,
+   "sa": "यत्त्वमस्य पुनः शक्तो जीवनाय मतो मम ।\nअतः सञ्जीवयैनं मे प्राणनाथं मुनीश्वर ॥",
+   "hi": "हे मुनीश्वर, मेरे विचार में आप इन्हें फिर जीवित करने में समर्थ हैं; इसलिए मेरे प्राणनाथ को जीवित कीजिए।",
+   "en": "Chief of sages, I believe you are able to bring him back to life; so revive my beloved lord."
+  },
+  {
+   "n": 33,
+   "sa": "इत्युक्त्वा दैत्यपत्नी सा पतिव्रत्यपरायणा ।\nपादयोः पतिता तस्य दुःखश्वासान् विमुञ्चती ॥",
+   "hi": "ऐसा कहकर पातिव्रत्य में लगी वह दैत्य-पत्नी दुःख की आहें भरती हुई उनके चरणों में गिर पड़ी।",
+   "en": "Saying this, the demon's wife, devoted to her husband, fell at his feet, sighing with grief.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 34,
+   "sa": "नायं जीवयितुं शक्तो रुद्रेण निहतो युधि ।\nरुद्रेण निहता युद्धे न जीवन्ति कदाचन ॥",
+   "hi": "यह जीवित नहीं किया जा सकता, युद्ध में रुद्र ने इसे मारा है; रुद्र द्वारा युद्ध में मारे गए कभी जीवित नहीं होते।",
+   "en": "He cannot be revived; Rudra slew him in battle. Those slain by Rudra in battle never come back to life.",
+   "speaker_sa": "मुनिरुवाच",
+   "speaker_hi": "मुनि ने कहा",
+   "speaker_en": "The sage said"
+  },
+  {
+   "n": 35,
+   "sa": "तथापि कृपयाविष्ट एनं सञ्जीवयाम्यहम् ।\nरक्ष्याः शरणगाश्चेति जानन्धर्मं सनातनम् ॥",
+   "hi": "फिर भी करुणा से भरकर, यह सनातन धर्म जानते हुए कि शरणागतों की रक्षा करनी चाहिए, मैं इसे जीवित करता हूँ।",
+   "en": "Yet, moved by compassion and knowing the eternal dharma that those who seek refuge must be protected, I will revive him."
+  },
+  {
+   "n": 36,
+   "sa": "इत्युक्त्वा स मुनिस्तस्या जीवयित्वा पतिं मुने ।\nअन्तर्दधे ततो विष्णुः सर्वमायाविनां वरः ॥",
+   "hi": "हे मुनि, ऐसा कहकर उसके पति को जीवित करके सब मायावियों में श्रेष्ठ वह मुनि, विष्णु, अंतर्धान हो गया।",
+   "en": "Saying this, O sage, and reviving her husband, that sage, Vishnu, foremost of all illusionists, vanished.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 37,
+   "sa": "द्रुतं स जीवितस्तेनोत्थितः सागरनन्दनः ।\nवृन्दामालिङ्ग्य तद्वक्त्रं चुचुम्ब प्रीतमानसः ॥",
+   "hi": "उसके द्वारा जीवित किया गया सागरनंदन तुरंत उठ बैठा और प्रसन्न मन से वृंदा को गले लगाकर उसका मुख चूमने लगा।",
+   "en": "Revived by him, the Ocean's son rose at once and, delighted, embraced Vrinda and kissed her face."
+  },
+  {
+   "n": 38,
+   "sa": "अथ वृन्दापि भर्तारं दृष्ट्वा हर्षितमानसा ।\nजहौ शोकं च निखिलं स्वप्नवद् हृद्यमन्यत ॥",
+   "hi": "तब पति को देखकर हर्षित मन वाली वृंदा ने सारा शोक छोड़ दिया और (सब कुछ) स्वप्न जैसा मनभावन माना।",
+   "en": "Then Vrinda, overjoyed to see her husband, cast off all her grief and took everything that had happened for a dream."
+  },
+  {
+   "n": 39,
+   "sa": "अथ प्रसन्नहृदया सा हि सञ्जातहृच्छया ।\nरेमे तद्वनमध्यस्था तद्युक्ता बहुवासरान् ॥",
+   "hi": "फिर प्रसन्न हृदय और जागृत कामना से वह उस वन के बीच उसके साथ बहुत दिनों तक रमण करती रही।",
+   "en": "Then, her heart glad and desire awakened, she stayed in the midst of that forest and made love with him for many days."
+  },
+  {
+   "n": 40,
+   "sa": "कदाचित्सुरतस्यान्ते दृष्ट्वा विष्णुं तमेव हि ।\nनिर्भर्त्स्य क्रोधसंयुक्ता वृन्दा वचनमब्रवीत् ॥",
+   "hi": "एक बार प्रेम-क्रीड़ा के अंत में उसे विष्णु ही देखकर क्रोध से भरी वृंदा ने धिक्कारते हुए कहा।",
+   "en": "Once, at the end of their love-making, seeing that he was none other than Vishnu, Vrinda, filled with rage, reproached him and said:"
+  },
+  {
+   "n": 41,
+   "sa": "धिक् तदेवं हरे शीलं परदाराभिगामिनः ।\nज्ञातोऽसि त्वं मया सम्यङ्मायी प्रत्यक्षतापसः ॥",
+   "hi": "हे हरि, पराई स्त्री के पास जाने वाले तुम्हारे ऐसे शील को धिक्कार है। मैंने तुम्हें भली-भाँति पहचान लिया, तुम प्रत्यक्ष तपस्वी (बने) मायावी हो।",
+   "en": "Shame on such conduct of yours, Hari, who go to another man's wife. I have seen you clearly for what you are, an illusionist posing as an ascetic.",
+   "speaker_sa": "वृन्दोवाच",
+   "speaker_hi": "वृंदा ने कहा",
+   "speaker_en": "Vrinda said"
+  },
+  {
+   "n": 42,
+   "sa": "इत्युक्त्वा क्रोधमापन्ना दर्शयन्ती स्वतेजसम् ।\nशशाप केशवं व्यास पातिव्रत्यरता च सा ॥",
+   "hi": "हे व्यास, ऐसा कहकर क्रोध में भरी, अपना तेज दिखाती हुई, पातिव्रत्य में लगी उस (वृंदा) ने केशव को शाप दिया।",
+   "en": "O Vyasa, having said this, filled with anger, showing her own radiance, she who was devoted to her husband cursed Keshava.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 43,
+   "sa": "रे महाधम दैत्यारे परधर्मविदूषक ।\nगृह्णीष्व शठ मद्दत्तं शापं सर्वविषोल्बणम् ॥",
+   "hi": "अरे महानीच, दैत्यों के शत्रु, दूसरों के धर्म को दूषित करने वाले, हे शठ, मेरा दिया सब विषों से भी तीव्र यह शाप ग्रहण करो।",
+   "en": "You lowest of the low, enemy of the demons, defiler of another's dharma, deceiver, take this curse I give you, more potent than any poison."
+  },
+  {
+   "n": 44,
+   "sa": "यौ त्वया मायया ख्यातौ स्वकीयौ दर्शितौ मम ।\nतावेव राक्षसौ भूत्वा भार्यां तव हरिष्यतः ॥",
+   "hi": "जिन दोनों को तुमने माया से अपने (सेवक) बताकर मुझे दिखाया, वे ही राक्षस बनकर तुम्हारी पत्नी का हरण करेंगे।",
+   "en": "Those two whom you showed me by illusion and claimed as your own, they themselves will become Rakshasas and carry off your wife."
+  },
+  {
+   "n": 45,
+   "sa": "त्वं चापि भार्यादुःखार्तो वने कपिसहायवान् ।\nभ्रम सर्पेश्वरेणायं यस्ते शिष्यत्वमागतः ॥",
+   "hi": "और तुम भी पत्नी के दुःख से पीड़ित होकर वानरों की सहायता लेकर, अपने शिष्य बने इस सर्पराज के साथ वन में भटकोगे।",
+   "en": "And you too, tormented by grief for your wife, will wander the forest with monkeys for allies, together with this lord of serpents who has become your disciple."
+  },
+  {
+   "n": 46,
+   "sa": "इत्युक्त्वा सा तदा वृन्दा प्रविशद्धव्यवाहनम् ।\nविष्णुना वार्यमाणापि तत्स्थितासक्तचेतसा ॥",
+   "hi": "ऐसा कहकर, विष्णु के रोकने पर भी, उन्हीं (पति) में आसक्त मन वाली वृंदा अग्नि में प्रवेश कर गई।",
+   "en": "Saying this, Vrinda, though Vishnu tried to stop her, entered the fire, her heart still fixed on her husband."
+  },
+  {
+   "n": 47,
+   "sa": "तस्मिन्नवसरे देवा ब्रह्माद्या निखिला मुने ।\nआगताः खे समं दारैः सद्गतिं वै दिदृक्षवः ॥",
+   "hi": "हे मुनि, उस अवसर पर ब्रह्मा आदि सब देवता अपनी पत्नियों के साथ उसकी सद्गति देखने के लिए आकाश में आ गए।",
+   "en": "At that moment, O sage, Brahma and all the gods with their wives gathered in the sky to witness her blessed passing."
+  },
+  {
+   "n": 48,
+   "sa": "अथ दैत्येन्द्रपत्न्यास्तु तज्ज्योतिः परमं महत् ।\nपश्यतां सर्वदेवानामलोकमगमद्द्रुतम् ॥",
+   "hi": "तब सब देवताओं के देखते-देखते दैत्येंद्र की पत्नी की वह परम महान ज्योति शीघ्र (उच्च) लोक को चली गई।",
+   "en": "Then, as all the gods watched, the supreme and mighty light of the demon lord's wife rose swiftly to the higher world."
+  },
+  {
+   "n": 49,
+   "sa": "शिवातनौ विलीनं तद्वृन्दातेजो बभूव ह ।\nआसीज्जयजयारावः खस्थितामरपङ्क्तिषु ॥",
+   "hi": "वृंदा का वह तेज शिवा (पार्वती) के शरीर में लीन हो गया; आकाश में स्थित देवताओं की पंक्तियों में जय-जयकार होने लगी।",
+   "en": "That radiance of Vrinda merged into the body of Shiva's consort; cries of \"Victory, victory!\" rose from the ranks of gods in the sky."
+  },
+  {
+   "n": 50,
+   "sa": "एवं वृन्दा महाराज्ञी कालनेमिसुतोत्तमा ।\nपातिव्रत्यप्रभावाच्च मुक्तिं प्राप परां मुने ॥",
+   "hi": "हे मुनि, इस प्रकार कालनेमि की श्रेष्ठ पुत्री महारानी वृंदा ने पातिव्रत्य के प्रभाव से परम मुक्ति पाई।",
+   "en": "Thus, O sage, the great queen Vrinda, Kalanemi's noble daughter, attained supreme liberation through the power of her fidelity."
+  },
+  {
+   "n": 51,
+   "sa": "ततो हरिस्तामनुसंस्मन्मुहु-\nर्वृन्दाचिताभस्मरजोऽवगुण्ठितः ।\nतत्रैव तस्थौ सुरसिद्धसङ्घकैः\nप्रबोध्यमानोऽपि ययौ न शान्तिम् ॥",
+   "hi": "तब हरि उसका बार-बार स्मरण करते हुए वृंदा की चिता की भस्म और धूल से लिपटे वहीं रहे; देवताओं और सिद्धों के समूहों के समझाने पर भी उन्हें शांति नहीं मिली।",
+   "en": "Then Hari, remembering her again and again, smeared with the ash and dust of Vrinda's pyre, stayed right there; though the hosts of gods and Siddhas tried to console him, he found no peace."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
