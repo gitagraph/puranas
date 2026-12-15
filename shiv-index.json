@@ -1251,44 +1251,44 @@
     {
      "n": 1,
      "sa": "त्रिपुरवर्णनम्",
-     "title_hi": "त्रिपुरवर्णनम्",
-     "title_en": "त्रिपुरवर्णनम्",
-     "ready": false
+     "title_hi": "त्रिपुर का वर्णन",
+     "title_en": "The Three Cities",
+     "ready": true
     },
     {
      "n": 2,
      "sa": "देवस्तुति",
-     "title_hi": "देवस्तुति",
-     "title_en": "देवस्तुति",
-     "ready": false
+     "title_hi": "देवताओं की स्तुति",
+     "title_en": "The Gods' Hymn",
+     "ready": true
     },
     {
      "n": 3,
      "sa": "त्रिपुरवधोपाख्याने भूतत्रिपुरधर्मवर्णनम्",
-     "title_hi": "त्रिपुरवधोपाख्याने भूतत्रिपुरधर्मवर्णनम्",
-     "title_en": "त्रिपुरवधोपाख्याने भूतत्रिपुरधर्मवर्णनम्",
-     "ready": false
+     "title_hi": "यज्ञ से उत्पन्न भूत और त्रिपुर का धर्म",
+     "title_en": "The Spirits from the Fire and Tripura's Dharma",
+     "ready": true
     },
     {
      "n": 4,
      "sa": "सनत्कुमारपाराशर्य संवादे त्रिपुरदीक्षाविधानम्",
-     "title_hi": "सनत्कुमारपाराशर्य संवादे त्रिपुरदीक्षाविधानम्",
-     "title_en": "सनत्कुमारपाराशर्य संवादे त्रिपुरदीक्षाविधानम्",
-     "ready": false
+     "title_hi": "त्रिपुर में दीक्षा",
+     "title_en": "The Initiation of Tripura",
+     "ready": true
     },
     {
      "n": 5,
      "sa": "त्रिपुरमोहनम्",
-     "title_hi": "त्रिपुरमोहनम्",
-     "title_en": "त्रिपुरमोहनम्",
-     "ready": false
+     "title_hi": "त्रिपुर का मोहित होना",
+     "title_en": "Tripura Is Led Astray",
+     "ready": true
     },
     {
      "n": 6,
      "sa": "शिवस्तुतिवर्णनम्",
-     "title_hi": "शिवस्तुतिवर्णनम्",
-     "title_en": "शिवस्तुतिवर्णनम्",
-     "ready": false
+     "title_hi": "शिव की स्तुति",
+     "title_en": "The Gods Praise Shiva",
+     "ready": true
     },
     {
      "n": 7,

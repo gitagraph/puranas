@@ -1,0 +1,423 @@
+{
+ "chapter": 2,
+ "title_sa": "देवस्तुति",
+ "title_hi": "देवताओं की स्तुति",
+ "title_en": "The Gods' Hymn",
+ "summary_hi": "त्रिपुर के असुरों के तेज से पीड़ित देवता ब्रह्मा के पास जाते हैं। ब्रह्मा कहते हैं कि उनके वर से बढ़े असुर उनके हाथों नहीं मरेंगे और देवताओं को शिव से प्रार्थना करने भेजते हैं। देवता शिव की लंबी स्तुति करते हैं, जिसमें हर वर्ग की श्रेष्ठ वस्तु के रूप में शिव को पहचाना गया है, और फिर त्रिपुर के असुरों के अत्याचार का निवेदन करते हैं।",
+ "summary_en": "Scorched by the power of the Tripura demons, the gods go to Brahma. Brahma says the demons, raised by his own boon, cannot die at his hands, and sends the gods to pray to Shiva. The gods sing a long hymn to Shiva, naming him as the best of every kind of thing, and then lay before him the oppression of the Tripura demons.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "ब्रह्मपुत्र महाप्राज्ञ वद मे वदतां वर ।\nततः किमभवद्देवाः कथं च सुखिनोऽभवन् ॥",
+   "hi": "हे ब्रह्मपुत्र, हे महाप्राज्ञ, वक्ताओं में श्रेष्ठ, मुझे बताइए कि फिर क्या हुआ और देवता कैसे सुखी हुए।",
+   "en": "Son of Brahma, wise one, best of speakers, tell me what happened next and how the gods found relief.",
+   "speaker_sa": "व्यास उवाच",
+   "speaker_hi": "व्यास ने कहा",
+   "speaker_en": "Vyasa said"
+  },
+  {
+   "n": 2,
+   "sa": "इत्याकर्ण्य वचस्तस्य व्यासस्यामितधीमतः ।\nसनत्कुमारः प्रोवाच स्मृत्वा शिवपदाम्बुजम् ॥",
+   "hi": "अपरिमित बुद्धि वाले व्यास की यह बात सुनकर सनत्कुमार ने शिव के चरणकमलों का स्मरण करके कहा।",
+   "en": "Hearing these words of Vyasa of boundless intellect, Sanatkumara remembered Shiva's lotus feet and spoke.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 3,
+   "sa": "अथ तत्प्रभया दग्धा देवा हीन्द्रादयस्तथा ।\nसम्मन्त्र्य दुःखिताः सर्वे ब्रह्माणं शरणं ययुः ॥",
+   "hi": "फिर उनके तेज से जले इंद्र आदि सब देवता दुःखी होकर, परामर्श करके ब्रह्मा की शरण में गए।",
+   "en": "Then Indra and all the gods, scorched by their power, took counsel in their distress and went to Brahma for refuge.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 4,
+   "sa": "नत्वा पितामहं प्रीत्या परिक्षिप्याखिलाः सुराः ।\nदुःखं विज्ञापयामासुर्विलोक्यावसरं ततः ॥",
+   "hi": "सब देवताओं ने प्रेम से पितामह को प्रणाम और परिक्रमा करके, अवसर देखकर अपना दुःख निवेदन किया।",
+   "en": "All the gods lovingly bowed to the grandsire, circled him and, finding the right moment, told him their trouble."
+  },
+  {
+   "n": 5,
+   "sa": "धातस्त्रिपुरनाथेन सतारकसुतेन हि ।\nसर्वे प्रतापिता नूनं मयेन त्रिदिवौकसः ॥",
+   "hi": "हे धाता, त्रिपुर के स्वामी, तारक-पुत्रों सहित मय ने निश्चय ही सब स्वर्गवासियों को संतप्त कर दिया है।",
+   "en": "Creator, Maya, lord of the three cities, together with Taraka's sons, has surely tormented all the dwellers of heaven.",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 6,
+   "sa": "अतस्ते शरणं याता दुःखिता हि विधे वयम् ।\nकुरु त्वं तद्वधोपायं सुखिनः स्याम तद्यथा ॥",
+   "hi": "हे विधाता, इसलिए हम दुःखी होकर आपकी शरण आए हैं। उनके वध का उपाय कीजिए, जिससे हम सुखी हों।",
+   "en": "So, Creator, we have come to you in distress for refuge. Devise a way to slay them, that we may be at peace."
+  },
+  {
+   "n": 7,
+   "sa": "इति विज्ञापितो देवैर्विहस्य भवकृद्विधिः ।\nप्रत्युवाचाथ तान्सर्वान्मयतो भीतमानसान् ॥",
+   "hi": "देवताओं के ऐसा निवेदन करने पर संसार के रचयिता विधाता ने हँसकर मय से भयभीत उन सबको उत्तर दिया।",
+   "en": "Thus petitioned by the gods, the Creator, maker of the world, smiled and replied to them all, their minds full of fear of Maya.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 8,
+   "sa": "न भेतव्यं सुरास्तेभ्यो दानवेभ्यो विशेषतः ।\nआचक्षे तद्वधोपायं शिवं शर्वः करिष्यति ॥",
+   "hi": "हे देवताओ, उनसे, विशेषकर उन दानवों से, मत डरो। मैं उनके वध का उपाय बताता हूँ; शर्व (शिव) कल्याण करेंगे।",
+   "en": "Gods, do not fear them, those Danavas least of all. I will tell you how they may be slain; Sharva will bring about your good.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 9,
+   "sa": "मत्तो विवर्धितो दैत्यो वधं मत्तो न चार्हति ।\nतथापि पुण्यं वर्द्धेत नगरे त्रिपुरे पुनः ॥",
+   "hi": "वह दैत्य मुझसे बढ़ा है, इसलिए मेरे हाथों वध के योग्य नहीं; फिर भी त्रिपुर नगर में पुण्य बढ़ता ही जा रहा है।",
+   "en": "That demon was raised up by me, so he is not to be killed by me; moreover, merit keeps growing in the city of Tripura."
+  },
+  {
+   "n": 10,
+   "sa": "शिवं च प्रार्थयध्वं वै सर्वे देवाः सवासवाः ।\nसर्वाधीशः प्रसन्नश्चेत्स वः कार्यं करिष्यति ॥",
+   "hi": "इंद्र सहित तुम सब देवता शिव से प्रार्थना करो। सबके स्वामी यदि प्रसन्न हों, तो वे तुम्हारा कार्य करेंगे।",
+   "en": "All you gods, with Indra, pray to Shiva. If the Lord of all is pleased, he will accomplish your task."
+  },
+  {
+   "n": 11,
+   "sa": "इत्याकर्ण्य विधेर्वाणीं सर्वे देवाः सवासवाः ।\nदुःखितास्ते ययुस्तत्र यत्रास्ते वृषभध्वजः ॥",
+   "hi": "विधाता की यह बात सुनकर इंद्र सहित वे सब दुःखी देवता वहाँ गए, जहाँ वृषभध्वज रहते हैं।",
+   "en": "Hearing the Creator's words, all the troubled gods, with Indra, went to where the bull-bannered Lord dwells.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 12,
+   "sa": "प्रणम्य भक्त्या देवेशं सर्वे प्राञ्जलयस्तदा ।\nतुष्टुवुर्विनतस्कन्धाः शङ्करं लोकशङ्करम् ॥",
+   "hi": "तब सबने भक्तिपूर्वक देवेश को प्रणाम करके, हाथ जोड़कर, कंधे झुकाकर लोक-कल्याणकारी शंकर की स्तुति की।",
+   "en": "Then all bowed to the Lord of gods with devotion and, with folded hands and bowed shoulders, praised Shankara, who brings good to the world."
+  },
+  {
+   "n": 13,
+   "sa": "नमो हिरण्यगर्भाय सर्वसृष्टिविधायिने ।\nनमः स्थितिकृते तुभ्यं विष्णवे प्रभविष्णवे ॥",
+   "hi": "समस्त सृष्टि रचने वाले हिरण्यगर्भ को नमस्कार। पालन करने वाले, समर्थ विष्णु रूप आपको नमस्कार।",
+   "en": "Salutations to the Golden Womb, who creates all things. Salutations to you who sustain, to Vishnu the mighty.",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 14,
+   "sa": "नमो हरस्वरूपाय भूतसंहारकारिणे ।\nनिर्गुणाय नमस्तुभ्यं शिवायामिततेजसे ॥",
+   "hi": "प्राणियों का संहार करने वाले हर-स्वरूप को नमस्कार। हे अपरिमित तेज वाले निर्गुण शिव, आपको नमस्कार।",
+   "en": "Salutations to you in the form of Hara, who withdraws all beings. Salutations to you, Shiva beyond qualities, of boundless radiance."
+  },
+  {
+   "n": 15,
+   "sa": "अवस्थारहितायाथ निर्विकाराय वर्चसे ।\nमहाभूतात्मभूताय निर्लिप्ताय महात्मने ॥",
+   "hi": "अवस्थाओं से रहित, विकार-रहित, तेजस्वरूप, महाभूतों के आत्मा, निर्लिप्त महात्मा को (नमस्कार)।",
+   "en": "To you who are beyond all states, changeless, pure radiance, soul of the great elements, untouched, the great Self."
+  },
+  {
+   "n": 16,
+   "sa": "नमस्ते भूतपतये महाभारसहिष्णवे ।\nतृष्णाहराय निर्वैराकृतये भूरितेजसे ॥",
+   "hi": "भूतों के स्वामी, महान भार सहने वाले, तृष्णा हरने वाले, वैर-रहित रूप वाले, प्रचुर तेज वाले आपको नमस्कार।",
+   "en": "Salutations to you, lord of beings, bearer of great burdens, remover of craving, of a form free from enmity and abundant radiance."
+  },
+  {
+   "n": 17,
+   "sa": "महादैत्यमहारण्यनाशिने दाववह्नये ।\nदैत्यद्रुमकुठाराय नमस्ते शूलपाणये ॥",
+   "hi": "महादैत्य रूपी महावन को नष्ट करने वाली दावाग्नि, दैत्य रूपी वृक्षों के कुठार, शूलपाणि आपको नमस्कार।",
+   "en": "Salutations to you, trident-bearer, forest fire that destroys the great forest of mighty demons, axe to the trees that are the demons."
+  },
+  {
+   "n": 18,
+   "sa": "महादनुजनाशाय नमस्ते परमेश्वर ।\nअम्बिकापतये तुभ्यं नमः सर्वास्त्रधारक ॥",
+   "hi": "हे परमेश्वर, महान दानवों का नाश करने वाले आपको नमस्कार। हे सब अस्त्रों को धारण करने वाले, अंबिकापति आपको नमस्कार।",
+   "en": "Salutations to you, Supreme Lord, destroyer of the great Danavas. Salutations to you, husband of Ambika, bearer of every weapon."
+  },
+  {
+   "n": 19,
+   "sa": "नमस्ते पार्वतीनाथ परमात्मन्महेश्वर ।\nनीलकण्ठाय रुद्राय नमस्ते रुद्ररूपिणे ॥",
+   "hi": "हे पार्वतीनाथ, परमात्मा महेश्वर, आपको नमस्कार। नीलकंठ रुद्र, रुद्र-रूपधारी आपको नमस्कार।",
+   "en": "Salutations to you, lord of Parvati, Supreme Self, great Lord. Salutations to you, blue-throated Rudra, who take the form of the Rudras."
+  },
+  {
+   "n": 20,
+   "sa": "नमो वेदान्तवेद्याय मार्गातीताय ते नमः ।\nनमो गुणस्वरूपाय गुणिने गुणवर्जिते ॥",
+   "hi": "वेदांत से जानने योग्य, सब मार्गों से परे आपको नमस्कार। गुण-स्वरूप, गुणों वाले और गुणों से रहित आपको नमस्कार।",
+   "en": "Salutations to you, known through Vedanta, beyond every path. Salutations to you who are the qualities, possess them, and are free of them."
+  },
+  {
+   "n": 21,
+   "sa": "महादेव नमस्तुभ्यं त्रिलोकीनन्दनाय च ।\nप्रद्युम्नायानिरुद्धाय वासुदेवाय ते नमः ॥",
+   "hi": "हे महादेव, तीनों लोकों को आनंद देने वाले, प्रद्युम्न, अनिरुद्ध और वासुदेव आपको नमस्कार।",
+   "en": "Great God, salutations to you who delight the three worlds; to you as Pradyumna, Aniruddha and Vasudeva, salutations."
+  },
+  {
+   "n": 22,
+   "sa": "सङ्कर्षणाय देवाय नमस्ते कंसनाशिने ।\nचाणूरमर्दिने तुभ्यं दामोदर विषादिने ॥",
+   "hi": "संकर्षण देव, कंस का नाश करने वाले आपको नमस्कार। चाणूर को मारने वाले, विषपान करने वाले दामोदर, आपको (नमस्कार)।",
+   "en": "Salutations to you, divine Sankarshana, slayer of Kamsa; to you, Damodara, crusher of Chanura, drinker of poison."
+  },
+  {
+   "n": 23,
+   "sa": "हृषीकेशाच्युत विभो मृड शङ्कर ते नमः ।\nअधोक्षज गजाराते कामारे विषभक्षण ॥",
+   "hi": "हे हृषीकेश, अच्युत, विभु, मृड, शंकर, आपको नमस्कार। हे अधोक्षज, गजासुर के शत्रु, काम के शत्रु, विष पीने वाले।",
+   "en": "Hrishikesha, Achyuta, all-pervading one, gracious Shankara, salutations to you. Adhokshaja, foe of the elephant demon, foe of Kama, swallower of poison."
+  },
+  {
+   "n": 24,
+   "sa": "नारायणाय देवाय नारायणपराय च ।\nनारायणस्वरूपाय नारायणतनूद्भव ॥",
+   "hi": "नारायण देव, नारायण-परायण, नारायण-स्वरूप, नारायण के शरीर से प्रकट (आपको नमस्कार)।",
+   "en": "To you, divine Narayana, devoted to Narayana, in the form of Narayana, born from Narayana's body."
+  },
+  {
+   "n": 25,
+   "sa": "नमस्ते सर्वरूपाय महानरकहारिणे ।\nपापापहारिणे तुभ्यं नमो वृषभवाहन ॥",
+   "hi": "सर्वरूप, महान नरक हरने वाले आपको नमस्कार। हे वृषभवाहन, पाप हरने वाले आपको नमस्कार।",
+   "en": "Salutations to you who take every form and deliver from great hells. Salutations to you, rider of the bull, remover of sin."
+  },
+  {
+   "n": 26,
+   "sa": "क्षणादिकालरूपाय स्वभक्तबलदायिने ।\nनानारूपाय रूपाय दैत्यचक्रविमर्दिने ॥",
+   "hi": "क्षण आदि काल-रूप, अपने भक्तों को बल देने वाले, नाना रूपों वाले, रूप-स्वरूप, दैत्य-समूह को कुचलने वाले (आपको नमस्कार)।",
+   "en": "To you who are time, from the instant onward, giver of strength to your devotees, of many forms, form itself, crusher of the hosts of demons."
+  },
+  {
+   "n": 27,
+   "sa": "नमो ब्रह्मण्यदेवाय गोब्राह्मणहिताय च ।\nसहस्रमूर्त्तये तुभ्यं सहस्रावयवाय च ॥",
+   "hi": "ब्राह्मणों के हितैषी देव, गौ और ब्राह्मणों के हितकारी, सहस्र मूर्तियों और सहस्र अंगों वाले आपको नमस्कार।",
+   "en": "Salutations to the god who favours Brahmins, who works for the good of cows and Brahmins; to you of a thousand forms and a thousand limbs."
+  },
+  {
+   "n": 28,
+   "sa": "धर्मरूपाय सत्त्वाय नमः सत्त्वात्मने हर ।\nवेदवेद्यस्वरूपाय नमो वेदप्रियाय च ॥",
+   "hi": "हे हर, धर्मरूप, सत्त्व-रूप, सत्त्वात्मा आपको नमस्कार। वेद से जानने योग्य स्वरूप वाले और वेदप्रिय आपको नमस्कार।",
+   "en": "Hara, salutations to you, dharma in form, goodness itself, whose self is goodness. Salutations to you whose nature is known through the Veda, lover of the Veda."
+  },
+  {
+   "n": 29,
+   "sa": "नमो वेदस्वरूपाय वेदवक्त्रे नमो नमः ।\nसदाचाराध्वगम्याय सदाचाराध्वगामिने ॥",
+   "hi": "वेद-स्वरूप को नमस्कार, वेद के वक्ता को बार-बार नमस्कार। सदाचार के मार्ग से प्राप्य और सदाचार के मार्ग पर चलने वाले (आपको)।",
+   "en": "Salutations to you who are the Veda; salutations again and again to the speaker of the Veda. To you, reached by the path of right conduct, who walk that path."
+  },
+  {
+   "n": 30,
+   "sa": "विष्टरश्रवसे तुभ्यं नमः सत्यमयाय च ।\nसत्यप्रियाय सत्याय सत्यगम्याय ते नमः ॥",
+   "hi": "विष्टरश्रवा (विष्णु) आपको और सत्यमय आपको नमस्कार। सत्यप्रिय, सत्य, सत्य से प्राप्य आपको नमस्कार।",
+   "en": "Salutations to you, Vishtarashravas, and to you who are made of truth. Salutations to you who love truth, who are truth, who are reached by truth."
+  },
+  {
+   "n": 31,
+   "sa": "नमस्ते मायिने तुभ्यं मायाधीशाय वै नमः ।\nब्रह्मगाय नमस्तुभ्यं ब्रह्मणे ब्रह्मजाय च ॥",
+   "hi": "मायावी आपको नमस्कार, माया के स्वामी को नमस्कार। ब्रह्म में गति वाले, ब्रह्म और ब्रह्मा के जनक आपको नमस्कार।",
+   "en": "Salutations to you, master of illusion; salutations to the lord of Maya. Salutations to you who move in Brahman, who are Brahman, and who gave birth to Brahma."
+  },
+  {
+   "n": 32,
+   "sa": "तपसे ते नमस्त्वीश तपसा फलदायिने ।\nस्तुत्याय स्तुतये नित्यं स्तुतिसम्प्रीतचेतसे ॥",
+   "hi": "हे ईश, तपरूप और तप से फल देने वाले आपको नमस्कार। स्तुति के योग्य, स्तुति-रूप, स्तुति से प्रसन्न होने वाले आपको (नमस्कार)।",
+   "en": "Lord, salutations to you who are austerity and give its fruit. To you who are worthy of praise, who are praise, whose heart delights in praise."
+  },
+  {
+   "n": 33,
+   "sa": "श्रुत्याचारप्रसन्नाय स्तुत्याचारप्रियाय च ।\nचतुर्विधस्वरूपाय जलस्थलजरूपिणे ॥",
+   "hi": "वेद-आचार से प्रसन्न, स्तुति-आचार के प्रेमी, चार प्रकार के स्वरूप वाले, जल और थल में उत्पन्न रूप वाले (आपको)।",
+   "en": "To you who are pleased by Vedic conduct and love the practice of praise, of fourfold nature, taking forms born in water and on land."
+  },
+  {
+   "n": 34,
+   "sa": "सर्वे देवादयो नाथ श्रेष्ठत्वेन विभूतयः ।\nदेवानामिन्द्ररूपोऽसि ग्रहाणां त्वं रविर्मतः ॥",
+   "hi": "हे नाथ, सब देवता आदि आपकी श्रेष्ठ विभूतियाँ हैं। देवताओं में आप इंद्र हैं, ग्रहों में सूर्य माने जाते हैं।",
+   "en": "Lord, all the gods and others are your foremost manifestations. Among gods you are Indra; among planets you are held to be the Sun."
+  },
+  {
+   "n": 35,
+   "sa": "सत्यलोकोऽसि लोकानां सरितां द्युसरिद्भवान् ।\nश्वेतवर्णोऽसि वर्णानां सरसां मानसं सरः ॥",
+   "hi": "लोकों में आप सत्यलोक हैं, नदियों में आकाशगंगा; रंगों में श्वेत हैं, सरोवरों में मानसरोवर।",
+   "en": "Among worlds you are Satyaloka, among rivers the heavenly Ganga; among colours you are white, among lakes Lake Manasa."
+  },
+  {
+   "n": 36,
+   "sa": "शैलानां गिरिजातातः कामधुक्त्वं च गोषु ह ।\nक्षीरोदधिस्तु सिन्धूनां धातूनां हाटको भवान् ॥",
+   "hi": "पर्वतों में आप गिरिजा के पिता (हिमालय) हैं, गायों में कामधेनु, समुद्रों में क्षीरसागर, धातुओं में सोना।",
+   "en": "Among mountains you are the father of Girija; among cows the wish-granting cow; among oceans the Ocean of Milk; among metals gold."
+  },
+  {
+   "n": 37,
+   "sa": "वर्णानां ब्राह्मणोऽसि त्वं नृणां राजासि शङ्कर ।\nमुक्तिक्षेत्रेषु काशी त्वं तीर्थानां तीर्थराड् भवान् ॥",
+   "hi": "हे शंकर, वर्णों में आप ब्राह्मण हैं, मनुष्यों में राजा; मुक्ति-क्षेत्रों में काशी, तीर्थों में तीर्थराज (प्रयाग)।",
+   "en": "Shankara, among classes you are the Brahmin, among men the king; among fields of liberation Kashi, among pilgrim places the king of tirthas."
+  },
+  {
+   "n": 38,
+   "sa": "उपलेषु समस्तेषु स्फटिकस्त्वं महेश्वर ।\nकमलस्त्वं प्रसूनेषु शैलेषु हिमवांस्तथा ॥",
+   "hi": "हे महेश्वर, सब पत्थरों में आप स्फटिक हैं, फूलों में कमल और पर्वतों में हिमवान।",
+   "en": "Great Lord, among all stones you are crystal, among flowers the lotus, and among mountains Himavan."
+  },
+  {
+   "n": 39,
+   "sa": "भवान्वाग्व्यवहारेषु भार्गवस्त्वं कविष्वपि ।\nपक्षिष्वेवासि शरभः सिंहो हिंस्रेषु सम्मतः ॥",
+   "hi": "वाणी के व्यवहारों में आप (स्वयं) हैं, कवियों में भार्गव (शुक्र); पक्षियों में शरभ और हिंसक पशुओं में सिंह माने जाते हैं।",
+   "en": "Among forms of speech you are speech itself, among poets Bhargava; among birds you are the Sharabha, among beasts of prey the lion."
+  },
+  {
+   "n": 40,
+   "sa": "शालग्रामशिला च त्वं शिलासु वृषभध्वज ।\nपूज्यरूपेषु सर्वेषु नर्मदालिङ्गमेव हि ॥",
+   "hi": "हे वृषभध्वज, शिलाओं में आप शालग्राम-शिला हैं, और सब पूज्य रूपों में नर्मदा-लिंग ही हैं।",
+   "en": "Bull-bannered Lord, among stones you are the Shalagrama stone, and among all forms worthy of worship the Narmada linga."
+  },
+  {
+   "n": 41,
+   "sa": "नन्दीश्वरोऽसि पशुषु वृषभः परमेश्वर ।\nवेदेषूपनिषद्रूपी यज्वनां शीतभानुमान् ॥",
+   "hi": "हे परमेश्वर, पशुओं में आप नंदीश्वर वृषभ हैं, वेदों में उपनिषद् रूप, यज्ञ करने वालों में चंद्रमा।",
+   "en": "Supreme Lord, among animals you are the bull Nandishvara; among the Vedas the Upanishads; among sacrificers the moon."
+  },
+  {
+   "n": 42,
+   "sa": "प्रतापिनां पावकस्त्वं शैवानामच्युतो भवान् ।\nभारतं त्वं पुराणानां मकारोऽस्यक्षरेषु च ॥",
+   "hi": "तेजस्वियों में आप अग्नि हैं, शैवों में अच्युत (विष्णु); पुराणों में भारत, अक्षरों में मकार।",
+   "en": "Among the blazing you are fire, among devotees of Shiva Achyuta; among ancient lore the Bharata, among letters the syllable \"ma\"."
+  },
+  {
+   "n": 43,
+   "sa": "प्रणवो बीजमन्त्राणां दारुणानां विषं भवान् ।\nव्योमव्याप्तिमतां त्वं वै परमात्मासि चात्मनाम् ॥",
+   "hi": "बीज-मंत्रों में प्रणव, भयंकर वस्तुओं में विष; व्याप्त होने वालों में आकाश, आत्माओं में परमात्मा आप ही हैं।",
+   "en": "Among seed mantras you are Om, among dreadful things poison; among all-pervaders space, among selves the Supreme Self."
+  },
+  {
+   "n": 44,
+   "sa": "इन्द्रियाणां मनश्च त्वं दानानामभयं भवान् ।\nपावनानां जलं चासि जीवनानां तथामृतम् ॥",
+   "hi": "इंद्रियों में मन, दानों में अभय-दान आप हैं; पवित्र करने वालों में जल और जीवनदायकों में अमृत।",
+   "en": "Among the senses you are the mind, among gifts the gift of fearlessness; among purifiers water, among life-givers nectar."
+  },
+  {
+   "n": 45,
+   "sa": "लाभानां पुत्रलाभोऽसि वायुर्वेगवतामसि ।\nनित्यकर्मसु सर्वेषु सन्ध्योपास्तिर्भवान्मतः ॥",
+   "hi": "लाभों में पुत्र-लाभ, वेगवानों में वायु आप हैं; सब नित्य कर्मों में संध्या-उपासना माने जाते हैं।",
+   "en": "Among gains you are the gain of a son, among the swift the wind; among daily duties you are held to be the twilight worship."
+  },
+  {
+   "n": 46,
+   "sa": "क्रतूनामश्वमेधोऽसि युगानां प्रथमो युगः ।\nपुष्यस्त्वं सर्वधिष्ण्यानाममावास्या तिथिष्वसि ॥",
+   "hi": "यज्ञों में अश्वमेध, युगों में प्रथम युग (सत्ययुग); सब नक्षत्रों में पुष्य, तिथियों में अमावस्या आप हैं।",
+   "en": "Among sacrifices you are the horse sacrifice, among ages the first age; among all stars Pushya, among lunar days the new moon."
+  },
+  {
+   "n": 47,
+   "sa": "सर्वर्तुषु वसन्तस्त्वं सर्वपर्वसु सङ्क्रमः ।\nकुशोऽसि तृणजातीनां स्थूलवृक्षेषु वै वटः ॥",
+   "hi": "सब ऋतुओं में वसंत, सब पर्वों में संक्रांति; तृण-जातियों में कुश और विशाल वृक्षों में वट आप हैं।",
+   "en": "Among seasons you are spring, among festivals the sun's passage into a new sign; among grasses kusha, among great trees the banyan."
+  },
+  {
+   "n": 48,
+   "sa": "योगेषु च व्यतीपातःसोमवल्ली लतासु च ।\nबुद्धीनां धर्मबुद्धिस्त्वं कलत्रं सुहृदां भवान् ॥",
+   "hi": "योगों में व्यतीपात, लताओं में सोमलता; बुद्धियों में धर्म-बुद्धि और हितैषियों में पत्नी आप हैं।",
+   "en": "Among astrological yogas you are Vyatipata, among creepers the soma vine; among kinds of understanding the sense of dharma, among dear ones the wife."
+  },
+  {
+   "n": 49,
+   "sa": "साधकानां शुचीनां त्वं प्राणायामो महेश्वर ।\nज्योतिर्लिङ्गेषु सर्वेषु भवान् विश्वेश्वरो मतः ॥",
+   "hi": "हे महेश्वर, पवित्र साधकों में आप प्राणायाम हैं; सब ज्योतिर्लिंगों में आप विश्वेश्वर माने जाते हैं।",
+   "en": "Great Lord, among the practices of pure seekers you are breath control; among all the Jyotirlingas you are held to be Vishveshvara."
+  },
+  {
+   "n": 50,
+   "sa": "धर्मस्त्वं सर्वबन्धूनामाश्रमाणां परो भवान् ।\nमोक्षस्त्वं सर्ववर्गेषु रुद्राणां नीललोहितः ॥",
+   "hi": "सब बंधुओं में आप धर्म हैं, आश्रमों में सर्वश्रेष्ठ (संन्यास); सब पुरुषार्थों में मोक्ष, रुद्रों में नीललोहित।",
+   "en": "Among all kin you are dharma, among the stages of life the highest; among the aims of life liberation, among the Rudras Nilalohita."
+  },
+  {
+   "n": 51,
+   "sa": "आदित्यानां वासुदेवो हनूमान्वानरेषु च ।\nयज्ञानां जपयज्ञोऽसि रामः शस्त्रभृतां भवान् ॥",
+   "hi": "आदित्यों में वासुदेव, वानरों में हनुमान; यज्ञों में जप-यज्ञ और शस्त्रधारियों में राम आप हैं।",
+   "en": "Among the Adityas you are Vasudeva, among monkeys Hanuman; among sacrifices the sacrifice of japa, among bearers of arms Rama."
+  },
+  {
+   "n": 52,
+   "sa": "गन्धर्वाणां चित्ररथो वसूनां पावको ध्रुवम् ।\nमासानामधिमासस्त्वं व्रतानां त्वं चतुर्दशी ॥",
+   "hi": "गंधर्वों में चित्ररथ, वसुओं में निश्चय ही अग्नि; महीनों में अधिमास और व्रतों में चतुर्दशी आप हैं।",
+   "en": "Among Gandharvas you are Chitraratha, among the Vasus surely Fire; among months the intercalary month, among vows the fourteenth day."
+  },
+  {
+   "n": 53,
+   "sa": "ऐरावतो गजेन्द्राणां सिद्धानां कपिलो मतः ।\nअनन्तस्त्वं हि नागानां पितॄणामर्यमा भवान् ॥",
+   "hi": "गजराजों में ऐरावत, सिद्धों में कपिल माने जाते हैं; नागों में अनंत और पितरों में अर्यमा आप हैं।",
+   "en": "Among lordly elephants you are Airavata, among Siddhas Kapila; among serpents Ananta, among the ancestors Aryaman."
+  },
+  {
+   "n": 54,
+   "sa": "कालः कलयतां च त्वं दैत्यानां बलिरेव च ।\nकिं बहूक्तेन देवेश सर्वं विष्टभ्य वै जगत् ॥",
+   "hi": "गणना करने वालों में काल, दैत्यों में बलि आप ही हैं। हे देवेश, अधिक कहने से क्या? सारे जगत को धारण करके,",
+   "en": "Among reckoners you are Time, among demons Bali. What need of more words, Lord of gods? Pervading the whole world,"
+  },
+  {
+   "n": 55,
+   "sa": "एकांशेन स्थितस्त्वं हि बहिःस्थोऽन्वित एव च ॥",
+   "hi": "आप एक अंश से स्थित हैं, और बाहर रहकर भी उसमें व्याप्त हैं।",
+   "en": "you abide in it with a single portion, standing outside it and yet within it."
+  },
+  {
+   "n": 56,
+   "sa": "इति स्तुत्वा सुराः सर्वे महादेवं वृषध्वजम् ।\nस्तोत्रैर्नानाविधैर्दिव्यैः शूलिनं परमेश्वरम् ॥",
+   "hi": "इस प्रकार सब देवताओं ने नाना प्रकार के दिव्य स्तोत्रों से वृषध्वज, शूलधारी परमेश्वर महादेव की स्तुति करके,",
+   "en": "Having thus praised Mahadeva of the bull banner, the trident-bearing Supreme Lord, with many kinds of divine hymns,",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 57,
+   "sa": "प्रत्यूचुः प्रस्तुतं दीनाः स्वार्थं स्वार्थविचक्षणाः ।\nवासवाद्या नतस्कन्धाः कृताञ्जलिपुटा मुने ॥",
+   "hi": "हे मुनि, अपना कार्य समझने वाले इंद्र आदि ने दीन होकर, कंधे झुकाकर, हाथ जोड़कर अपनी बात कही।",
+   "en": "O sage, Indra and the others, wise in their own cause, downcast, with bowed shoulders and folded hands, put forward their plea."
+  },
+  {
+   "n": 58,
+   "sa": "पराजिता महादेव भ्रातृभ्यां सहितेन तु ।\nभगवंस्तारकोत्पन्नैः सर्वे देवाः सवासवाः ॥",
+   "hi": "हे भगवन् महादेव, तारक से उत्पन्न (पुत्र) ने अपने दोनों भाइयों के साथ इंद्र सहित सब देवताओं को हरा दिया है।",
+   "en": "Lord Mahadeva, the son born of Taraka, with his two brothers, has defeated all the gods along with Indra.",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 59,
+   "sa": "त्रैलोक्यं स्ववशं नीतं तथा च मुनिसत्तमाः ।\nविध्वस्ताः सर्वसंसिद्धाः सर्वमुत्सादितं जगत् ॥",
+   "hi": "उन्होंने त्रिलोक को अपने वश में कर लिया है; श्रेष्ठ मुनि और सब सिद्ध नष्ट कर दिए गए और सारा जगत उजाड़ दिया गया।",
+   "en": "They have brought the three worlds under their sway; the great sages and all the perfected ones are ruined and the whole world laid waste."
+  },
+  {
+   "n": 60,
+   "sa": "यज्ञभागान्समग्राँस्तु स्वयं गृह्णाति दारुणः ।\nप्रवर्तितो ह्यधर्मस्तैरृषीणां च निवारितः ॥",
+   "hi": "वह क्रूर स्वयं यज्ञ के सब भाग ले लेता है; उन्होंने अधर्म चला दिया है और ऋषियों का (धर्म) रोक दिया है।",
+   "en": "That cruel one takes all the shares of the sacrifice himself; they have set adharma in motion and stopped the sages' rites."
+  },
+  {
+   "n": 61,
+   "sa": "अवध्याः सर्वभूतानां नियतं तारकात्मजाः ।\nतदिच्छया प्रकुर्वन्ति सर्वे कर्माणि शङ्कर ॥",
+   "hi": "हे शंकर, तारक के पुत्र निश्चय ही सब प्राणियों से अवध्य हैं; वे सब काम अपनी इच्छा से करते हैं।",
+   "en": "Shankara, the sons of Taraka are surely unslayable by any creature; they do everything as they please."
+  },
+  {
+   "n": 62,
+   "sa": "यावन्न क्षीयते दैत्यैर्घोरैस्त्रिपुरवासिभिः ।\nतावद्विधीयतां नीतिर्यया संरक्ष्यते जगत् ॥",
+   "hi": "जब तक त्रिपुर में रहने वाले भयंकर दैत्य (जगत को) नष्ट न कर दें, तब तक कोई ऐसी नीति कीजिए जिससे जगत की रक्षा हो।",
+   "en": "Before the fearsome demons who live in Tripura destroy the world, devise some plan by which the world may be saved."
+  },
+  {
+   "n": 63,
+   "sa": "इत्याकर्ण्य वचस्तेषामिन्द्रादीनां दिवौकसाम् ।\nशिवः सम्भाषमाणानां प्रतिवाक्यमुवाच सः ॥",
+   "hi": "इंद्र आदि स्वर्गवासियों की यह बात सुनकर शिव ने बोलने वालों को उत्तर दिया।",
+   "en": "Hearing these words of Indra and the other dwellers of heaven, Shiva answered them.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

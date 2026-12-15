@@ -1,0 +1,375 @@
+{
+ "chapter": 6,
+ "title_sa": "शिवस्तुतिवर्णनम्",
+ "title_hi": "शिव की स्तुति",
+ "title_en": "The Gods Praise Shiva",
+ "summary_hi": "त्रिपुर के धर्म-भ्रष्ट हो जाने पर विष्णु, ब्रह्मा और देवता कैलास जाकर शिव की स्तुति करते हैं। शिव कहते हैं कि वे असुर उनके भक्त थे, अतः उन्हें कोई और मारे; ब्रह्मा तर्क देते हैं कि शिव सम्राट हैं और धर्म-त्यागी कंटकों का नाश उनका राजधर्म है। शिव कहते हैं कि उनके पास उपयुक्त रथ, सारथी और धनुष-बाण नहीं हैं; देवता स्वयं ये सब बनने को तैयार हो जाते हैं।",
+ "summary_en": "With Tripura fallen from dharma, Vishnu, Brahma and the gods go to Kailasa and praise Shiva. Shiva says the demons were his devotees, so let someone else kill them; Brahma argues that Shiva is the emperor and removing thorns that have abandoned dharma is his royal duty. Shiva says he has no fitting chariot, charioteer, bow or arrows; the gods offer to become all these themselves.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "तस्मिन् दैत्याधिपे पौरे सभ्रातरि विमोहिते ।\nसनत्कुमार किं चासीत्तदाचक्ष्वाखिलं विभो ॥",
+   "hi": "हे सनत्कुमार, हे विभो, भाइयों सहित उस दैत्यराज और नगरवासियों के मोहित हो जाने पर क्या हुआ, वह सब बताइए।",
+   "en": "Sanatkumara, mighty one, tell me all that happened once the demon king, his brothers and the citizens had been beguiled.",
+   "speaker_sa": "व्यास उवाच",
+   "speaker_hi": "व्यास ने कहा",
+   "speaker_en": "Vyasa said"
+  },
+  {
+   "n": 2,
+   "sa": "त्रिपुरे च तथाभूते दैत्ये त्यक्तशिवार्चने ।\nस्त्रीधर्मे निखिले नष्टे दुराचारे व्यवस्थिते ॥",
+   "hi": "त्रिपुर के ऐसा हो जाने पर, दैत्यों द्वारा शिव-पूजा छोड़ देने पर, सारा स्त्री-धर्म नष्ट हो जाने और दुराचार स्थापित हो जाने पर,",
+   "en": "When Tripura had become so, the demons had abandoned Shiva's worship, the whole dharma of women was ruined and wicked conduct had taken root,",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 3,
+   "sa": "कृतार्थ इव लक्ष्मीशो देवैः सार्द्धमुमापतिम् ।\nनिवेदितुं तच्चरित्रं कैलासमगमद्धरिः ॥",
+   "hi": "लक्ष्मीपति हरि मानो कृतार्थ होकर, देवताओं के साथ उमापति को वह वृत्तांत बताने कैलास गए।",
+   "en": "Hari, lord of Lakshmi, as though his task were done, went with the gods to Kailasa to report it to the lord of Uma."
+  },
+  {
+   "n": 4,
+   "sa": "तस्योपकण्ठं स्थित्वाऽसौ देवैःसह रमापतिः ।\nततो भूरि स च ब्रह्मा परमेण समाधिना ॥",
+   "hi": "रमापति देवताओं के साथ उसके पास खड़े होकर, और ब्रह्मा भी, गहन समाधि से,",
+   "en": "Standing near it with the gods, the lord of Rama, and Brahma too, in deep meditation,"
+  },
+  {
+   "n": 5,
+   "sa": "मनसा प्राप्य सर्वज्ञं ब्रह्मणा स हरिस्तदा ।\nतुष्टाव वाग्भिरिष्टाभिः शङ्करं पुरुषोत्तमः ॥",
+   "hi": "मन से सर्वज्ञ (शिव) को पाकर, ब्रह्मा के साथ पुरुषोत्तम हरि ने प्रिय वचनों से शंकर की स्तुति की।",
+   "en": "reaching the all-knowing one in their minds, Hari the Supreme Person, with Brahma, praised Shankara in loving words."
+  },
+  {
+   "n": 6,
+   "sa": "महेश्वराय देवाय नमस्ते परमात्मने ।\nनारायणाय रुद्राय ब्रह्मणे ब्रह्मरूपिणे ॥",
+   "hi": "महेश्वर देव, परमात्मा, नारायण, रुद्र, ब्रह्मा और ब्रह्म-स्वरूप आपको नमस्कार।",
+   "en": "Salutations to you, Maheshvara, God, Supreme Self, Narayana, Rudra, Brahma and Brahman in form.",
+   "speaker_sa": "विष्णुरुवाच",
+   "speaker_hi": "विष्णु ने कहा",
+   "speaker_en": "Vishnu said"
+  },
+  {
+   "n": 7,
+   "sa": "एवं कृत्वा महादेवं दण्डवत्प्रणिपत्य ह ।\nजजाप रुद्रमन्त्रं च दक्षिणामूर्तिसम्भवम् ॥",
+   "hi": "ऐसा करके महादेव को दंडवत प्रणाम करके उन्होंने दक्षिणामूर्ति से उत्पन्न रुद्र-मंत्र का जप किया।",
+   "en": "Having done so and prostrated full length before Mahadeva, he recited the Rudra mantra that comes from Dakshinamurti."
+  },
+  {
+   "n": 8,
+   "sa": "जले स्थित्वा सार्द्धकोटिप्रमितं तन्मनाः प्रभुः ।\nसंस्मरन् मनसा शम्भुं स्वप्रभुं परमेश्वरम् ॥",
+   "hi": "जल में खड़े होकर, उसी में मन लगाए, अपने प्रभु परमेश्वर शम्भु का मन से स्मरण करते हुए प्रभु ने डेढ़ करोड़ (जप) किया।",
+   "en": "Standing in water, his mind absorbed, remembering Shambhu, his own Lord, the Supreme Lord, he completed fifteen million repetitions."
+  },
+  {
+   "n": 9,
+   "sa": "तावद्देवास्तदा सर्वे तन्मनस्का महेश्वरम् ॥",
+   "hi": "उतने समय तक सब देवता भी मन लगाकर महेश्वर (की स्तुति करते रहे):",
+   "en": "Meanwhile all the gods, their minds fixed on Maheshvara, praised him:"
+  },
+  {
+   "n": 10,
+   "sa": "नमःसर्वात्मने तुभ्यं शङ्करायार्तिहारिणे ।\nरुद्राय नीलकण्ठाय चिद्रूपाय प्रचेतसे ॥",
+   "hi": "सबकी आत्मा, दुःख हरने वाले शंकर, नीलकंठ रुद्र, चैतन्य-रूप, प्रचेता आपको नमस्कार।",
+   "en": "Salutations to you, Self of all, Shankara who removes suffering, blue-throated Rudra, pure consciousness, all-knowing one.",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 11,
+   "sa": "गतिर्नः सर्वदा त्वं हि सर्वापद्विनिवारकः ।\nत्वमेव सर्वदात्माभिर्वन्द्यो देवारिसूदन ॥",
+   "hi": "आप ही सदा हमारी गति हैं और सब आपदाओं को दूर करने वाले हैं। हे देवशत्रुओं के नाशक, आप ही सदा सबके द्वारा वंदनीय हैं।",
+   "en": "You are ever our refuge and the remover of every calamity. Slayer of the gods' foes, you alone are always to be revered by all."
+  },
+  {
+   "n": 12,
+   "sa": "त्वमादिस्त्वमनादिश्च स्वानन्दश्चाक्षयः प्रभुः ।\nप्रकृतेः पुरुषस्यापि साक्षात्स्रष्टा जगत्प्रभुः ॥",
+   "hi": "आप आदि हैं और अनादि भी, स्वयं आनंदमय, अक्षय प्रभु; प्रकृति और पुरुष के भी साक्षात् स्रष्टा, जगत के प्रभु।",
+   "en": "You are the beginning and without beginning, bliss in yourself, imperishable Lord; the very creator of Nature and Spirit, Lord of the world."
+  },
+  {
+   "n": 13,
+   "sa": "त्वमेव जगतां कर्ता भर्ता हर्ता त्वमेव हि ।\nब्रह्मा विष्णुर्हरो भूत्वा रजःसत्त्वतमोगुणैः ॥",
+   "hi": "रज, सत्त्व और तम गुणों से ब्रह्मा, विष्णु और हर होकर आप ही जगत के कर्ता, भर्ता और हर्ता हैं।",
+   "en": "Becoming Brahma, Vishnu and Hara through passion, goodness and darkness, you alone make, sustain and withdraw the worlds."
+  },
+  {
+   "n": 14,
+   "sa": "तारकोऽसि जगत्यस्मिन् सर्वेषामधिपोऽव्ययः ।\nवरदो वाङ्मयो वाच्यो वाच्यवाचकवर्जितः ॥",
+   "hi": "इस जगत में आप तारने वाले, सबके अविनाशी स्वामी हैं; वरदाता, वाणीमय, वाणी के विषय, फिर भी वाच्य-वाचक से परे।",
+   "en": "In this world you are the one who carries across, the imperishable master of all; giver of boons, made of speech, spoken of, yet beyond word and meaning."
+  },
+  {
+   "n": 15,
+   "sa": "याच्यो मुक्त्यर्थमीशानो योगिभिर्योगवित्तमैः ।\nहृत्पुण्डरीकविवरे योगिनां त्वं हि संस्थितः ॥",
+   "hi": "योग जानने वालों में श्रेष्ठ योगी मुक्ति के लिए आप ईशान से याचना करते हैं; आप योगियों के हृदय-कमल के भीतर स्थित हैं।",
+   "en": "Yogis, best of those who know yoga, seek liberation from you, the Lord; you dwell within the lotus of the yogi's heart."
+  },
+  {
+   "n": 16,
+   "sa": "वदन्ति वेदास्त्वां सन्तः परब्रह्मस्वरूपिणम् ।\nभवन्तं तत्त्वमित्यद्य तेजोराशिं परात्परम् ॥",
+   "hi": "वेद और संत आपको परब्रह्म-स्वरूप कहते हैं; आपको ही तत्त्व, तेज की राशि और परात्पर (कहते हैं)।",
+   "en": "The Vedas and the saints call you the Supreme Brahman in form; they call you Reality itself, a mass of light, higher than the highest."
+  },
+  {
+   "n": 17,
+   "sa": "परमात्मानमित्याहुरस्मिन् जगति यद्विभो ।\nत्वमेव शर्व सर्वात्मन् त्रिलोकाधिपते भव ॥",
+   "hi": "हे विभो, इस जगत में जिसे परमात्मा कहते हैं, हे शर्व, सर्वात्मा, त्रिलोकपति, भव, वह आप ही हैं।",
+   "en": "Mighty one, what in this world they call the Supreme Self is you alone, Sharva, Self of all, Lord of the three worlds, Bhava."
+  },
+  {
+   "n": 18,
+   "sa": "दृष्टं श्रुतं स्तुतं सर्वं ज्ञायमानं जगद्गुरो ।\nअणोरल्पतरं प्राहुर्महतोऽपि महत्तरम् ॥",
+   "hi": "हे जगद्गुरु, जो कुछ देखा, सुना, स्तुत और जाना जाता है, सब आप हैं; आपको अणु से भी छोटा और महान से भी महान कहते हैं।",
+   "en": "Teacher of the world, all that is seen, heard, praised and known is you; they call you smaller than the atom and greater than the great."
+  },
+  {
+   "n": 19,
+   "sa": "सर्वतः पाणिपादं तत् सर्वतोऽक्षिशिरोमुखम् ।\nसर्वतः श्रवणघ्राणं त्वां नमामि च सर्वतः ॥",
+   "hi": "जिसके सब ओर हाथ-पैर, सब ओर आँखें, सिर और मुख, सब ओर कान और नाक हैं, उन आपको मैं सब ओर से नमस्कार करता हूँ।",
+   "en": "You whose hands and feet are everywhere, whose eyes, heads and faces are everywhere, whose ears and noses are everywhere: I bow to you on every side."
+  },
+  {
+   "n": 20,
+   "sa": "सर्वज्ञं सर्वतो व्यापिन् सर्वेश्वरमनावृतम् ।\nविश्वरूपं विरूपाक्षं त्वां नमामि च सर्वतः ॥",
+   "hi": "सर्वज्ञ, सर्वव्यापी, सर्वेश्वर, आवरण-रहित, विश्वरूप, विरूपाक्ष, आपको मैं सब ओर से नमस्कार करता हूँ।",
+   "en": "All-knowing, all-pervading, lord of all, unveiled, whose form is the universe, of uneven eyes: I bow to you on every side."
+  },
+  {
+   "n": 21,
+   "sa": "सर्वेश्वरं भवाध्यक्षं सत्यं शिवमनुत्तमम् ।\nकोटि भास्करसङ्काशं त्वां नमामि च सर्वतः ॥",
+   "hi": "सर्वेश्वर, संसार के अध्यक्ष, सत्य, शिव, अनुत्तम, करोड़ों सूर्यों जैसे, आपको मैं सब ओर से नमस्कार करता हूँ।",
+   "en": "Lord of all, ruler of existence, truth, auspicious, unsurpassed, bright as a million suns: I bow to you on every side."
+  },
+  {
+   "n": 22,
+   "sa": "विश्वदेवमनाद्यन्तं षट्त्रिंशत्कमनीश्वरम् ।\nप्रवर्तकं च सर्वेषां त्वां नमामि च सर्वतः ॥",
+   "hi": "विश्व के देव, आदि-अंत रहित, छत्तीस तत्त्वों वाले, जिनका कोई ईश्वर नहीं, सबके प्रवर्तक, आपको मैं सब ओर से नमस्कार करता हूँ।",
+   "en": "God of the universe, without beginning or end, comprising the thirty-six principles, with no lord above you, mover of all: I bow to you on every side."
+  },
+  {
+   "n": 23,
+   "sa": "प्रवर्तकं च प्रकृतेः सर्वस्य प्रपितामहम् ।\nसर्वविग्रहमीशं हि त्वां नमामि च सर्वतः ॥",
+   "hi": "प्रकृति के प्रवर्तक, सबके प्रपितामह, सब रूपों वाले ईश, आपको मैं सब ओर से नमस्कार करता हूँ।",
+   "en": "Mover of Nature, great-grandsire of all, Lord who takes every form: I bow to you on every side."
+  },
+  {
+   "n": 24,
+   "sa": "एवं वदन्ति वरदं सर्वावासं स्वयम्भुवम् ।\nश्रुतयः श्रुतिसारज्ञं श्रुतिसारविदश्च ये ॥",
+   "hi": "श्रुतियाँ और श्रुतियों का सार जानने वाले आपको वरदाता, सबका निवास, स्वयंभू और श्रुति-सार का ज्ञाता कहते हैं।",
+   "en": "So the scriptures, and those who know their essence, call you the giver of boons, the abode of all, the self-born, knower of the heart of scripture."
+  },
+  {
+   "n": 25,
+   "sa": "अदृश्यमस्माभिरनेकभूतं\nत्वया कृतं यद्भवताथ लोके ।\nत्वामेव देवासुरभूसुराश्च\nअन्ये च वै स्थावरजङ्गमाश्च ॥",
+   "hi": "आपने संसार में जो अनेक रूपों वाला (जगत) बनाया, वह हमें दिखाई नहीं देता; देवता, असुर, ब्राह्मण और अन्य सब स्थावर-जंगम आप ही हैं।",
+   "en": "The manifold world you have made is beyond our sight; the gods, demons, Brahmins and all else, moving and unmoving, are you alone."
+  },
+  {
+   "n": 26,
+   "sa": "पाह्यनन्यगतीन् शम्भो सुरान्नो देववल्लभ ।\nनष्टप्रायांस्त्रिपुरतो विनिहत्यासुरान्क्षणात् ॥",
+   "hi": "हे शम्भु, हे देवप्रिय, जिनकी कोई और गति नहीं, त्रिपुर से नष्टप्राय उन हम देवताओं की रक्षा कीजिए, क्षण में असुरों को मारकर।",
+   "en": "Shambhu, beloved of the gods, protect us gods who have no other refuge, all but destroyed by Tripura; slay the demons in an instant."
+  },
+  {
+   "n": 27,
+   "sa": "मायया मोहितास्तेऽद्य भवतः परमेश्वर ।\nविष्णुना प्रोक्तयुक्त्या त उज्झिता धर्मतः प्रभो ॥",
+   "hi": "हे परमेश्वर, आपकी माया से मोहित होकर, विष्णु द्वारा बताई युक्ति से, वे आज धर्म से च्युत हो गए हैं, हे प्रभो।",
+   "en": "Supreme Lord, beguiled by your Maya through the means Vishnu devised, they have today fallen away from dharma, Lord."
+  },
+  {
+   "n": 28,
+   "sa": "सन्त्यक्तसर्वधर्माश्च बौद्धागमसमाश्रिताः ।\nअस्मद्भाग्यवशाज्जाता दैत्यास्ते भक्तवत्सल ॥",
+   "hi": "हे भक्तवत्सल, हमारे भाग्य से वे दैत्य सब धर्म छोड़कर बौद्ध आगम के आश्रित हो गए हैं।",
+   "en": "Lover of devotees, by our good fortune those demons have abandoned all dharma and taken refuge in the Buddhist scriptures."
+  },
+  {
+   "n": 29,
+   "sa": "सदा त्वं कार्यकर्त्ता हि देवानां शरणप्रद ।\nवयं ते शरणापन्ना यथेच्छसि तथा कुरु ॥",
+   "hi": "हे शरण देने वाले, आप सदा देवताओं का कार्य करते हैं। हम आपकी शरण में आए हैं; जैसा चाहें, वैसा करें।",
+   "en": "Giver of refuge, you always accomplish the gods' work. We have come to you for shelter; do as you will."
+  },
+  {
+   "n": 30,
+   "sa": "इति स्तुत्वा महेशानं देवास्तु पुरतः स्थिताः ।\nकृताञ्जलिपुटा दीना आसन् सन्नतमूर्तयः ॥",
+   "hi": "इस प्रकार महेशान की स्तुति करके देवता हाथ जोड़े, दीन होकर, झुककर सामने खड़े रहे।",
+   "en": "Having thus praised the great Lord, the gods stood before him, humble, with folded hands and bowed forms.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 31,
+   "sa": "स्तुतश्चैवं सुरेन्द्राद्यैर्विष्णोर्जाप्येन चेश्वरः ।\nअगच्छत्तत्र सर्वेशो वृषमारुह्य हर्षितः ॥",
+   "hi": "इंद्र आदि की ऐसी स्तुति और विष्णु के जप से प्रसन्न होकर सर्वेश्वर ईश वृषभ पर चढ़कर हर्षित होकर वहाँ आए।",
+   "en": "Praised thus by Indra and the rest and by Vishnu's recitation, the Lord of all mounted his bull and came there in delight."
+  },
+  {
+   "n": 32,
+   "sa": "विष्णुमालिङ्ग्य नन्दिशादवरुह्य प्रसन्नधीः ।\nददर्श सुदृशा तत्र नन्दीदत्तकरोऽखिलान् ॥",
+   "hi": "नंदी से उतरकर प्रसन्न मन से विष्णु को गले लगाकर, नंदी के हाथ का सहारा लिए, उन्होंने कृपा-दृष्टि से सबको देखा।",
+   "en": "Dismounting from Nandi and embracing Vishnu with a happy heart, leaning on Nandi's hand, he looked kindly on them all."
+  },
+  {
+   "n": 33,
+   "sa": "अथ देवान् समालोक्य कृपादृष्ट्या हरिं हरः ।\nप्राह गम्भीरया वाचा प्रसन्नः पार्वतीपतिः ॥",
+   "hi": "फिर देवताओं और हरि को कृपा-दृष्टि से देखकर प्रसन्न पार्वतीपति हर गंभीर वाणी में बोले।",
+   "en": "Then, looking with compassion on the gods and on Hari, Hara, lord of Parvati, well pleased, spoke in a deep voice."
+  },
+  {
+   "n": 34,
+   "sa": "ज्ञातं मयेदमधुना देवकार्यं सुरेश्वर ।\nविष्णोर्मायाबलं चैव नारदस्य च धीमतः ॥",
+   "hi": "हे सुरेश्वर, मैंने अब देवताओं का यह कार्य जान लिया है, और विष्णु की माया का बल तथा बुद्धिमान नारद का (कार्य) भी।",
+   "en": "Lord of gods, I now understand this task of the gods, and the power of Vishnu's Maya, and the work of wise Narada.",
+   "speaker_sa": "शिव उवाच",
+   "speaker_hi": "शिव ने कहा",
+   "speaker_en": "Shiva said"
+  },
+  {
+   "n": 35,
+   "sa": "तेषामधर्मनिष्ठानां दैत्यानां देवसत्तम ।\nपुरत्रयविनाशं च करिष्येऽहं न संशयः ॥",
+   "hi": "हे देवश्रेष्ठ, अधर्म में लगे उन दैत्यों के तीनों नगरों का नाश मैं करूँगा, इसमें संशय नहीं।",
+   "en": "Best of gods, I will destroy the three cities of those demons now steeped in adharma, have no doubt."
+  },
+  {
+   "n": 36,
+   "sa": "परन्तु ते महादैत्या मद्भक्ता दृढमानसाः ।\nअथ वध्या मयैव स्युर्व्याजत्यक्तवृषोत्तमाः ॥",
+   "hi": "परंतु वे महादैत्य दृढ़ मन वाले मेरे भक्त थे; छल से श्रेष्ठ धर्म छुड़वाए जाने पर क्या वे मेरे ही द्वारा मारे जाएँ?",
+   "en": "But those great demons were my devotees, firm of mind; now that they have been tricked into leaving the highest dharma, should they be killed by me of all people?"
+  },
+  {
+   "n": 37,
+   "sa": "विष्णुर्हन्यात्परो वाथ यत्त्याजितवृषाः कृताः ।\nदैत्या मद्भक्तिरहिताः सर्वे त्रिपुरवासिनः ॥",
+   "hi": "जिसने उनसे धर्म छुड़वाया, वह विष्णु या कोई और उन्हें मारे; त्रिपुर के सब दैत्य अब मेरी भक्ति से रहित हैं।",
+   "en": "Let Vishnu, who made them give up dharma, or someone else kill them; all the demons of Tripura are now without devotion to me."
+  },
+  {
+   "n": 38,
+   "sa": "इति शम्भोस्तु वचनं श्रुत्वा सर्वे दिवौकसः ।\nविमनस्का बभूवुस्ते हरिश्चापि मुनीश्वर ॥",
+   "hi": "हे मुनीश्वर, शम्भु की यह बात सुनकर सब देवता उदास हो गए, और हरि भी।",
+   "en": "O chief of sages, hearing Shambhu's words, all the gods were dejected, and Hari too."
+  },
+  {
+   "n": 39,
+   "sa": "देवान् विष्णुमुदासीनान् दृष्ट्वा च भवकृद्विधिः ।\nकृताञ्जलिपुरः शम्भुं ब्रह्मा वचनमब्रवीत् ॥",
+   "hi": "देवताओं और विष्णु को उदास देखकर संसार के रचयिता ब्रह्मा ने हाथ जोड़कर शम्भु से कहा।",
+   "en": "Seeing the gods and Vishnu downcast, Brahma, maker of the world, said to Shambhu with folded hands:"
+  },
+  {
+   "n": 40,
+   "sa": "न किञ्चिद्विद्यते पापं यस्मात्त्वं योगवित्तमः ।\nपरमेशः परब्रह्म सदा देवर्षिरक्षकः ॥",
+   "hi": "आपको कोई पाप नहीं लगता, क्योंकि आप योग जानने वालों में श्रेष्ठ, परमेश्वर, परब्रह्म और सदा देवताओं-ऋषियों के रक्षक हैं।",
+   "en": "No sin can touch you, for you are the greatest master of yoga, the Supreme Lord, the Supreme Brahman, ever the protector of gods and sages.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 41,
+   "sa": "तवैव शासनात्ते वै मोहिताः प्रेरको भवान् ।\nत्यक्तस्वधर्मत्वत्पूजाः परवध्यास्तथापि न ॥",
+   "hi": "आपकी ही आज्ञा से वे मोहित हुए, प्रेरक आप ही हैं। अपना धर्म और आपकी पूजा छोड़कर भी वे दूसरों से मारे नहीं जा सकते।",
+   "en": "It was by your own command that they were beguiled; you are the one who moves all. Even having abandoned their dharma and your worship, they cannot be killed by anyone else."
+  },
+  {
+   "n": 42,
+   "sa": "अतस्त्वया महादेव सुरर्षिप्राणरक्षक ।\nसाधूनां रक्षणार्थाय हन्तव्या म्लेच्छजातयः ॥",
+   "hi": "इसलिए हे महादेव, देवताओं और ऋषियों के प्राण-रक्षक, सज्जनों की रक्षा के लिए आपको इन म्लेच्छ-जातियों को मारना चाहिए।",
+   "en": "So, Mahadeva, protector of the lives of gods and sages, you must slay these barbarous peoples to protect the good."
+  },
+  {
+   "n": 43,
+   "sa": "राज्ञस्तस्य न तत्पापं विद्यते धर्मतस्तव ।\nतस्माद्रक्षेद्द्विजान् साधून् कण्टकान् वै विशोधयेत् ॥",
+   "hi": "धर्म के अनुसार राजा को उसका पाप नहीं लगता; इसलिए वह द्विजों और सज्जनों की रक्षा करे और काँटों को साफ़ करे।",
+   "en": "By dharma, no sin attaches to a king for this; so let him protect the twice-born and the good, and clear away the thorns."
+  },
+  {
+   "n": 44,
+   "sa": "एवमिच्छेदिहान्यत्र राजा चेद्राज्यमात्मनः ।\nप्रभुत्वं सर्वलोकानां तस्माद्रक्षस्व माचिरम् ॥",
+   "hi": "यदि राजा यहाँ और परलोक में अपना राज्य और सब लोकों पर प्रभुत्व चाहे, तो ऐसा ही करे; इसलिए शीघ्र रक्षा कीजिए।",
+   "en": "If a king wants his kingdom and lordship over all worlds, here and hereafter, he must act thus; so protect us without delay."
+  },
+  {
+   "n": 45,
+   "sa": "मुनीन्द्रेशास्तथा यज्ञा वेदाः शास्त्रादयोऽखिलाः ।\nप्रजास्ते देवदेवेश ह्यहं विष्णुरपि ध्रुवम् ॥",
+   "hi": "हे देवदेवेश, मुनिश्रेष्ठ, ईश, यज्ञ, वेद, शास्त्र आदि सब आपकी प्रजा हैं, मैं और विष्णु भी निश्चय ही।",
+   "en": "Lord of the god of gods, the great sages, the lords, the sacrifices, the Vedas, the scriptures and all else are your subjects, and so surely are Vishnu and I."
+  },
+  {
+   "n": 46,
+   "sa": "देवतासार्वभौमस्त्वं सम्राट् सर्वेश्वरः प्रभो ।\nपरिवारस्तवैवैष हर्यादि सकलं जगत् ॥",
+   "hi": "हे प्रभो, आप देवताओं के चक्रवर्ती, सम्राट और सर्वेश्वर हैं; हरि आदि यह सारा जगत आपका ही परिवार है।",
+   "en": "Lord, you are emperor of the gods, sovereign and lord of all; Hari and the whole world are your household."
+  },
+  {
+   "n": 47,
+   "sa": "युवराजो हरिस्तेऽज ब्रह्माहं ते पुरोहितः ।\nराजकार्यकरः शक्रस्त्वदाज्ञापरिपालकः ॥",
+   "hi": "हे अजन्मा, हरि आपके युवराज हैं, मैं ब्रह्मा आपका पुरोहित हूँ, और आपकी आज्ञा का पालक इंद्र राज-कार्य करने वाला है।",
+   "en": "Unborn one, Hari is your crown prince, I, Brahma, am your priest, and Indra, who carries out your commands, runs the affairs of the realm."
+  },
+  {
+   "n": 48,
+   "sa": "देवा अन्येऽपि सर्वेश तव शासनयन्त्रिताः ।\nस्वस्वकार्यकरा नित्यं सत्यं सत्यं न संशयः ॥",
+   "hi": "हे सर्वेश, दूसरे देवता भी आपके शासन से नियंत्रित होकर सदा अपना-अपना कार्य करते हैं, यह सच है, सच है, इसमें संशय नहीं।",
+   "en": "Lord of all, the other gods too, governed by your rule, always do their own tasks; this is true, true, without doubt."
+  },
+  {
+   "n": 49,
+   "sa": "एतच्छ्रुत्वा वचस्तस्य ब्रह्मणः परमेश्वरः ।\nप्रत्युवाच प्रसन्नात्मा शङ्करः सुरपो विधिम् ॥",
+   "hi": "ब्रह्मा की यह बात सुनकर प्रसन्न-मन परमेश्वर, देवताओं के रक्षक शंकर ने विधाता को उत्तर दिया।",
+   "en": "Hearing Brahma's words, the Supreme Lord Shankara, protector of the gods, well pleased, answered the Creator.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 50,
+   "sa": "हे ब्रह्मन् यद्यहं देवराजः सम्राट् प्रकीर्त्तितः ।\nतत्प्रकारो न मे कश्चिद् गृह्णीयां यमिह प्रभुः ॥",
+   "hi": "हे ब्रह्मन्, यदि मुझे देवराज और सम्राट कहा जाता है, तो मेरे पास उसका कोई साधन नहीं, जिसे लेकर मैं यहाँ स्वामी बनूँ।",
+   "en": "Brahma, if I am called king of the gods and emperor, I have none of the means for it, with which I might act here as lord.",
+   "speaker_sa": "शिव उवाच",
+   "speaker_hi": "शिव ने कहा",
+   "speaker_en": "Shiva said"
+  },
+  {
+   "n": 51,
+   "sa": "रथो नास्ति महादिव्यस्तादृक् सारथिना सह ।\nधनुर्बाणादिकं चापि सङ्ग्रामे जयकारकम् ॥",
+   "hi": "न वैसा महादिव्य रथ है, न सारथी, न युद्ध में विजय दिलाने वाले धनुष-बाण आदि,",
+   "en": "There is no great divine chariot of that kind, nor a charioteer to match, nor bow and arrows and the like to win victory in battle,"
+  },
+  {
+   "n": 52,
+   "sa": "यमास्थाय धनुर्बाणान् गृहीत्वा योज्य वै मनः ।\nनिहनिष्याम्यहं दैत्यान् प्रबलानपि सङ्गरे ॥",
+   "hi": "जिस पर बैठकर, धनुष-बाण लेकर, मन लगाकर मैं युद्ध में प्रबल दैत्यों को भी मार सकूँ।",
+   "en": "mounting which, taking up bow and arrows and fixing my mind, I could slay even mighty demons in battle."
+  },
+  {
+   "n": 53,
+   "sa": "अद्य सब्रह्मका देवाः सेन्द्रोपेन्द्राः प्रहर्षिताः ।\nश्रुत्वा प्रभोस्तदा वाक्यं नत्वा प्रोचुर्महेश्वरम् ॥",
+   "hi": "तब प्रभु की यह बात सुनकर ब्रह्मा, इंद्र और उपेंद्र सहित देवता हर्षित होकर, प्रणाम करके महेश्वर से बोले।",
+   "en": "Then, hearing the Lord's words, the gods with Brahma, Indra and Upendra, delighted, bowed and said to Maheshvara:",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 54,
+   "sa": "वयं भवाम देवेश तत्प्रकारा महेश्वर ।\nरथादिकाः तव स्वामिन्सन्नद्धाः सङ्गराय हि ॥",
+   "hi": "हे देवेश, हे महेश्वर, हे स्वामी, हम ही आपके वे साधन, रथ आदि बन जाएँगे, युद्ध के लिए तैयार।",
+   "en": "Lord of gods, great Lord, master, we ourselves will become those means for you, the chariot and the rest, ready for battle.",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 55,
+   "sa": "इत्युक्त्वा संहताः सर्वे शिवेच्छामधिगम्य ह ।\nपृथगूचुः प्रसन्नास्ते कृताञ्जलिपुटास्सुराः ॥",
+   "hi": "ऐसा कहकर, शिव की इच्छा जानकर, सब देवता एकत्र होकर प्रसन्नता से हाथ जोड़े अलग-अलग बोले।",
+   "en": "Saying this and knowing Shiva's wish, all the gods gathered together and, joyful, with folded hands, spoke each in turn."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
