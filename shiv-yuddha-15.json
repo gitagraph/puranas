@@ -1,0 +1,453 @@
+{
+ "chapter": 15,
+ "title_sa": "जलन्धरवधोपाख्याने देवजलन्धरयुद्धवर्णनम्",
+ "title_hi": "देवताओं और जलंधर का युद्ध",
+ "title_en": "Jalandhara Wars on the Gods",
+ "summary_hi": "राहु का कटा सिर देखकर जलंधर शुक्र से समुद्र-मंथन की कथा सुनता है और क्रोधित होकर दूत घस्मर को इंद्र के पास रत्न लौटाने की माँग के साथ भेजता है। इंद्र मना करते हैं, तो जलंधर स्वर्ग पर चढ़ाई करता है। शुक्र मरे असुरों को संजीवनी से और बृहस्पति देवताओं को द्रोण पर्वत की औषधियों से जीवित करते हैं; तब जलंधर द्रोण पर्वत उठाकर समुद्र में फेंक देता है। बृहस्पति देवताओं को भागने को कहते हैं, क्योंकि जलंधर रुद्र के अंश से जन्मा है; देवता सुमेरु की गुफा में छिप जाते हैं और जलंधर अमरावती पर अधिकार कर लेता है।",
+ "summary_en": "Seeing Rahu's severed head, Jalandhara hears from Shukra the story of the churning of the ocean and, enraged, sends his envoy Ghasmara to Indra demanding the treasures back. Indra refuses, and Jalandhara invades heaven. Shukra revives the fallen demons with his life-giving lore and Brihaspati revives the gods with herbs from Mount Drona, until Jalandhara carries off Mount Drona and throws it into the sea. Brihaspati tells the gods to flee, since Jalandhara is born of a portion of Rudra; the gods hide in a cave of Mount Meru and Jalandhara takes Amaravati.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "एकदा वारिधिसुतो वृन्दापतिरुदारधीः ।\nसभार्यः संस्थितो वीरोऽसुरैः सर्वैः समन्वितः ॥",
+   "hi": "एक बार उदार-बुद्धि, वृंदा के पति, समुद्र-पुत्र वीर (जलंधर) पत्नी और सब असुरों के साथ बैठा था।",
+   "en": "Once the Ocean's son, Vrinda's husband, the noble-minded hero, sat with his wife, surrounded by all the demons.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 2,
+   "sa": "तत्राजगाम सुप्रीतः सुवर्चास्त्वथ भार्गवः ।\nतेजः पुञ्जो मूर्त इव भासयन्सकला दिशः ॥",
+   "hi": "तब तेज के मूर्तिमान पुंज की भाँति सब दिशाओं को प्रकाशित करते हुए, तेजस्वी भार्गव (शुक्र) प्रसन्न होकर वहाँ आए।",
+   "en": "Then the radiant Bhargava, Shukra, arrived in good spirits, like light made flesh, illuminating every direction."
+  },
+  {
+   "n": 3,
+   "sa": "तं दृष्ट्वा गुरुमायान्तमसुरास्तेऽखिला द्रुतम् ।\nप्रणेमुः प्रीतमनसः सिन्धुपुत्रोऽपि सादरम् ॥",
+   "hi": "गुरु को आते देखकर सब असुरों ने तुरंत प्रसन्न मन से प्रणाम किया, और सिंधु-पुत्र ने भी आदर से।",
+   "en": "Seeing their teacher come, all the demons at once bowed with glad hearts, and the Ocean's son bowed respectfully too."
+  },
+  {
+   "n": 4,
+   "sa": "दत्त्वाशीर्वचनं तेभ्यो भार्गवस्तेजसां निधिः ।\nनिषसादासने रम्ये सन्तस्थुस्तेऽपि पूर्ववत् ॥",
+   "hi": "तेज के भंडार भार्गव उन्हें आशीर्वाद देकर सुंदर आसन पर बैठ गए, और वे भी पहले की तरह बैठ गए।",
+   "en": "Bhargava, treasury of radiance, blessed them and sat on a fine seat, and they too sat as before."
+  },
+  {
+   "n": 5,
+   "sa": "अथ सिन्ध्वात्मजो वीरो दृष्ट्वा प्रीत्या निजां सभाम् ।\nजलन्धरः प्रसन्नोऽभूदनष्टवरशासनः ॥",
+   "hi": "तब अपनी सभा को प्रेम से देखकर, जिसकी आज्ञा कभी भंग न होती थी, वह सिंधु-पुत्र वीर जलंधर प्रसन्न हुआ।",
+   "en": "Then Jalandhara, the heroic son of the Ocean, whose commands were never broken, looked fondly over his assembly and was pleased."
+  },
+  {
+   "n": 6,
+   "sa": "तत्स्थितं छिन्नशिरसं दृष्ट्वा राहुं स दैत्यराट् ।\nपप्रच्छ भार्गवं शीघ्रमिदं सागरनन्दनः ॥",
+   "hi": "वहाँ बैठे कटे सिर वाले राहु को देखकर उस दैत्यराज सागरनंदन ने भार्गव से तुरंत यह पूछा।",
+   "en": "Seeing Rahu sitting there with his head cut off, the demon king, son of the Ocean, at once asked Bhargava this."
+  },
+  {
+   "n": 7,
+   "sa": "केनेदं विहितं राहोः शिरश्च्छेदनकं प्रभो ।\nतद्ब्रूहि निखिलं वृत्तं यथावत्तत्त्वतो गुरो ॥",
+   "hi": "हे प्रभो, राहु का यह सिर किसने काटा? हे गुरु, वह सारा वृत्तांत ठीक-ठीक बताइए।",
+   "en": "Lord, who cut off Rahu's head? Teacher, tell me the whole story exactly as it happened.",
+   "speaker_sa": "जलन्धर उवाच",
+   "speaker_hi": "जलंधर ने कहा",
+   "speaker_en": "Jalandhara said"
+  },
+  {
+   "n": 8,
+   "sa": "इत्याकर्ण्य वचस्तस्य सिन्धुपुत्रस्य भार्गवः ।\nस्मृत्वा शिवपदाम्भोजं प्रत्युवाच यथार्थवत् ॥",
+   "hi": "सिंधु-पुत्र की यह बात सुनकर भार्गव ने शिव के चरणकमलों का स्मरण करके यथार्थ उत्तर दिया।",
+   "en": "Hearing these words of the Ocean's son, Bhargava remembered Shiva's lotus feet and replied truthfully.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 9,
+   "sa": "जलन्धर महावीर सर्वासुरसहायक ।\nश‍ृणु वृत्तान्तमखिलं यथावत्कथयामि ते ॥",
+   "hi": "हे महावीर जलंधर, सब असुरों के सहायक, सुनो; मैं तुम्हें सारा वृत्तांत ठीक-ठीक बताता हूँ।",
+   "en": "Jalandhara, great hero, helper of all the demons, listen; I will tell you the whole story exactly.",
+   "speaker_sa": "शुक्र उवाच",
+   "speaker_hi": "शुक्र ने कहा",
+   "speaker_en": "Shukra said"
+  },
+  {
+   "n": 10,
+   "sa": "पुराऽभवद् बलिर्वीरो विरोचनसुतो बली ।\nहिरण्यकशिपोश्चैव प्रपौत्रो धर्मवित्तम ॥",
+   "hi": "पहले विरोचन का पुत्र बलवान वीर बलि हुआ, जो हिरण्यकशिपु का प्रपौत्र और धर्म जानने वालों में श्रेष्ठ था।",
+   "en": "Long ago there was the mighty hero Bali, son of Virochana, great-grandson of Hiranyakashipu, foremost among those who knew dharma."
+  },
+  {
+   "n": 11,
+   "sa": "पराजिताः सुरास्तेन रमेशं शरणं ययुः ।\nसवासवाः स्ववृत्तान्तमाचख्युः स्वार्थसाधकाः ॥",
+   "hi": "उससे हारकर इंद्र सहित देवता लक्ष्मीपति की शरण में गए और अपना स्वार्थ साधने वालों ने अपना हाल सुनाया।",
+   "en": "Defeated by him, the gods with Indra went for refuge to the lord of Lakshmi and, intent on their own ends, told him their plight."
+  },
+  {
+   "n": 12,
+   "sa": "तदाज्ञयाऽसुरैः सार्द्धं चक्रुः सन्धिमथो सुराः ।\nस्वकार्यसिद्धये तात छलकर्मविचक्षणाः ॥",
+   "hi": "हे तात, उनकी आज्ञा से छल-कर्म में निपुण देवताओं ने अपना कार्य सिद्ध करने के लिए असुरों से संधि कर ली।",
+   "en": "By his command, my son, the gods, skilled in trickery, made a treaty with the demons to gain their own ends."
+  },
+  {
+   "n": 13,
+   "sa": "अथामृतार्थे सिन्धोश्च मन्थनं चक्रुरादरात् ।\nविष्णोः सहायिनस्ते हि सुराः सर्वेऽसुरैस्सह ॥",
+   "hi": "फिर विष्णु की सहायता पाए सब देवताओं ने असुरों के साथ अमृत के लिए आदर से समुद्र का मंथन किया।",
+   "en": "Then all the gods, helped by Vishnu, churned the ocean together with the demons to obtain the nectar."
+  },
+  {
+   "n": 14,
+   "sa": "ततो रत्नोपहरणमकार्षुर्दैत्यशत्रवः ।\nजगृहुर्यत्नतो देवाः पपुरप्यमृतं छलात् ॥",
+   "hi": "तब दैत्यों के शत्रु देवताओं ने रत्न छीन लिए; देवताओं ने यत्न से उन्हें ले लिया और छल से अमृत भी पी लिया।",
+   "en": "Then the gods, enemies of the demons, carried off the treasures; they took them with care and drank the nectar too by deceit."
+  },
+  {
+   "n": 15,
+   "sa": "ततः पराभवं चक्रुरसुराणां सहायतः ।\nविष्णोः सुराः सशक्रास्तेऽमृतपानाद्बलान्विताः ॥",
+   "hi": "फिर विष्णु की सहायता से, अमृत पीकर बलवान हुए इंद्र सहित देवताओं ने असुरों को हरा दिया।",
+   "en": "Then the gods with Indra, made strong by drinking the nectar, defeated the demons with Vishnu's help."
+  },
+  {
+   "n": 16,
+   "sa": "शिरश्छेदं चकारासौ पिबतश्चामृतं हरिः ।\nराहोर्देवसभायां वै पक्षपाती हरेस्सदा ॥",
+   "hi": "देवताओं की सभा में अमृत पीते हुए राहु का सिर हरि ने काट दिया, जो सदा देवताओं का पक्षपाती है।",
+   "en": "Hari, who always takes the gods' side, cut off Rahu's head in the assembly of the gods as he was drinking the nectar."
+  },
+  {
+   "n": 17,
+   "sa": "एवं कविस्तस्य शिरश्छेदं राहोः शशंस च ।\nअमृतार्थे समुद्रस्य मन्थनं देवकारितम् ॥",
+   "hi": "इस प्रकार कवि ने उसे राहु के सिर काटे जाने की बात बताई, और देवताओं द्वारा अमृत के लिए कराया गया समुद्र-मंथन,",
+   "en": "Thus the sage Kavi told him of the cutting off of Rahu's head, of the churning of the ocean for nectar contrived by the gods,",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 18,
+   "sa": "रत्नोपहरणं चैव दैत्यानां च पराभवम् ।\nदेवैरमृतपानं च कृतं सर्वं च विस्तरात् ॥",
+   "hi": "रत्नों का हरण, दैत्यों की हार और देवताओं का अमृत-पान, यह सब विस्तार से।",
+   "en": "of the seizing of the treasures, the defeat of the demons and the gods' drinking of the nectar, all of it in detail."
+  },
+  {
+   "n": 19,
+   "sa": "तदाकर्ण्य महावीरोऽम्बुधिबालः प्रतापवान् ।\nचुक्रोध क्रोधरक्ताक्षः स्वपितुर्मन्थनं तदा ॥",
+   "hi": "यह सुनकर प्रतापी महावीर अम्बुधि-बालक अपने पिता के मंथन (की बात) से क्रोधित हुआ और उसकी आँखें क्रोध से लाल हो गईं।",
+   "en": "Hearing this, the mighty hero, child of the Ocean, was enraged at the churning of his father, his eyes red with fury."
+  },
+  {
+   "n": 20,
+   "sa": "अथ दूतं समाहूय घस्मराभिधमुत्तमम् ।\nसर्वं शशंस चरितं यदाह गुरुरात्मवान् ॥",
+   "hi": "फिर उसने घस्मर नाम के श्रेष्ठ दूत को बुलाकर आत्मज्ञानी गुरु की कही सारी बात बताई।",
+   "en": "Then he summoned his best envoy, named Ghasmara, and told him all that the wise teacher had said."
+  },
+  {
+   "n": 21,
+   "sa": "अथ तं प्रेषयामास स्वदूतं शक्रसन्निधौ ।\nसम्मान्य बहुशः प्रीत्याऽभयं दत्त्वा विशारदम् ॥",
+   "hi": "फिर उस निपुण दूत का बहुत सम्मान करके, प्रेम से अभय देकर, उसे इंद्र के पास भेजा।",
+   "en": "Then, honouring that skilful envoy greatly and lovingly assuring him of safety, he sent him to Indra."
+  },
+  {
+   "n": 22,
+   "sa": "दूतस्त्रिविष्टपं तस्य जगामारमलं सुधीः ।\nघस्मरोऽम्बुधिबालस्य सर्वदेवसमन्वितम् ॥",
+   "hi": "अम्बुधि-बालक का बुद्धिमान दूत घस्मर शीघ्र ही सब देवताओं से युक्त स्वर्ग गया।",
+   "en": "Ghasmara, the wise envoy of the Ocean's child, went swiftly to heaven, where all the gods were gathered."
+  },
+  {
+   "n": 23,
+   "sa": "तत्र गत्वा स दूतस्तु सुधर्मां प्राप्य सत्वरम् ।\nगर्वादखर्वमौलिर्हि देवेन्द्रं वाक्यमब्रवीत् ॥",
+   "hi": "वहाँ पहुँचकर, तुरंत सुधर्मा सभा में जाकर, गर्व से सिर ऊँचा रखे उस दूत ने देवेंद्र से कहा।",
+   "en": "Arriving there and going quickly to the assembly hall Sudharma, the envoy, his head held high in pride, spoke to the king of the gods."
+  },
+  {
+   "n": 24,
+   "sa": "जलन्धरोऽब्धितनयः सर्वदैत्यजनेश्वरः ।\nसुप्रतापी महावीरः स्वयं कविसहायवान् ॥",
+   "hi": "समुद्र-पुत्र जलंधर सब दैत्यों का स्वामी, अत्यंत प्रतापी महावीर है, और स्वयं कवि (शुक्र) उसके सहायक हैं।",
+   "en": "Jalandhara, son of the Ocean, is lord of all the demons, a hero of great might, and Kavi himself is his ally.",
+   "speaker_sa": "घस्मर उवाच",
+   "speaker_hi": "घस्मर ने कहा",
+   "speaker_en": "Ghasmara said"
+  },
+  {
+   "n": 25,
+   "sa": "दूतोऽहं तस्य वीरस्य घस्मराख्यो न घस्मरः ।\nप्रेषितस्तेन वीरेण त्वत्सकाशमिहागतः ॥",
+   "hi": "मैं उस वीर का घस्मर नाम का दूत हूँ, पर (नाम से) भक्षक नहीं; उस वीर ने मुझे भेजा है और मैं यहाँ तुम्हारे पास आया हूँ।",
+   "en": "I am that hero's envoy, named Ghasmara, the Devourer, though I devour no one; that hero sent me and I have come here to you."
+  },
+  {
+   "n": 26,
+   "sa": "अव्याहताज्ञः सर्वत्र जलन्धर उदग्रधीः ।\nनिर्जिताखिलदैत्यारिः स यदाह श‍ृणुष्व तत् ॥",
+   "hi": "सब ओर अबाधित आज्ञा वाले, उदग्र बुद्धि वाले, सब दैत्य-शत्रुओं को जीत लेने वाले जलंधर ने जो कहा है, वह सुनो।",
+   "en": "Hear what Jalandhara says, whose commands are obeyed everywhere, of lofty mind, conqueror of all the demons' enemies."
+  },
+  {
+   "n": 27,
+   "sa": "कस्मात्त्वया मम पिता मथितः सागरोऽद्रिणा ।\nनीतानि सर्वरत्नानि पितुर्मे देवताधम ॥",
+   "hi": "हे अधम देवता, तुमने पर्वत से मेरे पिता समुद्र का मंथन क्यों किया, और मेरे पिता के सब रत्न क्यों ले गए?",
+   "en": "Basest of gods, why did you churn my father the Ocean with a mountain, and carry off all my father's treasures?",
+   "speaker_sa": "जलन्धर उवाच",
+   "speaker_hi": "जलंधर (का संदेश)",
+   "speaker_en": "Jalandhara's message"
+  },
+  {
+   "n": 28,
+   "sa": "उचितं न कृतं तेऽद्य तानि शीघ्रं प्रयच्छ मे ।\nममायाहि विचार्येत्थं शरणं दैवतैः सह ॥",
+   "hi": "तुमने आज उचित नहीं किया; वे शीघ्र मुझे लौटा दो। ऐसा विचारकर देवताओं के साथ मेरी शरण में आओ।",
+   "en": "What you did was not right; give them back to me at once. Think this over and come with the gods to me for refuge."
+  },
+  {
+   "n": 29,
+   "sa": "अन्यथा ते भयं भूरि भविष्यति सुराधम ।\nराज्यविध्वंसनं चैव सत्यमेतद्ब्रवीम्यहम् ॥",
+   "hi": "हे अधम देवता, नहीं तो तुम्हें बड़ा भय होगा और राज्य का विनाश भी; मैं यह सच कहता हूँ।",
+   "en": "Otherwise, basest of gods, great danger will come upon you, and the ruin of your kingdom; I tell you this truly."
+  },
+  {
+   "n": 30,
+   "sa": "इति दूतवचः श्रुत्वा विस्मितस्त्रिदशाधिपः ।\nउवाच तं स्मरन्निन्द्रो भयरोषसमन्वितः ॥",
+   "hi": "दूत की यह बात सुनकर देवताओं के अधिपति इंद्र विस्मित हुए, और भय तथा क्रोध से भरकर (पुरानी बात) स्मरण करते हुए उससे बोले।",
+   "en": "Hearing the envoy's words, Indra, lord of the gods, was astonished and, remembering the past, spoke to him with fear and anger mixed.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 31,
+   "sa": "अद्रयो मद्भयात् त्रस्ताः स्वकुक्षिस्था यतः कृताः ।\nअन्येऽपि मद् द्विषस्तेन रक्षिता दितिजाः पुरा ॥",
+   "hi": "क्योंकि मेरे डर से भयभीत पर्वतों को उसने अपने पेट में रखा, और पहले मेरे दूसरे शत्रु दैत्यों की भी उसने रक्षा की,",
+   "en": "Because he sheltered in his belly the mountains that feared me, and in the past also protected the demons, my other enemies,"
+  },
+  {
+   "n": 32,
+   "sa": "तस्मात्तद्रत्नजातं तु मया सर्वं हृतं किल ।\nन तिष्ठति मम द्रोही सुखं सत्यं ब्रवीम्यहम् ॥",
+   "hi": "इसलिए मैंने उसके सब रत्न ले लिए। मेरा द्रोही सुख से नहीं रहता, मैं सच कहता हूँ।",
+   "en": "that is why I took all his treasures. One who betrays me does not live in peace; I tell you truly."
+  },
+  {
+   "n": 33,
+   "sa": "शङ्खोऽप्येवं पुरा दैत्यो मां द्विषन्सागरात्मजः ।\nअभवन्मूढचित्तस्तु साधुसङ्गात्समुज्झितः ॥",
+   "hi": "इसी प्रकार पहले सागर का पुत्र शंख नामक दैत्य भी मुझसे द्वेष करता था; वह मूढ़-चित्त हो गया और सज्जनों की संगति छोड़ दी।",
+   "en": "In the same way, long ago the demon Shankha, also a son of the Ocean, hated me; he grew foolish of mind and abandoned the company of the good."
+  },
+  {
+   "n": 34,
+   "sa": "ममानुजेन हरिणा निहतः स हि पापधीः ।\nहिंसकः साधुसङ्घस्य पापिष्ठः सागरोदरे ॥",
+   "hi": "सज्जनों की हिंसा करने वाले उस पापबुद्धि, अत्यंत पापी को मेरे छोटे भाई हरि ने सागर के भीतर मार डाला।",
+   "en": "My younger brother Hari slew that wicked-minded, most sinful one, who harmed the good, in the depths of the ocean."
+  },
+  {
+   "n": 35,
+   "sa": "तद् गच्छ दूत शीघ्रं त्वं कथयस्वास्य तत्त्वतः ।\nअब्धिपुत्रस्य सर्वं हि सिन्धोर्मन्थनकारणम् ॥",
+   "hi": "इसलिए हे दूत, तुम शीघ्र जाओ और समुद्र-पुत्र को समुद्र-मंथन का सारा कारण ठीक-ठीक बताओ।",
+   "en": "So go quickly, envoy, and tell the Ocean's son truly the whole reason for the churning of the sea."
+  },
+  {
+   "n": 36,
+   "sa": "इत्थं विसर्जितो दूतो घस्मराख्यः सुबुद्धिमान् ।\nतदेन्द्रेणागमत्तूर्णं यत्र वीरो जलन्धरः ॥",
+   "hi": "इस प्रकार इंद्र द्वारा विदा किया गया बुद्धिमान दूत घस्मर शीघ्र वहाँ गया जहाँ वीर जलंधर था।",
+   "en": "Dismissed thus by Indra, the clever envoy Ghasmara went swiftly to where the hero Jalandhara was.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 37,
+   "sa": "तदिदं वचनं दैत्यराजो हि तेन धीमता ।\nकथितो निखिलं शक्रप्रोक्तं दूतेन वै तदा ॥",
+   "hi": "तब उस बुद्धिमान दूत ने इंद्र की कही सारी बात दैत्यराज को बताई।",
+   "en": "Then the wise envoy told the demon king everything Indra had said."
+  },
+  {
+   "n": 38,
+   "sa": "तन्निशम्य ततो दैत्यो रोषात्प्रस्फुरिताधरः ।\nउद्योगमकरोत्तूर्णं सर्वदेवजिगीषया ॥",
+   "hi": "यह सुनकर क्रोध से फड़कते होंठों वाले दैत्य ने सब देवताओं को जीतने की इच्छा से तुरंत तैयारी की।",
+   "en": "Hearing it, the demon, his lips trembling with rage, at once prepared to conquer all the gods."
+  },
+  {
+   "n": 39,
+   "sa": "तदोद्योगेऽसुरेन्द्रस्य दिग्भ्यः पातालतस्तथा ।\nदितिजाः प्रत्यपद्यन्ते कोटिशः कोटिशस्तथा ॥",
+   "hi": "असुरराज की तैयारी होते ही दिशाओं और पाताल से करोड़ों-करोड़ों दैत्य आ पहुँचे।",
+   "en": "As the demon king made ready, demons came from every direction and from the nether world, by tens of millions upon tens of millions."
+  },
+  {
+   "n": 40,
+   "sa": "अथ शुम्भनिशुम्भाद्यैर्बलाधिपतिकोटिभिः ।\nनिर्जगाम महावीरः सिन्धुपुत्रः प्रतापवान् ॥",
+   "hi": "फिर शुंभ, निशुंभ आदि करोड़ों सेनापतियों के साथ प्रतापी महावीर सिंधु-पुत्र निकला।",
+   "en": "Then the mighty hero, son of the Ocean, set out with Shumbha, Nishumbha and tens of millions of other commanders."
+  },
+  {
+   "n": 41,
+   "sa": "प्राप त्रिविष्टपं सद्यः सर्वसैन्यसमावृतः ।\nदध्मौ शङ्खं जलधिजो नेदुर्वीराश्च सर्वतः ॥",
+   "hi": "सारी सेना से घिरा वह तुरंत स्वर्ग पहुँचा; जलधि-पुत्र ने शंख बजाया और सब ओर वीर गरजने लगे।",
+   "en": "Surrounded by his whole army, he reached heaven at once; the Ocean's son blew his conch, and heroes roared on every side."
+  },
+  {
+   "n": 42,
+   "sa": "गत्वा त्रिविष्टपं दैत्यो नन्दनाधिष्ठितोऽभवत् ।\nसर्वसैन्यं समावृत्य कुर्वाणः सिंहवद्रवम् ॥",
+   "hi": "स्वर्ग जाकर वह दैत्य सारी सेना को फैलाकर सिंह की भाँति गरजता हुआ नंदन वन में ठहरा।",
+   "en": "Reaching heaven, the demon spread his whole army around and, roaring like a lion, camped in the Nandana garden."
+  },
+  {
+   "n": 43,
+   "sa": "पुरमावृत्य तिष्ठत्तद् दृष्ट्वा सैन्यबलं महत् ।\nनिर्ययुस्त्वमरावत्या देवा युद्धाय दंशिताः ॥",
+   "hi": "नगर को घेरकर खड़ी उस विशाल सेना को देखकर देवता कवच पहनकर युद्ध के लिए अमरावती से निकले।",
+   "en": "Seeing that vast army besieging the city, the gods put on their armour and marched out of Amaravati to fight."
+  },
+  {
+   "n": 44,
+   "sa": "ततः समभवद्युद्धं देवदानवसेनयोः ।\nमुसलैः परिघैर्बाणैर्गदापरशुशक्तिभिः ॥",
+   "hi": "तब देवताओं और दानवों की सेनाओं में मूसल, परिघ, बाण, गदा, फरसे और शक्तियों से युद्ध हुआ।",
+   "en": "Then battle broke out between the armies of the gods and the demons, with pestles, clubs, arrows, maces, axes and spears."
+  },
+  {
+   "n": 45,
+   "sa": "तेऽन्योऽन्यं समधावेतां जघ्नतुश्च परस्परम् ।\nक्षणेनाभवतां सेने रुधिरौघपरिप्लुते ॥",
+   "hi": "वे एक-दूसरे पर दौड़े और एक-दूसरे को मारा; क्षण भर में दोनों सेनाएँ खून की धारा में डूब गईं।",
+   "en": "They rushed at each other and struck each other down; in a moment both armies were drenched in streams of blood."
+  },
+  {
+   "n": 46,
+   "sa": "पतितैः पात्यमानैश्च गजाश्वरथपत्तिभिः ।\nव्यराजत रणे भूमिः सन्ध्याभ्रपटलैरिव ॥",
+   "hi": "गिरे और गिराए जाते हाथियों, घोड़ों, रथों और पैदलों से रणभूमि संध्या के बादलों की परतों जैसी शोभित हुई।",
+   "en": "With elephants, horses, chariots and foot soldiers fallen and falling, the battlefield glowed like banks of evening clouds."
+  },
+  {
+   "n": 47,
+   "sa": "तत्र युद्धे मृतान्दैत्यान्भार्गवस्तानजीवयत् ।\nविद्ययामृतजीविन्या मन्त्रितैस्तोयबिन्दुभिः ॥",
+   "hi": "उस युद्ध में मरे दैत्यों को भार्गव ने अमृत-संजीवनी विद्या से मंत्रित जल की बूँदों से जीवित कर दिया।",
+   "en": "Bhargava revived the demons slain in that battle with drops of water charged by his lore that restores the dead to life."
+  },
+  {
+   "n": 48,
+   "sa": "देवानपि तथा युद्धे तत्राजीवयदङ्गिराः ।\nदिव्यौषधैः समानीय द्रोणाद्रेः स पुनः पुनः ॥",
+   "hi": "वैसे ही अंगिरा (बृहस्पति) ने द्रोण पर्वत से दिव्य औषधियाँ लाकर युद्ध में देवताओं को बार-बार जीवित किया।",
+   "en": "Likewise Angiras's son, Brihaspati, brought divine herbs from Mount Drona and revived the gods in battle again and again."
+  },
+  {
+   "n": 49,
+   "sa": "दृष्टवान्स तथा युद्धे पुनरेव समुत्थितान् ।\nजलन्धरः क्रोधवशो भार्गवं वाक्यमब्रवीत् ॥",
+   "hi": "युद्ध में उन्हें फिर से उठा हुआ देखकर क्रोध के वश हुए जलंधर ने भार्गव से कहा।",
+   "en": "Seeing them rise again in the battle, Jalandhara, overcome with anger, said to Bhargava:"
+  },
+  {
+   "n": 50,
+   "sa": "मया देवा हता युद्धे उत्तिष्ठन्ति कथं पुनः ।\nत्वत्तः सञ्जीविनी विद्या नैवान्यत्रेति वै श्रुता ॥",
+   "hi": "मेरे द्वारा युद्ध में मारे गए देवता फिर कैसे उठ जाते हैं? सुना है कि संजीवनी विद्या आपके पास है, और कहीं नहीं।",
+   "en": "The gods I kill in battle, how do they rise again? I have heard the life-restoring lore is with you and nowhere else.",
+   "speaker_sa": "जलन्धर उवाच",
+   "speaker_hi": "जलंधर ने कहा",
+   "speaker_en": "Jalandhara said"
+  },
+  {
+   "n": 51,
+   "sa": "इत्याकर्ण्य वचस्तस्य सिन्धुपुत्रस्य भार्गवः ।\nप्रत्युवाच प्रसन्नात्मा गुरुः शुक्रो जलन्धरम् ॥",
+   "hi": "सिंधु-पुत्र की यह बात सुनकर गुरु भार्गव शुक्र ने प्रसन्न मन से जलंधर को उत्तर दिया।",
+   "en": "Hearing these words of the Ocean's son, the teacher Bhargava, Shukra, answered Jalandhara with a glad heart.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 52,
+   "sa": "दिव्यौषधीः समानीय द्रोणाद्रेरङ्गिराः सुरान् ।\nजीवयत्येष वै तात सत्यं जानीहि मे वचः ॥",
+   "hi": "हे तात, अंगिरा द्रोण पर्वत से दिव्य औषधियाँ लाकर देवताओं को जीवित करते हैं; मेरी बात सच मानो।",
+   "en": "My son, Angiras's son brings divine herbs from Mount Drona and revives the gods; know my words are true.",
+   "speaker_sa": "शुक्र उवाच",
+   "speaker_hi": "शुक्र ने कहा",
+   "speaker_en": "Shukra said"
+  },
+  {
+   "n": 53,
+   "sa": "जयमिच्छसि चेत्तात श‍ृणु मे वचनं शुभम् ।\nततः सोऽरं भुजाभ्यां त्वं द्रोणमब्धावुपाहर ॥",
+   "hi": "हे तात, यदि विजय चाहते हो, तो मेरी शुभ बात सुनो: तुम शीघ्र अपनी भुजाओं से द्रोण को उठाकर समुद्र में ले जाओ।",
+   "en": "If you want victory, my son, hear my good counsel: quickly lift Drona in your arms and take it into the sea."
+  },
+  {
+   "n": 54,
+   "sa": "इत्युक्तः स तु दैत्येन्द्रो गुरुणा भार्गवेण ह ।\nद्रुतं जगाम यत्रासावास्ते चैवाद्रिराट् च सः ॥",
+   "hi": "गुरु भार्गव के ऐसा कहने पर दैत्येंद्र शीघ्र वहाँ गया जहाँ वह पर्वतराज था।",
+   "en": "Told this by his teacher Bhargava, the demon lord went swiftly to where that king of mountains stood.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 55,
+   "sa": "भुजाभ्यां तरसा दैत्यो नीत्वा द्रोणं च तं तदा ।\nप्राक्षिपत्सागरे तूर्णं चित्रं न हरतेजसि ॥",
+   "hi": "दैत्य ने भुजाओं से बलपूर्वक द्रोण को उठाकर तुरंत सागर में फेंक दिया; हर के तेज में यह कोई आश्चर्य नहीं।",
+   "en": "The demon lifted Drona in his arms by force and threw it at once into the sea; no wonder, in one born of Hara's radiance."
+  },
+  {
+   "n": 56,
+   "sa": "पुनरायान्महावीरस्सिन्धुपुत्रो महाहवम् ।\nजघानास्त्रैश्च विविधैः सुरान्कृत्वा बलं महत् ॥",
+   "hi": "फिर महावीर सिंधु-पुत्र महायुद्ध में लौटा और बड़ी सेना बनाकर नाना अस्त्रों से देवताओं को मारने लगा।",
+   "en": "Then the great hero, the Ocean's son, returned to the great battle and, marshalling a mighty force, cut down the gods with weapons of every kind."
+  },
+  {
+   "n": 57,
+   "sa": "अथ देवान्हतान्दृष्ट्वा द्रोणाद्रिमगमद् गुरुः ।\nतावत्तत्र गिरीद्रं तं न ददर्श सुरार्चितः ॥",
+   "hi": "तब देवताओं को मरा देखकर गुरु द्रोण पर्वत गए, पर देवताओं से पूजित (बृहस्पति) ने वहाँ उस पर्वतराज को नहीं देखा।",
+   "en": "Then, seeing the gods slain, their teacher went to Mount Drona, but he whom the gods revere found that great mountain gone."
+  },
+  {
+   "n": 58,
+   "sa": "ज्ञात्वा दैत्यहृतं द्रोणं धिषणो भयविह्वलः ।\nआगत्य देवान्प्रोवाच जीवो व्याकुलमानसः ॥",
+   "hi": "द्रोण को दैत्य द्वारा हर लिया गया जानकर भय से विह्वल, व्याकुल मन वाले बृहस्पति ने आकर देवताओं से कहा।",
+   "en": "Realising that the demon had carried off Drona, Brihaspati, shaken with fear and troubled in mind, came and said to the gods:"
+  },
+  {
+   "n": 59,
+   "sa": "पलायध्वं सुराः सर्वे द्रोणो नास्ति गिरिर्महान् ।\nध्रुवं ध्वस्तश्च दैत्येन पाथोधितनयेन हि ॥",
+   "hi": "हे देवताओ, सब भाग जाओ; महान द्रोण पर्वत नहीं है, निश्चय ही समुद्र-पुत्र दैत्य ने उसे नष्ट कर दिया है।",
+   "en": "Gods, all of you flee; the great mountain Drona is gone, surely destroyed by the demon, the Ocean's son.",
+   "speaker_sa": "गुरुरुवाच",
+   "speaker_hi": "गुरु ने कहा",
+   "speaker_en": "The teacher said"
+  },
+  {
+   "n": 60,
+   "sa": "जलन्धरो महादैत्यो नायं जेतुं क्षमो यतः ।\nरुद्रांशसम्भवो ह्येष सर्वामरविमर्दनः ॥",
+   "hi": "महादैत्य जलंधर जीता नहीं जा सकता, क्योंकि यह रुद्र के अंश से उत्पन्न है और सब देवताओं को कुचलने वाला है।",
+   "en": "The great demon Jalandhara cannot be conquered, for he is born of a portion of Rudra and crushes all the gods."
+  },
+  {
+   "n": 61,
+   "sa": "मया ज्ञातः प्रभावोऽस्य यथोत्पन्नः स्वयं सुराः ।\nशिवापमानकृच्छक्रचेष्टितं स्मरताखिलम् ॥",
+   "hi": "हे देवताओ, मैंने इसका प्रभाव जान लिया है कि यह स्वयं कैसे उत्पन्न हुआ; शिव का अपमान करने वाले इंद्र का सारा आचरण याद करो।",
+   "en": "Gods, I have understood his power and how he came to be; remember all of Indra's conduct, when he insulted Shiva."
+  },
+  {
+   "n": 62,
+   "sa": "श्रुत्वा तद्वचनं देवाःसुराचार्यप्रकीर्तितम् ।\nजयाशां त्यक्तवन्तस्ते भयविह्वलितास्तथा ॥",
+   "hi": "देवगुरु की कही यह बात सुनकर भय से विह्वल देवताओं ने विजय की आशा छोड़ दी।",
+   "en": "Hearing these words of the gods' teacher, the gods, shaken with fear, gave up hope of victory.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 63,
+   "sa": "दैत्यराजेन तेनातिहन्यमानाः समन्ततः ।\nधैर्यं त्यक्त्वाऽपलायन्त दिशो दश सवासवाः ॥",
+   "hi": "उस दैत्यराज से सब ओर से बुरी तरह मारे जाते हुए वे इंद्र सहित धैर्य छोड़कर दसों दिशाओं में भाग गए।",
+   "en": "Struck down on every side by that demon king, they lost heart and fled with Indra in all ten directions."
+  },
+  {
+   "n": 64,
+   "sa": "देवान्विद्रावितान्दृष्ट्वा दैत्यः सागरनन्दनः ।\nशङ्खभेरीजयरवैः प्रविवेशामरावतीम् ॥",
+   "hi": "देवताओं को भगाया हुआ देखकर सागरनंदन दैत्य शंख, भेरी और जय-जयकार के साथ अमरावती में प्रविष्ट हुआ।",
+   "en": "Seeing the gods put to flight, the demon, son of the Ocean, entered Amaravati to the sound of conches, drums and cries of victory."
+  },
+  {
+   "n": 65,
+   "sa": "प्रविष्टे नगरीं दैत्ये देवाः शक्रपुरोगमाः ।\nसुवर्णाद्रिगुहां प्राप्ता न्यवसन्दैत्यतापिताः ॥",
+   "hi": "दैत्य के नगर में प्रवेश करने पर दैत्य से पीड़ित इंद्र आदि देवता सुमेरु की गुफा में जाकर रहने लगे।",
+   "en": "When the demon entered the city, the gods led by Indra, tormented by him, went to a cave in golden Meru and dwelt there."
+  },
+  {
+   "n": 66,
+   "sa": "तदैव सर्वेष्वसुरोऽधिकारे-\nष्विन्द्रादिकानां विनिवेश्य सम्यक् ।\nशुम्भादिकान्दैत्यवरान् पृथक्पृथक्\nस्वयं सुवर्णाद्रिगुहां व्यगान्मुने ॥",
+   "hi": "हे मुनि, तब उस असुर ने इंद्र आदि के सब अधिकारों पर शुंभ आदि श्रेष्ठ दैत्यों को अलग-अलग भली-भाँति नियुक्त किया, और स्वयं सुमेरु की गुफा की ओर गया।",
+   "en": "Then, O sage, the demon duly installed Shumbha and the other chief demons, each in one of the offices of Indra and the gods, and himself set out for the cave in golden Meru."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

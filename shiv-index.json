@@ -1293,93 +1293,93 @@
     {
      "n": 7,
      "sa": "देवस्तुतिवर्णनम्",
-     "title_hi": "देवस्तुतिवर्णनम्",
-     "title_en": "देवस्तुतिवर्णनम्",
-     "ready": false
+     "title_hi": "देवताओं का जप और शिव का वर",
+     "title_en": "The Gods' Chant and Shiva's Boon",
+     "ready": true
     },
     {
      "n": 8,
      "sa": "रथादियुद्धप्रकारवर्णनम्",
-     "title_hi": "रथादियुद्धप्रकारवर्णनम्",
-     "title_en": "रथादियुद्धप्रकारवर्णनम्",
-     "ready": false
+     "title_hi": "रथ आदि का वर्णन",
+     "title_en": "The Chariot of the Gods",
+     "ready": true
     },
     {
      "n": 9,
      "sa": "शिवयात्रावर्णनम्",
-     "title_hi": "शिवयात्रावर्णनम्",
-     "title_en": "शिवयात्रावर्णनम्",
-     "ready": false
+     "title_hi": "शिव का युद्ध के लिए प्रस्थान",
+     "title_en": "Shiva Sets Out",
+     "ready": true
     },
     {
      "n": 10,
      "sa": "त्रिपुरदाहवर्णनम्",
-     "title_hi": "त्रिपुरदाहवर्णनम्",
-     "title_en": "त्रिपुरदाहवर्णनम्",
-     "ready": false
+     "title_hi": "त्रिपुर का दहन",
+     "title_en": "The Burning of Tripura",
+     "ready": true
     },
     {
      "n": 11,
      "sa": "देवस्तुतिवर्णनम्",
-     "title_hi": "देवस्तुतिवर्णनम्",
-     "title_en": "देवस्तुतिवर्णनम्",
-     "ready": false
+     "title_hi": "देवताओं द्वारा स्तुति",
+     "title_en": "Hymns After the Victory",
+     "ready": true
     },
     {
      "n": 12,
      "sa": "देवस्तुतिवर्णनम्",
-     "title_hi": "देवस्तुतिवर्णनम्",
-     "title_en": "देवस्तुतिवर्णनम्",
-     "ready": false
+     "title_hi": "मय को वर और मुंडियों का भविष्य",
+     "title_en": "Boons for Maya and the Shaven Ones",
+     "ready": true
     },
     {
      "n": 13,
      "sa": "जलन्धरवधोपाख्याने शक्रजीवनम्",
-     "title_hi": "जलन्धरवधोपाख्याने शक्रजीवनम्",
-     "title_en": "जलन्धरवधोपाख्याने शक्रजीवनम्",
-     "ready": false
+     "title_hi": "इंद्र को जीवन-दान",
+     "title_en": "Indra's Life Is Spared",
+     "ready": true
     },
     {
      "n": 14,
      "sa": "जलन्धरवधोपाख्याने जलन्धरोत्पत्तिविवाहवर्णनम्",
-     "title_hi": "जलन्धरवधोपाख्याने जलन्धरोत्पत्तिविवाहवर्णनम्",
-     "title_en": "जलन्धरवधोपाख्याने जलन्धरोत्पत्तिविवाहवर्णनम्",
-     "ready": false
+     "title_hi": "जलंधर का जन्म और विवाह",
+     "title_en": "The Birth and Marriage of Jalandhara",
+     "ready": true
     },
     {
      "n": 15,
      "sa": "जलन्धरवधोपाख्याने देवजलन्धरयुद्धवर्णनम्",
-     "title_hi": "जलन्धरवधोपाख्याने देवजलन्धरयुद्धवर्णनम्",
-     "title_en": "जलन्धरवधोपाख्याने देवजलन्धरयुद्धवर्णनम्",
-     "ready": false
+     "title_hi": "देवताओं और जलंधर का युद्ध",
+     "title_en": "Jalandhara Wars on the Gods",
+     "ready": true
     },
     {
      "n": 16,
      "sa": "देवयुद्धवर्णनम्",
-     "title_hi": "देवयुद्धवर्णनम्",
-     "title_en": "देवयुद्धवर्णनम्",
-     "ready": false
+     "title_hi": "देवताओं का युद्ध",
+     "title_en": "Vishnu Joins the Battle",
+     "ready": true
     },
     {
      "n": 17,
      "sa": "जलन्धरोपाख्याने विष्णुजलन्धरयुद्धवर्णनम्",
-     "title_hi": "जलन्धरोपाख्याने विष्णुजलन्धरयुद्धवर्णनम्",
-     "title_en": "जलन्धरोपाख्याने विष्णुजलन्धरयुद्धवर्णनम्",
-     "ready": false
+     "title_hi": "विष्णु और जलंधर का युद्ध",
+     "title_en": "Vishnu Fights Jalandhara",
+     "ready": true
     },
     {
      "n": 18,
      "sa": "जलन्धरवधोपाख्याने देवर्षिजलन्धरसंवादः",
-     "title_hi": "जलन्धरवधोपाख्याने देवर्षिजलन्धरसंवादः",
-     "title_en": "जलन्धरवधोपाख्याने देवर्षिजलन्धरसंवादः",
-     "ready": false
+     "title_hi": "नारद और जलंधर का संवाद",
+     "title_en": "Narada Visits Jalandhara",
+     "ready": true
     },
     {
      "n": 19,
      "sa": "जलन्धरवधोपाख्याने दूतसंवादः",
-     "title_hi": "जलन्धरवधोपाख्याने दूतसंवादः",
-     "title_en": "जलन्धरवधोपाख्याने दूतसंवादः",
-     "ready": false
+     "title_hi": "दूत राहु और कीर्तिमुख",
+     "title_en": "The Envoy Rahu and Kirtimukha",
+     "ready": true
     },
     {
      "n": 20,

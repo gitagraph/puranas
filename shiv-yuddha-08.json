@@ -1,0 +1,201 @@
+{
+ "chapter": 8,
+ "title_sa": "रथादियुद्धप्रकारवर्णनम्",
+ "title_hi": "रथ आदि का वर्णन",
+ "title_en": "The Chariot of the Gods",
+ "summary_hi": "विश्वकर्मा शिव के लिए सर्वलोकमय सुनहरा रथ बनाते हैं: सूर्य और चंद्रमा उसके पहिए हैं, ऋतुएँ नेमियाँ, आकाश उसका आसन, मेरु आधार, वर्ष उसका वेग। ब्रह्मा सारथी हैं, चारों वेद घोड़े, प्रणव चाबुक, मेरु धनुष, सर्पराज प्रत्यंचा, सरस्वती धनुष की घंटी, विष्णु बाण और अग्नि बाण की नोक। ब्रह्मांड में जो कुछ है, वह सब इस रथ में है।",
+ "summary_en": "Vishvakarma builds Shiva a golden chariot made of all the worlds: the sun and moon are its wheels, the seasons their rims, the sky its seat, Meru its base, the years its speed. Brahma is the charioteer, the four Vedas the horses, Om the goad, Meru the bow, the serpent king its string, Sarasvati the bow's bell, Vishnu the arrow and Fire its tip. Whatever exists in the cosmic egg is in this chariot.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "सनत्कुमार सर्वज्ञ शैवप्रवर सन्मते ।\nअद्भुतेयं कथा तात श्राविता परमेशितुः ॥",
+   "hi": "हे सर्वज्ञ, श्रेष्ठ शैव, उत्तम बुद्धि वाले सनत्कुमार, हे तात, आपने परमेश्वर की यह अद्भुत कथा सुनाई।",
+   "en": "Sanatkumara, all-knowing, foremost devotee of Shiva, of noble mind, dear father, you have told me this wonderful story of the Supreme Lord.",
+   "speaker_sa": "व्यास उवाच",
+   "speaker_hi": "व्यास ने कहा",
+   "speaker_en": "Vyasa said"
+  },
+  {
+   "n": 2,
+   "sa": "इदानीं रथनिर्माणं ब्रूहि देवमयं परम् ।\nशिवार्थं यत्कृतं दिव्यं धीमता विश्वकर्मणा ॥",
+   "hi": "अब उस परम देवमय दिव्य रथ के निर्माण का वर्णन कीजिए, जो बुद्धिमान विश्वकर्मा ने शिव के लिए बनाया।",
+   "en": "Now tell me of the building of that supreme divine chariot made of the gods, which wise Vishvakarma made for Shiva."
+  },
+  {
+   "n": 3,
+   "sa": "इत्याकर्ण्य वचस्तस्य व्यासस्य स मुनीश्वरः ।\nसनत्कुमारः प्रोवाच स्मृत्वा शिवपदाम्बुजम् ॥",
+   "hi": "व्यास की यह बात सुनकर मुनीश्वर सनत्कुमार ने शिव के चरणकमलों का स्मरण करके कहा।",
+   "en": "Hearing Vyasa's words, the great sage Sanatkumara remembered Shiva's lotus feet and spoke.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 4,
+   "sa": "श‍ृणु व्यास महाप्राज्ञ रथादेर्निर्मितिं मुने ।\nयथामति प्रवक्ष्येऽहं स्मृत्वा शिवपदाम्बुजम् ॥",
+   "hi": "हे महाप्राज्ञ मुनि व्यास, रथ आदि के निर्माण को सुनो; शिव के चरणकमलों का स्मरण करके मैं अपनी बुद्धि के अनुसार कहूँगा।",
+   "en": "Listen, wise sage Vyasa, to the building of the chariot and the rest; remembering Shiva's lotus feet, I will tell it as best I can.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 5,
+   "sa": "अथ देवस्य रुद्रस्य निर्मितो विश्वकर्मणा ।\nसर्वलोकमयो दिव्यो रथो यत्नेन सादरम् ॥",
+   "hi": "तब विश्वकर्मा ने यत्न और आदर से देव रुद्र के लिए सर्वलोकमय दिव्य रथ बनाया।",
+   "en": "Then Vishvakarma, with great care and reverence, built for the god Rudra a divine chariot made of all the worlds."
+  },
+  {
+   "n": 6,
+   "sa": "सर्वभूतमयश्चैव सौवर्णः सर्वसम्मतः ।\nरथाङ्गं दक्षिणं सूर्यस्तद्वामं सोम एव च ॥",
+   "hi": "वह सर्वभूतमय, सोने का और सबके द्वारा सराहा गया था। उसका दाहिना पहिया सूर्य था और बायाँ चंद्रमा।",
+   "en": "It was made of all beings, golden and admired by all. Its right wheel was the Sun and its left the Moon."
+  },
+  {
+   "n": 7,
+   "sa": "दक्षिणं द्वादशारं हि षोडशारं तथोत्तरम् ।\nअरेषु तेषु विप्रेन्द्र आदित्या द्वादशैव तु ॥",
+   "hi": "दाहिने (पहिए) में बारह अरे थे और बाएँ में सोलह। हे विप्रेंद्र, उन अरों में बारह आदित्य ही थे।",
+   "en": "The right wheel had twelve spokes and the left sixteen. In those spokes, chief of Brahmins, were the twelve Adityas."
+  },
+  {
+   "n": 8,
+   "sa": "शशिनः षोडशारास्तु कला वामस्य सुव्रत ।\nऋक्षाणि तु तथा तस्य वामस्यैव विभूषणम् ॥",
+   "hi": "हे सुव्रत, बाएँ (पहिए) के सोलह अरे चंद्रमा की कलाएँ थीं, और नक्षत्र उसी बाएँ (पहिए) के आभूषण थे।",
+   "en": "The sixteen spokes of the left wheel, man of good vows, were the digits of the moon, and the stars adorned that same left wheel."
+  },
+  {
+   "n": 9,
+   "sa": "ऋतवो नेमयः षट् च तयोर्वै विप्रपुङ्गव ।\nपुष्करं चान्तरिक्षं वै रथनीडश्च मन्दरः ॥",
+   "hi": "हे विप्रश्रेष्ठ, छह ऋतुएँ उन दोनों की नेमियाँ थीं; आकाश (रथ का) पुष्कर था और मंदर रथ का आसन।",
+   "en": "The six seasons, best of Brahmins, were the rims of the two wheels; the sky was its frame and Mandara the chariot's seat."
+  },
+  {
+   "n": 10,
+   "sa": "अस्ताद्रिरुदयाद्रिस्तु तावुभौ कूबरौ स्मृतौ ।\nअधिष्ठानं महामेरुराश्रयाः केशराचलाः ॥",
+   "hi": "अस्ताचल और उदयाचल उसके दोनों कूबर (जुए के खंभे) माने गए; महामेरु आधार था और केसर-पर्वत उसके सहारे।",
+   "en": "The mountains of sunset and sunrise were its two poles; great Meru was its base and the Keshara mountains its supports."
+  },
+  {
+   "n": 11,
+   "sa": "वेगः संवत्सरास्तस्य अयने चक्रसङ्गमौ ।\nमुहूर्ता बन्धुरास्तस्य शम्याश्चैव कलाः स्मृताः ॥",
+   "hi": "संवत्सर उसका वेग थे, दोनों अयन पहियों के जोड़; मुहूर्त उसके बंधन और कलाएँ उसकी कीलें मानी गईं।",
+   "en": "The years were its speed, the two solstices the joints of its wheels; the hours its fastenings, and the kalas its pins."
+  },
+  {
+   "n": 12,
+   "sa": "तस्य काष्ठाः स्मृता घोणाश्चाक्षदण्डाः क्षणाश्च वै ।\nनिमेषाश्चानुकर्षाश्च ईषाश्चानुलवाः स्मृताः ॥",
+   "hi": "काष्ठाएँ उसकी नासिकाएँ, क्षण धुरी के डंडे, निमेष अनुकर्ष (नीचे की लकड़ी) और लव ईषा (जुए का डंडा) माने गए।",
+   "en": "The kashthas were its front, the instants its axle-rods, the blinks its lower frame and the lavas its shafts."
+  },
+  {
+   "n": 13,
+   "sa": "द्यौर्वरूथं रथस्यास्य स्वर्गमोक्षावुभौ ध्वजौ ।\nयुगान्तकोटितौ तस्य भ्रमकामदुघौ स्मृतौ ॥",
+   "hi": "आकाश इस रथ का आवरण था, स्वर्ग और मोक्ष दोनों ध्वज; युगांत के कोटि उसके भ्रम और कामधेनु माने गए।",
+   "en": "The heavens were its covering, heaven and liberation its two banners; the ends of the yoke were Bhrama and the wish-granting cow."
+  },
+  {
+   "n": 14,
+   "sa": "ईषादण्डस्तथा व्यक्तं वृद्धिस्तस्यैव नड्वलः ।\nकोणास्तस्याप्यहङ्कारो भूतानि च बलं स्मृतम् ॥",
+   "hi": "अव्यक्त (प्रकृति) उसका ईषादंड था, बुद्धि उसका नड्वल; अहंकार उसके कोने थे और भूत उसका बल।",
+   "en": "The unmanifest was its pole, intellect its reed-frame; ego was its corners and the elements its strength."
+  },
+  {
+   "n": 15,
+   "sa": "इन्द्रियाणि च तस्यैव भूषणानि समन्ततः ।\nश्रद्धा च गतिरस्यैव रथस्य मुनिसत्तम ॥",
+   "hi": "हे मुनिसत्तम, इंद्रियाँ उसके चारों ओर के आभूषण थीं और श्रद्धा उस रथ की गति थी।",
+   "en": "The senses, best of sages, were its ornaments all round, and faith was the chariot's motion."
+  },
+  {
+   "n": 16,
+   "sa": "तदानीं भूषणान्येव षडङ्गान्युपभूषणम् ।\nपुराणन्यायमीमांसाधर्मशास्त्राणि सुव्रताः ॥",
+   "hi": "तब छह वेदांग उसके आभूषण और उपभूषण थे, हे सुव्रतो; पुराण, न्याय, मीमांसा और धर्मशास्त्र भी।",
+   "en": "Then the six limbs of the Veda were its ornaments and finer adornments, men of good vows, and so were the Puranas, logic, Mimamsa and the books of dharma."
+  },
+  {
+   "n": 17,
+   "sa": "बलाशया वराश्चैव सर्वलक्षणसंयुताः ।\nमन्त्रा घण्टाः स्मृतास्तेषां वर्णपादास्तदाश्रमाः ॥",
+   "hi": "सब लक्षणों से युक्त श्रेष्ठ बलाशय (उसके घोड़ों के आसन थे); मंत्र घंटियाँ माने गए, वर्ण उनके पाद और आश्रम (उनके स्थान)।",
+   "en": "The finest strength-holders, bearing every good mark, were its fittings; the mantras were its bells, the classes their feet and the stages of life their places."
+  },
+  {
+   "n": 18,
+   "sa": "अथो बन्धो ह्यनन्तस्तु सहस्रफणभूषितः ।\nदिशः पादा रथस्यास्य तथा चोपदिशश्च ह ॥",
+   "hi": "हज़ार फनों से सुशोभित अनंत (शेषनाग) उसका बंधन था; दिशाएँ और उपदिशाएँ इस रथ के पाद थे।",
+   "en": "Ananta, adorned with a thousand hoods, was its binding; the directions and intermediate directions were the chariot's feet."
+  },
+  {
+   "n": 19,
+   "sa": "पुष्कराद्याः पताकाश्च सौवर्णा रत्नभूषिताः ।\nसमुद्रास्तस्य चत्वारो रथकम्बलिनःस्मृताः ॥",
+   "hi": "पुष्कर आदि (तीर्थ) रत्नों से सजी सोने की पताकाएँ थीं; चारों समुद्र उसके रथ-कंबल माने गए।",
+   "en": "Pushkara and the other holy lakes were its golden banners set with gems; the four oceans were its chariot blankets."
+  },
+  {
+   "n": 20,
+   "sa": "गङ्गाद्याः सरितश्रेष्ठाः सर्वाभरणभूषिताः ।\nचामरासक्तहस्ताग्राः सर्वाः स्त्रीरूपशोभिताः ॥",
+   "hi": "गंगा आदि श्रेष्ठ नदियाँ सब आभूषणों से सजी, हाथों में चँवर लिए, सब स्त्री-रूप में शोभित थीं,",
+   "en": "The Ganga and the other great rivers, decked with every ornament, holding fly-whisks in their hands, all shone in the form of women,"
+  },
+  {
+   "n": 21,
+   "sa": "तत्र तत्र कृतस्थानाः शोभयाञ्चक्रिरे रथम् ।\nआवहाद्यास्तथा सप्त सोपानं हैममुत्तमम् ॥",
+   "hi": "और जगह-जगह स्थान बनाकर उन्होंने रथ को सुशोभित किया। आवह आदि सात (वायु) उत्तम सोने की सीढ़ी थे।",
+   "en": "and, taking their places here and there, they adorned the chariot. The seven winds, Avaha and the rest, were its fine golden steps."
+  },
+  {
+   "n": 22,
+   "sa": "लोकालोकाचलस्तस्योपसोपानाः समन्ततः ।\nविषयश्च तथा बाह्यो मानसादिस्तु शोभनः ॥",
+   "hi": "लोकालोक पर्वत उसके चारों ओर की उपसीढ़ियाँ थे; बाहरी विषय और मानस आदि सुंदर (सरोवर भी)।",
+   "en": "The Lokaloka mountain formed the lesser steps all round; the outer realm and Lake Manasa and the others were its beauty."
+  },
+  {
+   "n": 23,
+   "sa": "पाशाः समन्ततस्तस्य सर्वे वर्षाचलाः स्मृताः ।\nतलास्तस्य रथस्याऽथ सर्वे तलनिवासिनः ॥",
+   "hi": "सब वर्ष-पर्वत उसके चारों ओर के पाश माने गए, और पाताल में रहने वाले सब उस रथ के तल थे।",
+   "en": "All the mountains dividing the continents were its cords all round, and all the dwellers of the nether worlds were its floor."
+  },
+  {
+   "n": 24,
+   "sa": "सारथिर्भगवान्ब्रह्मा देवा रश्मिधराः स्मृताः ।\nप्रतोदो ब्रह्मणस्तस्य प्रणवो ब्रह्मदैवतम् ॥",
+   "hi": "भगवान ब्रह्मा सारथी थे और देवता लगाम पकड़ने वाले माने गए; उस ब्रह्मा का चाबुक प्रणव था, जिसके देवता ब्रह्म हैं।",
+   "en": "Lord Brahma was the charioteer and the gods held the reins; Brahma's goad was Om, whose deity is Brahman."
+  },
+  {
+   "n": 25,
+   "sa": "अकारश्च महच्छत्रं मन्दरः पार्श्वदण्डभाक् ।\nशैलेन्द्रः कार्मुकं तस्य ज्या भुजङ्गाधिपः स्वयम् ॥",
+   "hi": "अकार महान छत्र था, मंदर बगल का दंड; शैलेंद्र (मेरु) उसका धनुष था और स्वयं सर्पराज प्रत्यंचा।",
+   "en": "The letter A was the great parasol, Mandara the side staff; the king of mountains was his bow and the lord of serpents himself its string."
+  },
+  {
+   "n": 26,
+   "sa": "घण्टा सरस्वती देवी धनुषः श्रुतिरूपिणी ।\nइषुर्विष्णुर्महातेजास्त्वग्निः शल्यं प्रकीर्तितम् ॥",
+   "hi": "वेद-रूपिणी देवी सरस्वती धनुष की घंटी थीं; महातेजस्वी विष्णु बाण थे और अग्नि उसकी नोक कही गई।",
+   "en": "The goddess Sarasvati, in the form of scripture, was the bow's bell; radiant Vishnu was the arrow and Fire was called its tip."
+  },
+  {
+   "n": 27,
+   "sa": "हयास्तस्य तथा प्रोक्ताश्चत्वारो निगमा मुने ।\nज्योतींषि भूषणं तेषामवशिष्टान्यतः परम् ॥",
+   "hi": "हे मुनि, चारों वेद उसके घोड़े कहे गए; बचे हुए ज्योतिर्गण उनके आभूषण थे।",
+   "en": "The four Vedas, O sage, were declared its horses; the remaining heavenly lights were their ornaments."
+  },
+  {
+   "n": 28,
+   "sa": "अनीकं विषसम्भूतं वायवो वादकाः स्मृताः ।\nऋषयो व्यासमुख्याश्च वाहवाहास्तथाभवन् ॥",
+   "hi": "विष से उत्पन्न (वस्तुएँ) उसकी सेना थीं, वायु बाजा बजाने वाले माने गए, और व्यास आदि ऋषि वाहन चलाने वाले हुए।",
+   "en": "Things born of poison were its army, the winds its musicians, and the sages headed by Vyasa its drivers."
+  },
+  {
+   "n": 29,
+   "sa": "स्वल्पाक्षरैः सम्ब्रवीमि किं बहूक्त्या मुनीश्वर ।\nब्रह्माण्डे चैव यत्किञ्चिद्वस्तुतद्वै रथे स्मृतम् ॥",
+   "hi": "हे मुनीश्वर, अधिक कहने से क्या? थोड़े शब्दों में कहता हूँ: ब्रह्मांड में जो कुछ भी वस्तु है, वह सब उस रथ में मानी गई।",
+   "en": "What need of more words, chief of sages? Briefly: whatever exists in the cosmic egg was in that chariot."
+  },
+  {
+   "n": 30,
+   "sa": "एवं सम्यक्कृतस्तेन धीमता विश्वकर्मणा ।\nसरथादिप्रकारो हि ब्रह्मविष्ण्वाज्ञया शुभः ॥",
+   "hi": "इस प्रकार ब्रह्मा और विष्णु की आज्ञा से बुद्धिमान विश्वकर्मा ने रथ आदि सब शुभ साधन भली-भाँति बनाए।",
+   "en": "Thus, at the command of Brahma and Vishnu, wise Vishvakarma rightly fashioned the auspicious chariot and all its equipment."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

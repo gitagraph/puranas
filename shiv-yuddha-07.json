@@ -1,0 +1,303 @@
+{
+ "chapter": 7,
+ "title_sa": "देवस्तुतिवर्णनम्",
+ "title_hi": "देवताओं का जप और शिव का वर",
+ "title_en": "The Gods' Chant and Shiva's Boon",
+ "summary_hi": "शिव देवताओं की बात मान लेते हैं, पर पार्वती और स्कंद के आने पर उनके साथ भवन में चले जाते हैं; द्वार पर खड़े देवता निराश होते हैं और कुंभोदर उन्हें डंडे से भगा देता है। विष्णु उन्हें \"ॐ नमः शिवाय शुभं शुभं कुरु कुरु शिवाय नमः ॐ\" मंत्र का एक करोड़ जप करने को कहते हैं। जप से प्रसन्न होकर शिव प्रकट होते हैं, त्रिपुर-वध का वचन देते हैं और रथ, सारथी, धनुष और बाण तैयार करने को कहते हैं; विश्वकर्मा सर्वदेवमय रथ बनाते हैं।",
+ "summary_en": "Shiva agrees to the gods' request, but when Parvati arrives with Skanda he goes into his palace with them; the gods left waiting at the door despair, and Kumbhodara drives them off with his staff. Vishnu tells them to chant ten million times the mantra \"Om namah shivaya, shubham shubham kuru kuru shivaya namah Om\". Pleased, Shiva appears, promises to destroy Tripura and asks for the chariot, charioteer, bow and arrow; Vishvakarma builds a chariot made of all the gods.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "एतच्छुत्वा तु सर्वेषां देवादीनां वचो हरः ।\nअङ्गीचकार सुप्रीत्या शरण्यो भक्तवत्सलः ॥",
+   "hi": "देवताओं आदि सबकी यह बात सुनकर शरणदाता, भक्तवत्सल हर ने बड़े प्रेम से उसे स्वीकार किया।",
+   "en": "Hearing what all the gods and the rest had said, Hara, giver of refuge and lover of devotees, gladly agreed.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 2,
+   "sa": "एतस्मिन्नन्तरे देवी पुत्राभ्यां संयुता शिवा ।\nआजगाम मुने तत्र यत्र देवान्वितो हरः ॥",
+   "hi": "हे मुनि, इसी बीच देवी शिवा अपने दोनों पुत्रों के साथ वहाँ आईं जहाँ देवताओं के साथ हर थे।",
+   "en": "Meanwhile, O sage, the Goddess came with her two sons to where Hara sat with the gods."
+  },
+  {
+   "n": 3,
+   "sa": "अथागतां शिवां दृष्ट्वा सर्वे विष्ण्वादयो द्रुतम् ।\nप्रणेमुरतिनम्रास्ते विस्मिता गतसम्भ्रमाः ॥",
+   "hi": "शिवा को आते देखकर विष्णु आदि सबने विस्मित होकर, घबराहट छोड़कर, बड़ी नम्रता से तुरंत प्रणाम किया।",
+   "en": "Seeing the Goddess arrive, Vishnu and all the others, amazed but composed, at once bowed most humbly."
+  },
+  {
+   "n": 4,
+   "sa": "प्रोचुर्जयेति सद्वाक्यं मुने सर्वे सुलक्षणम् ।\nतूष्णीमासन्नजानन्तस्तदागमनकारणम् ॥",
+   "hi": "हे मुनि, सबने \"जय हो\" ऐसा शुभ वचन कहा, और उनके आने का कारण न जानकर चुप रहे।",
+   "en": "O sage, they all spoke the auspicious words \"Victory to you\" and then fell silent, not knowing why she had come."
+  },
+  {
+   "n": 5,
+   "sa": "अथ सर्वैः स्तुता देवैर्देव्यद्भुतकुतूहला ।\nउवाच स्वामिनं प्रीत्या नानालीलाविशारदम् ॥",
+   "hi": "सब देवताओं से स्तुत, अद्भुत उत्सुकता वाली देवी ने नाना लीलाओं में निपुण अपने स्वामी से प्रेम से कहा।",
+   "en": "Praised by all the gods, the Goddess, full of wonderful eagerness, spoke lovingly to her husband, master of many plays."
+  },
+  {
+   "n": 6,
+   "sa": "क्रीडमानं विभो पश्य षण्मुखं रविसन्निभम् ।\nपुत्रं पुत्रवतां श्रेष्ठ भूषितं भूषणैर्वरैः ॥",
+   "hi": "हे विभो, हे पुत्रवानों में श्रेष्ठ, खेलते हुए, सूर्य जैसे तेजस्वी, उत्तम आभूषणों से सजे अपने पुत्र षण्मुख को देखिए।",
+   "en": "Mighty one, best of fathers, look at our son, the six-faced one, playing, bright as the sun and adorned with fine ornaments.",
+   "speaker_sa": "देव्युवाच",
+   "speaker_hi": "देवी ने कहा",
+   "speaker_en": "The Goddess said"
+  },
+  {
+   "n": 7,
+   "sa": "इत्येवं लोकमात्रा च वाग्भिःसम्बोधितश्शिवः ।\nन ययौ तृप्तिमीशानः पिबन् स्कन्दाननामृतम् ॥",
+   "hi": "लोकमाता द्वारा ऐसे वचनों से संबोधित ईशान शिव स्कंद के मुख का अमृत पीते हुए तृप्त नहीं हुए।",
+   "en": "Addressed thus by the mother of the worlds, Lord Shiva drank in the nectar of Skanda's face and could not have enough of it.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 8,
+   "sa": "न सस्मारागतान् देवान् निजतेजोनिपीडितान् ।\nस्कन्दमालिङ्ग्य चाघ्राय मुमोदाति महेश्वरः ॥",
+   "hi": "अपने तेज से पीड़ित, वहाँ आए देवताओं को उन्होंने याद नहीं किया; स्कंद को गले लगाकर, सूँघकर महेश्वर बहुत आनंदित हुए।",
+   "en": "He forgot the gods who had come, oppressed by his own radiance; embracing Skanda and kissing his head, the great Lord was overjoyed."
+  },
+  {
+   "n": 9,
+   "sa": "जगदम्बाथ तत्रैव सम्मन्त्र्य प्रभुणा च सा ।\nस्थित्वा किञ्चित्समुत्तस्थौ नानालीलाविशारदा ॥",
+   "hi": "फिर जगदंबा ने वहीं प्रभु से परामर्श किया और नाना लीलाओं में निपुण वे कुछ देर ठहरकर उठ खड़ी हुईं।",
+   "en": "Then the mother of the world conferred with the Lord there, and after staying a while, she, expert in many plays, rose."
+  },
+  {
+   "n": 10,
+   "sa": "ततः स नन्दी सह षण्मुखेन\nतया च सार्द्धं गिरिराजपुत्र्या ।\nविवेश शम्भुर्भवनं सुलीलः\nसुरैः समस्तैरभिवन्द्यमानः ॥",
+   "hi": "तब लीलामय शम्भु नंदी, षण्मुख और उस गिरिराज-पुत्री के साथ, सब देवताओं से वंदित होते हुए, भवन में चले गए।",
+   "en": "Then playful Shambhu, with Nandi, the six-faced one and the mountain king's daughter, saluted by all the gods, went into his palace."
+  },
+  {
+   "n": 11,
+   "sa": "द्वारस्य पार्श्वतः तस्थुर्देवदेवस्य धीमतः ।\nतेऽथ देवा महाव्यग्रा विमनस्का मुनेऽखिलाः ॥",
+   "hi": "हे मुनि, तब वे सब देवता अत्यंत व्यग्र और उदास होकर बुद्धिमान देवाधिदेव के द्वार के पास खड़े रहे।",
+   "en": "O sage, then all the gods, deeply anxious and downcast, stood beside the door of the wise god of gods."
+  },
+  {
+   "n": 12,
+   "sa": "किं कर्तव्यं क्व गन्तव्यं कः स्यादस्मत्सुखप्रदः ।\nकिं तु किन्त्विति सञ्जातं हा हताः स्मेति वादिनः ॥",
+   "hi": "क्या करें, कहाँ जाएँ, कौन हमें सुख देगा? \"अब क्या, अब क्या?\" ऐसा हो गया, और वे कहने लगे \"हाय, हम मारे गए।\"",
+   "en": "What should we do, where should we go, who will bring us relief? \"What now, what now?\" they wondered, and cried, \"Alas, we are lost.\""
+  },
+  {
+   "n": 13,
+   "sa": "अन्योन्यं प्रेक्ष्य शक्राद्या बभूवुश्चातिविह्वलाः ।\nप्रोचुर्विकलवाक्यं ते धिक्कुर्वन्तो निजं विधिम् ॥",
+   "hi": "इंद्र आदि एक-दूसरे को देखकर बहुत व्याकुल हो गए और अपने भाग्य को धिक्कारते हुए विकल वचन बोले।",
+   "en": "Indra and the others looked at one another in great distress and spoke brokenly, cursing their fate."
+  },
+  {
+   "n": 14,
+   "sa": "पापा वयमिहेत्यन्ये ह्यभाग्याश्चेति चापरे ।\nते भाग्यवन्तो दैत्येन्द्रा इति चान्येऽब्रुवन् सुराः ॥",
+   "hi": "कुछ देवता बोले \"हम यहाँ पापी हैं\", कुछ \"अभागे हैं\", और कुछ \"वे दैत्यराज भाग्यवान हैं\"।",
+   "en": "Some gods said, \"We are sinners here\"; others, \"We are unlucky\"; and others, \"Those demon kings are the fortunate ones.\""
+  },
+  {
+   "n": 15,
+   "sa": "तस्मिन्नेवान्तरे तेषां श्रुत्वा शब्दाननेकशः ।\nकुम्भोदरो महातेजा दण्डेनाताडयत्सुरान् ॥",
+   "hi": "इसी बीच उनके अनेक शब्द सुनकर महातेजस्वी कुंभोदर ने डंडे से देवताओं को मारा।",
+   "en": "Meanwhile, hearing their many cries, the mighty Kumbhodara struck the gods with his staff."
+  },
+  {
+   "n": 16,
+   "sa": "दुद्रुवुस्ते भयाविष्टा देवा हाहेति वादिनः ।\nअपतन्मुनयश्चान्ये विह्वलत्वं बभूव ह ॥",
+   "hi": "भय से भरकर \"हाय-हाय\" कहते हुए देवता भागे; कुछ मुनि गिर पड़े और व्याकुल हो गए।",
+   "en": "Terrified, the gods ran off crying \"Alas, alas\"; some sages fell down and were thrown into confusion."
+  },
+  {
+   "n": 17,
+   "sa": "इन्द्रस्तु विकलोऽतीव जानुभ्यामवनीं गतः ।\nअन्ये देवर्षयोऽतीव विकलाः पतिता भुवि ॥",
+   "hi": "इंद्र अत्यंत व्याकुल होकर घुटनों के बल धरती पर आ गए; दूसरे देवर्षि बहुत व्याकुल होकर भूमि पर गिर पड़े।",
+   "en": "Indra, utterly distraught, fell to the ground on his knees; other divine sages, deeply shaken, fell to the earth."
+  },
+  {
+   "n": 18,
+   "sa": "सर्वे मिलित्वा मुनयः सुराश्च सममाकुलाः ।\nसङ्गता विधिहर्योस्तु समीपं मित्रचेतसोः ॥",
+   "hi": "सब मुनि और देवता मिलकर, समान रूप से व्याकुल होकर, मित्र-भाव वाले ब्रह्मा और हरि के पास गए।",
+   "en": "All the sages and gods together, equally distressed, gathered round Brahma and Hari, who were friendly at heart."
+  },
+  {
+   "n": 19,
+   "sa": "अहो विधिबलं चैतन्मुनयः कश्यपादयः ।\nवदन्ति स्म तदा सर्वे हरिं लोकभयापहम् ॥",
+   "hi": "\"अहो, यह भाग्य का बल है,\" कश्यप आदि सब मुनियों ने तब लोकों का भय हरने वाले हरि से कहा।",
+   "en": "\"Ah, this is the power of fate,\" said Kashyapa and all the sages then to Hari, remover of the world's fear."
+  },
+  {
+   "n": 20,
+   "sa": "अभाग्यान्न समाप्तं तु कार्यमित्यपरे द्विजाः ।\nकस्माद्विघ्नमिदं जातमित्यन्ये ह्यतिविस्मिताः ॥",
+   "hi": "कुछ द्विज बोले \"दुर्भाग्य से कार्य पूरा नहीं हुआ\", और दूसरे अत्यंत विस्मित होकर \"यह विघ्न क्यों हुआ?\"",
+   "en": "Some of the twice-born said, \"Through ill luck the task is undone\"; others, astonished, asked, \"Why has this obstacle arisen?\""
+  },
+  {
+   "n": 21,
+   "sa": "इत्येवं वचनं श्रुत्वा कश्यपाद्युदितं मुने ।\nआश्वासयन्मुनीन्देवान् हरिर्वाक्यमुपाददे ॥",
+   "hi": "हे मुनि, कश्यप आदि की यह बात सुनकर मुनियों और देवताओं को आश्वासन देते हुए हरि बोले।",
+   "en": "O sage, hearing what Kashyapa and the others said, Hari comforted the sages and gods and spoke."
+  },
+  {
+   "n": 22,
+   "sa": "हे देवा मुनयः सर्वे मद्वचः श‍ृणुतादरात् ।\nकिमर्थं दुःखमापन्ना दुखं तु त्यजताखिलम् ॥",
+   "hi": "हे देवताओ और मुनियो, मेरी बात आदर से सुनो। तुम दुःखी क्यों हो? सारा दुःख छोड़ दो।",
+   "en": "Gods and sages, all of you, listen carefully to me. Why are you grieving? Put away all sorrow.",
+   "speaker_sa": "विष्णुरुवाच",
+   "speaker_hi": "विष्णु ने कहा",
+   "speaker_en": "Vishnu said"
+  },
+  {
+   "n": 23,
+   "sa": "महदाराधनं देवा न सुसाध्यं विचार्यताम् ।\nमहदाराधने पूर्वं भवेद्दुःखमिति श्रुतम् ॥\nविज्ञाय दृढतां देवाः प्रसन्नो भवति ध्रुवम् ॥",
+   "hi": "हे देवताओ, सोचो, महान की आराधना आसान नहीं होती; सुना है कि महान की आराधना में पहले दुःख होता है। हे देवताओ, दृढ़ता जानकर वे निश्चय ही प्रसन्न होते हैं।",
+   "en": "Consider, gods: worship of the Great One is not easily accomplished; it is said that in worshipping the Great One, hardship comes first. Seeing your steadfastness, gods, he will surely be pleased."
+  },
+  {
+   "n": 24,
+   "sa": "शिवः सर्वगणाध्यक्षः सहसा परमेश्वरः ।\nविचार्यतां हृदा सर्वैः कथं वश्यो भवेदिति ॥",
+   "hi": "शिव सब गणों के अध्यक्ष, परमेश्वर हैं; सब हृदय से विचार करो कि वे कैसे शीघ्र वश में हों।",
+   "en": "Shiva is lord of all the ganas, the Supreme Lord; consider in your hearts how he may quickly be won over."
+  },
+  {
+   "n": 25,
+   "sa": "प्रणवं पूर्वमुच्चार्य नमः पश्चादुदाहरेत् ।\nशिवायेति ततः पश्चाच्छुभद्वयमतः परम् ॥",
+   "hi": "पहले प्रणव (ॐ) का उच्चारण करे, फिर \"नमः\" कहे, फिर \"शिवाय\", उसके बाद दो बार \"शुभं\",",
+   "en": "First utter the pranava, Om; then say \"namah\", then \"shivaya\", after that \"shubham\" twice,"
+  },
+  {
+   "n": 26,
+   "sa": "कुरुद्वयं ततः प्रोक्तं शिवाय च ततः पुनः ।\nनमश्च प्रणवश्चैव मन्त्रमेवं सदा बुधाः ॥",
+   "hi": "फिर दो बार \"कुरु\", फिर \"शिवाय\", फिर \"नमः\" और प्रणव; हे बुद्धिमानो, यह मंत्र सदा (जपो)।",
+   "en": "then \"kuru\" twice, then \"shivaya\" again, then \"namah\" and Om; wise ones, always chant this mantra."
+  },
+  {
+   "n": 27,
+   "sa": "आवर्तध्वं पुनर्यूयं यदि शम्भुकृते तदा ।\nकोटिमेकं तथा जप्त्वा शिवः कार्यं करिष्यति ॥",
+   "hi": "यदि शम्भु के लिए फिर से आवृत्ति करो और इस प्रकार एक करोड़ जप करो, तो शिव कार्य करेंगे।",
+   "en": "If you repeat it for Shambhu's sake, chanting it ten million times, Shiva will accomplish the task."
+  },
+  {
+   "n": 28,
+   "sa": "इत्युक्ते च तदा तेन हरिणा प्रभविष्णुना ।\nतथा देवाः पुनश्चक्रुर्हरस्याराधनं मुने ॥",
+   "hi": "हे मुनि, समर्थ हरि के ऐसा कहने पर देवताओं ने फिर हर की उस प्रकार आराधना की।",
+   "en": "O sage, when mighty Hari had said this, the gods again worshipped Hara in that way."
+  },
+  {
+   "n": 29,
+   "sa": "सञ्जजाप हरिश्चापि सविधिश्शिवमानसः ।\nदेवानां कार्यसिद्ध्यर्थं मुनीनां च विशेषतः ॥",
+   "hi": "देवताओं और विशेषकर मुनियों के कार्य की सिद्धि के लिए शिव में मन लगाए हरि ने भी ब्रह्मा सहित जप किया।",
+   "en": "Hari too, his mind on Shiva, chanted along with Brahma, for the success of the gods and above all of the sages."
+  },
+  {
+   "n": 30,
+   "sa": "मुहुः शिवेति भाषन्तो देवा धैर्यसमन्विताः ।\nकोटिसङ्ख्यं तदा कृत्वा स्थितास्ते मुनिसत्तम ॥",
+   "hi": "हे मुनिश्रेष्ठ, धैर्य से युक्त देवता बार-बार \"शिव\" कहते हुए एक करोड़ (जप) पूरा करके ठहरे।",
+   "en": "Best of sages, the gods, filled with resolve, saying \"Shiva\" again and again, completed ten million repetitions and waited."
+  },
+  {
+   "n": 31,
+   "sa": "एतस्मिन्नन्तरे साक्षाच्छिवः प्रादुरभूत्स्वयम् ।\nयथोक्तेन स्वरूपेण वचनं चेदमब्रवीत् ॥",
+   "hi": "इसी बीच स्वयं शिव साक्षात् उसी स्वरूप में प्रकट हुए जैसा बताया गया था, और यह वचन बोले।",
+   "en": "Meanwhile Shiva himself appeared in person, in the very form described, and spoke these words."
+  },
+  {
+   "n": 32,
+   "sa": "हे हरे हे विधे देवा मुनयश्च शुभव्रताः ।\nप्रसन्नोऽस्मि वरं ब्रूत जपेनानेन चेप्सितम् ॥",
+   "hi": "हे हरि, हे विधाता, हे देवताओ और शुभ व्रत वाले मुनियो, इस जप से मैं प्रसन्न हूँ; मनचाहा वर माँगो।",
+   "en": "Hari, Creator, gods and sages of good vows, I am pleased with this chanting; ask the boon you desire.",
+   "speaker_sa": "श्रीशिव उवाच",
+   "speaker_hi": "श्री शिव ने कहा",
+   "speaker_en": "Shri Shiva said"
+  },
+  {
+   "n": 33,
+   "sa": "यदि प्रसन्नो देवेश जगदीश्वर शङ्कर ।\nसुरान् विज्ञाय विकलान् हन्यन्तां त्रिपुराणि च ॥",
+   "hi": "हे देवेश, हे जगदीश्वर शंकर, यदि आप प्रसन्न हैं, तो देवताओं को व्याकुल जानकर तीनों नगरों का नाश कीजिए।",
+   "en": "Lord of gods, Lord of the world, Shankara, if you are pleased, see how distressed the gods are and destroy the three cities.",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 34,
+   "sa": "रक्षास्मान्परमेशान दीनबन्धो कृपाकर ।\nत्वयैव रक्षिता देवाः सदापद्भ्यो मुहुर्मुहुः ॥",
+   "hi": "हे परमेशान, हे दीनबंधु, हे कृपा के भंडार, हमारी रक्षा कीजिए। आपने ही सदा बार-बार आपदाओं से देवताओं की रक्षा की है।",
+   "en": "Supreme Lord, friend of the helpless, treasury of mercy, protect us. It is you alone who have saved the gods from calamity again and again."
+  },
+  {
+   "n": 35,
+   "sa": "इत्युक्तं वचनं तेषां श्रुत्वा सहरिवेधसाम् ।\nविहस्यान्तस्तदा ब्रह्मन्महेशः पुनरब्रवीत् ॥",
+   "hi": "हे ब्रह्मन्, हरि और ब्रह्मा सहित उनकी यह बात सुनकर महेश मन में हँसे और फिर बोले।",
+   "en": "O Brahmin, hearing this from them, with Hari and Brahma, Mahesha smiled within and spoke again.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 36,
+   "sa": "हे हरे हे विधे देवा मुनयश्चाखिला वचः ।\nमदीयं श‍ृणुतादृत्य नष्टं मत्वा पुरत्रयम् ॥",
+   "hi": "हे हरि, हे विधाता, हे देवताओ और सब मुनियो, तीनों नगरों को नष्ट हुआ मानकर मेरी बात आदर से सुनो।",
+   "en": "Hari, Creator, gods and all you sages, consider the three cities already destroyed and listen carefully to my words.",
+   "speaker_sa": "महेश उवाच",
+   "speaker_hi": "महेश ने कहा",
+   "speaker_en": "Mahesha said"
+  },
+  {
+   "n": 37,
+   "sa": "रथं च सारथिं दिव्यं कार्मुकं शरमुत्तमम् ।\nपूर्वमङ्गीकृतं सर्वमुपपादयताचिरम् ॥",
+   "hi": "पहले स्वीकार किया हुआ सब, रथ, दिव्य सारथी, धनुष और उत्तम बाण, शीघ्र उपलब्ध कराओ।",
+   "en": "All that you agreed to before, the chariot, the divine charioteer, the bow and the finest arrow, provide them quickly."
+  },
+  {
+   "n": 38,
+   "sa": "हे विष्णो हे विधे त्वं हि त्रिलोकाधिपतिर्ध्रुवम् ।\nसर्वसंराट्प्रकारं मे कर्तुमर्हसि यत्नतः ॥",
+   "hi": "हे विष्णु, हे विधाता, तुम निश्चय ही त्रिलोक के अधिपति हो; मेरे लिए सम्राट के सब साधन यत्न से जुटाओ।",
+   "en": "Vishnu, Creator, you are surely the rulers of the three worlds; take pains to furnish me with all the trappings of an emperor."
+  },
+  {
+   "n": 39,
+   "sa": "नष्टं पुरत्रयं मत्वा देवसाहाय्यमित्युत ।\nकरिष्यथः प्रयत्नेनाधिकृतौ सर्गपालने ॥",
+   "hi": "तीनों नगरों को नष्ट मानकर, सृष्टि और पालन के अधिकारी तुम दोनों यत्नपूर्वक देवताओं की सहायता करोगे।",
+   "en": "Treating the three cities as already destroyed, you two, charged with creation and preservation, will take pains to help the gods."
+  },
+  {
+   "n": 40,
+   "sa": "अयं मन्त्रो महापुण्यो मत्प्रीतिजनकः शुभः ।\nभुक्तिमुक्तिप्रदःसर्वकामदः शैवकावहः ॥",
+   "hi": "यह मंत्र महान पुण्यदायी, मुझे प्रसन्न करने वाला, शुभ, भोग और मोक्ष देने वाला, सब कामनाएँ पूरी करने वाला और शिव-भाव लाने वाला है।",
+   "en": "This mantra is greatly meritorious, pleasing to me and auspicious; it grants enjoyment and liberation, fulfils every wish and brings one close to Shiva."
+  },
+  {
+   "n": 41,
+   "sa": "धन्यो यशस्य आयुष्यः स्वर्गकामार्थिनां नृणाम् ।\nअपवर्गो ह्यकामानां मुक्तानां भुक्तिमुक्तिदः ॥",
+   "hi": "स्वर्ग और कामनाएँ चाहने वाले मनुष्यों के लिए यह धन्य, यश देने वाला और आयु बढ़ाने वाला है; निष्कामों को मोक्ष और मुक्तों को भोग-मोक्ष देता है।",
+   "en": "For those who seek heaven and their desires, it brings blessing, fame and long life; to the desireless it gives liberation, and to the liberated both enjoyment and freedom."
+  },
+  {
+   "n": 42,
+   "sa": "य इमं कीर्तयेन्मन्त्रं शुचिर्भूत्वा सदा नरः ।\nश‍ृणुयाच्छ्रावयेद्वापि सर्वान्कामानवाप्नुयात् ॥",
+   "hi": "जो मनुष्य पवित्र होकर सदा इस मंत्र का कीर्तन करे, सुने या सुनाए, वह सब कामनाएँ पाता है।",
+   "en": "Whoever, being pure, always chants this mantra, hears it or has it heard, attains every wish."
+  },
+  {
+   "n": 43,
+   "sa": "इति श्रुत्वा वचस्तस्य शिवस्य परमात्मनः ।\nसर्वे देवा मुदं प्रापुर्हरिर्ब्रह्माधिकं तथा ॥",
+   "hi": "परमात्मा शिव की यह बात सुनकर सब देवता आनंदित हुए, और हरि तथा ब्रह्मा और भी अधिक।",
+   "en": "Hearing these words of Shiva, the Supreme Self, all the gods rejoiced, and Hari and Brahma still more.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 44,
+   "sa": "सर्वदेवमयं दिव्यं रथं परमशोभनम् ।\nरचयामास विश्वार्थे विश्वकर्मा तदाज्ञया ॥",
+   "hi": "उनकी आज्ञा से विश्वकर्मा ने विश्व के हित के लिए सर्वदेवमय, दिव्य, परम सुंदर रथ बनाया।",
+   "en": "At his command Vishvakarma built, for the good of the universe, a divine and most beautiful chariot made of all the gods."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

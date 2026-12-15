@@ -1,0 +1,375 @@
+{
+ "chapter": 19,
+ "title_sa": "जलन्धरवधोपाख्याने दूतसंवादः",
+ "title_hi": "दूत राहु और कीर्तिमुख",
+ "title_en": "The Envoy Rahu and Kirtimukha",
+ "summary_hi": "नारद से पार्वती के सौंदर्य की बात सुनकर काम से व्याकुल जलंधर राहु को दूत बनाकर कैलास भेजता है, यह माँग लेकर कि शिव अपनी पत्नी उसे दे दें। राहु के यह कहते ही शिव की भौंहों के बीच से एक भयंकर पुरुष प्रकट होकर राहु को खाने दौड़ता है। राहु के शरण माँगने पर शिव उसे छुड़वाते हैं; भूखे पुरुष को शिव अपने ही हाथ-पैर खाने को कहते हैं, और केवल सिर बचने पर उसे कीर्तिमुख नाम देकर अपना द्वारपाल बनाते हैं, जिसकी पूजा शिव-पूजा से पहले होनी चाहिए।",
+ "summary_en": "Hearing from Narada of Parvati's beauty, Jalandhara, burning with desire, sends Rahu as his envoy to Kailasa to demand that Shiva hand over his wife. As Rahu speaks, a terrible being springs from between Shiva's brows and rushes to devour him. When Rahu begs for refuge, Shiva has him released; he tells the hungry being to eat his own hands and feet, and when only the head is left, names him Kirtimukha and makes him his doorkeeper, to be worshipped before Shiva himself.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "सनत्कुमार सर्वज्ञ नारदे हि गते दिवि ।\nदैत्यराट् किमकार्षीत्स तन्मे वद सुविस्तरात् ॥",
+   "hi": "हे सर्वज्ञ सनत्कुमार, नारद के स्वर्ग चले जाने पर उस दैत्यराज ने क्या किया? वह मुझे विस्तार से बताइए।",
+   "en": "All-knowing Sanatkumara, when Narada had gone to heaven, what did the demon king do? Tell me in full.",
+   "speaker_sa": "व्यास उवाच",
+   "speaker_hi": "व्यास ने कहा",
+   "speaker_en": "Vyasa said"
+  },
+  {
+   "n": 2,
+   "sa": "तमामन्त्र्य गते दैत्यं नारदे दिवि दैत्यराट् ।\nतद्रूपश्रवणादासीदनङ्गज्वरपीडितः ॥",
+   "hi": "नारद के दैत्य से विदा लेकर स्वर्ग चले जाने पर, उस रूप का वर्णन सुनकर दैत्यराज काम-ज्वर से पीड़ित हो गया।",
+   "en": "When Narada had taken leave of the demon and gone to heaven, the demon king, having heard of that beauty, was racked by the fever of desire.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 3,
+   "sa": "अथो जलन्धरो दैत्यः कालाधीनः प्रनष्टधीः ।\nदूतमाह्वाययामास सैंहिकेयं विमोहितः ॥",
+   "hi": "तब काल के अधीन, नष्ट-बुद्धि, मोहित दैत्य जलंधर ने सिंहिका के पुत्र (राहु) को दूत के रूप में बुलाया।",
+   "en": "Then the demon Jalandhara, in the grip of Time, his judgement gone, deluded, summoned Simhika's son Rahu as his envoy."
+  },
+  {
+   "n": 4,
+   "sa": "आगतं तं समालोक्य कामाक्रान्तमनाः स हि ।\nसुसम्बोध्य समाचष्ट सिन्धुपुत्रो जलन्धरः ॥",
+   "hi": "उसे आया देखकर काम से आक्रांत मन वाले सिंधु-पुत्र जलंधर ने उसे भली-भाँति संबोधित करके कहा।",
+   "en": "Seeing him arrive, Jalandhara, son of the Ocean, his mind overpowered by desire, addressed him and said:"
+  },
+  {
+   "n": 5,
+   "sa": "भो भो दूतवरश्रेष्ठ सर्वकार्यप्रसाधक ।\nसैंहिकेय महाप्राज्ञ कैलासं गच्छ पर्वतम् ॥",
+   "hi": "हे श्रेष्ठ दूत, सब कार्य सिद्ध करने वाले, महाप्राज्ञ सैंहिकेय, कैलास पर्वत जाओ।",
+   "en": "Best of envoys, accomplisher of every task, wise son of Simhika, go to Mount Kailasa.",
+   "speaker_sa": "जलन्धर उवाच",
+   "speaker_hi": "जलंधर ने कहा",
+   "speaker_en": "Jalandhara said"
+  },
+  {
+   "n": 6,
+   "sa": "तत्रास्ति योगी शम्भ्वाख्यस्तपस्वी च जटाधरः ।\nभस्मभूषितसर्वाङ्गो विरक्तो विजितेन्द्रियः ॥",
+   "hi": "वहाँ शम्भु नाम का एक योगी, तपस्वी, जटाधारी है, जिसके सारे अंग भस्म से सजे हैं, वह विरक्त और जितेंद्रिय है।",
+   "en": "There lives a yogi named Shambhu, an ascetic with matted hair, his whole body smeared with ash, detached and master of his senses."
+  },
+  {
+   "n": 7,
+   "sa": "तत्र गत्वेति वक्तव्यं योगिनं दूत शङ्करम् ।\nजटाधरं विरक्तं तं निर्भयेन हृदा त्वया ॥",
+   "hi": "हे दूत, वहाँ जाकर तुम निर्भय हृदय से उस जटाधारी, विरक्त योगी शंकर से यह कहना:",
+   "en": "Go there, envoy, and with a fearless heart say this to that matted-haired, detached yogi Shankara:"
+  },
+  {
+   "n": 8,
+   "sa": "हे योगिंस्ते दयासिन्धो जायारत्नेन किं भवेत् ।\nभूतप्रेतपिशाचादिसेवितेन वनौकसा ॥",
+   "hi": "हे दयासिंधु योगी, भूत, प्रेत, पिशाच आदि से सेवित वनवासी, तुम्हें पत्नी-रत्न से क्या (काम)?",
+   "en": "Yogi, ocean of compassion, forest-dweller served by ghosts, spirits and goblins, what use to you is a jewel of a wife?"
+  },
+  {
+   "n": 9,
+   "sa": "मन्नाथे भुवने योगिन्नोचिता गतिरीदृशी ।\nजायारत्नमतस्त्वं मे देहि रत्नभुजे निजम् ॥",
+   "hi": "हे योगी, मेरे स्वामित्व वाले भुवन में ऐसी स्थिति उचित नहीं। इसलिए रत्नों के भोक्ता मुझे अपना पत्नी-रत्न दे दो।",
+   "en": "Yogi, in a world that I rule such a state of things is not fitting. So give your jewel of a wife to me, who enjoy all treasures."
+  },
+  {
+   "n": 10,
+   "sa": "यानि यानि सुरत्नानि त्रैलोक्ये तानि सन्ति मे ।\nमदधीनं जगत्सर्वं विद्धि त्वं सचराचरम् ॥",
+   "hi": "तीनों लोकों में जो-जो श्रेष्ठ रत्न हैं, वे मेरे हैं; चर-अचर सहित सारे जगत को मेरे अधीन जानो।",
+   "en": "Every fine treasure in the three worlds is mine; know that the whole world, moving and unmoving, is under my rule."
+  },
+  {
+   "n": 11,
+   "sa": "इन्द्रस्य गजरत्नं चोच्चैःश्रवोरत्नमुत्तमम् ।\nबलाद्गृहीतं सहसा पारिजातस्तरुस्तथा ॥",
+   "hi": "इंद्र का गज-रत्न, उत्तम रत्न उच्चैःश्रवा और पारिजात वृक्ष भी मैंने बलपूर्वक अचानक ले लिए।",
+   "en": "Indra's jewel of elephants, the excellent Uchchaihshravas and the Parijata tree too I seized by force."
+  },
+  {
+   "n": 12,
+   "sa": "विमानं हंससंयुक्तमङ्गणे मम तिष्ठति ।\nरत्नभूतं महादिव्यमुत्तमं वेधसोद्भुतम् ॥",
+   "hi": "ब्रह्मा का हंसों से जुता, रत्न-स्वरूप, महादिव्य, उत्तम और अद्भुत विमान मेरे आँगन में खड़ा है।",
+   "en": "Brahma's swan-drawn aerial car, itself a treasure, most divine, excellent and wondrous, stands in my courtyard."
+  },
+  {
+   "n": 13,
+   "sa": "महापद्मादिकं दिव्यं निधिरत्नं स्वदस्य च ।\nछत्रं मे वारुणं गेहे काञ्चनस्रावि तिष्ठति ॥",
+   "hi": "कुबेर का महापद्म आदि दिव्य निधि-रत्न और सोना बरसाने वाला वरुण का छत्र मेरे घर में है।",
+   "en": "Kubera's divine treasure-jewels, the Mahapadma and the rest, and Varuna's parasol that showers gold are in my house."
+  },
+  {
+   "n": 14,
+   "sa": "किञ्जल्किनी महामाला सर्वदाऽम्लानपङ्कजा ।\nमत्पितुः सा ममैवास्ति पाशश्च कपतेस्तथा ॥",
+   "hi": "मेरे पिता की कभी न मुरझाने वाले कमलों की केसर-युक्त महामाला अब मेरी है, और वरुण का पाश भी।",
+   "en": "My father's great garland of lotuses that never fade, with their golden filaments, is now mine, and so is Varuna's noose."
+  },
+  {
+   "n": 15,
+   "sa": "मृत्योरुत्क्रान्तिदा शक्तिर्मया नीता बलाद्वरा ।\nददौ मह्यं शुचिर्दिव्ये शुचिशौचे च वाससी ॥",
+   "hi": "मृत्यु की प्राण निकालने वाली श्रेष्ठ शक्ति मैं बलपूर्वक ले आया; अग्नि ने मुझे दो दिव्य, पवित्र, शुद्ध वस्त्र दिए।",
+   "en": "I seized by force Death's fine spear that draws out life; Fire gave me two divine garments, pure and purifying."
+  },
+  {
+   "n": 16,
+   "sa": "एवं योगीन्द्र रत्नानि सर्वाणि विलसन्ति मे ।\nअतस्त्वमपि मे देहि स्वस्त्रीरत्नं जटाधर ॥",
+   "hi": "हे योगीराज, इस प्रकार सब रत्न मेरे यहाँ शोभित हैं; इसलिए हे जटाधारी, तुम भी अपना स्त्री-रत्न मुझे दे दो।",
+   "en": "So, king of yogis, every treasure shines in my house; therefore, matted-haired one, you too give me your jewel of a wife."
+  },
+  {
+   "n": 17,
+   "sa": "इति श्रुत्वा वचस्तस्य नन्दिना स प्रवेशितः ।\nजगामोग्रसभां राहुर्विस्मयोद्भुतलोचनः ॥",
+   "hi": "उसकी यह बात सुनकर (राहु कैलास गया), जहाँ नंदी ने उसे भीतर पहुँचाया; विस्मय से फैली आँखों वाला राहु उग्र (शिव) की सभा में गया।",
+   "en": "Hearing his words, Rahu went to Kailasa; Nandi showed him in, and Rahu, his eyes wide with wonder, entered the court of the Fierce One.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 18,
+   "sa": "तत्र गत्वा शिवं साक्षाद्देवदेवं महाप्रभुम् ।\nस्वतेजोध्वस्ततमसं भस्मलेपविराजितम् ॥",
+   "hi": "वहाँ जाकर, अपने तेज से अंधकार मिटाने वाले, भस्म-लेप से सुशोभित, देवाधिदेव महाप्रभु शिव को साक्षात् (देखा),",
+   "en": "Arriving there he saw Shiva himself, god of gods, the great Lord, dispelling darkness with his radiance, shining with smeared ash,"
+  },
+  {
+   "n": 19,
+   "sa": "महाराजोपचारेण विलसन्तं महाद्भुतम् ।\nसर्वाङ्गसुन्दरं दिव्यभूषणैर्भूषितं हरम् ॥",
+   "hi": "महाराजाओं जैसे उपचारों से शोभित, अत्यंत अद्भुत, सर्वांग सुंदर, दिव्य आभूषणों से सजे हर को।",
+   "en": "attended with all the honours of a great king, most wondrous, beautiful in every limb, adorned with divine ornaments: Hara."
+  },
+  {
+   "n": 20,
+   "sa": "प्रणनाम च तं गर्वात्तत्तेजः क्रान्तविग्रहः ।\nनिकटं गतवान् शम्भोः स दूतो राहुसंज्ञकः ॥",
+   "hi": "उनके तेज से आक्रांत शरीर वाले, राहु नाम के उस दूत ने गर्व से उन्हें प्रणाम किया और शम्भु के पास गया।",
+   "en": "His body overwhelmed by Shiva's radiance, the envoy named Rahu bowed to him with a show of pride and drew near to Shambhu."
+  },
+  {
+   "n": 21,
+   "sa": "अथो तदग्र आसीनो वक्तुकामो हि सैंहिकः ।\nत्र्यम्बकं स तदा संज्ञाप्रेरितो वाक्यमब्रवीत् ॥",
+   "hi": "फिर उनके सामने बैठकर, बोलने की इच्छा वाले सैंहिक ने संकेत से प्रेरित होकर त्र्यंबक से कहा।",
+   "en": "Then, seated before him, Simhika's son, eager to speak and prompted by a sign, addressed the three-eyed Lord."
+  },
+  {
+   "n": 22,
+   "sa": "दैत्यपन्नगसेव्यस्य त्रैलोक्याधिपतेः सदा ।\nदूतोऽहं प्रेषितस्तेन त्वत्सकाशमिहागतः ॥",
+   "hi": "दैत्यों और नागों से सेवित, तीनों लोकों के स्वामी का भेजा हुआ मैं दूत हूँ और यहाँ आपके पास आया हूँ।",
+   "en": "I am the envoy of the lord of the three worlds, served by demons and serpents; he has sent me and I have come here to you.",
+   "speaker_sa": "राहुरुवाच",
+   "speaker_hi": "राहु ने कहा",
+   "speaker_en": "Rahu said"
+  },
+  {
+   "n": 23,
+   "sa": "जलन्धरोऽब्धितनयः सर्वदैत्यजनेश्वरः ॥ ऽ\nत्रैलोक्यस्येश्वरस्सोऽथाभवत्सर्वाधिनायकः ॥",
+   "hi": "समुद्र-पुत्र जलंधर सब दैत्यों का स्वामी है; वह तीनों लोकों का ईश्वर और सबका अधिनायक हो गया है।",
+   "en": "Jalandhara, son of the Ocean, is lord of all the demons; he has become ruler of the three worlds and sovereign over all."
+  },
+  {
+   "n": 24,
+   "sa": "स दैत्यराजो बलवान्देवानामन्तकोपमः ।\nयोगिनं त्वां समुद्दिश्य स यदाह श‍ृणुष्व तत् ॥",
+   "hi": "देवताओं के लिए यम के समान वह बलवान दैत्यराज आप योगी को लक्ष्य करके जो कहता है, वह सुनिए।",
+   "en": "That mighty demon king, like Death to the gods, has a message for you, the yogi; hear it."
+  },
+  {
+   "n": 25,
+   "sa": "महादिव्यप्रभावस्य तस्य दैत्यपतेः प्रभोः ।\nसर्वरत्नेश्वरस्य त्वमाज्ञां श‍ृणु वृषध्वज ॥",
+   "hi": "हे वृषध्वज, महादिव्य प्रभाव वाले, सब रत्नों के स्वामी उस दैत्यपति प्रभु की आज्ञा सुनिए।",
+   "en": "Bull-bannered one, hear the command of that lord of demons, of divine might, master of every treasure."
+  },
+  {
+   "n": 26,
+   "sa": "श्मशानवासिनो नित्यमस्थिमालाधरस्य च ।\nदिगम्बरस्य ते भार्या कथं हैमवती शुभा ॥",
+   "hi": "सदा श्मशान में रहने वाले, हड्डियों की माला पहनने वाले दिगंबर तुम्हारी पत्नी सुंदर हैमवती कैसे हो सकती है?",
+   "en": "How can the lovely daughter of Himavan be the wife of you, a naked one who always lives in cremation grounds and wears a garland of bones?"
+  },
+  {
+   "n": 27,
+   "sa": "अहं रत्नाधिनाथोऽस्मि सा च स्त्रीरत्नसंज्ञिता ।\nतस्मान्ममैव सा योग्या नैव भिक्षाशिनस्तव ॥",
+   "hi": "मैं रत्नों का स्वामी हूँ और वह स्त्री-रत्न कहलाती है; इसलिए वह मेरे ही योग्य है, भिक्षा पर जीने वाले तुम्हारे नहीं।",
+   "en": "I am the lord of treasures, and she is called the jewel among women; so she is fit for me alone, not for you who live on alms."
+  },
+  {
+   "n": 28,
+   "sa": "मम वश्यास्त्रयो लोका भुञ्जेऽहं मखभागकान् ।\nयानि सन्ति त्रिलोकेऽस्मिन् रत्नानि मम सद्मनि ॥",
+   "hi": "तीनों लोक मेरे वश में हैं, मैं यज्ञ के भाग भोगता हूँ; इस त्रिलोक में जो रत्न हैं, वे मेरे घर में हैं।",
+   "en": "The three worlds are in my power; I enjoy the shares of the sacrifice; every treasure in these three worlds is in my house."
+  },
+  {
+   "n": 29,
+   "sa": "वयं रत्नभुजस्त्वं तु योगी खलु दिगम्बरः ।\nस्वस्त्रीरत्नं देहि मह्यं राज्ञः सुखकराः प्रजाः ॥",
+   "hi": "हम रत्नों के भोक्ता हैं, और तुम तो दिगंबर योगी हो। अपना स्त्री-रत्न मुझे दो; प्रजा राजा को सुख देने वाली होती है।",
+   "en": "We are the enjoyers of treasures, and you are only a naked yogi. Give me your jewel of a wife; subjects exist to please their king."
+  },
+  {
+   "n": 30,
+   "sa": "वदत्येवं तथा राहौ भ्रूमध्याच्छूलपाणिनः ।\nअभवत्पुरुषो रौद्रस्तीव्राशनिसमस्वनः ॥",
+   "hi": "राहु के ऐसा कहते ही शूलपाणि (शिव) की भौंहों के बीच से तीव्र वज्र जैसी ध्वनि वाला एक रौद्र पुरुष उत्पन्न हुआ।",
+   "en": "As Rahu said this, from between the brows of the trident-bearer there sprang a fierce being with a voice like a mighty thunderclap.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 31,
+   "sa": "सिंहास्यप्रचलज्जिह्वः सज्ज्वालनयनो महान् ।\nऊर्ध्वकेशः शुष्कतनुर्नृसिंह इव चापरः ॥",
+   "hi": "उसका मुख सिंह जैसा था, जीभ लपलपाती, नेत्रों में ज्वाला, विशाल, केश खड़े, शरीर सूखा, मानो दूसरा नृसिंह हो।",
+   "en": "He had a lion's face and a darting tongue, eyes ablaze, a huge frame, hair standing on end and a gaunt body, like a second Narasimha."
+  },
+  {
+   "n": 32,
+   "sa": "महातनुर्महाबाहुस्तालजङ्घो भयङ्करः ।\nअभिदुद्राव वेगेन राहुं स पुरुषो द्रुतम् ॥",
+   "hi": "विशाल शरीर, बड़ी भुजाओं, ताड़ जैसी जाँघों वाला वह भयंकर पुरुष वेग से राहु की ओर दौड़ा।",
+   "en": "Huge-bodied, long-armed, with legs like palm trunks, that terrifying being rushed swiftly at Rahu."
+  },
+  {
+   "n": 33,
+   "sa": "स तं खादितुमायान्तं दृष्ट्वा राहुर्भयातुरः ।\nअधावदातिवेगेन बहिः स च दधार तम् ॥",
+   "hi": "उसे खाने के लिए आता देखकर भय से व्याकुल राहु बड़े वेग से बाहर भागा, पर उसने उसे पकड़ लिया।",
+   "en": "Seeing him come to devour him, Rahu, stricken with fear, ran outside as fast as he could, but the being caught him."
+  },
+  {
+   "n": 34,
+   "sa": "देवदेव महेशान पाहि मां शरणागतम् ।\nसुराऽसुरैस्सदा वन्द्यः परमैश्वर्यवान् प्रभुः ॥",
+   "hi": "हे देवाधिदेव, महेशान, शरण में आए मेरी रक्षा कीजिए; आप देवताओं और असुरों से सदा वंदित, परम ऐश्वर्य वाले प्रभु हैं।",
+   "en": "God of gods, great Lord, protect me, who have come to you for refuge; you are the Lord of supreme majesty, ever revered by gods and demons.",
+   "speaker_sa": "राहुरुवाच",
+   "speaker_hi": "राहु ने कहा",
+   "speaker_en": "Rahu said"
+  },
+  {
+   "n": 35,
+   "sa": "ब्राह्मणं मां महादेव खादितुं समुपागतः ।\nपुरुषोऽयं तवेशान सेवकोऽतिभयङ्करः ॥",
+   "hi": "हे महादेव, हे ईशान, आपका यह अत्यंत भयंकर सेवक पुरुष मुझ ब्राह्मण को खाने आया है।",
+   "en": "Mahadeva, Lord, this most terrible servant of yours has come to eat me, a Brahmin."
+  },
+  {
+   "n": 36,
+   "sa": "एतस्माद्रक्ष देवेश शरणागतवत्सलः ।\nन खादेत यथायं मां नमस्तेऽस्तु मुहुर्मुहुः ॥",
+   "hi": "हे शरणागतवत्सल देवेश, इससे मेरी रक्षा कीजिए, ताकि यह मुझे न खाए; आपको बार-बार नमस्कार।",
+   "en": "Lord of gods, who love those who come for refuge, save me from him so that he does not eat me; salutations to you again and again."
+  },
+  {
+   "n": 37,
+   "sa": "महादेवो वचः श्रुत्वा ब्राह्मणस्य तदा मुने ।\nअब्रवीत्स्वगणं तं वै दीनानाथप्रियः प्रभुः ॥",
+   "hi": "हे मुनि, ब्राह्मण की यह बात सुनकर दीनों के नाथ, प्रिय प्रभु महादेव ने अपने उस गण से कहा।",
+   "en": "O sage, hearing the Brahmin's words, Lord Mahadeva, beloved protector of the helpless, spoke to that gana of his.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 38,
+   "sa": "प्रभुं च ब्राह्मणं दूतं राह्वाख्यं शरणागतम् ।\nशरण्या रक्षणीया हि न दण्ड्या गणसत्तम ॥",
+   "hi": "हे श्रेष्ठ गण, शरण में आया राहु नाम का यह ब्राह्मण दूत, जो अपने स्वामी का (भेजा हुआ) है, रक्षा के योग्य है, दंड के नहीं।",
+   "en": "Best of ganas, this Brahmin envoy named Rahu, sent by his master, has sought refuge; he must be protected, not punished.",
+   "speaker_sa": "महादेव उवाच",
+   "speaker_hi": "महादेव ने कहा",
+   "speaker_en": "Mahadeva said"
+  },
+  {
+   "n": 39,
+   "sa": "इत्युक्तौ गिरिजेशेन सगणः करुणात्मना ।\nराहुं तत्याज सहसा ब्राह्मणेति श्रुताक्षरः ॥",
+   "hi": "करुणामय गिरिजापति के ऐसा कहने पर उस गण ने \"ब्राह्मण\" शब्द सुनते ही राहु को तुरंत छोड़ दिया।",
+   "en": "When compassionate Girija's lord said this, the gana, hearing the word \"Brahmin\", let Rahu go at once.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 40,
+   "sa": "राहुं त्यक्त्वाम्बरे सोऽथ पुरुषो दीनया गिरा ।\nशिवोपकण्ठमागत्य महादेवं व्यजिज्ञपत् ॥",
+   "hi": "राहु को आकाश में छोड़कर वह पुरुष शिव के पास आया और दीन वाणी में महादेव से निवेदन किया।",
+   "en": "Releasing Rahu into the sky, the being came to Shiva's side and petitioned Mahadeva in a plaintive voice."
+  },
+  {
+   "n": 41,
+   "sa": "देवदेव महादेव करुणाकर शङ्कर ।\nत्याजितं मम भक्ष्यं ते शरणागतवत्सल ॥",
+   "hi": "हे देवाधिदेव, महादेव, करुणाकर शंकर, हे शरणागतवत्सल, आपने मेरा भोजन छुड़वा दिया।",
+   "en": "God of gods, Mahadeva, merciful Shankara, lover of those who seek refuge, you have made me give up my food.",
+   "speaker_sa": "पुरुष उवाच",
+   "speaker_hi": "पुरुष ने कहा",
+   "speaker_en": "The being said"
+  },
+  {
+   "n": 42,
+   "sa": "क्षुधा मां बाधते स्वामिन्क्षुत्क्षामश्चास्मि सर्वथा ।\nकिं भक्ष्यं मम देवेश तदाज्ञापय मां प्रभो ॥",
+   "hi": "हे स्वामी, भूख मुझे सता रही है, मैं भूख से पूरी तरह दुर्बल हूँ। हे देवेश, हे प्रभो, मेरा भोजन क्या है, आज्ञा दीजिए।",
+   "en": "Master, hunger torments me; I am utterly wasted with hunger. Lord of gods, tell me what I am to eat."
+  },
+  {
+   "n": 43,
+   "sa": "इत्याकर्ण्य वचस्तस्य पुरुषस्य महाप्रभुः ।\nप्रत्युवाचाद्भुतोतिः स कौतुकी स्वहितङ्करः ॥",
+   "hi": "उस पुरुष की यह बात सुनकर अद्भुत लीला वाले, कौतुकी, अपना हित करने वाले महाप्रभु ने उत्तर दिया।",
+   "en": "Hearing the being's words, the great Lord, of wondrous ways, playful, working out his own design, replied:",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 44,
+   "sa": "बुभुक्षा यदि तेऽतीव क्षुधा त्वां बाधते यदि ।\nसम्भक्षयात्मनश्शीघ्रं मांसं त्वं हस्तपादयोः ॥",
+   "hi": "यदि तुम्हें बहुत भूख है, यदि क्षुधा तुम्हें सता रही है, तो शीघ्र अपने ही हाथ-पैरों का मांस खा लो।",
+   "en": "If you are so hungry, if hunger torments you, then quickly eat the flesh of your own hands and feet.",
+   "speaker_sa": "महेश्वर उवाच",
+   "speaker_hi": "महेश्वर ने कहा",
+   "speaker_en": "Maheshvara said"
+  },
+  {
+   "n": 45,
+   "sa": "स शिवेनैवमाज्ञप्तश्चखाद पुरुषः स्वकम् ।\nहस्तपादोद्भवं मांसं शिरः शेषोऽभवद्यथा ॥",
+   "hi": "शिव की ऐसी आज्ञा पाकर उस पुरुष ने अपने हाथ-पैरों का मांस खा लिया, यहाँ तक कि केवल सिर बचा।",
+   "en": "Commanded thus by Shiva, the being ate the flesh of his own hands and feet, until only his head was left.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 46,
+   "sa": "दृष्ट्वा शिरोऽवशेषं तु सुप्रसन्नःसदाशिवः ।\nपुरुषं भीमकर्माणं तमुवाच सविस्मयः ॥",
+   "hi": "केवल सिर बचा देखकर अत्यंत प्रसन्न सदाशिव ने विस्मित होकर उस भयंकर कर्म वाले पुरुष से कहा।",
+   "en": "Seeing only the head left, Sadashiva, greatly pleased and amazed, spoke to that being of fearsome deeds."
+  },
+  {
+   "n": 47,
+   "sa": "हे महागण धन्यस्त्वं मदाज्ञाप्रतिपालकः ।\nसन्तुष्टश्चास्मि तेऽतीव कर्मणानेन सत्तम ॥",
+   "hi": "हे महागण, तुम धन्य हो, मेरी आज्ञा का पालन करने वाले हो; हे सत्तम, तुम्हारे इस कर्म से मैं बहुत संतुष्ट हूँ।",
+   "en": "Great gana, you are blessed, faithful to my command; I am greatly pleased with this deed of yours, excellent one.",
+   "speaker_sa": "शिव उवाच",
+   "speaker_hi": "शिव ने कहा",
+   "speaker_en": "Shiva said"
+  },
+  {
+   "n": 48,
+   "sa": "त्वं कीर्तिमुखसंज्ञो हि भव मद्द्वारकः सदा ।\nमहागणो महावीरः सर्वदुष्टभयङ्करः ॥",
+   "hi": "तुम कीर्तिमुख नाम से सदा मेरे द्वारपाल बनो, महागण, महावीर और सब दुष्टों को डराने वाले।",
+   "en": "Be my doorkeeper forever under the name Kirtimukha, a great gana, a great hero, terror of all the wicked."
+  },
+  {
+   "n": 49,
+   "sa": "मत्प्रियस्त्वं मदर्चायां सदा पूज्यो हि मज्जनैः ।\nत्वदर्चां ये न कुर्वन्ति नैव ते मत्प्रियङ्कराः ॥",
+   "hi": "तुम मेरे प्रिय हो; मेरी पूजा में मेरे भक्तों द्वारा तुम सदा पूजे जाओगे। जो तुम्हारी पूजा नहीं करते, वे मुझे प्रिय नहीं लगते।",
+   "en": "You are dear to me; in my worship you shall always be worshipped by my devotees. Those who do not worship you do not please me."
+  },
+  {
+   "n": 50,
+   "sa": "इति शम्भोर्वरं प्राप्य पुरुषः प्रजहर्ष सः ।\nतदाप्रभृति देवेशद्वारे कीर्तिमुखः स्थितः ॥",
+   "hi": "शम्भु से यह वर पाकर वह पुरुष बहुत हर्षित हुआ; तब से कीर्तिमुख देवेश के द्वार पर स्थित है।",
+   "en": "Having won this boon from Shambhu, the being rejoiced greatly; since then Kirtimukha has stood at the Lord's door.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 51,
+   "sa": "पूजनीयो विशेषेण स गणश्शिवपूजने ।\nनार्चयन्तीह ये पूर्वं तेषामर्चा वृथा भवेत् ॥",
+   "hi": "शिव-पूजन में उस गण की विशेष रूप से पूजा करनी चाहिए; जो यहाँ पहले उसकी पूजा नहीं करते, उनकी पूजा व्यर्थ होती है।",
+   "en": "In the worship of Shiva that gana must be honoured especially; for those who do not worship him first, their worship is in vain."
+  }
+ ],
+ "notes": [
+  {
+   "after": 48,
+   "tag": "tradition",
+   "title_hi": "कीर्तिमुख",
+   "title_en": "Kirtimukha",
+   "text_hi": "शिव और अन्य देवताओं के मंदिरों के द्वार, शिखर और गर्भगृह के ऊपर बना सिंह जैसा, बड़ी आँखों और खुले मुँह वाला मुखौटा कीर्तिमुख कहलाता है। यह चेहरा भारत, नेपाल और दक्षिण-पूर्व एशिया के मंदिरों में बहुत आम है।",
+   "text_en": "The lion-like face with bulging eyes and gaping mouth carved over the doorways, towers and sanctums of Shiva temples and others is called the Kirtimukha. The motif is common on temples across India, Nepal and Southeast Asia."
+  }
+ ],
+ "folds": []
+}
