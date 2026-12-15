@@ -1,0 +1,378 @@
+{
+ "chapter": 12,
+ "title_sa": "तारकवधानन्तरं देवैः कृतास्तुतिः",
+ "title_hi": "तारक-वध के बाद देवताओं की स्तुति",
+ "title_en": "The Gods' Hymns after Taraka's Death",
+ "summary_hi": "तारक के मरने पर देवता कुमार की स्तुति करते हैं; कुमार पर्वतों को पूज्य होने का वर देते हैं। देवता कुमार को कैलास ले जाते हैं, जहाँ शिव-पार्वती उसे गोद में लेकर दुलारते हैं। देवता शिव की लंबी स्तुति करते हैं; शिव उन्हें वचन देते हैं कि दुःख आने पर उनकी शरण लें। सब अपने धाम लौट जाते हैं।",
+ "summary_en": "With Taraka dead the gods praise Kumara, who grants the mountains the boon of being worshipped. The gods take Kumara to Kailasa, where Shiva and Parvati embrace and fondle him. The gods sing a long hymn to Shiva, who promises that whenever they suffer they may turn to him. All return to their homes.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "निहतं तारकं दृष्ट्वा देवा विष्णुपुरोगमाः ।\nतुष्टुवुः शाङ्करिं भक्त्या सर्वेऽन्ये मुदिताननाः ॥",
+   "hi": "तारक को मरा देखकर विष्णु आदि देवता और अन्य सब प्रसन्न मुख से भक्तिपूर्वक शंकर-पुत्र की स्तुति करने लगे।",
+   "en": "Seeing Taraka slain, the gods led by Vishnu and all the others, their faces glad, praised Shankara's son with devotion.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 2,
+   "sa": "नमः कल्याणरूपाय नमस्ते विश्वमङ्गल ।\nविश्वबन्धो नमस्तेऽस्तु नमस्ते विश्वभावन ॥",
+   "hi": "कल्याण-रूप को नमस्कार; हे विश्व-मंगल, तुम्हें नमस्कार। हे विश्वबंधु, तुम्हें नमस्कार; हे विश्व के रचयिता, तुम्हें नमस्कार।",
+   "en": "Salutations to you whose form is blessing; salutations, O good of the world. Salutations, kinsman of the universe; salutations, maker of the universe.",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 3,
+   "sa": "नमोस्तु ते दानववर्यहन्त्रे\nबाणासुरप्राणहराय देव ।\nप्रलम्बनाशाय पवित्ररूपिणे\nनमोनमः शङ्करतात तुभ्यम् ॥",
+   "hi": "हे देव, श्रेष्ठ दानव को मारने वाले, बाणासुर के प्राण हरने वाले, प्रलंब के नाशक, पवित्र रूप वाले, शंकर-पुत्र, तुम्हें बार-बार नमस्कार।",
+   "en": "O god, slayer of the chief of Danavas, taker of Bana's life, destroyer of Pralamba, pure in form, son of Shankara, salutations to you again and again."
+  },
+  {
+   "n": 4,
+   "sa": "त्वमेव कर्त्ता जगतां च भर्त्ता\nत्वमेव हर्त्ता शुचिज प्रसीद ।\nप्रपञ्चभूतस्तव लोकबिम्बः\nप्रसीद शम्भ्वात्मज दीनबन्धो ॥",
+   "hi": "तुम ही जगतों के कर्ता, भर्ता और हर्ता हो; हे पवित्र-जन्मा, प्रसन्न होओ। यह संसार तुम्हारा ही प्रतिबिंब है; हे शम्भु-पुत्र, दीनबंधु, प्रसन्न होओ।",
+   "en": "You alone create, sustain and destroy the worlds; pure-born one, be gracious. This manifold world is your reflection; son of Shambhu, friend of the helpless, be gracious."
+  },
+  {
+   "n": 5,
+   "sa": "देवरक्षाकर स्वामिन् रक्ष नः सर्वदा प्रभो ।\nदेवप्राणावनकर प्रसीद करुणाकर ॥",
+   "hi": "हे देवताओं की रक्षा करने वाले स्वामी प्रभु, सदा हमारी रक्षा करो। हे देवताओं के प्राण बचाने वाले, करुणाकर, प्रसन्न होओ।",
+   "en": "Lord, protector of the gods, guard us always. Saver of the gods' lives, merciful one, be gracious."
+  },
+  {
+   "n": 6,
+   "sa": "हत्वा त्वं तारकं दैत्यं परिवारयुतं विभो ।\nमोचिताः सकला देवा विपद्भ्यः परमेश्वर ॥",
+   "hi": "हे विभो, परमेश्वर, परिवार सहित तारक दैत्य को मारकर तुमने सब देवताओं को विपत्तियों से छुड़ा लिया।",
+   "en": "O mighty one, Supreme Lord, by slaying the demon Taraka and his kin you have freed all the gods from their misfortunes."
+  },
+  {
+   "n": 7,
+   "sa": "एवं स्तुतः कुमारोऽसौ देवैर्विष्णुमुखैः प्रभुः ।\nवरान्ददावभिनवान्सर्वेभ्यः क्रमशो मुने ॥",
+   "hi": "हे मुनि, विष्णु आदि देवताओं द्वारा इस प्रकार स्तुत प्रभु कुमार ने क्रम से सबको नए-नए वर दिए।",
+   "en": "O sage, thus praised by the gods led by Vishnu, Lord Kumara granted fresh boons to each of them in turn.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 8,
+   "sa": "शैलान्निरीक्ष्य स्तुवतस्ततःस गिरिशात्मजः ।\nसुप्रसन्नतरो भूत्वा प्रोवाच प्रददद्वरान् ॥",
+   "hi": "फिर स्तुति करते पर्वतों को देखकर गिरीश-पुत्र अत्यंत प्रसन्न होकर वर देते हुए बोले।",
+   "en": "Then, seeing the mountains praising him, the son of the mountain lord, greatly pleased, spoke, granting them boons."
+  },
+  {
+   "n": 9,
+   "sa": "यूयं सर्वे पर्वता हि पूजनीयास्तपस्विभिः ।\nकर्मिभिर्ज्ञानिभिश्चैव सेव्यमाना भविष्यथ ॥",
+   "hi": "तुम सब पर्वत तपस्वियों के पूज्य होगे, और कर्म करने वाले तथा ज्ञानी तुम्हारी सेवा करेंगे।",
+   "en": "All you mountains will be worshipped by ascetics, and men of ritual and men of wisdom will serve you.",
+   "speaker_sa": "स्कन्द उवाच",
+   "speaker_hi": "स्कंद ने कहा",
+   "speaker_en": "Skanda said"
+  },
+  {
+   "n": 10,
+   "sa": "शम्भोर्विशिष्टरूपाणि लिङ्गरूपाणि चैव हि ।\nभविष्यथ न सन्देहः पर्वता वचनान्मम ॥",
+   "hi": "हे पर्वतो, मेरे वचन से तुम शम्भु के विशेष रूप और लिंग-रूप होगे; इसमें संदेह नहीं।",
+   "en": "O mountains, by my word you will become special forms of Shambhu and forms of the linga; there is no doubt."
+  },
+  {
+   "n": 11,
+   "sa": "योऽयं मातामहो मेऽद्य हिमवान्पर्वतोत्तमः ।\nतपस्विनां महाभागः फलदो हि भविष्यति ॥",
+   "hi": "ये जो मेरे नाना पर्वतश्रेष्ठ हिमवान हैं, ये महाभाग तपस्वियों को फल देने वाले होंगे।",
+   "en": "This my grandfather, the Himalaya, best of mountains, most fortunate, will grant the fruits of austerity to ascetics."
+  },
+  {
+   "n": 12,
+   "sa": "एवं दत्त्वा वरान् हत्वा तारकं चासुराधिपम् ।\nत्वया कृताश्च सुखिनो वयं सर्वे चराचराः ॥",
+   "hi": "इस प्रकार वर देकर और असुरराज तारक को मारकर तुमने हम सब चर-अचर को सुखी कर दिया।",
+   "en": "Thus by granting boons and slaying Taraka, lord of the demons, you have made all of us, moving and unmoving, happy.",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 13,
+   "sa": "इदानीं खलु सुप्रीत्या कैलासं गिरिशालयम् ।\nजननी जनकौ द्रष्टुं शिवाशम्भू त्वमर्हसि ॥",
+   "hi": "अब तुम्हें बड़े प्रेम से गिरीश के धाम कैलास चलकर माता-पिता शिवा और शम्भु के दर्शन करने चाहिए।",
+   "en": "Now you should go lovingly to Kailasa, the home of the mountain lord, to see your mother and father, Shiva's consort and Shambhu."
+  },
+  {
+   "n": 14,
+   "sa": "इत्युक्त्वा निखिला देवा विष्ण्वाद्याः प्राप्तशासनाः ।\nकृत्वा महोत्सवं भूरि सकुमारा ययुर्गिरिम् ॥",
+   "hi": "यह कहकर, आज्ञा पाकर, विष्णु आदि सब देवता बड़ा उत्सव मनाकर कुमार के साथ पर्वत पर गए।",
+   "en": "Saying this and receiving leave, Vishnu and all the gods held a great festival and went to the mountain with Kumara.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 15,
+   "sa": "कुमारे गच्छति विभौ कैलासं शङ्करालयम् ।\nमहामङ्गलमुत्तस्थौ जयशब्दो बभूव ह ॥",
+   "hi": "जब विभु कुमार शंकर के धाम कैलास जा रहे थे, तब बड़ा मंगल हुआ और जय-जयकार गूँज उठी।",
+   "en": "As the mighty Kumara went to Kailasa, Shankara's home, great rejoicing arose and cries of victory rang out."
+  },
+  {
+   "n": 16,
+   "sa": "आरुरोह कुमारोऽसौ विमानं परमर्द्धिमत् ।\nसर्वतोलङ्कृतं रम्यं सर्वोपरि विराजितम् ॥",
+   "hi": "कुमार परम ऐश्वर्य वाले, सब ओर से सजे, सुंदर, सबसे ऊपर शोभित विमान पर चढ़े।",
+   "en": "Kumara mounted a vehicle of supreme splendour, adorned on every side, lovely, shining above all."
+  },
+  {
+   "n": 17,
+   "sa": "अहं विष्णुश्च समुदौ तदा चामरधारिणौ ।\nगुह मूर्ध्नि महाप्रीत्या मुनेऽभूवं ह्यतन्द्रितौ ॥",
+   "hi": "हे मुनि, मैं और विष्णु प्रसन्न होकर बड़े प्रेम से, बिना थके, गुह के सिर पर चँवर डुलाते रहे।",
+   "en": "O sage, Vishnu and I, delighted, tirelessly waved chowries over Guha's head with great love."
+  },
+  {
+   "n": 18,
+   "sa": "इन्द्राद्या अमराः सर्वे कुर्वन्तो गुहसेवनम् ।\nयथोचितं चतुर्दिक्षु जग्मुश्च प्रमुदास्तदा ॥",
+   "hi": "इंद्र आदि सब देवता यथोचित रूप से चारों दिशाओं में गुह की सेवा करते हुए प्रसन्न होकर चले।",
+   "en": "Indra and all the gods went joyfully on all four sides, serving Guha as was fitting."
+  },
+  {
+   "n": 19,
+   "sa": "शम्भोर्जयं प्रभाषन्तः प्रापुस्ते शम्भुपर्वतम् ।\nसानन्दा विविशुस्तत्रोच्चरितो मङ्गलध्वनिः ॥",
+   "hi": "शम्भु की जय बोलते हुए वे शम्भु के पर्वत पर पहुँचे और आनंद से भीतर गए; मंगल-ध्वनि गूँज उठी।",
+   "en": "Proclaiming Shambhu's victory, they reached Shambhu's mountain and entered in joy; auspicious sounds rang out."
+  },
+  {
+   "n": 20,
+   "sa": "दृष्ट्वा शिवं शिवां चैव सर्वे विष्ण्वादयो द्रुतम् ।\nप्रणम्य शङ्करं भक्त्या करौ बद्ध्वा विनम्रकाः ॥",
+   "hi": "शिव और शिवा को देखकर विष्णु आदि सबने तुरंत भक्तिपूर्वक हाथ जोड़कर, विनम्र होकर शंकर को प्रणाम किया।",
+   "en": "Seeing Shiva and his consort, Vishnu and all the others at once bowed devoutly to Shankara with folded hands, humbly."
+  },
+  {
+   "n": 21,
+   "sa": "कुमारोऽपि विनीतात्मा विमानादवतीर्य च ।\nप्रणनाम मुदा शम्भुं शिवां सिंहासनस्थिताम् ॥",
+   "hi": "विनीत कुमार ने भी विमान से उतरकर प्रसन्नता से शम्भु और सिंहासन पर बैठी शिवा को प्रणाम किया।",
+   "en": "Kumara too, humble at heart, got down from his vehicle and joyfully bowed to Shambhu and to Shiva's consort seated on the throne."
+  },
+  {
+   "n": 22,
+   "sa": "अथ दृष्ट्वा कुमारं तं तनयं प्राणवल्लभम् ।\nतौ दम्पती शिवौ देवौ मुमुदातेऽति नारद ॥",
+   "hi": "हे नारद, प्राणों से भी प्रिय अपने पुत्र कुमार को देखकर वे दिव्य दंपति शिव और शिवा अत्यंत आनंदित हुए।",
+   "en": "O Narada, seeing their son Kumara, dearer than life, that divine couple, Shiva and his consort, rejoiced greatly."
+  },
+  {
+   "n": 23,
+   "sa": "महाप्रभुःसमुत्थाप्य तमुत्सङ्गे न्यवेशयत् ।\nमूर्ध्नि जघ्रौ मुदा स्नेहात्तं पस्पर्श करेण ह ॥",
+   "hi": "महाप्रभु ने उसे उठाकर गोद में बिठाया, स्नेह से प्रसन्न होकर उसका सिर सूँघा और हाथ से उसे सहलाया।",
+   "en": "The great Lord lifted him up and set him on his lap, lovingly kissed his head and stroked him with his hand."
+  },
+  {
+   "n": 24,
+   "sa": "महानन्दभरः शम्भुश्चकार मुखचुम्बनम् ।\nकुमारस्य महास्नेहात् तारकारेर्महाप्रभोः ॥",
+   "hi": "महान आनंद से भरे शम्भु ने तारक के शत्रु, महाप्रभु कुमार का बड़े स्नेह से मुख चूमा।",
+   "en": "Shambhu, brimming with great joy, kissed the face of Kumara, the great Lord and foe of Taraka, with deep affection."
+  },
+  {
+   "n": 25,
+   "sa": "शिवापि तं समुत्थाप्य स्वोत्सङ्गे संन्यवेशयत् ।\nकृत्वा मूर्ध्नि महास्नेहात् तन्मुखाब्जं चुचुम्ब हि ॥",
+   "hi": "शिवा ने भी उसे उठाकर अपनी गोद में बिठाया और बड़े स्नेह से उसके मुखकमल को चूमा।",
+   "en": "Shiva's consort too lifted him and set him on her lap, and with deep love kissed his lotus face."
+  },
+  {
+   "n": 26,
+   "sa": "तयोस्तदा महामोदो ववृधेऽतीव नारद ।\nदम्पत्योः शिवयोस्तात भवाचारं प्रकुर्वतोः ॥",
+   "hi": "हे तात नारद, संसारी रीति निभाते उन दंपति शिव और शिवा का महान आनंद अत्यंत बढ़ गया।",
+   "en": "Dear Narada, the great joy of that divine couple, Shiva and his consort, acting as worldly parents do, grew immensely."
+  },
+  {
+   "n": 27,
+   "sa": "तदोत्सवो महानासीन्नानाश्चर्यः शिवालये ।\nजयशब्दो नमश्शब्दो बभूवातीव सर्वतः ॥",
+   "hi": "तब शिव के धाम में नाना आश्चर्यों से भरा बड़ा उत्सव हुआ, और सब ओर जय और नमः के शब्द खूब गूँजे।",
+   "en": "Then in Shiva's abode there was a great festival full of many wonders, and cries of \"Victory!\" and \"Salutations!\" rang out everywhere."
+  },
+  {
+   "n": 28,
+   "sa": "ततःसुरगणाः सर्वे विष्ण्वाद्या मुनयस्तथा ।\nसुप्रणम्य मुदा शम्भुं तुष्टुवुः सशिवं मुने ॥",
+   "hi": "हे मुनि, फिर विष्णु आदि सब देवगणों और मुनियों ने प्रसन्नता से भली-भाँति प्रणाम करके शिवा सहित शम्भु की स्तुति की।",
+   "en": "Then, O sage, all the hosts of gods led by Vishnu, and the sages, bowed low joyfully and praised Shambhu with his consort."
+  },
+  {
+   "n": 29,
+   "sa": "देवदेव महादेव भक्तानामभयप्रद ।\nनमो नमस्ते बहुशः कृपाकर महेश्वर ॥",
+   "hi": "हे देवदेव, महादेव, भक्तों को अभय देने वाले, कृपाकर महेश्वर, तुम्हें बार-बार नमस्कार।",
+   "en": "God of gods, great god, giver of safety to devotees, merciful Maheshvara, salutations to you again and again.",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 30,
+   "sa": "अद्भुता ते महादेव महालीला सुखप्रदा ।\nसर्वेषां शङ्कर सतां दीनबन्धो महाप्रभो ॥",
+   "hi": "हे महादेव, शंकर, दीनबंधु, महाप्रभु, तुम्हारी महान लीला अद्भुत है और सब सज्जनों को सुख देने वाली है।",
+   "en": "O Mahadeva, Shankara, friend of the helpless, great Lord, your great play is wondrous and brings joy to all the good."
+  },
+  {
+   "n": 31,
+   "sa": "एवं मूढधियश्चाज्ञाः पूजायां ते सनातनम् ।\nआवाहनं न जानीमो गतिं नैव प्रभोद्भुताम् ॥",
+   "hi": "हे प्रभो, हम ऐसे मूढ़बुद्धि और अज्ञानी हैं कि तुम सनातन की पूजा में आवाहन भी नहीं जानते, न तुम्हारी अद्भुत गति।",
+   "en": "O Lord, we are so dull and ignorant that we do not even know how to invoke you, the eternal one, in worship, nor your wondrous ways."
+  },
+  {
+   "n": 32,
+   "sa": "गङ्गासलिलधाराय ह्याधाराय गुणात्मने ।\nनमस्ते त्रिदशेशाय शङ्कराय नमोनमः ॥",
+   "hi": "गंगाजल की धारा धारण करने वाले, सबके आधार, गुणों के स्वरूप, देवताओं के ईश शंकर, तुम्हें बार-बार नमस्कार।",
+   "en": "Salutations again and again to you, Shankara, who bear the stream of the Ganga, the support of all, the soul of the qualities, lord of the gods."
+  },
+  {
+   "n": 33,
+   "sa": "वृषाङ्काय महेशाय गणानां पतये नमः ।\nसर्वेश्वराय देवाय त्रिलोकपतये नमः ॥",
+   "hi": "वृषभ-चिह्न वाले महेश, गणों के पति को नमस्कार; सर्वेश्वर देव, त्रिलोकपति को नमस्कार।",
+   "en": "Salutations to Mahesha, whose emblem is the bull, lord of the ganas; salutations to the god who is lord of all, lord of the three worlds."
+  },
+  {
+   "n": 34,
+   "sa": "संहर्त्रे जगतां नाथ सर्वेषां ते नमो नमः ।\nभर्त्रे कर्त्रे च देवेश त्रिगुणेशाय शाश्वते ॥",
+   "hi": "हे नाथ, सब जगतों के संहारक, तुम्हें बार-बार नमस्कार; हे देवेश, पालक, कर्ता, तीनों गुणों के ईश, शाश्वत, तुम्हें नमस्कार।",
+   "en": "Lord, destroyer of all the worlds, salutations again and again; lord of the gods, sustainer, creator, master of the three qualities, eternal one, salutations."
+  },
+  {
+   "n": 35,
+   "sa": "विसङ्गाय परेशाय शिवाय परमात्मने ।\nनिष्प्रपञ्चाय शुद्धाय परमायाव्ययाय च ॥",
+   "hi": "आसक्ति-रहित, परमेश्वर, शिव, परमात्मा, प्रपंच-रहित, शुद्ध, परम और अविनाशी को नमस्कार।",
+   "en": "Salutations to the unattached, the Supreme Lord, Shiva, the Supreme Self, beyond the manifold, pure, highest and imperishable."
+  },
+  {
+   "n": 36,
+   "sa": "दण्डहस्ताय कालाय पाशहस्ताय ते नमः ।\nवेदमन्त्रप्रधानाय शतजिह्वाय ते नमः ॥",
+   "hi": "हाथ में दंड लिए काल-रूप, हाथ में पाश लिए तुम्हें नमस्कार; वेद-मंत्रों में प्रधान, सौ जिह्वाओं वाले तुम्हें नमस्कार।",
+   "en": "Salutations to you, Time, staff in hand, noose in hand; salutations to you, chief of the Vedic mantras, the hundred-tongued."
+  },
+  {
+   "n": 37,
+   "sa": "भूतं भव्यं भविष्यं च स्थावरं जङ्गमं च यत् ।\nतव देहात्समुत्पन्नं सर्वथा परमेश्वर ॥",
+   "hi": "हे परमेश्वर, भूत, वर्तमान और भविष्य, जो कुछ स्थावर और जंगम है, सब प्रकार से तुम्हारे शरीर से उत्पन्न हुआ है।",
+   "en": "O Supreme Lord, past, present and future, all that is moving and unmoving, has arisen in every way from your body."
+  },
+  {
+   "n": 38,
+   "sa": "पाहि नः सर्वदा स्वामिन्प्रसीद भगवन्प्रभो ।\nवयं ते शरणापन्नाः सर्वथा परमेश्वर ॥",
+   "hi": "हे स्वामी, भगवन्, प्रभो, सदा हमारी रक्षा करो, प्रसन्न होओ; हे परमेश्वर, हम सब प्रकार से तुम्हारी शरण में हैं।",
+   "en": "Master, Blessed One, Lord, always protect us, be gracious; Supreme Lord, we take refuge in you in every way."
+  },
+  {
+   "n": 39,
+   "sa": "शितिकण्ठाय रुद्राय स्वाहाकाराय ते नमः ।\nअरूपाय सरूपाय विश्वरूपाय ते नमः ॥",
+   "hi": "नीले कंठ वाले रुद्र, स्वाहाकार-स्वरूप, तुम्हें नमस्कार; रूपरहित, रूपवान और विश्वरूप, तुम्हें नमस्कार।",
+   "en": "Salutations to you, dark-throated Rudra, the very sound of the offering; salutations to you, formless, with form, of every form."
+  },
+  {
+   "n": 40,
+   "sa": "शिवाय नीलकण्ठाय चिताभस्माङ्गधारिणे ।\nनित्यं नीलशिखण्डाय श्रीकण्ठाय नमोनमः ॥",
+   "hi": "नीलकंठ, चिता-भस्म अंगों पर धारण करने वाले, सदा नील शिखा वाले, श्रीकंठ शिव को बार-बार नमस्कार।",
+   "en": "Salutations again and again to Shiva, the blue-throated, who smears his limbs with pyre-ash, ever dark-crested, the glorious-throated."
+  },
+  {
+   "n": 41,
+   "sa": "सर्वप्रणतदेहाय संयमप्रणताय च ।\nमहादेवाय शर्वाय सर्वार्चितपदाय च ॥",
+   "hi": "जिसके शरीर को सब प्रणाम करते हैं, संयम से जिसे प्रणाम किया जाता है, उस महादेव शर्व को, जिसके चरण सब पूजते हैं, नमस्कार।",
+   "en": "Salutations to Mahadeva, Sharva, whose form all bow to, to whom the self-controlled bow, whose feet all worship."
+  },
+  {
+   "n": 42,
+   "sa": "त्वं ब्रह्मा सर्वदेवानां रुद्राणां नीललोहितः ।\nआत्मा च सर्वभूतानां साङ्ख्यैः पुरुष उच्यसे ॥",
+   "hi": "सब देवताओं में तुम ब्रह्मा हो, रुद्रों में नीललोहित; सब प्राणियों के आत्मा हो, और सांख्य वाले तुम्हें पुरुष कहते हैं।",
+   "en": "Among all gods you are Brahma, among the Rudras Nilalohita; you are the Self of all beings, and the Sankhyas call you Purusha."
+  },
+  {
+   "n": 43,
+   "sa": "पर्वतानां सुमेरुस्त्वं नक्षत्राणां च चन्द्रमाः ।\nऋषीणां च वसिष्ठस्त्वं देवानां वासवस्तथा ॥",
+   "hi": "पर्वतों में तुम सुमेरु हो, नक्षत्रों में चंद्रमा, ऋषियों में वसिष्ठ और देवताओं में इंद्र।",
+   "en": "Among mountains you are Sumeru, among the stars the moon, among sages Vasishtha and among the gods Indra."
+  },
+  {
+   "n": 44,
+   "sa": "ॐङ्कारस्सर्ववेदानां त्राता भव महेश्वर ।\nत्वं च लोकहितार्थाय भूतानि परिषिञ्चसि ॥",
+   "hi": "सब वेदों में ॐकार तुम हो; हे महेश्वर, हमारे रक्षक बनो। लोकहित के लिए तुम ही प्राणियों को सींचते हो।",
+   "en": "Among all the Vedas you are Om; Maheshvara, be our protector. For the good of the worlds you nourish all beings."
+  },
+  {
+   "n": 45,
+   "sa": "महेश्वर महाभाग शुभाशुभनिरीक्षक ।\nआप्यायास्मान्हि देवेश कर्तॄन्वै वचनं तव ॥",
+   "hi": "हे महेश्वर, महाभाग, शुभ-अशुभ के द्रष्टा, देवेश, तुम्हारी आज्ञा पालने वाले हम लोगों को पुष्ट करो।",
+   "en": "O Maheshvara, most fortunate, witness of good and evil, lord of the gods, sustain us who carry out your word."
+  },
+  {
+   "n": 46,
+   "sa": "रूपकोटिसहस्रेषु रूपकोटिशतेषु ते ।\nअन्तं गन्तुं न शक्ताः स्म देवदेव नमोऽस्तु ते ॥",
+   "hi": "हे देवदेव, तुम्हारे करोड़ों-हजारों और करोड़ों-सैकड़ों रूपों का अंत हम नहीं पा सकते; तुम्हें नमस्कार।",
+   "en": "God of gods, we cannot reach the end of your thousands of millions and hundreds of millions of forms; salutations to you."
+  },
+  {
+   "n": 47,
+   "sa": "इति स्तुत्वाऽखिला देवा विष्ण्वाद्याःप्रमुखस्थिताः ।\nमुहुर्मुहुस्सुप्रणम्य स्कन्दं कृत्वा पुरस्सरम् ॥",
+   "hi": "इस प्रकार स्तुति करके विष्णु आदि सब देवता सामने खड़े रहे और स्कंद को आगे करके बार-बार प्रणाम करने लगे।",
+   "en": "Having praised him thus, Vishnu and all the gods stood before him and bowed again and again, with Skanda in front.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 48,
+   "sa": "देवस्तुतिं समाकर्ण्य शिवःसर्वेश्वरः स्वराट् ।\nसुप्रसन्नो बभूवाथ विजहास दयापरः ॥",
+   "hi": "देवताओं की स्तुति सुनकर सर्वेश्वर, स्वयं प्रकाश, दयालु शिव अत्यंत प्रसन्न हुए और हँसे।",
+   "en": "Hearing the gods' hymn, Shiva, lord of all, self-ruling and compassionate, was greatly pleased and laughed."
+  },
+  {
+   "n": 49,
+   "sa": "उवाच सुप्रसन्नात्मा विष्ण्वादीन्सुरसत्तमान् ।\nशङ्करः परमेशानो दीनबन्धुःसतां गतिः ॥",
+   "hi": "दीनों के बंधु, सज्जनों की गति, परमेश्वर शंकर प्रसन्न मन से विष्णु आदि श्रेष्ठ देवताओं से बोले।",
+   "en": "Shankara, the Supreme Lord, friend of the helpless and goal of the good, spoke with a glad heart to Vishnu and the chief gods."
+  },
+  {
+   "n": 50,
+   "sa": "हे हरे हे विधे देवा वाक्यं मे श‍ृणुतादरात् ।\nसर्वथाऽहं सतां त्राता देवानां वः कृपानिधिः ॥",
+   "hi": "हे हरि, हे विधाता, हे देवताओ, आदर से मेरी बात सुनो। मैं सब प्रकार से सज्जनों का रक्षक और तुम देवताओं के लिए कृपानिधि हूँ।",
+   "en": "O Hari, O Creator, O gods, hear my words with care. I am in every way the protector of the good and a treasury of mercy for you gods.",
+   "speaker_sa": "शिव उवाच",
+   "speaker_hi": "शिव ने कहा",
+   "speaker_en": "Shiva said"
+  },
+  {
+   "n": 51,
+   "sa": "दुष्टहन्ता त्रिलोकेशः शङ्करो भक्तवत्सलः ।\nकर्ता भर्ता च हर्ता च सर्वेषां निर्विकारवान् ॥",
+   "hi": "मैं शंकर दुष्टों का नाशक, त्रिलोकेश, भक्तवत्सल, सबका कर्ता, भर्ता और हर्ता, और विकार-रहित हूँ।",
+   "en": "I, Shankara, slay the wicked, rule the three worlds and love my devotees; I create, sustain and destroy all, and am changeless."
+  },
+  {
+   "n": 52,
+   "sa": "यदा यदा भवेद्दुःखं युष्माकं देवसत्तमाः ।\nतदा तदा मां यूयं वै भजन्तु सुखहेतवे ॥",
+   "hi": "हे श्रेष्ठ देवताओ, जब-जब तुम्हें दुःख हो, तब-तब सुख पाने के लिए मेरा भजन करो।",
+   "en": "Best of gods, whenever you are in sorrow, worship me, and you will find happiness."
+  },
+  {
+   "n": 53,
+   "sa": "इत्याज्ञप्तास्तदा देवा विष्ण्वाद्याः समुनीश्वराः ।\nशिवां प्रणम्य सशिवं कुमारं च मुदान्विताः ॥",
+   "hi": "ऐसी आज्ञा पाकर विष्णु आदि देवता और मुनीश्वर प्रसन्न होकर शिवा, शिव और कुमार को प्रणाम करके,",
+   "en": "Thus commanded, Vishnu and the gods with the chief sages, joyful, bowed to Shiva's consort, to Shiva and to Kumara,",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 54,
+   "sa": "कथयन्तो यशो रम्यं शिवयोः शाङ्करेश्च तत् ।\nआनन्दं परमं प्राप्य स्वधामानि ययुर्मुने ॥",
+   "hi": "हे मुनि, शिव-शिवा और शंकर-पुत्र के उस सुंदर यश का बखान करते हुए परम आनंद पाकर अपने-अपने धाम चले गए।",
+   "en": "and, O sage, telling the lovely glory of Shiva, his consort and Shankara's son, went to their own homes in supreme joy."
+  },
+  {
+   "n": 55,
+   "sa": "शिवोऽपि शिवया सार्द्धं सगणः परमेश्वरः ।\nकुमारेणयुतः प्रीत्योवास तस्मिन्गिरौ मुदा ॥",
+   "hi": "परमेश्वर शिव भी शिवा, गणों और कुमार के साथ प्रेम और प्रसन्नता से उस पर्वत पर रहने लगे।",
+   "en": "Shiva, the Supreme Lord, too lived on that mountain in love and joy with his consort, the ganas and Kumara."
+  },
+  {
+   "n": 56,
+   "sa": "इत्येवं कथितं सर्वं कौमारं चरितं मुने ।\nशैवं च सुखदं दिव्यं किमन्यच्छ्रोतुमिच्छसि ॥",
+   "hi": "हे मुनि, इस प्रकार मैंने तुम्हें कुमार का सारा चरित्र सुनाया, जो शिव से जुड़ा, सुखद और दिव्य है; और क्या सुनना चाहते हो?",
+   "en": "O sage, thus I have told you the whole story of Kumara, bound up with Shiva, joyful and divine; what else do you wish to hear?"
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

@@ -1,0 +1,510 @@
+{
+ "chapter": 4,
+ "title_sa": "कार्तिकेयान्वेषणनन्दिसंवादवर्णनम्",
+ "title_hi": "कार्तिकेय की खोज और नंदी का संवाद",
+ "title_en": "The Search for Kartikeya and Nandi's Message",
+ "summary_hi": "पार्वती शिव से पूछती हैं कि उनका तेज कहाँ गया। शिव देवताओं और कर्म के साक्षियों से पूछते हैं; पृथ्वी, अग्नि, पर्वत, गंगा, वायु, सूर्य, चंद्र आदि क्रम से बताते हैं कि बालक शरवन में जन्मा और कृत्तिकाएँ उसे पाल रही हैं। शिव गणों को भेजते हैं; नंदी कार्तिकेय को सब बताते हैं और कार्तिकेय उनके साथ कैलास चल पड़ते हैं।",
+ "summary_en": "Parvati asks Shiva where his seed went. Shiva questions the gods and the witnesses of deeds; Earth, Fire, the Mountain, Ganga, Wind, Sun, Moon and others tell in turn how the child was born in the reed forest and is being raised by the Krittikas. Shiva sends his ganas; Nandi tells Kartikeya everything, and Kartikeya sets out with them for Kailasa.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "देवदेव प्रजानाथ ततः किमभवद्विधे ।\nवदेदानीं कृपातस्तु शिवलीलासमन्वितम् ॥",
+   "hi": "हे देवों के देव, प्रजाओं के स्वामी विधाता! उसके बाद क्या हुआ? कृपा करके शिव की लीला से युक्त वह कथा अब बताइए।",
+   "en": "O god of gods, lord of creatures, Creator! What happened then? Kindly tell me now that story full of Shiva's play.",
+   "speaker_sa": "नारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 2,
+   "sa": "कृत्तिकाभिर्गृहीते वै तस्मिन् शम्भुसुते मुने ।\nकश्चित्कालो व्यतीयाय बुबुधे न हिमाद्रिजा ॥",
+   "hi": "हे मुनि, जब शम्भु के उस पुत्र को कृत्तिकाओं ने ले लिया, तब कुछ समय बीत गया और हिमालय की पुत्री को इसका पता न चला।",
+   "en": "O sage, after the Krittikas had taken Shambhu's son, some time passed, and the daughter of the Himalaya did not know of it.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 3,
+   "sa": "तस्मिन्नवसरे दुर्गा स्मेराननसरोरुहा ।\nउवाच स्वामिनं शम्भुं देवदेवेश्वरं प्रभुम् ॥",
+   "hi": "उस समय कमल जैसे मुस्कुराते मुख वाली दुर्गा ने अपने स्वामी, देवों के देवेश्वर प्रभु शम्भु से कहा।",
+   "en": "At that time Durga, her lotus face smiling, spoke to her lord Shambhu, the master and god of gods."
+  },
+  {
+   "n": 4,
+   "sa": "देवदेव महादेव श‍ृणु मे वचनं शुभम् ।\nपूर्वपुण्यातिभारेण त्वं मया प्राप्त ईश्वरः ॥",
+   "hi": "हे देवदेव महादेव, मेरी शुभ बात सुनिए। पूर्व जन्मों के बहुत बड़े पुण्य से मैंने आप ईश्वर को पाया है।",
+   "en": "O god of gods, Mahadeva, hear my auspicious words. Through a great weight of past merit I have won you, the Lord, as my husband.",
+   "speaker_sa": "पार्वत्युवाच",
+   "speaker_hi": "पार्वती ने कहा",
+   "speaker_en": "Parvati said"
+  },
+  {
+   "n": 5,
+   "sa": "कृपया योगिषु श्रेष्ठो विहारैस्तत्परोऽभवः ।\nरतिभङ्गः कृतो देवैस्तत्र मे भवता भव ॥",
+   "hi": "आप योगियों में श्रेष्ठ होकर भी कृपा करके विहार में लगे। हे भव, वहाँ देवताओं ने हमारे रति-सुख में विघ्न डाल दिया।",
+   "en": "Though you are the foremost of yogis, out of grace you gave yourself to love-play with me. O Bhava, there the gods broke in upon our union."
+  },
+  {
+   "n": 6,
+   "sa": "भूमौ निपतितं वीर्यं नोदरे मम ते विभो ।\nकुत्र यातं च तद्देव केन देवेन निह्नुतम् ॥",
+   "hi": "हे विभो, आपका तेज भूमि पर गिरा, मेरे गर्भ में नहीं आया। हे देव, वह कहाँ गया और किस देवता ने उसे छिपा लिया?",
+   "en": "O mighty one, your seed fell on the ground and did not enter my womb. O god, where did it go, and which god has hidden it?"
+  },
+  {
+   "n": 7,
+   "sa": "कथं मत्स्वामिनो वीर्यममोघं ते महेश्वर ।\nमोघं यातं च किं किं वा शिशुर्जातश्च कुत्रचित् ॥",
+   "hi": "हे महेश्वर, मेरे स्वामी का अमोघ तेज व्यर्थ कैसे हो गया? या कहीं कोई शिशु जन्मा है?",
+   "en": "O Maheshvara, how could my lord's unfailing seed have gone to waste? Or has a child been born somewhere?"
+  },
+  {
+   "n": 8,
+   "sa": "पार्वतीवचनं श्रुत्वा प्रहस्य जगदीश्वरः ।\nउवाच देवानाहूय मुनींश्चापि मुनीश्वर ॥",
+   "hi": "पार्वती की बात सुनकर जगदीश्वर हँसे, और हे मुनीश्वर, देवताओं और मुनियों को बुलाकर बोले।",
+   "en": "Hearing Parvati's words, the lord of the world laughed and, O chief of sages, called the gods and sages and spoke.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 9,
+   "sa": "देवाः श‍ृणुत मद्वाक्यं पार्वतीवचनं श्रुतम् ।\nअमोघं कुत्र मे वीर्यं यातं केन च निह्नुतम् ॥",
+   "hi": "हे देवताओ, मेरी बात सुनो; पार्वती का प्रश्न तुमने सुना। मेरा अमोघ तेज कहाँ गया और किसने उसे छिपाया?",
+   "en": "Gods, listen to my words; you have heard Parvati's question. Where has my unfailing seed gone, and who has hidden it?",
+   "speaker_sa": "महेश्वर उवाच",
+   "speaker_hi": "महेश्वर ने कहा",
+   "speaker_en": "Maheshvara said"
+  },
+  {
+   "n": 10,
+   "sa": "सभयं नाप तत्क्षिप्रं स चेद्दण्डं न चार्हति ।\nशक्तौ राजा न शास्ता यः प्रजाबाध्यश्च भक्षकः ॥",
+   "hi": "जो भय के कारण तुरंत उसे न लौटाए, क्या वह दंड का पात्र नहीं? जो राजा समर्थ होकर भी शासन न करे, वह प्रजा को सताने वाला और उसे खा जाने वाला है।",
+   "en": "Whoever out of fear does not promptly return it, does he not deserve punishment? A king who has the power yet does not rule is an oppressor who devours his subjects."
+  },
+  {
+   "n": 11,
+   "sa": "शम्भोस्तद्वचनं श्रुत्वा समालोच्य परस्परम् ।\nऊचुःसर्वे क्रमेणैव त्रस्तास्तु पुरतः प्रभोः ॥",
+   "hi": "शम्भु की यह बात सुनकर सबने आपस में विचार किया और प्रभु के सामने डरते हुए क्रम से बोले।",
+   "en": "Hearing Shambhu's words, they all consulted together and, frightened, spoke one by one before the Lord.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 12,
+   "sa": "ते मिथ्यावादिनःसन्तु भारते गुरुदारिकाः ।\nगुरुनिन्दारताः शश्वत्त्वद्वीर्यं यैश्च निह्नुतम् ॥",
+   "hi": "जिन्होंने आपका तेज छिपाया है, वे भारत में झूठ बोलने वाले, गुरु-पत्नी पर दृष्टि डालने वाले और सदा गुरु-निंदा में लगे रहने वाले हों।",
+   "en": "May those who hid your seed be, in Bharata, liars, violators of the teacher's wife, and ever given to slandering their teacher.",
+   "speaker_sa": "विष्णुरुवाच",
+   "speaker_hi": "विष्णु ने कहा",
+   "speaker_en": "Vishnu said"
+  },
+  {
+   "n": 13,
+   "sa": "त्वद्वीर्यं निह्नुतं येन पुण्यक्षेत्रे च भारते ।\nस नाऽन्वितो भवेत्तत्र सेवने पूजने तव ॥",
+   "hi": "जिसने पुण्यभूमि भारत में आपका तेज छिपाया है, वह वहाँ आपकी सेवा और पूजा का अधिकारी न रहे।",
+   "en": "May whoever hid your seed in the holy land of Bharata be barred there from serving and worshipping you.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 14,
+   "sa": "त्वदवीर्यं निह्नुतं येन पापिना पतितभ्रमात् ।\nभाजनं तस्य सोत्यन्तं तत्तापं कर्म सन्ततम् ॥",
+   "hi": "जिस पापी ने भ्रम में पड़कर आपका तेज छिपाया है, वह उस पाप का पूरा भागी हो और सदा उसका ताप भोगे।",
+   "en": "May the sinner who, deluded, hid your seed bear that sin in full and suffer its torment forever.",
+   "speaker_sa": "लोकपाला ऊचुः",
+   "speaker_hi": "लोकपालों ने कहा",
+   "speaker_en": "The world-guardians said"
+  },
+  {
+   "n": 15,
+   "sa": "कृत्वा प्रतिज्ञां यो मूढो नाऽऽपादयति पूर्णताम् ।\nभाजनं तस्य पापस्य त्वद्वीर्यं येन निह्नुतम् ॥",
+   "hi": "जो मूर्ख प्रतिज्ञा करके उसे पूरा नहीं करता, उसका पाप उसे लगे जिसने आपका तेज छिपाया है।",
+   "en": "May the sin of the fool who makes a vow and does not fulfil it fall on the one who hid your seed.",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 16,
+   "sa": "या निन्दति स्वभर्तारं परं गच्छति पूरुषम् ।\nमातृबन्धुविहीना च त्वद्वीर्यं निह्नुतं यया ॥",
+   "hi": "जो स्त्री अपने पति की निंदा करती है, पराए पुरुष के पास जाती है और माता-बंधुओं से रहित है, वैसी हो वह जिसने आपका तेज छिपाया।",
+   "en": "May she who hid your seed be like the woman who reviles her husband, goes to another man, and is bereft of mother and kin.",
+   "speaker_sa": "देवपत्न्य ऊचुः",
+   "speaker_hi": "देवपत्नियों ने कहा",
+   "speaker_en": "The wives of the gods said"
+  },
+  {
+   "n": 17,
+   "sa": "देवानां वचनं श्रुत्वा देवदेवेश्वरो हरः ।\nकर्मणां साक्षिणश्चाह धर्मादीन्सभयं वचः ॥",
+   "hi": "देवताओं की बात सुनकर देवदेवेश्वर हर ने कर्मों के साक्षी धर्म आदि से भयभीत करने वाले वचन कहे।",
+   "en": "Hearing the gods, Hara, lord of the gods of gods, spoke stern words to Dharma and the other witnesses of deeds.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 18,
+   "sa": "देवैर्न निह्नुतं केन तद्वीर्यं निह्नुतं ध्रुवम् ।\nतदमोघं भगवतो महेशस्य मम प्रभोः ॥",
+   "hi": "देवताओं ने तो नहीं छिपाया, पर किसी ने वह तेज अवश्य छिपाया है; मुझ प्रभु महेश का वह तेज अमोघ है।",
+   "en": "The gods did not hide it, yet someone has surely hidden that seed; the seed of me, the Lord Mahesha, cannot fail.",
+   "speaker_sa": "श्रीशिव उवाच",
+   "speaker_hi": "शिव ने कहा",
+   "speaker_en": "Shiva said"
+  },
+  {
+   "n": 19,
+   "sa": "यूयं च साक्षिणो विश्वे सततं सर्वकर्मणाम् ।\nयुष्माकं निह्नुतं किं वा किं ज्ञातुं वक्तुमर्हथ ॥",
+   "hi": "तुम सब संसार के समस्त कर्मों के सदा साक्षी हो। तुम्हें किसके छिपाने का पता है? जो जानते हो, बताओ।",
+   "en": "You are all ever the witnesses of every deed in the world. What do you know of who hid it? Tell me what you know."
+  },
+  {
+   "n": 20,
+   "sa": "ईश्वरस्य वचः श्रुत्वा सभायां कम्पिताश्च ते ।\nपरस्परं समालोक्य क्रमेणोचुः पुरः प्रभोः ॥",
+   "hi": "ईश्वर के वचन सुनकर सभा में वे काँप उठे, और एक-दूसरे को देखकर प्रभु के सामने क्रम से बोले।",
+   "en": "Hearing the Lord's words, they trembled in the assembly, and looking at one another they spoke one by one before him.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 21,
+   "sa": "रते तु तिष्ठतो वीर्यं पपात वसुधातले ।\nमया ज्ञातममोघं तच्छङ्करस्य प्रकोपतः ॥",
+   "hi": "रति के बीच उठने पर आपका तेज पृथ्वी पर गिरा; शंकर के क्रोध से मैंने जाना कि वह अमोघ है।",
+   "en": "When you rose from love-play your seed fell to the earth; from Shankara's anger I knew it could not fail.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 22,
+   "sa": "वीर्यं सोढुमशक्ताहं तद्वह्नौ न्यक्षिपं पुरा ।\nअतोऽत्र दुर्वहं ब्रह्मन्नबलां क्षन्तुमर्हसि ॥",
+   "hi": "उस तेज को सहने में असमर्थ होकर मैंने पहले ही उसे अग्नि में डाल दिया। हे ब्रह्मन्, वह असहनीय था; मुझ अबला को क्षमा करें।",
+   "en": "Unable to bear that seed, I cast it into Fire long ago. O Brahman, it was unbearable; forgive me, a weak woman.",
+   "speaker_sa": "क्षितिरुवाच",
+   "speaker_hi": "पृथ्वी ने कहा",
+   "speaker_en": "Earth said"
+  },
+  {
+   "n": 23,
+   "sa": "वीर्यं सोढुमशक्तोऽहं तव शङ्कर पर्वते ।\nकैलासे न्यक्षिपं सद्यः कपोतात्मा सुदुस्सहम् ॥",
+   "hi": "हे शंकर, आपका अत्यंत दुःसह तेज सहने में असमर्थ होकर मैंने कबूतर के रूप में उसे तुरंत कैलास पर्वत पर डाल दिया।",
+   "en": "O Shankara, unable to bear your unbearable seed, I, in the form of a dove, at once cast it on Mount Kailasa.",
+   "speaker_sa": "वह्निरुवाच",
+   "speaker_hi": "अग्नि ने कहा",
+   "speaker_en": "Fire said"
+  },
+  {
+   "n": 24,
+   "sa": "वीर्यं सोढुमशक्तोऽहं तव शङ्कर लोकप ।\nगङ्गायां प्राक्षिपं सद्यो दुस्सहं परमेश्वर ॥",
+   "hi": "हे लोकपालक शंकर, परमेश्वर, आपका दुःसह तेज सहने में असमर्थ होकर मैंने उसे तुरंत गंगा में डाल दिया।",
+   "en": "O Shankara, guardian of the worlds, supreme Lord, unable to bear your unbearable seed, I at once cast it into the Ganga.",
+   "speaker_sa": "गिरिरुवाच",
+   "speaker_hi": "पर्वत ने कहा",
+   "speaker_en": "The mountain said"
+  },
+  {
+   "n": 25,
+   "sa": "वीर्यं सोढुमशक्ताहं तव शङ्कर लोकप ।\nव्याकुलाऽति प्रभो नाथ न्यक्षिपं शरकानने ॥",
+   "hi": "हे लोकपालक शंकर, प्रभु, नाथ, आपका तेज सहने में असमर्थ और अत्यंत व्याकुल होकर मैंने उसे शरवन में डाल दिया।",
+   "en": "O Shankara, guardian of the worlds, Lord and master, unable to bear your seed and deeply distressed, I cast it into the reed forest.",
+   "speaker_sa": "गङ्गोवाच",
+   "speaker_hi": "गंगा ने कहा",
+   "speaker_en": "Ganga said"
+  },
+  {
+   "n": 26,
+   "sa": "शरेषु पतितं वीर्यं सद्यो बालो बभूव ह ।\nअतीव सुन्दरः शम्भो स्वर्नद्याः पावने तटे ॥",
+   "hi": "हे शम्भो, सरकंडों में गिरा तेज स्वर्गनदी के पवित्र तट पर तुरंत एक अत्यंत सुंदर बालक बन गया।",
+   "en": "O Shambhu, the seed that fell among the reeds at once became a most beautiful boy on the holy bank of the heavenly river.",
+   "speaker_sa": "वायुरुवाच",
+   "speaker_hi": "वायु ने कहा",
+   "speaker_en": "Wind said"
+  },
+  {
+   "n": 27,
+   "sa": "रुदन्तं बालकं दृष्ट्वागममस्ताचलं प्रभो ।\nप्रेरितः कालचक्रेण निशायां स्थातुमक्षमः ॥",
+   "hi": "हे प्रभो, रोते हुए बालक को देखकर भी कालचक्र से प्रेरित होकर, रात में रुक न पाने के कारण, मैं अस्ताचल को चला गया।",
+   "en": "O Lord, I saw the child crying, but driven by the wheel of time and unable to stay into the night, I went to the western mountain.",
+   "speaker_sa": "सूर्य उवाच",
+   "speaker_hi": "सूर्य ने कहा",
+   "speaker_en": "The Sun said"
+  },
+  {
+   "n": 28,
+   "sa": "रुदन्तं बालकं प्राप्य गृहीत्वा कृत्तिकागणः ।\nजगाम स्वालयं शम्भो गच्छन्बदरिकाश्रमम् ॥",
+   "hi": "हे शम्भो, बदरिकाश्रम जाते हुए कृत्तिकाओं का समूह रोते बालक को पाकर, उसे उठाकर अपने घर ले गया।",
+   "en": "O Shambhu, the band of Krittikas, on their way to Badarikashrama, found the crying child, picked him up and took him to their home.",
+   "speaker_sa": "चन्द्र उवाच",
+   "speaker_hi": "चंद्रमा ने कहा",
+   "speaker_en": "The Moon said"
+  },
+  {
+   "n": 29,
+   "sa": "अमुं रुदन्तमानीय स्तन्यपानेन ताः प्रभो ।\nवर्द्धयामासुरीशस्य सुतं तव रविप्रभम् ॥",
+   "hi": "हे प्रभो, उस रोते हुए बालक को लाकर उन्होंने स्तनपान कराकर सूर्य जैसी आभा वाले आपके पुत्र को बड़ा किया।",
+   "en": "O Lord, they brought that crying child and, nursing him at the breast, raised your son, radiant as the sun.",
+   "speaker_sa": "जलमुवाच",
+   "speaker_hi": "जल ने कहा",
+   "speaker_en": "Water said"
+  },
+  {
+   "n": 30,
+   "sa": "अधुना कृत्तिकानां च वने तं पोष्य पुत्रकम् ।\nतन्नाम चक्रुस्ताः प्रेम्णा कार्त्तिकश्चेति कौतुकात् ॥",
+   "hi": "अब कृत्तिकाएँ वन में उस पुत्र का पालन कर रही हैं, और प्रेम तथा कौतुक से उन्होंने उसका नाम कार्तिक रखा है।",
+   "en": "Now the Krittikas are raising that son in the forest, and in love and delight they have named him Kartika.",
+   "speaker_sa": "सन्ध्योवाच",
+   "speaker_hi": "संध्या ने कहा",
+   "speaker_en": "Sandhya said"
+  },
+  {
+   "n": 31,
+   "sa": "न चक्रुर्बालकं ताश्च लोचनानामगोचरम् ।\nप्राणेभ्योऽपि प्रीतिपात्रं यः पोष्टा तस्य पुत्रक ॥",
+   "hi": "वे बालक को अपनी आँखों से ओझल नहीं होने देतीं; हे पुत्र, जो पालता है उसे वह प्राणों से भी अधिक प्रिय होता है।",
+   "en": "They never let the child out of their sight; for the one who rears a child holds him dearer than life itself.",
+   "speaker_sa": "रात्रिरुवाच",
+   "speaker_hi": "रात्रि ने कहा",
+   "speaker_en": "Night said"
+  },
+  {
+   "n": 32,
+   "sa": "यानि यानि च वस्त्राणि भूषणानि वराणि च ।\nप्रशंसितानि स्वादूनि भोजयामासुरेव तम् ॥",
+   "hi": "जो-जो उत्तम वस्त्र और आभूषण हैं, वे उसे पहनाती हैं और सराहनीय स्वादिष्ट भोजन खिलाती हैं।",
+   "en": "Whatever fine clothes and ornaments there are, they give him, and they feed him the choicest delicious food.",
+   "speaker_sa": "दिनमुवाच",
+   "speaker_hi": "दिन ने कहा",
+   "speaker_en": "Day said"
+  },
+  {
+   "n": 33,
+   "sa": "तेषां तद्वचनं श्रुत्वा सन्तुष्टः पुरसूदनः ।\nमुदं प्राप्य ददौ प्रीत्या विप्रेभ्यो बहुदक्षिणाम् ॥",
+   "hi": "उनकी बात सुनकर त्रिपुरारि संतुष्ट हुए और आनंदित होकर ब्राह्मणों को प्रेम से बहुत दक्षिणा दी।",
+   "en": "Hearing their words, the destroyer of the cities was satisfied and, full of joy, lovingly gave the Brahmins abundant gifts.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 34,
+   "sa": "पुत्रस्य वार्त्तां सम्प्राप्य पार्वती हृष्टमानसा ।\nकोटिरत्नानि विप्रेभ्यो ददौ बहुधनानि च ॥",
+   "hi": "पुत्र का समाचार पाकर पार्वती का मन हर्षित हुआ और उन्होंने ब्राह्मणों को करोड़ों रत्न और बहुत धन दिया।",
+   "en": "Receiving news of her son, Parvati rejoiced and gave the Brahmins tens of millions of gems and great wealth."
+  },
+  {
+   "n": 35,
+   "sa": "लक्ष्मी सरस्वती मेना सावित्री सर्वयोषितः ।\nविष्णुः सर्वे च देवाश्च ब्राह्मणेभ्यो ददुर्धनम् ॥",
+   "hi": "लक्ष्मी, सरस्वती, मेना, सावित्री, सब स्त्रियाँ, विष्णु और सब देवताओं ने ब्राह्मणों को धन दिया।",
+   "en": "Lakshmi, Sarasvati, Mena, Savitri, all the women, Vishnu and all the gods gave wealth to the Brahmins."
+  },
+  {
+   "n": 36,
+   "sa": "प्रेरितः स प्रभुर्देवैर्मुनिभिः पर्वतैरथ ।\nदूतान् प्रस्थापयामास स्वपुत्रो यत्र तान् गणान् ॥",
+   "hi": "फिर देवताओं, मुनियों और पर्वतों के कहने पर प्रभु ने जहाँ उनका पुत्र था, वहाँ गणों को दूत बनाकर भेजा।",
+   "en": "Then, urged by the gods, sages and mountains, the Lord sent his ganas as messengers to where his son was."
+  },
+  {
+   "n": 37,
+   "sa": "वीरभद्रं विशालाक्षं शङ्कुकर्णं कराक्रमम् ।\nनन्दीश्वरं महाकालं वज्रद्रंष्ट्रं महोन्मदम् ॥",
+   "hi": "वीरभद्र, विशालाक्ष, शंकुकर्ण, कराक्रम, नंदीश्वर, महाकाल, वज्रदंष्ट्र, महोन्मद—",
+   "en": "Virabhadra, Vishalaksha, Shankukarna, Karakrama, Nandishvara, Mahakala, Vajradamshtra, Mahonmada,"
+  },
+  {
+   "n": 38,
+   "sa": "गोकर्णास्यं दधिमुखं ज्वलदग्निशिखोपमम् ।\nलक्षं च क्षेत्रपालानां भूतानां च त्रिलक्षकम् ॥",
+   "hi": "गोकर्णास्य, दधिमुख, जलती अग्निशिखा जैसे; एक लाख क्षेत्रपाल और तीन लाख भूत;",
+   "en": "Gokarnasya, Dadhimukha, like a blazing flame; a hundred thousand field-guardians and three hundred thousand spirits;"
+  },
+  {
+   "n": 39,
+   "sa": "रुद्रांश्च भैरवांश्चैव शिवतुल्यपराक्रमान् ।\nअन्यांश्च विकृताकारानसङ्ख्यानपि नारद ॥",
+   "hi": "शिव के समान पराक्रमी रुद्र और भैरव, और हे नारद, विकृत आकार वाले और भी असंख्य गण।",
+   "en": "Rudras and Bhairavas equal to Shiva in valour, and countless others of strange forms, O Narada."
+  },
+  {
+   "n": 40,
+   "sa": "ते सर्वे शिवदूताश्च नानाशस्त्रास्त्रपाणयः ।\nकृत्तिकानां च भवनं वेष्टयामासुरुद्धताः ॥",
+   "hi": "हाथों में नाना शस्त्र-अस्त्र लिए वे सब उद्धत शिवदूत कृत्तिकाओं के भवन को घेरने लगे।",
+   "en": "All those fierce messengers of Shiva, bearing many weapons, surrounded the dwelling of the Krittikas."
+  },
+  {
+   "n": 41,
+   "sa": "दृष्ट्वा तान् कृत्तिकाःसर्वा भयविह्वलमानसाः ।\nकार्त्तिकं कथयामासुर्ज्वलन्तं ब्रह्मतेजसा ॥",
+   "hi": "उन्हें देखकर सब कृत्तिकाएँ भय से व्याकुल हो गईं और ब्रह्मतेज से दमकते कार्तिक से बोलीं।",
+   "en": "Seeing them, all the Krittikas were overcome with fear and spoke to Kartika, who blazed with spiritual splendour."
+  },
+  {
+   "n": 42,
+   "sa": "वत्स सैन्यान्यसङ्ख्यानि वेष्टयामासुरालयम् ।\nकिं कर्तव्यं क्व गन्तव्यं महाभयमुपस्थितम् ॥",
+   "hi": "वत्स, असंख्य सेनाओं ने घर को घेर लिया है। क्या करें, कहाँ जाएँ? बड़ा भय आ पड़ा है।",
+   "en": "Child, countless armies have surrounded our home. What shall we do, where shall we go? Great danger is upon us.",
+   "speaker_sa": "कृत्तिका ऊचुः",
+   "speaker_hi": "कृत्तिकाओं ने कहा",
+   "speaker_en": "The Krittikas said"
+  },
+  {
+   "n": 43,
+   "sa": "भयं त्यजत कल्याण्यो भयं किं वा मयि स्थिते ।\nदुर्निवार्योऽस्मि बालश्च मातरः केन वार्यते ॥",
+   "hi": "हे कल्याणी माताओ, भय छोड़ो; मेरे रहते भय कैसा? मैं बालक होकर भी अजेय हूँ; मुझे कौन रोक सकता है?",
+   "en": "Blessed mothers, cast off fear; what fear while I am here? Child though I am, I am irresistible; who can stop me?",
+   "speaker_sa": "कार्तिकेय उवाच",
+   "speaker_hi": "कार्तिकेय ने कहा",
+   "speaker_en": "Kartikeya said"
+  },
+  {
+   "n": 44,
+   "sa": "एतस्मिन्नन्तरे तत्र सैन्येन्द्रो नन्दिकेश्वरः ।\nपुरतः कार्तिकेयस्योपविष्टः समुवाच ह ॥",
+   "hi": "इसी बीच सेनापति नंदिकेश्वर वहाँ कार्तिकेय के सामने बैठकर बोले।",
+   "en": "Meanwhile Nandikeshvara, commander of the host, sat down before Kartikeya and spoke.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 45,
+   "sa": "भ्रातः प्रवृत्तिं श‍ृणु मे मातरश्च शुभावहाम् ।\nप्रेरितोऽहं महेशेन संहर्त्रा शङ्करेण च ॥",
+   "hi": "भाई, और माताओ, मेरा शुभ समाचार सुनो। मुझे संहारक महेश शंकर ने भेजा है।",
+   "en": "Brother, and mothers, hear my auspicious news. I have been sent by Mahesha Shankara, the destroyer.",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 46,
+   "sa": "कैलासे सर्वदेवाश्च ब्रह्मविष्णुशिवादयः ।\nसभायां संस्थितास्तात महत्युत्सवमङ्गले ॥",
+   "hi": "तात, कैलास में ब्रह्मा, विष्णु, शिव आदि सब देवता बड़े उत्सव के मंगल में सभा में बैठे थे।",
+   "en": "Dear one, on Kailasa all the gods, Brahma, Vishnu, Shiva and the rest, were seated in assembly amid a great festive celebration."
+  },
+  {
+   "n": 47,
+   "sa": "तदा शिवा सभायां वै शङ्करं सर्व शङ्करम् ।\nसम्बोध्य कथयामास तवान्वेषणहेतुकम् ॥",
+   "hi": "तब शिवा ने सभा में सबका कल्याण करने वाले शंकर से तुम्हें खोजने के विषय में कहा।",
+   "en": "Then Shiva's consort, in the assembly, addressed Shankara, the benefactor of all, about searching for you."
+  },
+  {
+   "n": 48,
+   "sa": "पप्रच्छ तान् शिवो देवान् क्रमात्त्वत्प्राप्तिहेतवे ।\nप्रत्युत्तरं ददुस्ते तु प्रत्येकं च यथोचितम् ॥",
+   "hi": "शिव ने तुम्हें पाने के लिए क्रम से देवताओं से पूछा, और उन्होंने एक-एक करके यथोचित उत्तर दिए।",
+   "en": "Shiva questioned the gods one by one to find you, and each gave a fitting answer."
+  },
+  {
+   "n": 49,
+   "sa": "त्वामत्र कृत्तिकास्थाने कथयामासुरीश्वरम् ।\nसर्वे धर्मादयो धर्माधर्मस्य कर्मसाक्षिणः ॥",
+   "hi": "धर्म और अधर्म के कर्मों के साक्षी धर्म आदि सबने ईश्वर को बताया कि तुम यहाँ कृत्तिकाओं के स्थान पर हो।",
+   "en": "Dharma and all the witnesses of right and wrong deeds told the Lord that you are here in the home of the Krittikas."
+  },
+  {
+   "n": 50,
+   "sa": "प्रबभूव रहः क्रीडा पार्वतीशिवयोः पुरा ।\nदृष्टस्य च सुरैः शम्भोर्वीर्यं भूमौ पपात ह ॥",
+   "hi": "पहले पार्वती और शिव की एकांत क्रीड़ा हुई; देवताओं के देख लेने पर शम्भु का तेज भूमि पर गिर पड़ा।",
+   "en": "Long ago Parvati and Shiva were at their secret play; when the gods looked in, Shambhu's seed fell on the ground."
+  },
+  {
+   "n": 51,
+   "sa": "भूमिस्तदक्षिपद्वह्नौ वह्निश्चाद्रौ स भूधरः ।\nगङ्गायां सोऽक्षिपद्वेगात् तरङ्गैः शरकानने ॥",
+   "hi": "भूमि ने उसे अग्नि में डाला, अग्नि ने पर्वत पर, और पर्वत ने वेग से गंगा में; गंगा की लहरों ने उसे शरवन में पहुँचाया।",
+   "en": "Earth cast it into Fire, Fire onto the mountain, the mountain swiftly into the Ganga, and her waves carried it to the reed forest."
+  },
+  {
+   "n": 52,
+   "sa": "तत्र बालोऽभवस्त्वं हि देवकार्यकृतिः प्रभुः ।\nतत्र लब्धः कृत्तिकाभिस्त्वं भूमिं गच्छ साम्प्रतम् ॥",
+   "hi": "वहाँ तुम देवताओं का कार्य करने वाले प्रभु बालक रूप में जन्मे और कृत्तिकाओं को मिले। अब तुम पृथ्वी पर (कैलास) चलो।",
+   "en": "There you were born as a child, the Lord who will do the gods' work, and the Krittikas found you. Now come away with me."
+  },
+  {
+   "n": 53,
+   "sa": "तवाभिषेकं शम्भुस्तु करिष्यति सुरैः सह ।\nलप्स्यसे सर्वशस्त्राणि तारकाख्यं हनिष्यसि ॥",
+   "hi": "शम्भु देवताओं के साथ तुम्हारा अभिषेक करेंगे; तुम सब शस्त्र पाओगे और तारक नामक असुर को मारोगे।",
+   "en": "Shambhu with the gods will consecrate you; you will receive all weapons and slay the demon named Taraka."
+  },
+  {
+   "n": 54,
+   "sa": "पुत्रस्त्वं विश्वसंहर्त्तुस्त्वां प्राप्तुं चाऽक्षमा इमाः ।\nनाग्निं गोप्तुं यथा शक्तः शुष्कवृक्षः स्वकोटरे ॥",
+   "hi": "तुम विश्व के संहारक के पुत्र हो; ये तुम्हें रख पाने में असमर्थ हैं, जैसे सूखा पेड़ अपनी खोखल में आग को नहीं छिपा सकता।",
+   "en": "You are the son of the destroyer of the universe; these women cannot keep you, just as a dry tree cannot hide fire in its hollow."
+  },
+  {
+   "n": 55,
+   "sa": "दीप्तवांस्त्वं च विश्वेषु नासां गेहेषु शोभसे ।\nयथा पतन्महाकूपे द्विजराजो न राजते ॥",
+   "hi": "तुम संसार भर में दीप्तिमान हो; इनके घरों में तुम शोभा नहीं पाते, जैसे बड़े कुएँ में गिरा चंद्रमा नहीं चमकता।",
+   "en": "You shine across the worlds; you do not belong in their houses, just as the moon fallen into a deep well does not shine."
+  },
+  {
+   "n": 56,
+   "sa": "करोषि च यथाऽऽलोकं नाऽऽच्छन्नोऽस्मासु तेजसा ।\nयथा सूर्यः कलाच्छन्नो न भवेन्मानवस्य च ॥",
+   "hi": "तुम अपने तेज से प्रकाश फैलाते हो, हमसे छिपे नहीं रह सकते, जैसे कलाओं वाला सूर्य मनुष्य से ढका नहीं रहता।",
+   "en": "You spread light by your splendour and cannot stay hidden from us, as the sun with its rays cannot be covered by a man."
+  },
+  {
+   "n": 57,
+   "sa": "विष्णुस्त्वं जगतां व्यापी नान्यो जातोऽसि शाम्भव ।\nयथा न केषां व्याप्यं च तत्सर्वं व्यापकं नभः ॥",
+   "hi": "हे शम्भु-पुत्र, तुम विष्णु की भाँति जगत में व्यापक हो, कोई अन्य नहीं; जैसे आकाश सबमें व्याप्त है पर किसी से व्याप्त नहीं।",
+   "en": "Son of Shambhu, like Vishnu you pervade the worlds, none other; just as the sky pervades all yet is pervaded by nothing."
+  },
+  {
+   "n": 58,
+   "sa": "योगीन्द्रो नाऽनुलिप्तश्च भागी चेत्परिपोषणे ।\nनैव लिप्तो यथात्मा च कर्मयोगेषु जीविनाम् ॥",
+   "hi": "तुम योगीन्द्र हो; पालन-पोषण पाकर भी उससे लिप्त नहीं, जैसे जीवों के कर्मों में आत्मा लिप्त नहीं होता।",
+   "en": "You are lord of yogis; though nurtured, you are untouched by it, as the Self is untouched by the deeds of living beings."
+  },
+  {
+   "n": 59,
+   "sa": "विश्वारम्भस्त्वमीशश्च नासु ते सम्भवेत् स्थितिः ।\nगुणानां तेजसां राशिर्यथात्मानं च योगिनः ॥",
+   "hi": "तुम विश्व के आरंभ और ईश्वर हो; इन (स्त्रियों) में तुम्हारा ठहरना संभव नहीं, जैसे गुणों और तेजों का पुंज आत्मा योगी को नहीं बाँधता।",
+   "en": "You are the beginning of the universe and its Lord; you cannot remain among these women, as the Self, a mass of qualities and light, stays free in the yogi."
+  },
+  {
+   "n": 60,
+   "sa": "भ्रातर्ये त्वां न जानन्ति ते नरा हतबुद्धयः ।\nनाद्रियन्ते यथा भेकास्त्वेकवासाश्च पङ्कजान् ॥",
+   "hi": "भाई, जो तुम्हें नहीं जानते वे मूढ़बुद्धि हैं, जैसे एक ही जगह रहने वाले मेंढक कमलों का आदर नहीं करते।",
+   "en": "Brother, those who do not know you are dull of mind, as frogs living in the same pond do not value the lotuses."
+  },
+  {
+   "n": 61,
+   "sa": "भ्रातःसर्वं विजानासि ज्ञानं त्रैकालिकं च यत् ।\nज्ञानी त्वं का प्रशंसा ते यतो मृत्युञ्जयाश्रितः ॥",
+   "hi": "भाई, तुम सब जानते हो, तीनों कालों का ज्ञान भी; तुम ज्ञानी हो, तुम्हारी क्या प्रशंसा करूँ, क्योंकि तुम मृत्युंजय के आश्रित हो।",
+   "en": "Brother, you know everything, even the knowledge of the three times; you are wise, what praise can I give, since you shelter in the Conqueror of Death.",
+   "speaker_sa": "कार्त्तिकेय उवाच",
+   "speaker_hi": "कार्तिकेय ने कहा",
+   "speaker_en": "Kartikeya said"
+  },
+  {
+   "n": 62,
+   "sa": "कर्मणां जन्म येषां वा यासु यासु च योनिषु ।\nतासु ते निर्वृतिं भ्रातः प्राप्नुवन्तीह साम्प्रतम् ॥",
+   "hi": "जिनके कर्मों से जिन-जिन योनियों में जन्म होता है, हे भाई, वे इस समय उन्हीं में तृप्ति पाते हैं।",
+   "en": "Brother, whatever wombs beings are born into through their deeds, in those very states they now find contentment."
+  },
+  {
+   "n": 63,
+   "sa": "कृत्तिकाज्ञानवत्यश्च योगिन्यः प्रकृतेः कलाः ।\nस्तन्येनासां वर्द्धितोऽहमुपकारेण सन्ततम् ॥",
+   "hi": "कृत्तिकाएँ ज्ञानवती योगिनियाँ और प्रकृति की कलाएँ हैं; इन्होंने स्तनपान से सदा उपकार करते हुए मुझे बड़ा किया।",
+   "en": "The Krittikas are wise yoginis, portions of Prakriti; by nursing me they raised me with constant kindness."
+  },
+  {
+   "n": 64,
+   "sa": "आसामहं पोष्यपुत्रो मदंशा योषितस्त्विमाः ।\nतस्याश्च प्रकृतेरंशास्ततस्तत्स्वामिवीर्यजः ॥",
+   "hi": "मैं इनका पालित पुत्र हूँ; ये स्त्रियाँ मेरे अंश हैं और उसी प्रकृति के अंश हैं; इसलिए मैं उसके स्वामी के तेज से जन्मा हूँ।",
+   "en": "I am their foster son; these women are part of me and part of that Prakriti; hence I am born of the seed of her lord."
+  },
+  {
+   "n": 65,
+   "sa": "न मद्भवो हे शैलेन्द्रकन्यया नन्दिकेश्वर ।\nसा च मे धर्मतो माता यथेमाः सर्वसम्मताः ॥",
+   "hi": "हे नंदिकेश्वर, मैं पर्वतराज की पुत्री से नहीं जन्मा; फिर भी वे धर्म से मेरी माता हैं, जैसे ये सब सर्वमान्य माताएँ हैं।",
+   "en": "O Nandikeshvara, I was not born of the mountain king's daughter; yet by dharma she is my mother, as these too are my mothers, all agree."
+  },
+  {
+   "n": 66,
+   "sa": "शम्भुना प्रेषितस्त्वं च शम्भोः पुत्रसमो महान् ।\nआगच्छामि त्वया सार्द्धं द्रक्ष्यामि देवताकुलम् ॥",
+   "hi": "तुम शम्भु द्वारा भेजे गए हो और शम्भु के पुत्र के समान महान हो। मैं तुम्हारे साथ आता हूँ और देव-समूह के दर्शन करूँगा।",
+   "en": "You are sent by Shambhu and are great, like a son of Shambhu. I will come with you and see the assembly of the gods."
+  },
+  {
+   "n": 67,
+   "sa": "इत्येवमुक्त्वा तं शीघ्रं सम्बोध्य कृत्तिकागणम् ।\nकार्त्तिकेयः प्रतस्थे हि सार्द्धं शङ्करपार्षदैः ॥",
+   "hi": "यह कहकर कृत्तिकाओं के समूह से विदा लेकर कार्तिकेय शीघ्र ही शंकर के पार्षदों के साथ चल पड़े।",
+   "en": "Saying this and quickly taking leave of the band of Krittikas, Kartikeya set out with Shankara's attendants."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

@@ -1,0 +1,330 @@
+{
+ "chapter": 10,
+ "title_sa": "तारकासुरवधः देवोत्सववर्णनञ्च",
+ "title_hi": "तारकासुर का वध और देवताओं का उत्सव",
+ "title_en": "The Slaying of Taraka and the Gods' Celebration",
+ "summary_hi": "कुमार और तारक के बीच शक्ति-युद्ध होता है; आकाशवाणी कहती है कि कुमार ही तारक को मारेंगे। हिमालय आदि पर्वतों को आश्वस्त करके, शिव-पार्वती को प्रणाम कर कुमार शक्ति से तारक को मार डालते हैं। दैत्य सेना भाग जाती है, शिव-पार्वती आकर पुत्र को गोद लेते हैं और सब देवता उत्सव मनाते हैं।",
+ "summary_en": "Kumara and Taraka fight with spears; a voice from the sky says Kumara will slay him. Reassuring the Himalaya and the other mountains, and bowing to Shiva and Parvati, Kumara kills Taraka with his spear. The demon army flees, Shiva and Parvati come and embrace their son, and all the gods celebrate.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "निवार्य वीरभद्रं तं कुमारः परवीरहा ।\nसमैच्छत्तारकवधं स्मृत्वा शिवपदाम्बुजौ ॥",
+   "hi": "शत्रु-वीरों को मारने वाले कुमार ने वीरभद्र को रोककर, शिव के चरणकमलों का स्मरण करते हुए तारक-वध का संकल्प किया।",
+   "en": "Having held back Virabhadra, Kumara, slayer of enemy heroes, remembering Shiva's lotus feet, resolved to slay Taraka.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 2,
+   "sa": "जगर्जाथ महातेजाः कार्तिकेयो महाबलः ।\nसन्नद्धः सोऽभवत्क्रुद्धः सैन्येन महता वृतः ॥",
+   "hi": "तब महातेजस्वी, महाबली कार्तिकेय गरजे और विशाल सेना से घिरे, क्रोध से भरकर सन्नद्ध हो गए।",
+   "en": "Then mighty Kartikeya of great splendour roared and, surrounded by his great army, made ready in wrath."
+  },
+  {
+   "n": 3,
+   "sa": "तदा जय जयेत्युक्तं सर्वैर्देवगणैस्तथा ।\nसंस्तुतो वाग्भिरिष्टाभिस्तदैव च सुरर्षिभिः ॥",
+   "hi": "तब सब देवगणों ने \"जय, जय\" कहा और देवर्षियों ने उसी समय प्रिय वचनों से उनकी स्तुति की।",
+   "en": "Then all the hosts of gods cried \"Victory! Victory!\" and the divine sages praised him at once with fitting words."
+  },
+  {
+   "n": 4,
+   "sa": "तारकस्य कुमारस्य सङ्ग्रामोऽतीव दुःसहः ।\nजातस्तदा महाघोरः सर्वभूत भयङ्करः ॥",
+   "hi": "तब तारक और कुमार का अत्यंत दुःसह, महाघोर, सब प्राणियों को भयभीत करने वाला संग्राम हुआ।",
+   "en": "Then a battle took place between Taraka and Kumara, unbearable, most dreadful, terrifying to all beings."
+  },
+  {
+   "n": 5,
+   "sa": "शक्तिहस्तौ च तौ वीरौ युयुधाते परस्परम् ।\nसर्वेषां पश्यतां तत्र महाश्चर्यवतां मुने ॥",
+   "hi": "हे मुनि, हाथों में शक्ति लिए वे दोनों वीर वहाँ अत्यंत चकित सबके देखते-देखते आपस में लड़ने लगे।",
+   "en": "O sage, those two heroes, spears in hand, fought each other there as all looked on in amazement."
+  },
+  {
+   "n": 6,
+   "sa": "शक्तिनिर्भिन्नदेहौ तौ महासाधनसंयुतौ ।\nपरस्परं वञ्चयन्तौ सिंहाविव महाबलौ ॥",
+   "hi": "शक्तियों से शरीर बिंधे, महान साधनों से युक्त, एक-दूसरे को छलते हुए वे दोनों महाबली सिंहों जैसे लगे।",
+   "en": "Their bodies pierced by spears, armed with great means, feinting at each other, the two mighty ones were like lions."
+  },
+  {
+   "n": 7,
+   "sa": "वैतालिकं समाश्रित्य तथा खेचरकं मतम् ।\nप्रापतं च समाश्रित्य शक्त्या शक्तिं विजघ्नतुः ॥",
+   "hi": "वैतालिक, खेचरक और प्रापत नामक युद्ध-शैलियों का आश्रय लेकर वे शक्ति से शक्ति पर प्रहार करने लगे।",
+   "en": "Using the styles of fighting called Vaitalika, Khecharaka and Prapata, they struck spear against spear."
+  },
+  {
+   "n": 8,
+   "sa": "एभिर्मन्त्रैर्महावीरौ चक्रतुर्युद्धमद्भुतम् ।\nअन्योऽन्यं साधकौ भूत्वा महाबलपराक्रमौ ॥",
+   "hi": "इन मंत्रों (विधियों) से महाबल-पराक्रमी वे दोनों महावीर एक-दूसरे के साधक बनकर अद्भुत युद्ध करने लगे।",
+   "en": "With these techniques the two great heroes, mighty and valiant, each testing the other, fought a wondrous battle."
+  },
+  {
+   "n": 9,
+   "sa": "महाबलं प्रकुर्वन्तौ परस्परवधैषिणौ ।\nजघ्नतुः शक्तिधाराभी रणे रणविशारदौ ॥",
+   "hi": "पूरा बल लगाते, एक-दूसरे को मारने की इच्छा वाले, युद्ध-कुशल वे दोनों शक्ति की धारों से रण में प्रहार करते रहे।",
+   "en": "Exerting all their might, each seeking the other's death, the two masters of war struck with the edges of their spears."
+  },
+  {
+   "n": 10,
+   "sa": "मूर्ध्नि कण्ठे तथा चोर्वोर्जान्वोश्चैव कटीतटे ।\nवक्षस्युरसि पृष्ठे च चिच्छिदुश्च परस्परम् ॥",
+   "hi": "सिर, गले, जाँघों, घुटनों, कमर, छाती, वक्ष और पीठ पर उन्होंने एक-दूसरे को काटा।",
+   "en": "They cut at each other on the head, the throat, the thighs, the knees, the hips, the breast, the chest and the back."
+  },
+  {
+   "n": 11,
+   "sa": "तदा तौ युध्यमानौ च हन्तुकामौ महाबलौ ।\nवल्गन्तौ वीरशब्दैश्च नानायुद्धविशारदौ ॥",
+   "hi": "तब लड़ते हुए, मारने की इच्छा वाले, नाना युद्धों में निपुण वे दोनों महाबली वीर-घोष करते हुए उछल रहे थे।",
+   "en": "Then, fighting, intent on killing, the two mighty ones, skilled in many kinds of combat, leapt about with battle cries."
+  },
+  {
+   "n": 12,
+   "sa": "अभवन्प्रेक्षकाः सर्वे देवा गन्धर्वकिन्नराः ।\nऊचुः परस्परं तत्र कोऽस्मिन् युद्धे विजेष्यते ॥",
+   "hi": "सब देवता, गंधर्व और किन्नर दर्शक बन गए और आपस में कहने लगे कि इस युद्ध में कौन जीतेगा।",
+   "en": "All the gods, Gandharvas and Kinnaras became onlookers and asked one another who would win this fight."
+  },
+  {
+   "n": 13,
+   "sa": "तदा नभोगता वाणी जगौ देवांश्च सान्त्वयन् ।\nअसुरं तारकं चात्र कुमारोऽयं हनिष्यति ॥",
+   "hi": "तब आकाशवाणी ने देवताओं को सांत्वना देते हुए कहा: यह कुमार यहाँ तारक असुर को मारेगा।",
+   "en": "Then a voice in the sky, comforting the gods, said: this Kumara will slay the demon Taraka here."
+  },
+  {
+   "n": 14,
+   "sa": "मा शोच्यतां सुरैः सर्वै सुखेन स्थीयतामिति ।\nयुष्मदर्थं शङ्करो हि पुत्ररूपेण संस्थितः ॥",
+   "hi": "सब देवता शोक न करें, सुख से रहें; तुम्हारे लिए ही शंकर पुत्र-रूप में स्थित हैं।",
+   "en": "Let all the gods grieve no more and be at ease; it is for your sake that Shankara stands here in the form of a son."
+  },
+  {
+   "n": 15,
+   "sa": "श्रुत्वा तदा तां गगने समीरितां\nवाचं शुभां स प्रमथैः समावृतः ।\nनिहन्तुकामः सुखितः कुमारको\nदैत्याधिपं तारकमाश्वभूत्तदा ॥",
+   "hi": "आकाश में कही गई वह शुभ वाणी सुनकर प्रमथों से घिरे, प्रसन्न कुमार दैत्यराज तारक को मारने के लिए तुरंत तत्पर हो गए।",
+   "en": "Hearing that auspicious voice from the sky, Kumara, surrounded by the Pramathas and glad at heart, at once set himself to slay Taraka, king of the demons."
+  },
+  {
+   "n": 16,
+   "sa": "शक्त्या तया महाबाहुराजघान स्तनान्तरे ।\nकुमारः स्म रुषाविष्टस्तारकासुरमोजसा ॥",
+   "hi": "क्रोध से भरे महाबाहु कुमार ने उस शक्ति से बल लगाकर तारकासुर की छाती के बीच प्रहार किया।",
+   "en": "Filled with rage, mighty-armed Kumara struck the demon Taraka with all his strength in the middle of the chest with that spear."
+  },
+  {
+   "n": 17,
+   "sa": "तं प्रहारमनादृत्य तारको दैत्यपुङ्गवः ।\nकुमारं चापि सङ्क्रुद्धः स्वशक्त्या सञ्जघान सः ॥",
+   "hi": "उस प्रहार की परवाह न करके दैत्यश्रेष्ठ तारक ने भी अत्यंत क्रुद्ध होकर अपनी शक्ति से कुमार पर प्रहार किया।",
+   "en": "Ignoring that blow, Taraka, bull among demons, in great fury struck Kumara with his own spear."
+  },
+  {
+   "n": 18,
+   "sa": "तेन शक्तिप्रहारेण शाङ्करिर्मूर्च्छितोऽभवत् ।\nमुहूर्ताच्चेतनां प्राप स्तूयमानो महर्षिभिः ॥",
+   "hi": "उस शक्ति-प्रहार से शंकर-पुत्र मूर्छित हो गए; महर्षियों द्वारा स्तुति किए जाते हुए वे एक मुहूर्त में होश में आए।",
+   "en": "With that spear-blow the son of Shankara fainted; as the great sages praised him, he came to within a moment."
+  },
+  {
+   "n": 19,
+   "sa": "यथा सिंहो मदोन्मत्तो हन्तुकामस्तथासुरम् ।\nकुमारस्तारकं शक्त्या स जघान प्रतापवान् ॥",
+   "hi": "जैसे मदमत्त सिंह मारना चाहता है, वैसे ही प्रतापी कुमार ने शक्ति से तारक असुर पर प्रहार किया।",
+   "en": "Like a lion maddened and bent on the kill, mighty Kumara struck the demon Taraka with his spear."
+  },
+  {
+   "n": 20,
+   "sa": "एवं परस्परं तौ हि कुमारश्चापि तारकः ।\nयुयुधातेऽतिसंरब्धौ शक्तियुद्धविशारदौ ॥",
+   "hi": "इस प्रकार कुमार और तारक, शक्ति-युद्ध में निपुण, अत्यंत क्रोध में एक-दूसरे से लड़ते रहे।",
+   "en": "Thus Kumara and Taraka, both masters of spear-fighting, fought each other in fierce rage."
+  },
+  {
+   "n": 21,
+   "sa": "अभ्यासपरमावास्तामन्योन्यं विजिगीषया ।\nपदातिनौ युध्यमानौ चित्ररूपौ तरस्विनौ ॥",
+   "hi": "विजय की इच्छा से एक-दूसरे पर अभ्यास में परम, पैदल लड़ते हुए, विचित्र रूप वाले वे दोनों वेगवान थे।",
+   "en": "Each seeking victory, supremely practised, fighting on foot, wondrous to see, the two were swift and strong."
+  },
+  {
+   "n": 22,
+   "sa": "विविधैर्घातपुञ्जैस्तावन्योन्यं विनिजघ्नतुः ।\nनानामार्गान्प्रकुर्वन्तौ गर्जन्तौ सुपराक्रमौ ॥",
+   "hi": "नाना प्रकार के प्रहार-समूहों से वे एक-दूसरे को मारते रहे, नाना पैंतरे बदलते और गरजते हुए, अत्यंत पराक्रमी।",
+   "en": "With volleys of many kinds of blows they struck each other, shifting through many moves and roaring, of great valour."
+  },
+  {
+   "n": 23,
+   "sa": "अवलोकपराः सर्वे देवगन्धर्वकिन्नराः ।\nविस्मयं परमं जग्मुर्नोचुः किञ्चन तत्र ते ॥",
+   "hi": "देखने में लगे सब देवता, गंधर्व और किन्नर परम विस्मय में पड़ गए और वहाँ कुछ न बोले।",
+   "en": "All the gods, Gandharvas and Kinnaras watching were struck with wonder and said nothing."
+  },
+  {
+   "n": 24,
+   "sa": "न ववौ पवमानश्च निष्प्रभोऽभूद्दिवाकरः ।\nचचाल वसुधा सर्वा सशैलवनकानना ॥",
+   "hi": "वायु बहना रुक गया, सूर्य निस्तेज हो गया, और पर्वतों-वनों सहित सारी पृथ्वी काँप उठी।",
+   "en": "The wind ceased to blow, the sun lost its light, and the whole earth with its mountains and forests trembled."
+  },
+  {
+   "n": 25,
+   "sa": "एतस्मिन्नन्तरे तत्र हिमालयमुखा धराः ।\nस्नेहार्दितास्तदा जग्मुः कुमारं च परीप्सवः ॥",
+   "hi": "इसी बीच हिमालय आदि पर्वत स्नेह से व्याकुल होकर कुमार की रक्षा की इच्छा से वहाँ आए।",
+   "en": "Meanwhile the Himalaya and the other mountains, anxious with love, came there wanting to protect Kumara."
+  },
+  {
+   "n": 26,
+   "sa": "ततः स दृष्ट्वा तान्सर्वान्भयभीतांश्च शाङ्करिः ।\nपर्वतान्गिरिजापुत्रो बभाषे परिबोधयन् ॥",
+   "hi": "उन सब पर्वतों को भयभीत देखकर गिरिजा-पुत्र शंकर-नंदन ने उन्हें समझाते हुए कहा।",
+   "en": "Seeing all those mountains afraid, Girija's son, the child of Shankara, spoke to reassure them."
+  },
+  {
+   "n": 27,
+   "sa": "मा खिद्यतां महाभागा मा चिन्तां कुर्वतां नगाः ।\nघातयाम्यद्य पापिष्ठं सर्वेषां वः प्रपश्यताम् ॥",
+   "hi": "हे महाभाग पर्वतो, खेद मत करो, चिंता मत करो। आज मैं तुम सबके देखते-देखते इस महापापी को मार डालूँगा।",
+   "en": "Noble mountains, do not grieve, do not worry. Today, as you all watch, I will kill this most wicked one.",
+   "speaker_sa": "कुमार उवाच",
+   "speaker_hi": "कुमार ने कहा",
+   "speaker_en": "Kumara said"
+  },
+  {
+   "n": 28,
+   "sa": "एवं समाश्वास्य तदा पर्वतान् निर्जरान् गणान् ।\nप्रणम्य गिरिजां शम्भुमाददे शक्तिमुत्प्रभाम् ॥",
+   "hi": "इस प्रकार पर्वतों, देवताओं और गणों को आश्वस्त करके, गिरिजा और शम्भु को प्रणाम करके उन्होंने दमकती शक्ति उठाई।",
+   "en": "Having thus reassured the mountains, gods and ganas, and bowed to Girija and Shambhu, he took up his blazing spear."
+  },
+  {
+   "n": 29,
+   "sa": "तं तारकं हन्तुमनाः करशक्तिर्महाप्रभुः ।\nविरराज महावीरः कुमारः शम्भुबालकः ॥",
+   "hi": "तारक को मारने की इच्छा से हाथ में शक्ति लिए महाप्रभु, महावीर, शम्भु-बालक कुमार शोभित हुए।",
+   "en": "Intent on slaying Taraka, spear in hand, the great Lord, the great hero Kumara, child of Shambhu, shone forth."
+  },
+  {
+   "n": 30,
+   "sa": "शक्त्या तया जघानाथ कुमारस्तारकासुरम् ।\nतेजसाढ्यः शङ्करस्य लोकक्लेशकरं च तम् ॥",
+   "hi": "तब शंकर के तेज से संपन्न कुमार ने उस शक्ति से लोकों को कष्ट देने वाले तारकासुर पर प्रहार किया।",
+   "en": "Then Kumara, filled with Shankara's power, struck with that spear the demon Taraka, tormentor of the worlds."
+  },
+  {
+   "n": 31,
+   "sa": "पपात सद्यः सहसा विशीर्णाङ्गोऽसुरः क्षितौ ।\nतारकाख्यो महावीरःसर्वासुरगणाधिपः ॥",
+   "hi": "सब असुर-गणों का स्वामी, महावीर तारक नाम का असुर तुरंत, अचानक, अंग-अंग बिखरकर भूमि पर गिर पड़ा।",
+   "en": "The demon named Taraka, great hero and lord of all the demon hosts, at once fell to the ground, his body shattered."
+  },
+  {
+   "n": 32,
+   "sa": "कुमारेण हतः सोऽतिवीरः स खलु तारकः ।\nलयं ययौ च तत्रैव सर्वेषां पश्यतां मुने ॥",
+   "hi": "हे मुनि, कुमार द्वारा मारा गया वह अतिवीर तारक वहीं सबके देखते-देखते लय को प्राप्त हो गया।",
+   "en": "O sage, slain by Kumara, that mighty hero Taraka dissolved away right there before everyone's eyes."
+  },
+  {
+   "n": 33,
+   "sa": "तथा तं पतितं दृष्ट्वा तारकं बलवत्तरम् ।\nन जघान पुनर्वीरः स गत्वा व्यसुमाहवे ॥",
+   "hi": "उस अत्यंत बलवान तारक को गिरा और प्राणहीन देखकर वीर (कुमार) ने युद्ध में उस पर फिर प्रहार नहीं किया।",
+   "en": "Seeing the mighty Taraka fallen and lifeless, the hero did not strike him again in battle."
+  },
+  {
+   "n": 34,
+   "sa": "हते तस्मिन्महादैत्ये तारकाख्ये महाबले ।\nक्षयं प्रणीता बहवोऽसुरा देवगणैस्तदा ॥",
+   "hi": "उस महाबली तारक नामक महादैत्य के मारे जाने पर देवगणों ने तब बहुत से असुरों का नाश कर दिया।",
+   "en": "When that great and mighty demon Taraka was slain, the hosts of gods then destroyed many demons."
+  },
+  {
+   "n": 35,
+   "sa": "केचिद्भीताः प्राञ्जलयो बभूवुस्तत्र चाहवे ।\nछिन्नभिन्नाङ्गकाः केचिन्मृता दैत्याःसहस्रशः ॥",
+   "hi": "उस युद्ध में कुछ दैत्य डरकर हाथ जोड़े खड़े हो गए; हजारों दैत्य अंग कटे-फटे होकर मर गए।",
+   "en": "In that battle some demons, frightened, stood with folded hands; thousands of demons died, their limbs hacked and torn."
+  },
+  {
+   "n": 36,
+   "sa": "केचिज्जाताः कुमारस्य शरणं शरणार्थिनः ।\nवदन्तः पाहि पाहीति दैत्याः साञ्जलयस्तदा ॥",
+   "hi": "कुछ दैत्य शरण चाहते हुए हाथ जोड़कर \"रक्षा करो, रक्षा करो\" कहते हुए कुमार की शरण में आ गए।",
+   "en": "Some demons, seeking refuge, came with folded hands to Kumara for shelter, crying \"Save us, save us!\""
+  },
+  {
+   "n": 37,
+   "sa": "कियन्तश्च हतास्तत्र कियन्तश्च पलायिताः ।\nपलायमाना व्यथितास्ताडिता निर्ज्जरैर्गणैः ॥",
+   "hi": "वहाँ कितने ही मारे गए, कितने ही भाग गए; भागते हुए वे पीड़ित थे और देवताओं तथा गणों द्वारा पीटे जा रहे थे।",
+   "en": "Many were killed there and many fled; as they fled, wretched, they were beaten by the gods and ganas."
+  },
+  {
+   "n": 38,
+   "sa": "सहस्रशः प्रविष्टास्ते पाताले च जिजीषवः ।\nपलायमानास्ते सर्वे भग्नाशा दैन्यमागताः ॥",
+   "hi": "जीने की इच्छा से हजारों भागकर पाताल में घुस गए; वे सब भागते हुए निराश और दीन हो गए थे।",
+   "en": "Wanting to live, thousands fled into the underworld; all of them, in flight, were hopeless and wretched."
+  },
+  {
+   "n": 39,
+   "sa": "एवं सर्वं दैत्यसैन्यं भ्रष्टं जातं मुनीश्वर ।\nन केचित्तत्र सन्तस्थुर्गणदेवभयात्तदा ॥",
+   "hi": "हे मुनीश्वर, इस प्रकार सारी दैत्य सेना तितर-बितर हो गई; गणों और देवताओं के भय से तब वहाँ कोई नहीं टिका।",
+   "en": "Thus, chief of sages, the whole demon army was routed; for fear of the ganas and gods, not one stayed there."
+  },
+  {
+   "n": 40,
+   "sa": "आसीन्निष्कण्टकं सर्वं हते तस्मिन्दुरात्मनि ।\nते देवाः सुखमापन्नाः सर्वे शक्रादयस्तदा ॥",
+   "hi": "उस दुष्ट के मारे जाने पर सब कुछ निष्कंटक हो गया, और इंद्र आदि सब देवता तब सुखी हो गए।",
+   "en": "With that wicked one slain, all was free of thorns, and Indra and all the gods were at ease."
+  },
+  {
+   "n": 41,
+   "sa": "एवं विजयमापन्नं कुमारं निखिलाः सुराः ।\nबभूवुर्युगपद् हृष्टास्त्रिलोकाश्च महासुखा ॥",
+   "hi": "इस प्रकार विजय पाए कुमार को देखकर सब देवता एक साथ हर्षित हुए और तीनों लोक अत्यंत सुखी हो गए।",
+   "en": "Seeing Kumara victorious, all the gods rejoiced together, and the three worlds were filled with joy."
+  },
+  {
+   "n": 42,
+   "sa": "तदा शिवोऽपि तं ज्ञात्वा विजयं कार्तिकस्य च ।\nतत्राजगाम स मुदा सगणः प्रियया सह ॥",
+   "hi": "तब शिव भी कार्तिक की विजय जानकर, गणों और प्रिया के साथ प्रसन्नता से वहाँ आए।",
+   "en": "Then Shiva too, learning of Kartika's victory, came there joyfully with his ganas and his beloved."
+  },
+  {
+   "n": 43,
+   "sa": "स्वात्मजं स्वाङ्कमारोप्य कुमारं सूर्यवर्चसम् ।\nलालयामास सुप्रीत्या शिवा च स्नेहसङ्कुला ॥",
+   "hi": "सूर्य जैसे तेजस्वी अपने पुत्र कुमार को गोद में बिठाकर उन्होंने बड़े प्रेम से दुलार किया, और स्नेह से भरी शिवा ने भी।",
+   "en": "Setting his son Kumara, bright as the sun, on his lap, he caressed him with great love, and so did Shiva's consort, full of tenderness."
+  },
+  {
+   "n": 44,
+   "sa": "हिमालयस्तदागत्य स्वपुत्रैः परिवारितः ।\nसबन्धुःसानुगः शम्भुं तुष्टाव च शिवां गुहम् ॥",
+   "hi": "तब अपने पुत्रों, बंधुओं और अनुचरों से घिरे हिमालय ने आकर शम्भु, शिवा और गुह की स्तुति की।",
+   "en": "Then the Himalaya, surrounded by his sons, kin and followers, came and praised Shambhu, Shiva's consort and Guha."
+  },
+  {
+   "n": 45,
+   "sa": "ततो देवगणाः सर्वे मुनयः सिद्धचारणाः ।\nतुष्टुवुः शाङ्करिं शम्भुं गिरिजां तुषितां भृशम् ॥",
+   "hi": "फिर सब देवगण, मुनि, सिद्ध और चारणों ने शंकर-पुत्र, शम्भु और अत्यंत प्रसन्न गिरिजा की स्तुति की।",
+   "en": "Then all the gods, sages, Siddhas and Charanas praised Shankara's son, Shambhu, and the delighted Girija."
+  },
+  {
+   "n": 46,
+   "sa": "पुष्पवृष्टिं सुमहतीं चक्रुश्चोपसुरास्तदा ।\nजगुर्गन्धर्वपतयो ननृतुश्चाप्सरोगणाः ॥",
+   "hi": "तब उपदेवताओं ने बड़ी भारी पुष्पवर्षा की; गंधर्वराज गाने लगे और अप्सराएँ नाचने लगीं।",
+   "en": "Then the lesser gods showered great rains of flowers; the Gandharva lords sang and the Apsarases danced."
+  },
+  {
+   "n": 47,
+   "sa": "वादित्राणि तथा नेदुस्तदानीं च विशेषतः ।\nजयशब्दो नमः शब्दो बभूवोच्चैर्मुहुर्मुहुः ॥",
+   "hi": "उस समय विशेष रूप से बाजे बजने लगे, और जय तथा नमः के शब्द बार-बार ऊँचे स्वर में गूँजने लगे।",
+   "en": "At that time instruments played most of all, and cries of \"Victory!\" and \"Salutations!\" rang out loudly again and again."
+  },
+  {
+   "n": 48,
+   "sa": "ततो मयाच्युतश्चापि सन्तुष्टोऽभूद्विशेषतः ।\nशिवं शिवां कुमारं च सन्तुष्टाव समादरात् ॥",
+   "hi": "तब मैं और अच्युत भी विशेष रूप से संतुष्ट हुए और आदरपूर्वक शिव, शिवा और कुमार की स्तुति की।",
+   "en": "Then Achyuta and I were especially gladdened and reverently praised Shiva, his consort and Kumara."
+  },
+  {
+   "n": 49,
+   "sa": "कुमारमग्रतः कृत्वा हरिकेन्द्रमुखाः सुराः ।\nचक्रुर्नीराजनं प्रीत्या मुनयश्चापरे तथा ॥",
+   "hi": "कुमार को आगे करके हरि, इंद्र आदि देवताओं और अन्य मुनियों ने प्रेम से आरती की।",
+   "en": "Placing Kumara before them, Hari, Indra and the gods, and the sages too, lovingly waved lamps before him."
+  },
+  {
+   "n": 50,
+   "sa": "गीतवादित्रघोषेण ब्रह्मघोषेण भूयसा ।\nतदोत्सवो महानासीत्कीर्तनं च विशेषतः ॥",
+   "hi": "गीत, वाद्य और वेद-घोष की ध्वनि से तब बड़ा भारी उत्सव हुआ और विशेष रूप से कीर्तन हुआ।",
+   "en": "With song, music and much Vedic chanting there was a great festival, and above all the singing of praises."
+  },
+  {
+   "n": 51,
+   "sa": "गीतवाद्यैः सुप्रसन्नैस्तथा साञ्जलिभिर्मुने ।\nस्तूयमानो जगन्नाथः सर्वैर्देवगणैरभूत् ॥",
+   "hi": "हे मुनि, सब देवगणों ने प्रसन्न होकर, हाथ जोड़कर, गीत और वाद्यों के साथ जगन्नाथ की स्तुति की।",
+   "en": "O sage, all the hosts of gods, delighted, with folded hands, praised the lord of the world with songs and music."
+  },
+  {
+   "n": 52,
+   "sa": "ततःस भगवान् रुद्रो भवान्या जगदम्बया ।\nसर्वैः स्तुतो जगामाथ स्वगिरिं स्वगणैर्वृतः ॥",
+   "hi": "तब सबके द्वारा स्तुत भगवान रुद्र जगदंबा भवानी के साथ, अपने गणों से घिरे, अपने पर्वत को चले गए।",
+   "en": "Then Lord Rudra, praised by all, went with Bhavani, mother of the world, surrounded by his ganas, to his own mountain."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

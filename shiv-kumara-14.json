@@ -1,0 +1,465 @@
+{
+ "chapter": 14,
+ "title_sa": "गणेशेन सह शिवगणानां विवादवर्णनम्",
+ "title_hi": "गणेश और शिवगणों का विवाद",
+ "title_en": "Ganesha Quarrels with Shiva's Ganas",
+ "summary_hi": "शिव के गण गणेश को द्वार से हटाने आते हैं, पर वह डंडे से उन्हें भगा देता है। शिव गणों को कायर कहकर फिर भेजते हैं। पार्वती की सखी कहती है कि उनके अपने गण को झुकना नहीं चाहिए; पार्वती अडिग रहने का संदेश भेजती हैं। गणेश घोषणा करते हैं कि कोई भीतर नहीं जाएगा। शिव निर्णय करते हैं कि अब युद्ध ही होगा।",
+ "summary_en": "Shiva's ganas come to remove Ganesha from the door, but he drives them off with his staff. Calling them cowards, Shiva sends them back. Parvati's friend urges that their own gana must not give way; Parvati sends word to stand firm. Ganesha declares that no one shall enter. Shiva decides it must now come to battle.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "गणास्ते क्रोधसम्पन्नास्तत्र गत्वा शिवाज्ञया ।\nपप्रच्छुर्गिरिजापुत्रं तं तदा द्वारपालकम् ॥",
+   "hi": "शिव की आज्ञा से क्रोध से भरे वे गण वहाँ जाकर तब गिरिजा के पुत्र उस द्वारपाल से पूछने लगे।",
+   "en": "At Shiva's command those ganas, full of anger, went there and questioned Girija's son, the doorkeeper.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 2,
+   "sa": "कोऽसि त्वं कुत आयातः किं वा त्वं च चिकीर्षसि ।\nइतोऽद्य गच्छ दूरं वै यदि जीवितुमिच्छसि ॥",
+   "hi": "तुम कौन हो, कहाँ से आए हो, और क्या करना चाहते हो? यदि जीना चाहते हो तो आज यहाँ से दूर चले जाओ।",
+   "en": "Who are you, where have you come from, and what do you mean to do? If you want to live, go far away from here today.",
+   "speaker_sa": "शिवगणा ऊचुः",
+   "speaker_hi": "शिवगणों ने कहा",
+   "speaker_en": "Shiva's ganas said"
+  },
+  {
+   "n": 3,
+   "sa": "तदीयं तद्वचः श्रुत्वा गिरिजातनयः स वै ।\nनिर्भयो दण्डपाणिश्च द्वारपानब्रवीदिदम् ॥",
+   "hi": "उनकी यह बात सुनकर निर्भय, हाथ में डंडा लिए गिरिजा-पुत्र ने द्वारपालों से यह कहा।",
+   "en": "Hearing their words, the son of Girija, fearless, staff in hand, said this to the doormen.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 4,
+   "sa": "यूयं के कुत आयाता भवन्तः सुन्दरा इमे ।\nयात दूरं किमर्थं वै स्थिता अत्र विरोधिनः ॥",
+   "hi": "आप कौन हैं, कहाँ से आए हैं, ये सुंदर लोग? दूर जाइए; आप विरोधी बनकर यहाँ क्यों खड़े हैं?",
+   "en": "Who are you, and where do you fine fellows come from? Go away; why do you stand here as if to oppose me?",
+   "speaker_sa": "गणेश उवाच",
+   "speaker_hi": "गणेश ने कहा",
+   "speaker_en": "Ganesha said"
+  },
+  {
+   "n": 5,
+   "sa": "एवं श्रुत्वा वचस्तस्य हास्यं कृत्वा परस्परम् ।\nऊचुःसर्वे शिवगणा महावीरा गतस्मयाः ॥",
+   "hi": "उसकी यह बात सुनकर सब महावीर शिवगण आपस में हँसे और उनका अभिमान जाता रहा।",
+   "en": "Hearing his words, all the great heroes among Shiva's ganas laughed among themselves, their pride shaken.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 6,
+   "sa": "परस्परमिति प्रोच्य सर्वे ते शिवपार्षदाः ।\nद्वारपालं गणेशं तं प्रत्यूचुः क्रुद्धमानसाः ॥",
+   "hi": "आपस में ऐसा कहकर शिव के सब पार्षद क्रोधित मन से द्वारपाल गणेश को उत्तर देने लगे।",
+   "en": "Having spoken thus among themselves, all Shiva's attendants answered the doorkeeper Ganesha with angry hearts."
+  },
+  {
+   "n": 7,
+   "sa": "श्रूयतां द्वारपाला हि वयं शिवगणा वराः ।\nत्वां निवारयितुं प्राप्ताः शङ्करस्याज्ञया विभोः ॥",
+   "hi": "सुनो, हम शिव के श्रेष्ठ गण ही द्वारपाल हैं; विभु शंकर की आज्ञा से तुम्हें हटाने आए हैं।",
+   "en": "Listen: we, Shiva's chief ganas, are the doorkeepers here; we have come at the mighty Shankara's command to remove you.",
+   "speaker_sa": "शिवगणा ऊचुः",
+   "speaker_hi": "शिवगणों ने कहा",
+   "speaker_en": "Shiva's ganas said"
+  },
+  {
+   "n": 8,
+   "sa": "त्वामपीह गणं मत्वा न हन्यामोऽन्यथा हतः ।\nतिष्ठ दूरे स्वतः त्वं च किमर्थं मृत्युमीहसे ॥",
+   "hi": "तुम्हें भी गण मानकर हम मारते नहीं, वरना तुम मारे जाते। स्वयं दूर हट जाओ; मृत्यु क्यों चाहते हो?",
+   "en": "Only because we count you a gana too do we not kill you; otherwise you would be dead. Stand aside yourself; why do you court death?"
+  },
+  {
+   "n": 9,
+   "sa": "इत्युक्तोऽपि गणेशश्च गिरिजातनयोऽभयः ।\nनिर्भर्त्स्य शङ्करगणान्न द्वारं मुक्तवांस्तदा ॥",
+   "hi": "ऐसा कहे जाने पर भी निर्भय गिरिजा-पुत्र गणेश ने शंकर के गणों को डाँट दिया और द्वार नहीं छोड़ा।",
+   "en": "Even when told this, the fearless son of Girija rebuked Shankara's ganas and did not leave the door.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 10,
+   "sa": "ते सर्वेऽपि गणाः शैवाः तत्रत्या वचनं तदा ।\nश्रुत्वा तत्र शिवं गत्वा तद्वृत्तान्तमथाब्रुवन् ॥",
+   "hi": "तब वहाँ के सब शिवगण उसकी बात सुनकर शिव के पास गए और यह वृत्तांत सुनाया।",
+   "en": "Then all Shiva's ganas there, hearing his words, went to Shiva and told him what had happened."
+  },
+  {
+   "n": 11,
+   "sa": "ततश्च तद्वचः श्रुत्वाद्भुतलीलो महेश्वरः ।\nविनिर्भर्त्स्य गणानूचे निजाँल्लोकगतिर्मुने ॥",
+   "hi": "हे मुनि, उनकी बात सुनकर अद्भुत लीला वाले, लोकों की गति महेश्वर ने अपने गणों को डाँटकर कहा।",
+   "en": "Hearing their words, O sage, Maheshvara of wondrous play, the goal of the worlds, scolded his ganas and said:"
+  },
+  {
+   "n": 12,
+   "sa": "कश्चायं वर्तते किं च ब्रवीत्यरिवदुच्छ्रितः ।\nकिं करिष्यत्यसद्बुद्धिः स्वमृत्युं वाञ्छति ध्रुवम् ॥",
+   "hi": "यह कौन है जो शत्रु की तरह अकड़कर बोलता है? वह दुर्बुद्धि क्या करेगा? वह निश्चय ही अपनी मृत्यु चाहता है।",
+   "en": "Who is this that talks so haughtily, like an enemy? What can that dullard do? He surely wants his own death.",
+   "speaker_sa": "महेश्वर उवाच",
+   "speaker_hi": "महेश्वर ने कहा",
+   "speaker_en": "Maheshvara said"
+  },
+  {
+   "n": 13,
+   "sa": "दूरतः क्रियतां ह्येष द्वारपालो नवीनकः ।\nक्लीबा इव स्थितास्तस्य वृत्तं वदथ मे कथम् ॥",
+   "hi": "इस नए द्वारपाल को दूर करो। तुम नपुंसकों की तरह खड़े होकर मुझे उसकी बात कैसे सुनाते हो?",
+   "en": "Get rid of this new doorkeeper. How can you stand there like eunuchs and report his words to me?"
+  },
+  {
+   "n": 14,
+   "sa": "स्वामिनोक्ता गणास्ते चाद्भुतलीलेन शम्भुना ।\nपुनरागत्य तत्रैव तमूचुर्द्वारपालकम् ॥",
+   "hi": "अद्भुत लीला वाले स्वामी शम्भु के ऐसा कहने पर वे गण फिर वहीं आकर उस द्वारपाल से बोले।",
+   "en": "Told this by their master Shambhu of wondrous play, the ganas came back to the same place and spoke to the doorkeeper."
+  },
+  {
+   "n": 15,
+   "sa": "रे रे द्वारप कस्त्वं हि स्थितश्च स्थापितः कुतः ।\nनैवास्मान्गणयस्येवं कथं जीवितुमिच्छसि ॥",
+   "hi": "अरे द्वारपाल, तू कौन है, कहाँ से यहाँ रखा गया है? तू हमें कुछ गिनता ही नहीं; फिर जीना कैसे चाहता है?",
+   "en": "Hey, doorkeeper, who are you, and who put you here? You think nothing of us; how do you expect to live?",
+   "speaker_sa": "शिवगणा ऊचुः",
+   "speaker_hi": "शिवगणों ने कहा",
+   "speaker_en": "Shiva's ganas said"
+  },
+  {
+   "n": 16,
+   "sa": "द्वारपाला वयं सर्वे स्थिताः किं परिभाषसे ।\nसिंहासनगृहीतश्च श‍ृगालः शिवमीहते ॥",
+   "hi": "हम सब द्वारपाल यहाँ खड़े हैं; तू क्या बकता है? सिंहासन पर बैठा सियार कल्याण की आशा करता है!",
+   "en": "We are all doorkeepers standing here; what are you babbling? A jackal sitting on a throne hopes for good fortune!"
+  },
+  {
+   "n": 17,
+   "sa": "तावद्गर्जसि मूर्ख त्वं यावद्गणपराक्रमः ।\nनानुभूतस्त्वयात्रैव ह्यनुभूतः पतिष्यसि ॥",
+   "hi": "मूर्ख, तू तब तक गरज रहा है जब तक गणों का पराक्रम तूने अनुभव नहीं किया; अनुभव करते ही यहीं गिर पड़ेगा।",
+   "en": "Fool, you roar only until you have felt the might of the ganas; once you feel it, you will fall right here."
+  },
+  {
+   "n": 18,
+   "sa": "इत्युक्तस्तैस्सुसङ्क्रुद्धो हस्ताभ्यां यष्टिकां तदा ।\nगृहीत्वा ताडयामास गणांस्तान्परिभाषिणः ॥",
+   "hi": "उनके ऐसा कहने पर अत्यंत क्रुद्ध होकर उसने दोनों हाथों से डंडा पकड़कर उन बकने वाले गणों को मारा।",
+   "en": "At their words he grew furious, seized his staff in both hands and beat those taunting ganas."
+  },
+  {
+   "n": 19,
+   "sa": "उवाचाथ शिवापुत्रः परिभर्त्स्य गणेश्वरान् ।\nशङ्करस्य महावीरान्निर्भयस्तान्गणेश्वरः ॥",
+   "hi": "फिर शिवा-पुत्र, गणों के स्वामी ने निर्भय होकर शंकर के उन महावीर गणेश्वरों को डाँटकर कहा।",
+   "en": "Then the son of Shiva's consort, lord of ganas, fearless, rebuked Shankara's mighty chiefs and said:"
+  },
+  {
+   "n": 20,
+   "sa": "यात यात इतो दूरे नो चेद्वो दर्शयामि ह ।\nस्वपराक्रममत्युग्रं यास्यथात्युपहास्यताम् ॥",
+   "hi": "जाओ, जाओ, यहाँ से दूर; नहीं तो मैं तुम्हें अपना अत्यंत उग्र पराक्रम दिखाऊँगा और तुम बड़े उपहास के पात्र बनोगे।",
+   "en": "Go, go far from here; or else I will show you my fierce strength and you will become a great laughing-stock.",
+   "speaker_sa": "शिवापुत्र उवाच",
+   "speaker_hi": "पार्वती-पुत्र ने कहा",
+   "speaker_en": "Parvati's son said"
+  },
+  {
+   "n": 21,
+   "sa": "इत्याकर्ण्य वचस्तस्य गिरिजातनयस्य हि ।\nपरस्परमथोचुस्ते शङ्करस्य गणास्तदा ॥",
+   "hi": "गिरिजा-पुत्र की यह बात सुनकर तब शंकर के गण आपस में कहने लगे।",
+   "en": "Hearing these words of Girija's son, Shankara's ganas then said to one another:"
+  },
+  {
+   "n": 22,
+   "sa": "किं कर्तव्यं क्व गन्तव्यं क्रियते स न किं पुनः ।\nमर्यादा रक्ष्यतेऽस्माभिरन्यथा किं ब्रवीति च ॥",
+   "hi": "क्या करें, कहाँ जाएँ? उसके साथ फिर क्या किया जाए? हम मर्यादा निभा रहे हैं, नहीं तो यह क्या बोल सकता है?",
+   "en": "What shall we do, where shall we go? What more can be done with him? We are keeping within bounds; otherwise what could he say?",
+   "speaker_sa": "शिवगणा ऊचुः",
+   "speaker_hi": "शिवगणों ने कहा",
+   "speaker_en": "Shiva's ganas said"
+  },
+  {
+   "n": 23,
+   "sa": "ततः शम्भुगणाःसर्वे शिवं दूरे व्यवस्थितम् ।\nक्रोशमात्रं तु कैलासाद्गत्वा ते च तथाऽब्रुवन् ॥",
+   "hi": "तब शम्भु के सब गण कैलास से एक कोस दूर खड़े शिव के पास जाकर वैसा ही बोले।",
+   "en": "Then all Shambhu's ganas went to Shiva, who stood about two miles from Kailasa, and told him the same.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 24,
+   "sa": "शिवो विहस्य तान्सर्वांस्त्रिशूलकर उग्रधीः ।\nउवाच परमेशो हि स्वगणान् वीरसम्मतान् ॥",
+   "hi": "त्रिशूल हाथ में लिए उग्र बुद्धि परमेश्वर शिव हँसकर अपने वीर माने जाने वाले उन सब गणों से बोले।",
+   "en": "Shiva, the Supreme Lord, trident in hand, fierce of mind, laughed and spoke to all those ganas reputed to be heroes."
+  },
+  {
+   "n": 25,
+   "sa": "रे रे गणाः क्लीबमता न वीरा वीरमानिनः ।\nमदग्रे नोदितुं योग्या भर्त्सितः किं पुनर्वदेत् ॥",
+   "hi": "अरे गणो, तुम नपुंसक हो, वीर नहीं, केवल वीरता का अभिमान करते हो। मेरे सामने बोलने योग्य नहीं; डाँटा गया वह और क्या कहेगा?",
+   "en": "O ganas, you are eunuchs, not heroes, only proud of heroism. You are not fit to speak before me; what more will one say who has been rebuked?",
+   "speaker_sa": "शिव उवाच",
+   "speaker_hi": "शिव ने कहा",
+   "speaker_en": "Shiva said"
+  },
+  {
+   "n": 26,
+   "sa": "गम्यतां ताड्यतां चैष यः कश्चित्प्रभवेदिह ।\nबहुनोक्तेन किं चात्र दूरीकर्तव्य एव सः ॥",
+   "hi": "जाओ, और जो कोई यहाँ (रोक) सके, उसे पीटो। बहुत कहने से क्या? उसे दूर करना ही है।",
+   "en": "Go, and beat whoever would hold you back here. What use is more talk? He must be removed."
+  },
+  {
+   "n": 27,
+   "sa": "इति सर्वे महेशेन जग्मुस्तत्र मुनीश्वर ।\nभर्त्सितास्तेन देवेन प्रोचुश्च गणसत्तमाः ॥",
+   "hi": "हे मुनीश्वर, महेश के ऐसा कहने पर सब वहाँ गए, और उस देव से डाँटे गए वे श्रेष्ठ गण बोले।",
+   "en": "O chief of sages, at Mahesha's words they all went there, and those chief ganas, rebuked by the god, said:",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 28,
+   "sa": "रेरे त्वं श‍ृणु वै बाल बलात्किं परिभाषसे ।\nइतस्त्वं दूरतो याहि नो चेन्मृत्युर्भविष्यति ॥",
+   "hi": "अरे बालक, सुन; जबरदस्ती क्यों बकता है? यहाँ से दूर चला जा, नहीं तो मृत्यु होगी।",
+   "en": "Listen, boy; why do you prattle so boldly? Get far away from here, or you will die.",
+   "speaker_sa": "शिवगणा ऊचुः",
+   "speaker_hi": "शिवगणों ने कहा",
+   "speaker_en": "Shiva's ganas said"
+  },
+  {
+   "n": 29,
+   "sa": "इति श्रुत्वा वचस्तेषां शिवाज्ञाकारिणां ध्रुवम् ।\nशिवासुतस्तदाभूत्स किं करोमीति दुःखितः ॥",
+   "hi": "शिव की आज्ञा मानने वालों की यह बात सुनकर शिवा-पुत्र तब दुःखी होकर सोचने लगा कि क्या करूँ।",
+   "en": "Hearing these words of those who obeyed Shiva's command, the son of Shiva's consort grew troubled, wondering what to do.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 30,
+   "sa": "एतस्मिन्नन्तरे देवी तेषां तस्य च वै पुनः ।\nश्रुत्वा तु कलहं द्वारि सखीं पश्येति साब्रवीत् ॥",
+   "hi": "इसी बीच देवी ने द्वार पर उनका और उसका कलह फिर सुनकर सखी से कहा, \"देखो।\"",
+   "en": "Meanwhile the goddess, hearing again the quarrel at the door between them and him, said to her friend, \"Go and see.\""
+  },
+  {
+   "n": 31,
+   "sa": "समागत्य सखी तत्र वृत्तान्तं समबुध्यत ।\nक्षणमात्रं तदा दृष्ट्वा गता हृष्टा शिवान्तिकम् ॥",
+   "hi": "सखी ने वहाँ आकर वृत्तांत समझा और क्षण भर देखकर प्रसन्न होकर शिवा के पास गई।",
+   "en": "Her friend came there and understood what was happening; after watching for a moment she went back delighted to Shiva's consort."
+  },
+  {
+   "n": 32,
+   "sa": "तत्र गत्वा तु तत्सर्वं वृत्तं तद्यदभून्मुने ।\nअशेषेण तया सख्या कथितं गिरिजाग्रतः ॥",
+   "hi": "हे मुनि, वहाँ जाकर उस सखी ने जो कुछ हुआ था, सब बिना छोड़े गिरिजा के सामने कह सुनाया।",
+   "en": "O sage, going there, the friend told Girija everything that had happened, leaving nothing out."
+  },
+  {
+   "n": 33,
+   "sa": "अस्मदीयो गणो यो हि स्थितो द्वारि महेश्वरि ।\nनिर्भर्त्सयन्ति तं वीराः शङ्करस्य गणा ध्रुवम् ॥",
+   "hi": "हे महेश्वरी, हमारा जो गण द्वार पर खड़ा है, उसे शंकर के वीर गण निश्चय ही डाँट रहे हैं।",
+   "en": "O great Goddess, Shankara's heroic ganas are surely abusing our gana who stands at the door.",
+   "speaker_sa": "सख्युवाच",
+   "speaker_hi": "सखी ने कहा",
+   "speaker_en": "Her friend said"
+  },
+  {
+   "n": 34,
+   "sa": "शिवश्चैव गणाः सर्वे विना तेऽवसरं कथम् ।\nप्रविशन्ति हठाद्गेहे नैतच्छुभतरं तव ॥",
+   "hi": "शिव और सब गण तुम्हारी अनुमति के बिना बलपूर्वक घर में कैसे घुसते हैं? यह तुम्हारे लिए अच्छा नहीं।",
+   "en": "How can Shiva and all the ganas force their way into the house without your leave? This is not good for you."
+  },
+  {
+   "n": 35,
+   "sa": "सम्यक् कृतं ह्यनेनैव न हि कोऽपि प्रवेशितः ।\nदुःखं चैवानुभूयात्र तिरस्कारादिकं तथा ॥",
+   "hi": "इसने ठीक किया कि किसी को भीतर नहीं आने दिया, यद्यपि इसने यहाँ दुःख और अपमान आदि सहे।",
+   "en": "He has done right in letting no one in, though he has suffered pain and insults here."
+  },
+  {
+   "n": 36,
+   "sa": "अतः परन्तु वाग्वादः क्रियते च परस्परम् ।\nवाग्वादे च कृते नैव तर्ह्यायान्तु सुखेन वै ॥",
+   "hi": "अब आपस में वाग्युद्ध हो रहा है; वाग्युद्ध के बाद भी वे सहज भाव से भीतर न आएँ।",
+   "en": "Now they are trading words; even after the war of words, let them not come in at their ease."
+  },
+  {
+   "n": 37,
+   "sa": "कृतश्चैवात्र वाग्वादस्तं जित्वा विजयेन च ।\nप्रविशन्तु तथा सर्वे नान्यथा कर्हिचित्प्रिये ॥",
+   "hi": "यहाँ वाग्युद्ध हुआ है; उसे जीतकर, विजय पाकर ही सब भीतर आएँ, अन्यथा कभी नहीं, हे प्रिये।",
+   "en": "There has been a war of words here; let them all enter only after defeating him, never otherwise, dear one."
+  },
+  {
+   "n": 38,
+   "sa": "अस्मिन्नेवास्मदीये वै सर्वे सम्भर्त्सिता वयम् ।\nतस्माद्देवि त्वया भद्रे न त्याज्यो मान उत्तमः ॥",
+   "hi": "इस हमारे गण के अपमान से हम सब अपमानित हुई हैं; इसलिए हे भद्रे देवी, तुम्हें अपना उत्तम मान नहीं छोड़ना चाहिए।",
+   "en": "In this insult to our gana we are all insulted; so, gentle Goddess, you must not give up your proper pride."
+  },
+  {
+   "n": 39,
+   "sa": "शिवो मर्कटवत्तेऽद्य वर्तते सर्वदा सति ।\nकिं करिष्यत्यहङ्कारमानुकूल्यं भविष्यति ॥",
+   "hi": "हे सती, शिव सदा तुम्हारे साथ बंदर की तरह व्यवहार करते हैं। वे क्या करेंगे? अहंकार से ही अनुकूलता आएगी।",
+   "en": "O Sati, Shiva always behaves with you like a monkey. What will he do? Only by standing on your dignity will things go your way."
+  },
+  {
+   "n": 40,
+   "sa": "अहो क्षणं स्थिता तत्र शिवेच्छा वशतःसती ॥",
+   "hi": "अहो, शिव की इच्छा के वश में सती क्षण भर वहाँ रुकी रहीं।",
+   "en": "Ah, held by Shiva's will, Sati remained there for a moment.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 41,
+   "sa": "मनस्युवाच सा भूत्वा मानिनी पार्वती तदा ॥",
+   "hi": "तब मान धारण करके पार्वती ने मन में कहा।",
+   "en": "Then Parvati, taking a stand on her dignity, said within herself:"
+  },
+  {
+   "n": 42,
+   "sa": "अहो क्षणं स्थितो नैव हठात्कारः कथं कृतः ।\nकथं चैवात्र कर्त्तव्यं विनयेनाथ वा पुनः ॥",
+   "hi": "अहो, वे क्षण भर भी नहीं रुके; ऐसी जबरदस्ती कैसे की? अब यहाँ क्या करना चाहिए, विनय या फिर (दृढ़ता)?",
+   "en": "Ah, he would not wait even a moment; how could he force his way like this? What should be done now, give way, or stand firm?",
+   "speaker_sa": "शिवोवाच",
+   "speaker_hi": "पार्वती ने कहा",
+   "speaker_en": "Parvati said"
+  },
+  {
+   "n": 43,
+   "sa": "भविष्यति भवत्येव कृतं नैवान्यथा पुनः ।\nइत्युक्त्वा तु सखी तत्र प्रेषिता प्रियया तदा ॥",
+   "hi": "जो होना है, वही होगा; जो हो गया, वह फिर बदलेगा नहीं। यह कहकर प्रिया (पार्वती) ने सखी को वहाँ भेजा।",
+   "en": "What must be will be; what has been done will not be undone. Saying this, the beloved sent her friend there."
+  },
+  {
+   "n": 44,
+   "sa": "समागत्याऽब्रवीत्सा च प्रियया कथितं हि यत् ।\nसमाचष्ट गणेशं तं गिरिजातनयं तदा ॥",
+   "hi": "सखी ने आकर प्रिया ने जो कहा था, वह सब गिरिजा-पुत्र गणेश को बताया।",
+   "en": "The friend came and told Ganesha, the son of Girija, all that his beloved mother had said."
+  },
+  {
+   "n": 45,
+   "sa": "सम्यक्कृतं त्वया भद्र बलात्ते प्रविशन्तु न ।\nभवदग्रे गणा ह्येते किं जयन्तु भवादृशम् ॥",
+   "hi": "हे भद्र, तुमने ठीक किया; वे बलपूर्वक भीतर न आएँ। ये गण तुम्हारे सामने हैं; क्या ये तुम जैसे को जीत सकते हैं?",
+   "en": "Good child, you have done right; let them not enter by force. These ganas stand before you; can they defeat one like you?",
+   "speaker_sa": "सख्युवाच",
+   "speaker_hi": "सखी ने कहा",
+   "speaker_en": "Her friend said"
+  },
+  {
+   "n": 46,
+   "sa": "कृतं चेद्वाकृतं चैव कर्त्तव्यं क्रियतां त्वया ।\nजितो यस्तु पुनर्वापि न वैरमथ वा ध्रुवम् ॥",
+   "hi": "चाहे कुछ हुआ हो या न हुआ हो, तुम्हें जो करना है वह करो। जो हार जाए, फिर भी उससे वैर निश्चय ही नहीं रहेगा।",
+   "en": "Whatever has or has not happened, do what you must. Whoever is beaten, there will surely be no lasting enmity."
+  },
+  {
+   "n": 47,
+   "sa": "इति श्रुत्वा वचस्तस्या मातुश्चैव गणेश्वरः ।\nआनन्दं परमं प्राप बलं भूरि महोन्नतिम् ॥",
+   "hi": "उसकी और माता की यह बात सुनकर गणेश्वर को परम आनंद, बहुत बल और बड़ा उत्साह मिला।",
+   "en": "Hearing her words and his mother's, the lord of ganas felt supreme joy, great strength and high spirit.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 48,
+   "sa": "बद्धकक्षस्तथोष्णीषं बद्ध्वा जङ्घोरु संस्पृशन् ।\nउवाच तान् गणान् सर्वान् निर्भयं वचनं मुदा ॥",
+   "hi": "कमर कसकर, पगड़ी बाँधकर, जाँघ ठोककर उसने प्रसन्नता से उन सब गणों से निर्भय वचन कहे।",
+   "en": "Girding his loins, binding his turban and slapping his thigh, he joyfully spoke fearless words to all those ganas."
+  },
+  {
+   "n": 49,
+   "sa": "अहं च गिरिजासूनुर्यूयं शिवगणास्तथा ।\nउभये समतां प्राप्ताः कर्तव्यं क्रियतां पुनः ॥",
+   "hi": "मैं गिरिजा का पुत्र हूँ और तुम शिव के गण हो; दोनों बराबर हैं; अब जो करना है, करो।",
+   "en": "I am Girija's son and you are Shiva's ganas; we stand on equal footing; now do what you must.",
+   "speaker_sa": "गणेश उवाच",
+   "speaker_hi": "गणेश ने कहा",
+   "speaker_en": "Ganesha said"
+  },
+  {
+   "n": 50,
+   "sa": "भवन्तो द्वारपालाश्च द्वारपोऽहं कथं न हि ।\nभवन्तश्च स्थितास्तत्राऽहं स्थितोऽत्रेति निश्चितम् ॥",
+   "hi": "आप द्वारपाल हैं तो मैं द्वारपाल क्यों नहीं? आप वहाँ खड़े हैं, मैं यहाँ खड़ा हूँ, यह निश्चित है।",
+   "en": "If you are doorkeepers, why am I not a doorkeeper? You stand there, I stand here; that is settled."
+  },
+  {
+   "n": 51,
+   "sa": "भवद्भिश्च स्थितं ह्यत्र यदा भवति निश्चितम् ।\nतदा भवद्भिः कर्त्तव्यं शिवाज्ञापरिपालनम् ॥",
+   "hi": "जब आपका यहाँ खड़ा होना निश्चित हो, तब आपको शिव की आज्ञा का पालन करना चाहिए।",
+   "en": "When it is settled that you stand here, then you should carry out Shiva's command."
+  },
+  {
+   "n": 52,
+   "sa": "इदानीं तु मया चात्र शिवाज्ञापरिपालनम् ।\nसत्यं च क्रियते वीरा निर्णीतं मे यथोचितम् ॥",
+   "hi": "पर अभी यहाँ मैं शिवा (पार्वती) की आज्ञा का सच्चा पालन कर रहा हूँ, हे वीरो; मैंने यही उचित निर्णय किया है।",
+   "en": "But now, heroes, I am truly carrying out the command of Shiva's consort here; that is what I have rightly decided."
+  },
+  {
+   "n": 53,
+   "sa": "तस्माच्छिवगणाःसर्वे वचनं श‍ृणुतादरात् ।\nहठाद्वा विनयाद्वा न गन्तव्यं मन्दिरे पुनः ॥",
+   "hi": "इसलिए हे सब शिवगणो, आदर से मेरी बात सुनो: बलपूर्वक हो या विनय से, भवन में फिर नहीं जाना है।",
+   "en": "So, all you ganas of Shiva, hear my words with respect: whether by force or by entreaty, none shall go into the house."
+  },
+  {
+   "n": 54,
+   "sa": "इत्युक्तास्ते गणेनैव सर्वे ते लज्जिता गणाः ।\nययुः शिवान्तिकं तं वै नमस्कृत्य पुरः स्थिताः ॥",
+   "hi": "गणेश के ऐसा कहने पर वे सब गण लज्जित होकर शिव के पास गए और नमस्कार करके सामने खड़े हो गए।",
+   "en": "At Ganesha's words all those ganas, ashamed, went to Shiva, bowed and stood before him.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 55,
+   "sa": "स्थित्वा न्यवेदयन्सर्वे वृत्तान्तं च तदद्भुतम् ।\nकरौ बद्ध्वा नतस्कन्धाः शिवं स्तुत्वा पुरः स्थिताः ॥",
+   "hi": "खड़े होकर, हाथ जोड़कर, कंधे झुकाकर, शिव की स्तुति करके उन्होंने वह अद्भुत वृत्तांत निवेदन किया।",
+   "en": "Standing there with folded hands and bowed shoulders, praising Shiva, they reported that wondrous affair."
+  },
+  {
+   "n": 56,
+   "sa": "तत्सर्वं तु तदा श्रुत्वा वृत्तं तत्स्वगणोदितम् ।\nलौकिकीं वृत्तिमाश्रित्य शङ्करो वाक्यमब्रवीत् ॥",
+   "hi": "अपने गणों द्वारा कहा गया वह सब वृत्तांत सुनकर शंकर ने लौकिक आचरण अपनाकर यह कहा।",
+   "en": "Hearing the whole account from his ganas, Shankara, behaving as the world does, said this."
+  },
+  {
+   "n": 57,
+   "sa": "श्रूयतां च गणाःसर्वे युद्धं योग्यं भवेन्न हि ।\nयूयं चात्रास्मदीया वै स च गौरीगणस्तथा ॥",
+   "hi": "सब गणो, सुनो: युद्ध उचित नहीं होगा, क्योंकि तुम मेरे हो और वह भी गौरी का गण है।",
+   "en": "Listen, all you ganas: a fight would not be proper, for you are mine and he too is Gauri's gana.",
+   "speaker_sa": "शङ्कर उवाच",
+   "speaker_hi": "शंकर ने कहा",
+   "speaker_en": "Shankara said"
+  },
+  {
+   "n": 58,
+   "sa": "विनयः क्रियते चेद्वै वश्यः शम्भुः स्त्रिया सदा ।\nइति ख्यातिर्भवेल्लोके गर्हिता मे गणा ध्रुवम् ॥",
+   "hi": "पर यदि झुका जाए तो लोक में यह ख्याति होगी कि शम्भु सदा स्त्री के वश में है, और मेरे गण निश्चय ही निंदित होंगे।",
+   "en": "But if we give way, the world will say that Shambhu is always under his wife's thumb, and my ganas will surely be scorned."
+  },
+  {
+   "n": 59,
+   "sa": "कृते चैवात्र कर्तव्यमिति नीतिर्गरीयसी ।\nएकाकी स गणो बालः किं करिष्यति विक्रमम् ॥",
+   "hi": "जैसा किया गया, वैसा ही करना चाहिए, यह नीति बड़ी है। वह अकेला बालक गण क्या पराक्रम करेगा?",
+   "en": "What has been done must be answered in kind; that is the weightier policy. What valour can that lone boy gana show?"
+  },
+  {
+   "n": 60,
+   "sa": "भवन्तश्च गणा लोके युद्धे चाति विशारदाः ।\nमदीयाश्च कथं युद्धं हित्वा यास्यथ लाघवम् ॥",
+   "hi": "तुम गण संसार में युद्ध में अत्यंत कुशल हो, और मेरे हो; युद्ध छोड़कर लघुता को कैसे प्राप्त होगे?",
+   "en": "You ganas are the most skilled in war in the world, and you are mine; how can you shun battle and be belittled?"
+  },
+  {
+   "n": 61,
+   "sa": "स्त्रियाऽऽग्रहः कथं कार्यो पत्युरग्रे विशेषतः ।\nकृत्वा सा गिरिजा तस्य नूनं फलमवाप्स्यति ॥",
+   "hi": "स्त्री को हठ कैसे करना चाहिए, विशेषकर पति के सामने? ऐसा करके वह गिरिजा निश्चय ही उसका फल पाएगी।",
+   "en": "How can a wife be so stubborn, especially before her husband? Having done so, Girija will surely reap the result."
+  },
+  {
+   "n": 62,
+   "sa": "तस्मात्सर्वे च मद्वीराः श‍ृणुतादरतो वचः ।\nकर्त्तव्यं सर्वथा युद्धं भावि यत्तद्भवत्विति ॥",
+   "hi": "इसलिए मेरे सब वीरो, आदर से मेरी बात सुनो: हर हाल में युद्ध करना है; जो होना है, वह हो।",
+   "en": "So, all my heroes, listen with care: you must fight, come what may; let what will be, be."
+  },
+  {
+   "n": 63,
+   "sa": "इत्युक्त्वा शङ्करो ब्रह्मन् नानालीलाविशारदः ।\nविरराम मुनिश्रेष्ठ दर्शयँल्लौकिकीं गतिम् ॥",
+   "hi": "हे ब्रह्मन्, मुनिश्रेष्ठ, ऐसा कहकर नाना लीलाओं में निपुण शंकर लौकिक गति दिखाते हुए चुप हो गए।",
+   "en": "O Brahmin, best of sages, having said this, Shankara, master of many plays, fell silent, showing the way of the world.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

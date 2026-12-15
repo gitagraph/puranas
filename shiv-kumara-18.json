@@ -1,0 +1,504 @@
+{
+ "chapter": 18,
+ "title_sa": "गणेशगणाधिपपदवीप्राप्तिः",
+ "title_hi": "गणेश को गणाधिपति का पद",
+ "title_en": "Ganesha Becomes Lord of the Ganas",
+ "summary_hi": "पार्वती पुत्र को वस्त्र-आभूषण देकर वर देती हैं कि वह सबसे पहले पूजा जाएगा और सिंदूर से पूजित होगा। शिव उसे अपना दूसरा पुत्र मानते हैं; ब्रह्मा, विष्णु और शिव घोषणा करते हैं कि उसकी पूजा पहले हो, अन्यथा पूजा निष्फल होगी। शिव उसे सब गणों का अध्यक्ष बनाकर भाद्रपद कृष्ण चतुर्थी के व्रत, उसकी विधि और उद्यापन का वर्णन करते हैं। अध्याय कथा के श्रवण-फल के साथ समाप्त होता है।",
+ "summary_en": "Parvati gives her son clothes and ornaments and blesses him: he will be worshipped first and honoured with sindoor. Shiva accepts him as his second son; Brahma, Vishnu and Shiva declare that he must be worshipped before them, or worship bears no fruit. Shiva makes him head of all the ganas and describes the vow of the dark fourth day of Bhadrapada, its rites and its concluding ceremony. The chapter closes with the merit of hearing the story.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "जीविते गिरिजापुत्रे देव्या दृष्टे प्रजेश्वर ।\nततः किमभवत्तत्र कृपया तद्वदाधुना ॥",
+   "hi": "हे प्रजापति, गिरिजा-पुत्र के जीवित होने और देवी द्वारा देखे जाने पर वहाँ फिर क्या हुआ? कृपा करके अब वह बताइए।",
+   "en": "Lord of creatures, when Girija's son had come back to life and the goddess had seen him, what happened there next? Kindly tell me now.",
+   "speaker_sa": "नारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 2,
+   "sa": "जीविते गिरिजापुत्रे देव्या दृष्टे मुनीश्वर ।\nयज्जातं तच्छृणुष्वाद्य वच्मि तं महदुत्सवम् ॥",
+   "hi": "हे मुनीश्वर, गिरिजा-पुत्र के जीवित होने और देवी के देखने पर जो हुआ, वह महान उत्सव आज सुनो; मैं बताता हूँ।",
+   "en": "O chief of sages, hear now of the great festival that followed when Girija's son lived again and the goddess saw him; I will tell it.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 3,
+   "sa": "जीवितःस शिवापुत्रो निर्व्यग्रो विकृतो मुने ।\nअभिषिक्तस्तदा देवैर्गणाध्यक्षैर्गजाननः ॥",
+   "hi": "हे मुनि, जीवित होकर शिवा का वह पुत्र, गजानन, शांत और (नए रूप में) बदला हुआ, तब देवताओं और गणाध्यक्षों द्वारा अभिषिक्त हुआ।",
+   "en": "O sage, revived, the son of Shiva's consort, the elephant-faced one, now at peace and transformed, was then consecrated by the gods and the leaders of the ganas."
+  },
+  {
+   "n": 4,
+   "sa": "दृष्ट्वा स्वतनयं देवी शिवा हर्षसमन्विता ।\nगृहीत्वा बालकं दोर्भ्यां प्रमुदा परिषस्वजे ॥",
+   "hi": "अपने पुत्र को देखकर हर्ष से भरी देवी शिवा ने बालक को दोनों भुजाओं में लेकर आनंद से गले लगा लिया।",
+   "en": "Seeing her son, the goddess, full of joy, took the boy in both arms and embraced him with delight."
+  },
+  {
+   "n": 5,
+   "sa": "वस्त्राणि विविधानीह नानालङ्करणानि च ।\nददौ प्रीत्या गणेशाय स्वपुत्राय मुदाम्बिका ॥",
+   "hi": "अंबिका ने प्रसन्न होकर अपने पुत्र गणेश को प्रेम से अनेक प्रकार के वस्त्र और नाना आभूषण दिए।",
+   "en": "Ambika joyfully and lovingly gave her son Ganesha many kinds of garments and ornaments."
+  },
+  {
+   "n": 6,
+   "sa": "पूजयित्वा तया देव्या सिद्धिभिश्चाप्यनेकशः ।\nकरेण स्पर्शितः सोऽथ सर्वदुःखहरेण वै ॥",
+   "hi": "उस देवी और अनेक सिद्धियों द्वारा पूजित होकर, सब दुःख हरने वाले (देवी के) हाथ से उसका स्पर्श किया गया।",
+   "en": "Worshipped by the goddess and by many Siddhis, he was touched by her hand, which removes every sorrow."
+  },
+  {
+   "n": 7,
+   "sa": "पूजयित्वा सुतं देवी मुखमाचुम्ब्य शाङ्करी ।\nवरान्ददौ तदा प्रीत्या जातस्त्वं दुःखितोऽधुना ॥",
+   "hi": "पुत्र की पूजा करके, उसका मुख चूमकर शंकर-पत्नी देवी ने प्रेम से वर दिए: तुम अभी दुःख में पड़े थे,",
+   "en": "Having worshipped her son and kissed his face, Shankara's consort lovingly gave him boons: you have just suffered,"
+  },
+  {
+   "n": 8,
+   "sa": "धन्योऽसि कृतकृत्योऽसि पूर्वपूज्यो भवाधुना ।\nसर्वेषाममराणां वै सर्वदा दुःखवर्जितः ॥",
+   "hi": "तुम धन्य हो, कृतार्थ हो; अब सब देवताओं में सदा सबसे पहले पूजे जाने वाले और दुःख से रहित होओ।",
+   "en": "you are blessed and your purpose is fulfilled; now be ever the first to be worshipped among all the immortals, and free from sorrow."
+  },
+  {
+   "n": 9,
+   "sa": "आनने तव सिन्दूरं दृश्यते साम्प्रतं यदि ।\nतस्मात्त्वं पूजनीयोऽसि सिन्दूरेण सदा नरैः ॥",
+   "hi": "क्योंकि अभी तुम्हारे मुख पर सिंदूर दिखाई दे रहा है, इसलिए मनुष्य सदा सिंदूर से तुम्हारी पूजा करेंगे।",
+   "en": "Since sindoor can be seen on your face now, people shall always worship you with sindoor."
+  },
+  {
+   "n": 10,
+   "sa": "पुष्पैर्वा चन्दनैर्वापि गन्धेनैव शुभेन च ।\nनैवेद्येन सुरम्येण नीराजेन विधानतः ॥",
+   "hi": "फूलों से, चंदन से, शुभ गंध से, सुंदर नैवेद्य से, विधिपूर्वक आरती से,",
+   "en": "With flowers or sandal paste, with auspicious fragrance, with lovely food offerings and with lamps waved according to the rite,"
+  },
+  {
+   "n": 11,
+   "sa": "ताम्बूलैरथ दानैश्च तथा प्रक्रमणैरपि ।\nनमस्कारविधानेन पूजां यस्ते विधास्यति ॥",
+   "hi": "तांबूल, दान, प्रदक्षिणा और नमस्कार की विधि से जो तुम्हारी पूजा करेगा,",
+   "en": "with betel, gifts, circumambulation and the rite of salutation, whoever worships you"
+  },
+  {
+   "n": 12,
+   "sa": "तस्य वै सकला सिद्धिर्भविष्यति न संशयः ।\nविघ्नान्यनेकरूपाणि क्षयं यास्यन्त्यसंशयम् ॥",
+   "hi": "उसे निश्चय ही समस्त सिद्धि मिलेगी, और अनेक रूपों वाले विघ्न निःसंदेह नष्ट हो जाएँगे।",
+   "en": "shall surely attain every success, and obstacles of many forms shall without doubt be destroyed."
+  },
+  {
+   "n": 13,
+   "sa": "इत्युक्त्वा च तदा देवी स्वपुत्रं तं महेश्वरी ।\nनानावस्तुभिरुत्कृष्टैः पुनरप्यर्चयत्तथा ॥",
+   "hi": "ऐसा कहकर महेश्वरी देवी ने अपने उस पुत्र की फिर नाना उत्तम वस्तुओं से पूजा की।",
+   "en": "Saying this, the great Goddess again worshipped her son with many choice offerings.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 14,
+   "sa": "ततःस्वास्थ्यं च देवानां गणानां च विशेषतः ।\nगिरिजाकृपया विप्र जातं तत्क्षणमात्रतः ॥",
+   "hi": "हे विप्र, गिरिजा की कृपा से उसी क्षण देवताओं और विशेषकर गणों को शांति मिली।",
+   "en": "O Brahmin, by Girija's grace the gods, and the ganas above all, were at ease that very moment."
+  },
+  {
+   "n": 15,
+   "sa": "एतस्मिंश्च क्षणे देवा वासवाद्याः शिवं मुदा ।\nस्तुत्वा प्रसाद्य तं देवं भक्ता निन्युः शिवान्तिकम् ॥",
+   "hi": "इसी क्षण इंद्र आदि भक्त देवता प्रसन्नता से शिव की स्तुति करके, उन देव को प्रसन्न करके शिवा के पास ले गए।",
+   "en": "At this moment Indra and the other devoted gods joyfully praised Shiva, pleased him and brought him to his consort."
+  },
+  {
+   "n": 16,
+   "sa": "संसाद्य गिरिशं पश्चादुत्सङ्गे सन्न्यवेशयन् ।\nबालकं तं महेशान्यास्त्रिजगत्सुखहेतवे ॥",
+   "hi": "गिरीश को बिठाकर फिर तीनों लोकों के सुख के लिए उन्होंने महेशानी के उस बालक को उनकी गोद में रख दिया।",
+   "en": "Seating the Lord of the mountain, they then placed the great Goddess's boy in his lap for the happiness of the three worlds."
+  },
+  {
+   "n": 17,
+   "sa": "शिवोऽपि तस्य शिरसि दत्त्वा स्वकरपङ्कजम् ।\nउवाच वचनं देवान् पुत्रोऽयमिति मेऽपरः ॥",
+   "hi": "शिव ने भी उसके सिर पर अपना करकमल रखकर देवताओं से कहा: यह मेरा दूसरा पुत्र है।",
+   "en": "Shiva too placed his lotus hand on his head and said to the gods: this is my second son."
+  },
+  {
+   "n": 18,
+   "sa": "गणेशोऽपि तदोत्थाय नमस्कृत्य शिवाय वै ।\nपार्वत्यै च नमस्कृत्य मह्यं वै विष्णवे तथा ॥",
+   "hi": "गणेश भी तब उठे और शिव को, पार्वती को, मुझ (ब्रह्मा) को और विष्णु को नमस्कार किया।",
+   "en": "Ganesha then rose and bowed to Shiva, to Parvati, to me and to Vishnu."
+  },
+  {
+   "n": 19,
+   "sa": "नारादाद्यानृषीन्सर्वान्स त्वास्थाय पुरोऽब्रवीत् ।\nक्षन्तव्यश्चापराधो मे मानश्चैवेदृशो नृणाम् ॥",
+   "hi": "नारद आदि सब ऋषियों के सामने खड़े होकर उसने कहा: मेरा अपराध क्षमा करें; मनुष्यों में ऐसा अभिमान होता ही है।",
+   "en": "Standing before Narada and all the sages, he said: forgive my offence; such pride is natural to beings."
+  },
+  {
+   "n": 20,
+   "sa": "अहं च शङ्करश्चैव विष्णुश्चैते त्रयः सुराः ।\nप्रत्यूचुर्युगपत्प्रीत्या ददतो वरमुत्तमम् ॥",
+   "hi": "मैं, शंकर और विष्णु, ये तीनों देवता एक साथ प्रेम से उत्तम वर देते हुए बोले:",
+   "en": "I, Shankara and Vishnu, the three gods, spoke together lovingly, granting him a supreme boon:"
+  },
+  {
+   "n": 21,
+   "sa": "त्रयो वयं सुरवरा यथा पूज्या जगत्त्रये ।\nतथायं गणनाथश्च सकलैः प्रतिपूज्यताम् ॥",
+   "hi": "जैसे हम तीनों श्रेष्ठ देवता तीनों लोकों में पूज्य हैं, वैसे ही यह गणनाथ भी सबके द्वारा पूजा जाए।",
+   "en": "As we three chief gods are worshipped in the three worlds, so let this lord of ganas be worshipped by all."
+  },
+  {
+   "n": 22,
+   "sa": "वयं च प्राकृताश्चायं प्राकृतः पूज्य एव च ।\nगणेशो विघ्नहर्त्ता हि सर्वकामफलप्रदः ॥",
+   "hi": "हम मूल प्रकृति से हैं और यह भी प्रकृति से है, अतः पूज्य ही है। गणेश विघ्नों को हरने वाला और सब कामनाओं का फल देने वाला है।",
+   "en": "We arise from primal nature, and so does he; he is therefore worthy of worship. Ganesha removes obstacles and grants the fruit of every wish."
+  },
+  {
+   "n": 23,
+   "sa": "एतत्पूजां पुरा कृत्वा पश्चात्पूज्या वयं नरैः ।\nवयं च पूजिताः सर्वे नायं चापूजितो यदा ॥",
+   "hi": "मनुष्य पहले इसकी पूजा करें, उसके बाद हमारी। इसकी पूजा न होने पर हम सब भी पूजित नहीं होंगे।",
+   "en": "Let people worship him first and us after. If he is not worshipped, none of us is worshipped either."
+  },
+  {
+   "n": 24,
+   "sa": "अस्मिन्नपूजिते देवाः परपूजाकृता यदि ।\nतदा तत्फलहानिः स्यान्नात्र कार्या विचारणा ॥",
+   "hi": "हे देवताओ, यदि इसकी पूजा किए बिना दूसरों की पूजा की गई, तो उसका फल नष्ट हो जाएगा; इसमें विचार की आवश्यकता नहीं।",
+   "en": "O gods, if others are worshipped without first worshipping him, the fruit of that worship will be lost; of that there is no doubt."
+  },
+  {
+   "n": 25,
+   "sa": "इत्युक्त्वा स गणेशानो नानावस्तुभिरादरात् ।\nशिवेन पूजितः पूर्वं विष्णुनाऽनु प्रपूजितः ॥",
+   "hi": "ऐसा कहकर उस गणेशान की पहले शिव ने नाना वस्तुओं से आदरपूर्वक पूजा की, फिर विष्णु ने।",
+   "en": "Having said this, Shiva first reverently worshipped the lord of ganas with many offerings, and then Vishnu.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 26,
+   "sa": "ब्रह्मणा च मया तत्र पार्वत्या च प्रपूजितः ।\nसर्वैर्देवगणैश्चैव पूजितः परया मुदा ॥",
+   "hi": "वहाँ मुझ ब्रह्मा और पार्वती ने उसकी पूजा की, और सब देवगणों ने भी परम आनंद से उसकी पूजा की।",
+   "en": "Then I, Brahma, and Parvati worshipped him, and all the hosts of gods worshipped him with the greatest joy."
+  },
+  {
+   "n": 27,
+   "sa": "सवैर्मिलित्वा तत्रैव ब्रह्मविष्णुहरादिभिः ।\nसगणेशश्शिवातुष्ट्यै सर्वाध्यक्षो निवेदितः ॥",
+   "hi": "वहीं ब्रह्मा, विष्णु, हर आदि सबने मिलकर शिवा की प्रसन्नता के लिए गणेश को सबका अध्यक्ष घोषित किया।",
+   "en": "There Brahma, Vishnu, Hara and all the rest together proclaimed Ganesha the head of all, to please Shiva's consort."
+  },
+  {
+   "n": 28,
+   "sa": "पुनश्चैव शिवेनास्मै सुप्रसन्नेन चेतसा ।\nसर्वदा सुखदा लोके वरा दत्ता ह्यनेकशः ॥",
+   "hi": "फिर अत्यंत प्रसन्न मन से शिव ने उसे लोक में सदा सुख देने वाले अनेक वर दिए।",
+   "en": "Then Shiva, with a most gracious heart, granted him many boons that bring lasting happiness in the world."
+  },
+  {
+   "n": 29,
+   "sa": "हे गिरीन्द्रसुतापुत्र सन्तुष्टोऽहं न संशयः ।\nमयि तुष्टे जगत्तुष्टं विरुद्धः कोऽपि नो भवेत् ॥",
+   "hi": "हे गिरिराज-पुत्री के पुत्र, मैं संतुष्ट हूँ, इसमें संशय नहीं। मेरे संतुष्ट होने पर जगत संतुष्ट है; कोई तुम्हारा विरोधी न होगा।",
+   "en": "Son of the mountain king's daughter, I am pleased, have no doubt. When I am pleased the world is pleased; none shall oppose you.",
+   "speaker_sa": "शिव उवाच",
+   "speaker_hi": "शिव ने कहा",
+   "speaker_en": "Shiva said"
+  },
+  {
+   "n": 30,
+   "sa": "बालरूपोऽपि यस्मात्त्वं महाविक्रमकारकः ।\nशक्तिपुत्रः सुतेजस्वी तस्माद्भव सदा सुखी ॥",
+   "hi": "क्योंकि बालक रूप में भी तुमने महान पराक्रम किया है, तुम शक्ति-पुत्र और बड़े तेजस्वी हो, इसलिए सदा सुखी रहो।",
+   "en": "Since even as a child you have done deeds of great valour, being the Shakti's son and most radiant, be happy always."
+  },
+  {
+   "n": 31,
+   "sa": "त्वन्नाम विघ्नहन्तृत्वे श्रेष्ठं चैव भवत्विति ।\nमम सर्वगणाध्यक्षः सम्पूज्यस्त्वं भवाधुना ॥",
+   "hi": "विघ्नों के नाश में तुम्हारा नाम श्रेष्ठ हो। अब तुम मेरे सब गणों के अध्यक्ष और पूज्य होओ।",
+   "en": "Let your name be foremost for destroying obstacles. Now be the head of all my ganas, worthy of worship."
+  },
+  {
+   "n": 32,
+   "sa": "एवमुक्त्वा शङ्करेण पूजाविधिरनेकशः ।\nआशिषश्चाप्यनेका हि कृतास्तस्मिंस्तु तत्क्षणात् ॥",
+   "hi": "ऐसा कहकर शंकर ने उसी क्षण उसकी अनेक प्रकार से पूजा की और अनेक आशीर्वाद दिए।",
+   "en": "Saying this, Shankara at once worshipped him in many ways and gave him many blessings."
+  },
+  {
+   "n": 33,
+   "sa": "ततो देवगणाश्चैव गीतं वाद्यं च नृत्यकम् ।\nमुदा ते कारयामासुस्तथैवाप्सरसां गणाः ॥",
+   "hi": "तब देवगणों ने और अप्सराओं के समूहों ने आनंद से गीत, वाद्य और नृत्य कराया।",
+   "en": "Then the hosts of gods and the bands of Apsaras joyfully set up song, music and dance."
+  },
+  {
+   "n": 34,
+   "sa": "पुनश्चैव वरो दत्तः सुप्रसन्नेन शम्भुना ।\nतस्मै च गणनाथाय शिवेनैव महात्मना ॥",
+   "hi": "फिर अत्यंत प्रसन्न महात्मा शम्भु शिव ने उस गणनाथ को एक और वर दिया।",
+   "en": "Then the great-souled Shambhu, Shiva, most pleased, gave the lord of ganas another boon."
+  },
+  {
+   "n": 35,
+   "sa": "चतुर्थ्यां त्वं समुत्पन्नो भाद्रे मासि गणेश्वर ।\nअसिते च तथा पक्षे चन्द्रस्योदयने शुभे ॥",
+   "hi": "हे गणेश्वर, तुम भाद्रपद मास के कृष्ण पक्ष की चतुर्थी को, चंद्रमा के शुभ उदय के समय उत्पन्न हुए हो।",
+   "en": "Lord of ganas, you were born on the fourth day of the dark fortnight of Bhadrapada, at the auspicious rising of the moon."
+  },
+  {
+   "n": 36,
+   "sa": "प्रथमे च तथा यामे गिरिजायाः सुचेतसः ।\nआविर्बभूव ते रूपं यस्मात्ते व्रतमुत्तमम् ॥",
+   "hi": "रात्रि के पहले प्रहर में शुद्ध-हृदय गिरिजा से तुम्हारा रूप प्रकट हुआ; इसलिए तुम्हारा व्रत उत्तम है।",
+   "en": "In the first watch of the night your form appeared from pure-hearted Girija; therefore your vow is supreme."
+  },
+  {
+   "n": 37,
+   "sa": "तस्मात्तद्दिनमारभ्य तस्यामेव तिथौ मुदा ।\nव्रतं कार्यं विशेषेण सर्वसिद्ध्यै सुशोभनम् ॥",
+   "hi": "इसलिए उसी दिन से आरंभ करके उसी तिथि को समस्त सिद्धि के लिए यह सुंदर व्रत विशेष रूप से आनंदपूर्वक करना चाहिए।",
+   "en": "So, beginning from that day, on that same lunar day this beautiful vow should be kept with special joy, for every success."
+  },
+  {
+   "n": 38,
+   "sa": "यावत्पुनः समायाति वर्षान्ते च चतुर्थिका ।\nतावद्व्रतं च कर्तव्यं तव चैव ममाज्ञया ॥",
+   "hi": "मेरी आज्ञा से, जब तक वर्ष के अंत में वह चतुर्थी फिर न आ जाए, तब तक तुम्हारा व्रत करना चाहिए।",
+   "en": "By my command your vow should be kept until that fourth day comes round again at the end of the year."
+  },
+  {
+   "n": 39,
+   "sa": "संसारे सुखमिच्छन्ति येऽतुलं चाप्यनेकशः ।\nत्वां पूजयन्तु ते भक्त्या चतुर्थ्यां विधिपूर्वकम् ॥",
+   "hi": "जो संसार में अनेक प्रकार का अतुलनीय सुख चाहते हैं, वे चतुर्थी को भक्तिपूर्वक विधि से तुम्हारी पूजा करें।",
+   "en": "Let those who desire matchless happiness of many kinds in the world worship you with devotion and due rites on the fourth day."
+  },
+  {
+   "n": 40,
+   "sa": "मार्गशीर्षे तथा मासे रमा या वै चतुर्थिका ।\nप्रातः स्नानं तदा कृत्वा व्रतं विप्रान्निवेदयेत् ॥",
+   "hi": "मार्गशीर्ष मास की जो सुंदर चतुर्थी है, उस दिन प्रातः स्नान करके ब्राह्मणों को व्रत की सूचना दे (संकल्प करे)।",
+   "en": "On the lovely fourth day of the month of Margashirsha, one should bathe in the morning and declare the vow before Brahmins."
+  },
+  {
+   "n": 41,
+   "sa": "दूर्वाभिः पूजनं कार्यमुपवासस्तथाविधः ।\nरात्रेश्च प्रहरे जाते स्नात्वा सम्पूजयेन्नरः ॥",
+   "hi": "दूर्वा से पूजन करना चाहिए और वैसा ही उपवास; रात्रि का एक प्रहर बीतने पर स्नान करके मनुष्य पूजा करे।",
+   "en": "Worship should be offered with durva grass, with fasting likewise; when one watch of the night has passed, one should bathe and worship."
+  },
+  {
+   "n": 42,
+   "sa": "मूर्तिं धातुमयीं कृत्वा प्रवालसम्भवां तथा ।\nश्वेतार्कसम्भवां चापि मार्द्दिकां निर्मितां तथा ॥",
+   "hi": "धातु की, मूँगे की, श्वेत मदार की या मिट्टी की बनी मूर्ति बनाकर,",
+   "en": "Making an image of metal or of coral, of white arka wood or of clay,"
+  },
+  {
+   "n": 43,
+   "sa": "प्रतिष्ठाप्य तदा तत्र पूजयेत्प्रयतः पुमान् ।\nगन्धैर्नानाविधैर्दिव्यैश्चन्दनैः पुष्पकैरिह ॥",
+   "hi": "उसे वहाँ प्रतिष्ठित करके संयमी पुरुष नाना प्रकार की दिव्य गंध, चंदन और पुष्पों से पूजा करे।",
+   "en": "and installing it there, the disciplined worshipper should worship it with many kinds of divine fragrances, sandal paste and flowers."
+  },
+  {
+   "n": 44,
+   "sa": "वितस्तिमात्रा दूर्वा च त्र्यङ्गा वै मूलवर्जिता ।\nईदृशानां शाद्बलानां शतेनैकोत्तरेण ह ॥",
+   "hi": "एक बित्ते लंबी, तीन पत्तियों वाली, जड़ रहित दूर्वा; ऐसी दूर्वा की एक सौ एक (गुच्छियों) से,",
+   "en": "Durva a span long, with three blades and without roots; with a hundred and one such sprigs,"
+  },
+  {
+   "n": 45,
+   "sa": "एकविंशतिकेनैव पूजयेत्प्रतिमां स्थिताम् ।\nधूपैर्दीपैश्च नैवेद्यैर्विविधैर्गणनायकम् ॥",
+   "hi": "या इक्कीस से, स्थापित प्रतिमा की पूजा करे; धूप, दीप और नाना नैवेद्यों से गणनायक की,",
+   "en": "or with twenty-one, one should worship the installed image, and the leader of ganas with incense, lamps and various food offerings,"
+  },
+  {
+   "n": 46,
+   "sa": "ताम्बूलाद्यर्घसद्द्रव्यैः प्रणिपत्य स्तवैस्तथा ।\nत्वां तत्र पूजयित्वेत्थं बालचन्द्रं च पूजयेत् ॥",
+   "hi": "तांबूल आदि अर्घ्य की उत्तम वस्तुओं से, प्रणाम और स्तुतियों से। इस प्रकार वहाँ तुम्हारी पूजा करके बाल-चंद्र की पूजा करे।",
+   "en": "with betel and other choice offerings, with prostrations and hymns. Having worshipped you thus, one should then worship the young moon."
+  },
+  {
+   "n": 47,
+   "sa": "पश्चाद्विप्रांश्च सम्पूज्य भोजयेन्मधुरैर्मुदा ।\nस्वयं चैव ततो भुञ्ज्यान्मधुरं लवणं विना ॥",
+   "hi": "फिर ब्राह्मणों की पूजा करके उन्हें आनंद से मीठा भोजन कराए; उसके बाद स्वयं बिना नमक का मीठा भोजन करे।",
+   "en": "Then, having honoured Brahmins, one should joyfully feed them sweet food; after that one should oneself eat sweet food without salt."
+  },
+  {
+   "n": 48,
+   "sa": "विसर्जयेत्ततः पश्चान्नियमं सर्वमात्मनः ।\nगणेशस्मरणं कुर्यात्सम्पूर्णं स्याद् व्रतं शुभम् ॥",
+   "hi": "फिर अपने सब नियमों का विसर्जन करे और गणेश का स्मरण करे; इस प्रकार शुभ व्रत पूर्ण होता है।",
+   "en": "Then one should conclude all one's observances and remember Ganesha; thus the auspicious vow is complete."
+  },
+  {
+   "n": 49,
+   "sa": "एवं व्रतेन सम्पूर्णे वर्षे जाते नरस्तदा ।\nउद्यापनविधिं कुर्याद्व्रतसम्पूर्त्तिहेतवे ॥",
+   "hi": "इस प्रकार व्रत करते हुए वर्ष पूरा होने पर मनुष्य व्रत की पूर्ति के लिए उद्यापन की विधि करे।",
+   "en": "When a full year has passed in keeping the vow thus, one should perform the concluding rite to complete it."
+  },
+  {
+   "n": 50,
+   "sa": "द्वादश ब्राह्मणास्तत्र भोजनीया मदाज्ञया ।\nकुम्भमेकं च संस्थाप्य पूज्या मूर्तिस्त्वदीयिका ॥",
+   "hi": "मेरी आज्ञा से वहाँ बारह ब्राह्मणों को भोजन कराए; एक कलश स्थापित करके तुम्हारी मूर्ति की पूजा करे।",
+   "en": "By my command twelve Brahmins should be fed there; setting up a water pot, one should worship your image."
+  },
+  {
+   "n": 51,
+   "sa": "स्थण्डिलेऽष्टदलं कृत्वा तदा वेदविधानतः ।\nहोमश्चैवात्र कर्तव्यो वित्तशाठ्यविवर्जितैः ॥",
+   "hi": "तब वेद-विधि से वेदी पर अष्टदल कमल बनाकर, धन की कंजूसी छोड़कर, यहाँ हवन करना चाहिए।",
+   "en": "Then, drawing an eight-petalled lotus on the altar by Vedic rule, one should perform a fire offering here, without stinting on expense."
+  },
+  {
+   "n": 52,
+   "sa": "स्त्रीद्वयं च तथा चात्र बटुकद्वयमादरात् ।\nभोजयेत्पूजयित्वा वै मूर्त्यग्रे विधिपूर्वकम् ॥",
+   "hi": "मूर्ति के सामने विधिपूर्वक दो स्त्रियों और दो बालकों की आदरपूर्वक पूजा करके उन्हें भोजन कराए।",
+   "en": "Before the image one should reverently honour two women and two boys with due rites and feed them."
+  },
+  {
+   "n": 53,
+   "sa": "निशि जागरणं कार्यं पुनः प्रातः प्रपूजयेत् ।\nविसर्जनं ततश्चैव पुनरागमनाय च ॥",
+   "hi": "रात्रि में जागरण करे, फिर प्रातः पूजा करे; फिर पुनः पधारने की प्रार्थना के साथ विसर्जन करे।",
+   "en": "One should keep vigil through the night, worship again in the morning, and then take leave of the deity, praying it to come again."
+  },
+  {
+   "n": 54,
+   "sa": "बालकाच्चाशिषो ग्राह्याःस्वस्तिवाचनमेव च ।\nपुष्पाञ्जलिं प्रदद्याच्च व्रतसम्पूर्णहेतवे ॥",
+   "hi": "बालक से आशीर्वाद ले और स्वस्तिवाचन कराए; व्रत की पूर्ति के लिए पुष्पांजलि दे।",
+   "en": "One should receive blessings from a boy and have the blessing verses recited, and offer a handful of flowers to complete the vow."
+  },
+  {
+   "n": 55,
+   "sa": "नमस्कारांस्ततः कृत्वा नानाकार्यं प्रकल्पयेत् ।\nएवं व्रतं कृतं येन तस्येप्सितफलं भवेत् ॥",
+   "hi": "फिर नमस्कार करके नाना कार्य करे। जिसने इस प्रकार व्रत किया, उसे मनचाहा फल मिलता है।",
+   "en": "Then, after salutations, one may go about one's many tasks. Whoever keeps the vow thus obtains the fruit desired."
+  },
+  {
+   "n": 56,
+   "sa": "यो नित्यं श्रद्धया सार्द्धं पूजां चैव स्वशक्तितः ।\nकुर्य्यात्तव गणेशान सर्वकामफलाप्तये ॥",
+   "hi": "हे गणेशान, जो सब कामनाओं के फल के लिए नित्य श्रद्धा से अपनी शक्ति के अनुसार तुम्हारी पूजा करे,",
+   "en": "Lord of ganas, whoever worships you daily with faith, as far as he is able, to gain the fruit of all wishes,"
+  },
+  {
+   "n": 57,
+   "sa": "सिन्दूरैश्चन्दनैश्चैव तण्डुलैः केतकैस्तथा ।\nउपचारैरनेकैश्च पूजयेत्त्वां गणेश्वरम् ॥",
+   "hi": "वह सिंदूर, चंदन, अक्षत, केतकी और अनेक उपचारों से तुम गणेश्वर की पूजा करे।",
+   "en": "let him worship you, lord of ganas, with sindoor, sandal paste, unbroken rice, ketaki flowers and many offerings."
+  },
+  {
+   "n": 58,
+   "sa": "एवं त्वां पूजयेयुर्ये भक्त्या नानोपचारतः ।\nतेषां सिद्धिर्भवेन्नित्यं विघ्ननाशो भवेदिह ॥",
+   "hi": "जो इस प्रकार भक्ति से नाना उपचारों द्वारा तुम्हारी पूजा करेंगे, उन्हें सदा सिद्धि मिलेगी और यहाँ विघ्नों का नाश होगा।",
+   "en": "Those who worship you thus with devotion and many offerings shall always succeed, and their obstacles here shall be destroyed."
+  },
+  {
+   "n": 59,
+   "sa": "सर्वैर्वर्णैः प्रकर्त्तव्या स्त्रीभिश्चैव विशेषतः ।\nउदयाभिमुखैश्चैव राजभिश्च विशेषतः ॥",
+   "hi": "सब वर्णों को, विशेषकर स्त्रियों को, और उन्नति चाहने वालों तथा विशेषकर राजाओं को यह (पूजा) करनी चाहिए।",
+   "en": "People of every class should do this, women especially, and those seeking advancement, kings above all."
+  },
+  {
+   "n": 60,
+   "sa": "यं यं कामयते यो वै तं तमाप्नोति निश्चितम् ।\nअतः कामयमानेन तेन सेव्यः सदा भवान् ॥",
+   "hi": "जो जो चाहता है, वह वह निश्चय पाता है; इसलिए कामना करने वाले को सदा आपकी सेवा करनी चाहिए।",
+   "en": "Whatever one desires, that one surely obtains; so anyone with a wish should always serve you."
+  },
+  {
+   "n": 61,
+   "sa": "शिवेनैवं तदा प्रोक्तं गणेशाय महात्मने ।\nतदानीं दैवतैश्चैव सर्वैश्च ऋषिसत्तमैः ॥",
+   "hi": "शिव ने तब महात्मा गणेश से ऐसा कहा; तब सब देवताओं और श्रेष्ठ ऋषियों ने,",
+   "en": "Thus did Shiva speak then to the great-souled Ganesha; and then all the gods and the best of sages,",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 62,
+   "sa": "तथेत्युक्त्वा तु तैःसर्वैर्गणैः शम्भुप्रियैर्मुने ।\nपूजितो हि गणाधीशो विधिना परमेण सः ॥",
+   "hi": "और शम्भु के प्रिय सब गणों ने, हे मुनि, \"ऐसा ही हो\" कहकर उस गणाधीश की परम विधि से पूजा की।",
+   "en": "and all the ganas dear to Shambhu, O sage, said \"So be it\" and worshipped the lord of ganas with the highest rites."
+  },
+  {
+   "n": 63,
+   "sa": "ततश्चैव गणाः सर्वे प्रणेमुस्ते गणेश्वरम् ।\nसमानर्चुर्विशेषेण नानावस्तुभिरादरात् ॥",
+   "hi": "फिर सब गणों ने गणेश्वर को प्रणाम किया और आदरपूर्वक नाना वस्तुओं से विशेष रूप से उनकी अर्चना की।",
+   "en": "Then all the ganas bowed to the lord of ganas and reverently worshipped him with special care and many offerings."
+  },
+  {
+   "n": 64,
+   "sa": "गिरिजायास्समुत्पन्नो यश्च हर्षो मुनीश्वर ।\nचतुर्भिर्वदनैर्वै तमवर्ण्यं च कथं ब्रुवे ॥",
+   "hi": "हे मुनीश्वर, गिरिजा को जो हर्ष हुआ, वह अवर्णनीय है; अपने चार मुखों से भी मैं उसे कैसे कहूँ?",
+   "en": "O chief of sages, the joy that rose in Girija is beyond words; how could I tell it even with my four mouths?"
+  },
+  {
+   "n": 65,
+   "sa": "देवदुन्दुभयो नेदुर्ननृतुश्चाप्सरोगणाः ।\nजगुर्गन्धर्वमुख्याश्च पुष्पवर्षं पपात ह ॥",
+   "hi": "देवताओं की दुंदुभियाँ बजीं, अप्सराओं के समूह नाचे, प्रमुख गंधर्व गाने लगे और फूलों की वर्षा हुई।",
+   "en": "The drums of the gods resounded, the Apsaras danced, the chief Gandharvas sang and a rain of flowers fell."
+  },
+  {
+   "n": 66,
+   "sa": "जगत्स्वास्थ्यं तदा प्राप गणाधीशे प्रतिष्ठिते ।\nमहोत्सवो महानासीत्सर्वं दुःखं क्षयं गतम् ॥",
+   "hi": "गणाधीश के प्रतिष्ठित होने पर जगत में शांति हुई; महान उत्सव हुआ और सारा दुःख मिट गया।",
+   "en": "When the lord of ganas was established, the world was at peace; there was a great festival and all sorrow ended."
+  },
+  {
+   "n": 67,
+   "sa": "शिवाशिवौ च मोदेतां विशेषेणाति नारद ।\nआसीत्सुमङ्गलं भूरि सर्वत्र सुखदायकम् ॥",
+   "hi": "हे नारद, शिव और शिवा विशेष रूप से अत्यंत आनंदित हुए; सब ओर सुख देने वाला बहुत बड़ा मंगल हुआ।",
+   "en": "O Narada, Shiva and his consort rejoiced exceedingly; great auspiciousness spread everywhere, bringing happiness to all."
+  },
+  {
+   "n": 68,
+   "sa": "ततो देवगणाः सर्वे ऋषीणां च गणास्तथा ।\nसमागताश्च ये तत्र जग्मुस्ते तु शिवाज्ञया ॥",
+   "hi": "फिर वहाँ आए हुए सब देवगण और ऋषियों के समूह शिव की आज्ञा से चले गए।",
+   "en": "Then all the hosts of gods and bands of sages who had come there departed at Shiva's leave."
+  },
+  {
+   "n": 69,
+   "sa": "प्रशंसन्तः शिवां तत्र गणेशं च पुनः पुनः ।\nशिवं चैव तथा स्तुत्वा कीदृशं युद्धमेव च ॥",
+   "hi": "वे बार-बार शिवा और गणेश की प्रशंसा करते, और शिव की स्तुति करते हुए कहते जाते थे कि कैसा युद्ध हुआ!",
+   "en": "They went praising Shiva's consort and Ganesha again and again, extolling Shiva, and marvelling at what a battle it had been."
+  },
+  {
+   "n": 70,
+   "sa": "यदा सा गिरिजा देवी कोपहीना बभूव ह ।\nशिवोऽपि गिरिजां तत्र पूर्ववत्सम्प्रपद्य ताम् ॥",
+   "hi": "जब देवी गिरिजा क्रोध से रहित हो गईं, तब शिव भी पहले की भाँति गिरिजा के साथ होकर,",
+   "en": "When Goddess Girija was free of anger, Shiva too, united with her as before,"
+  },
+  {
+   "n": 71,
+   "sa": "चकार विविधं सौख्यं लोकानां हितकाम्यया ।\nस्वात्मारामोऽपि परमो भक्तकार्योद्यतः सदा ॥",
+   "hi": "लोकों के हित की इच्छा से नाना प्रकार का सुख करने लगे; वे परम और आत्माराम होकर भी सदा भक्तों का कार्य करने को तत्पर रहते हैं।",
+   "en": "brought about many kinds of happiness for the good of the worlds; supreme and content in himself, he is yet always ready to act for his devotees."
+  },
+  {
+   "n": 72,
+   "sa": "विष्णुश्च शिवमापृच्छ्य ब्रह्माहं तं तथैव हि ।\nआगच्छाव स्वधामं च शिवौ संसेव्य भक्तितः ॥",
+   "hi": "विष्णु और मैं ब्रह्मा भी शिव से विदा लेकर, शिव-शिवा की भक्तिपूर्वक सेवा करके अपने धाम आ गए।",
+   "en": "Vishnu and I, Brahma, took leave of Shiva and, having devotedly served Shiva and his consort, returned to our own abodes."
+  },
+  {
+   "n": 73,
+   "sa": "नारद त्वं च भगवन्सङ्गीय शिवयोर्यशः ।\nआगमो भवनं स्वं च शिवौ पृष्ट्वा मुनीश्वर ॥",
+   "hi": "हे भगवन् नारद मुनीश्वर, तुम भी शिव-शिवा का यश गाते हुए, उनसे पूछकर अपने भवन लौट आए।",
+   "en": "And you, revered Narada, chief of sages, singing the glory of Shiva and his consort, took their leave and returned to your own dwelling."
+  },
+  {
+   "n": 74,
+   "sa": "एतत्ते सर्वमाख्यातं मया वै शिवयोर्यशः ।\nभवत्पृष्टेन विघ्नेशयशः सम्मिश्रमादरात् ॥",
+   "hi": "तुम्हारे पूछने पर मैंने आदरपूर्वक शिव-शिवा का यह सारा यश, विघ्नेश के यश के साथ मिलाकर, तुम्हें सुनाया।",
+   "en": "At your asking I have reverently told you all this glory of Shiva and his consort, together with the glory of the lord of obstacles."
+  },
+  {
+   "n": 75,
+   "sa": "इदं सुमङ्गलाख्यानं यः श‍ृणोति सुसंयतः ।\nसर्वमङ्गलसंयुक्तः स भवेन्मङ्गलालयः ॥",
+   "hi": "जो संयमी होकर यह परम मंगल आख्यान सुनता है, वह सब मंगलों से युक्त और मंगल का धाम हो जाता है।",
+   "en": "Whoever listens with restraint to this most auspicious tale is endowed with every blessing and becomes a home of auspiciousness."
+  },
+  {
+   "n": 76,
+   "sa": "अपुत्रो लभते पुत्रं निर्धनो लभते धनम् ।\nभार्यार्थी लभते भार्यां प्रजार्थी लभते प्रजाम् ॥",
+   "hi": "पुत्रहीन को पुत्र मिलता है, निर्धन को धन; पत्नी चाहने वाले को पत्नी मिलती है, संतान चाहने वाले को संतान।",
+   "en": "The childless gains a son, the poor gains wealth; one seeking a wife gains a wife, one seeking offspring gains offspring."
+  },
+  {
+   "n": 77,
+   "sa": "आरोग्यं लभते रोगी सौभाग्यं दुर्भगो लभेत् ।\nनष्टपुत्रं नष्टधनं प्रोषिता च पतिं लभेत् ।\nशोकाविष्टः शोकहीनः स भवेन्नात्र संशयः ॥",
+   "hi": "रोगी को आरोग्य मिलता है, अभागे को सौभाग्य; खोया पुत्र, खोया धन और परदेश गई स्त्री को पति मिल जाता है; शोक में डूबा व्यक्ति शोक से मुक्त हो जाता है, इसमें संशय नहीं।",
+   "en": "The sick gains health, the unfortunate good fortune; a lost son, lost wealth, and for a woman whose husband is away, her husband, are regained; the grief-stricken is freed from grief, without doubt."
+  },
+  {
+   "n": 78,
+   "sa": "इदं गाणेशमाख्यानं यस्य गेहे च तिष्ठति\nसदा मङ्गलसंयुक्तः स भवेन्नात्र संशयः ॥",
+   "hi": "यह गणेश-आख्यान जिसके घर में रहता है, वह सदा मंगल से युक्त रहता है, इसमें संशय नहीं।",
+   "en": "Whoever keeps this story of Ganesha in his home is ever blessed with auspiciousness, without doubt."
+  },
+  {
+   "n": 79,
+   "sa": "यात्राकाले च पुण्याहे यः श‍ृणोति समाहितः ।\nसर्वाभीष्टं स लभते श्रीगणेशप्रसादतः ॥",
+   "hi": "जो यात्रा के समय और पुण्य दिन में एकाग्र होकर इसे सुनता है, वह श्रीगणेश की कृपा से सब अभीष्ट पाता है।",
+   "en": "Whoever hears it attentively at the start of a journey or on a holy day obtains all he desires by the grace of Shri Ganesha."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
