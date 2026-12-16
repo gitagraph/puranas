@@ -1,0 +1,606 @@
+{
+ "chapter": 33,
+ "title_sa": "पशुपतिव्रतविधानवर्णनम्",
+ "title_hi": "पाशुपत व्रत की विधि",
+ "title_en": "The Rite of the Pashupata Vow",
+ "summary_hi": "वायु अथर्वशिरस में कहे गए पाशुपत व्रत का रहस्य बताते हैं: चैत्र पूर्णिमा पर, शिव के किसी पवित्र स्थान में, त्रयोदशी को गुरु की अनुमति लेकर, श्वेत वस्त्र, यज्ञोपवीत और माला धारण करके, जीवन भर या बारह वर्ष से एक दिन तक की अवधि का संकल्प। फिर विरजा-होम में पृथ्वी से शिव-तत्त्व तक सब तत्त्वों की शुद्धि, चतुर्दशी को उपवास, पूर्णिमा को होम की भस्म का संग्रह, जटा या मुंडन, (लज्जा न हो तो) दिगंबर या गेरुआ, छाल या मृगचर्म, दंड और मेखला, \"अग्निरिति\" आदि छह मंत्रों से सारे शरीर पर भस्म और त्रिपुंड्र, और तीनों संध्याओं में शिव-योग। फिर अष्टदल कमल पर स्फटिक लिंग की पंचमुख रूप से पूजा: पंचगव्य से स्नान, चंदन, बिल्व, कमल, नीलकमल (हज़ार या एक सौ आठ), हर मुख के लिए अलग धूप, पाँच आवरणों की पूजा, नैवेद्य, आरती, व्योमेश स्तव और पंचाक्षरी जप। व्रती ब्रह्मचर्य, भूमि-शयन, उपवास, क्षमा, दान, दया, सत्य और अहिंसा का पालन करे। हर महीने के लिए अलग रत्न का लिंग (वैशाख में हीरा, ज्येष्ठ में पन्ना आदि), न मिले तो सोना, चाँदी, ताँबा, पत्थर या मिट्टी। व्रत-समाप्ति का मंत्र, और आजीवन व्रती नैष्ठिक, अत्याश्रमी, महापाशुपत कहलाता है। अंत में भस्म की महिमा: वह रुद्र-अग्नि का वीर्य है, पाप और भूत-प्रेत दूर करती है, और शैवों का परम अस्त्र है।",
+ "summary_en": "Vayu reveals the secret of the Pashupata vow taught in the Atharvashiras: on the full moon of Chaitra, in a place sacred to Shiva, beginning on the thirteenth day with the teacher's leave, wearing white clothes, thread and garland, one resolves on a span from a lifetime or twelve years down to a single day. Then the Viraja offering purifies all the principles from earth to the Shiva principle; one fasts on the fourteenth and gathers the ash of the fire on the full moon; one wears matted hair or a shaven head, goes naked if free of shame, or in ochre, bark or deerskin, with staff and girdle, smears ash over the whole body with the six mantras beginning \"Agni is ash\", draws the triple mark and practises the yoga of Shiva at the three twilights. A crystal linga on an eight-petalled lotus is worshipped in its five-faced form: bathed with the five products of the cow, anointed with sandal, offered bilva leaves, lotuses and blue lilies by the thousand or the hundred and eight, with a different incense for each face, the five surrounding circles, food, lamps, the hymn to the Lord of the sky and the five-syllable mantra. The votary keeps chastity, sleeps on the ground, fasts, and practises patience, giving, compassion, truth and non-violence. Each month calls for a linga of a different gem, diamond in Vaishakha, emerald in Jyeshtha and so on, or else gold, silver, copper, stone or clay. The vow is closed with a set formula, and one who keeps it for life is called a lifelong votary, beyond the stages of life, a great Pashupata. Last comes the glory of ash: it is the seed-power of Rudra's fire, it drives away sin, ghosts and disease, and it is the supreme weapon of the Shaivas.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "भगवञ्छ्रोतुमिच्छामो व्रतं पाशुपतं परम् ।\nब्रह्मादयोऽपि यत्कृत्वा सर्वे पाशुपताः स्मृताः ॥",
+   "hi": "हे भगवन्, हम परम पाशुपत व्रत सुनना चाहते हैं, जिसे करके ब्रह्मा आदि भी सब पाशुपत माने गए हैं।",
+   "en": "Lord, we wish to hear of the supreme Pashupata vow, by keeping which even Brahma and the others are all counted as Pashupatas.",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The seers said"
+  },
+  {
+   "n": 2,
+   "sa": "रहस्यं वः प्रवक्ष्यामि सर्वपापनिकृन्तनम् ।\nव्रतं पाशुपतं श्रौतमथर्वशिरसि श्रुतम् ॥",
+   "hi": "मैं आपको सब पापों को काटने वाला रहस्य, अथर्वशिरस में सुना गया श्रौत पाशुपत व्रत कहूँगा।",
+   "en": "I shall tell you a secret that cuts away all sin: the Vedic Pashupata vow, heard in the Atharvashiras.",
+   "speaker_sa": "वायुरुवाच",
+   "speaker_hi": "वायु ने कहा",
+   "speaker_en": "Vayu said"
+  },
+  {
+   "n": 3,
+   "sa": "कालश्चैत्री पौर्णमासी देशः शिवपरिग्रहः ।\nक्षेत्रारामाद्यरण्यं वा प्रशस्तः शुभलक्षणः ॥",
+   "hi": "समय चैत्र की पूर्णिमा है, स्थान शिव का (कोई पवित्र) स्थान, क्षेत्र, उद्यान आदि या वन, (जो) प्रशंसित और शुभ लक्षणों वाला हो।",
+   "en": "The time is the full moon of Chaitra; the place, one sacred to Shiva, a holy field, a garden or a forest, praised and bearing auspicious marks."
+  },
+  {
+   "n": 4,
+   "sa": "तत्र पूर्वं त्रयोदश्यां सुस्नातः सुकृताह्निकः ।\nअनुज्ञाप्य स्वमाचार्यं सम्पूज्य प्रणिपत्य च ॥",
+   "hi": "वहाँ पहले त्रयोदशी को भली प्रकार स्नान करके, दैनिक कर्म करके, अपने आचार्य से अनुमति लेकर, (उनकी) पूजा और प्रणाम करके,",
+   "en": "There, first, on the thirteenth day, bathing well and doing one's daily rites, taking leave of one's teacher, worshipping him and bowing,"
+  },
+  {
+   "n": 5,
+   "sa": "पूजां वैशेषिकीं कृत्वा शुक्लाम्बरधरः स्वयम् ।\nशुक्लयज्ञोपवीती च शुक्लमाल्यानुलेपनः ॥",
+   "hi": "विशेष पूजा करके, स्वयं श्वेत वस्त्र धारण किए, श्वेत यज्ञोपवीत पहने, श्वेत माला और लेप वाला (होकर),",
+   "en": "and performing a special worship, wearing white garments oneself, with a white sacred thread, white garland and white unguent,"
+  },
+  {
+   "n": 6,
+   "sa": "दर्भासने समासीनो दर्भमुष्टिं प्रगृह्य च ।\nप्राणायामत्रयं कृत्वा प्राङ्मुखो वाप्युदङ्मुखः ।\nध्यात्वा देवं च देवीं च तद्विज्ञापनवर्त्मना ॥",
+   "hi": "दर्भ के आसन पर बैठकर, मुट्ठी भर दर्भ लेकर, तीन प्राणायाम करके, पूर्व या उत्तर की ओर मुख करके, देव और देवी का ध्यान करके, उनसे निवेदन के मार्ग से,",
+   "en": "sitting on a seat of darbha grass and holding a handful of it, doing three rounds of breath control, facing east or north, meditating on the God and the Goddess and announcing it to them,"
+  },
+  {
+   "n": 7,
+   "sa": "व्रतमेतत्करोमीति भवेत्सङ्कल्प्य दीक्षितः ।\nयावच्छरीरपातं वा द्वादशाब्दमथापि वा ॥",
+   "hi": "\"मैं यह व्रत करता हूँ\", ऐसा संकल्प करके दीक्षित हो; शरीर गिरने तक, या बारह वर्ष,",
+   "en": "one should be consecrated, resolving, \"I undertake this vow\", for as long as the body lasts, or for twelve years,"
+  },
+  {
+   "n": 8,
+   "sa": "तदर्धं वा तदर्धं वा मासद्वादशकं तु वा ।\nतदर्धं वा तदर्धं वा मासमेकमथापि वा ॥",
+   "hi": "या उसका आधा, या उसका आधा, या बारह महीने, या उसका आधा, या उसका आधा, या एक महीना,",
+   "en": "or half that, or half that again, or twelve months, or half that, or half that again, or one month,"
+  },
+  {
+   "n": 9,
+   "sa": "दिनद्वादशकं वाथ दिनषट्कमथापि वा ।\nतदर्धं दिनमेकं वा व्रतसङ्कल्पनावधि ॥",
+   "hi": "या बारह दिन, या छह दिन, या उसका आधा, या एक दिन, (यह) व्रत के संकल्प की अवधि है।",
+   "en": "or twelve days, or six days, or half that, or a single day: these are the spans for which the vow may be resolved."
+  },
+  {
+   "n": 10,
+   "sa": "अग्निमाधाय विधिवद्विरजाहोमकारणात् ।\nहुत्वाज्येन समिद्भिश्च चरुणा च यथाक्रमम् ॥",
+   "hi": "विरजा-होम के लिए विधिपूर्वक अग्नि स्थापित करके, क्रम से घी, समिधाओं और चरु से होम करके,",
+   "en": "Kindling the fire duly for the Viraja offering, offering ghee, kindling sticks and cooked rice in order,"
+  },
+  {
+   "n": 11,
+   "sa": "पूर्णामापूर्य तां भूयस्तत्त्वानां शुद्धिमुद्दिशन् ।\nजुहुयान्मूलमन्त्रेण तैरेव समिदादिभिः ॥",
+   "hi": "पूर्णाहुति देकर, फिर तत्त्वों की शुद्धि के उद्देश्य से उन्हीं समिधा आदि से मूल मंत्र से होम करे,",
+   "en": "and making the full oblation, one should then, intending the purification of the principles, offer again with the root mantra, using the same kindling and the rest,"
+  },
+  {
+   "n": 12,
+   "sa": "तत्त्वान्येतानि मद्देहे शुद्ध्यन्तामित्यनुस्मरन् ।\nपञ्चभूतानि तन्मात्राः पञ्चकर्मेन्द्रियाणि च ॥",
+   "hi": "\"ये तत्त्व मेरे शरीर में शुद्ध हों\", ऐसा स्मरण करते हुए: पाँच भूत, तन्मात्राएँ, पाँच कर्मेंद्रियाँ,",
+   "en": "remembering, \"May these principles in my body be purified\": the five elements, the subtle elements, the five organs of action,"
+  },
+  {
+   "n": 13,
+   "sa": "ज्ञानकर्मविभेदेन पञ्चकर्मविभागशः ।\nत्वगादिधातवः सप्त पञ्च प्राणादिवायवः ॥",
+   "hi": "ज्ञान और कर्म के भेद से पाँच-पाँच के विभाग, त्वचा आदि सात धातुएँ, प्राण आदि पाँच वायु,",
+   "en": "in groups of five divided as knowledge and action, the seven tissues beginning with skin, the five breaths beginning with prana,"
+  },
+  {
+   "n": 14,
+   "sa": "मनोबुद्धिरहङ्ख्यातिर्गुणाः प्रकृतिपूरुषौ ।\nरागो विद्याकले चैव नियतिः काल एव च ॥",
+   "hi": "मन, बुद्धि, अहंकार, ख्याति, गुण, प्रकृति और पुरुष, राग, विद्या, कला, नियति और काल,",
+   "en": "mind, intellect, ego, discernment, the qualities, nature and spirit, attachment, limited knowledge, limited agency, fixity and time,"
+  },
+  {
+   "n": 15,
+   "sa": "माया च शुद्धिविद्या च महेश्वरसदाशिवौ ।\nशक्तिश्च शिवतत्त्वं च तत्त्वानि क्रमशो विदुः ॥",
+   "hi": "माया, शुद्ध विद्या, महेश्वर, सदाशिव, शक्ति और शिव-तत्त्व, (इन्हें) क्रम से तत्त्व जानते हैं।",
+   "en": "Maya, pure knowledge, Maheshvara, Sadashiva, Shakti and the Shiva principle: these are known in order as the principles."
+  },
+  {
+   "n": 16,
+   "sa": "मन्त्रैस्तु विरजैर्हुत्वा होतासौ विरजा भवेत् ।\nशिवानुग्रहमासाद्य ज्ञानवान्स हि जायते ॥",
+   "hi": "विरजा मंत्रों से होम करके यह होता विरजा (रज-रहित) हो जाता है; शिव का अनुग्रह पाकर वह ज्ञानवान हो जाता है।",
+   "en": "Having offered with the Viraja mantras, the offerer becomes free of passion; receiving Shiva's grace, he becomes a knower."
+  },
+  {
+   "n": 17,
+   "sa": "अथ गोमयमादाय पिण्डीकृत्याभिमन्त्र्य च ।\nविन्यस्याग्नौ च सम्प्रोक्ष्य दिने तस्मिन्हविष्यभुक् ॥",
+   "hi": "फिर गोबर लेकर पिंड बनाकर, अभिमंत्रित करके, अग्नि में रखकर, प्रोक्षण करके, उस दिन हविष्य खाने वाला (रहे)।",
+   "en": "Then, taking cow dung, shaping it into balls, consecrating them, placing them in the fire and sprinkling them, one should eat only sacrificial food that day."
+  },
+  {
+   "n": 18,
+   "sa": "प्रभाते तु चतुर्दश्यां कृत्वा सर्वं पुरोदितम् ।\nदिने तस्मिन्निराहारः कालं शेषं समापयेत् ॥",
+   "hi": "और चतुर्दशी के प्रभात में पहले कहा गया सब करके, उस दिन निराहार रहकर शेष समय बिताए।",
+   "en": "And at dawn on the fourteenth, doing everything as described before, one should fast that day and pass the rest of the time so."
+  },
+  {
+   "n": 19,
+   "sa": "प्रातः पर्वणि चाप्येवं कृत्वा होमावसानतः ।\nउपसंहृत्य रुद्राग्निं गृह्णीयाद्भस्म यत्नतः ॥",
+   "hi": "और पर्व (पूर्णिमा) के प्रातः भी ऐसे ही करके, होम के अंत में रुद्र-अग्नि को समेटकर यत्न से भस्म ले।",
+   "en": "And on the morning of the full moon, doing likewise, at the end of the offering one should withdraw the fire of Rudra and carefully gather its ash."
+  },
+  {
+   "n": 20,
+   "sa": "ततश्च जटिलो मुण्डी शिखैकजट एव वा ।\nभूत्वा स्नात्वा ततो वीतलज्जश्चेत्स्याद्दिगम्बरः ॥",
+   "hi": "फिर जटाधारी, मुंडित, या केवल एक शिखा-जटा वाला होकर, स्नान करके, फिर यदि लज्जा-रहित हो तो दिगंबर (रहे),",
+   "en": "Then, with matted hair, or shaven, or with a single lock, having bathed, one may go naked if free of shame,"
+  },
+  {
+   "n": 21,
+   "sa": "अपि काषायवसनश्चर्मचीराम्बरोऽथ वा ।\nएकाम्बरो वल्कली वा भवेद्दण्डी च मेखली ॥",
+   "hi": "या गेरुए वस्त्र वाला, या चमड़े या चीर का वस्त्र पहने, या एक वस्त्र वाला, या छाल पहने, और दंड और मेखला धारण किए (हो)।",
+   "en": "or wear ochre robes, or garments of hide or rags, or a single cloth, or bark, and carry a staff and wear a girdle."
+  },
+  {
+   "n": 22,
+   "sa": "प्रक्षाल्य चरणौ पश्चाद् द्विराचम्यात्मनस्तनुम् ।\nसङ्कुलीकृत्य तद्भस्म विरजानलसम्भवम् ॥",
+   "hi": "फिर पैर धोकर, दो बार आचमन करके, विरजा-अग्नि से उत्पन्न उस भस्म को अपने शरीर पर मलकर,",
+   "en": "Then, washing the feet and sipping water twice, rubbing on one's body the ash born of the Viraja fire,"
+  },
+  {
+   "n": 23,
+   "sa": "अग्निरित्यादिभिर्मन्त्रैः षड्भिराथर्वणैः क्रमात् ।\nविमृज्याङ्गानि मूर्द्धादिचरणान्तानि तैः स्पृशेत् ॥",
+   "hi": "अथर्व वेद के \"अग्निरिति\" आदि छह मंत्रों से क्रम से अंगों को पोंछकर, उनसे सिर से पैरों तक (अंगों का) स्पर्श करे।",
+   "en": "wiping the limbs in order with the six Atharvan mantras beginning \"Agni is ash\", one should touch them with it from head to feet."
+  },
+  {
+   "n": 24,
+   "sa": "ततस्तेन क्रमेणैव समुद्धृत्य च भस्मना ।\nसर्वाङ्गोद्धूलनं कुर्यात्प्रणवेन शिवेन वा ॥",
+   "hi": "फिर उसी क्रम से भस्म लेकर प्रणव या शिव (मंत्र) से सारे अंगों पर भस्म लगाए।",
+   "en": "Then, taking ash in the same order, one should smear it over the whole body with Om or with the Shiva mantra."
+  },
+  {
+   "n": 25,
+   "sa": "ततस्त्रिपुण्ड्रं रचयेत्त्रियायुषसमाह्वयम् ।\nशिवभावं समागम्य शिवयोगमथाचरेत् ॥",
+   "hi": "फिर त्र्यायुष नाम का त्रिपुंड्र बनाए; शिव-भाव को प्राप्त होकर फिर शिव-योग करे।",
+   "en": "Then one should draw the triple line called Tryayusha; attaining the sense of being Shiva, one should then practise the yoga of Shiva."
+  },
+  {
+   "n": 26,
+   "sa": "कुर्यात् त्रिसन्ध्यमप्येवमेतत्पाशुपतं व्रतम् ।\nभुक्तिमुक्तिप्रदं चैतत्पशुत्वं विनिवर्तयेत् ॥",
+   "hi": "तीनों संध्याओं में भी ऐसे ही यह पाशुपत व्रत करे; यह भोग और मोक्ष देने वाला है और पशुत्व को दूर करता है।",
+   "en": "One should keep this Pashupata vow thus at the three twilights too; it grants enjoyment and liberation and removes the state of the bound soul."
+  },
+  {
+   "n": 27,
+   "sa": "तत्पशुत्वं परित्यज्य कृत्वा पाशुपतं व्रतम् ।\nपूजनीयो महादेवो लिङ्गमूर्तिः सनातनः ॥",
+   "hi": "उस पशुत्व को छोड़कर, पाशुपत व्रत करके, लिंग-मूर्ति सनातन महादेव की पूजा करनी चाहिए।",
+   "en": "Giving up that bound state and keeping the Pashupata vow, one should worship the eternal Mahadeva in the form of the linga."
+  },
+  {
+   "n": 28,
+   "sa": "पद्ममष्टदलं हैमं नवरत्नैरलङ्कृतम् ।\nकर्णिकाकेशरोपेतमासनं परिकल्पयेत् ॥",
+   "hi": "नौ रत्नों से अलंकृत, कर्णिका और केसरों से युक्त, सोने का अष्टदल कमल आसन के रूप में कल्पित करे।",
+   "en": "One should set out as his seat a golden eight-petalled lotus, adorned with the nine gems, with its seed-head and filaments."
+  },
+  {
+   "n": 29,
+   "sa": "विभवे तदभावे तु रक्तं सितमथापि वा ।\nपद्मं तस्याप्यभावे तु केवलं भावनामयम् ॥",
+   "hi": "यदि सामर्थ्य न हो, तो लाल या श्वेत कमल; उसके भी न होने पर केवल भावना से बना (कमल)।",
+   "en": "If one cannot afford it, a red or white lotus; and if that too is lacking, a lotus made of imagination alone."
+  },
+  {
+   "n": 30,
+   "sa": "तत्पद्मकर्णिकामध्ये कृत्वा लिङ्गं कनीयसम् ।\nस्फीटिकं पीठिकोपेतं पूजयेद्विधिवत्क्रमात् ॥",
+   "hi": "उस कमल की कर्णिका के बीच पीठिका सहित छोटा स्फटिक लिंग रखकर विधिपूर्वक क्रम से पूजा करे।",
+   "en": "In the middle of the lotus's seed-head one should place a small crystal linga on its pedestal and worship it duly, in order."
+  },
+  {
+   "n": 31,
+   "sa": "प्रतिष्ठाप्य विधानेन तल्लिङ्गं कृतशोधनम् ।\nपरिकल्प्यासनं मूर्तिं पञ्चवक्त्रप्रकारतः ॥",
+   "hi": "विधि से उस शुद्ध किए लिंग की प्रतिष्ठा करके, आसन और पंचमुख प्रकार से मूर्ति की कल्पना करके,",
+   "en": "Installing that cleansed linga according to the rite, imagining the seat and the form in its five-faced aspect,"
+  },
+  {
+   "n": 32,
+   "sa": "पञ्चगव्यादिभिः पूर्णैर्यथाविभवसम्भृतैः ।\nस्नापयेत्कलशैः पूर्णैरष्टापदसमुद्भवैः ॥",
+   "hi": "सामर्थ्य के अनुसार जुटाए पंचगव्य आदि से भरे, सोने से बने भरे कलशों से स्नान कराए।",
+   "en": "one should bathe it with full golden pots filled with the five products of the cow and the like, gathered according to one's means."
+  },
+  {
+   "n": 33,
+   "sa": "गन्धद्रव्यैः सकर्पूरैश्चन्दनाद्यैः सकुङ्कुमैः ।\nसवेदिकं समालिप्य लिङ्गं भूषणभूषितम् ॥",
+   "hi": "कपूर सहित, कुंकुम सहित चंदन आदि सुगंधित द्रव्यों से वेदी सहित लिंग का लेप करके, आभूषणों से भूषित करके,",
+   "en": "Anointing the linga and its altar with fragrant substances, sandal and the like with camphor and saffron, and adorning it with ornaments,"
+  },
+  {
+   "n": 34,
+   "sa": "बिल्वपत्रैश्च पद्मैश्च रक्तैः श्वेतैस्तथोत्पलैः ।\nनीलोत्पलैस्तथान्यैश्च पुष्पैस्तैस्तैस्सुगन्धिभिः ॥",
+   "hi": "बिल्व-पत्रों, लाल और श्वेत कमलों, उत्पलों, नीलकमलों और दूसरे सुगंधित फूलों से,",
+   "en": "with bilva leaves, red and white lotuses and water lilies, blue lotuses and other fragrant flowers,"
+  },
+  {
+   "n": 35,
+   "sa": "पुण्यैः प्रशस्तैः पत्रैश्च चित्रैर्दूर्वाक्षतादिभिः ।\nसमभ्यर्च्य यथालाभं महापूजाविधानतः ॥",
+   "hi": "पवित्र, प्रशंसित पत्तों, विचित्र दूब, अक्षत आदि से, जो मिले, (उससे) महापूजा की विधि से पूजा करके,",
+   "en": "with holy and approved leaves, many-coloured durva grass, unbroken rice and the like, whatever is at hand, worshipping it by the rite of the great worship,"
+  },
+  {
+   "n": 36,
+   "sa": "धूपं दीपं तथा चापि नैवेद्यं च समादिशेत् ।\nनिवेदयित्वा विभवे कल्याणं च समाचरेत् ॥",
+   "hi": "धूप, दीप और नैवेद्य भी दे; सामर्थ्य हो तो निवेदन करके कल्याण (उत्सव) भी करे।",
+   "en": "one should offer incense, lamps and food; and, if one has the means, after offering, hold a festive celebration too."
+  },
+  {
+   "n": 37,
+   "sa": "इष्टानि च विशिष्टानि न्यायेनोपार्जितानि च ।\nसर्वद्रव्याणि देयानि व्रते तस्मिन्विशेषतः ॥",
+   "hi": "प्रिय, विशेष और न्याय से कमाए गए सब द्रव्य उस व्रत में विशेष रूप से देने चाहिए।",
+   "en": "All things that are dear, excellent and honestly earned should be offered especially in that vow."
+  },
+  {
+   "n": 38,
+   "sa": "श्रीपत्रोत्पलपद्मानां सङ्ख्या साहस्रिकी मता ।\nप्रत्येकमपरा सङ्ख्या शतमष्टोत्तरं द्विजाः ॥",
+   "hi": "बिल्व-पत्रों, उत्पलों और कमलों की संख्या हज़ार मानी गई है; हे द्विजो, दूसरी संख्या प्रत्येक की एक सौ आठ (है)।",
+   "en": "The number of bilva leaves, water lilies and lotuses is held to be a thousand; the other count, twice-born ones, is a hundred and eight of each."
+  },
+  {
+   "n": 39,
+   "sa": "तत्रापि च विशेषेण न त्यजेद्बिल्वपत्रकम् ।\nहैममेकं परं प्राहुः पद्मं पद्मसहस्रकात् ॥",
+   "hi": "उनमें भी विशेष रूप से बिल्व-पत्र न छोड़े; एक सोने का कमल हज़ार कमलों से श्रेष्ठ कहा गया है।",
+   "en": "Even among these, one should above all not leave out the bilva leaf; a single golden lotus is said to surpass a thousand lotuses."
+  },
+  {
+   "n": 40,
+   "sa": "नीलोत्पलादिष्वप्येतत्समानं बिल्बपत्रकैः ।\nपुष्पान्तरे न नियमो यथालाभं निवेदयेत् ॥",
+   "hi": "नीलकमल आदि में भी यही (नियम) बिल्व-पत्रों के समान है; दूसरे फूलों में नियम नहीं है, जो मिले वह अर्पित करे।",
+   "en": "The same holds for blue lotuses and the like as for bilva leaves; for other flowers there is no rule; one may offer whatever is available."
+  },
+  {
+   "n": 41,
+   "sa": "अष्टाङ्गमर्घ्यमुत्कृष्टं धूपालेपौ विशेषतः ।\nचन्दनं वामदेवाख्ये हरितालं च पौरुषे ॥",
+   "hi": "आठ अंगों वाला अर्घ्य उत्तम है, और विशेष रूप से धूप और लेप; वामदेव (मुख) पर चंदन, तत्पुरुष पर हरताल,",
+   "en": "The eightfold offering of water is best, and above all incense and unguent: sandal for the face called Vamadeva, orpiment for Tatpurusha,"
+  },
+  {
+   "n": 42,
+   "sa": "ईशाने भसितं केचिदालेपनमितीदृशम् ।\nन धूपमिति मन्यन्ते धूपान्तरविधानतः ।\nसितागुरुमघोराख्ये मुखे कृष्णागुरुं पुनः ॥",
+   "hi": "ईशान पर कुछ भस्म, ऐसा लेप (मानते हैं); कुछ दूसरी धूप के विधान से (इसे) धूप नहीं मानते; अघोर मुख पर श्वेत अगरु और फिर काला अगरु,",
+   "en": "and for Ishana some prescribe ash as the unguent; some, following another rule for incense, do not count it as incense; for the Aghora face white aloe wood, and again black aloe wood,"
+  },
+  {
+   "n": 43,
+   "sa": "पौरुषे गुग्गुलं सद्ये सौम्ये सौगन्धिकं मुखे ।\nईशानेऽपि ह्युशीरादि देयाद् धूपं विशेषतः ॥",
+   "hi": "तत्पुरुष पर गुग्गुल, सौम्य सद्योजात मुख पर सौगंधिक, और ईशान पर भी विशेष रूप से उशीर आदि की धूप देनी चाहिए।",
+   "en": "guggulu for Tatpurusha, fragrant saugandhika for the gentle Sadyojata face, and for Ishana especially incense of vetiver and the like."
+  },
+  {
+   "n": 44,
+   "sa": "शर्करामधुकर्पूरकपिलाघृतसंयुतम् ।\nचन्दनागरुकाष्ठाद्यं सामान्यं सम्प्रचक्षते ॥",
+   "hi": "शक्कर, मधु, कपूर, कपिला गाय के घी से युक्त, चंदन, अगरु और लकड़ी आदि (की धूप) को सामान्य कहते हैं।",
+   "en": "Incense of sugar, honey, camphor and ghee from a tawny cow, with sandal, aloe wood and other woods, is called the general kind."
+  },
+  {
+   "n": 45,
+   "sa": "कर्पूरवर्तिराज्याढ्या देया दीपावलिस्ततः ।\nअर्घ्यमाचमनं देयं प्रतिवक्त्रमतः परम् ॥",
+   "hi": "फिर घी से भरी कपूर की बत्तियों की दीपमाला देनी चाहिए; उसके बाद हर मुख को अर्घ्य और आचमन देना चाहिए।",
+   "en": "Then a row of lamps with camphor wicks rich in ghee should be offered; after that, water of honour and water to sip for each face."
+  },
+  {
+   "n": 46,
+   "sa": "प्रथमावरणे पूज्यौ क्रमाद्धेरम्बषण्मुखौ ।\nब्रह्माङ्गानि ततश्चैव प्रथमावरणेऽर्चिते ॥",
+   "hi": "पहले आवरण में क्रम से हेरंब और षण्मुख पूजनीय हैं; और फिर पहले आवरण में ब्रह्म-अंगों की पूजा होने पर,",
+   "en": "In the first circle Heramba and Shanmukha are to be worshipped in order; and then, when the limbs of the Brahman mantras have been worshipped in the first circle,"
+  },
+  {
+   "n": 47,
+   "sa": "द्वितीयावरणे पूज्या विघ्नेशाश्चक्रवर्तिनः ।\nतृतीयावरणे पूज्या भवाद्या अष्टमूर्तयः ॥",
+   "hi": "दूसरे आवरण में विघ्नेश और चक्रवर्ती पूजनीय हैं; तीसरे आवरण में भव आदि आठ मूर्तियाँ पूजनीय हैं,",
+   "en": "in the second circle the lords of obstacles and the sovereigns are to be worshipped; in the third circle the eight forms beginning with Bhava,"
+  },
+  {
+   "n": 48,
+   "sa": "महादेवादयस्तत्र तथैकादशमूर्तयः ।\nचतुर्थावरणे पूज्याः सर्व एव गणेश्वराः ॥",
+   "hi": "और वहाँ महादेव आदि ग्यारह मूर्तियाँ भी; चौथे आवरण में सब गणेश्वर पूजनीय हैं।",
+   "en": "and there too the eleven forms beginning with Mahadeva; in the fourth circle all the lords of the hosts are to be worshipped."
+  },
+  {
+   "n": 49,
+   "sa": "बहिरेव तु पद्मस्य पञ्चमावरणे क्रमात् ।\nदशदिक्पतयः पूज्याः सास्त्राः सानुचरास्तथा ॥",
+   "hi": "और कमल के बाहर ही पाँचवें आवरण में क्रम से अस्त्रों और अनुचरों सहित दस दिक्पाल पूजनीय हैं,",
+   "en": "And outside the lotus, in the fifth circle, the ten guardians of the quarters are to be worshipped in order, with their weapons and attendants,"
+  },
+  {
+   "n": 50,
+   "sa": "ब्रह्मणो मानसाः पुत्राः सर्वेऽपि ज्योतिषां गणाः ।\nसर्वा देव्यश्च देवाश्च सर्वे सर्वे च खेचराः ॥",
+   "hi": "ब्रह्मा के सब मानस पुत्र, ज्योतियों के सब समूह, सब देवियाँ और देवता, और सब आकाशचारी,",
+   "en": "all the mind-born sons of Brahma, all the hosts of lights, all the goddesses and gods, and all the beings that move in the sky,"
+  },
+  {
+   "n": 51,
+   "sa": "पातालवासिनश्चान्ये सर्वे मुनिगणा अपि ।\nयोगिनो हि मखाः सर्वे पतङ्गा मातरस्तथा ॥",
+   "hi": "और दूसरे पाताल-वासी, मुनियों के सब समूह, योगी, सब यज्ञ, पक्षी और वैसे ही मातृकाएँ,",
+   "en": "and others who dwell in the netherworlds, all the hosts of sages, yogis, all the sacrifices, birds and likewise the Mothers,"
+  },
+  {
+   "n": 52,
+   "sa": "क्षेत्रपालाश्च सगणाः सर्वं चैतच्चराचरम् ।\nपूजनीयं शिवप्रीत्या मत्वा शम्भुविभूतिमत् ॥",
+   "hi": "और गणों सहित क्षेत्रपाल, और यह सब चर-अचर, शंभु की विभूति वाला मानकर शिव की प्रसन्नता के लिए पूजनीय है।",
+   "en": "and the guardians of the field with their hosts, and all this moving and unmoving world, regarded as bearing Shambhu's glory, are to be worshipped for Shiva's pleasure."
+  },
+  {
+   "n": 53,
+   "sa": "अथावरणपूजान्ते सम्पूज्य परमेश्वरम् ।\nसाज्यं सव्यजनं हृद्यं हविर्भक्त्या निवेदयेत् ॥",
+   "hi": "फिर आवरणों की पूजा के अंत में परमेश्वर की पूजा करके भक्ति से घी और व्यंजनों सहित मनोहर हवि निवेदित करे।",
+   "en": "Then, at the end of the worship of the circles, having worshipped the Supreme Lord, one should devotedly offer a pleasing oblation with ghee and dishes."
+  },
+  {
+   "n": 54,
+   "sa": "मुखवासादिकं दत्त्वा ताम्बूलं सोपदंशकम् ।\nअलङ्कृत्य च भूयोऽपि नानापुष्पविभूषणैः ॥",
+   "hi": "मुख-वास आदि देकर, साथ के व्यंजनों सहित ताम्बूल (देकर), फिर अनेक फूलों के आभूषणों से अलंकृत करके,",
+   "en": "Offering mouth-fresheners and the like, and betel with its accompaniments, and adorning him again with ornaments of many flowers,"
+  },
+  {
+   "n": 55,
+   "sa": "नीराजनान्ते विस्तीर्य पूजाशेषं समापयेत् ।\nचषकं सोपकारं च शयनं च समर्पयेत् ॥",
+   "hi": "नीराजन के अंत में फैलाकर पूजा का शेष समाप्त करे; और उपकरणों सहित प्याला और शय्या अर्पित करे,",
+   "en": "after the waving of lamps one should complete the rest of the worship; and offer a cup with its fittings, and a bed,"
+  },
+  {
+   "n": 56,
+   "sa": "चन्द्रसङ्काशहारं च शयनीयं समर्पयेत् ।\nआद्यं नृपोचितं हृद्यं तत्सर्वमनुरूपतः ॥",
+   "hi": "और चंद्रमा जैसा हार और शयन-योग्य (वस्तुएँ) अर्पित करे; राजाओं के योग्य उत्तम, मनोहर वह सब उचित रूप से,",
+   "en": "a necklace bright as the moon and things fit for rest: all that is excellent and pleasing, fit for kings, in fitting measure."
+  },
+  {
+   "n": 57,
+   "sa": "कृत्वा च कारयित्वा च हुत्वा च प्रतिपूजनम् ।\nव्योमेशस्तवं जप्त्वा विद्यां पञ्चाक्षरीं जपेत् ॥",
+   "hi": "करके और करवाकर, होम करके और प्रति-पूजा करके, व्योमेश स्तव जपकर पंचाक्षरी विद्या जपे।",
+   "en": "Having done and had done all this, having made the offering and the closing worship, and recited the hymn to the Lord of the sky, one should recite the five-syllable mantra."
+  },
+  {
+   "n": 58,
+   "sa": "प्रदक्षिणां प्रणामं च कृत्वात्मानं समर्पयेत् ।\nततः पुरस्ताद्देवस्य गुरुविप्रौ च पूजयेत् ॥",
+   "hi": "प्रदक्षिणा और प्रणाम करके अपने को समर्पित करे; फिर देव के सामने गुरु और ब्राह्मणों की पूजा करे।",
+   "en": "Circling and bowing, one should surrender oneself; then, before the god, one should honour the teacher and the Brahmins."
+  },
+  {
+   "n": 59,
+   "sa": "दत्त्वार्घ्यमष्टौ पुष्पाणि देवमुद्वास्य लिङ्गतः ।\nअग्नेश्चाग्निं सुसंयम्य ह्युद्वास्य च तमप्युत ॥",
+   "hi": "अर्घ्य और आठ फूल देकर लिंग से देव का विसर्जन करके, और अग्नि से अग्नि को संयमित करके उसका भी विसर्जन करे।",
+   "en": "Offering water of honour and eight flowers, one should dismiss the god from the linga, and, gathering the fire into fire, dismiss it too."
+  },
+  {
+   "n": 60,
+   "sa": "प्रत्यहं च जनस्त्वेवं कुर्यात्सेवां पुरोदिताम् ।\nततस्तत्साम्बुजं लिङ्गं सर्वोपकरणान्वितम् ॥",
+   "hi": "और व्यक्ति प्रतिदिन ऐसे ही पहले कही सेवा करे; फिर कमल सहित, सब उपकरणों से युक्त उस लिंग को",
+   "en": "And one should perform the service described above in this way every day; then that linga, with its lotus and all its fittings,"
+  },
+  {
+   "n": 61,
+   "sa": "समर्पयेत्स्वगुरवे स्थापयेद्वा शिवालये ।\nसम्पूज्य च गुरून्विप्रान् व्रतिनश्च विशेषतः ॥",
+   "hi": "अपने गुरु को समर्पित करे, या शिवालय में स्थापित करे; और गुरुओं, ब्राह्मणों और विशेष रूप से व्रतियों की पूजा करके,",
+   "en": "one should give to one's teacher or install in a Shiva temple; and having honoured the teachers, the Brahmins and especially fellow votaries,"
+  },
+  {
+   "n": 62,
+   "sa": "भक्तान्द्विजांश्च शक्तश्चेद्दीनानाथांश्च तोषयेत् ।\nस्वयं चानशने शक्तः फलमूलाशनोऽथ वा ॥",
+   "hi": "सामर्थ्य हो तो भक्तों, द्विजों और दीन-अनाथों को संतुष्ट करे; और स्वयं समर्थ हो तो उपवास करे, या फल-मूल खाने वाला (रहे),",
+   "en": "if able, one should satisfy devotees, the twice-born and the poor and helpless; and oneself, if able, fast, or live on fruits and roots,"
+  },
+  {
+   "n": 63,
+   "sa": "पयोव्रतो वा भिक्षाशी भवेदेकाशनस्तथा ।\nनक्तं युक्ताशनो नित्यं भूशय्यानिरतः शुचिः ॥",
+   "hi": "या दूध का व्रत करे, या भिक्षा खाने वाला, या एक बार खाने वाला हो; रात में संयमित भोजन करने वाला, सदा भूमि पर सोने में लगा, पवित्र,",
+   "en": "or keep a vow of milk, or eat only alms, or eat once a day; eating moderately at night, always sleeping on the ground, pure,"
+  },
+  {
+   "n": 64,
+   "sa": "भस्मशायी तृणेशायी चीराजिनधृतोऽथ वा ।\nब्रह्मचर्यव्रतो नित्यं व्रतमेतत्समाचरेत् ॥",
+   "hi": "भस्म पर सोने वाला, घास पर सोने वाला, या चीर और मृगचर्म धारण किए, सदा ब्रह्मचर्य व्रत वाला (होकर) यह व्रत करे।",
+   "en": "sleeping on ash or on grass, or wearing rags and deerskin, always keeping the vow of chastity, one should keep this vow."
+  },
+  {
+   "n": 65,
+   "sa": "अर्कवारे तथार्द्रायां पञ्चदश्यां च पक्षयोः ।\nअष्टम्यां च चतुर्दश्यां शक्तस्तूपवसेदपि ॥",
+   "hi": "और रविवार को, आर्द्रा नक्षत्र में, दोनों पक्षों की पंद्रहवीं (तिथि) को, अष्टमी और चतुर्दशी को, समर्थ हो तो उपवास भी करे।",
+   "en": "And on Sundays, under the Ardra star, on the fifteenth day of both fortnights, and on the eighth and fourteenth, one may also fast if able."
+  },
+  {
+   "n": 66,
+   "sa": "पाखण्डिपतितोदक्याः सूतकान्त्यजपूर्वकान् ।\nवर्जयेत्सर्वयत्नेन मनसा कर्मणा गिरा ॥",
+   "hi": "पाखंडी, पतित, रजस्वला, सूतक वाले, अंत्यज आदि को मन, कर्म और वाणी से सब प्रयत्न से त्यागे।",
+   "en": "One should take every care to avoid, in mind, deed and word, heretics, the fallen, women in their courses, those in ritual impurity, outcastes and the like."
+  },
+  {
+   "n": 67,
+   "sa": "क्षमादानदयासत्याहिंसाशीलः सदा भवेत् ।\nसन्तुष्टश्च प्रशान्तश्च जपध्यानरतस्तथा ॥",
+   "hi": "सदा क्षमा, दान, दया, सत्य और अहिंसा के स्वभाव वाला, संतुष्ट, प्रशांत और जप और ध्यान में लगा रहे।",
+   "en": "One should always be patient, generous, compassionate, truthful and non-violent, content, calm and devoted to recitation and meditation."
+  },
+  {
+   "n": 68,
+   "sa": "कुर्यात्त्रिषवणस्नानं भस्मस्नानमथापि वा ।\nपूजां वैशेषिकीं चैव मनसा वचसा गिरा ॥",
+   "hi": "तीनों समय स्नान, या भस्म-स्नान करे, और मन, वचन और वाणी से विशेष पूजा करे।",
+   "en": "One should bathe three times a day, or bathe in ash, and perform special worship in mind, word and speech."
+  },
+  {
+   "n": 69,
+   "sa": "बहुनात्र किमुक्तेन नाचरेदशिवं व्रती ।\nप्रमादात्तु तथाचारे निरूप्य गुरुलाघवे ॥",
+   "hi": "यहाँ बहुत कहने से क्या? व्रती अशिव (अशुभ) आचरण न करे; और प्रमाद से वैसा आचरण होने पर, (दोष के) भारी या हल्केपन का विचार करके,",
+   "en": "What more need be said? The votary should do nothing unholy; and if through carelessness he does so, he should weigh the gravity of the fault"
+  },
+  {
+   "n": 70,
+   "sa": "उचितां निष्कृतिं कुर्यात्पूजाहोमजपादिभिः ।\nआसमाप्तेर्व्रतस्यैवमाचरेन्न प्रमादतः ॥",
+   "hi": "पूजा, होम, जप आदि से उचित प्रायश्चित्त करे; व्रत की समाप्ति तक ऐसे आचरण करे, प्रमाद से नहीं।",
+   "en": "and make fitting amends through worship, offering, recitation and the like; until the vow is complete he should act thus, without carelessness."
+  },
+  {
+   "n": 71,
+   "sa": "गोदानं च वृषोत्सर्गं कुर्यात्पूजां च सम्पदा ।\nभक्तश्च शिवप्रीत्यर्थं सर्वकामविवर्जितः ॥",
+   "hi": "सामर्थ्य से गोदान, वृषोत्सर्ग और पूजा करे; और भक्त सब कामनाओं से रहित होकर शिव की प्रसन्नता के लिए (करे)।",
+   "en": "With his means he should give cows, release a bull and perform worship; and, as a devotee, do so free of every desire, for Shiva's pleasure."
+  },
+  {
+   "n": 72,
+   "sa": "सामान्यमेतत्कथितं व्रतस्यास्य समासतः ।\nप्रतिमासं विशेषं च प्रवदामि यथाश्रुतम् ॥",
+   "hi": "इस व्रत का यह सामान्य (विधान) संक्षेप में कहा गया; प्रत्येक मास का विशेष (विधान) जैसा सुना है, कहता हूँ।",
+   "en": "This is the general rule of the vow, told in brief; I shall now tell the special rule for each month, as I have heard it."
+  },
+  {
+   "n": 73,
+   "sa": "वैशाखे वज्रलिङ्गं तु ज्येष्ठे मारकतं शुभम् ।\nआषाढे मौक्तिकं विद्याच्छ्रावणे नीलनिर्मितम् ॥",
+   "hi": "वैशाख में हीरे का लिंग, ज्येष्ठ में शुभ पन्ने का, आषाढ़ में मोती का जानना चाहिए, श्रावण में नीलम से बना,",
+   "en": "In Vaishakha a linga of diamond, in Jyeshtha a fine one of emerald, in Ashadha one of pearl should be known, in Shravana one made of sapphire,"
+  },
+  {
+   "n": 74,
+   "sa": "मासे भाद्रपदे चैव पद्मरागमयं परम् ।\nआश्विने मासि विद्याद्वै लिङ्गं गोमेदकं वरम् ॥",
+   "hi": "और भाद्रपद मास में उत्तम पद्मराग का; आश्विन मास में श्रेष्ठ गोमेद का लिंग जानना चाहिए।",
+   "en": "and in the month of Bhadrapada a fine one of ruby; in the month of Ashvina the excellent linga should be known to be of hessonite."
+  },
+  {
+   "n": 75,
+   "sa": "कार्तिक्यां वैद्रुमं लिङ्गं वैदूर्यं मार्गशीर्षके ।\nपुष्परागमयं पौषे माघे द्युमणिजं तथा ॥",
+   "hi": "कार्तिक में मूँगे का लिंग, मार्गशीर्ष में वैदूर्य का, पौष में पुखराज का, और वैसे ही माघ में सूर्यकांत का,",
+   "en": "In Kartika a linga of coral, in Margashirsha one of cat's eye, in Pausha one of topaz, and likewise in Magha one of sunstone,"
+  },
+  {
+   "n": 76,
+   "sa": "फाल्गुने चन्द्रकान्तोत्थं चैत्रे तद्व्यत्ययोऽथवा ।\nसर्वमासेषु रत्नानामलाभे हैममेव वा ॥",
+   "hi": "फाल्गुन में चंद्रकांत से बना, चैत्र में उनका उलटा (क्रम), या सब महीनों में रत्नों के न मिलने पर सोने का ही।",
+   "en": "in Phalguna one made of moonstone, in Chaitra the reverse of these, or, in any month when gems are not to be had, one of gold."
+  },
+  {
+   "n": 77,
+   "sa": "हैमाभावे राजतं वा ताम्रजं शैलजं तथा ।\nमृण्मयं वा यथालाभं जातुषं चान्यदेव वा ॥",
+   "hi": "सोने के न होने पर चाँदी का, या ताँबे का, पत्थर का, या मिट्टी का, जो मिले, या लाख का या कुछ और का ही,",
+   "en": "Lacking gold, one of silver, or of copper, of stone, or of clay, whatever is available, or of lac or of something else,"
+  },
+  {
+   "n": 78,
+   "sa": "सर्वगन्धमयं वाथ लिङ्गं कुर्याद्यथारुचि ।\nव्रतावसानसमये समाचरितनित्यकः ॥",
+   "hi": "या सब सुगंधित द्रव्यों से बना लिंग रुचि के अनुसार बनाए। व्रत की समाप्ति के समय नित्य कर्म करके,",
+   "en": "or one may make a linga of all fragrant substances, as one likes. At the time of ending the vow, having done the daily rites,"
+  },
+  {
+   "n": 79,
+   "sa": "कृत्वा वैशेषिकीं पूजां हुत्वा चैव यथा पुरा ।\nसम्पूज्य च तथाचार्यं व्रतिनश्च विशेषतः ॥",
+   "hi": "विशेष पूजा करके, पहले की तरह होम करके, और वैसे ही आचार्य की और विशेष रूप से व्रतियों की पूजा करके,",
+   "en": "performing the special worship, making the offering as before, and likewise honouring the teacher and especially the votaries,"
+  },
+  {
+   "n": 80,
+   "sa": "देशिकेनाप्यनुज्ञातः प्राङ्मुखो वाप्युदङ्मुखः ।\nदर्भासनो दर्भपाणिः प्राणापानौ नियम्य च ॥",
+   "hi": "आचार्य से भी अनुमति पाकर, पूर्व या उत्तर की ओर मुख करके, दर्भ के आसन पर, दर्भ हाथ में लिए, प्राण और अपान को रोककर,",
+   "en": "and with the teacher's permission, facing east or north, on a seat of darbha grass, darbha in hand, controlling the in-breath and out-breath,"
+  },
+  {
+   "n": 81,
+   "sa": "जपित्वा शक्तितो मूलं ध्यात्वा साम्बं त्रियम्बकम् ।\nअनुज्ञाप्य यथापूर्वं नमस्कृत्य कृताञ्जलिः ॥",
+   "hi": "शक्ति के अनुसार मूल (मंत्र) जपकर, अंबा सहित त्र्यंबक का ध्यान करके, पहले की तरह अनुमति लेकर, हाथ जोड़कर नमस्कार करके,",
+   "en": "reciting the root mantra as one is able, meditating on the three-eyed Lord with Amba, taking leave as before and bowing with folded hands,"
+  },
+  {
+   "n": 82,
+   "sa": "समुत्सृजामि भगवन् व्रतमेतत्त्वदाज्ञया ।\nइत्युक्त्वा लिङ्गमूलस्थान्दर्भानुत्तरतस्त्यजेत् ॥",
+   "hi": "\"हे भगवन्, आपकी आज्ञा से मैं यह व्रत छोड़ता हूँ\", ऐसा कहकर लिंग की जड़ में स्थित दर्भों को उत्तर की ओर छोड़ दे।",
+   "en": "saying, \"Lord, at your command I release this vow\", one should cast away to the north the darbha grass at the base of the linga."
+  },
+  {
+   "n": 83,
+   "sa": "ततो दण्डजटाचीरमेखला अपि चोत्सृजेत् ।\nपुनराचम्य विधिवत्पञ्चाक्षरमुदीरयेत् ॥",
+   "hi": "फिर दंड, जटा, चीर और मेखला को भी छोड़ दे; फिर विधिपूर्वक आचमन करके पंचाक्षर का उच्चारण करे।",
+   "en": "Then one should also set aside the staff, matted hair, rags and girdle; then, sipping water duly, one should utter the five-syllable mantra."
+  },
+  {
+   "n": 84,
+   "sa": "यः कृत्वात्यन्तिकीं दीक्षामादेहान्तमनाकुलः ।\nव्रतमेतत्प्रकुर्वीत स तु वै नैष्ठिकः स्मृतः ॥",
+   "hi": "जो आत्यंतिक दीक्षा लेकर शांत होकर शरीर के अंत तक यह व्रत करता है, वह नैष्ठिक माना जाता है।",
+   "en": "One who takes the final initiation and, untroubled, keeps this vow until the end of the body is known as a lifelong votary."
+  },
+  {
+   "n": 85,
+   "sa": "सोऽत्याश्रमी च विज्ञेयो महापाशुपतस्तथा ।\nस एव तपतां श्रेष्ठः स एव च महाव्रती ॥",
+   "hi": "उसे अत्याश्रमी और महापाशुपत भी जानना चाहिए; वही तपस्वियों में श्रेष्ठ है, और वही महाव्रती है।",
+   "en": "He should also be known as one beyond the stages of life and a great Pashupata; he is the best of ascetics and the keeper of the great vow."
+  },
+  {
+   "n": 86,
+   "sa": "न तेन सदृशः कश्चित्कृतकृत्यो मुमुक्षुषु ।\nयो यतिर्नैष्ठिको जातस्तमाहुर्नैष्ठिकोत्तमम् ॥",
+   "hi": "मोक्ष चाहने वालों में उसके समान कृतकृत्य कोई नहीं; जो यति नैष्ठिक हो जाता है, उसे श्रेष्ठ नैष्ठिक कहते हैं।",
+   "en": "Among seekers of liberation, none has fulfilled his purpose as he has; a renunciant who becomes a lifelong votary is called the best of such votaries."
+  },
+  {
+   "n": 87,
+   "sa": "योऽन्वहं द्वादशाहं वा व्रतमेतत्समाचरेत् ।\nसोऽपि नैष्ठिकतुल्यः स्यात्तीव्रव्रतसमन्वयात् ॥",
+   "hi": "जो प्रतिदिन या बारह दिन यह व्रत करता है, वह भी तीव्र व्रत से युक्त होने के कारण नैष्ठिक के समान होता है।",
+   "en": "One who keeps this vow every day, or for twelve days, is also like a lifelong votary, because of the intensity of the vow."
+  },
+  {
+   "n": 88,
+   "sa": "घृताक्तो यश्चरेदेतद् व्रतं व्रतपरायणः ।\nद्वित्रैकदिवसं वापि स च कश्चन नैष्ठिकः ॥",
+   "hi": "व्रत में लगा जो (व्यक्ति) घी से अभिषिक्त होकर दो, तीन या एक दिन भी यह व्रत करता है, वह भी कोई नैष्ठिक है।",
+   "en": "One devoted to vows who, anointed with ghee, keeps this vow even for two days, three, or one, is also a lifelong votary of a kind."
+  },
+  {
+   "n": 89,
+   "sa": "कृत्यमित्येव निष्कामो यश्चरेद् व्रतमुत्तमम् ।\nशिवार्पितात्मा सततं न तेन सदृशः क्वचित् ॥",
+   "hi": "जो निष्काम होकर \"(यह) कर्तव्य है\" ऐसा (मानकर) उत्तम व्रत करता है, सदा शिव को अर्पित आत्मा वाला, उसके समान कहीं कोई नहीं।",
+   "en": "One who keeps this excellent vow free of desire, simply as a duty, his self ever given to Shiva, has no equal anywhere."
+  },
+  {
+   "n": 90,
+   "sa": "भस्मच्छन्नो द्विजो विद्वान्महापातकसम्भवैः ।\nपापैः सुदारुणैः सद्यो मुच्यते नात्र संशयः ॥",
+   "hi": "भस्म से ढका विद्वान द्विज महापातकों से उत्पन्न अत्यंत भयानक पापों से तुरंत छूट जाता है, इसमें संदेह नहीं।",
+   "en": "A learned twice-born covered in ash is at once freed even from the terrible sins born of the gravest crimes; there is no doubt."
+  },
+  {
+   "n": 91,
+   "sa": "रुद्राग्निर्यत्परं वीर्यं तद्भस्म परिकीर्तितम् ।\nतस्मात्सर्वेषु कालेषु वीर्यवान्भस्मसंयुतः ॥",
+   "hi": "रुद्र-अग्नि का जो परम वीर्य है, वह भस्म कहा गया है; इसलिए भस्म से युक्त (व्यक्ति) सब समय वीर्यवान है।",
+   "en": "The supreme seed-power of Rudra's fire is what is called ash; so one who bears ash is powerful at all times."
+  },
+  {
+   "n": 92,
+   "sa": "भस्मनिष्ठस्य नश्यन्ति दोषा भस्माग्निसङ्गमात् ।\nभस्मस्नानविशुद्धात्मा भस्मनिष्ठ इति स्मृतः ॥",
+   "hi": "भस्म में निष्ठ व्यक्ति के दोष भस्म रूपी अग्नि के संग से नष्ट हो जाते हैं; भस्म-स्नान से शुद्ध आत्मा वाला भस्म-निष्ठ माना गया है।",
+   "en": "The faults of one devoted to ash are destroyed through contact with the fire that ash is; one whose self is purified by bathing in ash is called devoted to ash."
+  },
+  {
+   "n": 93,
+   "sa": "भस्मना दिग्धसर्वाङ्गो भस्मदीप्तस्त्रिपुण्ड्रकः ।\nभस्मस्नायी च पुरुषो भस्मनिष्ठ इति स्मृतः ॥",
+   "hi": "भस्म से लिपे सब अंगों वाला, भस्म से चमकते त्रिपुंड्र वाला, और भस्म से स्नान करने वाला पुरुष भस्म-निष्ठ माना गया है।",
+   "en": "A man whose whole body is smeared with ash, whose triple mark shines with ash, and who bathes in ash is called devoted to ash."
+  },
+  {
+   "n": 94,
+   "sa": "भूतप्रेतपिशाचाश्च रोगाश्चातीव दुस्सहाः ।\nभस्मनिष्ठस्य सान्निध्याद् विद्रवन्ति न संशयः ॥",
+   "hi": "भस्म-निष्ठ के सान्निध्य से भूत, प्रेत, पिशाच और अत्यंत दुःसह रोग भाग जाते हैं, इसमें संदेह नहीं।",
+   "en": "Ghosts, spirits, pishachas and most grievous diseases flee from the presence of one devoted to ash; there is no doubt."
+  },
+  {
+   "n": 95,
+   "sa": "भासनाद्भसितं प्रोक्तं भस्म कल्मषभक्षणात् ।\nभूतिः भूतिकरी चैव रक्षा रक्षाकरी परम् ॥",
+   "hi": "प्रकाशित करने से \"भसित\" कहा गया, पाप को खाने से \"भस्म\"; (वह) \"भूति\" है जो ऐश्वर्य देती है, और \"रक्षा\" है जो परम रक्षा करती है।",
+   "en": "It is called \"bhasita\" because it shines, \"bhasma\" because it devours sin; it is \"bhuti\", which brings prosperity, and \"raksha\", which gives supreme protection."
+  },
+  {
+   "n": 96,
+   "sa": "किमन्यदिह वक्तव्यं भस्ममाहात्म्यकारणम् ।\nव्रती च भस्मना स्नातः स्वयं देवो महेश्वरः ॥",
+   "hi": "यहाँ भस्म की महिमा के लिए और क्या कहना? भस्म से स्नान किया व्रती स्वयं देव महेश्वर है।",
+   "en": "What more need be said here of the greatness of ash? A votary bathed in ash is himself the god Maheshvara."
+  },
+  {
+   "n": 97,
+   "sa": "परमास्त्रं च शैवानां भस्मैतत्पारमेश्वरम् ।\nधौम्याग्रजस्य तपसि व्यापदो यन्निवारिताः ॥",
+   "hi": "यह परमेश्वर की भस्म शैवों का परम अस्त्र है, जिससे धौम्य के बड़े भाई के तप में विपत्तियाँ दूर की गईं।",
+   "en": "This ash of the Supreme Lord is the supreme weapon of the Shaivas; by it the dangers to the austerity of Dhaumya's elder brother were warded off."
+  },
+  {
+   "n": 98,
+   "sa": "तस्मात्सर्वप्रयत्नेन कृत्वा पाशुपतव्रतम् ।\nधनवद्भस्म सङ्गृह्य भस्मस्नानरतो भवेत् ॥",
+   "hi": "इसलिए सब प्रयत्न से पाशुपत व्रत करके, धन की तरह भस्म इकट्ठी करके भस्म-स्नान में लगा रहे।",
+   "en": "Therefore, keeping the Pashupata vow with every effort, one should gather ash like wealth and be devoted to bathing in ash."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

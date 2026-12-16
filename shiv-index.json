@@ -3034,23 +3034,23 @@
     {
      "n": 33,
      "sa": "पशुपतिव्रतविधानवर्णनम्",
-     "title_hi": "पशुपतिव्रतविधानवर्णनम्",
-     "title_en": "पशुपतिव्रतविधानवर्णनम्",
-     "ready": false
+     "title_hi": "पाशुपत व्रत की विधि",
+     "title_en": "The Rite of the Pashupata Vow",
+     "ready": true
     },
     {
      "n": 34,
      "sa": "उपमन्युतपोवर्णनम्",
-     "title_hi": "उपमन्युतपोवर्णनम्",
-     "title_en": "उपमन्युतपोवर्णनम्",
-     "ready": false
+     "title_hi": "उपमन्यु का तप",
+     "title_en": "The Austerity of Upamanyu",
+     "ready": true
     },
     {
      "n": 35,
      "sa": "उपमन्युचरितवर्णनम्",
-     "title_hi": "उपमन्युचरितवर्णनम्",
-     "title_en": "उपमन्युचरितवर्णनम्",
-     "ready": false
+     "title_hi": "उपमन्यु का चरित",
+     "title_en": "The Story of Upamanyu",
+     "ready": true
     }
    ]
   },
