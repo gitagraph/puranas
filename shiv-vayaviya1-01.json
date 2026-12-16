@@ -1,0 +1,429 @@
+{
+ "chapter": 1,
+ "title_sa": "विद्यावतारकथनम्",
+ "title_hi": "विद्याओं का अवतरण",
+ "title_en": "The Descent of the Branches of Knowledge",
+ "summary_hi": "व्यास शिव को नमस्कार करके बताते हैं कि प्रयाग में गंगा-यमुना के संगम पर नैमिषारण्य के मुनियों के महासत्र में व्यास के शिष्य सूत आए, और मुनियों ने उनसे पुराण सुनाने की प्रार्थना की। सूत श्वेत कल्प के प्रसंग में वायु द्वारा कहा गया पुराण सुनाने का वचन देते हैं। वे अठारह विद्याएँ (चार वेद, छह अंग, मीमांसा, न्याय, पुराण, धर्मशास्त्र, आयुर्वेद, धनुर्वेद, गांधर्व और अर्थशास्त्र) गिनाते हैं, जिनके आदि कर्ता शूलपाणि शिव हैं; शिव ने ब्रह्मा को विद्याएँ और विष्णु को रक्षा की शक्ति दी। हर द्वापर के अंत में विष्णु व्यास के रूप में वेदों का विभाजन करते हैं; इस द्वापर में कृष्ण द्वैपायन ने वेदों को चार भागों में और पुराणों को अठारह में बाँटा। पुराण के पाँच लक्षण, अठारह पुराणों की सूची, और मूल शिव पुराण की बारह संहिताएँ (एक लाख श्लोक) और व्यास द्वारा संक्षिप्त सात संहिताएँ (चौबीस हज़ार श्लोक) बताई जाती हैं, जिनमें सातवीं वायवीय संहिता है, जो दो भागों में कही जाएगी।",
+ "summary_en": "Vyasa bows to Shiva and relates how Suta, Vyasa's disciple, came to the great sacrificial session of the sages of Naimisharanya at Prayaga, where the Ganga and Yamuna meet, and the sages asked him to recite a Purana. Suta promises the Purana that Vayu told long ago in connection with the Shveta aeon. He lists the eighteen branches of knowledge, the four Vedas, the six auxiliaries, Mimamsa, logic, the Puranas, law, medicine, archery, music and polity, whose first author is Shiva who holds the trident; Shiva gave Brahma the branches of knowledge and Vishnu the power to protect. At the end of each Dvapara age Vishnu as Vyasa divides the Vedas; in this Dvapara Krishna Dvaipayana divided the Vedas into four and the Puranas into eighteen. The five marks of a Purana, the list of the eighteen Puranas, the twelve books of the original Shiva Purana of a hundred thousand verses, and the seven books of Vyasa's abridgement of twenty-four thousand verses are given; the seventh is the Vayaviya Samhita, which will be told in two parts.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "नमः शिवाय सोमाय सगणाय ससूनवे ।\nप्रधानपुरुषेशाय सर्गस्थित्यन्तहेतवे ॥",
+   "hi": "उमा सहित, गणों सहित, पुत्रों सहित, प्रधान और पुरुष के ईश्वर, सृष्टि, स्थिति और अंत के कारण शिव को नमस्कार।",
+   "en": "Salutations to Shiva with Uma, with his hosts and his sons, lord of nature and spirit, the cause of creation, preservation and the end.",
+   "speaker_sa": "व्यास उवाच",
+   "speaker_hi": "व्यास ने कहा",
+   "speaker_en": "Vyasa said"
+  },
+  {
+   "n": 2,
+   "sa": "शक्तिरप्रतिमा यस्य ह्यैश्वर्यं चापि सर्वगम् ।\nस्वामित्वं च विभुत्वं च स्वभावं सम्प्रचक्षते ॥",
+   "hi": "जिनकी शक्ति अनुपम है, जिनका ऐश्वर्य सर्वत्र व्याप्त है, जिनका स्वामित्व और विभुत्व (उनका) स्वभाव कहा जाता है,",
+   "en": "Whose power is beyond compare, whose sovereignty pervades all, whose lordship and all-pervasiveness are said to be his very nature:"
+  },
+  {
+   "n": 3,
+   "sa": "तमजं विश्वकर्माणं शाश्वतं शिवमव्ययम् ।\nमहादेवं महात्मानं व्रजामि शरणं शिवम् ॥",
+   "hi": "उन अजन्मा, विश्व के कर्ता, शाश्वत, अविनाशी, महादेव, महात्मा, कल्याणकारी शिव की मैं शरण जाता हूँ।",
+   "en": "in him I take refuge, the unborn maker of the universe, eternal, imperishable, Mahadeva, the great soul, the auspicious Shiva."
+  },
+  {
+   "n": 4,
+   "sa": "धर्मक्षेत्रे महातीर्थे गङ्गाकालिन्दिसङ्गमे ।\nप्रयागे नैमिषारण्ये ब्रह्मलोकस्य वर्त्मनि ॥",
+   "hi": "धर्मक्षेत्र, महातीर्थ, गंगा-यमुना के संगम प्रयाग में, ब्रह्मलोक के मार्ग पर, नैमिषारण्य (के मुनियों) में,",
+   "en": "At Prayaga, the field of dharma, the great ford where the Ganga and Yamuna meet, on the road to Brahma's world, among the sages of Naimisharanya,"
+  },
+  {
+   "n": 5,
+   "sa": "मुनयः शंसितात्मानः सत्यव्रतपरायणाः ।\nमहौजसो महाभागा महासत्रं वितेनिरे ॥",
+   "hi": "प्रशंसित आत्मा वाले, सत्य-व्रत में लगे, महातेजस्वी, महाभाग मुनियों ने एक महासत्र आरंभ किया।",
+   "en": "sages of praised soul, devoted to the vow of truth, of great splendour and great fortune, undertook a great sacrificial session."
+  },
+  {
+   "n": 6,
+   "sa": "तत्र सत्रं समाकर्ण्य तेषामक्लिष्टकर्मणाम् ।\nसाक्षात्सत्यवतीसूनोर्वेदव्यासस्य धीमतः ॥",
+   "hi": "अनायास कर्म करने वाले उन (मुनियों) के सत्र के बारे में सुनकर, सत्यवती-पुत्र बुद्धिमान वेदव्यास के साक्षात",
+   "en": "Hearing of the session of those tireless sages, the very disciple of Vedavyasa, the wise son of Satyavati,"
+  },
+  {
+   "n": 7,
+   "sa": "शिष्यो महात्मा मेधावी त्रिषु लोकेषु विश्रुतः ।\nपञ्चावयवयुक्तस्य वाक्यस्य गुणदोषवित् ॥",
+   "hi": "शिष्य, महात्मा, मेधावी, तीनों लोकों में प्रसिद्ध, पाँच अवयवों वाले वाक्य के गुण-दोष जानने वाले,",
+   "en": "great-souled and brilliant, famed in the three worlds, who knew the merits and faults of an argument of five members,"
+  },
+  {
+   "n": 8,
+   "sa": "उत्तरोत्तरवक्ता च ब्रुवतोऽपि बृहस्पतेः ।\nमधुरश्रवणानां च मनोज्ञपदपर्वणाम् ॥",
+   "hi": "बोलते हुए बृहस्पति को भी उत्तर-प्रत्युत्तर देने वाले, मधुर सुनाई देने वाली, मनोहर पदों और प्रसंगों वाली",
+   "en": "who could answer even Brihaspati in debate, a skilled teller of stories sweet to hear, with lovely words and episodes,"
+  },
+  {
+   "n": 9,
+   "sa": "कथानां निपुणो वक्ता कालविन्नयवित्कविः ।\nआजगाम स तं देशं सूतः पौराणिकोत्तमः ॥",
+   "hi": "कथाओं के निपुण वक्ता, समय और नीति जानने वाले कवि, पुराण कहने वालों में श्रेष्ठ वे सूत उस स्थान पर आए।",
+   "en": "a poet who knew the right time and right conduct, Suta, best of the reciters of the Puranas, came to that place."
+  },
+  {
+   "n": 10,
+   "sa": "तं दृष्ट्वा सूतमायान्तं मुनयो हृष्टमानसाः ।\nतस्मै साम च पूजां च यथावत्प्रत्यपादयन् ॥",
+   "hi": "सूत को आते देखकर प्रसन्न मन वाले मुनियों ने उनका यथोचित स्वागत और पूजा की।",
+   "en": "Seeing Suta coming, the sages, glad at heart, welcomed and honoured him as was fitting."
+  },
+  {
+   "n": 11,
+   "sa": "प्रतिगृह्य स तां पूजां मुनिभिः प्रतिपादिताम् ।\nउद्दिष्टमासनं भेजे नियुक्तो युक्तमात्मनः ॥",
+   "hi": "मुनियों द्वारा दी गई वह पूजा स्वीकार करके, (उनके) कहने पर वे अपने योग्य बताए गए आसन पर बैठे।",
+   "en": "Accepting the honour the sages offered and invited to sit, he took the seat they showed him, as befitted him."
+  },
+  {
+   "n": 12,
+   "sa": "ततस्तत्सङ्गमादेव मुनीनां भावितात्मनाम् ।\nसोत्कण्ठमभवच्चित्तं श्रोतुं पौराणिकीं कथाम् ॥",
+   "hi": "फिर उनके संग से ही शुद्ध आत्मा वाले मुनियों का चित्त पुराण की कथा सुनने को उत्सुक हो गया।",
+   "en": "Then, from his very presence, the minds of the sages of purified self grew eager to hear the stories of the Puranas."
+  },
+  {
+   "n": 13,
+   "sa": "तदा तमनुकूलाभिर्वाग्भिः पूज्य महर्षयः ।\nअतीवाभिमुखं कृत्वा वचनं चेदमब्रुवन् ॥",
+   "hi": "तब महर्षियों ने अनुकूल वचनों से उनका सम्मान करके, उन्हें अत्यंत प्रसन्न करके यह वचन कहा।",
+   "en": "Then the great seers honoured him with pleasing words and, making him well disposed toward them, spoke thus."
+  },
+  {
+   "n": 14,
+   "sa": "रोमहर्षण सर्वज्ञ भवान्नो भाग्यगौरवात् ।\nसम्प्राप्तोऽद्य महाभाग शैवराज महामते ॥",
+   "hi": "हे सर्वज्ञ रोमहर्षण, हे महाभाग, शैवों के राजा, महाबुद्धिमान, हमारे भाग्य की महिमा से आप आज यहाँ आए हैं।",
+   "en": "All-knowing Romaharshana, fortunate one, king of Shaivas, great of mind, by the greatness of our good fortune you have come here today.",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The seers said"
+  },
+  {
+   "n": 15,
+   "sa": "पुराणविद्यामखिलां व्यासात्प्रत्यक्षमीयिवान् ।\nतस्मादाश्चर्यभूतानां कथानां त्वं हि भाजनम् ॥",
+   "hi": "आपने व्यास से प्रत्यक्ष सारी पुराण-विद्या पाई है; इसलिए आप ही आश्चर्यमय कथाओं के पात्र हैं,",
+   "en": "You received the whole lore of the Puranas directly from Vyasa; so you are the vessel of wondrous stories,"
+  },
+  {
+   "n": 16,
+   "sa": "रत्नानामुरुसाराणां रत्नाकर इवार्णवः ।\nयच्च भूतं यच्च भव्यं यच्चान्यद्वस्तु वर्तते ॥",
+   "hi": "जैसे बड़े मूल्य वाले रत्नों का खान सागर है। जो हुआ, जो होगा, और जो कुछ अन्य वस्तु है,",
+   "en": "as the ocean is the mine of precious gems. Whatever has been, whatever will be, and whatever else exists,"
+  },
+  {
+   "n": 17,
+   "sa": "न तवाविदितं किञ्चित् त्रिषु लोकेषु विद्यते ।\nत्वमदृष्टवशादस्मद्दर्शनार्थमिहागतः ।\nअकुर्वन्किमपि श्रेयो न वृथा गन्तुमर्हसि ॥",
+   "hi": "तीनों लोकों में आपको अज्ञात कुछ नहीं है। आप भाग्य के वश हमें दर्शन देने यहाँ आए हैं; कुछ कल्याण किए बिना व्यर्थ जाना आपको उचित नहीं।",
+   "en": "there is nothing in the three worlds unknown to you. By fate you have come here to see us; you should not leave in vain without doing us some good."
+  },
+  {
+   "n": 18,
+   "sa": "तस्माच्छ्राव्यतरं पुण्यं सत्कथाज्ञानसंहितम् ।\nवेदान्तसारसर्वस्वं पुराणं श्रावयाशु नः ॥",
+   "hi": "इसलिए सुनने योग्य, पुण्य, अच्छी कथाओं और ज्ञान से युक्त, वेदांत का सार-सर्वस्व पुराण हमें शीघ्र सुनाइए।",
+   "en": "So recite to us at once a holy Purana most worth hearing, full of good stories and knowledge, the whole essence of the Vedanta."
+  },
+  {
+   "n": 19,
+   "sa": "एवमभ्यर्थितः सूतो मुनिभिर्वेदवादिभिः ।\nश्लक्ष्णां च न्यायसंयुक्तां प्रत्युवाच शुभां गिरम् ॥",
+   "hi": "वेद बोलने वाले मुनियों द्वारा ऐसी प्रार्थना किए जाने पर सूत ने मधुर, युक्ति-युक्त, शुभ वाणी में उत्तर दिया।",
+   "en": "Thus entreated by the sages who recited the Vedas, Suta replied in gentle, reasoned and auspicious words."
+  },
+  {
+   "n": 20,
+   "sa": "पूजितोऽनुगृहीतश्च भवद्भिरिति चोदितः ।\nकस्मात्सम्यङ् न विब्रूयां पुराणमृषिपूजितम् ॥",
+   "hi": "आपसे पूजित और अनुगृहीत होकर, और ऐसे प्रेरित होकर, ऋषियों से पूजित पुराण को मैं भली प्रकार क्यों न कहूँ?",
+   "en": "Honoured and favoured by you and so urged, why should I not tell well the Purana that the seers revere?",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 21,
+   "sa": "अभिवन्द्य महादेवं देवीं स्कन्दं विनायकम् ।\nनन्दिनं च तथा व्यासं साक्षात्सत्यवतीसुतम् ॥",
+   "hi": "महादेव, देवी, स्कंद, विनायक, नंदी, और साक्षात सत्यवती-पुत्र व्यास को प्रणाम करके,",
+   "en": "Bowing to Mahadeva, the Goddess, Skanda, Vinayaka, Nandi and Vyasa himself, son of Satyavati,"
+  },
+  {
+   "n": 22,
+   "sa": "वक्ष्यामि परमं पुण्यं पुराणं वेदसम्मितम् ।\nशिवज्ञानार्णवं साक्षाद् भुक्तिमुक्तिफलप्रदम् ॥",
+   "hi": "वेद के समान परम पुण्य पुराण कहूँगा, जो साक्षात शिव-ज्ञान का सागर है और भोग और मोक्ष का फल देता है,",
+   "en": "I shall tell a Purana of supreme merit, equal to the Veda, an ocean of the knowledge of Shiva, granting the fruits of enjoyment and liberation,"
+  },
+  {
+   "n": 23,
+   "sa": "शब्दार्थन्यायसंयुक्तैरागमार्थैर्विभूषितम् ।\nश्वेतकल्पप्रसङ्गेन वायुना कथितं पुरा ॥",
+   "hi": "शब्द, अर्थ और युक्ति से युक्त आगमों के अर्थों से भूषित, जो पहले वायु ने श्वेत कल्प के प्रसंग में कहा था।",
+   "en": "adorned with the meanings of the Agamas, rich in words, sense and reasoning, which Vayu told long ago in connection with the Shveta aeon."
+  },
+  {
+   "n": 24,
+   "sa": "विद्यास्थानानि सर्वाणि पुराणानुक्रमं तथा ।\nतत्पुराणस्य चोत्पत्तिं ब्रुवतो मे निबोधत ॥",
+   "hi": "सब विद्या-स्थान, पुराणों का क्रम, और उस पुराण की उत्पत्ति, (यह) कहते हुए मुझसे समझो।",
+   "en": "Learn from me as I tell you all the branches of knowledge, the order of the Puranas and the origin of this Purana."
+  },
+  {
+   "n": 25,
+   "sa": "अङ्गानि वेदाश्चत्वारो मीमांसा न्यायविस्तरः ।\nपुराणं धर्मशास्त्रं च विद्याश्चैताश्चतुर्दश ॥",
+   "hi": "(छह) अंग, चार वेद, मीमांसा, विस्तृत न्याय, पुराण और धर्मशास्त्र, ये चौदह विद्याएँ हैं।",
+   "en": "The six auxiliaries, the four Vedas, Mimamsa, the extensive science of reasoning, the Puranas and the law books: these are the fourteen branches of knowledge."
+  },
+  {
+   "n": 26,
+   "sa": "आयुर्वेदो धनुर्वेदो गान्धर्वश्चेत्यनुक्रमात् ।\nअर्थशास्त्रं परं तस्माद्विद्या ह्यष्टादश स्मृताः ॥",
+   "hi": "क्रम से आयुर्वेद, धनुर्वेद और गांधर्व, और उसके बाद अर्थशास्त्र, (इनसे) अठारह विद्याएँ मानी गई हैं।",
+   "en": "With medicine, archery and music in order, and polity after them, the branches of knowledge are counted as eighteen."
+  },
+  {
+   "n": 27,
+   "sa": "अष्टादशानां विद्यानामेतासां भिन्नवर्त्मनाम् ।\nआदिकर्त्ता कविः साक्षाच्छूलपाणिरिति श्रुतिः ॥",
+   "hi": "भिन्न मार्गों वाली इन अठारह विद्याओं के आदि कर्ता कवि साक्षात शूलपाणि (शिव) हैं, ऐसा श्रुति (कहती है)।",
+   "en": "The first author of these eighteen branches with their different paths is the seer himself, Shiva who holds the trident: so the Veda says."
+  },
+  {
+   "n": 28,
+   "sa": "स हि सर्वजगन्नाथः सिसृक्षुरखिलं जगत् ।\nब्रह्माणं विदधे साक्षात्पुत्रमग्रे सनातनम् ॥",
+   "hi": "सारे जगत के स्वामी उन्होंने समस्त जगत की सृष्टि करने की इच्छा से सबसे पहले सनातन पुत्र ब्रह्मा को उत्पन्न किया।",
+   "en": "He, the lord of the whole world, wishing to create the entire world, first brought forth Brahma, his eternal son."
+  },
+  {
+   "n": 29,
+   "sa": "तस्मै प्रथमपुत्राय ब्रह्मणे विश्वयोनये ।\nविद्याश्चेमा ददौ पूर्वं विश्वसृष्ट्यर्थमीश्वरः ॥",
+   "hi": "उस पहले पुत्र, विश्व के कारण ब्रह्मा को ईश्वर ने पहले विश्व की सृष्टि के लिए ये विद्याएँ दीं।",
+   "en": "To that first son, Brahma, source of the universe, the Lord first gave these branches of knowledge for the creation of the world."
+  },
+  {
+   "n": 30,
+   "sa": "पालनाय हरिं देवं रक्षाशक्तिं ददौ ततः ।\nमध्यमं तनयं विष्णुं पातारं ब्रह्मणोऽपि हि ॥",
+   "hi": "फिर पालन के लिए देव हरि को रक्षा की शक्ति दी, (अपने) मध्यम पुत्र विष्णु को, जो ब्रह्मा के भी रक्षक हैं।",
+   "en": "Then, for preservation, he gave the power of protection to the god Hari, his middle son Vishnu, who protects even Brahma."
+  },
+  {
+   "n": 31,
+   "sa": "लब्धविद्येन विधिना प्रजासृष्टिं वितन्वता ।\nप्रथमं सर्वशास्त्राणां पुराणं ब्रह्मणा स्मृतम् ॥",
+   "hi": "विद्या पाकर प्रजा की सृष्टि करते हुए ब्रह्मा ने सब शास्त्रों में पहले पुराण का स्मरण किया।",
+   "en": "Having received the branches of knowledge and spreading forth creation, Brahma first remembered the Purana, the earliest of all scriptures."
+  },
+  {
+   "n": 32,
+   "sa": "अनन्तरं तु वक्त्रेभ्यो वेदास्तस्य विनिर्गताः ।\nप्रवृत्तिः सर्वशास्त्राणां तन्मुखादभवत्ततः ॥",
+   "hi": "उसके बाद उनके मुखों से वेद निकले; फिर उनके मुख से सब शास्त्रों का प्रवर्तन हुआ।",
+   "en": "After that the Vedas came forth from his mouths; then from his mouth all the scriptures went forth."
+  },
+  {
+   "n": 33,
+   "sa": "यदास्य विस्तरं शक्ता नाधिगन्तुं प्रजा भुवि ।\nतदा विद्यासमासार्थं विश्वेश्वरनियोगतः ॥",
+   "hi": "जब पृथ्वी पर प्रजा इसके विस्तार को समझने में समर्थ न रही, तब विद्या के संक्षेप के लिए विश्वेश्वर की आज्ञा से,",
+   "en": "When the people on earth could no longer grasp its vastness, then, to condense knowledge, by the command of the Lord of the universe,"
+  },
+  {
+   "n": 34,
+   "sa": "द्वापरान्तेषु विश्वात्मा विष्णुर्विश्वम्भरः प्रभुः ।\nव्यासनाम्ना चरत्यस्मिन्नवतीर्य महीतले ॥",
+   "hi": "द्वापर के अंत में विश्व की आत्मा, विश्व का भरण करने वाले प्रभु विष्णु व्यास नाम से इस पृथ्वी पर अवतरित होकर विचरते हैं।",
+   "en": "at the end of each Dvapara age Vishnu, the soul and sustainer of the universe, descends to this earth and moves about under the name Vyasa."
+  },
+  {
+   "n": 35,
+   "sa": "एवं व्यस्ताश्च वेदाश्च द्वापरे द्वापरे द्विजाः ।\nनिर्मितानि पुराणानि अन्यानि च ततः परम् ॥",
+   "hi": "हे द्विजो, इस प्रकार हर द्वापर में वेदों का विभाजन हुआ, और उसके बाद पुराण और दूसरे (ग्रंथ) रचे गए।",
+   "en": "So, twice-born ones, in every Dvapara the Vedas were divided, and after that the Puranas and other works were composed."
+  },
+  {
+   "n": 36,
+   "sa": "स पुनर्द्वापरे चास्मिन्कृष्णद्वैपायनाख्यया ।\nअरण्यामिव हव्याशी सत्यवत्यामजायत ॥",
+   "hi": "इस द्वापर में वे फिर कृष्ण द्वैपायन नाम से सत्यवती से उत्पन्न हुए, जैसे अरणी से अग्नि।",
+   "en": "In this Dvapara he was born again as Krishna Dvaipayana from Satyavati, as fire is born from the kindling wood."
+  },
+  {
+   "n": 37,
+   "sa": "सङ्क्षिप्य स पुनर्वेदांश्चतुर्द्धा कृतवान्मुनिः ।\nसङ्क्षिप्तान् स पुनर्देदान् चक्रेऽष्टादशधा मुनिः ।\nव्यस्तवेदतया लोके वेदव्यास इति श्रुतः ॥",
+   "hi": "उन मुनि ने वेदों को संक्षिप्त करके फिर चार भागों में किया, और संक्षिप्त (पुराणों) को अठारह भागों में किया; वेदों का विभाजन करने से वे लोक में वेदव्यास नाम से प्रसिद्ध हुए।",
+   "en": "That sage condensed the Vedas and divided them into four, and divided the condensed Puranas into eighteen; because he divided the Vedas he is known in the world as Vedavyasa."
+  },
+  {
+   "n": 38,
+   "sa": "पुराणानां च सङ्क्षिप्तं चतुर्लक्षप्रमाणतः ।\nअद्यापि देवलोके तच्छतकोटिप्रविस्तरम् ॥",
+   "hi": "पुराणों का संक्षेप चार लाख (श्लोकों) के परिमाण का है; देवलोक में आज भी उसका विस्तार सौ करोड़ (श्लोकों) का है।",
+   "en": "The abridgement of the Puranas measures four hundred thousand verses; in the world of the gods it still extends to a thousand million."
+  },
+  {
+   "n": 39,
+   "sa": "यो विद्याच्चतुरो वेदान् साङ्गोपनिषदो द्विजः ।\nन चेत्पुराणं संविद्यान्नैव स स्याद्विचक्षणः ॥",
+   "hi": "जो द्विज अंगों और उपनिषदों सहित चारों वेदों को जानता हो, पर पुराण को न जानता हो, वह विद्वान नहीं हो सकता।",
+   "en": "A twice-born who knows the four Vedas with their auxiliaries and Upanishads but does not know the Purana cannot be called learned."
+  },
+  {
+   "n": 40,
+   "sa": "इतिहासपुराणाभ्यां वेदं समुपबृंहयेत् ।\nबिभेत्यल्पश्रुताद्वेदो मामयं प्रहरिष्यति ॥",
+   "hi": "इतिहास और पुराण से वेद का विस्तार करना चाहिए; वेद थोड़ा सुनने वाले से डरता है कि यह मुझ पर प्रहार करेगा।",
+   "en": "The Veda should be amplified by the epics and Puranas; the Veda fears the man of little learning, thinking, \"He will do me harm.\""
+  },
+  {
+   "n": 41,
+   "sa": "सर्गश्च प्रतिसर्गश्च वंशो मन्वन्तराणि च ।\nवंशानुचरितं चैव पुराणं पञ्चलक्षणम् ॥",
+   "hi": "सर्ग, प्रतिसर्ग, वंश, मन्वंतर और वंशानुचरित, (ये) पुराण के पाँच लक्षण हैं।",
+   "en": "Creation, re-creation, lineages, the ages of the Manus and the histories of the lineages: these are the five marks of a Purana."
+  },
+  {
+   "n": 42,
+   "sa": "दशधा चाष्टधा चैतत्पुराणमुपदिश्यते ।\nबृहत्सूक्ष्मप्रभेदेन मुनिभिस्तत्त्ववित्तमैः ॥",
+   "hi": "तत्त्व को अच्छी तरह जानने वाले मुनियों ने बड़े और छोटे भेद से इस पुराण को दस प्रकार और आठ प्रकार का बताया है।",
+   "en": "Sages who know the truth best describe the Purana as of ten kinds and of eight kinds, by the distinction of major and minor."
+  },
+  {
+   "n": 43,
+   "sa": "ब्राह्मं पाद्मं वैष्णवं च शैवं भागवतं तथा ।\nभविष्यं नारदीयं च मार्कण्डेयमतः परम् ॥",
+   "hi": "ब्राह्म, पाद्म, वैष्णव, शैव, भागवत, भविष्य, नारदीय, फिर मार्कंडेय,",
+   "en": "The Brahma, Padma, Vaishnava, Shaiva, Bhagavata, Bhavishya, Naradiya, then the Markandeya,"
+  },
+  {
+   "n": 44,
+   "sa": "आग्नेयं ब्रह्मवैवर्तं लैङ्गं वाराहमेव च ।\nस्कान्दं च वामनं चैव कौर्मं मात्स्यं च गारुडम् ॥",
+   "hi": "आग्नेय, ब्रह्मवैवर्त, लैंग, वाराह, स्कांद, वामन, कौर्म, मात्स्य, गारुड,",
+   "en": "the Agneya, Brahmavaivarta, Linga, Varaha, Skanda, Vamana, Kurma, Matsya, Garuda"
+  },
+  {
+   "n": 45,
+   "sa": "ब्रह्माण्डं चेति पुण्योऽयं पुराणानामनुक्रमः ।\nतत्र शैवं तुरीयं यच्छार्वं सर्वार्थसाधकम् ॥",
+   "hi": "और ब्रह्मांड, यह पुराणों का पवित्र क्रम है; उनमें जो चौथा शैव है, वह शर्व (शिव) का, सब अर्थों को सिद्ध करने वाला है।",
+   "en": "and Brahmanda: this is the holy order of the Puranas; among them the fourth, the Shaiva, belongs to Sharva and accomplishes every aim."
+  },
+  {
+   "n": 46,
+   "sa": "ग्रन्थो लक्षप्रमाणं तद्व्यस्तं द्वादशसंहितम् ।\nनिर्मितं तच्छिवेनैव तत्र धर्मः प्रतिष्ठितः ॥",
+   "hi": "वह ग्रंथ एक लाख (श्लोकों) के परिमाण का, बारह संहिताओं में विभक्त है; वह शिव द्वारा ही रचा गया है, (और) उसमें धर्म प्रतिष्ठित है।",
+   "en": "That work measures a hundred thousand verses and is divided into twelve books; it was composed by Shiva himself, and dharma is established in it."
+  },
+  {
+   "n": 47,
+   "sa": "तदुक्तेनैव धर्मेण शैवास्त्रैवर्णिका नराः ।\nतस्माद्विमुक्तिमन्विच्छन् शिवमेव समाश्रयेत् ॥",
+   "hi": "उसी में कहे गए धर्म से तीनों वर्णों के मनुष्य शैव हैं; इसलिए मुक्ति चाहने वाला शिव का ही आश्रय ले।",
+   "en": "By the dharma taught in it, people of the three classes are Shaivas; so whoever seeks liberation should take refuge in Shiva alone."
+  },
+  {
+   "n": 48,
+   "sa": "तमाश्रित्यैव देवानामपि मुक्तिर्न चान्यथा ॥",
+   "hi": "उन्हीं का आश्रय लेकर देवताओं की भी मुक्ति होती है, अन्यथा नहीं।",
+   "en": "Only by taking refuge in him do even the gods find liberation, and not otherwise."
+  },
+  {
+   "n": 49,
+   "sa": "यदिदं शैवमाख्यातं पुराणं वेदसम्मितम् ।\nतस्य भेदान्समासेन ब्रुवतो मे निबोधत ॥",
+   "hi": "यह जो वेद के समान शैव पुराण कहा गया है, उसके भेद संक्षेप में कहते हुए मुझसे समझो।",
+   "en": "Learn from me as I briefly tell the divisions of this Shaiva Purana, which is equal to the Veda."
+  },
+  {
+   "n": 50,
+   "sa": "विद्येश्वरं तथा रौद्रं वैनायकमनुत्तमम् ।\nऔमं मातृपुराणं च रुद्रैकादशकं तथा ॥",
+   "hi": "विद्येश्वर, रौद्र, उत्तम वैनायक, औम, मातृ-पुराण और रुद्रैकादशक,",
+   "en": "The Vidyeshvara, the Raudra, the excellent Vainayaka, the Auma, the Matri Purana and the Rudraikadashaka,"
+  },
+  {
+   "n": 51,
+   "sa": "कैलासं शतरुद्रं च कोटिरुद्राख्यमेव च ।\nसहस्रकोटिरुद्राख्यं वायवीयं ततः परम् ॥",
+   "hi": "कैलास, शतरुद्र, कोटिरुद्र नाम वाला, सहस्रकोटिरुद्र नाम वाला, उसके बाद वायवीय,",
+   "en": "the Kailasa, the Shatarudra, the one called Kotirudra, the one called Sahasrakotirudra, then the Vayaviya,"
+  },
+  {
+   "n": 52,
+   "sa": "धर्मसंज्ञं पुराणं चेत्येवं द्वादश संहिताः ।\nविद्येशं दशसाहस्रमुदितं ग्रन्थसङ्ख्यया ॥",
+   "hi": "और धर्म नाम का पुराण, ये बारह संहिताएँ हैं। ग्रंथ-संख्या से विद्येश्वर दस हज़ार (श्लोकों का) कहा गया है।",
+   "en": "and the Purana called Dharma: these are the twelve books. By count of verses the Vidyeshvara is said to have ten thousand."
+  },
+  {
+   "n": 53,
+   "sa": "रौद्रं वैनायकं चौमं मातृकाख्यं ततः परम् ।\nप्रत्येकमष्टसाहस्रं त्रयोदशसहस्रकम् ॥",
+   "hi": "रौद्र, वैनायक, औम और उसके बाद मातृका नाम वाली (संहिता), प्रत्येक आठ हज़ार (श्लोकों की); तेरह हज़ार की",
+   "en": "The Raudra, the Vainayaka, the Auma and then the one called Matrika have eight thousand each; thirteen thousand"
+  },
+  {
+   "n": 54,
+   "sa": "रौद्रकादशकाख्यं यत् कैलासं षट्सहस्रकम् ।\nशतरुद्रं त्रिसाहस्रं कोटिरुद्रं ततः परम् ॥",
+   "hi": "रुद्रैकादशक नाम वाली, कैलास छह हज़ार, शतरुद्र तीन हज़ार, उसके बाद कोटिरुद्र",
+   "en": "has the one called Rudraikadashaka; the Kailasa six thousand; the Shatarudra three thousand; then the Kotirudra,"
+  },
+  {
+   "n": 55,
+   "sa": "सहस्रैर्नवभिर्युक्तं सर्वार्थज्ञानसंयुतम् ।\nसहस्रकोटिरुद्राख्यमेकादशसहस्रकम् ॥",
+   "hi": "नौ हज़ार (श्लोकों) से युक्त, सब अर्थों के ज्ञान से संपन्न; सहस्रकोटिरुद्र नाम वाली ग्यारह हज़ार,",
+   "en": "with nine thousand verses, rich in knowledge of every subject; the one called Sahasrakotirudra eleven thousand;"
+  },
+  {
+   "n": 56,
+   "sa": "चतुस्सहस्रसङ्ख्येयं वायवीयमनुत्तमम् ।\nधर्मसंज्ञं पुराणं यत्तद् द्वादशसहस्रकम् ॥",
+   "hi": "उत्तम वायवीय चार हज़ार की संख्या वाली, और जो धर्म नाम का पुराण है, वह बारह हज़ार।",
+   "en": "the excellent Vayaviya four thousand; and the Purana called Dharma twelve thousand."
+  },
+  {
+   "n": 57,
+   "sa": "तदेवं लक्षमुद्दिष्टं शैवं शाखाविभेदतः ।\nपुराणं वेदसारं तद् भुक्तिमुक्तिफलप्रदम् ॥",
+   "hi": "इस प्रकार शाखाओं के भेद से शैव (पुराण) एक लाख (श्लोकों का) बताया गया; वह पुराण वेदों का सार है, भोग और मोक्ष का फल देता है।",
+   "en": "Thus, by its branches, the Shaiva Purana is stated at a hundred thousand verses; it is the essence of the Vedas and grants the fruits of enjoyment and liberation."
+  },
+  {
+   "n": 58,
+   "sa": "व्यासेन तत्तु सङ्क्षिप्तं चतुर्विंशत्सहस्रकम् ।\nशैवं तत्र पुराणं वै चतुर्थं सप्तसंहितम् ॥",
+   "hi": "व्यास ने उसे चौबीस हज़ार (श्लोकों में) संक्षिप्त किया; वहाँ (पुराणों में) चौथा शैव पुराण सात संहिताओं वाला है।",
+   "en": "Vyasa abridged it to twenty-four thousand verses; there, the Shaiva Purana, fourth among the Puranas, has seven books."
+  },
+  {
+   "n": 59,
+   "sa": "विद्येश्वराख्या तत्राद्या द्वितीया रुद्रसंहिता ।\nतृतीया शतरुद्राख्या कोटिरुद्रा चतुर्थिका ॥",
+   "hi": "उनमें पहली विद्येश्वर नाम की, दूसरी रुद्र संहिता, तीसरी शतरुद्र नाम की, चौथी कोटिरुद्र,",
+   "en": "Of these the first is called Vidyeshvara, the second the Rudra Samhita, the third Shatarudra, the fourth Kotirudra,"
+  },
+  {
+   "n": 60,
+   "sa": "पञ्चमी कथिता चोमा षष्ठी कैलाससंहिता ।\nसप्तमी वायवीयाख्या सप्तैवं संहिता इह ॥",
+   "hi": "पाँचवीं उमा कही गई है, छठी कैलास संहिता, सातवीं वायवीय नाम की; इस प्रकार यहाँ सात संहिताएँ हैं।",
+   "en": "the fifth is called Uma, the sixth the Kailasa Samhita, and the seventh the Vayaviya; so there are seven books here."
+  },
+  {
+   "n": 61,
+   "sa": "विद्येश्वरं द्विसाहस्रं रौद्रं पञ्चशतायुतम् ।\nत्रिंशत्तथा द्विसाहस्रं सार्द्धैकशतमीरितम् ॥",
+   "hi": "विद्येश्वर दो हज़ार, रौद्र दस हज़ार पाँच सौ, और (आगे) दो हज़ार एक सौ अस्सी कहा गया है,",
+   "en": "The Vidyeshvara has two thousand verses, the Raudra ten thousand five hundred, and the next is stated as two thousand one hundred and eighty,"
+  },
+  {
+   "n": 62,
+   "sa": "शतरुद्रं तथा कोटिरुद्रं व्योमयुगाधिकम् ।\nद्विसाहस्रं च द्विशतं तथौमं भूसहस्रकम् ॥",
+   "hi": "(यह) शतरुद्र, फिर कोटिरुद्र दो हज़ार दो सौ चालीस, उमा एक हज़ार",
+   "en": "that is the Shatarudra; then the Kotirudra two thousand two hundred and forty; the Uma one thousand"
+  },
+  {
+   "n": 63,
+   "sa": "चत्वारिंशत्साष्टशतं कैलासं भूसहस्रकम् ।\nचत्वारिंशच्च द्विशतं वायवीयमतः परम् ॥",
+   "hi": "आठ सौ चालीस, कैलास एक हज़ार दो सौ चालीस, उसके बाद वायवीय",
+   "en": "eight hundred and forty; the Kailasa one thousand two hundred and forty; and after that the Vayaviya,"
+  },
+  {
+   "n": 64,
+   "sa": "चतुस्साहस्रसङ्ख्याकमेवं सङ्ख्याविभेदतः ।\nश्रुतं परमपुण्यं तु पुराणं शिवसंज्ञकम् ॥",
+   "hi": "चार हज़ार की संख्या वाली; इस प्रकार संख्या के भेद से शिव नाम का परम पुण्य पुराण सुना गया है।",
+   "en": "four thousand in number; thus, with these counts, the supremely holy Purana named for Shiva has been heard."
+  },
+  {
+   "n": 65,
+   "sa": "चतुःसहस्रकं यत्तु वायवीयमुदीरितम् ।\nतदिदं वर्त्तयिष्यामि भागद्वयसमन्वितम् ॥",
+   "hi": "जो चार हज़ार (श्लोकों) वाली वायवीय (संहिता) कही गई है, वही दो भागों सहित मैं सुनाऊँगा।",
+   "en": "The Vayaviya, said to have four thousand verses, is what I shall now recite, in its two parts."
+  },
+  {
+   "n": 66,
+   "sa": "नावेदविदुषे वाच्यमिदं शास्त्रमनुत्तमम् ।\nन चैवाश्रद्दधानाय नापुराणविदे तथा ॥",
+   "hi": "यह उत्तम शास्त्र वेद न जानने वाले से, श्रद्धा-रहित से, और पुराण न जानने वाले से नहीं कहना चाहिए।",
+   "en": "This excellent scripture should not be told to one who does not know the Veda, nor to one without faith, nor to one who does not know the Puranas."
+  },
+  {
+   "n": 67,
+   "sa": "परीक्षिताय शिष्याय धार्मिकायानसूयवे ।\nप्रदेयं शिवभक्ताय शिवधर्मानुसारिणे ॥",
+   "hi": "(यह) परखे हुए, धार्मिक, ईर्ष्या-रहित, शिव-भक्त, शिव-धर्म का अनुसरण करने वाले शिष्य को देना चाहिए।",
+   "en": "It should be given to a disciple who has been tested, who is righteous, free of envy, devoted to Shiva and follows Shiva's dharma."
+  },
+  {
+   "n": 68,
+   "sa": "पुराणसंहिता यस्य प्रसादान्मयि वर्तते ।\nनमो भगवते तस्मै व्यासायामिततेजसे ॥",
+   "hi": "जिनकी कृपा से पुराण-संहिता मुझमें स्थित है, उन अपार तेज वाले भगवान व्यास को नमस्कार।",
+   "en": "Salutations to the revered Vyasa of boundless splendour, by whose grace the collection of Puranas abides in me."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
