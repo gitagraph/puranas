@@ -1,0 +1,675 @@
+{
+ "chapter": 40,
+ "title_sa": "शिवरात्रिव्रतमाहात्म्यवर्णनम्",
+ "title_hi": "शिवरात्रि व्रत की महिमा: व्याध गुरुद्रुह",
+ "title_en": "The Glory of Shivaratri: The Hunter Gurudruha",
+ "summary_hi": "गुरुद्रुह नाम का एक क्रूर भील शिकारी शिवरात्रि के दिन परिवार के लिए भोजन न मिलने पर रात भर एक बिल्व वृक्ष पर जल लेकर बैठा रहता है। हर पहर में एक हिरनी, फिर उसकी बहन, फिर एक हिरन पानी पीने आते हैं; हर बार बाण चढ़ाते समय जल और बिल्वपत्र नीचे के शिवलिंग पर गिरते हैं, और अनजाने में उसकी चारों पहरों की पूजा हो जाती है। तीनों पशु अपने बच्चों को सौंपकर लौटने की शपथ लेते हैं और सत्य निभाते हुए सपरिवार लौट आते हैं। पाप नष्ट होने से शिकारी में ज्ञान जागता है और वह उन्हें छोड़ देता है। शिव प्रकट होकर उसे गुह नाम देते हैं, शृंगवेरपुर का राज्य और राम की मित्रता का वर देते हैं; पशु मुक्त होकर स्वर्ग जाते हैं, और अर्बुद पर्वत पर व्याधेश्वर शिव प्रकट होते हैं।",
+ "summary_en": "Gurudruha, a cruel Bhil hunter, finding no food for his family on the day of Shivaratri, sits all night in a bilva tree with a supply of water. In each watch a doe, then her sister, then a stag come to drink; every time he draws his bow, water and bilva leaves fall on a Shiva linga below, and without knowing it he performs the worship of all four watches. Each animal swears to return after entrusting its young to others, and true to their word they come back with the whole family. His sins destroyed, wisdom dawns in the hunter and he lets them go. Shiva appears, names him Guha, grants him the kingdom of Shringaverapura and the friendship of Rama; the animals are freed and go to heaven, and Shiva appears on Mount Arbuda as Vyadheshvara.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "सूत ते वचनं श्रुत्वा परानन्दं वयं गताः ।\nविस्तरात्कथय प्रीत्या तदेव व्रतमुत्तमम् ॥",
+   "hi": "हे सूत, आपका वचन सुनकर हम परम आनंदित हुए; प्रेम से उसी उत्तम व्रत को विस्तार से कहिए।",
+   "en": "Suta, hearing your words we are filled with the highest joy; kindly tell us at length about that excellent vow.",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The seers said"
+  },
+  {
+   "n": 2,
+   "sa": "कृतं पुरा च केनेह सूतैतद् व्रतमुत्तमम् ।\nकृत्वाप्यज्ञानतश्चैव प्राप्तं किं फलमुत्तमम् ॥",
+   "hi": "हे सूत, यहाँ पहले किसने यह उत्तम व्रत किया? और अनजाने में करके भी कौन-सा उत्तम फल पाया?",
+   "en": "Suta, who kept this excellent vow here long ago? And what excellent fruit was gained even by keeping it unknowingly?"
+  },
+  {
+   "n": 3,
+   "sa": "श्रूयतामृषयः सर्वे कथयामि पुरातनम् ।\nइतिहासं निषादस्य सर्वपापप्रणाशनम् ॥",
+   "hi": "हे सब ऋषियो, सुनिए; मैं एक निषाद का प्राचीन इतिहास कहता हूँ, जो सब पापों का नाश करने वाला है।",
+   "en": "Listen, all you seers; I will tell you an ancient story of a hunter of the forest tribes, which destroys all sins.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 4,
+   "sa": "पुरा कश्चिद्वने भिल्लो नाम्ना ह्यासीद् गुरुद्रुहः ।\nकुटुम्बी बलवान्क्रूरः क्रूरकर्मपरायणः ॥",
+   "hi": "पहले वन में गुरुद्रुह नाम का एक भील था, परिवार वाला, बलवान, क्रूर और क्रूर कर्मों में लगा।",
+   "en": "Long ago in the forest there was a Bhil named Gurudruha, a family man, strong and cruel and given to cruel deeds."
+  },
+  {
+   "n": 5,
+   "sa": "निरन्तरं वने गत्वा मृगान् हन्ति स्म नित्यशः ।\nचौर्यं च विविधं तत्र करोति स्म वने वसन् ॥",
+   "hi": "वह निरंतर वन में जाकर नित्य मृगों को मारता और वन में रहते हुए नाना प्रकार की चोरी करता था।",
+   "en": "Going into the forest day after day, he killed deer, and living in the forest he committed all kinds of theft."
+  },
+  {
+   "n": 6,
+   "sa": "बाल्यादारभ्य तेनेह कृतं किञ्चिच्छुभं न हि ।\nमहान्कालो व्यतीयाय वने तस्य दुरात्मनः ॥",
+   "hi": "बचपन से उसने यहाँ कुछ भी शुभ नहीं किया; उस दुष्टात्मा का वन में बहुत समय बीत गया।",
+   "en": "From childhood he had done nothing good here; a long time passed for that wicked man in the forest."
+  },
+  {
+   "n": 7,
+   "sa": "कदाचिच्छिवरात्रिश्च प्राप्तासीत्तत्र शोभना ।\nन दुरात्मा स्म जानाति महद्वननिवासकृत् ॥",
+   "hi": "एक बार वहाँ सुंदर शिवरात्रि आई; बड़े वन में रहने वाला वह दुष्ट (यह) नहीं जानता था।",
+   "en": "Once the beautiful night of Shivaratri came; the wicked man, living deep in the forest, knew nothing of it."
+  },
+  {
+   "n": 8,
+   "sa": "एतस्मिन् समये भिल्लो मात्रा पित्रा स्त्रिया तथा ।\nप्रार्थितश्च क्षुधाविष्टैर्भक्ष्यं देहि वनेचर ॥",
+   "hi": "उसी समय भूख से पीड़ित माता, पिता और पत्नी ने भील से प्रार्थना की: हे वनचर, खाने को दो।",
+   "en": "At that time his mother, father and wife, tormented by hunger, begged the Bhil: Forest-dweller, give us something to eat."
+  },
+  {
+   "n": 9,
+   "sa": "इति सम्प्रार्थितः सोऽपि धनुरादाय सत्वरम् ।\nजगाम मृगहिंसार्थं बभ्राम सकलं वनम् ॥",
+   "hi": "ऐसी प्रार्थना पर वह भी शीघ्र धनुष लेकर मृग मारने गया और सारा वन घूम आया।",
+   "en": "Begged thus, he quickly took up his bow, went out to kill deer and roamed the whole forest."
+  },
+  {
+   "n": 10,
+   "sa": "दैवयोगात्तदा तेन न प्राप्तं किञ्चिदेव हि ।\nअस्तं प्राप्तस्तदा सूर्यः स वै दुःखमुपागतः ॥",
+   "hi": "दैवयोग से तब उसे कुछ भी नहीं मिला; सूर्य अस्त हो गया और वह दुःखी हुआ।",
+   "en": "As fate would have it, he found nothing at all; the sun set and he was miserable."
+  },
+  {
+   "n": 11,
+   "sa": "किं कर्तव्यं क्व गन्तव्यं न प्राप्तं मेऽद्य किञ्चन ।\nबालाश्च ये गृहे तेषां किं पित्रोश्च भविष्यति ॥",
+   "hi": "क्या करूँ, कहाँ जाऊँ? आज मुझे कुछ नहीं मिला; घर में जो बच्चे हैं और माता-पिता, उनका क्या होगा?",
+   "en": "What shall I do, where shall I go? Today I have found nothing; what will become of the children at home and my parents?"
+  },
+  {
+   "n": 12,
+   "sa": "मदीयं वै कलत्रं च तस्याः किञ्चिद्भविष्यति ।\nकिञ्चिद् गृहीत्वा हि मया गन्तव्यं नान्यथा भवेत् ॥",
+   "hi": "मेरी पत्नी का भी क्या होगा? मुझे कुछ लेकर ही जाना है, अन्यथा नहीं हो सकता।",
+   "en": "And what will become of my wife? I must go home with something; it cannot be otherwise."
+  },
+  {
+   "n": 13,
+   "sa": "इत्थं विचार्य स व्याधो जलाशयसमीपगः ।\nजलावतरणं यत्र तत्र गत्वा स्वयं स्थितः ॥",
+   "hi": "ऐसा विचार करके वह शिकारी जलाशय के पास, जहाँ (पशु) जल में उतरते थे, वहाँ जाकर बैठ गया।",
+   "en": "Thinking this, the hunter went to a pool and stationed himself where the animals came down to the water."
+  },
+  {
+   "n": 14,
+   "sa": "अवश्यमत्र कश्चिद्वै जीवश्चैवागमिष्यति ।\nतं हत्वा स्वगृहं प्रीत्या यास्यामि कृतकार्यकः ॥",
+   "hi": "यहाँ अवश्य कोई जीव आएगा; उसे मारकर कार्य पूरा करके प्रसन्नता से घर जाऊँगा।",
+   "en": "Surely some creature will come here; I will kill it, my task done, and go home happy."
+  },
+  {
+   "n": 15,
+   "sa": "इति मत्वा स वै वृक्षमेकं बिल्वेति संज्ञकम् ।\nसमारुह्य स्थितस्तत्र जलमादाय भिल्लकः ॥",
+   "hi": "ऐसा मानकर वह भील जल लेकर बिल्व नाम के एक वृक्ष पर चढ़कर वहाँ बैठ गया।",
+   "en": "Thinking so, the Bhil took some water, climbed a tree called bilva and sat there."
+  },
+  {
+   "n": 16,
+   "sa": "कदायास्यति कश्चिद्वै कदा हन्यामहं पुनः ।\nइति बुद्धिं समास्थाय स्थितोऽसौ क्षुत्तृषान्वितः ॥",
+   "hi": "कब कोई आएगा, कब मैं उसे मारूँगा, ऐसा सोचते हुए वह भूख-प्यास से पीड़ित बैठा रहा।",
+   "en": "When will something come, when will I kill it? With this thought he sat there, tormented by hunger and thirst."
+  },
+  {
+   "n": 17,
+   "sa": "तद्रात्रौ प्रथमे यामे मृगी त्वेका समागता ।\nतृषार्ता चकिता सा च प्रोत्फालं कुर्वती तदा ॥",
+   "hi": "उस रात के पहले पहर में प्यास से व्याकुल, सहमी हुई, उछलती हुई एक हिरनी आई।",
+   "en": "In the first watch of that night a doe came, parched with thirst, timid, leaping as she came."
+  },
+  {
+   "n": 18,
+   "sa": "तां दृष्ट्वा च तदा तेन तद्वधार्थमथो शरः ।\nसंहृष्टेन द्रुतं बाणं धनुषि स्वे हि सन्दधे ॥",
+   "hi": "उसे देखकर प्रसन्न होकर उसने उसे मारने के लिए शीघ्र अपने धनुष पर बाण चढ़ाया।",
+   "en": "Seeing her, he was delighted, and quickly fitted an arrow to his bow to kill her."
+  },
+  {
+   "n": 19,
+   "sa": "इत्येवं कुर्वतस्तस्य जलं बिल्वदलानि च ।\nपतितानि ह्यधस्तत्र शिवलिङ्गमभूत्ततः ॥",
+   "hi": "ऐसा करते हुए उससे जल और बिल्वपत्र नीचे गिरे, जहाँ एक शिवलिंग था।",
+   "en": "As he did so, water and bilva leaves fell from him to the ground below, where there was a Shiva linga."
+  },
+  {
+   "n": 20,
+   "sa": "यामस्य प्रथमस्यैव पूजा जाता शिवस्य च ।\nतन्महिम्ना हि तस्यैव पातकं गलितं तदा ॥",
+   "hi": "(इससे) पहले पहर की शिव-पूजा हो गई, और उसकी महिमा से तब उसका पाप गल गया।",
+   "en": "Thus the worship of Shiva for the first watch was done, and by its power his sin melted away."
+  },
+  {
+   "n": 21,
+   "sa": "तत्रत्यं चैव तच्छब्दं श्रुत्वा सा हरिणी भिया ।\nव्याधं दृष्ट्वा व्याकुला हि वचनं चेदमब्रवीत् ॥",
+   "hi": "वहाँ की आहट सुनकर, शिकारी को देखकर डर से व्याकुल उस हिरनी ने यह वचन कहा:",
+   "en": "Hearing the sound, and seeing the hunter, the doe, shaken with fear, said:"
+  },
+  {
+   "n": 22,
+   "sa": "किं कर्तुमिच्छसि व्याध सत्यं वद ममाग्रतः ।\nतच्छ्रुत्वा हरिणीवाक्यं व्याधो वचनमब्रवीत् ॥",
+   "hi": "हे शिकारी, क्या करना चाहते हो? मेरे सामने सच बताओ। हिरनी का वचन सुनकर शिकारी ने कहा:",
+   "en": "Hunter, what do you mean to do? Tell me the truth to my face. Hearing the doe, the hunter said:",
+   "speaker_sa": "मृग्युवाच",
+   "speaker_hi": "हिरनी ने कहा",
+   "speaker_en": "The doe said"
+  },
+  {
+   "n": 23,
+   "sa": "कुटुम्बं क्षुधितं मेऽद्य हत्वा त्वां तर्पयाम्यहम् ।\nदारुणं तद्वचः श्रुत्वा दृष्ट्वा तं दुर्धरं खलम् ॥",
+   "hi": "मेरा परिवार आज भूखा है; तुम्हें मारकर उन्हें तृप्त करूँगा। उसका कठोर वचन सुनकर और उस दुर्धर दुष्ट को देखकर,",
+   "en": "My family is hungry today; I will kill you and feed them. Hearing his harsh words and seeing that formidable villain,",
+   "speaker_sa": "व्याध उवाच",
+   "speaker_hi": "शिकारी ने कहा",
+   "speaker_en": "The hunter said"
+  },
+  {
+   "n": 24,
+   "sa": "किं करोमि क्व गच्छामि ह्युपायं रचयाम्यहम् ।\nइत्थं विचार्यं सा तत्र वचनं चेदमब्रवीत् ॥",
+   "hi": "(हिरनी ने सोचा:) क्या करूँ, कहाँ जाऊँ? मैं कोई उपाय करती हूँ। ऐसा विचार करके उसने वहाँ यह वचन कहा:",
+   "en": "the doe thought: What shall I do, where shall I go? I must find some way out. Thinking this, she said:"
+  },
+  {
+   "n": 25,
+   "sa": "मन्मांसेन सुखं ते स्याद्देहस्यानर्थकारिणः ।\nअधिकं किं महत्पुण्यं धन्याहं नात्र संशयः ॥",
+   "hi": "इस अनर्थकारी देह के मांस से तुम्हें सुख हो, इससे बढ़कर बड़ा पुण्य क्या? मैं निःसंदेह धन्य हूँ।",
+   "en": "If the flesh of this troublesome body brings you happiness, what greater merit could there be? I am surely blessed.",
+   "speaker_sa": "मृग्युवाच",
+   "speaker_hi": "हिरनी ने कहा",
+   "speaker_en": "The doe said"
+  },
+  {
+   "n": 26,
+   "sa": "उपकारकरस्यैव यत्पुण्यं जायते त्विह ।\nतत्पुण्यं शक्यते नैव वक्तुं वर्षशतैरपि ॥",
+   "hi": "उपकार करने वाले को यहाँ जो पुण्य होता है, वह सैकड़ों वर्षों में भी नहीं कहा जा सकता।",
+   "en": "The merit that comes here to one who helps others cannot be told even in hundreds of years."
+  },
+  {
+   "n": 27,
+   "sa": "परं तु शिशवो मेऽद्य वर्तन्ते स्वाश्रमेऽखिलाः ।\nभगिन्यै तान्समर्प्यैव प्रायास्ये स्वामिनेऽथवा ॥",
+   "hi": "परंतु मेरे सब बच्चे आज मेरे आश्रम में हैं; उन्हें बहन या स्वामी को सौंपकर मैं आऊँगी।",
+   "en": "But all my young ones are at my dwelling today; I will entrust them to my sister or my mate and then come."
+  },
+  {
+   "n": 28,
+   "sa": "न मे मिथ्यावचस्त्वं हि विजानीहि वनेचर ।\nआयास्येऽहं पुनश्चेह समीपं ते न संशयः ॥",
+   "hi": "हे वनचर, मेरा वचन झूठा मत समझो; मैं निःसंदेह फिर यहाँ तुम्हारे पास आऊँगी।",
+   "en": "Forest-dweller, do not think my word false; I will surely come back to you here."
+  },
+  {
+   "n": 29,
+   "sa": "स्थिता सत्येन धरणी सत्येनैव च वारिधिः ।\nसत्येन जलधाराश्च सत्ये सर्वं प्रतिष्ठितम् ॥",
+   "hi": "सत्य से पृथ्वी टिकी है, सत्य से ही समुद्र, सत्य से जलधाराएँ; सत्य में सब प्रतिष्ठित है।",
+   "en": "By truth the earth stands, by truth the ocean, by truth the streams flow; on truth all things rest."
+  },
+  {
+   "n": 30,
+   "sa": "इत्युक्तोऽपि तया व्याधो न मेने तद्वचो यदा ।\nतदा सुविस्मिता भीता वचनं साब्रवीत्पुनः ॥",
+   "hi": "उसके ऐसा कहने पर भी जब शिकारी ने उसका वचन नहीं माना, तब विस्मित और भयभीत होकर उसने फिर कहा:",
+   "en": "When, even after this, the hunter did not believe her, she, astonished and afraid, spoke again:",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 31,
+   "sa": "श‍ृणु व्याध प्रवक्ष्यामि शपथं हि करोम्यहम् ।\nआगच्छेयं यथा ते न समीपं स्वगृहाद्गता ॥",
+   "hi": "हे शिकारी, सुनो, मैं शपथ लेती हूँ; यदि अपने घर जाकर मैं तुम्हारे पास न लौटूँ,",
+   "en": "Listen, hunter, I swear an oath; if, having gone home, I do not come back to you,",
+   "speaker_sa": "मृग्युवाच",
+   "speaker_hi": "हिरनी ने कहा",
+   "speaker_en": "The doe said"
+  },
+  {
+   "n": 32,
+   "sa": "ब्राह्मणो वेदविक्रेता सन्ध्याहीनस्त्रिकालकम् ।\nस्त्रियः स्वस्वामिनो ह्याज्ञां समुल्लङ्घ्य क्रियान्विताः ॥",
+   "hi": "तो वेद बेचने वाले, तीनों समय संध्या न करने वाले ब्राह्मण का, पति की आज्ञा का उल्लंघन करके काम करने वाली स्त्रियों का,",
+   "en": "then may the sin of a Brahmin who sells the Veda and neglects the three twilight prayers, of wives who act against their husbands' wishes,"
+  },
+  {
+   "n": 33,
+   "sa": "कृतघ्ने चैव यत्पापं यत्पापं विमुखे हरे ।\nद्रोहिणश्चैव यत्पापं यत्पापं धर्मलङ्घने ॥",
+   "hi": "कृतघ्न का, हरि से विमुख का, द्रोही का और धर्म का उल्लंघन करने वाले का जो पाप है,",
+   "en": "of the ungrateful, of one who turns away from Hari, of the treacherous and of one who breaks dharma,"
+  },
+  {
+   "n": 34,
+   "sa": "विश्वासघातके यच्च तथा वै छलकर्तरि ।\nतेन पापेन लिम्पामि यद्यहं नागमे पुनः ॥",
+   "hi": "विश्वासघाती और छल करने वाले का जो (पाप है), उस पाप से मैं लिप्त होऊँ, यदि मैं फिर न आऊँ।",
+   "en": "of one who betrays trust and of the deceiver, may that sin cling to me if I do not come back."
+  },
+  {
+   "n": 35,
+   "sa": "इत्याद्यनेकशपथान्मृगी कृत्वा स्थिता यदा ।\nतदा व्याधः स विश्वस्य गच्छेति गृहमब्रवीत् ॥",
+   "hi": "जब हिरनी ऐसी अनेक शपथें लेकर खड़ी रही, तब शिकारी ने विश्वास करके कहा: घर जाओ।",
+   "en": "When the doe had sworn many such oaths and stood there, the hunter believed her and said: Go home."
+  },
+  {
+   "n": 36,
+   "sa": "मृगी हृष्टा जलं पीत्वा गता स्वाश्रममण्डलम् ।\nतावच्च प्रथमो यामस्तस्य निद्रां विना गतः ॥",
+   "hi": "हिरनी प्रसन्न होकर जल पीकर अपने आश्रम-मंडल को गई; तब तक उसका पहला पहर बिना नींद के बीत गया।",
+   "en": "The doe, glad, drank water and went back to her dwelling; by then the first watch had passed for him without sleep."
+  },
+  {
+   "n": 37,
+   "sa": "तदीया भगिनी या वै मृगी च परिभाविता ।\nतस्या मार्गं विचिन्वन्ती ह्याजगाम जलार्थिनी ॥",
+   "hi": "उसकी बहन, जो (उसके बारे में) सोच रही थी, उसका मार्ग खोजती हुई जल के लिए वहाँ आई।",
+   "en": "Her sister, who had been worrying about her, came there for water, searching for the way she had gone."
+  },
+  {
+   "n": 38,
+   "sa": "तां दृष्ट्वा च स्वयं भिल्लोऽकार्षीद्बाणस्य कर्षणम् ।\nपुनश्च जलपत्राणि पतितानि शिवोपरि ॥",
+   "hi": "उसे देखकर भील ने स्वयं बाण खींचा; फिर जल और पत्ते शिव पर गिरे।",
+   "en": "Seeing her, the Bhil drew his arrow; once more water and leaves fell on Shiva."
+  },
+  {
+   "n": 39,
+   "sa": "यामस्य च द्वितीयस्य तेन शम्भोर्महात्मनः ।\nपूजा जाता प्रसङ्गेन व्याधस्य सुखदायिनी ॥",
+   "hi": "उससे संयोगवश महात्मा शम्भु की दूसरे पहर की पूजा हो गई, जो शिकारी को सुख देने वाली थी।",
+   "en": "By this, as it happened, the worship of the great Shambhu for the second watch was done, which would bring the hunter happiness."
+  },
+  {
+   "n": 40,
+   "sa": "मृगी सा प्राह तं दृष्ट्वा किं करोषि वनेचर ।\nपूर्ववत् कथितं तेन तच्छ्रुत्वाह मृगी पुनः ॥",
+   "hi": "वह हिरनी उसे देखकर बोली: हे वनचर, क्या करते हो? उसने पहले जैसा कहा; यह सुनकर हिरनी फिर बोली:",
+   "en": "Seeing him, that doe said: Forest-dweller, what are you doing? He answered as before; hearing it, the doe spoke again:"
+  },
+  {
+   "n": 41,
+   "sa": "धन्याहं श्रूयतां व्याध सफलं देहधारणम् ।\nअनित्येन शरीरेण ह्युपकारो भविष्यति ॥",
+   "hi": "हे शिकारी, सुनो, मैं धन्य हूँ, मेरा देह धारण करना सफल है; इस अनित्य शरीर से उपकार होगा।",
+   "en": "Listen, hunter, I am blessed, my life in this body is fruitful; this passing body will be of use to someone.",
+   "speaker_sa": "मृग्युवाच",
+   "speaker_hi": "हिरनी ने कहा",
+   "speaker_en": "The doe said"
+  },
+  {
+   "n": 42,
+   "sa": "परन्तु मम बालाश्च गृहे तिष्ठन्ति चार्भकाः ।\nभर्त्रे तांश्च समर्प्यैव ह्यागमिष्याम्यहं पुनः ॥",
+   "hi": "परंतु मेरे छोटे बच्चे घर में हैं; उन्हें पति को सौंपकर मैं फिर आऊँगी।",
+   "en": "But my little ones are at home; I will hand them over to my mate and come back."
+  },
+  {
+   "n": 43,
+   "sa": "त्वया चोक्तं न मन्येऽहं हन्मि त्वां नात्र संशयः ।\nतच्छ्रुत्वा हरिणी प्राह शपथं कुर्वती हरेः ॥",
+   "hi": "तुम्हारा कहा मैं नहीं मानता; तुम्हें निःसंदेह मारूँगा। यह सुनकर हिरनी ने हरि की शपथ लेते हुए कहा:",
+   "en": "I do not believe what you say; I will surely kill you. Hearing this, the doe swore by Hari and said:",
+   "speaker_sa": "व्याध उवाच",
+   "speaker_hi": "शिकारी ने कहा",
+   "speaker_en": "The hunter said"
+  },
+  {
+   "n": 44,
+   "sa": "श‍ृणु व्याध प्रवक्ष्यामि नागच्छेयं पुनर्यदि ।\nवाचा विचलितो यस्तु सुकृतं तेन हारितम् ॥",
+   "hi": "हे शिकारी, सुनो; यदि मैं फिर न आऊँ, (तो) जो वचन से डिगता है, उसने अपना पुण्य गँवा दिया;",
+   "en": "Listen, hunter; if I do not come back, then, as one who breaks her word loses her merit,",
+   "speaker_sa": "मृग्युवाच",
+   "speaker_hi": "हिरनी ने कहा",
+   "speaker_en": "The doe said"
+  },
+  {
+   "n": 45,
+   "sa": "परिणीतां स्त्रियं हित्वा गच्छत्यन्यां च यः पुमान् ।\nवेदधर्मं समुल्लङ्घ्य कल्पितेन च यो व्रजेत् ॥",
+   "hi": "जो पुरुष विवाहित स्त्री को छोड़कर दूसरी के पास जाता है, जो वेद-धर्म का उल्लंघन करके कल्पित (मार्ग) से चलता है,",
+   "en": "as a man who leaves his wedded wife to go to another, one who breaks the Vedic dharma and follows a made-up path,"
+  },
+  {
+   "n": 46,
+   "sa": "विष्णुभक्तिसमायुक्तः शिवनिन्दां करोति यः ।\nपित्रोः क्षयाहमासाद्य शून्यं चैवाक्रमेदिह ॥",
+   "hi": "जो विष्णु-भक्ति से युक्त होकर शिव की निंदा करता है, जो माता-पिता के श्राद्ध के दिन (उसे) छोड़ देता है,",
+   "en": "one who is devoted to Vishnu yet reviles Shiva, one who lets his parents' death anniversary pass without rites,"
+  },
+  {
+   "n": 47,
+   "sa": "कृत्वा च परितापं हि करोति वचनं पुनः ।\nतेन पापेन लिम्पामि नागच्छेयं पुनर्यदि ॥",
+   "hi": "जो दुःख देकर फिर (मीठा) वचन बोलता है, उस पाप से मैं लिप्त होऊँ, यदि मैं फिर न आऊँ।",
+   "en": "one who causes pain and then speaks sweetly, may that sin cling to me if I do not come back."
+  },
+  {
+   "n": 48,
+   "sa": "इत्युक्तश्च तया व्याधो गच्छेत्याह मृगीं च सः ।\nसा मृगी च जलं पीत्वा हृष्टागच्छत्स्वमाश्रमम् ॥",
+   "hi": "उसके ऐसा कहने पर शिकारी ने हिरनी से कहा: जाओ; वह हिरनी जल पीकर प्रसन्न होकर अपने आश्रम गई।",
+   "en": "When she said this, the hunter told the doe: Go; and the doe drank water and went happily back to her dwelling.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 49,
+   "sa": "तावद् द्वितीयो यामो वै तस्य निद्रां विना गतः ।\nएतस्मिन्समये तत्र प्राप्ते यामे तृतीयके ॥",
+   "hi": "तब तक उसका दूसरा पहर भी बिना नींद के बीत गया; इसी समय तीसरा पहर आ गया।",
+   "en": "By then his second watch too had passed without sleep; and now the third watch came."
+  },
+  {
+   "n": 50,
+   "sa": "ज्ञात्वा विलम्बं चकितस्तदन्वेषणतत्परः ।\nतद्यामे मृगमद्राक्षीज्जलमार्गगतं ततः ॥",
+   "hi": "देर जानकर चकित होकर उनकी खोज में लगे (शिकारी ने) उस पहर में जल के मार्ग पर आते एक हिरन को देखा।",
+   "en": "Realising the delay and growing anxious, intent on looking out for them, in that watch he saw a stag coming down the path to the water."
+  },
+  {
+   "n": 51,
+   "sa": "पुष्टं मृगं च तं दृष्ट्वा हृष्टो वनचरः स वै ।\nशरं धनुषि सन्धाय हन्तुं तं हि प्रचक्रमे ॥",
+   "hi": "उस मोटे-ताज़े हिरन को देखकर प्रसन्न वनचर ने धनुष पर बाण चढ़ाकर उसे मारना आरंभ किया।",
+   "en": "Seeing that plump stag, the forest-dweller was delighted, fitted an arrow to his bow and made ready to kill it."
+  },
+  {
+   "n": 52,
+   "sa": "तदैवं कुर्वतस्तस्य बिल्वपत्राणि कानिचित् ।\nतत्प्रारब्धवशाद् द्विजाः पतितानि शिवोपरि ॥",
+   "hi": "हे द्विजो, ऐसा करते हुए उसके प्रारब्ध के वश कुछ बिल्वपत्र शिव पर गिरे।",
+   "en": "Brahmins, as he did so, by the force of his destiny, some bilva leaves fell on Shiva."
+  },
+  {
+   "n": 53,
+   "sa": "तेन तृतीययामस्य तद्रात्रौ तस्य भाग्यतः ।\nपूजा जाता शिवस्यैव कृपालुत्वं प्रदर्शितम् ॥",
+   "hi": "उससे उस रात उसके भाग्य से तीसरे पहर की शिव-पूजा हो गई; (शिव ने) अपनी कृपालुता दिखाई।",
+   "en": "Through this, by his good fortune, the worship of Shiva for the third watch was done that night; Shiva showed his compassion."
+  },
+  {
+   "n": 54,
+   "sa": "श्रुत्वा तत्र च तं शब्दं किं करोषीति प्राह सः ।\nकुटुम्बार्थमहं हन्मि त्वां व्याधश्चेति सोऽब्रवीत् ॥",
+   "hi": "वहाँ आहट सुनकर उसने (हिरन ने) कहा: क्या करते हो? शिकारी ने कहा: परिवार के लिए मैं तुम्हें मारूँगा।",
+   "en": "Hearing the sound, the stag said: What are you doing? The hunter said: I will kill you for my family."
+  },
+  {
+   "n": 55,
+   "sa": "तच्छ्रुत्वा व्याधवचनं हरिणो हृष्टमानसः ।\nद्रुतमेव च तं व्याधं वचनं चेदमब्रवीत् ॥",
+   "hi": "शिकारी का वचन सुनकर प्रसन्न मन वाले हिरन ने शीघ्र उस शिकारी से यह कहा:",
+   "en": "Hearing the hunter's words, the stag, glad at heart, quickly said to him:"
+  },
+  {
+   "n": 56,
+   "sa": "धन्योऽहं पुष्टिमानद्य भवत्तृप्तिर्भविष्यति ।\nयस्याङ्गं नोपकारार्थं तस्य सर्वं वृथा गतम् ॥",
+   "hi": "मैं धन्य हूँ, आज हृष्ट-पुष्ट हूँ, तुम्हारी तृप्ति होगी; जिसका शरीर उपकार के लिए नहीं, उसका सब व्यर्थ गया।",
+   "en": "I am blessed, and well fed today; you will be satisfied; one whose body is of no use to others has lived in vain.",
+   "speaker_sa": "हरिण उवाच",
+   "speaker_hi": "हिरन ने कहा",
+   "speaker_en": "The stag said"
+  },
+  {
+   "n": 57,
+   "sa": "यो वै सामर्थ्ययुक्तश्च नोपकारं करोति वै ।\nतत्सामर्थ्यं भवेद व्यर्थं परत्र नरकं व्रजेत् ॥",
+   "hi": "जो सामर्थ्य होते हुए भी उपकार नहीं करता, उसका सामर्थ्य व्यर्थ है और वह परलोक में नरक जाता है।",
+   "en": "Whoever has the strength to help but does not, his strength is wasted, and hereafter he goes to hell."
+  },
+  {
+   "n": 58,
+   "sa": "परन्तु बालकान् स्वांश्च समर्प्य जननीं शिशून् ।\nआश्वास्याप्यथ तान् सर्वानागमिष्याम्यहं पुनः ॥",
+   "hi": "परंतु अपने बच्चों को उनकी माता को सौंपकर और उन सबको आश्वासन देकर मैं फिर आऊँगा।",
+   "en": "But I will entrust my young ones to their mother, comfort them all and then come back."
+  },
+  {
+   "n": 59,
+   "sa": "इत्युक्तस्तेन स व्याधो विस्मितोऽतीव चेतसि ।\nमनाक् शुद्धमना नष्टपापपुञ्जो वचोऽब्रवीत् ॥",
+   "hi": "उसके ऐसा कहने पर वह शिकारी मन में अत्यंत विस्मित हुआ; कुछ शुद्ध मन वाले, पापों के ढेर नष्ट हो चुके उसने कहा:",
+   "en": "When the stag said this, the hunter was utterly amazed at heart; his mind somewhat purified, his heap of sins destroyed, he said:"
+  },
+  {
+   "n": 60,
+   "sa": "ये ये समागताश्चात्र ते ते सर्वे त्वया यथा ।\nकथयित्वा गता ह्यत्र नायान्त्यद्यापि वञ्चकाः ॥",
+   "hi": "जो-जो यहाँ आए, वे सब तुम्हारी तरह कहकर गए, और वे धोखेबाज़ अभी तक नहीं आए।",
+   "en": "All who came here went away saying just what you say, and those cheats have not yet come back.",
+   "speaker_sa": "व्याध उवाच",
+   "speaker_hi": "शिकारी ने कहा",
+   "speaker_en": "The hunter said"
+  },
+  {
+   "n": 61,
+   "sa": "त्वं चापि सङ्कटे प्राप्तो व्यलीकं च गमिष्यसि ।\nमम सञ्जीवनं चाद्य भविष्यति कथं मृग ॥",
+   "hi": "तुम भी संकट में पड़कर झूठ बोलकर चले जाओगे; हे मृग, आज मेरा जीवन-निर्वाह कैसे होगा?",
+   "en": "You too, caught in trouble, will tell a lie and go; stag, how will I keep my family alive today?"
+  },
+  {
+   "n": 62,
+   "sa": "श‍ृणु व्याध प्रवक्ष्यामि नानृतं विद्यते मयि ।\nसत्येन सर्वं ब्रह्माण्डं तिष्ठत्येव चराचरम् ॥",
+   "hi": "हे शिकारी, सुनो, मुझमें झूठ नहीं है; सत्य से ही चर-अचर सारा ब्रह्मांड टिका है।",
+   "en": "Listen, hunter, there is no falsehood in me; by truth alone the whole universe, moving and unmoving, stands.",
+   "speaker_sa": "मृग उवाच",
+   "speaker_hi": "हिरन ने कहा",
+   "speaker_en": "The stag said"
+  },
+  {
+   "n": 63,
+   "sa": "यस्य वाणी व्यलीका हि तत्पुण्यं गलितं क्षणात् ।\nतथापि श‍ृणु वै सत्यां प्रतिज्ञां मम भिल्लक ॥",
+   "hi": "जिसकी वाणी झूठी है, उसका पुण्य क्षण भर में गल जाता है; फिर भी हे भील, मेरी सच्ची प्रतिज्ञा सुनो:",
+   "en": "One whose word is false loses his merit in an instant; still, Bhil, hear my true pledge:"
+  },
+  {
+   "n": 64,
+   "sa": "सन्ध्यायां मैथुने घस्रे शिवरात्र्यां च भोजने ।\nकूटसाक्ष्ये न्यासहारे सन्ध्याहीने द्विजे तथा ॥",
+   "hi": "संध्या में और दिन में मैथुन का, शिवरात्रि में भोजन का, झूठी गवाही का, धरोहर हड़पने का, संध्या न करने वाले ब्राह्मण का,",
+   "en": "the sin of lying with a woman at twilight or by day, of eating on Shivaratri, of false witness, of stealing a deposit, of a Brahmin who neglects the twilight prayers,"
+  },
+  {
+   "n": 65,
+   "sa": "शिवहीनं मुखं यस्य नोपकर्ता क्षमोऽपि सन् ।\nपर्वणि श्रीफलस्यैव त्रोटनेऽभक्ष्यभक्षणे ॥",
+   "hi": "जिसके मुख में शिव (का नाम) नहीं, जो समर्थ होकर भी उपकार नहीं करता, पर्व पर बिल्व (पत्र) तोड़ने का, अभक्ष्य खाने का,",
+   "en": "of one whose lips never speak Shiva's name, of one able to help who does not, of breaking bilva on a holy day, of eating forbidden food,"
+  },
+  {
+   "n": 66,
+   "sa": "असम्पूज्य शिवं भस्मरहितश्चान्नभुक् च यः ।\nएतेषां पातकं मे स्यान्नागच्छेयं पुनर्यदि ॥",
+   "hi": "और जो शिव की पूजा किए बिना और भस्म लगाए बिना अन्न खाता है, इन सबका पाप मुझे लगे, यदि मैं फिर न आऊँ।",
+   "en": "and of one who eats without worshipping Shiva and without wearing sacred ash; may the sin of all these be mine if I do not come back."
+  },
+  {
+   "n": 67,
+   "sa": "इति श्रुत्वा वचस्तस्य गच्छ शीघ्रं समाव्रज ।\nस व्याधेनैवमुक्तस्तु जलं पीत्वा गतो मृगः ॥",
+   "hi": "उसका यह वचन सुनकर (शिकारी ने कहा:) जाओ, शीघ्र लौट आना। शिकारी के ऐसा कहने पर वह हिरन जल पीकर चला गया।",
+   "en": "Hearing his words, the hunter said: Go, and come back quickly. At this the stag drank water and went.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 68,
+   "sa": "ते सर्वे मिलितास्तत्र स्वाश्रमे कृतसुप्रणाः ।\nवृत्तान्तं चैव तं सर्वं श्रुत्वा सम्यक् परस्परम् ॥",
+   "hi": "अपनी प्रतिज्ञाएँ करके वे सब अपने आश्रम में मिले, और उन्होंने आपस में वह सारा वृत्तांत भली-भाँति सुना।",
+   "en": "Having made their pledges, they all met at their dwelling and told one another the whole story."
+  },
+  {
+   "n": 69,
+   "sa": "गन्तव्यं निश्चयेनेति सत्यपाशेन यन्त्रिताः ।\nआश्वास्य बालकांस्तत्र गन्तुमुत्कण्ठितास्तदा ॥",
+   "hi": "सत्य के बंधन में बँधे उन्होंने निश्चय किया कि जाना ही है; बच्चों को वहाँ आश्वासन देकर वे जाने को उत्सुक हुए।",
+   "en": "Bound by the bond of truth, they resolved that they must go; comforting the young ones there, they grew eager to leave."
+  },
+  {
+   "n": 70,
+   "sa": "मृगी ज्येष्ठा च या तत्र स्वामिनं वाक्यमब्रवीत् ।\nत्वां विना बालका ह्यत्र कथं स्थास्यन्ति वै मृग ॥",
+   "hi": "वहाँ जो बड़ी हिरनी थी, उसने स्वामी से कहा: हे मृग, तुम्हारे बिना यहाँ बच्चे कैसे रहेंगे?",
+   "en": "The elder doe said to her mate: Stag, how will the young ones manage here without you?"
+  },
+  {
+   "n": 71,
+   "sa": "प्रथमं तु मया तत्र प्रतिज्ञा च कृता प्रभो ।\nतस्मान्मया च गन्तव्यं भवद्भ्यां स्थीयतामिह ॥",
+   "hi": "हे प्रभु, पहले मैंने वहाँ प्रतिज्ञा की थी, इसलिए मुझे जाना चाहिए; आप दोनों यहीं रहिए।",
+   "en": "My lord, I was the first to make a pledge there, so I must go; you two stay here."
+  },
+  {
+   "n": 72,
+   "sa": "इति तद्वचनं श्रुत्वा कनिष्ठा वाक्यमब्रवीत् ।\nअहं त्वत्सेविका चाद्य गच्छामि स्थीयतां त्वया ॥",
+   "hi": "उसका यह वचन सुनकर छोटी ने कहा: मैं आपकी सेविका हूँ, आज मैं जाती हूँ; आप रहिए।",
+   "en": "Hearing her words, the younger said: I am your servant; I will go today; you stay."
+  },
+  {
+   "n": 73,
+   "sa": "तच्छ्रुत्वा च मृगः प्राह गम्यते तत्र वै मया ।\nभवत्यौ तिष्ठतां चात्र मातृतः शिशुरक्षणम् ॥",
+   "hi": "यह सुनकर हिरन बोला: मैं वहाँ जाता हूँ; तुम दोनों यहीं रहो, माता से ही शिशुओं की रक्षा होती है।",
+   "en": "Hearing this, the stag said: I will go there; you two stay here, for the young are best protected by their mothers."
+  },
+  {
+   "n": 74,
+   "sa": "तत्स्वामिवचनं श्रुत्वा मेनाते तन्न धर्मतः ।\nप्रोचुः प्रीत्या स्वभर्तारं वैधव्ये जीवितं च धिक् ॥",
+   "hi": "स्वामी का वह वचन सुनकर उन्होंने उसे धर्म के अनुसार नहीं माना और प्रेम से अपने पति से कहा: वैधव्य में जीने को धिक्कार है।",
+   "en": "Hearing their mate's words, they did not accept them as right, and said lovingly to him: Shame on living on as widows."
+  },
+  {
+   "n": 75,
+   "sa": "बालानाश्वास्य तांस्तत्र समर्प्य सहवासिनः ।\nगतास्ते सर्व एवाशु यत्रास्ते व्याधसत्तमः ॥",
+   "hi": "बच्चों को आश्वासन देकर, उन्हें पड़ोसियों को सौंपकर वे सब शीघ्र वहाँ गए जहाँ वह श्रेष्ठ शिकारी था।",
+   "en": "Comforting the young ones and entrusting them to neighbours, they all hurried to where the excellent hunter was."
+  },
+  {
+   "n": 76,
+   "sa": "ते बाला अपि सर्वे वै विलोक्यानुसमागताः ।\nएतेषां या गतिः स्याद्वै ह्यस्माकं सा भवत्विति ॥",
+   "hi": "वे सब बच्चे भी उन्हें देखकर पीछे-पीछे आ गए: जो इनकी गति होगी, वही हमारी भी हो।",
+   "en": "All the young ones too, seeing them, followed after them: Whatever becomes of them, let it become of us too."
+  },
+  {
+   "n": 77,
+   "sa": "तान् दृष्ट्वा हर्षितो व्याधो बाणं धनुषि सन्दधे ।\nपुनश्च जलपत्राणि पतितानि शिवोपरि ॥",
+   "hi": "उन्हें देखकर प्रसन्न शिकारी ने धनुष पर बाण चढ़ाया; फिर से जल और पत्ते शिव पर गिरे।",
+   "en": "Seeing them, the hunter was delighted and fitted an arrow to his bow; once more water and leaves fell on Shiva."
+  },
+  {
+   "n": 78,
+   "sa": "तेन जाता चतुर्थस्य पूजा यामस्य वै शुभा ।\nतस्य पापं तदा सर्वं भस्मसादभवत् क्षणात् ॥",
+   "hi": "उससे चौथे पहर की शुभ पूजा हो गई, और तब उसका सारा पाप क्षण भर में भस्म हो गया।",
+   "en": "With this the auspicious worship of the fourth watch was done, and all his sin turned to ashes in an instant."
+  },
+  {
+   "n": 79,
+   "sa": "मृगी मृगी मृगश्चोचुः शीघ्रं वै व्याधसत्तम ।\nअस्माकं सार्थकं देहं कुरु त्वं हि कृपां कुरु ॥",
+   "hi": "दोनों हिरनियों और हिरन ने कहा: हे श्रेष्ठ शिकारी, शीघ्र हमारा शरीर सार्थक करो, कृपा करो।",
+   "en": "The two does and the stag said: Excellent hunter, make our bodies worthwhile quickly; be kind."
+  },
+  {
+   "n": 80,
+   "sa": "इति तेषां वचः श्रुत्वा व्याधो विस्मयमागतः ।\nशिवपूजाप्रभावेण ज्ञानं दुर्लभमाप्तवान् ॥",
+   "hi": "उनका यह वचन सुनकर शिकारी विस्मित हो गया; शिव-पूजा के प्रभाव से उसने दुर्लभ ज्ञान पाया।",
+   "en": "Hearing their words, the hunter was astonished; by the power of his worship of Shiva he gained rare wisdom."
+  },
+  {
+   "n": 81,
+   "sa": "एते धन्या मृगाश्चैव ज्ञानहीनाः सुसम्मताः ।\nस्वीयेनैव शरीरेण परोपकरणे रताः ॥",
+   "hi": "ये मृग धन्य हैं; ज्ञानहीन होकर भी ये अत्यंत मान्य हैं, जो अपने ही शरीर से परोपकार में लगे हैं।",
+   "en": "These deer are blessed; though without learning, they are truly worthy, for they are ready to help others with their very bodies."
+  },
+  {
+   "n": 82,
+   "sa": "मानुष्यं जन्म सम्प्राप्य साधितं किं मयाधुना ।\nपरकायं च सम्पीड्य शरीरं पोषितं मया ॥",
+   "hi": "मनुष्य-जन्म पाकर अब तक मैंने क्या साधा? दूसरों के शरीर को पीड़ा देकर मैंने अपना शरीर पाला।",
+   "en": "Having gained a human birth, what have I achieved so far? I have fed my own body by tormenting the bodies of others."
+  },
+  {
+   "n": 83,
+   "sa": "कुटुम्बं पोषितं नित्यं कृत्वा पापान्यनेकशः ।\nएवं पापानि हा कृत्वा का गतिर्मे भविष्यति ॥",
+   "hi": "अनेक पाप करके मैंने नित्य परिवार का पालन किया; हाय, ऐसे पाप करके मेरी क्या गति होगी?",
+   "en": "I have kept my family by committing sin after sin; alas, having sinned so, what will become of me?"
+  },
+  {
+   "n": 84,
+   "sa": "कां वा गतिं गमिष्यामि पातकं जन्मतः कृतम् ।\nइदानीं चिन्तयाम्येवं धिग् धिक् च जीवनं मम ॥",
+   "hi": "जन्म से पाप किया है, मैं कौन-सी गति पाऊँगा? अब ऐसा सोचता हूँ: मेरे जीवन को धिक्कार है, धिक्कार है।",
+   "en": "I have sinned since birth; what fate awaits me? Now I see it: shame on my life, shame!"
+  },
+  {
+   "n": 85,
+   "sa": "इति ज्ञानं समापन्नो बाणं संवारयंस्तदा ।\nगम्यतां च मृगश्रेष्ठा धन्याः स्थ इति चाब्रवीत् ॥",
+   "hi": "ऐसा ज्ञान पाकर उसने बाण रोक लिया और कहा: हे श्रेष्ठ मृगो, जाओ, तुम धन्य हो।",
+   "en": "Gaining this wisdom, he lowered his arrow and said: Go, noble deer; you are blessed."
+  },
+  {
+   "n": 86,
+   "sa": "इत्युक्ते च तदा तेन प्रसन्नः शङ्करस्तदा ।\nपूजितं च स्वरूपं हि दर्शयामास सम्मतम् ॥",
+   "hi": "उसके ऐसा कहने पर शंकर तब प्रसन्न हुए और अपना पूजित, मान्य स्वरूप दिखाया।",
+   "en": "When he said this, Shankara was pleased and showed the very form he had been worshipping."
+  },
+  {
+   "n": 87,
+   "sa": "संस्पृश्य कृपया शम्भुस्तं व्याधं प्रीतितोऽब्रवीत् ।\nवरं ब्रूहि प्रसन्नोऽस्मि व्रतेनानेन भिल्लक ॥",
+   "hi": "कृपा से उस शिकारी को छूकर शम्भु ने प्रेम से कहा: हे भील, इस व्रत से मैं प्रसन्न हूँ; वर माँगो।",
+   "en": "Touching the hunter with compassion, Shambhu said lovingly: Bhil, I am pleased with this vow of yours; ask for a boon."
+  },
+  {
+   "n": 88,
+   "sa": "व्याधोऽपि शिवरूपं च दृष्ट्वा मुक्तोऽभवत्क्षणात् ।\nपपात शिवपादाग्रे सर्वं प्राप्तमिति बुवन् ॥",
+   "hi": "शिकारी भी शिव का रूप देखकर क्षण भर में मुक्त हो गया, और \"सब पा लिया\" कहते हुए शिव के चरणों में गिर पड़ा।",
+   "en": "The hunter too, seeing Shiva's form, was freed in an instant, and fell at Shiva's feet, saying: I have gained everything."
+  },
+  {
+   "n": 89,
+   "sa": "शिवोऽपि सुप्रसन्नात्मा नाम दत्वा गुहेति च ।\nविलोक्य तं कृपादृष्ट्या तस्मै दिव्यान्वरानदात् ॥",
+   "hi": "अत्यंत प्रसन्न शिव ने उसे गुह नाम देकर, कृपा-दृष्टि से देखकर दिव्य वर दिए।",
+   "en": "Shiva, well pleased, gave him the name Guha, looked on him with compassion and granted him divine boons."
+  },
+  {
+   "n": 90,
+   "sa": "श‍ृणु व्याधाद्य भोगांस्त्वं भुङ्क्ष्व दिव्यान्यथेप्सितान् ।\nराजधानीं समाश्रित्य श‍ृङ्गवेरपुरे पराम् ॥",
+   "hi": "हे शिकारी, सुनो; आज से शृंगवेरपुर की उत्तम राजधानी में रहकर मनचाहे दिव्य भोग भोगो।",
+   "en": "Listen, hunter; from today, ruling from the fine capital of Shringaverapura, enjoy whatever divine pleasures you wish.",
+   "speaker_sa": "शिव उवाच",
+   "speaker_hi": "शिव ने कहा",
+   "speaker_en": "Shiva said"
+  },
+  {
+   "n": 91,
+   "sa": "अनपाया वंशवृद्धिः श्लाघनीयः सुरैरपि ।\nगृहे रामस्तव व्याध समायास्यति निश्चितम् ॥",
+   "hi": "तुम्हारा वंश अविनाशी रूप से बढ़ेगा, देवता भी तुम्हारी प्रशंसा करेंगे; हे शिकारी, राम निश्चय ही तुम्हारे घर आएँगे।",
+   "en": "Your line will grow and never fail, even the gods will praise you; hunter, Rama will surely come to your home."
+  },
+  {
+   "n": 92,
+   "sa": "करिष्यति त्वया मैत्रीं मद्भक्तस्नेहकारकः ।\nमत्सेवासक्तचेतास्त्वं मुक्तिं यास्यसि दुर्लभाम् ॥",
+   "hi": "मेरे भक्तों से स्नेह करने वाले वे तुमसे मित्रता करेंगे; मेरी सेवा में मन लगाए तुम दुर्लभ मुक्ति पाओगे।",
+   "en": "He who loves my devotees will make you his friend; with your heart set on serving me, you will gain the rare liberation."
+  },
+  {
+   "n": 93,
+   "sa": "एतस्मिन्नन्तरे ते तु कृत्वा शङ्करदर्शनम् ।\nसर्वे प्रणम्य सन्मुक्तिं मृगयोनेः प्रपेदिरे ॥",
+   "hi": "इसी बीच वे सब (मृग) शंकर के दर्शन करके, प्रणाम करके मृग-योनि से मुक्त हो गए।",
+   "en": "Meanwhile all the deer, having seen Shankara and bowed to him, were released from their birth as animals.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 94,
+   "sa": "विमानं च समारुह्य दिव्यदेहा गतास्तदा ।\nशिवदर्शनमात्रेण शापान्मुक्ता दिवं गताः ॥",
+   "hi": "दिव्य देह पाकर वे विमान पर चढ़कर चले गए; शिव के दर्शन मात्र से शाप से मुक्त होकर वे स्वर्ग गए।",
+   "en": "Taking divine bodies, they mounted a celestial car and departed; freed from a curse by the mere sight of Shiva, they went to heaven."
+  },
+  {
+   "n": 95,
+   "sa": "व्याधेश्वरः शिवो जातः पर्वते ह्यर्बुदाचले ।\nदर्शनात्पूजनात्सद्यो भुक्तिमुक्तिप्रदायकः ॥",
+   "hi": "अर्बुद पर्वत पर शिव व्याधेश्वर हुए, जो दर्शन और पूजा से तुरंत भोग और मुक्ति देने वाले हैं।",
+   "en": "On Mount Arbuda Shiva became Vyadheshvara, Lord of the Hunter, who at once grants enjoyment and liberation to those who see and worship him."
+  },
+  {
+   "n": 96,
+   "sa": "व्याधोऽपि तद्दिनान्नूनं भोगान्स भूसुरसत्तमाः ।\nभुक्त्वा रामकृपां प्राप्य शिवसायुज्यमाप्तवान् ॥",
+   "hi": "हे श्रेष्ठ भूसुरो, उस दिन से शिकारी ने भी भोग भोगकर, राम की कृपा पाकर शिव का सायुज्य पाया।",
+   "en": "Best of gods on earth, from that day the hunter too enjoyed every pleasure, won Rama's grace and attained union with Shiva."
+  },
+  {
+   "n": 97,
+   "sa": "अज्ञानात्स व्रतं चैतत् कृत्वा सायुज्यमाप्तवान् ।\nकिं पुनर्भक्तिसम्पन्ना यान्ति तन्मयतां शुभाम् ॥",
+   "hi": "अनजाने में यह व्रत करके उसने सायुज्य पाया; फिर भक्ति से युक्त (व्रती) शुभ तन्मयता क्यों न पाएँगे?",
+   "en": "Keeping this vow unknowingly, he attained union with Shiva; how much more will those full of devotion attain blessed oneness with him!"
+  },
+  {
+   "n": 98,
+   "sa": "विचार्य सर्वशास्त्राणि धर्मांश्चैवाप्यनेकशः ।\nशिवरात्रिव्रतमिदं सर्वोत्कृष्टं प्रकीर्तितम् ॥",
+   "hi": "सब शास्त्रों और अनेक धर्मों का विचार करके यह शिवरात्रि व्रत सबसे श्रेष्ठ कहा गया है।",
+   "en": "After weighing all the scriptures and many forms of dharma, this vow of Shivaratri is declared the greatest of all."
+  },
+  {
+   "n": 99,
+   "sa": "व्रतानि विविधान्यत्र तीर्थानि विविधानि च ।\nदानानि च विचित्राणि मखाश्च विविधास्तथा ॥",
+   "hi": "यहाँ नाना व्रत, नाना तीर्थ, विचित्र दान और नाना यज्ञ,",
+   "en": "The many vows here, the many tirthas, the wonderful gifts and the many sacrifices,"
+  },
+  {
+   "n": 100,
+   "sa": "तपांसि विविधान्येव जपाश्चैवाप्यनेकशः ।\nनैतेन समतां यान्ति शिवरात्रिव्रतेन च ॥",
+   "hi": "नाना तप और अनेक जप, ये सब शिवरात्रि व्रत की बराबरी नहीं कर सकते।",
+   "en": "the many penances and the countless repetitions of mantras, none of these can equal the vow of Shivaratri."
+  },
+  {
+   "n": 101,
+   "sa": "तस्माच्छुभतरं चैतत्कर्तव्यं हितमीप्सुभिः ।\nशिवरात्रिव्रतं दिव्यं भुक्तिमुक्तिप्रदं सदा ॥",
+   "hi": "इसलिए हित चाहने वालों को यह अत्यंत शुभ, दिव्य, सदा भोग-मोक्ष देने वाला शिवरात्रि व्रत करना चाहिए।",
+   "en": "So those who seek their good should keep this most auspicious and divine vow of Shivaratri, which always grants enjoyment and liberation."
+  },
+  {
+   "n": 102,
+   "sa": "एतत्सर्वं समाख्यातं शिवरात्रिव्रतं शुभम् ।\nव्रतराजेति विख्यातं किमन्यच्छ्रोतुमिच्छसि ॥",
+   "hi": "यह सब शुभ शिवरात्रि व्रत, जो व्रतराज नाम से विख्यात है, कहा गया; और क्या सुनना चाहते हो?",
+   "en": "All this has been told of the auspicious vow of Shivaratri, famed as the king of vows; what else would you hear?"
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
