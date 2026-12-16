@@ -1,0 +1,498 @@
+{
+ "chapter": 34,
+ "title_sa": "सर्वमन्वतरानुर्कार्तनम्",
+ "title_hi": "सब मन्वंतरों का वर्णन",
+ "title_en": "The Ages of the Manus",
+ "summary_hi": "शौनक के पूछने पर सूत चौदह मनुओं का वर्णन करते हैं: बीते हुए स्वायंभुव, स्वारोचिष, उत्तम, तामस, रैवत और चाक्षुष; वर्तमान वैवस्वत; और आने वाले सावर्णि, दक्षसावर्णि, ब्रह्मसावर्णि, धर्मसावर्णि, रुद्रसावर्णि, देवसावर्णि (रौच्य) और इंद्रसावर्णि (भौत्य)। प्रत्येक मन्वंतर के सप्तर्षि, देवगण, इंद्र और मनु के पुत्र बताए गए हैं; आने वाले सावर्णि मन्वंतर में विरोचन-पुत्र बलि इंद्र होंगे, और एक मन्वंतर में स्वयं महेश्वर शंभु इंद्र होंगे। प्रत्येक मन्वंतर लगभग इकहत्तर युगों का है, और कल्प के अंत में सब प्राणी सूर्य की किरणों से जलकर नारायण में प्रवेश करते हैं, जबकि संहारक काल-रूप रुद्र हैं।",
+ "summary_en": "At Shaunaka's request Suta describes the fourteen Manus: the past ones, Svayambhuva, Svarochisha, Uttama, Tamasa, Raivata and Chakshusha; the present one, Vaivasvata; and those to come, Savarni, Daksha-Savarni, Brahma-Savarni, Dharma-Savarni, Rudra-Savarni, Deva-Savarni or Raucya, and Indra-Savarni or Bhautya. For each age he names the Seven Sages, the hosts of gods, the Indra and the sons of the Manu; in the coming Savarni age Bali, son of Virochana, will be Indra, and in one age Shambhu, Maheshvara himself, will be Indra. Each age of a Manu lasts about seventy-one cycles of ages, and at the end of an aeon all beings, burned by the sun's rays, enter into Narayana, while Rudra, who is Time, is the destroyer.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "मन्वन्तराणि सर्वाणि विस्तरेणानुकीर्तय ।\nयावन्तो मनवश्चैव श्रोतुमिच्छामि तानहम् ॥",
+   "hi": "सब मन्वंतरों का विस्तार से वर्णन कीजिए; जितने मनु हैं, उन्हें मैं सुनना चाहता हूँ।",
+   "en": "Describe all the ages of the Manus in detail; I wish to hear of every Manu there is.",
+   "speaker_sa": "शौनक उवाच",
+   "speaker_hi": "शौनक ने कहा",
+   "speaker_en": "Shaunaka said"
+  },
+  {
+   "n": 2,
+   "sa": "स्वायम्भुवो मनुश्चैव ततः स्वारोचिषस्तथा ।\nउत्तमस्तामसश्चैव रैवतश्चाक्षुषस्तथा ॥",
+   "hi": "स्वायंभुव मनु, फिर स्वारोचिष, उत्तम, तामस, रैवत और चाक्षुष,",
+   "en": "Svayambhuva Manu, then Svarochisha, Uttama, Tamasa, Raivata and Chakshusha:",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 3,
+   "sa": "एते च मनवः षट् ते सम्प्रोक्ता मुनिपुङ्गव ।\nवैवस्वतो मुनिश्रेष्ठ साम्प्रतं मनुरुच्यते ॥",
+   "hi": "हे मुनिश्रेष्ठ, ये छह मनु तुमसे कहे गए; हे मुनिश्रेष्ठ, वर्तमान मनु वैवस्वत कहलाते हैं।",
+   "en": "best of sages, these six Manus have been named to you; the present Manu, best of sages, is called Vaivasvata."
+  },
+  {
+   "n": 4,
+   "sa": "सावर्णिश्च मनुश्चैव ततो रौच्यस्तथा परः ।\nतथैव ब्रह्मसावर्णिश्चत्वारो मनवस्तथा ॥",
+   "hi": "सावर्णि मनु, फिर रौच्य, और ब्रह्मसावर्णि, (ऐसे) चार मनु (और हैं),",
+   "en": "Savarni Manu, then Raucya, and Brahma-Savarni: so there are four more Manus,"
+  },
+  {
+   "n": 5,
+   "sa": "तथैव धर्मसावर्णी रुद्रसावर्णिरेव च ।\nदेवसावर्णिराख्यात इन्द्रसावर्णिरेव च ॥",
+   "hi": "और धर्मसावर्णि, रुद्रसावर्णि, देवसावर्णि और इंद्रसावर्णि कहे गए हैं।",
+   "en": "and Dharma-Savarni, Rudra-Savarni, Deva-Savarni and Indra-Savarni are named."
+  },
+  {
+   "n": 6,
+   "sa": "अतीता वर्तमानाश्च तथैवानागताश्च ये ।\nकीर्तिता मनवश्चापि मयैवैते यथा श्रुताः ॥",
+   "hi": "बीते हुए, वर्तमान और आने वाले जो मनु हैं, वे मैंने जैसे सुने, वैसे कहे।",
+   "en": "The Manus past, present and to come I have named just as I heard them."
+  },
+  {
+   "n": 7,
+   "sa": "मुने चतुर्दशैतानि त्रिकालानुगतानि ते ।\nप्रोक्तानि निर्मितः कल्पो युगसाहस्रपर्ययः ॥",
+   "hi": "हे मुनि, तीनों कालों में व्याप्त ये चौदह (मन्वंतर) तुमसे कहे गए; हज़ार युगों के क्रम से कल्प बनता है।",
+   "en": "Sage, these fourteen ages, spanning the three times, have been told to you; an aeon is made up of a thousand cycles of ages."
+  },
+  {
+   "n": 8,
+   "sa": "ऋषींस्तेषां प्रवक्ष्यामि पुत्त्रान् देवगणांस्तथा ।\nश‍ृणु शौनक सुप्रीत्या क्रमशस्तान्यशस्विनः ॥",
+   "hi": "हे शौनक, अब उनके ऋषि, पुत्र और देवगण क्रम से कहूँगा; उन यशस्वियों को प्रेम से सुनो।",
+   "en": "Shaunaka, now I will tell you in turn of their sages, sons and hosts of gods; listen gladly to these glorious ones."
+  },
+  {
+   "n": 9,
+   "sa": "मरीचिरत्रिर्भगवानङ्गिराः पुलहः क्रतुः ।\nपुलस्त्यश्च वसिष्ठश्च सप्तैते ब्रह्मणः सुताः ॥",
+   "hi": "मरीचि, अत्रि, भगवान अंगिरा, पुलह, क्रतु, पुलस्त्य और वसिष्ठ, ये सात ब्रह्मा के पुत्र हैं।",
+   "en": "Marichi, Atri, the lord Angiras, Pulaha, Kratu, Pulastya and Vasishtha: these seven are the sons of Brahma."
+  },
+  {
+   "n": 10,
+   "sa": "उत्तरस्यां दिशि तथा मुने सप्तर्षयस्तथा ।\nयामा नाम तथा देवा आसन्स्वायम्भुवेऽन्तरे ॥",
+   "hi": "हे मुनि, उत्तर दिशा में ये सप्तर्षि (हैं); स्वायंभुव मन्वंतर में याम नाम के देवता थे।",
+   "en": "Sage, these are the Seven Sages of the northern sky; in the age of Svayambhuva the gods were called the Yamas."
+  },
+  {
+   "n": 11,
+   "sa": "आग्नीध्रश्चाग्निबाहुश्च मेधा मेधातिथिर्वसुः ।\nज्योतिष्मान्धृतिमान्हव्यः सवनः शुभ्र एव च ॥",
+   "hi": "आग्नीध्र, अग्निबाहु, मेधा, मेधातिथि, वसु, ज्योतिष्मान, धृतिमान, हव्य, सवन और शुभ्र,",
+   "en": "Agnidhra, Agnibahu, Medha, Medhatithi, Vasu, Jyotishman, Dhritiman, Havya, Savana and Shubhra:"
+  },
+  {
+   "n": 12,
+   "sa": "स्वायम्भुवस्य पुत्रास्ते मनोर्दश महात्मनः ।\nकीर्तिता मुनिशार्दूल तत्रेन्द्रो यज्ञ उच्यते ॥",
+   "hi": "हे मुनिशार्दूल, ये स्वायंभुव मनु के दस महात्मा पुत्र कहे गए; वहाँ इंद्र यज्ञ कहलाते हैं।",
+   "en": "tiger among sages, these are named the ten great-souled sons of Svayambhuva Manu; Indra in that age is called Yajna."
+  },
+  {
+   "n": 13,
+   "sa": "प्रथमं कथितं तात दिव्यं मन्वतरं तथा ।\nद्वितीयं ते प्रवक्ष्यामि तन्निबोध यथातथम् ॥",
+   "hi": "हे तात, इस प्रकार पहला दिव्य मन्वंतर कहा; दूसरा तुमसे कहूँगा, उसे यथार्थ रूप से समझो।",
+   "en": "My child, thus the first divine age of Manu has been told; I will tell you the second; understand it as it is."
+  },
+  {
+   "n": 14,
+   "sa": "ऊर्जस्तम्भः परस्तम्भ ऋषभो वसुमांस्तथा ।\nज्योतिष्मान् द्युतिमांश्चैव रोचिष्मान् सप्तमस्तथा ॥",
+   "hi": "ऊर्ज, स्तंभ, परस्तंभ, ऋषभ, वसुमान, ज्योतिष्मान, द्युतिमान और सातवें रोचिष्मान,",
+   "en": "Urja, Stambha, Parastambha, Rishabha, Vasuman, Jyotishman, Dyutiman and the seventh, Rochishman:"
+  },
+  {
+   "n": 15,
+   "sa": "एते महर्षयो ज्ञेयास्तत्रेन्द्रो रोचनस्तथा ।\nदेवाश्च तुषिता नाम स्मृताः स्वारोचिषेंऽतरे ॥",
+   "hi": "ये महर्षि जानने चाहिए; वहाँ इंद्र रोचन हैं, और स्वारोचिष मन्वंतर में तुषित नाम के देवता माने गए हैं।",
+   "en": "these should be known as the great sages; there the Indra is Rochana, and in the Svarochisha age the gods are called the Tushitas."
+  },
+  {
+   "n": 16,
+   "sa": "हरिघ्नः सुकृतिर्ज्योतिरयोमूर्तिरयस्मयः ।\nप्रथितश्च मनस्युश्च नभः सूर्यस्तथैव च ॥",
+   "hi": "हरिघ्न, सुकृति, ज्योति, अयोमूर्ति, अयस्मय, प्रथित, मनस्यु, नभ और सूर्य,",
+   "en": "Harighna, Sukriti, Jyoti, Ayomurti, Ayasmaya, Prathita, Manasyu, Nabha and Surya:"
+  },
+  {
+   "n": 17,
+   "sa": "स्वारोचिषस्य पुत्रास्ते मनोर्दश महात्मनः ।\nकीर्तिता मुनिशार्दूल महावीर्यपराक्रमाः ॥",
+   "hi": "हे मुनिशार्दूल, ये स्वारोचिष मनु के दस महात्मा, महापराक्रमी पुत्र कहे गए।",
+   "en": "tiger among sages, these are named the ten great-souled sons of Svarochisha Manu, of great valour."
+  },
+  {
+   "n": 18,
+   "sa": "द्वितीयमेतत्कथितं मुने मन्वन्तरं मया ।\nतृतीयं तव वक्ष्यामि तन्निबोध यथातथम् ॥",
+   "hi": "हे मुनि, मैंने यह दूसरा मन्वंतर कहा; तीसरा तुमसे कहूँगा, उसे यथार्थ रूप से समझो।",
+   "en": "Sage, I have told you this second age of Manu; I will tell you the third; understand it as it is."
+  },
+  {
+   "n": 19,
+   "sa": "वसिष्ठपुत्राः सप्तासन्वासिष्ठा इति विश्रुताः ।\nहिरण्यगर्भस्य सुता ऊर्जा नाम महौजसः ॥",
+   "hi": "वसिष्ठ के सात पुत्र वासिष्ठ नाम से प्रसिद्ध थे, (और) हिरण्यगर्भ के ऊर्ज नाम के महातेजस्वी पुत्र;",
+   "en": "The seven sons of Vasishtha, famed as the Vasishthas, and the mighty sons of Hiranyagarbha called the Urjas,"
+  },
+  {
+   "n": 20,
+   "sa": "ऋषयोऽत्र समाख्याताः कीर्त्यमानान्निबोध मे ।\nऔत्तमेया ऋषिश्रेष्ठ दश पुत्रा मनोः स्मृताः ॥",
+   "hi": "यहाँ ये ऋषि कहे गए हैं; कहे जाते हुए (पुत्रों) को मुझसे समझो; हे ऋषिश्रेष्ठ, उत्तम मनु के दस पुत्र माने गए हैं:",
+   "en": "are named as the sages here; now learn from me the sons as I name them; best of seers, Uttama Manu is said to have ten sons:"
+  },
+  {
+   "n": 21,
+   "sa": "इष ऊर्जित ऊर्जश्च मधुर्माधव एव च ।\nशुचिः शुक्रवहश्चैव नभसो नभ एव च ॥",
+   "hi": "इष, ऊर्जित, ऊर्ज, मधु, माधव, शुचि, शुक्र, वह, नभस और नभ।",
+   "en": "Isha, Urjita, Urja, Madhu, Madhava, Shuchi, Shukra, Vaha, Nabhasa and Nabha."
+  },
+  {
+   "n": 22,
+   "sa": "ऋषभस्तत्र देवाश्च सत्यवेदश्रुतादयः ।\nतत्रेन्द्रः सत्यजिन्नाम त्रैलोक्याधिपतिर्मुने ॥",
+   "hi": "वहाँ ऋषभ और सत्य, वेदश्रुत आदि देवता हैं; हे मुनि, वहाँ तीनों लोकों के स्वामी इंद्र सत्यजित नाम के हैं।",
+   "en": "There the gods are Rishabha and the Satyas, the Vedashrutas and others; sage, the Indra, lord of the three worlds, is named Satyajit."
+  },
+  {
+   "n": 23,
+   "sa": "तृतीयमेतत्परमं मन्वतरमुदाहृतम् ।\nमन्वतरं चतुर्थं ते कथयामि मुने श‍ृणु ॥",
+   "hi": "यह तीसरा श्रेष्ठ मन्वंतर कहा गया; हे मुनि, चौथा मन्वंतर तुमसे कहता हूँ, सुनो।",
+   "en": "This third excellent age of Manu has been told; sage, now hear the fourth."
+  },
+  {
+   "n": 24,
+   "sa": "गार्ग्यः पृथुस्तथा वाग्मी जयो धाता कपीनकः ।\nकपीवान् सप्त ऋषयः सत्या देवगणास्तथा ॥",
+   "hi": "गार्ग्य, पृथु, वाग्मी, जय, धाता, कपीनक और कपीवान सात ऋषि हैं, और सत्य देवगण हैं।",
+   "en": "Gargya, Prithu, Vagmi, Jaya, Dhatri, Kapinaka and Kapivan are the Seven Sages, and the hosts of gods are the Satyas."
+  },
+  {
+   "n": 25,
+   "sa": "तत्रेन्द्रस्त्रिशिखो ज्ञेयो मनुपुत्रान्मुने श‍ृणु ।\nद्यूतिपोतः सौतपस्यस्तपः शूलश्च तापनः ॥",
+   "hi": "वहाँ इंद्र त्रिशिख जानने चाहिए; हे मुनि, मनु के पुत्रों को सुनो: द्युतिपोत, सौतपस्य, तपःशूल, तापन,",
+   "en": "There the Indra should be known as Trishikha; sage, hear of the Manu's sons: Dyutipota, Sautapasya, Tapahshula, Tapana,"
+  },
+  {
+   "n": 26,
+   "sa": "तपोरतिरकल्माषो धन्वी खड्गी महानृषिः ।\nतामसस्य स्मृता एते दश पुत्रा महाव्रताः ॥",
+   "hi": "तपोरति, अकल्माष, धन्वी, खड्गी और महान ऋषि; ये तामस (मनु) के महाव्रती दस पुत्र माने गए हैं।",
+   "en": "Taporati, Akalmasha, Dhanvi, Khadgi and the great seer: these are held to be the ten sons of Tamasa, great in their vows."
+  },
+  {
+   "n": 27,
+   "sa": "तामसस्यान्तरं चैव मनोर्मे कथितं तव ।\nचतुर्थं पञ्चमं तात श‍ृणु मन्वन्तरं परम् ॥",
+   "hi": "मैंने तुमसे तामस मनु का मन्वंतर कहा, (यह) चौथा; हे तात, (अब) पाँचवाँ श्रेष्ठ मन्वंतर सुनो।",
+   "en": "I have told you the age of Tamasa Manu, the fourth; my child, now hear the fifth, the excellent one."
+  },
+  {
+   "n": 28,
+   "sa": "देवबाहुर्जयश्चैव मुनिर्वेदशिरास्तथा ।\nहिरण्यरोमा पर्जन्य ऊर्ध्वबाहुश्च सोमपाः ॥",
+   "hi": "देवबाहु, जय, मुनि वेदशिरा, हिरण्यरोमा, पर्जन्य और सोमप ऊर्ध्वबाहु,",
+   "en": "Devabahu, Jaya, the sage Vedashira, Hiranyaroma, Parjanya, and Urdhvabahu, drinker of soma,"
+  },
+  {
+   "n": 29,
+   "sa": "सत्यनेत्ररताश्चान्ये एते सप्तर्षयोऽपरे ।\nदेवाश्च भूतरजसस्तपःप्रकृतयस्तथा ॥",
+   "hi": "और सत्यनेत्र में रत दूसरे, ये दूसरे सप्तर्षि हैं; और भूतरजस और तपःप्रकृति देवता (हैं)।",
+   "en": "and others devoted to truth: these are the Seven Sages of that age; and the gods are the Bhutarajas and the Tapahprakritis."
+  },
+  {
+   "n": 30,
+   "sa": "तत्रेन्द्रो विभुनामा च त्रैलोक्याधिपतिस्तथा ।\nरैवताख्यो मनुस्तत्र ज्ञेयस्तामससोदरः ॥",
+   "hi": "वहाँ तीनों लोकों के स्वामी इंद्र विभु नाम के हैं; वहाँ रैवत नाम के मनु को तामस का भाई जानना चाहिए।",
+   "en": "There the Indra, lord of the three worlds, is named Vibhu; the Manu there, called Raivata, should be known as Tamasa's brother."
+  },
+  {
+   "n": 31,
+   "sa": "अर्जुनः पङ्क्तिविन्ध्यो वा दयायास्तनयामुने ।\nमहता तपसा युक्ता मेरुपृष्ठे वसन्ति हि ॥",
+   "hi": "हे मुनि, अर्जुन और पंक्तिविंध्य दया के पुत्र हैं; महान तप से युक्त (ये) मेरु के शिखर पर रहते हैं।",
+   "en": "Sage, Arjuna and Panktivindhya are the sons of Daya; endowed with great austerity, they dwell on the summit of Meru."
+  },
+  {
+   "n": 32,
+   "sa": "रुचेः प्रजापतिः पुत्रो रौच्यो नाम मनुः स्मृतः ।\nभूत्या चोत्पादितो देव्यां भौत्यो नामाभवत्सुतः ॥",
+   "hi": "रुचि प्रजापति के पुत्र रौच्य नाम के मनु माने गए हैं; और भूति से देवी (पत्नी) में भौत्य नाम का पुत्र उत्पन्न हुआ।",
+   "en": "Raucya is held to be the Manu who is son of Ruchi, lord of creatures; and from Bhuti a son named Bhautya was born."
+  },
+  {
+   "n": 33,
+   "sa": "अनागताश्च सप्तैते कल्पेऽस्मिन् मनवः स्मृताः ।\nअनागताश्च सप्तैव स्मृता दिवि महर्षयः ॥",
+   "hi": "इस कल्प में ये सात आने वाले मनु माने गए हैं, और स्वर्ग में सात ही आने वाले महर्षि माने गए हैं:",
+   "en": "In this aeon seven Manus are held to be still to come, and in heaven seven great sages are held to be still to come:"
+  },
+  {
+   "n": 34,
+   "sa": "कश्यपोऽत्रिर्वसिष्टश्च विश्वामित्रोऽथ गौतमः ।\nजमदग्नीभरद्वाजः सत्रैते ॠष्यः स्मृताः ॥",
+   "hi": "कश्यप, अत्रि, वसिष्ठ, विश्वामित्र, गौतम, जमदग्नि और भरद्वाज, ये सप्तर्षि माने गए हैं।",
+   "en": "Kashyapa, Atri, Vasishtha, Vishvamitra, Gautama, Jamadagni and Bharadvaja are held to be the Seven Sages."
+  },
+  {
+   "n": 35,
+   "sa": "रामो व्यासस्तथात्रेयो दीप्तिमान्सुबहुश्रुतः ।\nभरद्वाजस्तथा द्रौणिरश्वत्थामा महाद्युतिः ॥",
+   "hi": "(अगले मन्वंतर के:) राम, व्यास, अत्रि-वंशी तेजस्वी और बहुश्रुत (दीप्तिमान), भरद्वाज (वंशी) द्रोण-पुत्र महातेजस्वी अश्वत्थामा,",
+   "en": "For the coming age: Rama, Vyasa, the radiant and learned Diptiman of Atri's line, the brilliant Ashvatthama, son of Drona of Bharadvaja's line,"
+  },
+  {
+   "n": 36,
+   "sa": "गौतमस्यात्मजश्चैव शरद्वान् गौतमः कृपः ।\nकौशिको गालवश्चैव रुरुः कश्यप एव च ॥",
+   "hi": "गौतम के पुत्र शरद्वान-गौतम कृप, कौशिक गालव, और कश्यप (वंशी) रुरु,",
+   "en": "Kripa, son of Gautama, also called Sharadvan Gautama, Galava of Kaushika's line, and Ruru of Kashyapa's line:"
+  },
+  {
+   "n": 37,
+   "sa": "एते सप्त महात्मानो भविष्या मुनिसत्तमाः ।\nदेवाश्चानागतास्तत्र त्रयः प्रोक्ताः स्वयम्भुवा ॥",
+   "hi": "ये सात महात्मा श्रेष्ठ मुनि भविष्य के हैं; वहाँ स्वयंभू ने आने वाले देवताओं के तीन (गण) कहे हैं।",
+   "en": "these seven great-souled, eminent sages are yet to come; and Svayambhu has named three hosts of gods to come in that age."
+  },
+  {
+   "n": 38,
+   "sa": "मारीचेश्चैव पुत्रास्ते कश्यपस्य महात्मनः ।\nतेषां विरोचनसुतो बलिरिन्द्रो भविष्यति ॥",
+   "hi": "वे महात्मा मारीच कश्यप के पुत्र हैं; उनमें विरोचन के पुत्र बलि इंद्र होंगे।",
+   "en": "They are the sons of the great-souled Kashyapa, son of Marichi; among them Bali, son of Virochana, will be Indra."
+  },
+  {
+   "n": 39,
+   "sa": "विषांङ्गश्चावनीवांश्च सुमन्तो धृतिमान्वसुः ।\nसूरिः सुराख्यो विष्णुश्च राजा सुमतिरेव च ॥",
+   "hi": "विषांग, अवनीवान, सुमंत, धृतिमान, वसु, सूरि, सुराख्य, विष्णु, राजा और सुमति,",
+   "en": "Vishanga, Avanivan, Sumanta, Dhritiman, Vasu, Suri, Surakhya, Vishnu, Raja and Sumati:"
+  },
+  {
+   "n": 40,
+   "sa": "सावर्णेश्च मनोः पुत्रा भविष्या दश शौनक ।\nइहाष्टमं हि कथितं नवमं चान्तरं श‍ृणु ॥",
+   "hi": "हे शौनक, ये सावर्णि मनु के दस भावी पुत्र हैं; यहाँ आठवाँ (मन्वंतर) कहा; अब नौवाँ मन्वंतर सुनो।",
+   "en": "Shaunaka, these are the ten future sons of Savarni Manu; here the eighth age has been told; now hear the ninth."
+  },
+  {
+   "n": 41,
+   "sa": "प्रथमं दक्षसावर्णि प्रवक्ष्यामि मनुं श‍ृणु ।\nमेधातिथिश्च पौलस्त्यो वसुः कश्यप एव च ॥",
+   "hi": "पहले दक्षसावर्णि मनु के बारे में कहूँगा, सुनो: पुलस्त्य-वंशी मेधातिथि, कश्यप-वंशी वसु,",
+   "en": "First I will tell you of Daksha-Savarni Manu; listen: Medhatithi of Pulastya's line, Vasu of Kashyapa's line,"
+  },
+  {
+   "n": 42,
+   "sa": "ज्योतिष्मान् भार्गवश्चैव धृतिमानङ्गिरास्तथा ।\nसवनश्चैव वासिष्ठ आत्रेयो हव्य एव च ॥",
+   "hi": "भृगु-वंशी ज्योतिष्मान, अंगिरा-वंशी धृतिमान, वसिष्ठ-वंशी सवन, अत्रि-वंशी हव्य,",
+   "en": "Jyotishman of Bhrigu's line, Dhritiman of Angiras's line, Savana of Vasishtha's line, Havya of Atri's line,"
+  },
+  {
+   "n": 43,
+   "sa": "पुलहः सप्त इत्येते ऋषयो रौहितेऽन्तरे ।\nदेवतानां गणास्तत्र त्रय एव महामुने ॥",
+   "hi": "और पुलह; ये सात ऋषि रौहित मन्वंतर में (हैं); हे महामुनि, वहाँ देवताओं के तीन ही गण हैं।",
+   "en": "and Pulaha: these are the seven sages in the age of Rohita; great sage, there are three hosts of gods there."
+  },
+  {
+   "n": 44,
+   "sa": "दक्षपुत्रस्य पुत्रास्ते रोहितस्य प्रजापतेः ।\nधृष्टकेतुर्दीप्तकेतुः पञ्चहस्तो निराकृतिः ॥",
+   "hi": "वे दक्ष के पुत्र रोहित प्रजापति के पुत्र हैं। धृष्टकेतु, दीप्तकेतु, पंचहस्त, निराकृति,",
+   "en": "They are the sons of Rohita, lord of creatures, son of Daksha. Dhrishtaketu, Diptaketu, Panchahasta, Nirakriti,"
+  },
+  {
+   "n": 45,
+   "sa": "पृथुश्रवा भूरिद्युम्नो ऋचीको बृहतो गयः ।\nप्रथमस्य तु सावर्णेर्नव पुत्रा महौजसः ॥",
+   "hi": "पृथुश्रवा, भूरिद्युम्न, ऋचीक, बृहत और गय, (ये) पहले सावर्णि के नौ महातेजस्वी पुत्र हैं।",
+   "en": "Prithushrava, Bhuridyumna, Richika, Brihat and Gaya: these are the nine mighty sons of the first Savarni."
+  },
+  {
+   "n": 46,
+   "sa": "दशमे त्वथ पर्याये द्वितीयस्यान्तरे मनोः ।\nहविष्मान् पौलहश्चैव प्रकृतिश्चैव भार्गवः ॥",
+   "hi": "दसवें क्रम में, दूसरे (सावर्णि) मनु के मन्वंतर में, पुलह-वंशी हविष्मान, भृगु-वंशी प्रकृति,",
+   "en": "In the tenth turn, in the age of the second Savarni Manu: Havishman of Pulaha's line, Prakriti of Bhrigu's line,"
+  },
+  {
+   "n": 47,
+   "sa": "आपोमुक्तिस्तथात्रेयो वासिष्ठश्चाव्ययः स्मृतः ।\nपौलस्त्यः प्रयतिश्चैव भामारश्चैव काश्यपः ॥",
+   "hi": "अत्रि-वंशी आपोमुक्ति, वसिष्ठ-वंशी अव्यय, पुलस्त्य-वंशी प्रयति, कश्यप-वंशी भामार,",
+   "en": "Apomukti of Atri's line, Avyaya of Vasishtha's line, Prayati of Pulastya's line, Bhamara of Kashyapa's line,"
+  },
+  {
+   "n": 48,
+   "sa": "अङ्गिरानेनसः सत्यः सप्तैते परमर्षयः ।\nदेवतानां गणाश्चापि द्विषिमन्तश्च ये स्मृताः ॥",
+   "hi": "और अंगिरा-वंशी अनेनस सत्य, ये सात परम ऋषि हैं; और देवताओं के गण भी, जो द्विषिमंत माने गए हैं।",
+   "en": "and Anenasa Satya of Angiras's line: these are the seven supreme sages; and the hosts of gods are those called the Dvishimantas."
+  },
+  {
+   "n": 49,
+   "sa": "तेषामिन्द्रः स्मृतः शम्भुस्त्वयमेव महेश्वरः ।\nअक्षत्वानुत्तमौजाश्च भूरिषेणश्च वीर्यवान् ॥",
+   "hi": "उनके इंद्र स्वयं महेश्वर शंभु माने गए हैं। अक्षत्वान, उत्तमौजा, पराक्रमी भूरिषेण,",
+   "en": "Their Indra is held to be Shambhu, Maheshvara himself. Akshatvan, Uttamauja, the mighty Bhurishena,"
+  },
+  {
+   "n": 50,
+   "sa": "शतानीको निरामित्रो वृषसेनो जयद्रथः ।\nभूरिद्युम्नः सुवर्चार्चिर्दश त्वेते मनोः सुताः ॥",
+   "hi": "शतानीक, निरामित्र, वृषसेन, जयद्रथ, भूरिद्युम्न और सुवर्चार्चि, ये दस मनु के पुत्र हैं।",
+   "en": "Shatanika, Niramitra, Vrishasena, Jayadratha, Bhuridyumna and Suvarcharchi: these are the ten sons of that Manu."
+  },
+  {
+   "n": 51,
+   "sa": "एकादशे तु पर्याये तृतीयस्यान्तरे मनोः ।\nतस्यापि सप्त ऋषयः कीर्त्यमानान्निबोध मे ॥",
+   "hi": "ग्यारहवें क्रम में, तीसरे (सावर्णि) मनु के मन्वंतर में, उसके भी सात ऋषि हैं; कहे जाते हुए (उन्हें) मुझसे समझो:",
+   "en": "In the eleventh turn, in the age of the third Savarni Manu, there are also seven sages; learn them from me as I name them:"
+  },
+  {
+   "n": 52,
+   "sa": "हविष्मान् कश्यपश्चापि वपुष्मांश्चैव वारुणः ।\nआत्रेयोऽथ वसिष्ठश्च ह्यनयस्त्वङ्गिरास्तथा ॥",
+   "hi": "कश्यप-वंशी हविष्मान, वरुण-वंशी वपुष्मान, अत्रि-वंशी और वसिष्ठ-वंशी अनय, अंगिरा-वंशी,",
+   "en": "Havishman of Kashyapa's line, Vapushman of Varuna's line, Anaya of Atri's and Vasishtha's lines, one of Angiras's line,"
+  },
+  {
+   "n": 53,
+   "sa": "चारुधृष्यश्च पौलस्त्यो निःस्वरोऽग्निस्तु तैजसः ।\nसप्तैते ऋषयः प्रोक्तास्त्रयो देवगणाः स्मृताः ॥",
+   "hi": "पुलस्त्य-वंशी चारुधृष्य और तेजस्वी अग्नि-वंशी निःस्वर; ये सात ऋषि कहे गए, और तीन देवगण माने गए हैं।",
+   "en": "Charudhrishya of Pulastya's line and the radiant Nihsvara of Agni's line: these are named the seven sages, and there are three hosts of gods."
+  },
+  {
+   "n": 54,
+   "sa": "ब्रह्मणस्तु सुतास्ते हि त इमे वैधृताः स्मृताः ।\nसर्वगश्च सुशर्मा च देवानीकस्तु क्षेमकः ॥",
+   "hi": "वे ब्रह्मा के पुत्र हैं, ये वैधृत माने गए हैं। सर्वग, सुशर्मा, देवानीक, क्षेमक,",
+   "en": "They are sons of Brahma, known as the Vaidhritas. Sarvaga, Susharma, Devanika, Kshemaka,"
+  },
+  {
+   "n": 55,
+   "sa": "दृढेषुः खण्डको दर्शः कुहुर्बाहुर्मनोः स्मृताः ।\nसावर्णस्य तु पुत्रा वै तृतीयस्य नव स्मृताः ॥",
+   "hi": "दृढेषु, खंडक, दर्श, कुहु और बाहु, (ये) तीसरे सावर्णि मनु के नौ पुत्र माने गए हैं।",
+   "en": "Dridheshu, Khandaka, Darsha, Kuhu and Bahu are held to be the nine sons of the third Savarni Manu."
+  },
+  {
+   "n": 56,
+   "sa": "चतुर्थस्य तु सावर्णेरृषीन्सप्त निबोध मे ।\nद्युतिर्वसिष्ठपुत्रश्च आत्रेयः सुतपास्तथा ॥",
+   "hi": "चौथे सावर्णि के सात ऋषि मुझसे समझो: वसिष्ठ-पुत्र द्युति, अत्रि-वंशी सुतपा,",
+   "en": "Learn from me the seven sages of the fourth Savarni: Dyuti, son of Vasishtha, Sutapa of Atri's line,"
+  },
+  {
+   "n": 57,
+   "sa": "अङ्गिरास्तपसो मूर्तिस्तपस्वी कश्यपस्तथा ।\nतपोधनश्च पौलस्त्यः पुलहश्च तपोरतिः ॥",
+   "hi": "अंगिरा-वंशी तपोमूर्ति, कश्यप-वंशी तपस्वी, पुलस्त्य-वंशी तपोधन, पुलह-वंशी तपोरति,",
+   "en": "Tapomurti of Angiras's line, Tapasvi of Kashyapa's line, Tapodhana of Pulastya's line, Taporati of Pulaha's line,"
+  },
+  {
+   "n": 58,
+   "sa": "भार्गवः सप्तमस्तेषां विज्ञेयः तपसो निधिः ।\nपञ्च देवगणाः प्रोक्ता मानसा ब्रह्मणः सुताः ॥",
+   "hi": "और उनमें सातवें भृगु-वंशी तपोनिधि जानने चाहिए; पाँच देवगण कहे गए हैं, जो ब्रह्मा के मानस पुत्र हैं।",
+   "en": "and the seventh of them is to be known as Taponidhi of Bhrigu's line; five hosts of gods are named, mind-born sons of Brahma."
+  },
+  {
+   "n": 59,
+   "sa": "ऋतधामा तदिन्द्रो हि त्रिलोकी राज्यकृत्सुखी ।\nद्वादशे चैव पर्याये भाव्ये रौच्यान्तरे मुने ॥",
+   "hi": "वहाँ ऋतधामा इंद्र हैं, जो तीनों लोकों का राज्य करते और सुखी हैं। हे मुनि, बारहवें क्रम में, भावी रौच्य मन्वंतर में,",
+   "en": "There the Indra is Ritadhama, who rules the three worlds in happiness. Sage, in the twelfth turn, in the coming age of Raucya,"
+  },
+  {
+   "n": 60,
+   "sa": "अङ्गिराश्चैव धृतिमान् पौलस्त्यो हव्यवांस्तु यः ।\nपौलहस्तत्त्वदर्शी च भार्गवश्च निरुत्सवः ॥",
+   "hi": "अंगिरा-वंशी धृतिमान, पुलस्त्य-वंशी हव्यवान, पुलह-वंशी तत्त्वदर्शी, भृगु-वंशी निरुत्सव,",
+   "en": "Dhritiman of Angiras's line, Havyavan of Pulastya's line, Tattvadarshi of Pulaha's line, Nirutsava of Bhrigu's line,"
+  },
+  {
+   "n": 61,
+   "sa": "निष्प्रपञ्चस्तथात्रेयो निर्देहः कश्यपस्तथा ।\nसुतपाश्चैव वासिष्ठः सप्तैवैते महर्षयः ॥",
+   "hi": "अत्रि-वंशी निष्प्रपंच, कश्यप-वंशी निर्देह और वसिष्ठ-वंशी सुतपा, ये सात महर्षि हैं।",
+   "en": "Nishprapancha of Atri's line, Nirdeha of Kashyapa's line and Sutapa of Vasishtha's line: these are the seven great sages."
+  },
+  {
+   "n": 62,
+   "sa": "त्रय एव गणाः प्रोक्ता देवतानां स्वयम्भुवा ।\nदिवस्पतिस्तदिन्द्रो वै विचित्रश्चित्र एव च ॥",
+   "hi": "स्वयंभू ने देवताओं के तीन ही गण कहे हैं; वहाँ दिवस्पति इंद्र हैं। विचित्र, चित्र,",
+   "en": "Svayambhu has named three hosts of gods; there the Indra is Divaspati. Vichitra, Chitra,"
+  },
+  {
+   "n": 63,
+   "sa": "नयो धर्मो धृतोन्ध्रश्च सुनेत्रः क्षत्रवृद्धकः ।\nनिर्भयः सुतपा द्रोणो मनो रौच्यस्य ते सुताः ॥",
+   "hi": "नय, धर्म, धृत, अंध्र, सुनेत्र, क्षत्रवृद्ध, निर्भय, सुतपा और द्रोण, (ये) रौच्य मनु के पुत्र हैं।",
+   "en": "Naya, Dharma, Dhrita, Andhra, Sunetra, Kshatravriddha, Nirbhaya, Sutapa and Drona are the sons of Raucya Manu."
+  },
+  {
+   "n": 64,
+   "sa": "मनुस्त्रयोदशो भाव्यो देवसावर्णिरात्मवान्\nचित्रसेनविचित्राद्या देवसावर्णिदेहजाः ॥",
+   "hi": "तेरहवें भावी मनु आत्मवान देवसावर्णि होंगे; चित्रसेन, विचित्र आदि देवसावर्णि के पुत्र (होंगे)।",
+   "en": "The thirteenth Manu to come will be the self-possessed Deva-Savarni; Chitrasena, Vichitra and others will be his sons."
+  },
+  {
+   "n": 65,
+   "sa": "देवाः सुकर्मसुत्रामसंज्ञा इन्द्रो दिवस्पतिः\nनिर्मोकतत्त्वदर्शाद्या भविष्यन्त्युषयस्तदा ॥",
+   "hi": "तब सुकर्मा और सुत्रामा नाम के देवता, दिवस्पति इंद्र, और निर्मोक, तत्त्वदर्शी आदि ऋषि होंगे।",
+   "en": "Then the gods will be called the Sukarmas and Sutramas, the Indra will be Divaspati, and the sages Nirmoka, Tattvadarshi and others."
+  },
+  {
+   "n": 66,
+   "sa": "चतुर्दशे तु पर्याये भौत्यस्यैवान्तरे मनोः ।\nआग्नीध्रः काश्यपश्चैव पौलस्त्यो मागधश्च यः ॥",
+   "hi": "चौदहवें क्रम में, भौत्य मनु के मन्वंतर में, कश्यप-वंशी आग्नीध्र, पुलस्त्य-वंशी मागध,",
+   "en": "In the fourteenth turn, in the age of Bhautya Manu: Agnidhra of Kashyapa's line, Magadha of Pulastya's line,"
+  },
+  {
+   "n": 67,
+   "sa": "भार्गवोऽप्यतिवाह्यश्च शुचिराङ्गिरसस्तथा ।\nयुक्तश्चैव तथात्रेयः शुक्रो वाशिष्ठ एव च ॥",
+   "hi": "भृगु-वंशी अतिवाह्य, अंगिरा-वंशी शुचि, अत्रि-वंशी युक्त, वसिष्ठ-वंशी शुक्र,",
+   "en": "Ativahya of Bhrigu's line, Shuchi of Angiras's line, Yukta of Atri's line, Shukra of Vasishtha's line,"
+  },
+  {
+   "n": 68,
+   "sa": "अजितः पुलहश्चैव ह्यन्त्याः सप्तर्षयश्च ते ।\nपवित्राश्चाक्षुषा देवाः शुचिरिन्द्रो भविष्यति ॥",
+   "hi": "और पुलह-वंशी अजित, ये अंतिम सप्तर्षि हैं; पवित्र और चाक्षुष देवता (होंगे), और शुचि इंद्र होंगे।",
+   "en": "and Ajita of Pulaha's line: these are the last Seven Sages; the gods will be the Pavitras and Chakshushas, and Shuchi will be Indra."
+  },
+  {
+   "n": 69,
+   "sa": "एतेषां कल्य उत्थाय कीर्तनात्सुखमेधते ।\nअतीतानागतानां वै महर्षीणां नरैः सदा ॥",
+   "hi": "सवेरे उठकर इन बीते और आने वाले महर्षियों का कीर्तन करने से मनुष्य सदा सुख से बढ़ते हैं।",
+   "en": "By rising at dawn and reciting the names of these great sages, past and to come, people always prosper in happiness."
+  },
+  {
+   "n": 70,
+   "sa": "देवतानां गणाः प्रोक्ताः श‍ृणु पञ्च महामुने ।\nतुरङ्गभीरुर्बुध्नश्च तनुग्रोऽनुग्र एव च ॥",
+   "hi": "हे महामुनि, देवताओं के पाँच गण कहे गए; (अब) सुनो: तुरंगभीरु, बुध्न, तनुग्र, अनुग्र,",
+   "en": "Great sage, five hosts of gods have been named; now hear: Turangabhiru, Budhna, Tanugra, Anugra,"
+  },
+  {
+   "n": 71,
+   "sa": "अतिमानी प्रवीणश्च विष्णुः सङ्क्रन्दनस्तथा ।\nतेजस्वी सबलश्चैव भौत्यस्त्वेते मनोः सुता ॥",
+   "hi": "अतिमानी, प्रवीण, विष्णु, संक्रंदन, तेजस्वी और सबल, ये भौत्य मनु के पुत्र हैं।",
+   "en": "Atimani, Pravina, Vishnu, Sankrandana, Tejasvi and Sabala: these are the sons of Bhautya Manu."
+  },
+  {
+   "n": 72,
+   "sa": "भौमस्यैवाधिकारे वै पूर्णे कल्पस्तु पूर्यते ।\nइत्येतेऽनागतातीता मनवः कीर्तिता मया ॥",
+   "hi": "भौत्य (मनु) का अधिकार पूर्ण होने पर कल्प पूर्ण होता है। इस प्रकार मैंने ये बीते और आने वाले मनु कहे,",
+   "en": "When the reign of Bhautya is complete, the aeon is complete. Thus I have named these Manus, past and to come,"
+  },
+  {
+   "n": 73,
+   "sa": "उक्ताः सनत्कुमारेण व्यासायामिततेजसा ।\nपूर्णे युगसहस्रान्ते परिपाल्य स्वधर्मतः ॥",
+   "hi": "जो अपार तेज वाले सनत्कुमार ने व्यास से कहे थे। हज़ार युगों के अंत में अपने धर्म से (प्रजा का) पालन करके,",
+   "en": "as Sanatkumara of boundless radiance told them to Vyasa. At the close of a thousand cycles of ages, having ruled according to their own dharma,"
+  },
+  {
+   "n": 74,
+   "sa": "प्रजाभिस्तपसा युक्ता ब्रह्मलोकं व्रजन्ति ते ।\nयुगानि सप्ततिस्त्वेकं साग्राण्यन्तरमुच्यते ॥",
+   "hi": "वे प्रजा के साथ, तप से युक्त होकर ब्रह्मलोक जाते हैं। इकहत्तर युगों से कुछ अधिक (समय) एक मन्वंतर कहलाता है।",
+   "en": "they go with their people, endowed with austerity, to the world of Brahma. A little over seventy-one cycles of ages is called one age of a Manu."
+  },
+  {
+   "n": 75,
+   "sa": "चतुर्दशैते मनवः कीर्तिताः कीर्तिवर्धनाः ।\nमन्वन्तरेषु सर्वेषु संहारान्ते पुनर्भवः ॥",
+   "hi": "यश बढ़ाने वाले ये चौदह मनु कहे गए; सब मन्वंतरों में संहार के अंत में फिर (उत्पत्ति) होती है।",
+   "en": "These fourteen Manus, who increase renown, have been named; in every age of a Manu, after dissolution, there is a new beginning."
+  },
+  {
+   "n": 76,
+   "sa": "न शक्यमन्तरं तेषां वक्तुं वर्षशतैरपि ।\nपूर्णे शतसहस्रे तु कल्पो निःशेष उच्यते ॥",
+   "hi": "उनका (पूरा) विवरण सैकड़ों वर्षों में भी नहीं कहा जा सकता; लाखों (वर्ष) पूर्ण होने पर कल्प पूरा हुआ कहा जाता है।",
+   "en": "Their full account could not be told even in hundreds of years; when the great span is complete, the aeon is said to be ended."
+  },
+  {
+   "n": 77,
+   "sa": "तत्र सर्वाणि भूतानि दग्धान्यादित्यरश्मिभिः ।\nब्रह्माणमग्रतः कृत्वा सदादित्यगणैर्मुने ॥",
+   "hi": "हे मुनि, तब सब प्राणी सूर्य की किरणों से जलकर, आदित्य-गणों के साथ ब्रह्मा को आगे करके,",
+   "en": "Then, sage, all beings, burned by the rays of the sun, with Brahma at their head together with the hosts of the Adityas,"
+  },
+  {
+   "n": 78,
+   "sa": "प्रविशन्ति सुरश्रेष्ठ हरिं नारायणं परम् ।\nस्रष्टारं सर्वभूतानां कल्पान्तेषु पुनःपुनः ॥",
+   "hi": "हे सुरश्रेष्ठ, कल्पों के अंत में बार-बार सब प्राणियों के स्रष्टा परम नारायण हरि में प्रवेश करते हैं।",
+   "en": "enter, best of gods, into the supreme Narayana, Hari, creator of all beings, again and again at the end of each aeon."
+  },
+  {
+   "n": 79,
+   "sa": "भूयोऽपि भगवान् रुद्रः संहर्ता काल एव हि ।\nकल्पान्ते तत्प्रवक्ष्यामि मनोर्वैवस्वतस्य वै ॥",
+   "hi": "फिर भगवान रुद्र, जो काल ही हैं, संहारक (होते हैं); वैवस्वत मनु के कल्प के अंत में (होने वाला) वह (संहार) कहूँगा।",
+   "en": "And again the Lord Rudra, who is Time itself, is the destroyer; I will tell you of that dissolution at the end of the aeon of Vaivasvata Manu."
+  },
+  {
+   "n": 80,
+   "sa": "इति ते कथितं सर्वं मन्वन्तरसमुद्भवम् ।\nविसर्गं पुण्यमाख्यानं धन्यं कुलविवर्द्धनम् ॥",
+   "hi": "इस प्रकार तुमसे मन्वंतरों की उत्पत्ति का सब (वर्णन) कहा, (जो) सृष्टि का पुण्य, धन्य और कुल को बढ़ाने वाला आख्यान है।",
+   "en": "Thus I have told you all about the arising of the ages of the Manus, a holy, blessed account of creation that makes families prosper."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

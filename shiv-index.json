@@ -2395,142 +2395,142 @@
     {
      "n": 17,
      "sa": "जम्बूद्वीपवर्षवर्णनम्",
-     "title_hi": "जम्बूद्वीपवर्षवर्णनम्",
-     "title_en": "जम्बूद्वीपवर्षवर्णनम्",
-     "ready": false
+     "title_hi": "जंबूद्वीप और उसके वर्षों का वर्णन",
+     "title_en": "Jambudvipa and Its Regions",
+     "ready": true
     },
     {
      "n": 18,
      "sa": "सप्तद्वीपवर्णनम्",
-     "title_hi": "सप्तद्वीपवर्णनम्",
-     "title_en": "सप्तद्वीपवर्णनम्",
-     "ready": false
+     "title_hi": "सात द्वीपों का वर्णन",
+     "title_en": "The Seven Continents",
+     "ready": true
     },
     {
      "n": 19,
      "sa": "लोकवर्णनम्",
-     "title_hi": "लोकवर्णनम्",
-     "title_en": "लोकवर्णनम्",
-     "ready": false
+     "title_hi": "लोकों का वर्णन",
+     "title_en": "The Worlds Above",
+     "ready": true
     },
     {
      "n": 20,
      "sa": "मनुविशेषकथनम्",
-     "title_hi": "मनुविशेषकथनम्",
-     "title_en": "मनुविशेषकथनम्",
-     "ready": false
+     "title_hi": "तप के भेद, मनुष्य-जन्म और शिवनाम",
+     "title_en": "Kinds of Austerity, Human Birth and Shiva's Name",
+     "ready": true
     },
     {
      "n": 21,
      "sa": "रणफलवर्णनम्",
-     "title_hi": "रणफलवर्णनम्",
-     "title_en": "रणफलवर्णनम्",
-     "ready": false
+     "title_hi": "वर्ण-परिवर्तन और युद्ध का फल",
+     "title_en": "Rising Through the Classes and the Reward of Battle",
+     "ready": true
     },
     {
      "n": 22,
      "sa": "देहोत्पत्तिवर्णनम्",
-     "title_hi": "देहोत्पत्तिवर्णनम्",
-     "title_en": "देहोत्पत्तिवर्णनम्",
-     "ready": false
+     "title_hi": "देह की उत्पत्ति",
+     "title_en": "How the Body Comes to Be",
+     "ready": true
     },
     {
      "n": 23,
      "sa": "देहाशुचित्वबाल्याद्यवस्थादुःखवर्णनम्",
-     "title_hi": "देहाशुचित्वबाल्याद्यवस्थादुःखवर्णनम्",
-     "title_en": "देहाशुचित्वबाल्याद्यवस्थादुःखवर्णनम्",
-     "ready": false
+     "title_hi": "देह की अपवित्रता और जीवन की अवस्थाओं के दुःख",
+     "title_en": "The Impurity of the Body and the Sorrows of Life's Stages",
+     "ready": true
     },
     {
      "n": 24,
      "sa": "स्त्रीस्वभाववर्णनम्",
-     "title_hi": "स्त्रीस्वभाववर्णनम्",
-     "title_en": "स्त्रीस्वभाववर्णनम्",
-     "ready": false
+     "title_hi": "स्त्री-स्वभाव पर पंचचूडा का कथन",
+     "title_en": "Panchachuda on the Nature of Women",
+     "ready": true
     },
     {
      "n": 25,
      "sa": "कालज्ञानवर्णनम्",
-     "title_hi": "कालज्ञानवर्णनम्",
-     "title_en": "कालज्ञानवर्णनम्",
-     "ready": false
+     "title_hi": "काल-ज्ञान: मृत्यु के लक्षण",
+     "title_en": "Knowing the Time: Signs of Approaching Death",
+     "ready": true
     },
     {
      "n": 26,
      "sa": "कालवञ्चनवर्णनम्",
-     "title_hi": "कालवञ्चनवर्णनम्",
-     "title_en": "कालवञ्चनवर्णनम्",
-     "ready": false
+     "title_hi": "काल को टालने का उपाय",
+     "title_en": "Cheating Time",
+     "ready": true
     },
     {
      "n": 27,
      "sa": "कालवञ्चनशिवप्राप्तिवर्णनम्",
-     "title_hi": "कालवञ्चनशिवप्राप्तिवर्णनम्",
-     "title_en": "कालवञ्चनशिवप्राप्तिवर्णनम्",
-     "ready": false
+     "title_hi": "काल को टालकर शिव की प्राप्ति",
+     "title_en": "Overcoming Time and Reaching Shiva",
+     "ready": true
     },
     {
      "n": 28,
      "sa": "छायापुरुषदर्शनवर्णनम्",
-     "title_hi": "छायापुरुषदर्शनवर्णनम्",
-     "title_en": "छायापुरुषदर्शनवर्णनम्",
-     "ready": false
+     "title_hi": "छाया-पुरुष का दर्शन",
+     "title_en": "The Vision of the Shadow-Person",
+     "ready": true
     },
     {
      "n": 29,
      "sa": "आदिसर्गवर्णनम्",
-     "title_hi": "आदिसर्गवर्णनम्",
-     "title_en": "आदिसर्गवर्णनम्",
-     "ready": false
+     "title_hi": "आदि-सृष्टि का वर्णन",
+     "title_en": "The First Creation",
+     "ready": true
     },
     {
      "n": 30,
      "sa": "सर्गवर्णनम् १",
-     "title_hi": "सर्गवर्णनम् १",
-     "title_en": "सर्गवर्णनम् १",
-     "ready": false
+     "title_hi": "सृष्टि का वर्णन (१): स्वायंभुव मनु से दक्ष तक",
+     "title_en": "Creation (1): From Svayambhuva Manu to Daksha",
+     "ready": true
     },
     {
      "n": 31,
      "sa": "सर्गवर्णनम् २",
-     "title_hi": "सर्गवर्णनम् २",
-     "title_en": "सर्गवर्णनम् २",
-     "ready": false
+     "title_hi": "सृष्टि का वर्णन (२): धर्म की संतान, वसु और रुद्र",
+     "title_en": "Creation (2): The Offspring of Dharma, the Vasus and the Rudras",
+     "ready": true
     },
     {
      "n": 32,
      "sa": "कश्यपवंशवर्णनम् १",
-     "title_hi": "कश्यपवंशवर्णनम् १",
-     "title_en": "कश्यपवंशवर्णनम् १",
-     "ready": false
+     "title_hi": "कश्यप का वंश (१)",
+     "title_en": "The Line of Kashyapa (1)",
+     "ready": true
     },
     {
      "n": 33,
      "sa": "कश्यपवंशवर्णनम् २",
-     "title_hi": "कश्यपवंशवर्णनम् २",
-     "title_en": "कश्यपवंशवर्णनम् २",
-     "ready": false
+     "title_hi": "कश्यप का वंश (२): मरुतों का जन्म और राज्यों का विभाजन",
+     "title_en": "The Line of Kashyapa (2): Birth of the Maruts and the Allotment of Realms",
+     "ready": true
     },
     {
      "n": 34,
      "sa": "सर्वमन्वतरानुर्कार्तनम्",
-     "title_hi": "सर्वमन्वतरानुर्कार्तनम्",
-     "title_en": "सर्वमन्वतरानुर्कार्तनम्",
-     "ready": false
+     "title_hi": "सब मन्वंतरों का वर्णन",
+     "title_en": "The Ages of the Manus",
+     "ready": true
     },
     {
      "n": 35,
      "sa": "मन्वन्तरकीर्तने वैवस्वतवर्णनम्",
-     "title_hi": "मन्वन्तरकीर्तने वैवस्वतवर्णनम्",
-     "title_en": "मन्वन्तरकीर्तने वैवस्वतवर्णनम्",
-     "ready": false
+     "title_hi": "वैवस्वत मनु का वर्णन",
+     "title_en": "The Story of Vaivasvata Manu",
+     "ready": true
     },
     {
      "n": 36,
      "sa": "मनुनवपुत्रवंशवर्णनम्",
-     "title_hi": "मनुनवपुत्रवंशवर्णनम्",
-     "title_en": "मनुनवपुत्रवंशवर्णनम्",
-     "ready": false
+     "title_hi": "मनु के नौ पुत्रों के वंश",
+     "title_en": "The Lines of Manu's Nine Sons",
+     "ready": true
     },
     {
      "n": 37,

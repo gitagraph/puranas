@@ -1,0 +1,324 @@
+{
+ "chapter": 22,
+ "title_sa": "देहोत्पत्तिवर्णनम्",
+ "title_hi": "देह की उत्पत्ति",
+ "title_en": "How the Body Comes to Be",
+ "summary_hi": "वैराग्य के लिए व्यास जीव के जन्म और गर्भ-वास के बारे में पूछते हैं। सनत्कुमार बताते हैं कि भोजन पेट की अग्नि में पककर मल और रस में बँटता है, और रस से क्रम से त्वचा, रक्त, मांस, स्नायु, अस्थि, मज्जा और शुक्र बनते हैं। शुक्र और स्त्री-रक्त के मिलने से गर्भ बनता है, जो महीने-दर-महीने बढ़ता है; सातवें महीने तक शरीर पूरा हो जाता है और जीव को पिछले जन्मों की स्मृति होती है। गर्भ का कष्ट और जन्म की पीड़ा अत्यंत भयानक है। अंत में वे शरीर को हड्डियों, नसों, रक्त और मांस से बने, नौ द्वारों वाले, अनित्य घर के रूप में वर्णित करते हैं।",
+ "summary_en": "To foster detachment, Vyasa asks about the birth of a living being and its stay in the womb. Sanatkumara explains that food is cooked by the fire of the belly and split into waste and essence, and from the essence come in turn skin, blood, flesh, sinew, bone, marrow and semen. When semen joins the woman's blood an embryo forms and grows month by month; by the seventh month the body is complete and the soul remembers its past births. The suffering of the womb and the pain of birth are terrible. Finally he describes the body as an impermanent house of bone, sinew, blood and flesh with nine openings.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "विधिं तात वदेदानीं जीवजन्म विधानतः ।\nगर्भे स्थितिं च तस्यापि वैराग्यार्थं मुनीश्वर ॥",
+   "hi": "हे तात, हे मुनीश्वर, अब वैराग्य के लिए जीव के जन्म की विधि क्रम से बताइए, और उसकी गर्भ में स्थिति भी।",
+   "en": "My lord, chief of sages, now tell me in order how a living being is born, and how it lives in the womb, so that I may grow detached.",
+   "speaker_sa": "व्यास उवाच",
+   "speaker_hi": "व्यास ने कहा",
+   "speaker_en": "Vyasa said"
+  },
+  {
+   "n": 2,
+   "sa": "श‍ृणु व्यास समासेन शास्त्रसारमशेषतः ।\nवदिष्यामि सुवैराग्यं मुमुक्षोर्भवबन्धकृत् ॥",
+   "hi": "हे व्यास, शास्त्र का पूरा सार संक्षेप में सुनो; मोक्ष चाहने वाले के लिए उत्तम वैराग्य (देने वाली) और संसार-बंधन (का स्वरूप बताने वाली बात) कहूँगा।",
+   "en": "Vyasa, hear in brief the whole essence of scripture; I will speak of true detachment for one seeking liberation, and of what binds one to worldly life.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 3,
+   "sa": "पाकपात्रस्य मध्ये तु पृथगन्नं पृथग्जलम् ।\nअग्नेरूर्ध्वं जलं स्थाप्यं तदन्नं च जलोपरि ॥",
+   "hi": "पकाने के पात्र (पेट) के बीच अलग अन्न और अलग जल (रहता है); अग्नि के ऊपर जल रखा जाता है और जल के ऊपर वह अन्न।",
+   "en": "In the middle of the cooking vessel of the belly lie food and water separately; water is set above the fire, and the food above the water."
+  },
+  {
+   "n": 4,
+   "sa": "जलस्याधः स चाग्निर्हि स्थितोऽग्निं धमते शनैः ।\nवायुना धम्यमानोऽग्निरत्युष्णं कुरुते जलम् ॥",
+   "hi": "जल के नीचे वह अग्नि स्थित है, और (प्राण-वायु) धीरे-धीरे अग्नि को धौंकता है; वायु से धौंकी गई अग्नि जल को अत्यंत गर्म कर देती है।",
+   "en": "Below the water lies the fire, and the vital breath slowly fans it; fanned by the breath, the fire makes the water very hot."
+  },
+  {
+   "n": 5,
+   "sa": "तदन्नमुष्णतोयेन समन्तात्पच्यते पुनः ।\nद्विधा भवति तत्पक्वं पृथक्किट्टं पृथग्रसः ॥",
+   "hi": "वह अन्न गर्म जल से सब ओर से फिर पकाया जाता है; पका हुआ वह दो भागों में बँटता है: अलग मल और अलग रस।",
+   "en": "That food is cooked through on every side by the hot water; once cooked it divides in two: waste on one side and essence on the other."
+  },
+  {
+   "n": 6,
+   "sa": "मलैर्द्वादशभिः किट्टं भिन्नं देहाद्बहिर्भवेत् ।\nरसस्तु देहे सरति स पुष्टस्तेन जायते ॥",
+   "hi": "बारह मलों के रूप में मल बँटकर देह से बाहर निकलता है; रस देह में फैलता है, और उससे (देह) पुष्ट होती है।",
+   "en": "The waste, divided into twelve impurities, leaves the body; the essence flows through the body and nourishes it."
+  },
+  {
+   "n": 7,
+   "sa": "कर्णाक्षिनासिका जिह्वा दन्ताः शिश्नो गुदं नखाः ।\nमलाश्रयः कफः स्वेदो विण्मूत्रं द्वादश स्मृताः ॥",
+   "hi": "कान, आँख, नाक, जीभ, दाँत, जननांग, गुदा, नख, मल का स्थान, कफ, पसीना, और मल-मूत्र, (ये) बारह (मल) माने गए हैं।",
+   "en": "Ears, eyes, nose, tongue, teeth, genitals, anus, nails, the seat of waste, phlegm, sweat, and faeces and urine: these are held to be the twelve impurities."
+  },
+  {
+   "n": 8,
+   "sa": "हृत्पद्मे प्रतिबद्धाश्च सर्वनाड्यः समन्ततः ।\nज्ञेया रसप्रवाहिन्यस्तत्प्रकारं ब्रुवे मुने ॥",
+   "hi": "हृदय-कमल से सब ओर बँधी सब नाड़ियाँ रस बहाने वाली जाननी चाहिए; हे मुनि, उसका प्रकार कहता हूँ।",
+   "en": "All the channels bound on every side to the lotus of the heart should be known as carriers of the essence; sage, I will tell you how."
+  },
+  {
+   "n": 9,
+   "sa": "तासां मुखेषु तं सूक्ष्मं प्राणः स्थापयेत् रसम् ।\nरसेन तेन नाडीस्ताः प्राणं पूरयते पुनः ॥",
+   "hi": "प्राण उनके मुखों में उस सूक्ष्म रस को रखता है; उस रस से प्राण उन नाड़ियों को फिर भरता है।",
+   "en": "The vital breath places that subtle essence at their mouths; with that essence the breath fills those channels again and again."
+  },
+  {
+   "n": 10,
+   "sa": "पुनः प्रयान्ति सम्पूर्णाः ताश्च देहं समन्ततः ।\nततः स नाडीमध्यस्थः शरीरेणात्मना रसः ॥",
+   "hi": "फिर वे भरी हुई (नाड़ियाँ) सब ओर देह में जाती हैं; तब नाड़ियों के बीच स्थित वह रस शरीर के अपने (ताप) से",
+   "en": "Then, filled, they spread through the whole body; and that essence within the channels, by the body's own heat,"
+  },
+  {
+   "n": 11,
+   "sa": "पच्यते पच्यमानाच्च भवेत्पाकद्वयं पुनः ।\nत्वक् तया वेष्ट्यते पूर्वं रुधिरं च प्रजायते ॥",
+   "hi": "पकता है, और पकने से फिर दो परिणाम होते हैं; पहले त्वचा उससे लिपटती है और रक्त उत्पन्न होता है।",
+   "en": "is cooked, and from that cooking come two results again; first the skin is formed to wrap it, and blood is produced."
+  },
+  {
+   "n": 12,
+   "sa": "रक्ताल्लोमानि मांसं च केशाः स्नायुश्च मांसतः ।\nस्नायुतश्च तथास्थीनि नखा मज्जास्थिसम्भवाः ॥",
+   "hi": "रक्त से रोम और मांस, मांस से केश और स्नायु, स्नायु से हड्डियाँ, और हड्डियों से नख और मज्जा उत्पन्न होते हैं।",
+   "en": "From blood come body hair and flesh; from flesh, head hair and sinew; from sinew, bones; and from bone, nails and marrow."
+  },
+  {
+   "n": 13,
+   "sa": "मज्जाकारणवैकल्यं शुक्रं हि प्रसवात्मकम् ।\nइति द्वादशधान्नस्य परिणामः प्रकीर्तिताः ॥",
+   "hi": "मज्जा के कारण से रूपांतरित शुक्र संतान उत्पन्न करने वाला है; इस प्रकार अन्न के बारह प्रकार के परिणाम कहे गए हैं।",
+   "en": "From marrow, transformed, comes semen, whose nature is to beget; thus the twelve transformations of food are told."
+  },
+  {
+   "n": 14,
+   "sa": "शुक्रोऽन्नाज्जायते शुक्राद्दिव्यदेहस्य सम्भवः ।\nऋतुकाले यदा शुक्रं निर्दोषं योनिसंस्थितम् ॥",
+   "hi": "अन्न से शुक्र उत्पन्न होता है, और शुक्र से दिव्य देह की उत्पत्ति होती है। ऋतुकाल में जब निर्दोष शुक्र योनि में स्थित होता है,",
+   "en": "From food comes semen, and from semen the wondrous body arises. When, in the woman's fertile season, healthy semen rests in the womb,"
+  },
+  {
+   "n": 15,
+   "sa": "तदा तद् वायुसंस्पृष्टं स्त्रीरक्तेनैकतां व्रजेत् ।\nविसर्गकाले शुक्रस्य जीवः कारणसंयुतः ॥",
+   "hi": "तब वह वायु से स्पर्श पाकर स्त्री के रक्त से एक हो जाता है। शुक्र के त्याग के समय, कारण-(शरीर) से युक्त जीव,",
+   "en": "then, touched by the vital air, it unites with the woman's blood. At the moment the semen is released, the soul, joined to its causal body,"
+  },
+  {
+   "n": 16,
+   "sa": "संवृतः प्रविशेद्योनिं कर्मभिः स्वैर्नियोजितः ।\nतच्छुक्ररक्तमेकस्थमेकाहात्कललं भवेत् ॥",
+   "hi": "ढका हुआ, अपने कर्मों से प्रेरित होकर योनि में प्रवेश करता है; एक स्थान में स्थित वह शुक्र और रक्त एक दिन में कलल बन जाता है।",
+   "en": "veiled and driven by its own deeds, enters the womb; that semen and blood, joined in one place, become an embryonic jelly in a single day."
+  },
+  {
+   "n": 17,
+   "sa": "पञ्चरात्रेण कललं बुद्बुदाकारतां व्रजेत् ।\nबुद्बुदः सप्तरात्रेण मांसपेशी भवेत् पुनः ॥",
+   "hi": "पाँच रातों में कलल बुलबुले का आकार लेता है; सात रातों में बुलबुला फिर मांस-पेशी बन जाता है।",
+   "en": "In five nights the jelly takes the shape of a bubble; in seven nights the bubble becomes a lump of flesh."
+  },
+  {
+   "n": 18,
+   "sa": "ग्रीवा शिरश्च स्कन्धौ च पृष्ठवंशस्तथोदरम् ।\nपाणिपादं तथा पार्श्वे कटिर्गात्रं तथैव च ॥",
+   "hi": "गर्दन, सिर, कंधे, रीढ़, पेट, हाथ-पैर, बगलें, कमर और अंग,",
+   "en": "The neck, head, shoulders, spine, belly, hands and feet, sides, hips and limbs"
+  },
+  {
+   "n": 19,
+   "sa": "द्विमासाभ्यन्तरेणैव क्रमशः शम्भवेदिह ।\nत्रिभिर्मासैः प्रजायन्ते सर्वे ह्यङ्कुरसन्धयः ॥",
+   "hi": "दो महीनों के भीतर यहाँ क्रम से उत्पन्न होते हैं; तीन महीनों में अंकुर (जैसे अंगों) के सब जोड़ उत्पन्न होते हैं।",
+   "en": "take shape here in turn within two months; in three months all the joints of the budding limbs appear."
+  },
+  {
+   "n": 20,
+   "sa": "मासैश्चतुर्भिरङ्गुल्यः प्रजायन्ते यथाक्रमम् ।\nमुखं नासा च कर्णौ च मासैः पञ्चभिरेव च ॥",
+   "hi": "चार महीनों में क्रम से उँगलियाँ उत्पन्न होती हैं, और पाँच महीनों में मुख, नाक और कान।",
+   "en": "In four months the fingers form one by one, and in five months the mouth, nose and ears."
+  },
+  {
+   "n": 21,
+   "sa": "दन्तपङ्क्तिस्तथा गुह्यं जायन्ते च नखाः पुनः ।\nकर्णयोस्तु भवेच्छिद्रं षण्मासाभ्यन्तरेण तु ॥",
+   "hi": "छह महीनों के भीतर दाँतों की पंक्ति, गुप्तांग और नख उत्पन्न होते हैं, और कानों में छेद होता है।",
+   "en": "Within six months the rows of teeth, the private parts and the nails form, and the openings of the ears appear."
+  },
+  {
+   "n": 22,
+   "sa": "पायुर्मेहमुपस्थं च नाभिश्चाभ्युपजायते ।\nसन्धयो ये च गात्रेषु मासैर्जायन्ति सप्तभिः ॥",
+   "hi": "गुदा, मूत्र-मार्ग, उपस्थ और नाभि उत्पन्न होते हैं, और अंगों में जो जोड़ हैं, वे सात महीनों में (पूरे) होते हैं।",
+   "en": "The anus, the urinary passage, the genitals and the navel come into being, and the joints of the limbs are completed in seven months."
+  },
+  {
+   "n": 23,
+   "sa": "अङ्गप्रत्यङ्गसम्पूर्णः परिपक्वः स तिष्ठति ।\nउदरे मातुराच्छन्नो जरायौ मुनिसत्तम ॥",
+   "hi": "हे मुनिश्रेष्ठ, अंग-प्रत्यंगों से पूर्ण, परिपक्व वह माता के पेट में जरायु से ढका रहता है।",
+   "en": "Best of sages, complete in every limb and fully formed, it lies in the mother's belly wrapped in the caul."
+  },
+  {
+   "n": 24,
+   "sa": "मातुराहारचौर्येण षड्विधेन रसेन तु ।\nनाभिनालनिबद्धेन वर्द्धते स दिने दिने ॥",
+   "hi": "माता के आहार से (चुराए गए) छह प्रकार के रस से, नाभि-नाल से बँधा, वह दिन-प्रतिदिन बढ़ता है।",
+   "en": "Nourished by the six flavours stolen, as it were, from its mother's food, bound by the navel cord, it grows day by day."
+  },
+  {
+   "n": 25,
+   "sa": "ततः स्मृतिं लभेज्जीवः सम्पूर्णेऽस्मिन् शरीरके ।\nसुखं दुःखं विजानाति निद्रास्वप्नं पुराकृतम् ॥",
+   "hi": "फिर इस पूरे शरीर में जीव स्मृति पाता है; सुख-दुःख, निद्रा-स्वप्न और पहले किए (कर्मों) को जानता है:",
+   "en": "Then, in this completed body, the soul regains its memory; it knows pleasure and pain, sleep and dreams, and what it did before:"
+  },
+  {
+   "n": 26,
+   "sa": "मृतश्चाहं पुनर्जातो जातश्चाहं पुनर्मृतः ।\nनानायोनिसहस्राणि मया दृष्टानि जायता ॥",
+   "hi": "\"मैं मरकर फिर जन्मा, जन्म लेकर फिर मरा; जन्म लेते हुए मैंने हज़ारों नाना योनियाँ देखीं।",
+   "en": "\"I died and was born again, I was born and died again; being born, I have seen thousands of different wombs."
+  },
+  {
+   "n": 27,
+   "sa": "अधुना जातमात्रोऽहं प्राप्तसंस्कार एव च ।\nश्रेयोऽमुना करिष्यामि येन गर्भे न सम्भवः ॥",
+   "hi": "अब मैं अभी जन्मने वाला हूँ और (पुराने) संस्कार पा चुका हूँ; इस (शरीर) से ऐसा कल्याण करूँगा जिससे फिर गर्भ में न आना पड़े।\"",
+   "en": "Now I am about to be born, carrying my past impressions; with this body I will do such good that I need never enter a womb again.\""
+  },
+  {
+   "n": 28,
+   "sa": "गर्भस्थश्चिन्तयन्नेवमहं गर्भाद्विनिःसृतः ।\nअन्वेष्यामि शिवज्ञानं संसारविनिवर्तकम् ॥",
+   "hi": "गर्भ में स्थित (जीव) ऐसा सोचता है: \"गर्भ से निकलकर मैं संसार से छुड़ाने वाले शिव-ज्ञान को खोजूँगा।\"",
+   "en": "Lying in the womb it thinks: \"When I come out of the womb I will seek the knowledge of Shiva, which ends worldly existence.\""
+  },
+  {
+   "n": 29,
+   "sa": "एवं स गर्भदुःखेन महता परिपीडितः ।\nजीवः कर्मवशादास्ते मोक्षोपायं विचिन्तयन् ॥",
+   "hi": "इस प्रकार गर्भ के महान दुःख से बहुत पीड़ित जीव कर्म के वश में मोक्ष के उपाय का चिंतन करता रहता है।",
+   "en": "Thus, sorely afflicted by the great suffering of the womb, the soul remains there under the sway of its deeds, pondering the means to liberation."
+  },
+  {
+   "n": 30,
+   "sa": "यथा गिरिवराक्रान्तः कश्चिद्दुःखेन तिष्ठति ।\nतथा जरायुणा देही दुःखं तिष्ठति वेष्टितः ॥",
+   "hi": "जैसे कोई बड़े पर्वत से दबा हुआ दुःख से रहता है, वैसे ही जरायु से लिपटा देहधारी दुःख से रहता है।",
+   "en": "As someone pinned under a great mountain lies in agony, so the embodied soul lies in pain, wrapped in the caul."
+  },
+  {
+   "n": 31,
+   "sa": "पतितः सागरे यद्वद्दुःखमास्ते समाकुलः ।\nगर्भोदकेन सिक्ताङ्गः सर्वदाकुलितस्तदा ॥",
+   "hi": "जैसे समुद्र में गिरा (मनुष्य) व्याकुल होकर दुःख से रहता है, वैसे ही गर्भ-जल से भीगे अंगों वाला वह तब सदा व्याकुल रहता है।",
+   "en": "As one fallen into the sea struggles in distress, so it lies always in distress, its limbs soaked in the waters of the womb."
+  },
+  {
+   "n": 32,
+   "sa": "लोहकुम्भे यथा न्यस्तः पच्यते कश्चिदग्निना ।\nगर्भकुम्भे तथा क्षिप्तः पच्यते जठराग्निना ॥",
+   "hi": "जैसे लोहे के घड़े में रखा कोई अग्नि से पकाया जाता है, वैसे ही गर्भ रूपी घड़े में डाला (जीव) पेट की अग्नि से पकाया जाता है।",
+   "en": "As someone placed in an iron pot is cooked by fire, so the soul cast into the pot of the womb is cooked by the fire of the belly."
+  },
+  {
+   "n": 33,
+   "sa": "सूचीभिरग्निवर्णाभिर्निर्भिन्नस्य निरन्तरम् ।\nयद्दुःखं जायते तस्य तत्र संस्थस्य चाधिकम् ॥",
+   "hi": "अग्नि जैसी लाल सुइयों से लगातार छेदे जाने वाले को जो दुःख होता है, वहाँ रहने वाले का (दुःख) उससे भी अधिक है।",
+   "en": "Whatever pain one would feel if pierced without end by fire-red needles, the pain of one dwelling there is greater still."
+  },
+  {
+   "n": 34,
+   "sa": "गर्भावासात्परं दुःखं कष्टं नैवास्ति कुत्रचित् ।\nदेहिनां दुःखबहुलं सुघोरमतिसङ्कटम् ॥",
+   "hi": "गर्भ-वास से बढ़कर कहीं भी दुःख और कष्ट नहीं है; (यह) देहधारियों के लिए दुःखों से भरा, अत्यंत घोर और अत्यंत संकटमय है।",
+   "en": "There is no pain or hardship anywhere greater than dwelling in the womb; for embodied beings it is full of suffering, most terrible and most confining."
+  },
+  {
+   "n": 35,
+   "sa": "इत्येतत्सुमहद्दुःखं पापिनां परिकीर्तितम् ।\nकेवलं धर्मबुध्दीनां सप्तमासैर्भवः सदा ॥",
+   "hi": "यह अत्यंत महान दुःख पापियों का कहा गया है; धर्म-बुद्धि वालों का जन्म सदा सात महीनों में (बिना ऐसे कष्ट के) होता है।",
+   "en": "This immense suffering is said to belong to sinners; those whose minds are set on dharma are always born after seven months."
+  },
+  {
+   "n": 36,
+   "sa": "गर्भात्सुदुर्लभं दुःखं योनियन्त्रनिपीडनात् ।\nभवेत्पापात्मनां व्यास न हि धर्मयुतात्मनाम् ॥",
+   "hi": "हे व्यास, योनि रूपी यंत्र से दबाए जाने से गर्भ से भी बढ़कर दुःख पापियों को होता है, धर्मात्माओं को नहीं।",
+   "en": "Vyasa, the crushing in the press of the birth canal brings sinners pain greater even than the womb, but not the righteous."
+  },
+  {
+   "n": 37,
+   "sa": "इक्षुवत्पीड्यमानस्य यन्त्रेणैव समन्ततः ।\nशिरसा ताड्यमानस्य पापमुद्गरकेण च ॥",
+   "hi": "(जैसा दुःख) यंत्र से सब ओर ईख की तरह पेरे जाने वाले का और पाप रूपी मुद्गर से सिर पर मारे जाने वाले का (होता है, वैसा ही होता है)।",
+   "en": "Such is the pain of one crushed on every side like sugarcane in a press and beaten on the head by the club of sin."
+  },
+  {
+   "n": 38,
+   "sa": "यन्त्रेण पीडिता यद्वन्निःसाराः स्स्युस्तिलाः क्षणात् ।\nतथा शरीरं निस्सारं योनियन्त्रनिपीडनात् ॥",
+   "hi": "जैसे यंत्र से दबाए गए तिल क्षण भर में सार-रहित हो जाते हैं, वैसे ही योनि-यंत्र से दबाने से शरीर सार-रहित (हो जाता है)।",
+   "en": "As sesame seeds crushed in a press are drained of oil in an instant, so the body is drained by the crushing of the birth canal."
+  },
+  {
+   "n": 39,
+   "sa": "अस्थिपादतुलास्तम्भं स्नायुबन्धेन यन्त्रितम् ।\nरक्तमांसमृदालिप्तं विण्मूत्रद्रव्यभाजनम् ॥",
+   "hi": "हड्डियाँ जिसके पाँव, तुला और खंभे हैं, स्नायुओं के बंधन से कसा, रक्त-मांस रूपी मिट्टी से लिपा, मल-मूत्र आदि पदार्थों का पात्र,",
+   "en": "With bones for its feet, beams and pillars, lashed together with sinews, plastered with the clay of blood and flesh, a vessel for faeces, urine and other matter,"
+  },
+  {
+   "n": 40,
+   "sa": "केशरोमनखच्छन्नं रोगायतनमातुरम् ।\nवदनैकमहाद्वारं गवाक्षाष्टकभूषितम् ॥",
+   "hi": "केश, रोम और नखों से ढका, रोगों का घर, पीड़ित, मुख रूपी एक बड़े द्वार वाला, आठ खिड़कियों से सजा,",
+   "en": "covered with hair, down and nails, a home of diseases, ever ailing, with one great door, the mouth, adorned with eight windows,"
+  },
+  {
+   "n": 41,
+   "sa": "ओष्ठद्वयकपाटं च तथा जिह्वार्गलान्वितम् ।\nभोगतृष्णातुरं मूढं रागद्वेषवशानुगम् ॥",
+   "hi": "दो होंठ रूपी किवाड़ों और जीभ रूपी अर्गला से युक्त, भोग की तृष्णा से व्याकुल, मूढ़, राग-द्वेष के वश में चलने वाला,",
+   "en": "with the two lips for its door-leaves and the tongue for its bolt, racked by craving for pleasure, deluded, driven by attachment and aversion,"
+  },
+  {
+   "n": 42,
+   "sa": "संवर्तिताङ्गप्रत्यङ्गं जरायुपरिवेष्टितम् ।\nसङ्कटेनाविविक्तेन योनिमार्गेण निर्गतम् ॥",
+   "hi": "अंग-प्रत्यंग सिकोड़े, जरायु से लिपटा, संकरे, (मल से) अलग न किए गए योनि-मार्ग से निकला,",
+   "en": "its limbs folded together, wrapped in the caul, it emerges through the narrow, unclean passage of birth,"
+  },
+  {
+   "n": 43,
+   "sa": "विण्मूत्ररक्तसिक्ताङ्गं विकोशिकसमुद्भवम् ।\nअस्थिपञ्जरविख्यातमस्मिन् ज्ञेयं कलेवरम् ॥",
+   "hi": "मल, मूत्र और रक्त से भीगे अंगों वाला, कोश (गर्भ-झिल्ली) से उत्पन्न, अस्थि-पंजर नाम से प्रसिद्ध, इस (संसार) में इसे शरीर जानना चाहिए।",
+   "en": "its limbs soaked in faeces, urine and blood, born from its sheath, known as a cage of bones: this, in this world, is what one should know the body to be."
+  },
+  {
+   "n": 44,
+   "sa": "शतत्रयं षष्ट्यधिकं पञ्च पेशीशतानि च ।\nसार्धाभिस्तिसृभिश्छन्नं समन्ताद्रोमकोटिभिः ॥",
+   "hi": "तीन सौ साठ (हड्डियाँ) और पाँच सौ पेशियाँ (हैं); (यह) सब ओर साढ़े तीन करोड़ रोमों से ढका है।",
+   "en": "It has three hundred and sixty bones and five hundred muscles, and is covered all over with three and a half crore hairs."
+  },
+  {
+   "n": 45,
+   "sa": "शरीरं स्थूलसूक्ष्माभिर्दृश्यादृश्या हि ताः स्मृताः ।\nएतावतीभिर्नाडीभिः कोटिभिस्तत्समन्ततः ॥",
+   "hi": "शरीर स्थूल और सूक्ष्म (नाड़ियों) से (व्याप्त) है; वे दृश्य और अदृश्य मानी गई हैं; इतनी ही करोड़ों नाड़ियों से वह सब ओर (व्याप्त है),",
+   "en": "The body is threaded with channels gross and subtle, held to be visible and invisible; as many crores of channels run through it on every side,"
+  },
+  {
+   "n": 46,
+   "sa": "अस्वेदमधुभिर्याभिरन्तस्थः स्रवते बहिः ।\nद्वात्रिंशद्दशनाः प्रोक्ता विंशतिश्च नखाः स्मृताः ॥",
+   "hi": "जिनसे भीतर का पसीना और मधु (जैसा द्रव) बाहर बहता है। बत्तीस दाँत कहे गए हैं और बीस नख माने गए हैं।",
+   "en": "through which sweat and fluids from within flow out. There are said to be thirty-two teeth and twenty nails."
+  },
+  {
+   "n": 47,
+   "sa": "पित्तस्य कुडवं ज्ञेयं कफस्याथाढकं स्मृतम् ।\nवसायाश्च पलं विंशत्तदर्धं कपिलस्य च ॥",
+   "hi": "पित्त एक कुडव जानना चाहिए, कफ एक आढक माना गया है, वसा बीस पल और कपिल (मल) उसका आधा।",
+   "en": "Bile should be known as one kudava, phlegm as one adhaka; fat as twenty palas and the tawny waste half of that."
+  },
+  {
+   "n": 48,
+   "sa": "पञ्चार्द्धं तु तुला ज्ञेया पलानि दश मेदसः ।\nपलत्रयं महारक्तं मज्जायाश्च चतुर्गुणम् ॥",
+   "hi": "(वायु) आधी तुला से कम जाननी चाहिए, मेद दस पल, महारक्त तीन पल और मज्जा उसका चार गुना।",
+   "en": "The wind should be known as somewhat less than half a tula, adipose tissue ten palas, the vital blood three palas and marrow four times that."
+  },
+  {
+   "n": 49,
+   "sa": "शुक्रोऽर्द्धं कुडवं ज्ञेयं तद्बीजं देहिनां बलम् ।\nमांसस्य चैकपिण्डेन पलसाहस्रमुच्यते ॥",
+   "hi": "शुक्र आधा कुडव जानना चाहिए; वह बीज देहधारियों का बल है; मांस का एक पिंड हज़ार पल कहा जाता है।",
+   "en": "Semen should be known as half a kudava; that seed is the strength of embodied beings; the flesh, taken as one mass, is said to be a thousand palas."
+  },
+  {
+   "n": 50,
+   "sa": "रक्तं पलशतं ज्ञेयं विण्मूत्रं यत्प्रमाणतः ।\nअञ्जलयश्च चत्वारश्चत्वारो मुनिसत्तम ॥",
+   "hi": "हे मुनिश्रेष्ठ, रक्त सौ पल जानना चाहिए, और मल-मूत्र जितने परिमाण में (हो); (परिमाण में) चार-चार अंजलि।",
+   "en": "Best of sages, blood should be known as a hundred palas, and faeces and urine in their measure, four handfuls each."
+  },
+  {
+   "n": 51,
+   "sa": "इति देहगृहं ह्येतन्नित्यस्यानित्यमात्मनः ।\nअविशुद्धं विशुद्धस्य कर्मबन्धाद्विनिर्मितम् ॥",
+   "hi": "इस प्रकार यह देह रूपी घर नित्य आत्मा का अनित्य (घर) है, शुद्ध (आत्मा) का अशुद्ध (घर), जो कर्म के बंधन से बना है।",
+   "en": "Thus this house of the body is the impermanent dwelling of the eternal Self, an impure dwelling for the pure, built from the bonds of karma."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

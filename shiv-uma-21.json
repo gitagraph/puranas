@@ -1,0 +1,252 @@
+{
+ "chapter": 21,
+ "title_sa": "रणफलवर्णनम्",
+ "title_hi": "वर्ण-परिवर्तन और युद्ध का फल",
+ "title_en": "Rising Through the Classes and the Reward of Battle",
+ "summary_hi": "व्यास पूछते हैं कि नीचे के वर्ण से ऊपर का वर्ण कैसे मिलता है। सनत्कुमार बताते हैं कि दुष्कर्म से मनुष्य अपने स्थान से गिरता है, और अपने वर्ण-धर्म का भली प्रकार पालन करने से शूद्र वैश्य, वैश्य क्षत्रिय और क्षत्रिय ब्राह्मण के रूप में जन्म लेता है; इसलिए ब्राह्मणत्व को यत्न से सुरक्षित रखना चाहिए। फिर वे युद्ध का माहात्म्य बताते हैं: गायों, ब्राह्मणों और अपने स्वामी के लिए सामने लड़ते हुए मरने वाला वीर स्वर्ग से नहीं लौटता। युद्ध-धर्म में यह भी है कि पानी माँगने वाले, रोगी, दुर्बल, बालक, स्त्री, अनाथ और टूटे धनुष वाले को नहीं मारना चाहिए।",
+ "summary_en": "Vyasa asks how one rises from a lower class to a higher one. Sanatkumara explains that one falls from one's station through wrongdoing, and that by faithfully keeping the duties of his class a Shudra is reborn a Vaishya, a Vaishya a Kshatriya and a Kshatriya a Brahmin; so Brahminhood must be guarded with care. He then describes the glory of battle: the warrior who dies facing the enemy for cows, Brahmins and his lord does not return from heaven. The law of war also forbids striking one who asks for water, the sick, the weak, a child, a woman, the helpless, or one whose bow is broken.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "ब्राह्मणत्वं हि दुष्प्राप्यं निसर्गाद् ब्राह्मणो भवेत् ।\nईश्वरस्य मुखात्क्षत्रं बाहुभ्यामूरुतो विशः ॥",
+   "hi": "ब्राह्मणत्व दुर्लभ है; ब्राह्मण स्वभाव से (जन्म से) ब्राह्मण होता है। ईश्वर के मुख से (ब्राह्मण), भुजाओं से क्षत्रिय, जाँघों से वैश्य,",
+   "en": "Brahminhood is hard to attain; a Brahmin is a Brahmin by birth. From the Lord's mouth came the Brahmin, from his arms the Kshatriya, from his thighs the Vaishya,",
+   "speaker_sa": "व्यास उवाच",
+   "speaker_hi": "व्यास ने कहा",
+   "speaker_en": "Vyasa said"
+  },
+  {
+   "n": 2,
+   "sa": "पद्भ्यां शूद्रः समुत्पन्न इति तस्य मुखात् श्रुतिः ।\nकिमु स्थितिमधःस्थानादाप्नुवन्ति ह्यतो वद ॥",
+   "hi": "और पैरों से शूद्र उत्पन्न हुआ, ऐसी उनके मुख से श्रुति है। तो नीचे के स्थान से (ऊपर की) स्थिति कैसे पाते हैं, यह बताइए।",
+   "en": "and from his feet the Shudra was born, so scripture declares from his own mouth. How then do people rise from a lower station to a higher one? Tell me."
+  },
+  {
+   "n": 3,
+   "sa": "दुष्कृतेन तु कालेय स्थानाद् भ्रश्यन्ति मानवाः ।\nश्रेष्ठं स्थानं समासाद्य तस्माद्रक्षेत पण्डितः ॥",
+   "hi": "हे कालेय, दुष्कर्म से मनुष्य अपने स्थान से गिरते हैं; इसलिए श्रेष्ठ स्थान पाकर बुद्धिमान को उसकी रक्षा करनी चाहिए।",
+   "en": "Son of Kali, people fall from their station through wrongdoing; so the wise, having reached a high station, should guard it.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 4,
+   "sa": "यस्तु विप्रत्वमुत्सृज्य क्षत्रयोन्यां प्रसूयते ।\nब्राह्मण्यात्स परिभ्रष्टः क्षत्रियत्वं निषेवते ॥",
+   "hi": "जो ब्राह्मणत्व छोड़कर क्षत्रिय योनि में जन्म लेता है, वह ब्राह्मणत्व से गिरकर क्षत्रियत्व का सेवन करता है।",
+   "en": "One who forfeits Brahminhood and is born in a Kshatriya womb has fallen from Brahminhood and lives as a Kshatriya."
+  },
+  {
+   "n": 5,
+   "sa": "अधर्मसेवनान्मूढस्तथैव परिवर्तते ।\nजन्मान्तरसहस्राणि तमस्याविशते यतः ॥",
+   "hi": "अधर्म के सेवन से मूढ़ उसी प्रकार (नीचे) बदलता जाता है, क्योंकि वह हज़ारों जन्मों तक अंधकार में प्रवेश करता है।",
+   "en": "Through practising wrong, the fool keeps sinking in the same way, for he enters darkness for thousands of births."
+  },
+  {
+   "n": 6,
+   "sa": "तस्मात्प्राप्य परं स्थानं प्रमाद्येन्न तु नाशयेत् ।\nस्वस्थानं सर्वदा रक्षेत्प्राप्यापि विपदो नरः ॥",
+   "hi": "इसलिए परम स्थान पाकर प्रमाद नहीं करना चाहिए, उसे नष्ट नहीं करना चाहिए; विपत्तियाँ पाकर भी मनुष्य को सदा अपने स्थान की रक्षा करनी चाहिए।",
+   "en": "So, having reached the highest station, one should not be careless or squander it; even in misfortune a person should always guard his station."
+  },
+  {
+   "n": 7,
+   "sa": "ब्राह्मणत्वं शुभं प्राप्य ब्राह्मण्यं योऽवमन्यते ।\nभोज्याभोज्यं न जानाति स पुमान् क्षत्रियो भवेत् ॥",
+   "hi": "शुभ ब्राह्मणत्व पाकर जो ब्राह्मण-धर्म का अपमान करता है और भोज्य-अभोज्य नहीं जानता, वह पुरुष क्षत्रिय होता है।",
+   "en": "One who, having gained auspicious Brahminhood, scorns its duties and does not know what may and may not be eaten, becomes a Kshatriya."
+  },
+  {
+   "n": 8,
+   "sa": "कर्मणा येन मेधावी शूद्रो वैश्यो हि जायते ।\nतत्ते वक्ष्यामि निखिलं येन वर्णोत्तमो भवेत् ॥",
+   "hi": "जिस कर्म से बुद्धिमान शूद्र वैश्य होता है, और जिससे (मनुष्य) उत्तम वर्ण वाला होता है, वह सब तुमसे कहूँगा।",
+   "en": "I will tell you fully the deeds by which a wise Shudra becomes a Vaishya, and by which one rises to a higher class."
+  },
+  {
+   "n": 9,
+   "sa": "शूद्रकर्म यथोद्दिष्टं शूद्रो भूत्वा समाचरेत् ।\nयथावत्परिचर्यां तु त्रिषु वर्णेषु नित्यदा ॥",
+   "hi": "शूद्र होकर (वह) बताए गए शूद्र-कर्म का आचरण करे, और तीनों वर्णों की सदा यथावत सेवा करे।",
+   "en": "Born a Shudra, he should do the work prescribed for a Shudra, and always serve the three classes faithfully."
+  },
+  {
+   "n": 10,
+   "sa": "कुरुते कामयानस्तु शूद्रोऽपि वैश्यतां व्रजेत् ।\nयो योजयेद्धनैर्वैश्यो जुह्वानश्च यथाविधि ॥",
+   "hi": "(ऐसा) करने वाला और (उन्नति) चाहने वाला शूद्र भी वैश्य होता है। जो वैश्य धन से (सत्कार्यों में) लगाता है और विधिपूर्वक आहुति देता है,",
+   "en": "A Shudra who does this and aspires to rise becomes a Vaishya. A Vaishya who devotes his wealth to good works and makes offerings according to the rite,"
+  },
+  {
+   "n": 11,
+   "sa": "अग्निहोत्रमुपादाय शेषान्नकृतभोजनः ।\nस वैश्यः क्षत्रियकुले जायते नात्र संशयः ॥",
+   "hi": "अग्निहोत्र ग्रहण करके (यज्ञ से) बचा अन्न खाता है, वह वैश्य क्षत्रिय कुल में जन्म लेता है, इसमें संशय नहीं।",
+   "en": "who takes up the daily fire offering and eats only the food left over from it, is born in a Kshatriya family, without doubt."
+  },
+  {
+   "n": 12,
+   "sa": "क्षत्रियो जायते यज्ञैः संस्कृतैरात्तदक्षिणैः ।\nअधीते स्वर्गमन्विच्छंस्त्रेताग्निशरणं सदा ॥",
+   "hi": "संस्कारयुक्त, दक्षिणा वाले यज्ञों से क्षत्रिय (उत्पन्न) होता है; (वह) स्वर्ग की इच्छा से (वेद) पढ़ता है और सदा तीनों अग्नियों का आश्रय (लेता है),",
+   "en": "A Kshatriya rises through sacrifices duly consecrated, with fees given; seeking heaven, he studies the Veda and always takes refuge in the three sacred fires;"
+  },
+  {
+   "n": 13,
+   "sa": "आर्द्रहस्तपदो नित्यं क्षितिं धर्मेण पालयेत् ।\nऋतुकालाभिगामी च स्वभार्यां धर्मतत्परः ॥",
+   "hi": "सदा गीले हाथ-पैर वाला (पवित्र) होकर धर्म से पृथ्वी का पालन करे; धर्म में तत्पर होकर ऋतुकाल में (ही) अपनी पत्नी के पास जाए;",
+   "en": "ever purified, hands and feet washed, he should rule the earth righteously; devoted to dharma, he should go to his own wife only in her season;"
+  },
+  {
+   "n": 14,
+   "sa": "सर्वातिथ्यं त्रिवर्गस्य भूतेभ्यो दीयतामिति ।\nगोब्राह्मणात्मनोऽर्थं हि सङ्ग्रामाभिहतो भवेत् ॥",
+   "hi": "\"तीनों वर्गों को सब (प्रकार का) आतिथ्य और प्राणियों को (दान) दिया जाए\", (ऐसा करता है); और गायों, ब्राह्मणों और अपने (धर्म के) लिए युद्ध में मारा जाता है,",
+   "en": "he sees that every hospitality is given to the three classes and gifts to all beings; and he falls in battle for the sake of cows, Brahmins and his own duty:"
+  },
+  {
+   "n": 15,
+   "sa": "तेनाग्निमन्त्रपूतात्मा क्षत्रियो ब्राह्मणो भवेत् ।\nविधितो ब्राह्मणो भूत्वा याजकस्तु प्रजायते ॥",
+   "hi": "उससे अग्नि और मंत्रों से पवित्र आत्मा वाला क्षत्रिय ब्राह्मण होता है; विधिपूर्वक ब्राह्मण होकर यज्ञ कराने वाला होता है,",
+   "en": "by this the Kshatriya, purified by fire and mantra, becomes a Brahmin; becoming a Brahmin by due process, he is born a priest who conducts sacrifices,"
+  },
+  {
+   "n": 16,
+   "sa": "स्वकर्मनिरतो नित्यं सत्यवादी जितेन्द्रियः ।\nप्राप्यते विपुलः स्वर्गो देवानामपि वल्लभः ॥",
+   "hi": "सदा अपने कर्म में लगा, सत्यवादी और जितेंद्रिय; (उसे) देवताओं को भी प्रिय विशाल स्वर्ग प्राप्त होता है।",
+   "en": "ever devoted to his own duties, truthful and master of his senses; he reaches the vast heaven, dear even to the gods."
+  },
+  {
+   "n": 17,
+   "sa": "ब्राह्मणत्वं हि दुष्प्राप्यं कृच्छ्रेण साध्यते नरैः ।\nब्राह्मण्यात्सकलं प्राप्य मोक्षं चापि मुनीश्वर ॥",
+   "hi": "ब्राह्मणत्व दुर्लभ है, मनुष्य कठिनाई से इसे सिद्ध करते हैं; हे मुनीश्वर, ब्राह्मणत्व से सब कुछ और मोक्ष भी प्राप्त होता है।",
+   "en": "Brahminhood is hard to gain, and people achieve it only with difficulty; lord of sages, through Brahminhood everything is gained, and liberation too."
+  },
+  {
+   "n": 18,
+   "sa": "तस्मात्सर्वप्रयत्नेन ब्राह्मणो धर्मतत्परः ।\nसाधनं सर्ववर्गस्य रक्षेद् ब्राह्मण्यमुत्तमम् ॥",
+   "hi": "इसलिए धर्म में तत्पर ब्राह्मण को पूरे प्रयत्न से सब पुरुषार्थों के साधन, उत्तम ब्राह्मणत्व की रक्षा करनी चाहिए।",
+   "en": "So a Brahmin devoted to dharma should, with every effort, guard his excellent Brahminhood, the means to every aim of life."
+  },
+  {
+   "n": 19,
+   "sa": "सङ्ग्रामस्येह माहात्म्यं त्वयोक्तं मुनिसत्तम ।\nएतदिच्छाम्यहं श्रोतुं ब्रूहि त्वं वदतां वर ॥",
+   "hi": "हे मुनिश्रेष्ठ, आपने यहाँ युद्ध के माहात्म्य (का उल्लेख) किया; हे वक्ताओं में श्रेष्ठ, मैं यह सुनना चाहता हूँ, कहिए।",
+   "en": "Best of sages, you mentioned here the glory of battle; best of speakers, I wish to hear it; tell me.",
+   "speaker_sa": "व्यास उवाच",
+   "speaker_hi": "व्यास ने कहा",
+   "speaker_en": "Vyasa said"
+  },
+  {
+   "n": 20,
+   "sa": "अग्निष्टोमादिभिर्यज्ञैरिष्ट्वा विपुलदक्षिणैः ।\nन तत्फलमवाप्नोति सङ्ग्रामे यदवाप्नुयात् ॥",
+   "hi": "अग्निष्टोम आदि बहुत दक्षिणा वाले यज्ञों से यजन करके (भी मनुष्य) वह फल नहीं पाता, जो युद्ध में पाता है।",
+   "en": "Even by performing the Agnishtoma and other sacrifices with lavish fees one does not gain the reward one gains in battle.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 21,
+   "sa": "इति तत्त्वविदः प्राहुर्यज्ञकर्मविदः सदा ।\nतस्मात्तत्ते प्रवक्ष्यामि यत्फलं शस्त्रजीविनाम् ॥",
+   "hi": "ऐसा तत्त्व के ज्ञाता और यज्ञ-कर्म के ज्ञाता सदा कहते हैं; इसलिए शस्त्र से जीने वालों का जो फल है, वह तुमसे कहूँगा।",
+   "en": "So say those who know the truth and those who know the work of sacrifice; so I will tell you the reward of those who live by arms."
+  },
+  {
+   "n": 22,
+   "sa": "धर्मलाभोऽर्थलाभश्च यशोलाभस्तथैव च ।\nयः शूरो वाञ्छते युद्धं विमृदन् परवाहिनीम् ॥",
+   "hi": "जो वीर शत्रु-सेना को कुचलते हुए युद्ध चाहता है, उसे धर्म-लाभ, अर्थ-लाभ और यश-लाभ (होता है)।",
+   "en": "The hero who seeks battle, crushing the enemy army, gains dharma, gains wealth and gains renown."
+  },
+  {
+   "n": 23,
+   "sa": "तस्य धर्मार्थकामाश्च यज्ञश्चैव सदक्षिणः ।\nपरं ह्यभिमुखं दत्त्वा तद्यानं योऽधिरोहति ॥",
+   "hi": "उसके (लिए) धर्म, अर्थ, काम और दक्षिणा सहित यज्ञ (सब हैं); जो सामने (पीठ न दिखाकर, अपना) सर्वोत्तम देकर उस (वीरों के) यान पर चढ़ता है,",
+   "en": "For him are dharma, wealth and pleasure, and sacrifice with its fees; one who, facing the enemy, gives his utmost and mounts the chariot of heroes,"
+  },
+  {
+   "n": 24,
+   "sa": "विष्णुलोके स जायेत यश्च युद्धेऽपराजितः ।\nअश्वमेधानवाप्नोति चतुरो न मृतः स चेत् ॥",
+   "hi": "और जो युद्ध में अपराजित है, वह विष्णुलोक में जन्म लेता है; और यदि वह मरा नहीं, तो चार अश्वमेधों (का फल) पाता है।",
+   "en": "and who is unconquered in battle, is born in Vishnu's world; and if he does not die, he gains the fruit of four horse sacrifices."
+  },
+  {
+   "n": 25,
+   "sa": "यस्तु शस्त्रमनुत्सृज्य म्रियते वाहिनीमुखे ।\nसम्मुखो वर्तते शूरः स स्वर्गान्न निवर्तते ॥",
+   "hi": "जो वीर शस्त्र न छोड़ते हुए सेना के अग्रभाग में सामने रहकर मरता है, वह स्वर्ग से नहीं लौटता।",
+   "en": "The hero who, never laying down his weapon, dies at the front of the army facing the enemy, does not return from heaven."
+  },
+  {
+   "n": 26,
+   "sa": "राजा वा राजपुत्रो वा सेनापतिरथापि वा ।\nहतः क्षात्रेण यः शूरस्तस्य लोकोऽक्षयो भवेत् ॥",
+   "hi": "राजा, राजपुत्र या सेनापति, जो वीर क्षत्रिय (शत्रु) द्वारा मारा जाता है, उसका लोक अक्षय होता है।",
+   "en": "King, prince or commander, the hero slain by a warrior's hand gains an imperishable world."
+  },
+  {
+   "n": 27,
+   "sa": "यावन्ति तस्य रोमाणि भिद्यन्तेऽस्त्रैर्महाहवे ।\nतावतो लभते लोकान् सर्वकामदुघाऽक्षयान् ॥",
+   "hi": "महायुद्ध में शस्त्रों से उसके जितने रोम छिदते हैं, उतने ही सब कामनाओं को देने वाले अक्षय लोक वह पाता है।",
+   "en": "As many hairs of his body as are pierced by weapons in the great battle, so many imperishable worlds he gains, yielding every wish."
+  },
+  {
+   "n": 28,
+   "sa": "वीरासनं वीरशय्या वीरस्थानस्थितिः स्थिरा ।\nसर्वदा भवति व्यास इह लोके परत्र च ॥",
+   "hi": "हे व्यास, (उसे) इस लोक और परलोक में सदा वीर का आसन, वीर की शय्या और वीर के स्थान में स्थिर स्थिति मिलती है।",
+   "en": "Vyasa, in this world and the next he always has the hero's seat, the hero's bed and a firm place among heroes."
+  },
+  {
+   "n": 29,
+   "sa": "गवार्थे ब्राह्मणार्थे च स्थानस्वाम्यर्थमेव च ।\nये मृतास्ते सुखं यान्ति यथा सुकृतिनस्तथा ॥",
+   "hi": "जो गायों, ब्राह्मणों और अपने स्थान और स्वामी के लिए मरते हैं, वे पुण्यात्माओं की तरह सुख से (स्वर्ग) जाते हैं।",
+   "en": "Those who die for cows, for Brahmins, for their land and their lord go to heaven in comfort, like the righteous."
+  },
+  {
+   "n": 30,
+   "sa": "यः कश्चिद् ब्राह्मणं हत्वा पश्चात्प्राणान् परित्यजेत् ।\nतत्रासौ स्वपतेर्युद्धे स स्वर्गान्न निवर्तते ॥",
+   "hi": "जो कोई ब्राह्मण को मारकर भी बाद में अपने स्वामी के युद्ध में वहाँ प्राण त्यागता है, वह स्वर्ग से नहीं लौटता।",
+   "en": "Even one who has killed a Brahmin, if he later gives his life there in battle for his lord, does not return from heaven."
+  },
+  {
+   "n": 31,
+   "sa": "क्रव्यादैर्दन्तिभिश्चैव हतस्य गतिरुत्तमा ।\nद्विजगोस्वामिनामर्थे भवेद्विपुलदाक्षया ॥",
+   "hi": "मांसभक्षी पशुओं और हाथियों द्वारा मारे गए (व्यक्ति) की, ब्राह्मण, गाय और स्वामी के लिए (मरने पर), विपुल और अक्षय उत्तम गति होती है।",
+   "en": "One killed by beasts of prey or by elephants while protecting Brahmins, cows and his lord attains a high destiny, vast and imperishable."
+  },
+  {
+   "n": 32,
+   "sa": "शक्नोत्विह समर्थश्च यष्टुं क्रतुशतैरपि ।\nआत्मदेहपरित्यागः कर्तुं युधि सुदुष्करः ॥",
+   "hi": "समर्थ मनुष्य यहाँ सैकड़ों यज्ञों से भी यजन कर सकता है, पर युद्ध में अपने शरीर का त्याग करना अत्यंत कठिन है।",
+   "en": "A capable man may perform even hundreds of sacrifices here, but giving up one's own body in battle is very hard to do."
+  },
+  {
+   "n": 33,
+   "sa": "युद्धं पुण्यतमं स्वर्ग्यं रूपज्ञं सर्वतोमुखम् ।\nसर्वेषामेव वर्णानां क्षत्रियस्य विशेषतः ॥",
+   "hi": "युद्ध सब वर्णों के लिए, और विशेषकर क्षत्रिय के लिए, सबसे पवित्र, स्वर्ग देने वाला, सब ओर से (फल देने वाला) है।",
+   "en": "Battle is most meritorious and leads to heaven, rewarding on every side, for all classes and for the Kshatriya above all."
+  },
+  {
+   "n": 34,
+   "sa": "भृशं चैव प्रवक्ष्यामि युद्धधर्मं सनातनम् ।\nयादृशाय प्रहर्तव्यं यादृशं परिवर्जयेत् ॥",
+   "hi": "अब मैं सनातन युद्ध-धर्म को विस्तार से कहूँगा: किस पर प्रहार करना चाहिए और किसे छोड़ देना चाहिए।",
+   "en": "Now I will tell you in full the eternal law of war: whom one may strike and whom one must spare."
+  },
+  {
+   "n": 35,
+   "sa": "आततायिनमायान्तमपि वेदान्तङ्गं द्विजम् ।\nजिघांसन्तं जिघांसेत्तु न तेन ब्रह्महा भवेत् ॥",
+   "hi": "मारने के लिए आते हुए आततायी को, चाहे वह वेदांत में पारंगत द्विज ही हो, मारने के इच्छुक (आक्रमणकारी) को मार देना चाहिए; उससे (मनुष्य) ब्रह्महत्यारा नहीं होता।",
+   "en": "An armed aggressor coming to kill, even if he is a twice-born man versed in the Vedanta, may be killed when he means to kill; by that one does not become a Brahmin-killer."
+  },
+  {
+   "n": 36,
+   "sa": "हन्तव्योऽपि न हन्तव्यः पानीयं यश्च याचते ।\nरणे हत्वातुरा व्यास स नरो ब्रह्महा भवेत् ॥",
+   "hi": "जो पानी माँगता है, वह मारने योग्य होकर भी नहीं मारा जाना चाहिए; हे व्यास, युद्ध में पीड़ितों को मारकर वह मनुष्य ब्रह्महत्यारा होता है।",
+   "en": "One who asks for water must not be killed, even if he deserves it; Vyasa, one who kills the stricken in battle becomes as a Brahmin-killer."
+  },
+  {
+   "n": 37,
+   "sa": "व्याधितं दुर्बलं बालं स्त्र्यनाथौ कृपणं ध्रुवम् ।\nधनुर्भग्नं छिन्नगुणं हत्वा वै ब्रह्महा भवेत् ॥",
+   "hi": "रोगी, दुर्बल, बालक, स्त्री, अनाथ, दीन, टूटे धनुष वाले और कटी डोरी वाले को मारकर (मनुष्य) निश्चय ही ब्रह्महत्यारा होता है।",
+   "en": "One who kills the sick, the weak, a child, a woman, the helpless, the wretched, one whose bow is broken or whose bowstring is cut, surely becomes as a Brahmin-killer."
+  },
+  {
+   "n": 38,
+   "sa": "एवं विचार्य सद्धीमान् भवेत्प्रीत्याः रणप्रियः ।\nस जन्मनः फलं प्राप्य परत्रेह प्रमोदते ॥",
+   "hi": "इस प्रकार विचार करके बुद्धिमान सज्जन प्रेम से युद्ध-प्रिय हो; वह जन्म का फल पाकर इस लोक और परलोक में आनंदित होता है।",
+   "en": "Having weighed all this, a wise and good man may delight in battle; he gains the fruit of his birth and rejoices here and hereafter."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

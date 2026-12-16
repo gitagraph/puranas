@@ -1,0 +1,261 @@
+{
+ "chapter": 24,
+ "title_sa": "स्त्रीस्वभाववर्णनम्",
+ "title_hi": "स्त्री-स्वभाव पर पंचचूडा का कथन",
+ "title_en": "Panchachuda on the Nature of Women",
+ "summary_hi": "व्यास के पूछने पर सनत्कुमार वैराग्य के प्रसंग में नारद और अप्सरा पंचचूडा का पुराना संवाद सुनाते हैं। नारद स्त्रियों के स्वभाव के बारे में पूछते हैं; पंचचूडा पहले कहती हैं कि एक स्त्री को स्त्रियों की निंदा नहीं करनी चाहिए, पर नारद के कहने पर कि सत्य बोलने में दोष नहीं, वह स्त्रियों के दोषों का कठोर वर्णन करती है: चंचलता, मर्यादा न मानना और अतृप्त कामना। यह सुनकर नारद विरक्त हो जाते हैं। यह अध्याय पुराण के वैराग्य-उपदेश का अंश है और अपने समय के दृष्टिकोण को दर्शाता है।",
+ "summary_en": "When Vyasa asks, Sanatkumara recounts, as part of his discourse on detachment, the old dialogue between Narada and the apsara Panchachuda. Narada asks about the nature of women; Panchachuda first says a woman ought not to speak ill of women, but when Narada insists there is no fault in telling the truth, she gives a harsh account of women's failings: fickleness, disregard of bounds and insatiable desire. Hearing it, Narada turns away from attachment. The chapter belongs to the Purana's discourse on renunciation and reflects the outlook of its time.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "कुत्सितं योषिदर्थं यत्सम्प्रोक्तं पञ्चचूडया ।\nतन्मे ब्रूहि समासेन यदि तुष्टोऽसि मे मुने ॥",
+   "hi": "हे मुनि, पंचचूडा ने स्त्रियों के बारे में जो निंदनीय (बातें) कहीं, यदि आप मुझसे प्रसन्न हैं तो वह मुझे संक्षेप में बताइए।",
+   "en": "Sage, if you are pleased with me, tell me briefly the disparaging things Panchachuda said about women.",
+   "speaker_sa": "व्यास उवाच",
+   "speaker_hi": "व्यास ने कहा",
+   "speaker_en": "Vyasa said"
+  },
+  {
+   "n": 2,
+   "sa": "स्त्रीणां स्वभावं वक्ष्यामि श‍ृणु विप्र यथातथम् ।\nयस्य श्रवणमात्रेण भवेद्वैराग्यमुत्तमम् ॥",
+   "hi": "हे विप्र, सुनो; मैं स्त्रियों का स्वभाव जैसा है, वैसा कहूँगा, जिसके सुनने मात्र से उत्तम वैराग्य होता है।",
+   "en": "Listen, Brahmin; I will describe the nature of women as it was told, by merely hearing which supreme detachment arises.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 3,
+   "sa": "स्त्रियो मूलं हि दोषाणां लघुचित्ताः सदा मुने ।\nतदासक्तिर्न कर्तव्या मोक्षेप्सुभिरतन्द्रितैः ॥",
+   "hi": "हे मुनि, (यह कहा गया है कि) स्त्रियाँ दोषों की जड़ और सदा चंचल चित्त वाली हैं; मोक्ष चाहने वाले सावधान (पुरुषों) को उनमें आसक्ति नहीं करनी चाहिए।",
+   "en": "Sage, it is said that women are the root of faults and ever fickle of mind; vigilant men who seek liberation should not become attached to them."
+  },
+  {
+   "n": 4,
+   "sa": "अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।\nनारदस्य च संवादं पुंश्चल्या पञ्चचूडया ॥",
+   "hi": "इस विषय में भी (ज्ञानी) यह पुराना इतिहास उदाहरण देते हैं, नारद और स्वच्छंद अप्सरा पंचचूडा का संवाद।",
+   "en": "On this the wise cite an ancient tale, the dialogue between Narada and the free-spirited apsara Panchachuda."
+  },
+  {
+   "n": 5,
+   "sa": "लोकान् परिचरन् धीमान् देवर्षिर्नारदः पुरा ।\nददर्शाप्सरसं बालां पञ्चचूडामनुत्तमाम् ॥",
+   "hi": "पहले लोकों में विचरते हुए बुद्धिमान देवर्षि नारद ने अनुपम युवा अप्सरा पंचचूडा को देखा।",
+   "en": "Once, wandering the worlds, the wise divine sage Narada saw Panchachuda, a young apsara without equal."
+  },
+  {
+   "n": 6,
+   "sa": "पप्रच्छाप्सरसं सुभ्रूं नारदो मुनिसत्तमः ।\nसंशयो हृदि मे कश्चित्तन्मे ब्रूहि सुमध्यमे ॥",
+   "hi": "मुनिश्रेष्ठ नारद ने सुंदर भौंहों वाली अप्सरा से पूछा: \"हे सुमध्यमे, मेरे हृदय में एक संशय है; उसका उत्तर दो।\"",
+   "en": "Narada, best of sages, asked the fair-browed apsara: \"Slender one, there is a doubt in my heart; resolve it for me.\""
+  },
+  {
+   "n": 7,
+   "sa": "एवमुक्ता तु सा विप्रं प्रत्युवाच वराप्सरा ।\nविषये सति वक्ष्यामि समर्थां मन्यसेऽथ माम् ॥",
+   "hi": "ऐसा कहे जाने पर उस श्रेष्ठ अप्सरा ने विप्र को उत्तर दिया: \"यदि विषय (मेरी जानकारी का) हो और आप मुझे समर्थ मानें, तो कहूँगी।\"",
+   "en": "Thus addressed, the fine apsara answered the Brahmin: \"If the matter is one I know and you think me able, I will speak.\""
+  },
+  {
+   "n": 8,
+   "sa": "न त्वामविषये भद्रे नियोक्ष्यामि कथञ्चन ।\nस्त्रीणां स्वभावमिच्छामि त्वत्तः श्रोतुं सुमध्यमे ॥",
+   "hi": "\"हे भद्रे, मैं तुम्हें किसी ऐसे विषय में नहीं लगाऊँगा जो तुम्हारा न हो; हे सुमध्यमे, मैं तुमसे स्त्रियों का स्वभाव सुनना चाहता हूँ।\"",
+   "en": "\"Good lady, I would never ask you about a matter outside your knowledge; slender one, I wish to hear from you about the nature of women.\"",
+   "speaker_sa": "नारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 9,
+   "sa": "एतच्छ्रुत्वा वचस्तस्य देवर्षेरप्सरोत्तमा ।\nप्रत्युवाच मुनीशं तं देवर्षिं मुनिसत्तमम् ॥",
+   "hi": "देवर्षि के ये वचन सुनकर श्रेष्ठ अप्सरा ने उन मुनीश्वर, देवर्षि, मुनिश्रेष्ठ को उत्तर दिया।",
+   "en": "Hearing these words of the divine sage, the finest of apsaras answered that lord of sages, the divine seer, best of ascetics.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 10,
+   "sa": "मुने श‍ृणु न शक्या स्त्री सती वै निन्दितुं स्त्रिया ।\nविदितास्ते स्त्रियो याश्च यादृश्यश्च स्वभावतः ॥",
+   "hi": "\"हे मुनि, सुनिए; एक स्त्री स्त्री की निंदा नहीं कर सकती; स्त्रियाँ कौन हैं और स्वभाव से कैसी हैं, यह आपको ज्ञात है।",
+   "en": "\"Listen, sage: a woman cannot rightly speak ill of women; you already know who women are and what they are like by nature.",
+   "speaker_sa": "पञ्चचूडोवाच",
+   "speaker_hi": "पंचचूडा ने कहा",
+   "speaker_en": "Panchachuda said"
+  },
+  {
+   "n": 11,
+   "sa": "न मामर्हसि देवर्षे नियोक्तुं प्रश्नमीदृशम् ।\nइत्युक्त्वा साभवत्तूष्णीं पञ्चचूडाप्सरोवरा ॥",
+   "hi": "हे देवर्षि, आपको मुझे ऐसे प्रश्न में नहीं लगाना चाहिए।\" ऐसा कहकर श्रेष्ठ अप्सरा पंचचूडा चुप हो गई।",
+   "en": "Divine sage, you should not press such a question on me.\" Saying this, Panchachuda, finest of apsaras, fell silent."
+  },
+  {
+   "n": 12,
+   "sa": "अथ देवर्षिवर्यो हि श्रुत्वा तद्वाक्यमुत्तमम् ।\nप्रत्युवाच पुनस्तां वै लोकानां हितकाम्यया ॥",
+   "hi": "तब श्रेष्ठ देवर्षि ने उसका वह उत्तम वचन सुनकर लोकों के हित की इच्छा से उसे फिर उत्तर दिया।",
+   "en": "Then the excellent divine sage, having heard her fine reply, answered her again, wishing for the good of the worlds."
+  },
+  {
+   "n": 13,
+   "sa": "मृषावादे भवेद्दोषः सत्ये दोषो न विद्यते ।\nइति जानीहि सत्यं त्वं वदातस्तत्सुमध्यमे ॥",
+   "hi": "\"झूठ बोलने में दोष होता है, सत्य में दोष नहीं है; यह जानो, और इसलिए, हे सुमध्यमे, सत्य कहो।\"",
+   "en": "\"There is fault in speaking falsely, but no fault in truth; know this, slender one, and so speak the truth.\"",
+   "speaker_sa": "नारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 14,
+   "sa": "इत्युक्ता सा कृतमती रभसा चारुहासिनी ।\nस्त्रीदोषान् शाश्वतान्सत्यान् भाषितुं सम्प्रचक्रमे ॥",
+   "hi": "ऐसा कहे जाने पर सुंदर मुस्कान वाली उसने निश्चय करके शीघ्र स्त्रियों के शाश्वत और सत्य (माने गए) दोष कहने आरंभ किए।",
+   "en": "Thus addressed, she of the lovely smile made up her mind and quickly began to speak of what she called the lasting and true faults of women.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 15,
+   "sa": "कुलीना नाथवन्त्यश्च रूपवन्त्यश्च योषितः ।\nमर्यादाषु न तिष्ठन्ति स दोषः स्त्रीषु नारद ॥",
+   "hi": "\"हे नारद, कुलीन, पति वाली और रूपवती स्त्रियाँ भी मर्यादा में नहीं रहतीं; यह स्त्रियों में दोष है।",
+   "en": "\"Narada, even women of good family, with husbands and with beauty, do not keep within bounds; this is the fault in women.",
+   "speaker_sa": "पञ्चचूडोवाच",
+   "speaker_hi": "पंचचूडा ने कहा",
+   "speaker_en": "Panchachuda said"
+  },
+  {
+   "n": 16,
+   "sa": "न स्त्रीभ्यः किञ्चिदन्यद्वै पापीयस्तरमस्ति हि ।\nस्त्रियो मूलं हि पापानां तथा त्वमपि वेत्थ ह ॥",
+   "hi": "स्त्रियों से अधिक पापी कुछ नहीं है; स्त्रियाँ पापों की जड़ हैं, यह आप भी जानते हैं।",
+   "en": "There is nothing more sinful than women; women are the root of sins, as you yourself know."
+  },
+  {
+   "n": 17,
+   "sa": "समाज्ञातानर्थवतः प्रतिरूपान् यथेप्सितान् ।\nपतीनन्तरमासाद्य नालं नार्यः प्रतीक्षितुम् ॥",
+   "hi": "प्रसिद्ध, धनवान, सुंदर और मनचाहे पतियों के होते हुए भी, अवसर पाकर स्त्रियाँ प्रतीक्षा नहीं कर पातीं।",
+   "en": "Even with husbands who are renowned, wealthy, handsome and all they could wish, women given the chance cannot wait."
+  },
+  {
+   "n": 18,
+   "sa": "असद्धर्मस्त्वयं स्त्रीणामस्माकं भवति प्रभो ।\nपापीयसो नरान् यद्वै लज्जां त्यक्त्वा भजामहे ॥",
+   "hi": "हे प्रभु, हम स्त्रियों का यह बुरा धर्म है कि हम लज्जा छोड़कर पापी पुरुषों का भी सेवन करती हैं।",
+   "en": "My lord, this is the bad trait of us women, that we cast off shame and go even to wicked men."
+  },
+  {
+   "n": 19,
+   "sa": "स्त्रियं च यः प्रार्थयते सन्निकर्षं च गच्छति ।\nईषच्च कुरुते सेवां तमेवेच्छन्ति योषितः ॥",
+   "hi": "जो स्त्री से प्रार्थना करता है, निकट जाता है और थोड़ी सेवा करता है, स्त्रियाँ उसी को चाहती हैं।",
+   "en": "Whoever courts a woman, comes near her and pays her a little attention, that is the man women desire."
+  },
+  {
+   "n": 20,
+   "sa": "अनर्थित्वान्मनुष्याणां भयात्पतिजनस्य च ।\nमर्यादायाममर्यादाः स्त्रियस्तिष्ठन्ति भर्तृषु ॥",
+   "hi": "पुरुषों के न चाहने से और पति के परिजनों के भय से ही मर्यादा-रहित स्त्रियाँ पतियों के प्रति मर्यादा में रहती हैं।",
+   "en": "It is only because men do not court them and because they fear their husbands' families that women who would otherwise know no bounds stay faithful to their husbands."
+  },
+  {
+   "n": 21,
+   "sa": "नासां कश्चिदमान्योऽस्ति नासां वयसि निश्चयः ।\nसुरूपं वा कुरूपं वा पुमांसमुपभुञ्जते ॥",
+   "hi": "इनके लिए कोई अमान्य नहीं, न इनका आयु के विषय में कोई नियम; सुंदर हो या कुरूप, (ये) पुरुष का उपभोग करती हैं।",
+   "en": "No man is out of bounds for them, nor do they care about age; handsome or ugly, they take a man."
+  },
+  {
+   "n": 22,
+   "sa": "न भयादथ वाक्रोशान्नार्थहेतोः कथञ्चन ।\nन ज्ञातिकुलसम्बन्धात् स्त्रियस्तिष्ठन्ति भर्तृषु ॥",
+   "hi": "न भय से, न डाँट से, न धन के कारण, न जाति और कुल के संबंध से स्त्रियाँ पतियों के प्रति (निष्ठा में) रहती हैं।",
+   "en": "Neither fear, nor scolding, nor money, nor ties of kin and family keep women faithful to their husbands."
+  },
+  {
+   "n": 23,
+   "sa": "यौवने वर्तमानानामिष्टाभरणवाससाम् ।\nनारीणां स्वैरवृत्तीनां स्पृहयन्ति कुलस्त्रियः ॥",
+   "hi": "यौवन में रहने वाली, मनचाहे आभूषण और वस्त्र पहनने वाली, स्वच्छंद आचरण वाली स्त्रियों से कुलीन स्त्रियाँ ईर्ष्या करती हैं।",
+   "en": "Respectable wives envy women who are young, wear the ornaments and clothes they like, and live as they please."
+  },
+  {
+   "n": 24,
+   "sa": "या हि शश्वद् बहुमता रक्ष्यन्ते दयिताः स्त्रियः ।\nअपि ताः सम्प्रसज्जन्ते कुब्जान्धजडवामने ॥",
+   "hi": "जो प्रिय स्त्रियाँ सदा बहुत सम्मानित और सुरक्षित रखी जाती हैं, वे भी कुबड़े, अंधे, जड़ और बौने पुरुषों में आसक्त हो जाती हैं,",
+   "en": "Even beloved wives who are always honoured and well guarded take up with men who are hunchbacked, blind, dull-witted or dwarfish,"
+  },
+  {
+   "n": 25,
+   "sa": "पङ्गुष्वपि च देवर्षे ये चान्ये कुत्सिता नराः ।\nस्त्रीणामगम्यो लोकेषु नास्ति कश्चिन्महामुने ॥",
+   "hi": "हे देवर्षि, लँगड़ों में भी, और जो दूसरे निंदित पुरुष हैं; हे महामुनि, लोकों में स्त्रियों के लिए कोई अगम्य नहीं है।",
+   "en": "even with the lame, divine sage, and with other despised men; great sage, there is no man in the world a woman will not go to."
+  },
+  {
+   "n": 26,
+   "sa": "यदि पुंसां गतिर्ब्रह्मन् कथञ्चिन्नोपपद्यते ।\nअप्यन्योऽन्यं प्रवर्तन्ते न च तिष्ठन्ति भर्तृषु ॥",
+   "hi": "हे ब्रह्मन्, यदि किसी प्रकार पुरुषों की प्राप्ति न हो, तो वे आपस में भी प्रवृत्त होती हैं, और पतियों के प्रति (निष्ठा में) नहीं रहतीं।",
+   "en": "Brahmin, if men cannot be had somehow, they turn even to one another, and do not stay faithful to their husbands."
+  },
+  {
+   "n": 27,
+   "sa": "अलाभात्पुरुषाणां च भयात्परिजनस्य च ।\nवधबन्धभयाच्चैव ता भग्नाशा हि योषितः ॥",
+   "hi": "पुरुषों के न मिलने से, परिजनों के भय से और वध-बंधन के भय से ही वे स्त्रियाँ निराश (होकर रुकी) रहती हैं।",
+   "en": "It is only because men are not to be had, or for fear of their families, or for fear of death and imprisonment, that such women are held back in frustration."
+  },
+  {
+   "n": 28,
+   "sa": "चलस्वभाव दुश्चेष्टा दुर्गाह्या भावतस्तथा ।\nप्राज्ञस्य पुरुषस्येह यथा रतिपरिग्रहात् ॥",
+   "hi": "स्वभाव से चंचल, बुरी चेष्टा वाली और भाव से समझने में कठिन (हैं); बुद्धिमान पुरुष के लिए भी (उन्हें समझना वैसा ही कठिन है), जैसे रति के स्वीकार से।",
+   "en": "They are fickle by nature, ill-behaved and hard to fathom in their feelings, even for a wise man, as hard to grasp as desire itself."
+  },
+  {
+   "n": 29,
+   "sa": "नाग्निस्तुष्यति काष्ठानां नापगानां महोदधि ।\nनान्तकः सर्वभूतानां न पुंसां वामलोचनाः ॥",
+   "hi": "अग्नि लकड़ियों से तृप्त नहीं होती, महासागर नदियों से नहीं, यम सब प्राणियों से नहीं, और सुंदर आँखों वाली (स्त्रियाँ) पुरुषों से नहीं।",
+   "en": "Fire is never sated with wood, nor the ocean with rivers, nor Death with all creatures, nor lovely-eyed women with men."
+  },
+  {
+   "n": 30,
+   "sa": "इदमन्यच्च देवर्षे रहस्यं सर्वयोषिताम् ।\nदृष्ट्वैव पुरुषं सद्यो योनिः प्रक्लिद्यते स्त्रियाः ॥",
+   "hi": "हे देवर्षि, सब स्त्रियों का यह एक और रहस्य है: पुरुष को देखते ही स्त्री में तुरंत कामना जाग उठती है।",
+   "en": "Divine sage, here is another secret of all women: at the very sight of a man, desire stirs in a woman at once."
+  },
+  {
+   "n": 31,
+   "sa": "सुस्नातं पुरुषं दृष्ट्वा सुगन्धं मलवर्जितम् ।\nयोनिः प्रक्लिद्यते स्त्रीणां दृतेः पात्रादिवोदकम् ॥",
+   "hi": "अच्छी तरह नहाए, सुगंधित और मैल-रहित पुरुष को देखकर स्त्रियाँ (कामना से) भीग उठती हैं, जैसे चमड़े के पात्र से जल (रिसता है)।",
+   "en": "Seeing a man well bathed, perfumed and clean, women overflow with desire, as water seeps from a leather pouch."
+  },
+  {
+   "n": 32,
+   "sa": "कायानामपि दातारं कर्त्तारं मानसान्त्वयोः ।\nरक्षितारं न मृष्यन्ति भर्तारं परमं स्त्रियः ॥",
+   "hi": "शरीर (की आवश्यकताओं) को भी देने वाले, मान और सांत्वना करने वाले, रक्षा करने वाले परम पति को भी स्त्रियाँ सहन नहीं करतीं।",
+   "en": "Women do not bear patiently even the best of husbands, who provides for their bodily needs, honours and comforts them and protects them."
+  },
+  {
+   "n": 33,
+   "sa": "न कामभोगात्परमान्नालङ्कारार्थसञ्चयात् ।\nतथा हितं न मन्यन्ते यथा रतिपरिग्रहात् ॥",
+   "hi": "वे काम-भोग से, उत्तम अन्न से, आभूषण और धन के संचय से भी उतना हित नहीं मानतीं, जितना रति के स्वीकार से।",
+   "en": "They value neither the pleasures of love, nor fine food, nor a store of jewels and wealth as much as lovemaking itself."
+  },
+  {
+   "n": 34,
+   "sa": "अन्तकः शमनो मृत्युः पातालं वडवामुखम् ।\nक्षुरधारा विषं सर्पो वह्निरित्येकतः स्त्रियः ॥",
+   "hi": "यम, शमन, मृत्यु, पाताल, बड़वानल, उस्तरे की धार, विष, सर्प और अग्नि एक ओर, और स्त्रियाँ एक ओर।",
+   "en": "Yama the ender, Death, the nether world, the submarine fire, the razor's edge, poison, the serpent and fire on one side, and women on the other."
+  },
+  {
+   "n": 35,
+   "sa": "यतश्च भूतानि महान्ति पञ्च\nयतश्च लोको विहितो विधात्रा ।\nयतः पुमांसः प्रमदाश्च निर्मिताः\nसदैव दोषः प्रमदासु नारद ॥",
+   "hi": "हे नारद, जिससे पाँच महाभूत (उत्पन्न हुए), जिससे विधाता ने लोक रचा, जिससे पुरुष और स्त्रियाँ बनाए गए, (तभी से) स्त्रियों में सदा दोष है।\"",
+   "en": "Narada, from the source from which the five great elements arose, from which the Creator fashioned the world, from which men and women were made, from that time on fault has always been in women.\""
+  },
+  {
+   "n": 36,
+   "sa": "इति श्रुत्वा वचस्तस्या नारदस्तुष्टमानसः ।\nतथ्यं मत्वा ततस्तद्वै विरक्तोऽभूद्धि तासु च ॥",
+   "hi": "उसके ये वचन सुनकर नारद संतुष्ट मन वाले हुए और उन्हें सत्य मानकर उनमें विरक्त हो गए।",
+   "en": "Hearing her words, Narada was satisfied, and taking them to be true he turned away from attachment to women.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 37,
+   "sa": "इत्युक्तः स्त्रीस्वभावस्ते पञ्चचूडोक्त आदरात् ।\nवैराग्यकारणं व्यास किमन्यच्छ्रोतुमर्हसि ॥",
+   "hi": "हे व्यास, इस प्रकार पंचचूडा द्वारा कहा गया स्त्री-स्वभाव आदर से तुमसे कहा, जो वैराग्य का कारण है; और क्या सुनना चाहते हो?",
+   "en": "Thus, Vyasa, I have respectfully told you of the nature of women as described by Panchachuda, a cause of detachment; what else would you hear?"
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

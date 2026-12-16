@@ -1,0 +1,405 @@
+{
+ "chapter": 23,
+ "title_sa": "देहाशुचित्वबाल्याद्यवस्थादुःखवर्णनम्",
+ "title_hi": "देह की अपवित्रता और जीवन की अवस्थाओं के दुःख",
+ "title_en": "The Impurity of the Body and the Sorrows of Life's Stages",
+ "summary_hi": "सनत्कुमार बताते हैं कि शुक्र और रक्त से बना, सदा मल-मूत्र से भरा शरीर स्वभाव से अपवित्र है, जिसे कितना भी धोया जाए, शुद्ध नहीं होता। सच्ची पवित्रता भाव की शुद्धि है; बुरे भाव वाला गंगा-स्नान से भी शुद्ध नहीं होता। \"मेरा\" परम दुःख है और \"मेरा नहीं\" परम सुख। जन्म के समय गर्भ की स्मृति नष्ट हो जाती है; फिर बचपन में असहायता, यौवन में काम और ईर्ष्या, और बुढ़ापे में दुर्बलता और अपमान के दुःख आते हैं; इसलिए युवावस्था में ही धर्म करना चाहिए।",
+ "summary_en": "Sanatkumara explains that the body, born of semen and blood and always full of waste, is impure by nature and cannot be made clean however much it is washed. True purity is purity of intention; one whose heart is corrupt is not cleansed even by bathing in the Ganga. \"Mine\" is the greatest sorrow and \"not mine\" the greatest happiness. At birth the memory of the womb is lost; then come the helplessness of childhood, the desire and jealousy of youth, and the frailty and humiliation of old age; so one should practise dharma while still young.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "श‍ृणु व्यास महाबुद्धे देहस्याशुचितां मुने ।\nमहत्त्वं च स्वभावस्य समासात्कथयाम्यहम् ॥",
+   "hi": "हे महाबुद्धि मुनि व्यास, सुनो; मैं संक्षेप में देह की अपवित्रता और (उसके) स्वभाव की प्रबलता कहता हूँ।",
+   "en": "Listen, wise sage Vyasa; I will tell you briefly of the impurity of the body and the power of its nature.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 2,
+   "sa": "शुक्रशोणितसंयोगाद्देहः सञ्जायते यतः ।\nनित्यं विण्मूत्रसम्पूर्णस्तेनायमशुचिः स्मृतः ॥",
+   "hi": "क्योंकि देह शुक्र और रक्त के संयोग से उत्पन्न होती है और सदा मल-मूत्र से भरी रहती है, इसलिए यह अपवित्र मानी गई है।",
+   "en": "Because the body is born from the union of semen and blood and is always full of faeces and urine, it is held to be impure."
+  },
+  {
+   "n": 3,
+   "sa": "यथान्तर्विष्ठया पूर्णः शुचिमान्न बहिर्घटः ।\nशोध्यमानो हि देहोऽयं तेनायमशुचिस्ततः ॥",
+   "hi": "जैसे भीतर मल से भरा घड़ा बाहर से (धोने पर भी) शुद्ध नहीं होता, वैसे ही यह देह शुद्ध की जाती हुई भी अपवित्र रहती है।",
+   "en": "As a pot filled inside with filth is not clean however much its outside is washed, so this body, though cleansed, remains impure."
+  },
+  {
+   "n": 4,
+   "sa": "सम्प्राप्याति पवित्राणि पञ्चगव्यं हवींषि च ।\nअशुचित्वं क्षणाद्यान्ति किमन्यदशुचिस्ततः ॥",
+   "hi": "अत्यंत पवित्र पंचगव्य और हवि (के पदार्थ) भी इसे पाकर क्षण भर में अपवित्र हो जाते हैं; इससे अधिक अपवित्र और क्या है?",
+   "en": "Even the five holy products of the cow and the offerings for the fire become impure the moment they enter it; what could be more impure?"
+  },
+  {
+   "n": 5,
+   "sa": "हृद्यान्यप्यन्नपानानि यं प्राप्य सुरभीणि च ।\nअशुचित्वं प्रयान्त्याशु किमन्यदशुचिस्ततः ॥",
+   "hi": "मनभावन और सुगंधित अन्न-पान भी इसे पाकर शीघ्र अपवित्र हो जाते हैं; इससे अधिक अपवित्र और क्या है?",
+   "en": "Even delightful, fragrant food and drink quickly become impure once they reach it; what could be more impure?"
+  },
+  {
+   "n": 6,
+   "sa": "हे जनाः किन्न पश्यन्ति यन्निर्याति दिने दिने ।\nस्वदेहात्कश्मलं पूतिस्तदाधारः कथं शुचिः ॥",
+   "hi": "हे लोगो, क्या तुम नहीं देखते कि अपनी देह से प्रतिदिन क्या मैल और दुर्गंध निकलती है? उसका आधार (देह) कैसे शुद्ध है?",
+   "en": "People, do you not see the filth and stench that leave your own bodies every day? How can its source be pure?"
+  },
+  {
+   "n": 7,
+   "sa": "देहः सशोध्यमानोऽपि पञ्चगव्यकुशाम्बुभिः ।\nघृष्यमाण इवाङ्गारो निर्मलत्वं न गच्छति ॥",
+   "hi": "पंचगव्य और कुश-जल से शुद्ध की जाती हुई भी देह, घिसे जाते कोयले की तरह, निर्मल नहीं होती।",
+   "en": "Even when cleansed with the five cow products and kusha water, the body, like charcoal being scrubbed, never becomes clean."
+  },
+  {
+   "n": 8,
+   "sa": "स्रोतांसि यस्य सततं प्रभवन्ति गिरेरिव ।\nकफमूत्रपुरीषाद्यैः स देहः शुध्यते कथम् ॥",
+   "hi": "जिससे पर्वत (के झरनों) की तरह कफ, मूत्र, मल आदि के स्रोत सदा बहते रहते हैं, वह देह कैसे शुद्ध हो?",
+   "en": "How can a body be purified from which streams of phlegm, urine, faeces and the rest flow constantly, like springs from a mountain?"
+  },
+  {
+   "n": 9,
+   "sa": "सर्वाशुचिनिधानस्य शरीरस्य न विद्यते ।\nशुचिरेकः प्रदेशोऽपि विण्मूत्रस्य दृतेरिव ॥",
+   "hi": "सब अपवित्रताओं के भंडार शरीर का, मल-मूत्र की मशक की तरह, एक भी भाग शुद्ध नहीं है।",
+   "en": "In the body, storehouse of every impurity, not a single part is clean, like a leather bag of waste."
+  },
+  {
+   "n": 10,
+   "sa": "सृष्ट्वात्मदेहस्रोतांसि मृत्तोयैः शोध्यते करः ।\nतथाप्यशुचिभाण्डस्य न विभ्रश्यति किं करः ॥",
+   "hi": "अपनी देह के स्रोतों को छूकर हाथ मिट्टी और जल से शुद्ध किया जाता है; फिर भी अपवित्र पात्र (देह) से (छुए) हाथ (का दोष) क्यों नहीं जाता?",
+   "en": "After touching the body's openings one cleans the hand with earth and water; yet does the hand ever escape the impurity of that unclean vessel?"
+  },
+  {
+   "n": 11,
+   "sa": "कायः सुगन्धधूपाद्यैर्यत्नेनापि सुसंस्कृतः ।\nन जहाति स्वभावं स श्वपुच्छमिव नामितम् ॥",
+   "hi": "सुगंधित धूप आदि से यत्नपूर्वक संस्कारित किया गया शरीर भी अपना स्वभाव नहीं छोड़ता, जैसे झुकाई गई कुत्ते की पूँछ।",
+   "en": "The body, however carefully perfumed with incense and the like, does not give up its nature, like a dog's tail that springs back when bent straight."
+  },
+  {
+   "n": 12,
+   "sa": "यथा जात्यैव कृष्णोर्थः शुक्लः स्स्यान्नह्युपायतः ।\nसंशोद्ध्यमानापि तथा भवेन्मूर्तिर्न निर्मला ॥",
+   "hi": "जैसे जाति से ही काली वस्तु उपाय से सफ़ेद नहीं होती, वैसे ही शुद्ध की जाती हुई भी यह मूर्ति (देह) निर्मल नहीं होती।",
+   "en": "As something black by nature cannot be made white by any means, so this form, though cleansed, never becomes spotless."
+  },
+  {
+   "n": 13,
+   "sa": "जिघ्रन्नपि स्वदुर्गन्धं पश्यन्नपि स्वकं मलम् ।\nन विरज्येत लोकोऽयं पीडयन्नपि नासिकाम् ॥",
+   "hi": "अपनी दुर्गंध सूँघते हुए और अपना मैल देखते हुए, नाक दबाते हुए भी यह संसार विरक्त नहीं होता।",
+   "en": "Smelling its own stench and seeing its own filth, even holding its nose, this world still does not turn away."
+  },
+  {
+   "n": 14,
+   "sa": "अहो मोहस्य माहात्म्यं येनेदं छादितं जगत् ।\nशीघ्रं पश्यन् स्वकं दोषं कायस्य न विरज्यते ॥",
+   "hi": "अहो, मोह की महिमा, जिससे यह जगत ढका है! अपने शरीर का दोष शीघ्र देखते हुए भी (मनुष्य) विरक्त नहीं होता।",
+   "en": "Oh, the power of delusion that covers this world! Though one quickly sees the faults of one's own body, one does not grow detached."
+  },
+  {
+   "n": 15,
+   "sa": "स्वदेहस्य विगन्धेन न विरज्येत यो नरः ।\nविरागकारणं तस्य किमेतदुपदिश्यते ॥",
+   "hi": "जो मनुष्य अपनी देह की दुर्गंध से विरक्त नहीं होता, उसे विराग का और क्या कारण बताया जाए?",
+   "en": "What further reason for detachment could be offered to a man who is not turned away even by the stench of his own body?"
+  },
+  {
+   "n": 16,
+   "sa": "सर्वस्यैव जगन्मध्ये देह एवाशुचिर्भवेत् ।\nतन्मलावयवस्पर्शाच्छुचिरप्यशुचिर्भवेत् ॥",
+   "hi": "सारे जगत में देह ही अपवित्र है; उसके मल-भागों के स्पर्श से शुद्ध भी अपवित्र हो जाता है।",
+   "en": "In all the world it is the body alone that is impure; by touching its waste even what is pure becomes impure."
+  },
+  {
+   "n": 17,
+   "sa": "गन्धलेपापनोदार्थ शौचं देहस्य कीर्तितम् ।\nद्वयस्यापगमाच्छुद्धिः शुद्धस्पर्शाद्विशुध्यति ॥",
+   "hi": "गंध और लेप को दूर करने के लिए देह की शुद्धि कही गई है; दोनों के दूर होने से शुद्धि (होती है), और शुद्ध (वस्तु) के स्पर्श से (मनुष्य) शुद्ध होता है।",
+   "en": "Cleansing the body is prescribed to remove odour and residue; when both are gone it is clean, and touching what is pure makes one pure."
+  },
+  {
+   "n": 18,
+   "sa": "गङ्गातोयेन सर्वेण मृद्भारैः पर्वतोपमैः ।\nआमृत्योराचरेच्छौचं भावदुष्टो न शुध्यति ॥",
+   "hi": "सारे गंगा-जल और पर्वत जैसे मिट्टी के ढेरों से मृत्यु तक शुद्धि करता रहे, (तो भी) भाव से दूषित (मनुष्य) शुद्ध नहीं होता।",
+   "en": "Though one cleanse oneself until death with all the water of the Ganga and mountains of earth, one whose intentions are corrupt is never purified."
+  },
+  {
+   "n": 19,
+   "sa": "तीर्थस्नानैस्तपोभिर्वा दुष्टात्मा नैव शुध्यति ।\nश्वदृतिः क्षालिता तीर्थे किं शुद्धिमधिगच्छति ॥",
+   "hi": "दुष्ट आत्मा वाला तीर्थ-स्नानों या तपों से शुद्ध नहीं होता; क्या तीर्थ में धोई गई कुत्ते की खाल शुद्ध हो जाती है?",
+   "en": "One whose heart is wicked is not purified by pilgrimage baths or austerities; does a dog's hide become pure by being washed at a holy ford?"
+  },
+  {
+   "n": 20,
+   "sa": "अन्तर्भावप्रदुष्टस्य विशतोऽपि हुताशनम् ।\nन स्वर्गो नापवर्गश्च देहनिर्दहनं परम् ॥",
+   "hi": "भीतर के भाव से दूषित (मनुष्य) अग्नि में प्रवेश करे, तो भी (उसे) न स्वर्ग मिलता है, न मोक्ष; केवल देह जलती है।",
+   "en": "Even if one corrupt in his inner intent should enter the fire, he gains neither heaven nor liberation; only his body burns."
+  },
+  {
+   "n": 21,
+   "sa": "सर्वेण गाङ्गेन जलेन सम्यङ्\nमृत्पर्वतेनाप्यथ भावदुष्टः ।\nआजन्मनः स्नानपरो मनुष्यो\nन शुध्यतीत्येव वयं वदामः ॥",
+   "hi": "सारे गंगा-जल और मिट्टी के पर्वत से भी, जन्म से ही स्नान में लगा भाव-दूषित मनुष्य शुद्ध नहीं होता, ऐसा हम कहते हैं।",
+   "en": "We declare that a person corrupt of heart is not purified even by all the waters of the Ganga and a mountain of earth, though he has bathed every day since birth."
+  },
+  {
+   "n": 22,
+   "sa": "प्रज्वाल्य वह्निं घृततैलसिक्तं\nप्रदक्षिणावर्तशिखं महान्तम् ।\nप्रविश्य दग्धस्त्वपि भावदुष्टो\nन धर्ममाप्नोति फलं न चान्यत् ॥",
+   "hi": "घी और तेल से सींची, दाहिनी ओर घूमती लपटों वाली बड़ी अग्नि जलाकर, उसमें प्रवेश करके जला हुआ भी भाव-दूषित (मनुष्य) न धर्म पाता है, न कोई और फल।",
+   "en": "Though one kindles a great fire drenched with ghee and oil, its flames turning to the right, and enters it and is burned, one corrupt of heart gains no merit and no other reward."
+  },
+  {
+   "n": 23,
+   "sa": "गङ्गादितीर्थेषु वसन्ति मत्स्या\nदेवालये पक्षिगणाश्च नित्यम् ।\nभावोज्झितास्ते न फलं लभन्ते\nतीर्थावगाहाच्च तथैव दानात् ॥",
+   "hi": "गंगा आदि तीर्थों में मछलियाँ और देवालय में पक्षियों के समूह सदा रहते हैं; भाव से रहित वे तीर्थ-स्नान से और दान से कोई फल नहीं पाते।",
+   "en": "Fish live always in the Ganga and other holy waters, and flocks of birds in temples; lacking right intent, they gain no reward from bathing at holy places or from offerings."
+  },
+  {
+   "n": 24,
+   "sa": "भावशुद्धिः परं शौचं प्रमाणे सर्वकर्मसु ।\nअन्यथालिङ्ग्यते कान्ता भावेन दुहितान्यथा ॥",
+   "hi": "सब कर्मों में भाव की शुद्धि ही परम शौच और प्रमाण है; पत्नी को एक भाव से गले लगाया जाता है, पुत्री को दूसरे भाव से।",
+   "en": "In every act, purity of intention is the highest purity and the true measure; one embraces a wife with one feeling and a daughter with another."
+  },
+  {
+   "n": 25,
+   "sa": "मनसो भिद्यते वृत्तिरभिन्नेष्वपि वस्तुषु ।\nअन्यथैव सुतं नारी चिन्तयत्यन्यथा पतिम् ॥",
+   "hi": "समान वस्तुओं में भी मन की वृत्ति अलग होती है; स्त्री पुत्र के बारे में एक प्रकार से सोचती है, पति के बारे में दूसरे प्रकार से।",
+   "en": "Even towards things that are alike, the mind's disposition differs; a woman thinks of her son in one way and of her husband in another."
+  },
+  {
+   "n": 26,
+   "sa": "पश्यध्वमस्य भावस्य महाभाग्यमशेषतः ।\nपरिष्वक्तोऽपि यन्नार्या भावहीनं न कामयेत् ॥",
+   "hi": "इस भाव की पूरी महिमा देखो: स्त्री द्वारा गले लगाया गया भी (पुरुष) भाव-रहित (होने पर) कामना नहीं करता।",
+   "en": "See the full power of intention: a man embraced by a woman feels no desire if his heart is not in it."
+  },
+  {
+   "n": 27,
+   "sa": "नाद्याद्विविधमन्नाद्यं भक्ष्याणि सुरभीणि च ।\nयदि चिन्तां समाधत्ते चित्ते कामादिषु त्रिषु ॥",
+   "hi": "यदि चित्त में काम आदि तीन (दोषों) की चिंता रखे, तो नाना प्रकार के अन्न, भक्ष्य और सुगंधित (भोजन) नहीं खाने चाहिए।",
+   "en": "If one's mind is occupied with desire and the other two faults, one should not eat varied foods, delicacies and fragrant dishes."
+  },
+  {
+   "n": 28,
+   "sa": "गृह्यते तेन भावेन नरो भावाद्विमुच्यते ।\nभावतः शुचि शुद्धात्मा स्वर्गं मोक्षं च विन्दति ॥",
+   "hi": "मनुष्य उसी भाव से बँधता है और भाव से ही मुक्त होता है; भाव से शुद्ध आत्मा वाला स्वर्ग और मोक्ष पाता है।",
+   "en": "A person is bound by intention and freed by intention; one whose heart is pure gains heaven and liberation."
+  },
+  {
+   "n": 29,
+   "sa": "भावेनैकात्मशुद्धात्मा दहन् जुह्वन् स्तुवन् मृतः ।\nज्ञानावाप्तेरवाप्याशु लोकान् सुबहुयाजिनाम् ॥",
+   "hi": "भाव से एकाग्र और शुद्ध आत्मा वाला, (अग्नि में) जलता, आहुति देता, स्तुति करता हुआ मरे, तो वह ज्ञान की प्राप्ति से शीघ्र बहुत यज्ञ करने वालों के लोक पाता है।",
+   "en": "One single-minded and pure of heart who dies burning offerings, making oblations and singing praise quickly gains, through the knowledge he has won, the worlds of those who have performed many sacrifices."
+  },
+  {
+   "n": 30,
+   "sa": "ज्ञानामलाम्भसा पुंसां सद्वैराग्यमृदा पुनः ।\nअविद्यारागविण्मूत्रलेपगन्धविशोधनम् ॥",
+   "hi": "ज्ञान रूपी निर्मल जल और सच्चे वैराग्य रूपी मिट्टी से मनुष्यों के अविद्या और राग रूपी मल-मूत्र के लेप और गंध की शुद्धि होती है।",
+   "en": "With the clear water of knowledge and the earth of true detachment, people are cleansed of the smear and stench of ignorance and attachment, which are their true filth."
+  },
+  {
+   "n": 31,
+   "sa": "एवमेतच्छरीरं हि निसर्गादशुचि स्मृतम् ।\nत्वङ्मात्रसारं निःसारं कदलीसारसन्निभम् ॥",
+   "hi": "इस प्रकार यह शरीर स्वभाव से अपवित्र माना गया है; केले के तने की तरह इसमें केवल त्वचा ही सार है, (भीतर) सार-रहित है।",
+   "en": "Thus this body is held to be impure by nature; like the stem of a plantain it is all outer layers and has no core."
+  },
+  {
+   "n": 32,
+   "sa": "ज्ञात्वैवं दोषवद्देहं यः प्राज्ञः शिथिलो भवेत् ।\nदेहभोगोद्भवाद्भावाच्छमचित्तः प्रसन्नधीः ॥",
+   "hi": "देह को ऐसा दोषयुक्त जानकर जो बुद्धिमान देह के भोगों से उत्पन्न भाव से ढीला (विरक्त) होता है, शांत चित्त और प्रसन्न बुद्धि वाला,",
+   "en": "The wise one who, knowing the body to be so flawed, loosens his hold on feelings born of bodily pleasure, calm of mind and serene of understanding,"
+  },
+  {
+   "n": 33,
+   "sa": "सोऽतिक्रामति संसारं जीवन्मुक्तः प्रजायते ।\nसंसारङ्कदलीसारदृढग्राह्यवतिष्ठते ॥",
+   "hi": "वह संसार को पार कर जाता है और जीवन्मुक्त हो जाता है; (दूसरा) केले के तने जैसे (सार-रहित) संसार को दृढ़ता से पकड़े रहता है।",
+   "en": "crosses beyond worldly existence and becomes liberated while living; the other clings tightly to a world as hollow as a plantain stem."
+  },
+  {
+   "n": 34,
+   "sa": "एवमेतन्महाकष्टं जन्मदुःखं प्रकीर्तितम् ।\nपुंसामज्ञानदोषेण नानाकर्मवशेन च ॥",
+   "hi": "इस प्रकार मनुष्यों के अज्ञान के दोष और नाना कर्मों के वश से (होने वाला) यह अत्यंत कष्टदायक जन्म-दुःख कहा गया।",
+   "en": "Thus the great hardship of the suffering of birth has been described, which comes to people through the fault of ignorance and the power of their many deeds."
+  },
+  {
+   "n": 35,
+   "sa": "श्लोकार्धेन तु वक्ष्यामि यदुक्तं ग्रन्थकोटिभिः ।\nममेति परमं दुःखं न ममेति परं सुखम् ॥",
+   "hi": "जो करोड़ों ग्रंथों में कहा गया है, वह आधे श्लोक में कहता हूँ: \"मेरा\" परम दुःख है, \"मेरा नहीं\" परम सुख है।",
+   "en": "What has been said in millions of books I will say in half a verse: \"mine\" is the greatest sorrow; \"not mine\" is the greatest happiness."
+  },
+  {
+   "n": 36,
+   "sa": "बहवोऽपीह राजानः परं लोकमितो गताः ।\nनिर्ममत्वसमेतास्तु बद्धाः शतसहस्रशः ॥",
+   "hi": "यहाँ से बहुत-से राजा परलोक गए; (जो) ममता-रहित (थे वे मुक्त हुए), पर लाखों (ममता से) बँधे रहे।",
+   "en": "Many kings have gone from here to the next world; those free of possessiveness were freed, but hundreds of thousands remained bound."
+  },
+  {
+   "n": 37,
+   "sa": "गर्भस्थस्य स्मृतिर्यासीत्सा च तस्य प्रणश्यति ।\nसम्मूर्छितेन दुःखेन योनियन्त्रनिपीडनात् ॥",
+   "hi": "गर्भ में स्थित (जीव) की जो स्मृति थी, वह योनि-यंत्र से दबाए जाने के कारण मूर्च्छित करने वाले दुःख से नष्ट हो जाती है।",
+   "en": "The memory the soul had in the womb is destroyed by the stupefying pain of being crushed in the birth canal."
+  },
+  {
+   "n": 38,
+   "sa": "बाह्येन वायुना वास्य मोहसङ्गेन देहिनः ।\nस्पृष्टमात्रेण घोरेण ज्वरः समुपजायते ॥",
+   "hi": "मोह का संग करने वाली बाहरी वायु के छूते ही उस देहधारी को भयानक ज्वर उत्पन्न होता है।",
+   "en": "As soon as the outer air, which brings delusion, touches that embodied being, a terrible fever arises."
+  },
+  {
+   "n": 39,
+   "sa": "तेन ज्वरेण महता सम्मोहश्च प्रजायते ।\nसम्मूढस्य स्मृतिभ्रंशः शीघ्रं सञ्जायते पुनः ॥",
+   "hi": "उस बड़े ज्वर से संमोह उत्पन्न होता है, और मूढ़ हुए (जीव) की स्मृति शीघ्र नष्ट हो जाती है।",
+   "en": "That great fever brings stupor, and in its stupor the soul swiftly loses its memory."
+  },
+  {
+   "n": 40,
+   "sa": "स्मृतिभ्रंशात्ततस्तस्य स्मृतिर्न्नो पूर्वकर्मणः ।\nरतिः सञ्जायते तूर्णं जन्तोस्तत्रैव जन्मनि ॥",
+   "hi": "स्मृति नष्ट होने से उसे पूर्व कर्मों की स्मृति नहीं रहती, और प्राणी को उसी जन्म में शीघ्र आसक्ति उत्पन्न हो जाती है।",
+   "en": "With memory lost, it no longer recalls its past deeds, and the creature quickly becomes attached to that very birth."
+  },
+  {
+   "n": 41,
+   "sa": "रक्तो मूढश्च लोकोऽयं न कार्ये सम्प्रवर्तते ।\nन चात्मानं विजानाति न परं न च दैवतम् ॥",
+   "hi": "आसक्त और मूढ़ यह संसार (उचित) कार्य में प्रवृत्त नहीं होता; न अपने को जानता है, न परम (तत्त्व) को, न देवता को।",
+   "en": "Attached and deluded, this world does not set itself to what should be done; it knows neither itself, nor the Supreme, nor God."
+  },
+  {
+   "n": 42,
+   "sa": "न श‍ृणोति परं श्रेयः सति कर्णेऽपि सन्मुने ।\nन पश्यति परं श्रेयः सति चक्षुषि तत्क्षमे ॥",
+   "hi": "हे सज्जन मुनि, कान होते हुए भी (वह) परम कल्याण (की बात) नहीं सुनता; समर्थ आँख होते हुए भी परम कल्याण नहीं देखता।",
+   "en": "Good sage, though he has ears he does not hear of the highest good; though he has eyes able to see, he does not see the highest good."
+  },
+  {
+   "n": 43,
+   "sa": "समे पथि शनैर्गच्छन् स्खलतीव पदे पदे ।\nसत्यां बुद्धौ न जानाति बोध्यमानो बुधैरपि ॥",
+   "hi": "समतल मार्ग पर धीरे चलते हुए भी मानो पग-पग पर ठोकर खाता है; बुद्धि होते हुए भी, ज्ञानियों द्वारा समझाए जाने पर भी नहीं समझता।",
+   "en": "Walking slowly on a level road, he stumbles as it were at every step; though he has intelligence, he does not understand, even when the wise explain to him."
+  },
+  {
+   "n": 44,
+   "sa": "संसारे क्लिश्यते तेन गर्भलोभवशानुगः ।\nगर्भस्मृतेन पापेन समुज्झितमतिः पुमान् ॥",
+   "hi": "इसलिए गर्भ के लोभ के वश में चलने वाला और गर्भ में स्मरण किए पाप से नष्ट-बुद्धि पुरुष संसार में कष्ट पाता है।",
+   "en": "So a person driven by craving that leads him back to the womb, his understanding lost through the sin he remembered there, suffers in the world."
+  },
+  {
+   "n": 45,
+   "sa": "इत्थं महत्परं दिव्यं शास्त्रमुक्तं शिवेन तु ।\nतपसः कथनार्थाय स्वर्गमोक्षप्रसाधनम् ॥",
+   "hi": "इस प्रकार शिव ने तप के कथन के लिए स्वर्ग और मोक्ष देने वाला यह महान, परम, दिव्य शास्त्र कहा।",
+   "en": "Thus Shiva spoke this great, supreme and divine scripture, which leads to heaven and liberation, to declare the path of austerity."
+  },
+  {
+   "n": 46,
+   "sa": "ये सत्यस्मिन् शिवे ज्ञाने सर्वकामार्थसाधने ।\nन कुर्वन्त्यात्मनः श्रेयस्तदेव महदद्भुतम् ॥",
+   "hi": "सब कामनाओं और प्रयोजनों को सिद्ध करने वाले इस शिव-ज्ञान के होते हुए भी जो अपना कल्याण नहीं करते, यही बड़ा आश्चर्य है।",
+   "en": "That people do not pursue their own good, though this knowledge of Shiva exists to accomplish every wish and aim, is the great wonder."
+  },
+  {
+   "n": 47,
+   "sa": "अव्यक्तेन्द्रियवृत्तित्वाद् बाल्ये दुःखं महत्पुनः ।\nइच्छन्नपि न शक्नोति वक्तुं कर्तुं प्रतिक्रियाम् ॥",
+   "hi": "बचपन में इंद्रियों की वृत्ति अव्यक्त होने से फिर बड़ा दुःख होता है; (बालक) चाहते हुए भी बोल नहीं सकता, न प्रतिकार कर सकता है।",
+   "en": "In childhood, since the senses cannot yet express themselves, there is great suffering again; the child, though it wants to, can neither speak nor do anything about it."
+  },
+  {
+   "n": 48,
+   "sa": "दन्तोत्थाने महद्दुःखमल्पेन व्याधिना तथा ।\nबालरोगैश्च विविधैः पीडा बालग्रहैरपि ॥",
+   "hi": "दाँत निकलने में बड़ा दुःख होता है, और थोड़े रोग से भी; नाना बाल-रोगों और बाल-ग्रहों से भी पीड़ा होती है।",
+   "en": "Teething brings great pain, and so does even a slight illness; there is suffering from childhood diseases of every kind and from the spirits that seize children."
+  },
+  {
+   "n": 49,
+   "sa": "क्वचित्क्षुत्तृट्परीताङ्गः क्वचित्तिष्ठति संरटन् ।\nविण्मूत्रभक्षणाद्यं च मोहाद् बालः समाचरेत् ॥",
+   "hi": "कभी भूख-प्यास से व्याकुल अंगों वाला, कभी चिल्लाता रहता है; और मोह से बालक मल-मूत्र खाने आदि (काम) करता है।",
+   "en": "Sometimes its limbs are racked by hunger and thirst, sometimes it lies screaming; and in its ignorance the child even eats its own waste."
+  },
+  {
+   "n": 50,
+   "sa": "कौमारे कर्णपीडायां मातापित्रोश्च साधनैः ।\nअक्षराध्ययनाद्यैश्च नानादुःखं प्रवर्तते ॥",
+   "hi": "कुमार-अवस्था में कान छेदने की पीड़ा, माता-पिता के (अनुशासन के) साधनों और अक्षर पढ़ने आदि से नाना दुःख होते हैं।",
+   "en": "In boyhood come many sorrows: the pain of having the ears pierced, the discipline of parents, learning the alphabet and the rest."
+  },
+  {
+   "n": 51,
+   "sa": "बाल्ये दुःखमतीत्यैव पश्यन्नपि विमूढधीः ।\nन कुर्वीतात्मनः श्रेयस्तदत्र महदद्भुतम् ॥",
+   "hi": "बचपन के दुःख को पार करके, (उसे) देखते हुए भी मूढ़ बुद्धि वाला अपना कल्याण नहीं करता; यहाँ यही बड़ा आश्चर्य है।",
+   "en": "Having passed through the sorrows of childhood and seen them, the deluded person still does not pursue his own good; this is the great wonder here."
+  },
+  {
+   "n": 52,
+   "sa": "प्रवृत्तेन्द्रियवृत्तित्वात्कामरोगप्रपीडनात् ।\nतदप्राप्ते तु सततं कुतः सौख्यं तु यौवने ॥",
+   "hi": "इंद्रियों की वृत्तियाँ प्रवृत्त होने से और काम रूपी रोग की पीड़ा से, (और) उस (कामना) के न मिलने पर, यौवन में सुख कहाँ?",
+   "en": "With the senses in full flow, tormented by the disease of desire, and always without what it craves, where is happiness in youth?"
+  },
+  {
+   "n": 53,
+   "sa": "ईर्ष्यया च महद्दुःखं मोहाद्रक्तस्य तस्य च ।\nनेत्रस्य कुपितस्येव त्यागी दुःखाय केवलम् ॥",
+   "hi": "मोह से आसक्त उसको ईर्ष्या से भी बड़ा दुःख होता है; क्रोधित आँख की तरह (उसकी) आसक्ति केवल दुःख देती है।",
+   "en": "Bound by delusion, he suffers greatly from jealousy too; like an inflamed eye, his attachment brings him nothing but pain."
+  },
+  {
+   "n": 54,
+   "sa": "न रात्रौ विन्दते निद्रां कामाग्निपरिवेदितः ।\nदिवापि च कुतः सौख्यमर्थोपार्जनचिन्तया ॥",
+   "hi": "काम की अग्नि से जलता वह रात में नींद नहीं पाता, और दिन में भी धन कमाने की चिंता से सुख कहाँ?",
+   "en": "Burned by the fire of desire, he cannot sleep at night; and by day, what ease is there with the worry of earning money?"
+  },
+  {
+   "n": 55,
+   "sa": "स्त्रीष्वध्यासितचित्तस्य ये पुंसः शुक्रबिन्दवः ।\nते सुखाय न मन्यन्ते स्वेदजा इव ते तथा ॥",
+   "hi": "स्त्रियों में लगे चित्त वाले पुरुष के जो वीर्य-बिंदु हैं, वे (ज्ञानियों द्वारा) सुख के लिए नहीं माने जाते, वे पसीने के समान हैं।",
+   "en": "The drops of semen of a man whose mind dwells on women are not regarded by the wise as bringing happiness; they are no more than sweat."
+  },
+  {
+   "n": 56,
+   "sa": "कृमिभिस्तुद्यमानस्य कुष्ठिनो वानरस्य च ।\nकण्डूयनाभितापेन यद्भवेत् स्त्रीषु तद्विदः ॥",
+   "hi": "कीड़ों से काटे जाते कोढ़ी और बंदर को खुजलाने की जलन से जो (सुख) होता है, वही स्त्रियों में (मिलने वाला सुख) ज्ञानी जानते हैं।",
+   "en": "The wise know the pleasure found in women to be like the relief a leper gnawed by worms, or a monkey, feels in scratching a burning itch."
+  },
+  {
+   "n": 57,
+   "sa": "यादृशं मन्यते सौख्यं गण्डे पूतिविनिर्गमात् ।\nतादृशं स्त्रीषु मन्तव्यं नाधिकं तासु विद्यते ॥",
+   "hi": "फोड़े से पीब निकलने पर जैसा सुख माना जाता है, वैसा ही स्त्रियों में मानना चाहिए; उनमें उससे अधिक नहीं है।",
+   "en": "The pleasure one feels when pus drains from a boil, such should be considered the pleasure found in women; there is no more in it than that."
+  },
+  {
+   "n": 58,
+   "sa": "विण्मूत्रस्य समुत्सर्गात्सुखं भवति यादृशम् ।\nतादृशं स्त्रीषु विज्ञेयं मूढैः कल्पितमन्यथा ॥",
+   "hi": "मल-मूत्र त्यागने से जैसा सुख होता है, वैसा ही स्त्रियों में जानना चाहिए; मूढ़ों ने उसे कुछ और कल्पित किया है।",
+   "en": "The relief that comes from voiding the bowels and bladder is what should be understood of the pleasure in women; fools imagine it to be otherwise."
+  },
+  {
+   "n": 59,
+   "sa": "नारीष्ववस्तुभूतासु सर्वदोषाश्रयासु च ।\nनाणुमात्रं सुखं तासु कथितं पञ्चचूडया ॥",
+   "hi": "पंचचूडा ने कहा है कि अवास्तविक और सब दोषों का आश्रय स्त्रियों में अणु-मात्र भी सुख नहीं है।",
+   "en": "Panchachuda has declared that in women, who are without substance and the seat of every fault, there is not an atom of happiness."
+  },
+  {
+   "n": 60,
+   "sa": "सम्माननावमानाभ्यां वियोगेनेष्टसङ्गमात् ।\nयौवनं जरया ग्रस्तं क्व सौख्यमनुपद्रवम् ॥",
+   "hi": "सम्मान और अपमान से, वियोग से और प्रिय के संग से, और बुढ़ापे से ग्रस्त यौवन में उपद्रव-रहित सुख कहाँ?",
+   "en": "With honour and dishonour, separation and the meeting of loved ones, and youth soon seized by old age, where is happiness free of trouble?"
+  },
+  {
+   "n": 61,
+   "sa": "वलीपलितखालित्यैः शिथिलिकृतविग्रहम् ।\nसर्वक्रियास्वशक्तिं च जरया जर्जरीकृतम् ॥",
+   "hi": "झुर्रियों, सफ़ेद बालों और गंजेपन से ढीला हुआ शरीर, सब कामों में अशक्त, बुढ़ापे से जर्जर हो जाता है।",
+   "en": "The body, slackened by wrinkles, grey hair and baldness, unable to do anything, is worn out by old age."
+  },
+  {
+   "n": 62,
+   "sa": "स्त्रीपुंसयौवनं हृद्यमन्योऽन्यस्य प्रियं पुरा ।\nतदेव जरया ग्रस्तमनयोरपि न प्रियम् ॥",
+   "hi": "स्त्री-पुरुष का जो मनोहर यौवन पहले एक-दूसरे को प्रिय था, वही बुढ़ापे से ग्रस्त होकर उन दोनों को भी प्रिय नहीं रहता।",
+   "en": "The charming youth of a man and woman that once delighted each of them, when seized by age, no longer pleases even the two of them."
+  },
+  {
+   "n": 63,
+   "sa": "अपूर्ववत्स्वमात्मानं जरया परिवर्तितम् ।\nयः पश्यन्नपि रज्येत कोऽन्यस्तस्मादचेतनः ॥",
+   "hi": "बुढ़ापे से बदले हुए अपने को अपरिचित-सा देखते हुए भी जो (संसार में) आसक्त रहता है, उससे अधिक मूर्ख और कौन है?",
+   "en": "Who is more senseless than one who sees himself so changed by age as to be almost a stranger, and still clings to the world?"
+  },
+  {
+   "n": 64,
+   "sa": "जराभिभूतः पुरुषः पुत्रीपुत्रादिबान्धवैः ।\nअसक्तत्वाद्दुराधर्षैर्भृत्यैश्च परिभूयते ॥",
+   "hi": "बुढ़ापे से पराजित पुरुष, शक्तिहीन होने के कारण, पुत्री, पुत्र आदि बंधुओं और दुर्जेय सेवकों से भी अपमानित होता है।",
+   "en": "A man overcome by age, having lost his strength, is slighted by his daughters, sons and other kin, and even by his unruly servants."
+  },
+  {
+   "n": 65,
+   "sa": "धर्ममर्थं च कामं वा मोक्षं वातिजरातुरः ।\nअशक्तः साधितुं तस्माद्युवा धर्मं समाचरेत् ॥",
+   "hi": "अत्यंत बुढ़ापे से पीड़ित (मनुष्य) धर्म, अर्थ, काम या मोक्ष को सिद्ध करने में असमर्थ होता है; इसलिए युवावस्था में ही धर्म का आचरण करना चाहिए।",
+   "en": "One afflicted by extreme old age cannot achieve dharma, wealth, pleasure or liberation; so one should practise dharma while still young."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

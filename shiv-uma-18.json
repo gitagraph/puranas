@@ -1,0 +1,477 @@
+{
+ "chapter": 18,
+ "title_sa": "सप्तद्वीपवर्णनम्",
+ "title_hi": "सात द्वीपों का वर्णन",
+ "title_en": "The Seven Continents",
+ "summary_hi": "सनत्कुमार भारतवर्ष का वर्णन करते हैं, जो हिमालय के दक्षिण और समुद्र के उत्तर में है और स्वर्ग तथा मोक्ष दोनों की कर्मभूमि है: उसके नौ भाग, सात कुल-पर्वत (महेंद्र, मलय, सह्य, शुक्तिमान, ऋक्ष, विंध्य, पारियात्र) और उनसे निकलने वाली पवित्र नदियाँ। देवता भी भारत में जन्म लेने वालों को धन्य कहते हैं। फिर वे क्रम से प्लक्ष, शाल्मलि, कुश, क्रौंच, शाक और पुष्कर द्वीपों, उनके पर्वतों, नदियों, निवासियों और उनमें पूजे जाने वाले देवताओं का वर्णन करते हैं, और अंत में चंद्रमा के साथ समुद्रों के ज्वार-भाटे, लोकालोक पर्वत और ब्रह्मांड के अंधकार-आवरण की बात करते हैं।",
+ "summary_en": "Sanatkumara describes Bharatavarsha, lying south of the Himalaya and north of the sea, the land of action that leads to both heaven and liberation: its nine divisions, its seven principal ranges (Mahendra, Malaya, Sahya, Shuktiman, Riksha, Vindhya and Pariyatra) and the holy rivers that flow from them. Even the gods call blessed those born in Bharata. He then describes in turn the continents of Plaksha, Shalmali, Kusha, Krauncha, Shaka and Pushkara, their mountains, rivers, peoples and the gods worshipped there, and ends with the rise and fall of the seas with the moon, the boundary mountain Lokaloka and the darkness that encloses the cosmic egg.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "वक्ष्येऽहं भारतं वर्षं हिमाद्रेश्चैव दक्षिणे ।\nउत्तरे तु समुद्रस्य भारती यत्र संसृतिः ॥",
+   "hi": "अब मैं भारतवर्ष का वर्णन करूँगा, जो हिमालय के दक्षिण और समुद्र के उत्तर में है, जहाँ भारती (प्रजा) बसती है।",
+   "en": "Now I will describe the land of Bharata, south of the Himalaya and north of the sea, where the people of Bharata live.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 2,
+   "sa": "नवयोजनसाहस्रो विस्तारोऽस्य महामुने ।\nस्वर्गापवर्गयोः कर्मभूमिरेषा स्मृता बुधैः ॥",
+   "hi": "हे महामुनि, इसका विस्तार नौ हज़ार योजन है; बुद्धिमानों ने इसे स्वर्ग और मोक्ष की कर्मभूमि माना है।",
+   "en": "Great sage, it spans nine thousand yojanas; the wise regard it as the land of action that leads to heaven and to liberation."
+  },
+  {
+   "n": 3,
+   "sa": "अतः सम्प्राप्यते पुम्भिः स्वर्गो नरक एव च ।\nभारतस्यापि वर्षस्य नव भेदान् ब्रवीमि ते ॥",
+   "hi": "यहीं से मनुष्य स्वर्ग और नरक पाते हैं; भारतवर्ष के भी नौ भेद तुम्हें बताता हूँ:",
+   "en": "From here people reach heaven or hell; I will tell you the nine divisions of Bharata too:"
+  },
+  {
+   "n": 4,
+   "sa": "इन्द्रद्युम्नः कसेरुश्च ताम्रवर्णो गभस्तिमान् ।\nनागद्वीपस्तथा सौम्यो गन्धर्वस्त्वथ वारुणः ॥",
+   "hi": "इंद्रद्युम्न, कसेरु, ताम्रवर्ण, गभस्तिमान, नागद्वीप, सौम्य, गंधर्व और वारुण,",
+   "en": "Indradyumna, Kaseru, Tamravarna, Gabhastiman, Nagadvipa, Saumya, Gandharva and Varuna,"
+  },
+  {
+   "n": 5,
+   "sa": "अयं तु नवमस्तेषां द्वीपः सागरसम्भृतः ।\nयोजनानां सहस्रं तु द्वीपोऽयं दक्षिणोत्तरः ॥",
+   "hi": "और यह नौवाँ द्वीप है, जो समुद्र से घिरा है; यह द्वीप दक्षिण से उत्तर तक हज़ार योजन का है।",
+   "en": "and this is the ninth of them, an island bounded by the sea; it stretches a thousand yojanas from south to north."
+  },
+  {
+   "n": 6,
+   "sa": "पूर्वे किराता यस्य स्युर्दक्षिणे यवनाः स्थिताः ।\nपश्चिमे च तथा ज्ञेया उत्तरे हि तपस्विनः ॥",
+   "hi": "जिसके पूर्व में किरात हैं, दक्षिण में यवन स्थित हैं, पश्चिम में भी (वैसे ही) जानने चाहिए, और उत्तर में तपस्वी हैं।",
+   "en": "To its east live the Kiratas, to its south the Yavanas, and likewise others to the west, and to the north live ascetics."
+  },
+  {
+   "n": 7,
+   "sa": "ब्राह्मणाः क्षत्रिया वैश्या मध्ये शूद्राश्च भूयशः ।\nइज्यायुद्धपणासेवा वर्तयन्तो व्यवस्थिताः ॥",
+   "hi": "बीच में ब्राह्मण, क्षत्रिय, वैश्य और बहुत-से शूद्र यज्ञ, युद्ध, व्यापार और सेवा से जीविका चलाते हुए बसे हैं।",
+   "en": "In the middle live Brahmins, Kshatriyas, Vaishyas and many Shudras, making their living by sacrifice, war, trade and service."
+  },
+  {
+   "n": 8,
+   "sa": "महेन्द्रो मलयः सह्यः सुदामा चर्क्षपर्वतः ।\nविन्ध्यश्च पारियात्रश्च सप्तात्र कुलपर्वताः ॥",
+   "hi": "महेंद्र, मलय, सह्य, सुदामा (शुक्तिमान), ऋक्ष पर्वत, विंध्य और पारियात्र, ये सात यहाँ कुल-पर्वत हैं।",
+   "en": "Mahendra, Malaya, Sahya, Sudama, the Riksha mountain, Vindhya and Pariyatra are the seven principal ranges here."
+  },
+  {
+   "n": 9,
+   "sa": "वेदस्मृतिपुराणाद्याः पारियात्रोद्भवा मुने ।\nसर्वपापहरा ज्ञेया दर्शनात्स्पर्शनादपि ॥",
+   "hi": "हे मुनि, वेदस्मृति आदि (नदियाँ) पारियात्र से निकली हैं; इन्हें दर्शन और स्पर्श से भी सब पापों को हरने वाली जानना चाहिए।",
+   "en": "Sage, the Vedasmriti and other rivers rise from Pariyatra; know that they remove all sin even by being seen or touched."
+  },
+  {
+   "n": 10,
+   "sa": "नर्मदा सुरसाद्याश्च सप्तान्याश्च सहस्रशः ।\nविन्ध्योद्भवा महानद्यः सर्वपापहराः शुभाः ॥",
+   "hi": "नर्मदा, सुरसा आदि सात और दूसरी हज़ारों बड़ी नदियाँ विंध्य से निकली हैं, जो सब पापों को हरने वाली और शुभ हैं।",
+   "en": "The Narmada, Surasa and six others, and thousands more, are great rivers rising in the Vindhya, auspicious and removing all sin."
+  },
+  {
+   "n": 11,
+   "sa": "गोदावरीभीमरथीतापीप्रमुखनिम्नगाः ।\nगिरेर्विनिर्गता ऋक्षात्सद्यः पापभयापहाः ॥",
+   "hi": "गोदावरी, भीमरथी, तापी आदि नदियाँ ऋक्ष पर्वत से निकली हैं, जो तुरंत पाप और भय को हरती हैं।",
+   "en": "The Godavari, Bhimarathi, Tapi and other rivers flow from the Riksha mountain and at once remove sin and fear."
+  },
+  {
+   "n": 12,
+   "sa": "सह्यपादोद्भवा नद्यः कृष्णावेण्यादिकास्तथा ।\nकृतमालाताम्रपर्णीप्रमुखा मलयोद्भवाः ॥",
+   "hi": "कृष्णा, वेणी आदि नदियाँ सह्य की तलहटी से निकली हैं; कृतमाला, ताम्रपर्णी आदि मलय से निकली हैं।",
+   "en": "The Krishna, Veni and other rivers rise at the foot of the Sahya; the Kritamala, Tamraparni and others rise from the Malaya."
+  },
+  {
+   "n": 13,
+   "sa": "त्रियामा चर्षिकुल्याद्या महेन्द्रप्रभवाः स्मृताः ।\nऋषिकुल्या कुमार्याद्याः शुक्तिमत्पादसम्भवाः ॥",
+   "hi": "त्रियामा, ऋषिकुल्या आदि महेंद्र से निकली मानी गई हैं; ऋषिकुल्या, कुमारी आदि शुक्तिमान की तलहटी से निकली हैं।",
+   "en": "The Triyama, Rishikulya and others are held to rise from Mahendra; the Rishikulya, Kumari and others from the foot of Shuktiman."
+  },
+  {
+   "n": 14,
+   "sa": "नानाजनपदास्तेषु मण्डलेषु वसन्ति वै ।\nआसां पिबन्ति पानीयं सरःसु विविधेषु च ॥",
+   "hi": "उन मंडलों में नाना जनपद बसते हैं, जो इन (नदियों) का और नाना सरोवरों का जल पीते हैं।",
+   "en": "Many peoples live in those regions, drinking the waters of these rivers and of many lakes."
+  },
+  {
+   "n": 15,
+   "sa": "चत्वारि भारते वर्षे युगान्यासन् महामुने ।\nकृतादीनि न चान्येषु द्वीपेषु प्रभवन्ति हि ॥",
+   "hi": "हे महामुनि, भारतवर्ष में कृत आदि चार युग होते हैं; दूसरे द्वीपों में वे नहीं होते।",
+   "en": "Great sage, in the land of Bharata there are four ages, Krita and the rest; in the other continents they do not occur."
+  },
+  {
+   "n": 16,
+   "sa": "दानानि चात्र दीयन्ते सुकृतैश्चात्र याज्ञिकैः ।\nतपस्तपन्ति यतयः परलोकार्थमादरात् ॥",
+   "hi": "यहाँ पुण्य करने वाले याज्ञिकों द्वारा दान दिए जाते हैं, और यति परलोक के लिए आदर से तप करते हैं।",
+   "en": "Here gifts are given by virtuous sacrificers, and ascetics devoutly practise austerity for the sake of the world beyond."
+  },
+  {
+   "n": 17,
+   "sa": "यतो हि कर्मभूरेषा जम्बूद्वीपे महामुने ।\nअत्रापि भारतं श्रेष्ठमतोऽन्या भोगभूमयः ॥",
+   "hi": "हे महामुनि, क्योंकि जंबूद्वीप में यह कर्मभूमि है, और इसमें भी भारत श्रेष्ठ है; इसलिए दूसरी (भूमियाँ) भोगभूमियाँ हैं।",
+   "en": "For this, great sage, is the land of action in Jambudvipa, and Bharata is the best of it; the other lands are lands of enjoyment."
+  },
+  {
+   "n": 18,
+   "sa": "कदाचिल्लभते मर्त्यः सहस्रैर्मुनिसत्तम ।\nअत्र जन्मसहस्राणां मानुष्यं पुण्यसञ्चयैः ॥",
+   "hi": "हे मुनिश्रेष्ठ, हज़ारों जन्मों के पुण्य-संचय से कभी-कभी मनुष्य यहाँ मनुष्य-जन्म पाता है।",
+   "en": "Best of sages, only now and then, through merit gathered over thousands of births, does a being gain a human birth here."
+  },
+  {
+   "n": 19,
+   "sa": "स्वर्गापवर्गास्पदमार्गभूते\nधन्यास्तु ते भारतभूमिभागे ।\nगायन्ति देवाः किल गीतकानि\nभवन्ति भूयः पुरुषाः सुरास्ते ॥",
+   "hi": "देवता (यह) गीत गाते हैं: \"स्वर्ग और मोक्ष के स्थान के मार्ग रूपी भारत-भूमि के भाग में (जन्मे) वे धन्य हैं; वे पुरुष फिर देवता होते हैं।",
+   "en": "The gods sing this song: \"Blessed are those born in the land of Bharata, the road to heaven and liberation; those people become gods again."
+  },
+  {
+   "n": 20,
+   "sa": "विहृत्य शम्भोः परमात्मरूपे ।\nफलानि सर्वाणि तु कर्मजानि\nयास्याम्यहं तत्तनुतां हि तस्य ॥",
+   "hi": "परमात्म-स्वरूप शंभु में (कर्म) अर्पित करके, कर्म से उत्पन्न सब फल (त्याग कर) मैं उनके स्वरूप को पाऊँगा।",
+   "en": "Offering their deeds to Shambhu, the supreme Self, and laying down all the fruits born of action, I too shall attain his very nature."
+  },
+  {
+   "n": 21,
+   "sa": "आप्स्यन्ति धन्याः खलु ते मनुष्याः\nसुखैर्युताः कर्मणि सन्निविष्टाः ।\nजनुर्हि येषां खलु भारतेऽस्ति\nते स्वर्गमोक्षोभयलाभवन्तः ॥",
+   "hi": "वे मनुष्य निश्चय ही धन्य हैं, जो सुखों से युक्त होकर कर्म में लगे रहकर (यह) पाएँगे; जिनका जन्म भारत में है, वे स्वर्ग और मोक्ष दोनों पाने वाले हैं।\"",
+   "en": "Blessed indeed are the people who, engaged in action and endowed with happiness, will attain this; those whose birth is in Bharata gain both heaven and liberation.\""
+  },
+  {
+   "n": 22,
+   "sa": "लक्षयोजनविस्तारः समस्तपरिमण्डलः ।\nजम्बूद्वीपो मया ख्यातः क्षारोदधिसुसंवृतः ॥",
+   "hi": "मैंने लाख योजन विस्तार वाला, पूरा गोलाकार, खारे समुद्र से घिरा जंबूद्वीप बताया।",
+   "en": "I have described Jambudvipa, a hundred thousand yojanas across and perfectly round, encircled by the salt sea."
+  },
+  {
+   "n": 23,
+   "sa": "संवेष्ट्य क्षारमुदधिं शतसाहस्रसम्मितम् ।\nततो हि द्विगुणो ब्रह्मन् प्लक्षद्वीपः प्रकीर्तितः ॥",
+   "hi": "हे ब्रह्मन्, लाख (योजन) के खारे समुद्र को घेरकर, उससे दुगुना प्लक्ष द्वीप कहा गया है।",
+   "en": "Brahmin, surrounding the salt sea of a hundred thousand yojanas lies the continent called Plaksha, twice as large."
+  },
+  {
+   "n": 24,
+   "sa": "गोमन्तश्चैव चन्द्रश्च नारदो दर्दुरस्तथा ।\nसोमकः सुमनाः शैलो वैभ्राजश्चैव सत्तमः ॥",
+   "hi": "गोमंत, चंद्र, नारद, दर्दुर, सोमक, सुमना पर्वत और सातवाँ वैभ्राज (वहाँ के पर्वत हैं)।",
+   "en": "Its mountains are Gomanta, Chandra, Narada, Dardura, Somaka, the mountain Sumana and the seventh, Vaibhraja."
+  },
+  {
+   "n": 25,
+   "sa": "वर्षाचलेषु रम्येषु सहिताः सततं प्रजाः ।\nवसन्ति देवगन्धर्वा वर्षेष्वेतेषु नित्यशः ॥",
+   "hi": "सुंदर वर्ष-पर्वतों पर प्रजा सदा साथ-साथ बसती है, और इन वर्षों में देवता और गंधर्व सदा रहते हैं।",
+   "en": "On its lovely boundary mountains people always live together, and gods and gandharvas dwell constantly in these lands."
+  },
+  {
+   "n": 26,
+   "sa": "नाधयो व्याधयो वापि जनानां तत्र कुत्रचित् ।\nदश वर्षसहस्राणि तत्र जीवन्ति मानवाः ॥",
+   "hi": "वहाँ लोगों को कहीं भी मानसिक या शारीरिक रोग नहीं होते; वहाँ मनुष्य दस हज़ार वर्ष जीते हैं।",
+   "en": "No one there suffers any illness of mind or body; people live there ten thousand years."
+  },
+  {
+   "n": 27,
+   "sa": "अनुतप्ता शिखी चैव पापघ्नी त्रिदिवा कृपा ।\nअमृता सुकृता चैव सप्तैवात्र च निम्नगाः ॥",
+   "hi": "अनुतप्ता, शिखी, पापघ्नी, त्रिदिवा, कृपा, अमृता और सुकृता, ये सात यहाँ नदियाँ हैं।",
+   "en": "Anutapta, Shikhi, Papaghni, Tridiva, Kripa, Amrita and Sukrita are the seven rivers there."
+  },
+  {
+   "n": 28,
+   "sa": "क्षुद्रनद्यस्तथा शैलास्तत्र सन्ति सहस्रशः ।\nताः पिबन्ति सुसंहृष्टा नदीर्जनपदास्तु ते ॥",
+   "hi": "वहाँ हज़ारों छोटी नदियाँ और पर्वत हैं; वहाँ के जनपद अत्यंत प्रसन्न होकर उन नदियों का जल पीते हैं।",
+   "en": "There are thousands of lesser rivers and hills there; the people drink from those rivers in great contentment."
+  },
+  {
+   "n": 29,
+   "sa": "न तत्रापि युगावस्था यथा स्थानेषु सप्तसु ।\nत्रेतायुगसमः कालः सर्वदैव महामुने ॥",
+   "hi": "वहाँ भी, जैसे (दूसरे) सात स्थानों में, युगों की व्यवस्था नहीं है; हे महामुनि, सदा त्रेतायुग जैसा समय रहता है।",
+   "en": "There, as in the other seven lands, there is no succession of ages; great sage, it is always like the Treta age."
+  },
+  {
+   "n": 30,
+   "sa": "विप्रक्षत्रियवैश्यास्ते शूद्राश्च मुनिसत्तम ।\nकल्पवृक्षसमानस्तु तन्मध्ये सुमहातरुः ॥",
+   "hi": "हे मुनिश्रेष्ठ, (वहाँ) ब्राह्मण, क्षत्रिय, वैश्य और शूद्र हैं; उसके बीच कल्पवृक्ष के समान एक अत्यंत विशाल वृक्ष है,",
+   "en": "Best of sages, Brahmins, Kshatriyas, Vaishyas and Shudras live there; in its midst stands a vast tree like the wish-fulfilling tree,"
+  },
+  {
+   "n": 31,
+   "sa": "प्लक्षस्तन्नामसंज्ञो वै प्लक्षद्वीपो द्विजोत्तम ।\nइज्यते तत्र भगवान् शङ्करो लोकशङ्करः ॥",
+   "hi": "प्लक्ष (पाकड़) नाम का; (इसलिए) हे द्विजोत्तम, वह प्लक्षद्वीप है। वहाँ लोक का कल्याण करने वाले भगवान शंकर पूजे जाते हैं,",
+   "en": "named the Plaksha, and so, best of the twice-born, it is called Plakshadvipa. There Lord Shankara, who brings blessing to the world, is worshipped,"
+  },
+  {
+   "n": 32,
+   "sa": "हरिश्च भगवान् ब्रह्मा यन्त्रैर्मन्त्रैश्च वैदिकैः ।\nसङ्क्षेपेण तथा भूयः शाल्मलिं त्वं निशामय ॥",
+   "hi": "और भगवान हरि और ब्रह्मा, वैदिक यंत्रों और मंत्रों से। इसी प्रकार अब संक्षेप में शाल्मलि (द्वीप) के बारे में सुनो।",
+   "en": "and Lord Hari and Brahma, with Vedic diagrams and mantras. Now hear briefly in the same way about Shalmali."
+  },
+  {
+   "n": 33,
+   "sa": "सप्तवर्षाणि तत्रैव तेषां नामानि मे श‍ृणु ।\nश्वेतोऽथ हरितश्चैव जीमूतो रोहितस्तथा ॥",
+   "hi": "वहाँ भी सात वर्ष हैं; उनके नाम मुझसे सुनो: श्वेत, हरित, जीमूत, रोहित,",
+   "en": "There too are seven regions; hear their names from me: Shveta, Harita, Jimuta, Rohita,"
+  },
+  {
+   "n": 34,
+   "sa": "वैकलो मानसश्चैव सुप्रभः सप्तमो मुने ।\nशाल्मलेन तु वृक्षेण द्वीपः शाल्मलिसंज्ञकः ॥",
+   "hi": "वैकल, मानस और हे मुनि, सातवाँ सुप्रभ। शाल्मल (सेमल) वृक्ष के कारण (यह) द्वीप शाल्मलि कहलाता है।",
+   "en": "Vaikala, Manasa and, sage, the seventh, Suprabha. Because of its shalmali, the silk-cotton tree, the continent is called Shalmali."
+  },
+  {
+   "n": 35,
+   "sa": "द्विगुणेन समुद्रेण सततं संवृतः स्थितः ।\nवर्षाभिव्यञ्जका नद्यस्तासां नामानि मे श‍ृणु ॥",
+   "hi": "यह (अपने से) दुगुने समुद्र से सदा घिरा रहता है। वर्षों को प्रकट करने वाली नदियाँ हैं; उनके नाम मुझसे सुनो:",
+   "en": "It is ringed by a sea twice its size. Rivers mark out its regions; hear their names from me:"
+  },
+  {
+   "n": 36,
+   "sa": "शुक्ला रक्ता हिरण्या च चन्द्रा शुभ्रा विमोचना ।\nनिवृत्तिः सप्तमी तासां पुण्यतोयाः सुशीतलाः ॥",
+   "hi": "शुक्ला, रक्ता, हिरण्या, चंद्रा, शुभ्रा, विमोचना, और उनमें सातवीं निवृत्ति; ये पवित्र जल वाली और अत्यंत शीतल हैं।",
+   "en": "Shukla, Rakta, Hiranya, Chandra, Shubhra, Vimochana, and the seventh, Nivritti; their waters are holy and very cool."
+  },
+  {
+   "n": 37,
+   "sa": "सप्तैव तानि वर्षाणि चतुर्वर्णैर्युतानि च ।\nभगवन्तं सदा शम्भुं यजन्ते विविधैर्मखैः ॥",
+   "hi": "वे सातों वर्ष चारों वर्णों से युक्त हैं, (जो) नाना यज्ञों से सदा भगवान शंभु की पूजा करते हैं।",
+   "en": "Those seven regions are home to the four classes, who always worship Lord Shambhu with sacrifices of many kinds."
+  },
+  {
+   "n": 38,
+   "sa": "देवानां तत्र सान्निध्यमतीव सुमनोरमे ।\nएष द्वीपः समुद्रेण सुरोदेन समावृतः ॥",
+   "hi": "वहाँ अत्यंत मनोहर (स्थानों में) देवताओं की निकटता है; यह द्वीप सुरा के समुद्र से घिरा है।",
+   "en": "The gods are close at hand there, in places of great beauty; this continent is encircled by the sea of liquor."
+  },
+  {
+   "n": 39,
+   "sa": "द्विगुणेन कुशद्वीपः समन्ताद् बाह्यतः स्थितः ।\nवसन्ति तत्र दैतेया मनुजैः सह दानवाः ॥",
+   "hi": "(उससे) दुगुना कुशद्वीप सब ओर से बाहर स्थित है; वहाँ दैत्य और दानव मनुष्यों के साथ रहते हैं,",
+   "en": "Beyond it on all sides lies Kushadvipa, twice as large; daityas and danavas live there together with humans,"
+  },
+  {
+   "n": 40,
+   "sa": "तथैव देवगन्धर्वा यक्षाः किम्पुरुषादयः ।\nवर्णास्तत्रैव चत्वारो निजानुष्ठानतत्पराः ॥",
+   "hi": "और वैसे ही देवता, गंधर्व, यक्ष, किंपुरुष आदि; वहाँ भी चारों वर्ण अपने-अपने कर्तव्य में लगे रहते हैं।",
+   "en": "and likewise gods, gandharvas, yakshas, kimpurushas and others; the four classes there too are devoted to their own duties."
+  },
+  {
+   "n": 41,
+   "sa": "तत्रैव च कुशद्वीपे ब्रह्माणं च जनार्दनम् ।\nयजन्ति च तथेशानं सर्वकामफलप्रदम् ॥",
+   "hi": "उसी कुशद्वीप में (लोग) ब्रह्मा, जनार्दन और सब कामनाओं का फल देने वाले ईशान की पूजा करते हैं।",
+   "en": "In that same Kushadvipa people worship Brahma, Janardana and Ishana, who grants the fruit of every wish."
+  },
+  {
+   "n": 42,
+   "sa": "कुशेशयो हरिश्चैव द्युतिमान् पुष्पवांस्तथा ।\nमणिद्रुमो हेमशैलः सप्तमो मन्दराचलः ॥",
+   "hi": "कुशेशय, हरि, द्युतिमान, पुष्पवान, मणिद्रुम, हेमशैल और सातवाँ मंदराचल (वहाँ के पर्वत हैं)।",
+   "en": "Its mountains are Kusheshaya, Hari, Dyutiman, Pushpavan, Manidruma, Hemashaila and the seventh, Mount Mandara."
+  },
+  {
+   "n": 43,
+   "sa": "नद्यश्च सप्त तासां तु नामानि श‍ृणु तत्त्वतः ।\nधूतपापा शिवा चैव पवित्रा सम्मितिस्तथा ॥",
+   "hi": "और सात नदियाँ हैं; उनके नाम ठीक-ठीक सुनो: धूतपापा, शिवा, पवित्रा, संमिति,",
+   "en": "And there are seven rivers; hear their names truly: Dhutapapa, Shiva, Pavitra, Sammiti,"
+  },
+  {
+   "n": 44,
+   "sa": "विद्या दम्भा मही चान्या सर्वपापहरास्त्विमाः ।\nअन्याः सहस्रशः सन्ति शुभापो हेमवालुकाः ॥",
+   "hi": "विद्या, दंभा और मही; ये सब पापों को हरने वाली हैं; दूसरी हज़ारों सुंदर जल और सोने की बालू वाली (नदियाँ) हैं।",
+   "en": "Vidya, Dambha and Mahi; these remove all sin; there are thousands more with lovely waters and golden sand."
+  },
+  {
+   "n": 45,
+   "sa": "कुशद्वीपे कुशस्तम्बो घृतोदेन समावृतः ।\nक्रौञ्चद्वीपो महाभाग श्रूयतां चापरो महान् ॥",
+   "hi": "कुशद्वीप में कुश का गुच्छा है, और (वह) घी के समुद्र से घिरा है। हे महाभाग, अब दूसरा महान क्रौंचद्वीप सुनो।",
+   "en": "In Kushadvipa there is a great clump of kusha grass, and it is encircled by the sea of ghee. Fortunate one, now hear of the next great continent, Krauncha."
+  },
+  {
+   "n": 46,
+   "sa": "द्विगुणेन समुद्रेण दधिमण्डेन चावृतः ।\nवर्षाचला महाबुद्धे तेषां नामानि मे श‍ृणु ॥",
+   "hi": "(वह) दुगुने दही के समुद्र से घिरा है। हे महाबुद्धि, वर्ष-पर्वतों के नाम मुझसे सुनो:",
+   "en": "It is encircled by a sea of curd twice its size. Wise one, hear from me the names of its boundary mountains:"
+  },
+  {
+   "n": 47,
+   "sa": "क्रौञ्चश्च वामनश्चैव तृतीयश्चान्धकारकः ।\nदिवावृतिर्मनश्चैव पुण्डरीकश्च दुन्दुभिः ॥",
+   "hi": "क्रौंच, वामन, तीसरा अंधकारक, दिवावृत, मन, पुंडरीक और दुंदुभि।",
+   "en": "Krauncha, Vamana, the third Andhakaraka, Divavrit, Mana, Pundarika and Dundubhi."
+  },
+  {
+   "n": 48,
+   "sa": "निवसन्ति निरातङ्का वर्षशैलेषु तेषु वै ।\nसर्वसौवर्णरम्येषु सुहृद्देवगणैः प्रजाः ॥",
+   "hi": "सब प्रकार से सुनहरे और सुंदर उन वर्ष-पर्वतों पर प्रजा मित्र देव-गणों के साथ निर्भय होकर रहती है।",
+   "en": "On those boundary mountains, all golden and lovely, people live without fear among friendly hosts of gods."
+  },
+  {
+   "n": 49,
+   "sa": "ब्राह्मणाः क्षत्रिया वैश्याः शूद्राश्चानुक्रमोदिताः ।\nसन्ति तत्र महानद्यः सप्तान्यास्तु सहस्रशः ॥",
+   "hi": "(वहाँ) क्रम से कहे गए ब्राह्मण, क्षत्रिय, वैश्य और शूद्र हैं; वहाँ सात महानदियाँ और दूसरी हज़ारों (नदियाँ) हैं:",
+   "en": "Brahmins, Kshatriyas, Vaishyas and Shudras live there in their order; there are seven great rivers and thousands of others:"
+  },
+  {
+   "n": 50,
+   "sa": "गौरी कुमुद्वती चैव सन्ध्या रात्रिर्मनोजवा ।\nशान्तिश्च पुण्डरीका च याः पिबन्ति पयः शुभम् ॥",
+   "hi": "गौरी, कुमुद्वती, संध्या, रात्रि, मनोजवा, शांति और पुंडरीका, जिनका शुभ जल (लोग) पीते हैं।",
+   "en": "Gauri, Kumudvati, Sandhya, Ratri, Manojava, Shanti and Pundarika, whose pure waters the people drink."
+  },
+  {
+   "n": 51,
+   "sa": "भगवान् पूज्यते तत्र योगरुद्रस्वरूपवान् ।\nदधिमण्डोदकश्चापि शाकद्वीपेन संवृतः ॥",
+   "hi": "वहाँ योगरुद्र के स्वरूप वाले भगवान पूजे जाते हैं। दही के समुद्र को भी शाकद्वीप घेरे है,",
+   "en": "There the Lord is worshipped in the form of Rudra the yogi. The sea of curd is in turn encircled by Shakadvipa,"
+  },
+  {
+   "n": 52,
+   "sa": "द्विगुणेनाद्रयः सप्त तेषां नामानि मे श‍ृणु ।\nपूर्वे तत्रोदयगिरिर्जलधारः परे यतः ॥",
+   "hi": "(जो) दुगुना है; (उसके) सात पर्वत हैं, उनके नाम मुझसे सुनो: पूर्व में उदयगिरि, और उसके आगे जलधार,",
+   "en": "twice as large; it has seven mountains; hear their names: in the east the Mountain of Sunrise, and beyond it Jaladhara,"
+  },
+  {
+   "n": 53,
+   "sa": "पृष्ठतोऽस्तगिरिश्चैव ह्यविकेशश्च केसरी ।\nशाकस्तत्र महावृक्षः सिद्धगन्धर्वसेवितः ॥",
+   "hi": "पीछे अस्तगिरि, अविकेश और केसरी; वहाँ सिद्धों और गंधर्वों से सेवित शाक नामक महावृक्ष है।",
+   "en": "behind it the Mountain of Sunset, Avikesha and Kesari; there stands the great Shaka tree, frequented by siddhas and gandharvas."
+  },
+  {
+   "n": 54,
+   "sa": "तत्र पुण्या जनपदाश्चातुर्वर्ण्यसमन्विताः ।\nनद्यश्चात्र महापुण्याः सर्वपापभयापहाः ॥",
+   "hi": "वहाँ चारों वर्णों से युक्त पवित्र जनपद हैं, और यहाँ सब पापों और भयों को हरने वाली महापवित्र नदियाँ हैं:",
+   "en": "There are holy lands peopled by the four classes, and most sacred rivers that remove all sin and fear:"
+  },
+  {
+   "n": 55,
+   "sa": "सुकुमारी कुमारी च नलिनी वेणुका तथा ।\nइक्षुश्च रेणुका चैव गभस्तिः सप्तमी तथा ॥",
+   "hi": "सुकुमारी, कुमारी, नलिनी, वेणुका, इक्षु, रेणुका और सातवीं गभस्ति।",
+   "en": "Sukumari, Kumari, Nalini, Venuka, Ikshu, Renuka and the seventh, Gabhasti."
+  },
+  {
+   "n": 56,
+   "sa": "अन्याः सहस्रशस्तत्र क्षुद्रनद्यो महामुने ।\nमहीधरास्तथा सन्ति शतशोऽथ सहस्रशः ॥",
+   "hi": "हे महामुनि, वहाँ दूसरी हज़ारों छोटी नदियाँ और सैकड़ों-हज़ारों पर्वत हैं।",
+   "en": "Great sage, there are thousands of other lesser rivers there, and hundreds and thousands of mountains."
+  },
+  {
+   "n": 57,
+   "sa": "धर्महानिर्न तेष्वस्ति स्वर्गादागत्य मानवाः ।\nवर्षेषु तेषु पृथिवीं विहरन्ति परस्परम् ॥",
+   "hi": "उनमें धर्म की हानि नहीं है; स्वर्ग से आकर मनुष्य उन वर्षों में पृथ्वी पर परस्पर विहार करते हैं।",
+   "en": "There is no decline of dharma in them; people come down from heaven and roam the earth together in those lands."
+  },
+  {
+   "n": 58,
+   "sa": "शाकद्वीपे तु वै सूर्यः प्रीत्या जनपदैः सदा ।\nयथोक्तैरिज्यते सम्यक्कर्मभिर्नियतात्मभिः ॥",
+   "hi": "शाकद्वीप में जनपदों द्वारा संयत मन से, शास्त्र में कहे कर्मों से सदा प्रेमपूर्वक सूर्य की भली प्रकार पूजा की जाती है।",
+   "en": "In Shakadvipa the people, with disciplined minds, always lovingly worship the Sun with the rites prescribed."
+  },
+  {
+   "n": 59,
+   "sa": "क्षीरोदेनावृतः सोऽपि द्विगुणेन समन्ततः ।\nक्षीराब्धिः सर्वतो व्यास पुष्कराख्येन संवृतः ॥",
+   "hi": "वह भी सब ओर दुगुने क्षीर (दूध के) समुद्र से घिरा है। हे व्यास, क्षीर-सागर सब ओर से पुष्कर नामक (द्वीप) से घिरा है,",
+   "en": "It too is encircled on all sides by the sea of milk, twice its size. Vyasa, the sea of milk is surrounded on every side by the continent called Pushkara,"
+  },
+  {
+   "n": 60,
+   "sa": "द्विगुणेन महावर्षस्तत्र ख्यातोऽत्र मानसः ।\nयोजनानां सहस्राणि ऊर्ध्वं पञ्चाशदुच्छ्रितः ॥",
+   "hi": "(जो) दुगुना है; वहाँ मानस नामक प्रसिद्ध महा-(पर्वत) है, जो पचास हज़ार योजन ऊँचा है,",
+   "en": "twice as large; there stands the great mountain known as Manasa, fifty thousand yojanas high,"
+  },
+  {
+   "n": 61,
+   "sa": "तानि चैव तु लक्षाणि सर्वतो वलयाकृतिः ।\nपुष्करद्वीपवलयं मध्येन विभजन्निव ॥",
+   "hi": "और उतने ही (योजन) सब ओर से वलय के आकार में (फैला) है, मानो पुष्करद्वीप के वलय को बीच से बाँट रहा हो।",
+   "en": "and as many yojanas around in the shape of a ring, as though dividing the ring of Pushkaradvipa down the middle."
+  },
+  {
+   "n": 62,
+   "sa": "तेनैव वलयाकारा द्वीपवर्षसमाकृतिः ।\nदशवर्षसहस्राणि तत्र जीवन्ति मानवाः ॥",
+   "hi": "उसी से (वह द्वीप) वलय के आकार का और (दो) वर्षों के आकार का है; वहाँ मनुष्य दस हज़ार वर्ष जीते हैं,",
+   "en": "Because of it the continent is ring-shaped and divided into two regions; people there live ten thousand years,"
+  },
+  {
+   "n": 63,
+   "sa": "निरामया वीतशोका रागद्वेषविवर्जिताः ।\nअधर्मो न मतस्तेषां न बन्धवधकौ मुने ॥",
+   "hi": "निरोग, शोक-रहित, राग-द्वेष से मुक्त; हे मुनि, उनमें अधर्म नहीं माना जाता, न बंधन और न वध।",
+   "en": "free of illness and sorrow, without attachment or hatred; sage, unrighteousness is unknown among them, as are imprisonment and killing."
+  },
+  {
+   "n": 64,
+   "sa": "सत्यानृते न तस्यास्तां सदैव वसतिः सदा ।\nतुल्यवेषास्तु मनुजा हेमवर्णैकरूपिणः ॥",
+   "hi": "वहाँ सत्य और असत्य का (भेद) नहीं है, (लोग) सदा (वहीं) रहते हैं; मनुष्य समान वेश वाले और सोने के रंग के एक रूप वाले हैं।",
+   "en": "There truth and falsehood have no place; people dwell there always, alike in dress, all of one golden form."
+  },
+  {
+   "n": 65,
+   "sa": "वर्षश्चायं तु कालेय भौमः स्वर्गोपमोपमः ।\nसर्वस्य सुखदः कालो जरारोगविवर्जितः ॥",
+   "hi": "हे कालेय, यह वर्ष पृथ्वी पर स्वर्ग जैसा है; (वहाँ) समय सबको सुख देने वाला, बुढ़ापे और रोग से रहित है।",
+   "en": "Son of Kali, this region is like heaven on earth; time there brings happiness to all, free of old age and disease."
+  },
+  {
+   "n": 66,
+   "sa": "पुष्करे धातकीखण्डे महावीते महामुने ।\nन्यग्रोधं पुष्करद्वीपे ब्रह्मणः स्थानमुत्तमम् ॥",
+   "hi": "हे महामुनि, पुष्कर में धातकीखंड और महावीत (दो वर्ष हैं); पुष्करद्वीप में न्यग्रोध (बरगद का वृक्ष) ब्रह्मा का उत्तम स्थान है।",
+   "en": "Great sage, in Pushkara lie the regions Dhatakikhanda and Mahavita; in Pushkaradvipa the great banyan tree is Brahma's finest abode."
+  },
+  {
+   "n": 67,
+   "sa": "तस्मिन्निवसते ब्रह्मा पूज्यमानः सुरासुरैः ।\nस्वादूदकेनाम्बुधिना पुष्करः परिवेष्टितः ॥",
+   "hi": "उसमें देवताओं और असुरों से पूजित ब्रह्मा रहते हैं। पुष्कर (द्वीप) मीठे जल के समुद्र से घिरा है।",
+   "en": "There Brahma dwells, worshipped by gods and asuras. Pushkara is encircled by the sea of fresh water."
+  },
+  {
+   "n": 68,
+   "sa": "एवं द्वीपाः समुद्रैस्तु सप्त सप्तभिरावृताः ।\nद्वीपाश्चैव समुद्राश्च समाना द्विगुणैः परैः ॥",
+   "hi": "इस प्रकार सात द्वीप सात समुद्रों से घिरे हैं; द्वीप और समुद्र (अपने से) बाद वाले दुगुने (द्वीपों और समुद्रों) के समान (अनुपात में) हैं।",
+   "en": "Thus the seven continents are encircled by the seven seas; each continent and sea is matched by the next, which is twice as large."
+  },
+  {
+   "n": 69,
+   "sa": "उक्तातिरिक्तता तेषां समुद्रेषु समानि वै ।\nपयांसि सर्वदाल्पत्वं जायन्ते न कदाचन ॥",
+   "hi": "उनमें (जल की) अधिकता कही गई; समुद्रों में जल सदा समान रहता है, कभी कम नहीं होता।",
+   "en": "Their abundance of water has been described; the water in the seas always stays the same and never runs short."
+  },
+  {
+   "n": 70,
+   "sa": "स्थालीस्थमग्निसंयोगादधःस्थं मुनिसत्तम ।\nतथेन्दुवृद्धौ सलिलमूर्ध्वगं भवति ध्रुवम् ॥",
+   "hi": "हे मुनिश्रेष्ठ, जैसे पात्र में रखा (जल) अग्नि के संयोग से नीचे से ऊपर उठता है, वैसे ही चंद्रमा के बढ़ने पर जल निश्चय ही ऊपर उठता है।",
+   "en": "Best of sages, just as water in a pot rises from below when it is heated over a fire, so water surely rises when the moon waxes."
+  },
+  {
+   "n": 71,
+   "sa": "उदयास्तमने त्विन्दोर्वर्धन्त्यापो ह्रसन्ति च ।\nअतो न्यूनातिरिक्ताश्च पक्षयोः शुक्लकृष्णयोः ॥",
+   "hi": "चंद्रमा के उदय और अस्त में जल बढ़ता और घटता है; इसलिए शुक्ल और कृष्ण पक्ष में (वह) कम और अधिक होता है।",
+   "en": "With the rising and setting of the moon the waters swell and ebb; so in the bright and dark fortnights they are higher and lower."
+  },
+  {
+   "n": 72,
+   "sa": "अपां वृद्धिक्षयौ दृष्टौ शतशस्तु दशोत्तरम् ।\nसमुद्राणां मुनिश्रेष्ठ सर्वेषां कथितं तव ॥",
+   "hi": "हे मुनिश्रेष्ठ, जल की वृद्धि और क्षय एक सौ दस (अंगुल) तक देखे गए हैं; (यह) सब समुद्रों के विषय में तुमसे कहा।",
+   "en": "Best of sages, the rise and fall of the waters has been seen to reach a hundred and ten finger-breadths; this I have told you of all the seas."
+  },
+  {
+   "n": 73,
+   "sa": "भोजनं पुष्करद्वीपे प्रजाः सर्वाः सदैव हि ।\nखण्डस्य कुर्वते विप्र तत्र स्वयमुपस्थितम् ॥",
+   "hi": "हे विप्र, पुष्करद्वीप में सब प्रजा सदा स्वयं उपस्थित (होने वाले) खंड (अपने आप मिलने वाले भोजन) का भोजन करती है।",
+   "en": "Brahmin, in Pushkaradvipa all the people always eat food that appears there of its own accord."
+  },
+  {
+   "n": 74,
+   "sa": "स्वादूदकस्य पुरतो नास्ति लोकस्य संस्थितिः ।\nसौवर्णी द्विगुणा भूमिः सर्वजन्तुविवर्जिता ॥",
+   "hi": "मीठे जल के समुद्र के आगे लोक की स्थिति नहीं है; (वहाँ) दुगुनी सोने की भूमि है, जो सब प्राणियों से रहित है।",
+   "en": "Beyond the sea of fresh water there is no inhabited world; there lies a golden land twice as wide, empty of every living thing."
+  },
+  {
+   "n": 75,
+   "sa": "लोकालोकस्ततः शैलः सहस्राण्यचलो हि सः ।\nउच्छ्रयेण हि तावन्ति योजनायुतविस्तृतः ॥",
+   "hi": "फिर लोकालोक पर्वत है, जो हज़ारों (योजन) ऊँचा है, और उतने ही (हज़ार) योजन चौड़ा है।",
+   "en": "Then comes the mountain Lokaloka, many thousands of yojanas high and as many wide."
+  },
+  {
+   "n": 76,
+   "sa": "तमश्चाण्डकटाहेन सेयमुर्वी महामुने ।\nपञ्चाशत्कोटिविस्तारा सद्वीपा समहीधरा ॥",
+   "hi": "हे महामुनि, (वह) अंधकार और ब्रह्मांड के कटाह (आवरण) से (घिरा) है; द्वीपों और पर्वतों सहित यह पृथ्वी पचास करोड़ (योजन) विस्तार वाली है।",
+   "en": "Great sage, it is bounded by darkness and the shell of the cosmic egg; this earth, with its continents and mountains, extends fifty crore yojanas."
+  },
+  {
+   "n": 77,
+   "sa": "आधारभूता सर्वेषां सर्वभूतगुणाधिका ।\nसेयं धात्री च कालेय सर्वेषां जगतामिला ॥",
+   "hi": "हे कालेय, सबका आधार, सब प्राणियों के गुणों से बढ़कर, यही इला (पृथ्वी) सब लोकों को धारण करने वाली है।",
+   "en": "Son of Kali, this earth, Ila, the support of all and richer than all beings in its qualities, is the sustainer of all the worlds."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
