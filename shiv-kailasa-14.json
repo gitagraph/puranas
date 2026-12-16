@@ -1,0 +1,321 @@
+{
+ "chapter": 14,
+ "title_sa": "उपासनामूर्त्तिवर्णनम्",
+ "title_hi": "उपासना की मूर्तियाँ",
+ "title_en": "The Forms for Worship",
+ "summary_hi": "सदाशिव से महेश, रुद्र, विष्णु और ब्रह्मा का क्रम से (प्रत्येक पिछले के हज़ारवें अंश से) प्रकट होना और उनके पाँच चक्रों का वर्णन: सदाशिव का अनुग्रह-चक्र, महेश का तिरोभाव-चक्र (ईश, विश्वेश्वर, परमेश, सर्वेश्वर), रुद्र का संहार-चक्र (शिव, हर, मृड, भव) जिसमें नित्य, नैमित्तिक और महाप्रलय तीन प्रकार का संहार है, विष्णु का स्थिति-चक्र (वासुदेव, अनिरुद्ध, संकर्षण, प्रद्युम्न), और ब्रह्मा का सृष्टि-चक्र (हिरण्यगर्भ, विराट, पुरुष, काल)। प्रत्येक चक्र अपने उपासकों को सालोक्य आदि मुक्ति देता है। यह पाँच अरों वाला जगत-चक्र शंभु की शक्ति से घूमता है, जल, अग्नि, वायु, आकाश, भूतादि, महत् और अव्यक्त के सात आवरणों से घिरा ब्रह्मांड है, प्रत्येक आवरण पिछले से दस गुना। अंत में सार: शक्तिमान शिव ही यह सब हैं।",
+ "summary_en": "From Sadashiva, Mahesha, Rudra, Vishnu and Brahma arise in turn, each from a thousandth part of the one before, and their five wheels are described: Sadashiva's wheel of grace; Mahesha's wheel of concealment, with Isha, Vishveshvara, Paramesha and Sarveshvara; Rudra's wheel of dissolution, with Shiva, Hara, Mrida and Bhava, in which dissolution is threefold, daily, occasional and great; Vishnu's wheel of preservation, with Vasudeva, Aniruddha, Sankarshana and Pradyumna; and Brahma's wheel of creation, with Hiranyagarbha, Virat, Purusha and Kala. Each wheel grants its worshippers liberation beginning with residence in that god's world. This five-spoked wheel of the world turns by Shambhu's power; it is the cosmic egg, enclosed in seven coverings, water, fire, air, space, the source of the elements, the great principle and the unmanifest, each ten times the one before. In essence: Shiva, possessed of power, is all of this.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "ततः परं प्रवक्ष्यामि सृष्टिपद्धतिमुत्तमाम् ।\nसदाशिवान्महेशादिचतुष्कस्य वरानने ॥",
+   "hi": "हे सुमुखी, इसके बाद सदाशिव से महेश आदि चार (देवों) की उत्तम सृष्टि-पद्धति कहूँगा।",
+   "en": "Next, fair-faced one, I shall tell the excellent order of creation of the four, Mahesha and the others, from Sadashiva.",
+   "speaker_sa": "ईश्वर उवाच",
+   "speaker_hi": "ईश्वर ने कहा",
+   "speaker_en": "The Lord said"
+  },
+  {
+   "n": 2,
+   "sa": "सदाशिवः समष्टिः स्यादाकाशधिपतिः प्रभुः ।\nअस्यैव व्यष्टितापन्नं महेशादिचतुष्टयम् ॥",
+   "hi": "आकाश के अधिपति प्रभु सदाशिव समष्टि हैं; महेश आदि चार इन्हीं के व्यष्टि रूप हैं।",
+   "en": "Sadashiva, the Lord who presides over space, is the totality; the four beginning with Mahesha are his individual forms."
+  },
+  {
+   "n": 3,
+   "sa": "सदाशिवसहस्रांशान्महेशस्य समुद्भवः ।\nपुरुषानन्तरूपत्वाद्वायोरधिपतिश्च सः ॥",
+   "hi": "सदाशिव के हज़ारवें अंश से महेश उत्पन्न हुए; तत्पुरुष का अनंत रूप होने से वे वायु के अधिपति हैं।",
+   "en": "From a thousandth part of Sadashiva Mahesha arose; being the infinite form of Tatpurusha, he presides over air."
+  },
+  {
+   "n": 4,
+   "sa": "मायाशक्तियुतो वामे सकलश्च क्रियाधिकः ।\nअस्यैव व्यष्टिरूपं स्यादीश्वरादिचतुष्टयम् ॥",
+   "hi": "वे बाईं ओर माया-शक्ति से युक्त, सकल और क्रिया में बढ़े हुए हैं; ईश्वर आदि चार इन्हीं के व्यष्टि रूप हैं:",
+   "en": "He is joined on his left with the power of Maya, has parts and excels in action; the four beginning with Ishvara are his individual forms:"
+  },
+  {
+   "n": 5,
+   "sa": "ईशो विश्वेश्वरः पश्चात्परमेशस्ततः परम् ।\nसर्वेश्वर इतीदं तु तिरोधाचक्रमुत्तमम् ॥",
+   "hi": "ईश, फिर विश्वेश्वर, उसके बाद परमेश, और फिर सर्वेश्वर; यह उत्तम तिरोधान-चक्र है।",
+   "en": "Isha, then Vishveshvara, after him Paramesha, and then Sarveshvara; this is the excellent wheel of concealment."
+  },
+  {
+   "n": 6,
+   "sa": "तिरोभावो द्विधा भिन्न एको रुद्रादिगोचरः ।\nअन्यश्च देहभावेन पशुवर्गस्य सन्ततेः ॥",
+   "hi": "तिरोभाव दो प्रकार का है: एक रुद्र आदि के क्षेत्र वाला, और दूसरा देह-भाव से पशु-वर्ग की संतति का,",
+   "en": "Concealment is of two kinds: one belongs to Rudra and the others, and the other, through embodiment, to the line of bound souls,"
+  },
+  {
+   "n": 7,
+   "sa": "भोगानुरञ्जनपरः कर्मसाम्यक्षणावधि ।\nकर्मसाम्ये स एकः स्यादनुग्रहमयो विभुः ॥",
+   "hi": "जो कर्म-साम्य के क्षण तक भोग में रंगने वाला है; कर्म-साम्य होने पर वह एक विभु अनुग्रह-मय हो जाता है।",
+   "en": "which keeps them absorbed in experience until the moment their karma is balanced; when karma is balanced, that one Lord becomes grace itself."
+  },
+  {
+   "n": 8,
+   "sa": "तत्र सर्वेश्वरा यास्ते देवताः परिकीर्तिताः ।\nपरब्रह्मात्मकाः साक्षान्निर्विकल्पा निरामयाः ॥",
+   "hi": "वहाँ जो सर्वेश्वर आदि देवता कहे गए हैं, वे साक्षात परब्रह्म-स्वरूप, विकल्प-रहित और निर्दोष हैं।",
+   "en": "The deities named there, Sarveshvara and the rest, are the supreme Brahman itself, free of distinction and of flaw."
+  },
+  {
+   "n": 9,
+   "sa": "तिरोभावात्मकं चक्रं भवेच्छान्तिकलामयम् ।\nमहेश्वराधिष्ठितं च पदमेतदनुत्तमम् ॥",
+   "hi": "तिरोभाव-स्वरूप चक्र शांति कला से बना है, और महेश्वर से अधिष्ठित है; यह अनुपम पद है।",
+   "en": "The wheel of concealment is made of the Shanti part and presided over by Maheshvara; this is a peerless state."
+  },
+  {
+   "n": 10,
+   "sa": "एतदेव पदं प्राप्यं महेशपदसेविनाम् ।\nमाहेश्वराणां सालोक्यक्रमादेव विमुक्तिदम् ॥",
+   "hi": "महेश के पद की सेवा करने वाले माहेश्वरों को यही पद प्राप्त होता है, जो सालोक्य के क्रम से ही मुक्ति देता है।",
+   "en": "This is the state reached by the Maheshvaras who serve Mahesha's feet; it grants liberation by stages, beginning with residence in his world."
+  },
+  {
+   "n": 11,
+   "sa": "महेश्वरसहस्रांशाद् रुद्रमूर्तिरजायत ।\nअघोरवदनाकारस्तेजस्तत्त्वाधिपश्च सः ॥",
+   "hi": "महेश्वर के हज़ारवें अंश से रुद्र की मूर्ति उत्पन्न हुई; वे अघोर मुख के आकार वाले और तेज-तत्त्व के अधिपति हैं।",
+   "en": "From a thousandth part of Maheshvara the form of Rudra arose; he bears the shape of the Aghora face and presides over the principle of fire."
+  },
+  {
+   "n": 12,
+   "sa": "गौरीशक्तियुतो वामे सर्वसंहारकृत्प्रभुः ।\nअस्यैव व्यष्टिरूपं स्याच्छिवाद्यथ चतुष्टयम् ॥",
+   "hi": "बाईं ओर गौरी-शक्ति से युक्त, सबका संहार करने वाले प्रभु; शिव आदि चार इन्हीं के व्यष्टि रूप हैं:",
+   "en": "Joined on his left with the power of Gauri, the Lord who dissolves all; the four beginning with Shiva are his individual forms:"
+  },
+  {
+   "n": 13,
+   "sa": "शिवो हरो मृडभवौ विदितं चक्रमद्भुतम् ।\nसंहाराख्यं महादिव्यं परमं हि मुनीश्वर ॥",
+   "hi": "शिव, हर, मृड और भव; हे मुनीश्वर, यह प्रसिद्ध, अद्भुत, महा-दिव्य, परम संहार नाम का चक्र है।",
+   "en": "Shiva, Hara, Mrida and Bhava; this, lord of sages, is the well-known, wondrous, divine and supreme wheel called dissolution."
+  },
+  {
+   "n": 14,
+   "sa": "स संहारस्त्रिधा प्रोक्तो बुधैर्नित्यादिभेदतः ।\nनित्यो जीवसुषुप्त्याख्यो विधेर्नैमित्तिकः स्मृतः ॥",
+   "hi": "विद्वानों ने नित्य आदि भेद से संहार तीन प्रकार का कहा है: नित्य, जो जीव की सुषुप्ति कहलाता है; ब्रह्मा का (प्रलय) नैमित्तिक माना गया है;",
+   "en": "The wise speak of dissolution as threefold, daily and the rest: the daily one, called the deep sleep of the living being; Brahma's dissolution is held to be occasional;"
+  },
+  {
+   "n": 15,
+   "sa": "विलयस्तस्य तु महानिति वेदनिदर्शितः ।\nजीवानां जन्मदुःखादिशान्तानामुषितात्मनाम् ॥",
+   "hi": "और उसका विलय महान (प्रलय) है, ऐसा वेद ने दिखाया है। जन्म-दुःख आदि से थके, बसे हुए जीवों के",
+   "en": "and his own dissolution is the great one, as the Veda shows. For living beings worn out by the sorrows of birth and the rest,"
+  },
+  {
+   "n": 16,
+   "sa": "विश्रान्त्यर्थं मुनिश्रेष्ठ कर्मणां पाकहेतवे ।\nसंहारः कल्पितस्त्रेधा रुद्रेणामिततेजसा ॥",
+   "hi": "हे श्रेष्ठ मुनि, विश्राम के लिए और कर्मों के पकने के लिए अपार तेज वाले रुद्र ने तीन प्रकार का संहार रचा है।",
+   "en": "best of sages, for their rest and for the ripening of their karma, Rudra of boundless splendour has ordained dissolution in three kinds."
+  },
+  {
+   "n": 17,
+   "sa": "रुद्रस्यैव तु कृत्यानां त्रयमेतदुदाहृतम् ।\nसंहृतवपि सृष्ट्यादिकृत्यानां पञ्चकं विभोः ॥",
+   "hi": "यह रुद्र के ही तीन कृत्य कहे गए हैं; संहार में भी विभु के सृष्टि आदि पाँच कृत्य हैं।",
+   "en": "These are said to be the three acts of Rudra alone; and within dissolution too lie the Lord's five acts beginning with creation."
+  },
+  {
+   "n": 18,
+   "sa": "मुने तत्र भवाद्यास्ते देवताः परिकीर्तिताः ।\nपरब्रह्मस्वरूपाश्च लोकानुग्रहकारकाः ॥",
+   "hi": "हे मुनि, वहाँ भव आदि देवता कहे गए हैं, परब्रह्म-स्वरूप और लोकों पर अनुग्रह करने वाले।",
+   "en": "There, sage, the deities beginning with Bhava are named, whose form is the supreme Brahman and who show grace to the worlds."
+  },
+  {
+   "n": 19,
+   "sa": "संहाराख्यमिदं चक्रं विद्यारूपकलामयम् ।\nअधिष्ठितं च रुद्रेण पदमेतन्निरामयम् ॥",
+   "hi": "यह संहार नाम का चक्र विद्या-रूपी कला से बना है, और रुद्र से अधिष्ठित है; यह निर्दोष पद है।",
+   "en": "This wheel called dissolution is made of the Vidya part and presided over by Rudra; this is a flawless state."
+  },
+  {
+   "n": 20,
+   "sa": "एतदेव पदं प्राप्यं रुद्राराधनकाङ्क्षिणाम् ।\nरुद्राणां तद्धि सालोक्यक्रमात्सायुज्यदं मुने ॥",
+   "hi": "रुद्र की आराधना चाहने वाले रौद्रों को यही पद प्राप्त होता है; हे मुनि, वह सालोक्य के क्रम से सायुज्य देता है।",
+   "en": "This is the state reached by the Raudras who long to worship Rudra; sage, it grants union by stages, beginning with residence in his world."
+  },
+  {
+   "n": 21,
+   "sa": "रुद्रमूर्तेः सहस्रांशाद्विष्णोश्चैवाभवज्जनिः ।\nस वामदेवचक्रात्मा वारितत्त्वैकनायकः ॥",
+   "hi": "रुद्र-मूर्ति के हज़ारवें अंश से विष्णु का जन्म हुआ; वे वामदेव-चक्र की आत्मा, जल-तत्त्व के एकमात्र स्वामी हैं।",
+   "en": "From a thousandth part of Rudra's form Vishnu was born; he is the soul of the Vamadeva wheel and sole lord of the principle of water."
+  },
+  {
+   "n": 22,
+   "sa": "रमाशक्तियुतो वामे सर्व्वरक्षाकरो महान् ।\nचतुर्भुजोऽरविन्दाक्षः श्यामः शङ्खादिचिह्नभृत् ॥",
+   "hi": "बाईं ओर रमा-शक्ति से युक्त, सबकी रक्षा करने वाले, महान, चार भुजाओं वाले, कमल-नयन, श्याम, शंख आदि चिह्न धारण किए।",
+   "en": "Joined on his left with the power of Rama, the great protector of all, four-armed, lotus-eyed, dark, bearing the conch and the other emblems."
+  },
+  {
+   "n": 23,
+   "sa": "अस्यैव वासुदेवादिचतुष्कं व्यष्टितां गतम् ।\nउपासनरतानां वै वैष्णवानां विमुक्तिदम् ॥",
+   "hi": "इन्हीं के वासुदेव आदि चार व्यष्टि रूप में हैं, जो उपासना में लगे वैष्णवों को मुक्ति देते हैं:",
+   "en": "His individual forms are the four beginning with Vasudeva, who grant liberation to the Vaishnavas devoted to worship:"
+  },
+  {
+   "n": 24,
+   "sa": "वासुदेवोऽनिरुद्धश्च ततः सङ्कर्षणः परः ।\nप्रद्युम्नश्चेति विख्यातं स्थितिचक्रमनुत्तमम् ॥",
+   "hi": "वासुदेव, अनिरुद्ध, फिर संकर्षण, और प्रद्युम्न; यह प्रसिद्ध अनुपम स्थिति-चक्र है।",
+   "en": "Vasudeva, Aniruddha, then Sankarshana, and Pradyumna; this is the famous, peerless wheel of preservation."
+  },
+  {
+   "n": 25,
+   "sa": "स्थितिः सृष्टस्य जगतस्तत्कर्त्रा सह पालनम् ।\nआरब्धकर्मभोगान्तं जीवानां फलभोगिनाम् ॥",
+   "hi": "स्थिति है रचे गए जगत का उसके रचयिता के साथ पालन, फल भोगने वाले जीवों के आरब्ध कर्मों के भोग के अंत तक।",
+   "en": "Preservation is the sustaining of the created world together with its creator, until the living beings who reap the fruits have finished experiencing the karma already set in motion."
+  },
+  {
+   "n": 26,
+   "sa": "विष्णोरेवेदमाख्यातं कृत्यं रक्षाविधायिनः ।\nस्थितावपि तु सृष्ट्यादिकृत्यानां पञ्चकं विभोः ॥",
+   "hi": "यह रक्षा करने वाले विष्णु का ही कृत्य कहा गया है; स्थिति में भी विभु के सृष्टि आदि पाँच कृत्य हैं।",
+   "en": "This is said to be the act of Vishnu the protector alone; and within preservation too lie the Lord's five acts beginning with creation."
+  },
+  {
+   "n": 27,
+   "sa": "तत्र प्रद्युम्नमुख्यास्ते देवताः परिकीर्तिताः ।\nनिर्विकल्पा निरातङ्का मुक्तानन्दकराः सदा ॥",
+   "hi": "वहाँ प्रद्युम्न आदि देवता कहे गए हैं, विकल्प-रहित, भय-रहित, सदा मुक्ति का आनंद देने वाले।",
+   "en": "There the deities headed by Pradyumna are named, free of distinction and fear, ever granting the bliss of liberation."
+  },
+  {
+   "n": 28,
+   "sa": "स्थितिचक्रमिदं ब्रह्मन् प्रतिष्ठारूपमुत्तमम् ।\nजनार्दनाधिष्ठितं च परमं पदमुच्यते ॥",
+   "hi": "हे ब्रह्मन्, यह स्थिति-चक्र प्रतिष्ठा-रूप (कला वाला), उत्तम, जनार्दन से अधिष्ठित परम पद कहलाता है।",
+   "en": "Brahmin, this wheel of preservation, of the Pratishtha part, excellent and presided over by Janardana, is called a supreme state."
+  },
+  {
+   "n": 29,
+   "sa": "एवदेव पदं प्राप्यं विष्णुपादाब्जसेविनाम् ।\nवैष्णवानां चक्रमिदं सालोक्यादिपदप्रदम् ॥",
+   "hi": "विष्णु के चरण-कमलों की सेवा करने वाले वैष्णवों को यही पद प्राप्त होता है; यह चक्र सालोक्य आदि पद देता है।",
+   "en": "This is the state reached by the Vaishnavas who serve Vishnu's lotus feet; this wheel grants residence in his world and the other states."
+  },
+  {
+   "n": 30,
+   "sa": "विष्णोरेव सहस्रांशात्सम्बभूव पितामहः ।\nसद्योजातमुखात्मा यः पृथिवीतत्त्वनायकः ॥",
+   "hi": "विष्णु के ही हज़ारवें अंश से पितामह उत्पन्न हुए, जो सद्योजात मुख की आत्मा और पृथ्वी-तत्त्व के स्वामी हैं।",
+   "en": "From a thousandth part of Vishnu the grandsire arose, the soul of the Sadyojata face and lord of the principle of earth."
+  },
+  {
+   "n": 31,
+   "sa": "वाग्देवीसहितो वामे सृष्टिकर्त्ता जगत्प्रभुः ।\nचतुर्मुखो रक्तवर्णो रजोरूपस्वरूपवान् ॥",
+   "hi": "बाईं ओर वाग्देवी सहित, सृष्टि करने वाले, जगत के प्रभु, चार मुखों वाले, लाल रंग वाले, रजो-गुण स्वरूप।",
+   "en": "With the goddess of speech at his left, the creator, lord of the world, four-faced, red, whose nature is the quality of passion."
+  },
+  {
+   "n": 32,
+   "sa": "हिण्यगर्भाद्यस्यैव व्यष्टिरूपं चतुष्टयम् ।\nहिरण्यगर्भोऽथ विराट् पुरुषः काल एव च ॥",
+   "hi": "हिरण्यगर्भ आदि चार इन्हीं के व्यष्टि रूप हैं: हिरण्यगर्भ, फिर विराट, पुरुष और काल।",
+   "en": "His individual forms are the four beginning with Hiranyagarbha: Hiranyagarbha, then Virat, Purusha and Kala."
+  },
+  {
+   "n": 33,
+   "sa": "सृष्टिचक्रमिदं ब्रह्म पुत्रादिऋषिसेवितम् ।\nसर्वकामार्थदं ब्रह्मन्परिवारसुखप्रदम् ॥",
+   "hi": "हे ब्रह्मन्, यह सृष्टि-चक्र ब्रह्मा के पुत्र आदि ऋषियों से सेवित है, सब कामनाएँ और अर्थ देने वाला, परिवार का सुख देने वाला।",
+   "en": "Brahmin, this wheel of creation is served by Brahma's sons and the other seers; it grants every desire and aim and the happiness of family."
+  },
+  {
+   "n": 34,
+   "sa": "सृष्टिस्तु संहृतस्यास्य जीवस्य प्रकृतौ बहिः ।\nआनीय कर्मभोगार्थं साधनाङ्गफलैस्सह ॥",
+   "hi": "सृष्टि है प्रकृति में लीन इस जीव को कर्म-भोग के लिए साधन, अंग और फलों सहित बाहर लाकर",
+   "en": "Creation is bringing out this living being, withdrawn into nature, for the experience of its karma, together with its means, its limbs and its fruits,"
+  },
+  {
+   "n": 35,
+   "sa": "संयोजनमितीदं तु कृत्यं पैतामहं विदुः ।\nजगत्सृष्टिक्रियाविज्ञा यावद् व्यूहं सुखावहम् ॥",
+   "hi": "जोड़ना; यह पितामह का कृत्य माना जाता है; जगत की सृष्टि-क्रिया को जानने वाले (इसे) व्यूह तक सुख देने वाला (जानते हैं)।",
+   "en": "and joining them together; this is known as the grandsire's act, and those who understand the making of the world know it as bringing happiness through each emanation."
+  },
+  {
+   "n": 36,
+   "sa": "जगत्सृष्टावपि मुने कृत्यानां पञ्चकं विभोः ।\nअस्ति कालोदयस्तत्र देवताः परिकीर्तिताः ॥",
+   "hi": "हे मुनि, जगत की सृष्टि में भी विभु के पाँच कृत्य हैं; वहाँ काल आदि देवता कहे गए हैं।",
+   "en": "Sage, within the creation of the world too lie the Lord's five acts; there the deities beginning with Kala are named."
+  },
+  {
+   "n": 37,
+   "sa": "निवृत्तिरूपमाख्यातं सृष्टिचक्रमिदं बुधैः ।\nपितामहाधिष्ठितं च पदमेतद्धि शोभनम् ॥",
+   "hi": "विद्वानों ने यह सृष्टि-चक्र निवृत्ति-रूप (कला वाला) कहा है; और पितामह से अधिष्ठित यह पद सुंदर है।",
+   "en": "The wise call this wheel of creation the Nivritti part; and this state presided over by the grandsire is fair."
+  },
+  {
+   "n": 38,
+   "sa": "एतदेव प्रदं प्राप्यं ब्रह्मार्पितधियां नृणाम् ।\nपैतामहानामेतद्धि सालोक्यादिविमुक्तिदम् ॥",
+   "hi": "ब्रह्मा को बुद्धि अर्पित करने वाले मनुष्यों को यही पद प्राप्त होता है; यह पैतामहों को सालोक्य आदि मुक्ति देता है।",
+   "en": "This is the state reached by those whose minds are given to Brahma; it grants the followers of the grandsire liberation beginning with residence in his world."
+  },
+  {
+   "n": 39,
+   "sa": "अस्मिन्नपि चतुष्के तु चक्राणां प्रणवो भवेत् ।\nमहेशादिक्रमादेव गौण्या वृत्त्या स वाचकः ॥",
+   "hi": "इन चार चक्रों में भी प्रणव होता है; महेश आदि के क्रम से वह गौण वृत्ति से (उनका) वाचक है।",
+   "en": "In these four wheels too Om is present; in the order of Mahesha and the others, it names them in a secondary sense."
+  },
+  {
+   "n": 40,
+   "sa": "इदं खलु जगच्चक्रं श्रुतिविश्रुतवैभवम् ।\nपञ्चारं चक्रमिति ह स्तौति श्रुतिरिदं मुने ॥",
+   "hi": "यह जगत-चक्र श्रुति में प्रसिद्ध वैभव वाला है; हे मुनि, श्रुति इसकी \"पाँच अरों वाला चक्र\" कहकर स्तुति करती है।",
+   "en": "This wheel of the world has a glory famed in the Veda; sage, the Veda praises it as \"the wheel of five spokes\"."
+  },
+  {
+   "n": 41,
+   "sa": "एकमेव जगच्चक्रं शम्भोः शक्तिविजृम्भितम् ।\nसृष्ट्यादिपञ्चावयवं पञ्चारमिति कथ्यते ॥",
+   "hi": "शंभु की शक्ति से फैला हुआ एक ही जगत-चक्र है; सृष्टि आदि पाँच अवयवों वाला (होने से) पाँच अरों वाला कहलाता है।",
+   "en": "There is one wheel of the world, unfolded by Shambhu's power; having five parts, creation and the rest, it is called five-spoked."
+  },
+  {
+   "n": 42,
+   "sa": "अलातचक्रभ्रमिवदविच्छिन्नलयोदयम् ।\nपरितो वर्तते यस्मात्तस्माच्चक्रमितीरितम् ॥",
+   "hi": "जलती लकड़ी के घुमाए जाने से बने चक्र की तरह बिना रुके लय और उदय (के साथ) चारों ओर घूमता है, इसलिए चक्र कहलाता है।",
+   "en": "Like the circle made by a whirled firebrand, it turns all around with unbroken dissolution and arising; therefore it is called a wheel."
+  },
+  {
+   "n": 43,
+   "sa": "सृष्ट्यादिपृथुसृष्टित्वात्पृथुत्वेनोपदृश्यते ।\nहिरण्मयस्य देवस्य शम्भोरमिततेजसः ॥",
+   "hi": "सृष्टि आदि की विशाल रचना होने से यह विशाल दिखाई देता है; हिरण्मय देव, अपार तेज वाले शंभु की",
+   "en": "Because of the vastness of creation and the rest it appears vast; this wheel is the work of the power of Shambhu, the golden god of boundless splendour,"
+  },
+  {
+   "n": 44,
+   "sa": "शक्तिकार्यमिदं चक्रं हिरण्यज्योतिराश्रितम् ।\nसलिलेनावृतमिदं सलिलं वह्निनावृतम् ॥",
+   "hi": "शक्ति का कार्य यह चक्र हिरण्य-ज्योति के आश्रित है; यह जल से घिरा है, जल अग्नि से घिरा है,",
+   "en": "resting on the golden light; it is enclosed by water, the water by fire,"
+  },
+  {
+   "n": 45,
+   "sa": "आवृतो वायुना वह्निराकाशेनावृतं महत् ।\nभूतादिना तथाकाशो भूतादिर्महतावृतः ॥",
+   "hi": "अग्नि वायु से घिरी है, (वायु) आकाश से घिरी है, वैसे ही आकाश भूतादि (अहंकार) से, भूतादि महत् से घिरा है,",
+   "en": "the fire by air, the air by space, likewise space by the source of the elements, and that by the great principle,"
+  },
+  {
+   "n": 46,
+   "sa": "अव्यक्तेनावृतस्तद्वन्महानित्येवमास्तिकैः ।\nब्रह्माण्डमिति सम्प्रोक्तमाचार्यैर्मुनिसत्तम ॥",
+   "hi": "और वैसे ही महत् अव्यक्त से घिरा है; हे श्रेष्ठ मुनि, आस्तिक आचार्यों ने इस प्रकार इसे ब्रह्मांड कहा है।",
+   "en": "and likewise the great principle by the unmanifest; so, best of sages, the believing teachers have called it the cosmic egg."
+  },
+  {
+   "n": 47,
+   "sa": "उक्तानि सप्तावरणान्यस्य विश्वस्य गुप्तये ।\nचक्राद्दशगुणाधिक्यं सलिलस्य विधीयते ॥",
+   "hi": "इस विश्व की रक्षा के लिए सात आवरण कहे गए हैं; चक्र से जल दस गुना अधिक बताया जाता है,",
+   "en": "Seven coverings are named for the protection of this universe; the water is said to be ten times greater than the wheel,"
+  },
+  {
+   "n": 48,
+   "sa": "उपर्युपरि चान्योऽन्यमेवं दशगुणाधिकम् ।\nब्रह्माण्डमिति विज्ञेयं तद् विजैर्मुनिनायक ॥",
+   "hi": "और (प्रत्येक) एक के ऊपर दूसरा इसी प्रकार दस गुना अधिक है; हे मुनिनायक, ज्ञानियों को इसे ब्रह्मांड जानना चाहिए।",
+   "en": "and each, one above another, ten times greater than the last; leader of sages, the wise should know this as the cosmic egg."
+  },
+  {
+   "n": 49,
+   "sa": "इममर्थमुरीकृत्य चक्रसामीप्यवर्त्तनात् ।\nसलिलस्य च तन्मध्ये इति प्राह श्रुतिः स्वयम् ॥",
+   "hi": "इसी अर्थ को स्वीकार करके, चक्र के पास होने के कारण, श्रुति स्वयं \"सलिलस्य मध्ये\" (जल के मध्य में) कहती है।",
+   "en": "Taking this meaning, and because of its nearness to the wheel, the Veda itself says \"in the midst of the waters\"."
+  },
+  {
+   "n": 50,
+   "sa": "अनुग्रहतिरोभावसंहृतिस्थितिसृष्टिभिः ।\nकरोत्यविरतं लीलामेकः शक्तियुतः शिवः ॥",
+   "hi": "अनुग्रह, तिरोभाव, संहार, स्थिति और सृष्टि से शक्ति-युक्त एक शिव निरंतर लीला करते हैं।",
+   "en": "Through grace, concealment, dissolution, preservation and creation, the one Shiva, joined with his power, plays without pause."
+  },
+  {
+   "n": 51,
+   "sa": "बहुनेह किमुक्तेन मुने सारं वदामि ते ।\nशिव एवेदमखिलं शक्तिमानिति निश्चितम् ॥",
+   "hi": "हे मुनि, यहाँ बहुत कहने से क्या? तुम्हें सार बताता हूँ: शक्तिमान शिव ही यह सब है, यह निश्चित है।",
+   "en": "What more need be said here, sage? I tell you the essence: Shiva, possessed of power, is all of this; that is certain."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
