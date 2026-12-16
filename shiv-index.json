@@ -2880,23 +2880,23 @@
     {
      "n": 11,
      "sa": "सृष्ट्यादिवर्णनम्",
-     "title_hi": "सृष्ट्यादिवर्णनम्",
-     "title_en": "सृष्ट्यादिवर्णनम्",
-     "ready": false
+     "title_hi": "सृष्टि का आरंभ और वराह",
+     "title_en": "The Beginning of Creation and the Boar",
+     "ready": true
     },
     {
      "n": 12,
      "sa": "सृष्टिवर्णनम्",
-     "title_hi": "सृष्टिवर्णनम्",
-     "title_en": "सृष्टिवर्णनम्",
-     "ready": false
+     "title_hi": "सृष्टि का वर्णन",
+     "title_en": "The Account of Creation",
+     "ready": true
     },
     {
      "n": 13,
      "sa": "ब्रह्मविष्णुसृष्टिकथनम्",
-     "title_hi": "ब्रह्मविष्णुसृष्टिकथनम्",
-     "title_en": "ब्रह्मविष्णुसृष्टिकथनम्",
-     "ready": false
+     "title_hi": "ब्रह्मा और विष्णु की परस्पर सृष्टि",
+     "title_en": "How Brahma and Vishnu Create Each Other",
+     "ready": true
     },
     {
      "n": 14,
