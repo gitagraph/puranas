@@ -1,0 +1,465 @@
+{
+ "chapter": 1,
+ "title_sa": "ऋष्णोपमन्युसंवादे स्वगतिवर्णनम्",
+ "title_hi": "कृष्ण और उपमन्यु का संवाद",
+ "title_en": "Krishna and Upamanyu",
+ "summary_hi": "उमा संहिता का आरंभ। पुत्र के लिए तप करने कैलास आए कृष्ण उपमन्यु मुनि से शिव की महिमा पूछते हैं। उपमन्यु बताते हैं कि तप में उन्होंने शिव को उनके परिवार, आयुधों (विजय त्रिशूल, परशु, सुदर्शन चक्र, वज्र, पिनाक आदि), ब्रह्मा, नारायण, स्कंद, नंदी और देवताओं सहित देखा। उनकी दृढ़ भक्ति की परीक्षा लेकर शिव ने उन्हें त्रिकाल-ज्ञान, अटल भक्ति, सदा दूध-भात, आश्रम में सान्निध्य और जरा-मृत्यु से मुक्ति के वर दिए। उपमन्यु कृष्ण को पुत्र के लिए शिव की आराधना करने को कहते हैं।",
+ "summary_en": "The Uma Samhita begins. Krishna, who has come to Kailasa to do penance for a son, asks the sage Upamanyu about Shiva's glory. Upamanyu tells how, during his penance, he saw Shiva with his attendants and weapons (the Vijaya trident, the axe, the Sudarshana discus, the thunderbolt, the Pinaka bow and more), with Brahma, Narayana, Skanda, Nandi and the gods. Having tested his firm devotion, Shiva granted him knowledge of past, present and future, unwavering devotion, a constant supply of milk and rice, his presence in the hermitage, and freedom from old age and death. Upamanyu tells Krishna to worship Shiva for a son.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "यो धत्ते भुवनानि सत्त्वगुणवान्स्रष्टा रजःसंश्रयः\nसंहर्त्ता तमसान्वितो गुणवतीं मायामतीत्य स्थितः ।\nसत्यानन्दमनन्तबोधममलं ब्रह्मादिसंज्ञास्पदं\nनित्यं सत्त्वसमन्वयादधिगतं पूर्णं शिवं धीमहि ॥",
+   "hi": "जो सत्त्वगुण से युक्त होकर लोकों को धारण करते हैं, रजोगुण के आश्रय से सृष्टि करते हैं, तमोगुण से युक्त होकर संहार करते हैं, फिर भी गुणमयी माया से परे स्थित हैं, जो सत्य, आनंद, अनंत ज्ञान और निर्मल हैं, ब्रह्मा आदि नामों के आधार हैं, नित्य हैं, सत्त्व के योग से जाने जाते हैं, उन पूर्ण शिव का हम ध्यान करते हैं।",
+   "en": "He who upholds the worlds through goodness, creates through passion and destroys through darkness, yet stands beyond maya with its qualities; truth, bliss, infinite awareness, stainless, the ground of names like Brahma, eternal, known through purity: on that perfect Shiva we meditate."
+  },
+  {
+   "n": 2,
+   "sa": "सूत सूत महाप्राज्ञ व्यासशिष्य नमोऽस्तु ते ।\nचतुर्थी कोटिरुद्राख्या श्राविता संहिता त्वया ॥",
+   "hi": "हे सूत, हे महाप्राज्ञ व्यास-शिष्य, आपको नमस्कार; आपने कोटिरुद्र नाम की चौथी संहिता सुनाई।",
+   "en": "Suta, wise disciple of Vyasa, salutations to you; you have recited the fourth collection, the Kotirudra.",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The seers said"
+  },
+  {
+   "n": 3,
+   "sa": "अथोमासंहितान्तःस्थनानाख्यानसमन्वितम् ।\nब्रूहि शम्भोश्चरित्रं वै साम्बस्य परमात्मनः ॥",
+   "hi": "अब उमा संहिता में आने वाले नाना आख्यानों सहित अंबा सहित परमात्मा शम्भु का चरित्र कहिए।",
+   "en": "Now tell us the story of Shambhu, the Supreme Self, with Amba, together with the many tales found in the Uma Samhita."
+  },
+  {
+   "n": 4,
+   "sa": "महर्षयः शौनकाद्याः श‍ृणुत प्रेमतः शुभम् ।\nशाङ्करं चरितं दिव्यं भुक्तिमुक्तिप्रदं परम् ॥",
+   "hi": "हे शौनक आदि महर्षियो, प्रेम से शंकर का शुभ, दिव्य, भोग-मोक्ष देने वाला परम चरित्र सुनो।",
+   "en": "Great seers led by Shaunaka, listen lovingly to the auspicious and divine story of Shankara, which grants enjoyment and liberation.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 5,
+   "sa": "इतीदृशं पुण्यप्रश्नं पृष्टवान् मुनिसत्तमः ।\nव्यासः सनत्कुमारं वै शैवं सच्चरितं जगौ ॥",
+   "hi": "मुनिश्रेष्ठ व्यास ने ऐसा ही पवित्र प्रश्न पूछा था; (तब) सनत्कुमार ने शिव का उत्तम चरित्र कहा।",
+   "en": "Vyasa, best of sages, once asked just such a holy question; then Sanatkumara told the noble story of Shiva."
+  },
+  {
+   "n": 6,
+   "sa": "वासुदेवाय यत्प्रोक्तमुपमन्युमहर्षिणा ।\nतदुच्यते मया व्यास चरितं हि महेशितुः ॥",
+   "hi": "हे व्यास, महर्षि उपमन्यु ने वासुदेव से महेश्वर का जो चरित्र कहा था, वह मैं कहता हूँ।",
+   "en": "Vyasa, I will tell you the story of Maheshvara that the great seer Upamanyu told to Vasudeva.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 7,
+   "sa": "पुरा पुत्रार्थमगमत्कैलासं शङ्करालयम् ।\nवसुदेवसुतः कृष्णस्तपस्तप्तुं शिवस्य हि ॥",
+   "hi": "पहले वसुदेव-पुत्र कृष्ण पुत्र के लिए शिव का तप करने शंकर के धाम कैलास गए।",
+   "en": "Long ago Krishna, son of Vasudeva, went to Kailasa, Shankara's abode, to do penance to Shiva for a son."
+  },
+  {
+   "n": 8,
+   "sa": "अत्रोपमन्युं सन्दृष्ट्वा तपन्तं श‍ृङ्ग उत्तमे ।\nप्रणम्य भक्त्या स मुनिं पर्यपृच्छत्कृताञ्जलिः ॥",
+   "hi": "वहाँ उत्तम शिखर पर तप करते उपमन्यु को देखकर, उन्होंने भक्ति से प्रणाम करके हाथ जोड़कर मुनि से पूछा:",
+   "en": "Seeing Upamanyu doing penance there on a fine peak, he bowed to the sage with devotion and asked with joined hands:"
+  },
+  {
+   "n": 9,
+   "sa": "उपमन्यो महाप्राज्ञ शैवप्रवर सन्मते ।\nपुत्रार्थमगमं तप्तुं तपोऽत्र गिरिशस्य हि ॥",
+   "hi": "हे उपमन्यु, हे महाप्राज्ञ, हे शैवश्रेष्ठ, हे सद्बुद्धि, मैं पुत्र के लिए यहाँ गिरीश का तप करने आया हूँ।",
+   "en": "Upamanyu, wise one, foremost of Shiva's devotees, noble-minded, I have come here to do penance to Girisha for a son.",
+   "speaker_sa": "श्रीकृष्ण उवाच",
+   "speaker_hi": "श्रीकृष्ण ने कहा",
+   "speaker_en": "Shri Krishna said"
+  },
+  {
+   "n": 10,
+   "sa": "ब्रूहि शङ्करमाहात्म्यं सदानन्दकरं मुने ।\nयच्छ्रुत्वा भक्तितः कुर्यां तप ऐश्वरमुत्तमम् ॥",
+   "hi": "हे मुनि, सदा आनंद देने वाली शंकर की महिमा कहिए, जिसे सुनकर मैं भक्ति से ईश्वर का उत्तम तप करूँ।",
+   "en": "Sage, tell me the glory of Shankara, which always brings joy, so that, hearing it, I may perform an excellent penance to the Lord with devotion."
+  },
+  {
+   "n": 11,
+   "sa": "इति श्रुत्वा वचस्तस्य वासुदेवस्य धीमतः ।\nप्रत्युवाच प्रसन्नात्मा ह्युपमन्युः स्मरन् शिवम् ॥",
+   "hi": "बुद्धिमान वासुदेव का यह वचन सुनकर प्रसन्न मन वाले उपमन्यु ने शिव का स्मरण करते हुए उत्तर दिया:",
+   "en": "Hearing these words of the wise Vasudeva, Upamanyu, glad at heart, remembering Shiva, replied:",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 12,
+   "sa": "श‍ृणु कृष्ण महाशैव महिमानं महेशितुः ।\nयमद्राक्षमहं शम्भोर्भक्तिवर्धनमुत्तमम् ॥",
+   "hi": "हे कृष्ण, हे महाशैव, महेश की महिमा सुनो, जैसी मैंने शम्भु की भक्ति बढ़ाने वाली उत्तम (महिमा) देखी।",
+   "en": "Krishna, great devotee of Shiva, hear the glory of the great Lord, as I saw it, which greatly increases devotion to Shambhu.",
+   "speaker_sa": "उपमन्युरुवाच",
+   "speaker_hi": "उपमन्यु ने कहा",
+   "speaker_en": "Upamanyu said"
+  },
+  {
+   "n": 13,
+   "sa": "तपःस्थोऽहं समद्राक्षं शङ्करं च तदायुधान् ।\nपरिवारं समस्तं च विष्ण्वादीनमरादिकान् ॥",
+   "hi": "तप में स्थित मैंने शंकर, उनके आयुध, सारा परिवार, और विष्णु आदि देवताओं को देखा।",
+   "en": "While in penance I saw Shankara, his weapons, his whole retinue and the gods led by Vishnu."
+  },
+  {
+   "n": 14,
+   "sa": "त्रिभिरंशैः शोभमानमजस्रसुखमव्ययम् ।\nएकपादं महादंष्ट्रं सज्वालकवलैर्मुखैः ॥",
+   "hi": "तीन अंशों से शोभित, निरंतर सुख वाले, अविनाशी, एक पैर वाले, बड़ी दाढ़ों वाले, ज्वालाओं से भरे मुखों वाले (एक अस्त्र को),",
+   "en": "I saw a weapon shining in three parts, of ceaseless bliss, imperishable, one-footed, with great fangs and mouths full of flames,"
+  },
+  {
+   "n": 15,
+   "sa": "द्विसहस्रमयूखानां ज्योतिषातिविराजितम् ।\nसर्वास्त्रप्रवराबाधमनेकाक्षं सहस्रपात् ॥",
+   "hi": "दो हज़ार किरणों की ज्योति से अत्यंत शोभित, सब श्रेष्ठ अस्त्रों से भी न रुकने वाला, अनेक नेत्रों और हज़ार पैरों वाला,",
+   "en": "blazing with the light of two thousand rays, unstoppable by the finest of weapons, many-eyed and thousand-footed,"
+  },
+  {
+   "n": 16,
+   "sa": "यश्च कल्पान्तसमये विश्वं संहरति ध्रुवम् ।\nनावध्यो यस्य च भवेत्त्रैलौक्ये सचराचरे ॥",
+   "hi": "जो कल्प के अंत में निश्चय ही विश्व का संहार करता है, और जिसके लिए चर-अचर सहित तीनों लोकों में कोई अवध्य नहीं।",
+   "en": "which surely destroys the universe at the end of the aeon, and for which nothing in the three worlds, moving or unmoving, is beyond slaying."
+  },
+  {
+   "n": 17,
+   "sa": "महेश्वरभुजोत्सृष्टं त्रैलोक्यं सचराचरम् ।\nनिर्ददाह द्रुतं कृत्स्नं निमेषार्द्धान्न संशयः ॥",
+   "hi": "महेश्वर की भुजा से छोड़ा गया वह (अस्त्र) चर-अचर सहित सारे त्रिलोक को आधे पल में जला देता है, इसमें संशय नहीं।",
+   "en": "Released from Maheshvara's arm, it burns the whole of the three worlds, moving and unmoving, in half a moment, without doubt."
+  },
+  {
+   "n": 18,
+   "sa": "तपःस्थो रुद्रपार्श्वस्थं दृष्टवानहमव्ययम् ।\nगुह्यमस्त्रं परं चास्य न तुल्यमधिकं क्वचित् ॥",
+   "hi": "तप में स्थित मैंने रुद्र के पास स्थित उनका अविनाशी, परम गुह्य अस्त्र देखा, जिसके बराबर या बढ़कर कहीं कुछ नहीं।",
+   "en": "In my penance I saw beside Rudra his imperishable and most secret weapon, which has no equal or superior anywhere."
+  },
+  {
+   "n": 19,
+   "sa": "यत्तच्छूलमिति ख्यातं सर्वलोकेषु शूलिनः ।\nविजयाभिधमत्युग्रं सर्वशस्त्रास्त्रनाशकम् ॥",
+   "hi": "शूलधारी का वह शूल, जो सब लोकों में विजय नाम से विख्यात है, अत्यंत उग्र और सब शस्त्र-अस्त्रों का नाश करने वाला।",
+   "en": "That trident of the trident-bearer, famed in all the worlds as Vijaya, Victory, most fierce, destroyer of every weapon and missile,"
+  },
+  {
+   "n": 20,
+   "sa": "दारयेद्यन्महीं कृत्स्नां शोषयेद्यन्महोदधिम् ।\nपातयेदखिलं ज्योतिश्चक्रं यन्नात्र संशयः ॥",
+   "hi": "जो सारी पृथ्वी को फाड़ सकता है, महासागर को सुखा सकता है, और सारे ज्योतिश्चक्र को गिरा सकता है, इसमें संशय नहीं।",
+   "en": "which can split the whole earth, dry up the great ocean and bring down the entire circle of the stars, without doubt;"
+  },
+  {
+   "n": 21,
+   "sa": "यौवनाश्वो हतो येन मान्धाता सबलः पुरा ।\nचक्रवर्ती महातेजास्त्रैलोक्यविजयो नृपः ॥",
+   "hi": "जिससे पहले युवनाश्व के पुत्र, सेना सहित, चक्रवर्ती, महातेजस्वी, तीनों लोकों के विजेता राजा मांधाता मारे गए।",
+   "en": "by which long ago Mandhata, son of Yuvanashva, was slain with his army, an emperor of great radiance, the king who had conquered the three worlds."
+  },
+  {
+   "n": 22,
+   "sa": "दर्पाविष्टो हैहयश्च निःक्षिप्तो लवणासुरः ।\nशत्रुघ्नं नृपतिं युद्धे समाहूय समन्ततः ॥",
+   "hi": "घमंड से भरे हैहय (के वंश का) लवणासुर, जिसने राजा शत्रुघ्न को युद्ध के लिए ललकारा था, फेंका गया;",
+   "en": "And the proud demon Lavana, who challenged King Shatrughna to battle on every side, was struck down;"
+  },
+  {
+   "n": 23,
+   "sa": "तस्मिन्दैत्ये विनष्टे तु रुद्रहस्ते गतं तु यत् ।\nतच्छूलमिति तीक्ष्णाग्रं सन्त्रासजननं महत् ॥",
+   "hi": "उस दैत्य के नष्ट होने पर जो (शूल) रुद्र के हाथ में लौट गया, वह तीखी नोक वाला, भय उत्पन्न करने वाला महान शूल।",
+   "en": "when that demon was destroyed, it returned to Rudra's hand: that great trident with its sharp points, striking terror."
+  },
+  {
+   "n": 24,
+   "sa": "त्रिशिखां भृकुटीं कृत्वा तर्जयन्तमिव स्थितम् ।\nविधूम्रानलसङ्काशं बालसूर्यमिवोदितम् ॥",
+   "hi": "तीन शिखाओं वाली भौंहें चढ़ाकर मानो धमकाता हुआ खड़ा, धुएँ-रहित अग्नि जैसा, उगते बाल-सूर्य जैसा;",
+   "en": "It stood as if threatening, its three prongs like a frowning brow, like smokeless fire, like the young sun just risen;"
+  },
+  {
+   "n": 25,
+   "sa": "सर्पहस्तमनिर्देश्यं पाशहस्तमिवान्तकम् ।\nपरशुं तीक्ष्णधारं च सर्पाद्यैश्च विभूषितम् ॥",
+   "hi": "हाथ में सर्प लिए, अवर्णनीय, पाश लिए यम-सा; और तीखी धार वाला, सर्पों आदि से भूषित परशु,",
+   "en": "I saw a serpent in hand, beyond description, like Death with his noose in hand; and an axe with a keen edge, adorned with serpents,"
+  },
+  {
+   "n": 26,
+   "sa": "कल्पान्तदहनाकारं तथा पुरुषविग्रहम् ।\nयत्तद्भार्गवरामस्य क्षत्रियान्तकरं रणे ॥",
+   "hi": "कल्पांत की आग जैसे आकार वाला, पुरुष-रूपधारी; जो रण में भार्गव राम का क्षत्रियों का अंत करने वाला (परशु) था,",
+   "en": "shaped like the fire at the end of the aeon, in the form of a man; the axe of Rama of Bhrigu's line, the destroyer of Kshatriyas in battle,"
+  },
+  {
+   "n": 27,
+   "sa": "रामो यद्बलमाश्रित्य शिवदत्तश्च वै पुरा ।\nत्रिःसप्तकृत्वो स क्षत्रं ददाह हृषितो मुनिः ॥",
+   "hi": "जिसके बल का आश्रय लेकर, शिव से (उसे) पाकर, प्रसन्न मुनि राम ने इक्कीस बार क्षत्रियों को जलाया।",
+   "en": "relying on whose power, having received it from Shiva, the sage Rama joyfully burned up the Kshatriyas twenty-one times."
+  },
+  {
+   "n": 28,
+   "sa": "सुदर्शनं तथा चक्रं सहस्रवदनं विभुम् ।\nद्विसहस्रभुजं देवमद्राक्षं पुरुषाकृतिम् ॥",
+   "hi": "और मैंने सुदर्शन चक्र देखा, हज़ार मुखों वाला, विभु, दो हज़ार भुजाओं वाला, पुरुष-आकृति वाला देव,",
+   "en": "And I saw the Sudarshana discus, thousand-faced, mighty, a god of two thousand arms in the form of a man,"
+  },
+  {
+   "n": 29,
+   "sa": "द्विसहस्रेक्षणं दीप्तं सहस्रचरणाकुलम् ।\nकोटिसूर्यप्रतीकाशं त्रैलोक्यदहनक्षमम् ॥",
+   "hi": "दो हज़ार नेत्रों वाला, दमकता, हज़ार पैरों से युक्त, करोड़ सूर्यों के समान, तीनों लोकों को जलाने में समर्थ।",
+   "en": "two thousand eyes ablaze, with a thousand feet, bright as ten million suns, able to burn the three worlds."
+  },
+  {
+   "n": 30,
+   "sa": "वज्रं महोज्ज्वलं तीक्ष्णं शतपर्वमनुत्तमम् ।\nमहाधनुः पिनाकं च सतूणीरं महाद्युतिम् ॥",
+   "hi": "अत्यंत उज्ज्वल, तीखा, सौ गाँठों वाला सर्वोत्तम वज्र; और तरकश सहित महातेजस्वी महाधनुष पिनाक;",
+   "en": "The thunderbolt, dazzling and sharp, of a hundred joints, unsurpassed; and the great bow Pinaka, with its quiver, of great splendour;"
+  },
+  {
+   "n": 31,
+   "sa": "शक्तिं खड्गं च पाशं च महादीप्तं समाङ्कुशम् ।\nगदां च महतीं दिव्यामन्यान्यस्त्राणि दृष्टवान् ॥",
+   "hi": "शक्ति, खड्ग, अत्यंत दीप्त पाश, अंकुश, महान दिव्य गदा, और दूसरे अस्त्र भी मैंने देखे।",
+   "en": "the spear, the sword, the blazing noose, the goad, the great divine mace, and other weapons too I saw."
+  },
+  {
+   "n": 32,
+   "sa": "तथा च लोकपालानामस्त्राण्येतानि यानि च ।\nअद्राक्षं तानि सर्वाणि भगवद्रुद्रपार्श्वतः ॥",
+   "hi": "और लोकपालों के जो ये अस्त्र हैं, वे सब मैंने भगवान रुद्र के पास देखे।",
+   "en": "And all the weapons of the guardians of the worlds I saw beside the blessed Rudra."
+  },
+  {
+   "n": 33,
+   "sa": "सव्यदेशे तु देवस्य ब्रह्मा लोकपितामहः ।\nविमानं दिव्यमास्थाय हंसयुक्तं मनोऽनुगम् ॥",
+   "hi": "देव के दाहिनी ओर लोकपितामह ब्रह्मा हंसों से जुते, मन की गति वाले दिव्य विमान पर विराजमान थे।",
+   "en": "On the god's right was Brahma, grandfather of the worlds, seated in a divine celestial car yoked to swans, swift as thought."
+  },
+  {
+   "n": 34,
+   "sa": "वामपार्श्वे तु तस्यैव शङ्खचक्रगदाधरः ।\nवैनतेयं समास्थाय तथा नारायणः स्थितः ॥",
+   "hi": "उनकी बाईं ओर शंख, चक्र और गदा धारण किए नारायण गरुड़ पर स्थित थे।",
+   "en": "On his left stood Narayana, bearing conch, discus and mace, mounted on Garuda."
+  },
+  {
+   "n": 35,
+   "sa": "स्वायम्भुवाद्या मनवो भृग्वाद्या ऋषयस्तथा ।\nशक्राद्या देवताश्चैव सर्व एव समं ययुः ॥",
+   "hi": "स्वायंभुव आदि मनु, भृगु आदि ऋषि और इंद्र आदि देवता, सब एक साथ आए।",
+   "en": "The Manus led by Svayambhuva, the seers led by Bhrigu and the gods led by Indra all came together."
+  },
+  {
+   "n": 36,
+   "sa": "स्कन्दः शक्तिं समादाय मयूरस्थः सघण्टकः ।\nदेव्याः समीपे सन्तस्थौ द्वितीय इव पावकः ॥",
+   "hi": "घंटा लिए, शक्ति धारण किए, मोर पर बैठे स्कंद देवी के पास दूसरी अग्नि की भाँति स्थित थे।",
+   "en": "Skanda, holding his spear, with his bell, mounted on a peacock, stood near the Goddess like a second fire."
+  },
+  {
+   "n": 37,
+   "sa": "नन्दी शूलं समादाय भवाग्रे समवस्थितः ।\nसर्वभूतगणाश्चैव मातरो विविधाः स्थिताः ॥",
+   "hi": "शूल लेकर नंदी भव के सामने खड़े थे; सब भूतगण और नाना माताएँ भी स्थित थीं।",
+   "en": "Nandi, holding a spear, stood before Bhava; all the hosts of beings and the various Mothers stood there too."
+  },
+  {
+   "n": 38,
+   "sa": "तेऽभिवाद्य महेशानं परिवार्य समन्ततः ।\nअस्तुवन्विविधैः स्तोत्रैर्महादेवं तदा सुराः ॥",
+   "hi": "तब देवताओं ने महेशान को प्रणाम करके, चारों ओर से घेरकर नाना स्तोत्रों से महादेव की स्तुति की।",
+   "en": "Then the gods bowed to the great Lord, surrounded him on every side and praised Mahadeva with many hymns."
+  },
+  {
+   "n": 39,
+   "sa": "यत्किञ्चित्तु जगत्यस्मिन्दृश्यते श्रूयतेऽथवा ।\nतत्सर्वं भगवत्पार्श्वे निरीक्ष्याहं सुविस्मितः ॥",
+   "hi": "इस जगत में जो कुछ दिखाई या सुनाई देता है, वह सब भगवान के पास देखकर मैं अत्यंत विस्मित हुआ।",
+   "en": "Seeing beside the Lord all that is seen or heard in this world, I was utterly astonished."
+  },
+  {
+   "n": 40,
+   "sa": "सुमहद्धैर्यमालम्ब्य प्राञ्जलिर्विविधैः स्तवैः ।\nपरमानन्दसम्मग्नोऽभूवं कृष्णाहमध्वरे ॥",
+   "hi": "हे कृष्ण, बड़ा धैर्य धारण करके, हाथ जोड़कर, नाना स्तुतियों से उस यज्ञ (रूप उपासना) में मैं परम आनंद में डूब गया।",
+   "en": "Krishna, gathering great courage, with joined hands and many hymns, I was lost in the highest bliss in that act of worship."
+  },
+  {
+   "n": 41,
+   "sa": "सम्मुखे शङ्करं दृष्ट्वा बाष्पगद्गदया गिरा ।\nअपूजयं सुविधिवदहं श्रद्धासमन्वितः ॥",
+   "hi": "सामने शंकर को देखकर आँसुओं से गद्गद वाणी में श्रद्धा से युक्त होकर मैंने विधिपूर्वक पूजा की।",
+   "en": "Seeing Shankara before me, with a voice choked by tears and full of faith, I worshipped him according to rule."
+  },
+  {
+   "n": 42,
+   "sa": "भगवानथ सुप्रीतः शङ्करः परमेश्वरः ।\nवाण्या मधुरया प्रीत्या मामाह प्रहसन्निव ॥",
+   "hi": "फिर अत्यंत प्रसन्न भगवान परमेश्वर शंकर ने प्रेम से मधुर वाणी में मुस्कराते हुए मुझसे कहा:",
+   "en": "Then the blessed Shankara, the Supreme Lord, greatly pleased, spoke to me lovingly in a sweet voice, smiling:"
+  },
+  {
+   "n": 43,
+   "sa": "न विचालयितुं शक्यो मया विप्र पुनः पुनः ।\nपरीक्षितोऽसि भद्रं ते भवान्भक्त्यान्वितो दृढः ॥",
+   "hi": "हे विप्र, बार-बार परीक्षा लेने पर भी मैं तुम्हें डिगा नहीं सका; तुम्हारा कल्याण हो, तुम दृढ़ भक्ति से युक्त हो।",
+   "en": "Brahmin, though I tested you again and again, I could not shake you; bless you, you are firm in devotion."
+  },
+  {
+   "n": 44,
+   "sa": "तस्मात्ते परितुष्टोऽस्मि वरं वरय सुव्रत ।\nदुर्लभं सर्वदेवेषु नादेयं विद्यते तव ॥",
+   "hi": "इसलिए हे सुव्रत, मैं तुमसे संतुष्ट हूँ, वर माँगो; जो सब देवताओं में दुर्लभ है, वह भी तुम्हारे लिए अदेय नहीं।",
+   "en": "So, you of good vows, I am pleased with you; ask for a boon; even what is rare among all the gods is not beyond your reach."
+  },
+  {
+   "n": 45,
+   "sa": "स चाहं तद्वचः श्रुत्वा शम्भोः सत्प्रेमसंयुतम् ।\nदेवं तं प्राञ्जलिर्भूत्वाब्रुवं भक्तानुकम्पिनम् ॥",
+   "hi": "शम्भु का सच्चे प्रेम से भरा वह वचन सुनकर मैंने हाथ जोड़कर भक्तों पर दया करने वाले उन देव से कहा:",
+   "en": "Hearing Shambhu's words, full of true love, I joined my hands and said to that god, compassionate to his devotees:"
+  },
+  {
+   "n": 46,
+   "sa": "भगवन्यदि तुष्टोऽसि यदि भक्तिः स्थिरा मयि ।\nतेन सत्येन मे ज्ञानं त्रिकालविषयं भवेत् ॥",
+   "hi": "हे भगवन्, यदि आप संतुष्ट हैं और यदि मुझमें भक्ति स्थिर है, तो उस सत्य से मुझे त्रिकाल का ज्ञान हो।",
+   "en": "Lord, if you are pleased and if my devotion is firm, by that truth may I have knowledge of past, present and future.",
+   "speaker_sa": "उपमन्युरुवाच",
+   "speaker_hi": "उपमन्यु ने कहा",
+   "speaker_en": "Upamanyu said"
+  },
+  {
+   "n": 47,
+   "sa": "प्रयच्छ भक्तिं विपुलां त्वयि चाव्यभिचारिणीम् ।\nसान्वयस्यापि नित्यं मे भूरि क्षीरौदनं भवेत् ॥",
+   "hi": "आपमें अटल और विपुल भक्ति दीजिए; और मुझे और मेरे वंश को सदा भरपूर दूध-भात मिले।",
+   "en": "Grant me abundant and unwavering devotion to you; and may I and my descendants always have plenty of milk and rice."
+  },
+  {
+   "n": 48,
+   "sa": "ममास्तु तव सान्निध्यं नित्यं चैवाश्रमे विभो ।\nतव भक्तेषु सख्यं स्यादन्योऽन्येषु सदा भवेत् ॥",
+   "hi": "हे विभु, मेरे आश्रम में सदा आपका सान्निध्य हो; आपके भक्तों से मेरी मित्रता हो, और वे सदा परस्पर (मित्र) रहें।",
+   "en": "Lord, may you always be present in my hermitage; may I be a friend to your devotees, and may they always be friends to one another."
+  },
+  {
+   "n": 49,
+   "sa": "एवमुक्तो मया शम्भुर्विहस्य परमेश्वरः ।\nकृपादृष्ट्या निरीक्ष्याशु मां स प्राह यदूद्वह ॥",
+   "hi": "हे यदुश्रेष्ठ, मेरे ऐसा कहने पर परमेश्वर शम्भु ने हँसकर, कृपा-दृष्टि से देखकर मुझसे शीघ्र कहा:",
+   "en": "Best of the Yadus, when I said this, Shambhu, the Supreme Lord, laughed, looked at me with compassion and quickly said:"
+  },
+  {
+   "n": 50,
+   "sa": "उपमन्यो मुने तात वर्जितस्त्वं भविष्यसि ।\nजरामरणजैर्दोषैः सर्वकामान्वितो भव ॥",
+   "hi": "हे मुनि उपमन्यु, हे तात, तुम जरा और मृत्यु से उत्पन्न दोषों से रहित होगे; सब कामनाओं से युक्त होओ।",
+   "en": "Sage Upamanyu, my son, you will be free of the ills that come from old age and death; may you have all you desire.",
+   "speaker_sa": "श्रीशिव उवाच",
+   "speaker_hi": "श्री शिव ने कहा",
+   "speaker_en": "Shri Shiva said"
+  },
+  {
+   "n": 51,
+   "sa": "मुनीनां पूजनीयश्च यशोधनसमन्वितः ।\nशीलरूपगुणैश्वर्यं मत्प्रसादात्पदे पदे ॥",
+   "hi": "मेरी कृपा से तुम मुनियों के पूज्य, यश और धन से युक्त, और पग-पग पर शील, रूप, गुण और ऐश्वर्य वाले होगे।",
+   "en": "By my grace you will be honoured by sages, rich in fame and wealth, and at every step endowed with good character, beauty, virtue and prosperity."
+  },
+  {
+   "n": 52,
+   "sa": "क्षीरोदसागरस्यैव सान्निध्यं पयसां निधेः ।\nतत्र ते भविता नित्यं यत्र यत्रेच्छसे मुने ॥",
+   "hi": "हे मुनि, जहाँ-जहाँ तुम चाहोगे, वहाँ-वहाँ तुम्हारे पास दुग्ध-सागर, जल की निधि, नित्य रहेगी।",
+   "en": "Sage, wherever you wish, the Ocean of Milk, that treasury of liquid, will always be near you."
+  },
+  {
+   "n": 53,
+   "sa": "अमृतात्मकं तत्क्षीरं यावत्संयाम्यते ततः ।\nइमं वैवस्वतं कल्पं पश्यसे बन्धुभिः सह ॥",
+   "hi": "वह दूध अमृत-स्वरूप होगा; जब तक (कल्प का) संयम होता है, तब तक तुम बंधुओं के साथ यह वैवस्वत कल्प देखोगे।",
+   "en": "That milk will be like nectar; until the aeon is drawn to its close, you will see this age of Vaivasvata with your kin."
+  },
+  {
+   "n": 54,
+   "sa": "त्वद्गोत्रं चाक्षयं चास्तु मत्प्रसादात्सदैव हि ।\nसान्निध्यमाश्रमे तेऽहं करिष्यामि महामुने ॥",
+   "hi": "मेरी कृपा से तुम्हारा गोत्र सदा अक्षय रहे; हे महामुनि, मैं तुम्हारे आश्रम में सान्निध्य करूँगा।",
+   "en": "By my grace may your lineage never fail; great sage, I will be present in your hermitage."
+  },
+  {
+   "n": 55,
+   "sa": "मद्भक्तिः सुस्थिरा चास्तु सदा दास्यामि दर्शनम् ।\nस्मृतश्च भवता वत्स प्रियस्त्वं सर्वथा मम ॥",
+   "hi": "मेरी भक्ति (तुममें) अत्यंत स्थिर रहे; मैं सदा दर्शन दूँगा; हे वत्स, तुम्हारे स्मरण करने पर (आऊँगा), तुम मुझे सब प्रकार प्रिय हो।",
+   "en": "May your devotion to me be ever firm; I will always grant you the sight of me; my child, when you remember me I will come; you are dear to me in every way."
+  },
+  {
+   "n": 56,
+   "sa": "यथाकामसुखं तिष्ठ नोत्कण्ठां कर्तुमर्हसि ।\nसर्वं प्रपूर्णतां यातु चिन्तितं नात्र संशयः ॥",
+   "hi": "इच्छानुसार सुख से रहो; तुम्हें उत्कंठा नहीं करनी चाहिए; जो सोचा है, वह सब पूर्ण हो, इसमें संशय नहीं।",
+   "en": "Live happily as you wish; you need not long for anything; may all you have thought of be fulfilled, without doubt."
+  },
+  {
+   "n": 57,
+   "sa": "एवमुक्त्वा स भगवान् सुर्यकोटिसमप्रभः ।\nमहेशानो वरान् दत्त्वा तत्रैवान्तरधीयत ॥",
+   "hi": "ऐसा कहकर करोड़ सूर्यों के समान प्रभा वाले भगवान महेशान वर देकर वहीं अंतर्धान हो गए।",
+   "en": "Having said this and granted the boons, the blessed Maheshana, bright as ten million suns, vanished right there.",
+   "speaker_sa": "उपमन्युरुवाच",
+   "speaker_hi": "उपमन्यु ने कहा",
+   "speaker_en": "Upamanyu said"
+  },
+  {
+   "n": 58,
+   "sa": "एवं दृष्टो मया कृष्ण परिवारसमन्वितः ।\nशङ्करः परमेशानो भुक्तिमुक्तिप्रदायकः ॥",
+   "hi": "हे कृष्ण, इस प्रकार मैंने परिवार सहित भोग-मोक्ष देने वाले परमेशान शंकर को देखा।",
+   "en": "Thus, Krishna, I saw Shankara, the Supreme Lord, with his retinue, the giver of enjoyment and liberation."
+  },
+  {
+   "n": 59,
+   "sa": "शम्भुना परमेशेन यदुक्तं तेन धीमता ।\nतदवाप्तं च मे सर्वं देवदेव समाधिना ॥",
+   "hi": "बुद्धिमान परमेश शम्भु ने जो कहा, वह सब मैंने देवदेव की समाधि से पा लिया।",
+   "en": "All that the wise Shambhu, the Supreme Lord, said, I have attained through meditation on the God of gods."
+  },
+  {
+   "n": 60,
+   "sa": "प्रत्यक्षं चैव तै जातान् गन्धर्वाप्सरसस्तथा ।\nऋषीन्विद्याधरांश्चैव पश्य सिद्धान्व्यवस्थितान् ॥",
+   "hi": "उनके द्वारा उत्पन्न गंधर्वों, अप्सराओं, ऋषियों, विद्याधरों और स्थित सिद्धों को प्रत्यक्ष देखो।",
+   "en": "See before your eyes the gandharvas and apsaras born through him, the seers, the vidyadharas and the siddhas dwelling here."
+  },
+  {
+   "n": 61,
+   "sa": "पश्य वृक्षान्मनोरम्यान् स्निग्धपत्रान्सुगन्धिनः ।\nसर्वर्तुकुसुमैर्युक्तान्सदापुष्पफलान्वितान् ॥",
+   "hi": "सुंदर, चिकने पत्तों वाले, सुगंधित, सब ऋतुओं के फूलों से युक्त, सदा फूल-फल वाले वृक्षों को देखो।",
+   "en": "See the lovely trees with glossy leaves, fragrant, bearing flowers of every season, always in flower and fruit."
+  },
+  {
+   "n": 62,
+   "sa": "सर्वमेतन्महाबाहो शङ्करस्य महात्मनः ।\nप्रसादाद्देवदेवस्य विश्वं भावसमन्वितम् ॥",
+   "hi": "हे महाबाहु, यह सब महात्मा देवदेव शंकर की कृपा से है; विश्व भाव से युक्त है।",
+   "en": "Mighty-armed one, all this is by the grace of the great-souled Shankara, God of gods; the universe is filled with his being."
+  },
+  {
+   "n": 63,
+   "sa": "ममास्ति त्वखिलं ज्ञानं प्रसादात् शूलपाणिनः ।\nभूतं भव्यं भविष्यं च सर्वं जानामि तत्त्वतः ॥",
+   "hi": "शूलपाणि की कृपा से मुझे सारा ज्ञान है; मैं भूत, वर्तमान और भविष्य सब तत्त्व से जानता हूँ।",
+   "en": "By the grace of the trident-bearer I have all knowledge; I know past, present and future truly."
+  },
+  {
+   "n": 64,
+   "sa": "तमहं दृष्टवान्देवमपि देवाः सुरेश्वराः ।\nयं न पश्यन्त्यनाराध्य कोऽन्यो धन्यतरो मया ॥",
+   "hi": "जिन देव को देवता और सुरेश्वर भी आराधना के बिना नहीं देखते, उन्हें मैंने देखा; मुझसे अधिक धन्य कौन?",
+   "en": "I have seen the God whom even the gods and their lords cannot see without worship; who is more blessed than I?"
+  },
+  {
+   "n": 65,
+   "sa": "षड्विंशकमिति ख्यातं परं तत्त्वं सनातनम् ।\nएवं ध्यायन्ति विद्वांसो महत्परममक्षरम् ॥",
+   "hi": "छब्बीसवाँ नाम से विख्यात परम, सनातन तत्त्व; विद्वान इस प्रकार महान, परम, अक्षर का ध्यान करते हैं।",
+   "en": "The supreme, eternal principle, known as the twenty-sixth: so the learned meditate on the great, the supreme, the imperishable."
+  },
+  {
+   "n": 66,
+   "sa": "सर्वं तत्त्वविधानज्ञः सर्वतत्त्वार्थदर्शनः ।\nस एव भगवान् देवः प्रधानपुरुषेश्वरः ॥",
+   "hi": "वे सब तत्त्वों के विधान के ज्ञाता, सब तत्त्वों के अर्थ के द्रष्टा, वही भगवान देव प्रधान और पुरुष के ईश्वर हैं।",
+   "en": "He knows the ordering of all principles and sees the meaning of all principles; he alone is the blessed God, Lord of Prakriti and Purusha."
+  },
+  {
+   "n": 67,
+   "sa": "यो निजाद्दक्षिणात्पार्श्वाद् ब्रह्माणं लोककारणम् ।\nवामादप्यसृजद्विष्णुं लोकरक्षार्थमीश्वरः ॥",
+   "hi": "जिन ईश्वर ने अपने दाहिने भाग से लोकों के कारण ब्रह्मा को और बाएँ से लोकों की रक्षा के लिए विष्णु को रचा,",
+   "en": "The Lord who brought forth Brahma, cause of the worlds, from his right side, and Vishnu from his left to protect the worlds,"
+  },
+  {
+   "n": 68,
+   "sa": "कल्पान्ते चैव सम्प्राप्तेऽसृजद् रुद्रं हृदः प्रभुः ।\nततः समहरत्कृत्स्नं जगत्स्थावरजङ्गमम् ॥",
+   "hi": "और कल्प का अंत आने पर प्रभु ने हृदय से रुद्र को रचा, फिर स्थावर-जंगम सारे जगत का संहार किया।",
+   "en": "and when the end of the aeon came, brought forth Rudra from his heart, and then withdrew the whole world, moving and unmoving."
+  },
+  {
+   "n": 69,
+   "sa": "युगान्ते सर्वभूतानि संवर्तक इवानलः ।\nकालो भूत्वा महादेवो ग्रसमानः स तिष्ठति ॥",
+   "hi": "युग के अंत में महादेव संवर्तक अग्नि की तरह काल बनकर सब प्राणियों को ग्रसते हुए स्थित रहते हैं।",
+   "en": "At the end of the age Mahadeva, becoming Time like the fire of dissolution, stands devouring all beings."
+  },
+  {
+   "n": 70,
+   "sa": "सर्वज्ञः सर्वभूतात्मा सवर्भूतभवोद्भवः ।\nआस्ते सर्वगतो देवो दृश्यः सर्वैश्च दैवतैः ॥",
+   "hi": "सर्वज्ञ, सब प्राणियों की आत्मा, सब प्राणियों के उद्भव के कारण, सर्वव्यापी देव सब देवताओं को दिखाई देने योग्य होकर विराजते हैं।",
+   "en": "All-knowing, the self of all beings, source of the birth of all beings, the all-pervading God abides, visible to all the gods."
+  },
+  {
+   "n": 71,
+   "sa": "अतस्त्वं पुत्रलाभाय समाराधय शङ्करम् ।\nशीघ्रं प्रसन्नो भविता शिवस्ते भक्तवत्सलः ॥",
+   "hi": "इसलिए तुम पुत्र-प्राप्ति के लिए शंकर की आराधना करो; भक्तवत्सल शिव तुम पर शीघ्र प्रसन्न होंगे।",
+   "en": "So worship Shankara to gain a son; Shiva, tender to his devotees, will soon be pleased with you."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
