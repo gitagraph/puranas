@@ -1,0 +1,354 @@
+{
+ "chapter": 32,
+ "title_sa": "श्रेष्ठानुष्ठानवर्णनम्",
+ "title_hi": "श्रेष्ठ अनुष्ठान",
+ "title_en": "The Highest Practice",
+ "summary_hi": "ऋषि पूछते हैं कि वह श्रेष्ठ अनुष्ठान क्या है जिससे मोक्ष अपरोक्ष होता है। वायु बताते हैं कि वह परम शैव धर्म है, जो क्रिया, तप, जप, ध्यान और ज्ञान, इन पाँच चरणों वाला है। श्रुति से कहा गया धर्म परम (उपनिषदों से, योग तक) और अपरम (वेद के आरंभिक भाग से) है; शैव आगम दो प्रकार के हैं, श्रौत (श्रुति का सार, जिसमें पाशुपत व्रत और ज्ञान है) और स्वतंत्र (कामिक आदि दस और अठारह सिद्धांत-आगम)। पाशुपत संहिताओं के प्रवर्तक रुरु, दधीचि, अगस्त्य और उपमन्यु हैं। पाशुपत योग शिव को प्रत्यक्ष कराता है, और उसका सरल उपाय ब्रह्मा द्वारा बताया गया आठ नामों का योग है: शिव, महेश्वर, रुद्र, विष्णु, पितामह, संसार-वैद्य, सर्वज्ञ और परमात्मा, जिनके अर्थ फिर समझाए गए हैं। इन नामों से निवृत्ति आदि कलाओं की ग्रंथियाँ काटकर, आत्मा को सुषुम्ना से द्वादशांत के चंद्र तक ले जाकर, शक्ति की अमृत-वर्षा से सींचकर, हृदय में श्वेत कमल पर अर्धनारीश्वर का ध्यान, आठ नामों से भाव-पुष्पों से पूजा, जप, नाभि में आठ आहुतियाँ और आत्म-निवेदन करने वाला शीघ्र पाशुपत ज्ञान, योग और मुक्ति पाता है।",
+ "summary_en": "The seers ask what that highest practice is by which liberation becomes direct. Vayu says it is the supreme Shaiva dharma, with five stages: ritual, austerity, recitation, meditation and knowledge. The dharma declared by the Veda is supreme, rising from the Upanishads and reaching up to yoga, and lower, rising from the opening parts of the Veda; the Shaiva Agamas are of two kinds, Vedic, the essence of the Veda, which teaches the Pashupata vow and knowledge, and independent, the ten and eighteen Siddhanta Agamas beginning with the Kamika. The founders of the Pashupata collections are Ruru, Dadhichi, Agastya and Upamanyu. Pashupata yoga brings Shiva to direct sight, and its simple means, taught by Brahma, is the yoga of the eight names: Shiva, Maheshvara, Rudra, Vishnu, Pitamaha, Physician of existence, All-knowing and Supreme Self, whose meanings are explained again. Using these names to cut the knots of the parts beginning with Nivritti, leading the self up the central channel to the moon at the end of the twelve, flooding the body with Shakti's rain of nectar, meditating on Ardhanarishvara on a white lotus in the heart, worshipping with the eight names and flowers of devotion, reciting them, offering eight oblations at the navel and surrendering oneself, one soon gains Pashupata knowledge, yoga and liberation.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "किं तच्छ्रेष्ठमनुष्ठानं मोक्षो येनापरोक्षितः ।\nतत्तस्य साधनं चाद्य वक्तुमर्हसि मारुत ॥",
+   "hi": "वह श्रेष्ठ अनुष्ठान क्या है, जिससे मोक्ष अपरोक्ष होता है? हे मारुत, उसे और उसके साधन को आज बताइए।",
+   "en": "What is that highest practice by which liberation becomes direct? Maruta, tell us today about it and the means to it.",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The seers said"
+  },
+  {
+   "n": 2,
+   "sa": "शैवो हि परमो धर्मः श्रेष्ठानुष्ठानशब्दितः ।\nयत्रापरोक्षो लक्ष्येत साक्षान्मोक्षप्रदः शिवः ॥",
+   "hi": "परम शैव धर्म ही श्रेष्ठ अनुष्ठान कहलाता है, जिसमें मोक्ष देने वाले शिव अपरोक्ष रूप से दिखाई देते हैं।",
+   "en": "The supreme Shaiva dharma is what is called the highest practice; in it Shiva, giver of liberation, is seen directly.",
+   "speaker_sa": "वायुरुवाच",
+   "speaker_hi": "वायु ने कहा",
+   "speaker_en": "Vayu said"
+  },
+  {
+   "n": 3,
+   "sa": "स तु पञ्चविधो ज्ञेयः पञ्चभिः पर्वभिः क्रमात् ।\nक्रियातपोजपध्यानज्ञानात्मभिरनुत्तरैः ॥",
+   "hi": "उसे क्रम से क्रिया, तप, जप, ध्यान और ज्ञान स्वरूप, पाँच अनुपम चरणों से पाँच प्रकार का जानना चाहिए।",
+   "en": "It should be known as fivefold, with five unsurpassed stages in order: ritual, austerity, recitation, meditation and knowledge."
+  },
+  {
+   "n": 4,
+   "sa": "तैरेव सोत्तरैः सिद्धो धर्मस्तु परमो मतः ।\nपरोक्षमपरोक्षं च ज्ञानं यत्र च मोक्षदम् ॥",
+   "hi": "उन्हीं ऊँचे (चरणों) से सिद्ध धर्म परम माना गया है, जिसमें परोक्ष और अपरोक्ष ज्ञान मोक्ष देने वाला है।",
+   "en": "The dharma perfected through these rising stages is held to be supreme, in which knowledge, indirect and direct, grants liberation."
+  },
+  {
+   "n": 5,
+   "sa": "परमोऽपरमश्चोभौ धर्मौ हि श्रुतिचोदितौ ।\nधर्मशब्दाभिधेयेऽर्थे प्रमाणं श्रुतिरेव नः ॥",
+   "hi": "परम और अपरम दोनों धर्म श्रुति द्वारा कहे गए हैं; धर्म शब्द से कहे जाने वाले अर्थ में हमारे लिए श्रुति ही प्रमाण है।",
+   "en": "Both the supreme and the lower dharma are declared by the Veda; for what the word dharma means, the Veda alone is our authority."
+  },
+  {
+   "n": 6,
+   "sa": "परमो योगपर्यन्तो धर्मः श्रुतिशिरोगतः ।\nधर्मस्त्वपरमस्तद्वदधः श्रुतिमुखोत्थितः ॥",
+   "hi": "योग तक जाने वाला परम धर्म श्रुति के शिखर (उपनिषदों) में है; और वैसे ही नीचे का अपरम धर्म श्रुति के मुख (आरंभ) से उठा है।",
+   "en": "The supreme dharma, reaching up to yoga, belongs to the crown of the Veda; and likewise the lower dharma arises from the Veda's opening portion."
+  },
+  {
+   "n": 7,
+   "sa": "अपश्वात्माधिकारत्वाद्यो धर्मः परमो मतः ।\nसाधारणस्ततोऽन्यस्तु सर्वेषामधिकारतः ॥",
+   "hi": "जो धर्म पशु-आत्मा से भिन्न (शुद्ध) के अधिकार वाला है, वह परम माना गया है; उससे दूसरा सबके अधिकार वाला साधारण (धर्म) है।",
+   "en": "The dharma open only to those no longer bound souls is held to be supreme; the other, open to all, is the common dharma."
+  },
+  {
+   "n": 8,
+   "sa": "स चायं परमो धर्मः परधर्मस्य साधनम् ।\nधर्मशास्त्रादिभिः सम्यक् साङ्ग एवोपबृंहितः ॥",
+   "hi": "और यह (साधारण) धर्म परम धर्म का साधन है, (जो) धर्मशास्त्र आदि से अंगों सहित भली प्रकार विस्तृत किया गया है।",
+   "en": "And this common dharma is a means to the supreme dharma, fully elaborated with its parts by the law books and the rest."
+  },
+  {
+   "n": 9,
+   "sa": "शैवो हि परमो धर्मः श्रेष्ठानुष्ठानशब्दितः ।\nइतिहासपुराणाभ्यां कथञ्चिदुपबृंहितः ॥",
+   "hi": "श्रेष्ठ अनुष्ठान कहलाने वाला परम शैव धर्म इतिहास और पुराणों से कुछ विस्तृत किया गया है;",
+   "en": "The supreme Shaiva dharma called the highest practice is elaborated to some extent by the epics and Puranas;"
+  },
+  {
+   "n": 10,
+   "sa": "शैवागमैस्तु सम्पन्नः सहाङ्गोपाङ्गविस्तरः ।\nतत्संस्काराधिकारैश्च सम्यगेवोपबृंहितः ॥",
+   "hi": "पर शैव आगमों से अंगों और उपांगों के विस्तार सहित (वह) संपन्न है, और उनके संस्कार और अधिकारों से भली प्रकार विस्तृत है।",
+   "en": "but in the Shaiva Agamas it is complete, with the full spread of its limbs and sub-limbs, and well elaborated with their initiations and qualifications."
+  },
+  {
+   "n": 11,
+   "sa": "शैवागमो हि द्विविधः श्रौतोऽश्रौतश्च संस्कृतः ।\nश्रुतिसारमयः श्रौतः स्वतन्त्र इतरो मतः ॥",
+   "hi": "शैव आगम दो प्रकार का है, श्रौत और अश्रौत, (दोनों) संस्कृत में; श्रुति के सार वाला श्रौत, और दूसरा स्वतंत्र माना गया है।",
+   "en": "The Shaiva Agama is of two kinds, Vedic and non-Vedic, both in Sanskrit; the Vedic is made of the essence of the Veda, and the other is held to be independent."
+  },
+  {
+   "n": 12,
+   "sa": "स्वतन्त्रो दशधा पूर्वं तथाष्टादशधा पुनः ।\nकामिकादिसमाख्याभिः सिद्धः सिद्धान्तसंज्ञितः ॥",
+   "hi": "स्वतंत्र (आगम) पहले दस प्रकार का और फिर अठारह प्रकार का है, कामिक आदि नामों से सिद्ध, सिद्धांत नाम वाला।",
+   "en": "The independent Agama is first tenfold and then eighteenfold, known by names beginning with Kamika and called the Siddhanta."
+  },
+  {
+   "n": 13,
+   "sa": "श्रुतिसारमयो यस्तु शतकोटिप्रविस्तरः ।\nपरं पाशुपतं यत्र व्रतं ज्ञानं च कथ्यते ॥",
+   "hi": "पर जो श्रुति के सार वाला, सौ करोड़ के विस्तार वाला है, जिसमें परम पाशुपत व्रत और ज्ञान कहा गया है,",
+   "en": "But the one made of the essence of the Veda, extending to a thousand million verses, in which the supreme Pashupata vow and knowledge are taught,"
+  },
+  {
+   "n": 14,
+   "sa": "युगावर्तेषु शिष्येत योगाचार्यस्वरूपिणा ।\nतत्र तत्रावतीर्णेन शिवेनैव प्रवर्त्यते ॥",
+   "hi": "वह युगों के चक्रों में योगाचार्य के रूप में अवतीर्ण होकर वहाँ-वहाँ शिव द्वारा ही सिखाया और चलाया जाता है।",
+   "en": "is passed on and set going in each cycle of ages by Shiva himself, descending here and there in the form of a master of yoga."
+  },
+  {
+   "n": 15,
+   "sa": "सङ्क्षिप्यास्य प्रवक्तारश्चत्वारः परमर्षयः ।\nरुरुर्दधीचोऽगस्त्यश्च उपमन्युर्महायशाः ॥",
+   "hi": "इसे संक्षिप्त करके कहने वाले चार परम ऋषि हैं: रुरु, दधीचि, अगस्त्य और महायशस्वी उपमन्यु।",
+   "en": "The four great seers who condensed and proclaimed it are Ruru, Dadhichi, Agastya and the famous Upamanyu."
+  },
+  {
+   "n": 16,
+   "sa": "ते च पाशुपता ज्ञेयाः संहितानां प्रवर्तकाः ।\nतत्सन्ततीया गुरवः शतशोऽथ सहस्रशः ॥",
+   "hi": "उन्हें पाशुपत और संहिताओं के प्रवर्तक जानना चाहिए; उनकी परंपरा के गुरु सैकड़ों और हज़ारों हैं।",
+   "en": "They should be known as Pashupatas and founders of the collections; the teachers of their line number in hundreds and thousands."
+  },
+  {
+   "n": 17,
+   "sa": "तत्रोक्तः परमो धर्मश्चर्याद्यात्मा चतुर्विधः ।\nतेषु पाशुपतो योगः शिवं प्रत्यक्षयेद् दृढम् ॥",
+   "hi": "उसमें कहा गया परम धर्म चर्या आदि स्वरूप वाला, चार प्रकार का है; उनमें पाशुपत योग शिव को दृढ़ता से प्रत्यक्ष कराता है।",
+   "en": "The supreme dharma taught there is fourfold, beginning with conduct; among these, Pashupata yoga brings Shiva firmly to direct sight."
+  },
+  {
+   "n": 18,
+   "sa": "तस्माच्छ्रेष्ठमनुष्ठानं योगः पाशुपतो मतः ।\nतत्राप्युपायको युक्तो ब्रह्मणा स तु कथ्यते ॥",
+   "hi": "इसलिए पाशुपत योग श्रेष्ठ अनुष्ठान माना गया है; उसमें भी ब्रह्मा द्वारा बताया गया उचित उपाय कहा जाता है।",
+   "en": "So Pashupata yoga is held to be the highest practice; and within it the fitting means taught by Brahma is described."
+  },
+  {
+   "n": 19,
+   "sa": "नामाष्टकमयो योगः शिवेन परिकल्पितः ।\nतेन योगेन सहसा शैवी प्रज्ञा प्रजायते ॥",
+   "hi": "शिव द्वारा रचित योग आठ नामों से बना है; उस योग से शीघ्र शैव प्रज्ञा उत्पन्न होती है।",
+   "en": "The yoga devised by Shiva is made of the eight names; through that yoga Shaiva wisdom quickly arises."
+  },
+  {
+   "n": 20,
+   "sa": "प्रज्ञया परमं ज्ञानमचिराल्लभते स्थिरम् ।\nप्रसीदति शिवस्तस्य यस्य ज्ञानं प्रतिष्ठितम् ॥",
+   "hi": "प्रज्ञा से (मनुष्य) शीघ्र स्थिर, परम ज्ञान पाता है; जिसका ज्ञान प्रतिष्ठित है, उस पर शिव प्रसन्न होते हैं।",
+   "en": "Through wisdom one soon gains steady, supreme knowledge; Shiva is gracious to one whose knowledge is established."
+  },
+  {
+   "n": 21,
+   "sa": "प्रसादात्परमो योगो यः शिवं चापरोक्षयेत् ।\nशिवापरोक्षात्संसारकारणेन वियुज्यते ॥",
+   "hi": "कृपा से परम योग (होता है), जो शिव को अपरोक्ष करता है; शिव के अपरोक्ष होने से (मनुष्य) संसार के कारण से अलग हो जाता है।",
+   "en": "From grace comes the supreme yoga, which makes Shiva directly known; through knowing Shiva directly one is parted from the cause of worldly existence."
+  },
+  {
+   "n": 22,
+   "sa": "ततः स्यान्मुक्तसंसारो मुक्तः शिवसमो भवेत् ।\nब्रह्मप्रोक्त इत्युपायः स एव पृथगुच्यते ॥",
+   "hi": "फिर (वह) संसार से मुक्त होता है, (और) मुक्त होकर शिव के समान हो जाता है; ब्रह्मा द्वारा कहा गया जो उपाय है, वही अलग कहा जाता है।",
+   "en": "Then he is freed from worldly existence, and freed, becomes like Shiva; the means taught by Brahma is now told separately."
+  },
+  {
+   "n": 23,
+   "sa": "शिवो महेश्वरश्चैव रुद्रो विष्णुः पितामहः ।\nसंसारवैद्यः सर्वज्ञः परमात्मेति मुख्यतः ॥",
+   "hi": "शिव, महेश्वर, रुद्र, विष्णु, पितामह, संसार-वैद्य, सर्वज्ञ और परमात्मा, ये मुख्य हैं।",
+   "en": "Shiva, Maheshvara, Rudra, Vishnu, Pitamaha, Physician of existence, All-knowing and Supreme Self: these are the chief names."
+  },
+  {
+   "n": 24,
+   "sa": "नामाष्टकमिदं मुख्यं शिवस्य प्रतिपादकम् ।\nआद्यं तु पञ्चकं ज्ञेयं शान्त्यतीताद्यनुक्रमात् ॥",
+   "hi": "ये आठ मुख्य नाम शिव का प्रतिपादन करते हैं; पहले पाँच शांत्यतीता आदि के क्रम से जानने चाहिए।",
+   "en": "These eight chief names set forth Shiva; the first five should be known as corresponding in order to Shantyatita and the rest."
+  },
+  {
+   "n": 25,
+   "sa": "संज्ञा सदाशिवादीनां पञ्चोपाधिपरिग्रहात् ।\nउपाधिविनिवृत्तौ तु यथास्वं विनिवर्तते ॥",
+   "hi": "पाँच उपाधियाँ ग्रहण करने से (ये) सदाशिव आदि के नाम हैं; उपाधि के हटने पर (ये) अपने-अपने (क्रम से) हट जाते हैं।",
+   "en": "By taking on five limiting conditions they are the names of Sadashiva and the others; when a condition falls away, its name falls away in turn."
+  },
+  {
+   "n": 26,
+   "sa": "पदमेव हि तं नित्यमनित्याः पदिनः स्मृताः ।\nपदानां परिवृत्तौ तु मुच्यन्ते पदिनो यतः ॥",
+   "hi": "पद ही नित्य है, पद पर बैठने वाले अनित्य माने गए हैं; पदों के परिवर्तन पर पद वाले मुक्त होते हैं।",
+   "en": "The office alone is eternal; its holders are held to be transient; when the offices change hands, their holders are released."
+  },
+  {
+   "n": 27,
+   "sa": "परिवृत्त्यन्तरे भूयस्तत्पदप्राप्तिरुच्यते ।\nआत्मान्तराभिधानं स्याद्यदाद्यं नामपञ्चकम् ॥",
+   "hi": "फिर दूसरे परिवर्तन में उस पद की प्राप्ति कही जाती है; (इस प्रकार) जो पहले पाँच नाम हैं, वे दूसरी आत्मा के नाम होते हैं।",
+   "en": "At the next change that office is said to be gained again by another, so the first five names become the names of another self."
+  },
+  {
+   "n": 28,
+   "sa": "अन्यत्तु त्रितयं नाम्नामुपादानादियोगतः ।\nत्रिविधोपाधिवचनाच्छिव एवानुवर्तते ॥",
+   "hi": "बाकी तीन नाम उपादान आदि के योग से हैं; तीन प्रकार की उपाधि के कथन से शिव ही (उनमें) अनुवर्तित होते हैं।",
+   "en": "The other three names come from the connection with material cause and the rest; through the statement of the threefold condition, it is Shiva alone who continues in them."
+  },
+  {
+   "n": 29,
+   "sa": "अनादिमलसंश्लेषः प्रागभावात्स्वभावतः ।\nअत्यन्तं परिशुद्धात्मेत्यतोऽयं शिव उच्यते ॥",
+   "hi": "अनादि मल के संसर्ग का स्वभाव से पहले से ही अभाव होने के कारण (ये) अत्यंत शुद्ध आत्मा हैं, इसलिए ये शिव कहलाते हैं।",
+   "en": "Because by nature he has never been in contact with beginningless impurity, his Self is utterly pure; so he is called Shiva."
+  },
+  {
+   "n": 30,
+   "sa": "अथवाशेषकल्याणगुणैकधन ईश्वरः ।\nशिव इत्युच्यते सद्भिः शिवतत्त्वार्थवादिभिः ॥",
+   "hi": "अथवा शिव-तत्त्व के अर्थ को कहने वाले सज्जन सब कल्याणकारी गुणों के एकमात्र धन ईश्वर को शिव कहते हैं।",
+   "en": "Or else the good, who speak the meaning of the Shiva principle, call the Lord Shiva because he is the sole wealth of every auspicious quality."
+  },
+  {
+   "n": 31,
+   "sa": "त्रयोविंशतितत्त्वेभ्यः प्रकृतिर्हि परा मता ।\nप्रकृतेस्तु परं प्राहुः पुरुषं पञ्चविंशकम् ॥",
+   "hi": "तेईस तत्त्वों से परे प्रकृति मानी गई है; प्रकृति से परे पच्चीसवें पुरुष को कहते हैं,",
+   "en": "Nature is held to be beyond the twenty-three principles; beyond nature they speak of the spirit, the twenty-fifth,"
+  },
+  {
+   "n": 32,
+   "sa": "यं वेदादौ स्वरं प्राहुर्वाच्यवाचकभावतः ।\nवेदैकवेद्ययाथात्म्याद्वेदान्ते च प्रतिष्ठितः ॥",
+   "hi": "जिसे वाच्य-वाचक भाव से वेद के आदि का स्वर कहते हैं, (जो) यथार्थ रूप से केवल वेद से जाना जाने वाला, वेदांत में प्रतिष्ठित है।",
+   "en": "whom they call the sound at the beginning of the Veda, as the named and its name, who in truth is known only through the Veda and is established in the Vedanta."
+  },
+  {
+   "n": 33,
+   "sa": "तस्य प्रकृतिलीनस्य यः परः स महेश्वरः ।\nतदधीनप्रवृत्तित्वात्प्रकृतेः पुरुषस्य च ॥",
+   "hi": "प्रकृति में लीन उस (पुरुष) से जो परे है, वह महेश्वर है, क्योंकि प्रकृति और पुरुष की प्रवृत्ति उनके अधीन है।",
+   "en": "He who is beyond that spirit absorbed in nature is Maheshvara, because the workings of nature and spirit depend on him."
+  },
+  {
+   "n": 34,
+   "sa": "अथवा त्रिगुणं तत्त्वमुपेयमिदमव्ययम् ।\nमायां तु प्रकृतिं विद्यान्मायिनं तु महेश्वरम् ॥",
+   "hi": "अथवा यह त्रिगुणात्मक, प्राप्त करने योग्य, अविनाशी तत्त्व (है); प्रकृति को माया जानो और मायावी को महेश्वर।",
+   "en": "Or else there is this principle of the three qualities, imperishable; know nature as Maya and Maheshvara as the master of Maya."
+  },
+  {
+   "n": 35,
+   "sa": "मायाविक्षोभकोऽनन्तो महेश्वरसमन्वयात् ।\nकालात्मा परमात्मादिः स्थूलः सूक्ष्मः प्रकीर्तितः ॥",
+   "hi": "महेश्वर से संबंध के कारण अनंत माया को क्षुब्ध करने वाले हैं; (वे) कालात्मा, परमात्मा आदि, स्थूल और सूक्ष्म कहे गए हैं।",
+   "en": "Through his connection with Maheshvara, the Infinite stirs Maya; he is called the self of time, the Supreme Self and the rest, gross and subtle."
+  },
+  {
+   "n": 36,
+   "sa": "रुद् दुःखं दुःखहेतुर्वा तद्रावयति नः प्रभुः ।\nरुद्र इत्युच्यते सद्भिः शिवः परमकारणम् ॥",
+   "hi": "\"रुत्\" दुःख या दुःख का कारण है; जो प्रभु उसे हमसे दूर करते हैं, वे परम कारण शिव सज्जनों द्वारा रुद्र कहे जाते हैं।",
+   "en": "\"Rut\" is sorrow, or the cause of sorrow; the Lord who drives it from us, Shiva, the supreme cause, is called Rudra by the good."
+  },
+  {
+   "n": 37,
+   "sa": "तत्त्वादिभूतपर्यन्तं शरीरादिष्वतन्द्रितः ।\nव्याप्याधितिष्ठति शिवस्ततो रुद्र इतस्ततः ॥",
+   "hi": "तत्त्वों से भूतों तक, शरीर आदि में, आलस्य-रहित शिव व्याप्त होकर अधिष्ठित हैं, इसलिए यहाँ-वहाँ (वे विष्णु हैं)।",
+   "en": "Untiring, Shiva pervades and presides over everything from the principles to the elements, in bodies and the rest, and so he is the all-pervading Vishnu here and there."
+  },
+  {
+   "n": 38,
+   "sa": "जगतः पितृभूतानां शिवो मूर्त्यात्मनामपि ।\nपितृभावेन सर्वेषां पितामह उदीरितः ॥",
+   "hi": "जगत के पिता-रूप (देवों) के, मूर्ति-आत्माओं के भी, सबके पिता होने से शिव पितामह कहे गए हैं।",
+   "en": "Because Shiva is father to the fathers of the world and to the embodied selves, father of all, he is called Pitamaha, the grandsire."
+  },
+  {
+   "n": 39,
+   "sa": "निदानज्ञो यथा वैद्यो रोगस्य विनिवर्तकः ।\nउपायैर्भेषजैस्तद्वल्लयभोगाधिकारतः ॥",
+   "hi": "जैसे निदान जानने वाला वैद्य उपायों और औषधियों से रोग को दूर करता है, वैसे ही लय, भोग और अधिकार द्वारा,",
+   "en": "As a physician who knows the diagnosis removes disease with remedies and medicines, so through absorption, enjoyment and office"
+  },
+  {
+   "n": 40,
+   "sa": "संसारस्येश्वरो नित्यं समूलस्य निवर्तकः ।\nसंसारवैद्य इत्युक्तः सर्वतत्त्वार्थवेदिभिः ॥",
+   "hi": "ईश्वर सदा संसार को जड़ सहित दूर करते हैं; सब तत्त्वों का अर्थ जानने वालों ने (उन्हें) संसार-वैद्य कहा है।",
+   "en": "the Lord ever removes worldly existence root and all; those who know the meaning of all principles call him the Physician of existence."
+  },
+  {
+   "n": 41,
+   "sa": "दशार्थज्ञानसिद्ध्यर्थमिन्द्रियेष्वेषु सत्स्वपि ।\nत्रिकालभाविनो भावान्स्थूलान्सूक्ष्मानशेषतः ॥",
+   "hi": "इन इंद्रियों के होते हुए भी, तीनों कालों में होने वाले स्थूल और सूक्ष्म भावों को पूरी तरह",
+   "en": "Even with these senses present, the subtle and gross things of past, present and future, entirely,"
+  },
+  {
+   "n": 42,
+   "sa": "अणवो नैव जानन्ति माययैव मलावृताः ।\nअसत्स्वपि च सर्वेषु सर्वार्थज्ञानहेतुषु ॥",
+   "hi": "माया से मल से ढके अणु (जीव) नहीं जानते; पर सब अर्थों के ज्ञान के सब साधनों के न होने पर भी,",
+   "en": "the infinitesimal selves, covered by impurity through Maya, cannot know; but even without any of the means of knowing anything,"
+  },
+  {
+   "n": 43,
+   "sa": "यद्यथावस्थितं वस्तु तत्तथैव सदाशिवः ।\nअयत्नेनैव जानाति तस्मात्सर्वज्ञ उच्यते ॥",
+   "hi": "जो वस्तु जैसी स्थित है, उसे वैसा ही सदाशिव बिना प्रयत्न के जानते हैं, इसलिए सर्वज्ञ कहलाते हैं।",
+   "en": "Sadashiva knows each thing just as it is, without effort; therefore he is called the All-knowing."
+  },
+  {
+   "n": 44,
+   "sa": "सर्वात्मा परमैरेभिर्गुणैर्नित्यसमन्वयात् ।\nस्वस्मात्परात्मविरहात्परमात्मा शिवः स्वयम् ॥",
+   "hi": "इन परम गुणों से नित्य युक्त होने से सबकी आत्मा, (और) अपने से परे किसी आत्मा के न होने से शिव स्वयं परमात्मा हैं।",
+   "en": "Being ever joined with these supreme qualities he is the Self of all, and since there is no self higher than himself, Shiva is himself the Supreme Self."
+  },
+  {
+   "n": 45,
+   "sa": "नामाष्टकमिदं चैव लब्ध्वाचार्यप्रसादतः ।\nनिवृत्त्यादिकलाग्रन्थिं शिवाद्यैः पञ्चनामभिः ॥",
+   "hi": "और आचार्य की कृपा से ये आठ नाम पाकर, शिव आदि पाँच नामों से निवृत्ति आदि कलाओं की ग्रंथि को,",
+   "en": "And having received these eight names by the teacher's grace, with the five names beginning with Shiva one should cut the knots of the parts beginning with Nivritti,"
+  },
+  {
+   "n": 46,
+   "sa": "यथास्वं क्रमशश्छित्वा शोधयित्वा यथागुणम् ।\nगुणितैरेव सोद्धातैः निरुद्धैरथापि वा ॥",
+   "hi": "अपने-अपने (क्रम से) काटकर, गुण के अनुसार शुद्ध करके, (मंत्रों को) गुणित, उद्घात सहित, या रोके हुए (प्राणों से),",
+   "en": "each in its turn, purifying them according to their qualities, with the names multiplied, with forceful breath, or with breath restrained,"
+  },
+  {
+   "n": 47,
+   "sa": "हृत्कण्ठतालुभ्रूमध्यब्रह्मरन्ध्रसमन्विताम् ।\nछित्त्वा पर्यष्टकाकारं स्वात्मानं च सुषुम्णया ॥",
+   "hi": "हृदय, कंठ, तालु, भौंहों के बीच और ब्रह्मरंध्र से युक्त (ग्रंथियों) को काटकर, और आठ अंगों वाले (सूक्ष्म शरीर के) आकार वाली अपनी आत्मा को सुषुम्ना से,",
+   "en": "cutting through the knots at the heart, throat, palate, between the brows and at the crown, and leading one's own self, in the form of the eightfold subtle body, up the central channel,"
+  },
+  {
+   "n": 48,
+   "sa": "द्वादशान्तः स्थितस्येन्दोर्नीत्वोपरि शिवौजसि ।\nसंहृत्य वदनं पश्चाद्यथासंस्करणं लयात् ॥",
+   "hi": "द्वादशांत में स्थित चंद्रमा के ऊपर शिव के तेज में ले जाकर, (इंद्रियों के) मुख को समेटकर, फिर संस्कार के अनुसार लय से,",
+   "en": "above the moon at the end of the twelve into Shiva's radiance, withdrawing the senses, and then, by absorption according to one's training,"
+  },
+  {
+   "n": 49,
+   "sa": "शाक्तेनामृतवर्षेण संसिक्तायां तनौ पुनः ।\nअवतार्य स्वमात्मानममृतात्माकृतिं हृदि ॥",
+   "hi": "शक्ति की अमृत-वर्षा से शरीर के फिर सींचे जाने पर, अमृत-स्वरूप आकार वाली अपनी आत्मा को हृदय में उतारकर,",
+   "en": "when the body has been flooded again with Shakti's rain of nectar, bringing one's own self, now of nectar, down into the heart,"
+  },
+  {
+   "n": 50,
+   "sa": "द्वादशान्तःस्थितस्येन्दोः परस्ताच्छ्वेतपङ्कजे ।\nसमासीनं महादेवं शङ्करं भक्तवत्सलम् ॥",
+   "hi": "द्वादशांत में स्थित चंद्रमा से परे श्वेत कमल पर बैठे, भक्तों पर स्नेह करने वाले महादेव शंकर का,",
+   "en": "and on a white lotus beyond the moon at the end of the twelve, seated there, Mahadeva Shankara, loving to his devotees,"
+  },
+  {
+   "n": 51,
+   "sa": "अर्धनारीश्वरं देवं निर्मलं मधुराकृतिम् ।\nशुद्धस्फटिकसङ्काशं प्रसन्नं शीतलद्युतिम् ॥",
+   "hi": "अर्धनारीश्वर देव, निर्मल, मधुर आकार वाले, शुद्ध स्फटिक जैसे, प्रसन्न, शीतल कांति वाले (देव का),",
+   "en": "the god who is half woman, stainless, of lovely form, clear as pure crystal, serene, of cool radiance:"
+  },
+  {
+   "n": 52,
+   "sa": "ध्यात्वा हि मानसे देवं स्वस्थचित्तोऽथ मानवः ।\nशिवनामाष्टकेनैव भावपुष्पैः समर्चयेत् ॥",
+   "hi": "मन में देव का ध्यान करके, फिर स्वस्थ चित्त वाला मनुष्य शिव के आठ नामों से ही भाव-पुष्पों से पूजा करे।",
+   "en": "meditating on this god in the mind, a person with a settled heart should then worship him with flowers of devotion, using the eight names of Shiva alone."
+  },
+  {
+   "n": 53,
+   "sa": "अभ्यर्च्चनान्ते तु पुनः प्राणानायम्य मानवः ।\nसम्यक् चित्तं समाधाय शार्वं नामाष्टकं जपेत् ॥",
+   "hi": "पूजा के अंत में फिर प्राणायाम करके मनुष्य भली प्रकार चित्त को एकाग्र करके शिव के आठ नामों का जप करे।",
+   "en": "At the end of the worship, controlling the breath again and fully concentrating the mind, one should recite the eight names of Shiva."
+  },
+  {
+   "n": 54,
+   "sa": "नाभौ चाष्टाहुतीर्हुत्वा पूर्णाहुत्या नमस्ततः ।\nअष्टपुष्पप्रदानेन कृत्वाभ्यर्च्चनमन्तिमम् ॥",
+   "hi": "और नाभि में आठ आहुतियाँ देकर, फिर पूर्णाहुति से नमस्कार, (और) आठ पुष्प देकर अंतिम पूजा करके,",
+   "en": "And offering eight oblations at the navel, then bowing with the final oblation, and completing the last worship by offering eight flowers,"
+  },
+  {
+   "n": 55,
+   "sa": "निवेदयेत्स्वमात्मानं चुलुकोदकवर्त्मना ।\nएवं कृत्वाचिरादेव ज्ञानं पाशुपतं शुभम् ॥",
+   "hi": "अंजलि के जल के मार्ग से अपनी आत्मा निवेदित करे; ऐसा करके (मनुष्य) शीघ्र ही शुभ पाशुपत ज्ञान,",
+   "en": "one should offer up one's own self by way of water poured from the cupped hand; doing this, one soon gains the auspicious Pashupata knowledge,"
+  },
+  {
+   "n": 56,
+   "sa": "लभते तत्प्रतिष्ठां च वृत्तं चानुत्तमं तथा ।\nयोगं च परमं लब्ध्वा मुच्यते नात्र संशयः ॥",
+   "hi": "उसकी प्रतिष्ठा, और वैसे ही अनुपम आचरण पाता है, और परम योग पाकर मुक्त हो जाता है, इसमें संदेह नहीं।",
+   "en": "its firm establishment and likewise the highest conduct, and, attaining the supreme yoga, is freed; there is no doubt."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
