@@ -1,0 +1,216 @@
+{
+ "chapter": 42,
+ "title_sa": "सगुणनिर्गुणभेदवर्णनम्",
+ "title_hi": "सगुण और निर्गुण का भेद",
+ "title_en": "The With-Qualities and the Beyond-Qualities",
+ "summary_hi": "ऋषि पूछते हैं कि शिव, विष्णु, रुद्र और ब्रह्मा में निर्गुण कौन है। सूत बताते हैं कि निर्गुण परमात्मा से जो पहले उत्पन्न हुआ, वही शिव है; उससे प्रकृति और पुरुष, फिर जल में सोए नारायण, उनके नाभि-कमल से ब्रह्मा, और ब्रह्मा के ललाट से लोक पर अनुग्रह करने वाले रुद्र हुए। शिव और रुद्र में वैसा ही अभेद है जैसा सोने और उसके आभूषण में; दूसरे देवता रुद्र में लीन होते हैं, पर रुद्र केवल शिव में। ब्रह्मा से तिनके तक सब कुछ शिव ही है; नानात्व की कल्पना मिथ्या है। शिव ही वेदों के दाता, सबके कर्ता-भर्ता-हर्ता, महाकाल हैं। अंत में ऋषि ज्ञान का लक्षण पूछते हैं।",
+ "summary_en": "The seers ask which of Shiva, Vishnu, Rudra and Brahma is beyond qualities. Suta explains that what first arose from the Supreme Self beyond qualities is Shiva; from him came Prakriti and Purusha, then Narayana sleeping on the waters, Brahma from the lotus of his navel, and from Brahma's brow Rudra, who shows grace to the world. Shiva and Rudra are no more different than gold and an ornament made of it; the other gods dissolve into Rudra, but Rudra only into Shiva. Everything from Brahma down to a blade of grass is Shiva alone; the idea of manyness is false. Shiva alone gave the Vedas and is the maker, sustainer and destroyer of all, Mahakala. At the end the seers ask what true knowledge is.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "शिवः को वा हरिः को वा रुद्रः को वा विधिश्च कः ।\nएतेषु निर्गुणः को वा ह्येतं नश्छिन्धि संशयम् ॥",
+   "hi": "शिव कौन हैं, हरि कौन हैं, रुद्र कौन हैं और विधाता कौन हैं? इनमें निर्गुण कौन है? हमारा यह संशय दूर कीजिए।",
+   "en": "Who is Shiva, who is Hari, who is Rudra and who is the Ordainer? Which of these is beyond qualities? Cut away this doubt of ours.",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The seers said"
+  },
+  {
+   "n": 2,
+   "sa": "यच्चादौ हि समुत्पन्नं निर्गुणात्परमात्मनः ।\nतदेव शिवसंज्ञं हि वेदवेदान्तिनो विदुः ॥",
+   "hi": "निर्गुण परमात्मा से जो पहले उत्पन्न हुआ, उसी को वेद और वेदांत के ज्ञाता शिव नाम वाला जानते हैं।",
+   "en": "What first arose from the Supreme Self beyond qualities, that alone those who know the Vedas and Vedanta call by the name Shiva.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 3,
+   "sa": "तस्मात्प्रकृतिरुत्पन्ना पुरुषेण समन्विता ।\nताभ्यां तपः कृतं तत्र मूलस्थे च जले सुधीः ॥",
+   "hi": "उनसे पुरुष के साथ प्रकृति उत्पन्न हुई; उन दोनों ने वहाँ मूल में स्थित जल में तप किया।",
+   "en": "From him arose Prakriti together with Purusha; the two of them did penance there in the waters at the root of things."
+  },
+  {
+   "n": 4,
+   "sa": "पञ्चक्रोशीति विख्याता काशी सर्वातिवल्लभा ।\nव्याप्तं च सकलं ह्येतत्तज्जलं विश्वतो गतम् ॥",
+   "hi": "पंचक्रोशी नाम से विख्यात, सबसे प्रिय काशी (वहाँ थी); वह जल सब ओर फैलकर इस सबमें व्याप्त हो गया।",
+   "en": "There was Kashi, famed as the five-krosha land, dearest of all; that water spread everywhere and filled it all."
+  },
+  {
+   "n": 5,
+   "sa": "सम्भाव्य मायया युक्तस्तत्र सुप्तो हरिः स वै ।\nनारायणेति विख्यातो माया नारायणी मता ॥",
+   "hi": "माया से युक्त होकर हरि वहाँ सो गए; वे नारायण नाम से विख्यात हुए, और माया नारायणी मानी गई।",
+   "en": "United with maya, Hari slept there; he became known as Narayana, and maya was held to be Narayani."
+  },
+  {
+   "n": 6,
+   "sa": "तन्नाभिकमले यो वै जातः स च पितामहः ।\nतेनैव तपसा दृष्टः स वै विष्णुरुदाहृतः ॥",
+   "hi": "उनके नाभि-कमल में जो उत्पन्न हुए, वे पितामह (ब्रह्मा) हैं; उन्हीं ने तप से जिन्हें देखा, वे विष्णु कहे गए।",
+   "en": "The one born in the lotus of his navel is the Grandfather, Brahma; the one he beheld through penance is called Vishnu."
+  },
+  {
+   "n": 7,
+   "sa": "उभयोर्वादशमने यद्रूपं दर्शितं बुधाः ।\nमहादेवेति विख्यातं निर्गुणेन शिवेन हि ॥",
+   "hi": "हे बुद्धिमानो, दोनों के विवाद को शांत करने के लिए निर्गुण शिव ने जो रूप दिखाया, वह महादेव नाम से विख्यात है।",
+   "en": "Wise ones, the form that Shiva beyond qualities revealed to settle the dispute between the two is famed as Mahadeva."
+  },
+  {
+   "n": 8,
+   "sa": "तेन प्रोक्तमहं शम्भुर्भविष्यामि कभालतः ।\nरुद्रो नाम स विख्यातो लोकानुग्रहकारकः ॥",
+   "hi": "उन्होंने कहा: मैं (ब्रह्मा के) ललाट से शम्भु के रूप में प्रकट होऊँगा; वे लोकों पर अनुग्रह करने वाले रुद्र नाम से विख्यात हैं।",
+   "en": "He said: I will be born as Shambhu from Brahma's brow; that one is renowned by the name Rudra, who shows grace to the worlds."
+  },
+  {
+   "n": 9,
+   "sa": "ध्यानार्थं चैव सर्वेषामरूपो रूपवानभूत् ।\nस एव च शिवः साक्षाद्भक्तवात्सल्यकारकः ॥",
+   "hi": "सबके ध्यान के लिए वे रूपरहित होकर भी रूपवान हुए; भक्तों पर स्नेह करने वाले वे ही साक्षात् शिव हैं।",
+   "en": "For the sake of everyone's meditation, the formless one took on form; he who is tender to devotees is Shiva himself."
+  },
+  {
+   "n": 10,
+   "sa": "शिवे त्रिगुणसम्भिन्ने रुद्रे तु गुणधामनि ।\nवस्तुतो न हि भेदोऽस्ति स्वर्णे तद्भूषणे यथा ॥",
+   "hi": "तीनों गुणों से भिन्न शिव और गुणों के धाम रुद्र में वास्तव में कोई भेद नहीं, जैसे सोने और उसके आभूषण में।",
+   "en": "Between Shiva, distinct from the three qualities, and Rudra, abode of the qualities, there is in truth no difference, as between gold and an ornament made of it."
+  },
+  {
+   "n": 11,
+   "sa": "समानरूपकर्माणौ समभक्तगतिप्रदौ ।\nसमानाखिलसंसेव्यौ नानालीलाविहारिणौ ॥",
+   "hi": "दोनों का रूप और कर्म समान है, दोनों भक्तों को समान गति देते हैं, दोनों सबके द्वारा समान रूप से सेव्य हैं और नाना लीलाओं में विहार करते हैं।",
+   "en": "Both are alike in form and deed, both give their devotees the same goal, both are equally worshipped by all, and both delight in many divine games."
+  },
+  {
+   "n": 12,
+   "sa": "सर्वथा शिवरूपो हि रुद्रो रौद्रपराक्रमः ।\nउत्पन्नो भक्तकार्यार्थं हरिब्रह्मसहायकृत् ॥",
+   "hi": "भयानक पराक्रम वाले रुद्र सब प्रकार शिव-रूप ही हैं; वे भक्तों के कार्य के लिए, हरि और ब्रह्मा की सहायता करने के लिए उत्पन्न हुए।",
+   "en": "Rudra of terrible might is Shiva's own form in every way; he arose for the sake of his devotees' work and to help Hari and Brahma."
+  },
+  {
+   "n": 13,
+   "sa": "अन्ये च ये समुत्पन्ना यथानुक्रमतो लयम् ।\nयान्ति नैव तथा रुद्रः शिवे रुद्रो विलीयते ॥",
+   "hi": "जो दूसरे उत्पन्न हुए, वे क्रम से (प्रलय में) लीन होते हैं; रुद्र वैसे (किसी में) लीन नहीं होते; रुद्र शिव में लीन होते हैं।",
+   "en": "The others who arose dissolve in due order; Rudra does not dissolve so; Rudra dissolves into Shiva."
+  },
+  {
+   "n": 14,
+   "sa": "ते वै रुद्रं मिलित्वा तु प्रयान्ति प्रकृता इमे ।\nइमान् रुद्रो मिलित्वा तु न याति श्रुतिशासनम् ॥",
+   "hi": "ये प्राकृत (देवता) रुद्र से मिलकर (उनमें) जाते हैं; पर रुद्र इनसे मिलकर (इनमें) नहीं जाते; यह श्रुति का शासन है।",
+   "en": "These beings born of Prakriti merge into Rudra and pass into him; but Rudra does not merge into them; such is the teaching of scripture."
+  },
+  {
+   "n": 15,
+   "sa": "सर्वे रुद्रं भजन्त्येव रुद्रः कञ्चिद्भजेन्न हि ।\nस्वात्मना भक्तवात्सल्याद्भजत्येव कदाचन ॥",
+   "hi": "सब रुद्र को भजते हैं, रुद्र किसी को नहीं भजते; भक्तों पर स्नेह के कारण कभी स्वयं (अपने भक्त को) भजते हैं।",
+   "en": "All worship Rudra, but Rudra worships no one; only out of love for his devotees does he sometimes honour them himself."
+  },
+  {
+   "n": 16,
+   "sa": "अन्यं भजन्ति ये नित्यं तस्मिंस्ते लीनतां गताः ।\nतेनैव रुद्रं ते प्राप्ताः कालेन महता बुधाः ॥",
+   "hi": "जो नित्य किसी और को भजते हैं, वे उसमें लीन होते हैं; हे बुद्धिमानो, उसी से वे बहुत समय बाद रुद्र को पाते हैं।",
+   "en": "Those who always worship some other god dissolve into that god; wise ones, through that god they reach Rudra after a long time."
+  },
+  {
+   "n": 17,
+   "sa": "रुद्रभक्तास्तु ये केचित्तत्क्षणं शिवतां गताः ।\nअन्यापेक्षा न वै तेषां श्रुतिरेषा सनातनी ॥",
+   "hi": "पर जो रुद्र के भक्त हैं, वे उसी क्षण शिवत्व को पाते हैं; उन्हें किसी और की अपेक्षा नहीं; यह सनातन श्रुति है।",
+   "en": "But those who are devoted to Rudra attain oneness with Shiva at that very moment; they need no one else; this is the eternal scripture."
+  },
+  {
+   "n": 18,
+   "sa": "अज्ञानं विविधं ह्येतद्विज्ञानं विविधं न हि ।\nतत्प्रकारमहं वक्ष्ये श‍ृणुतादरतो द्विजाः ॥",
+   "hi": "अज्ञान अनेक प्रकार का है, पर विज्ञान अनेक प्रकार का नहीं; हे द्विजो, मैं उसका प्रकार कहता हूँ, आदर से सुनिए।",
+   "en": "Ignorance takes many forms, but true knowledge does not; Brahmins, I will tell you how this is; listen with care."
+  },
+  {
+   "n": 19,
+   "sa": "ब्रह्मादितृणपर्यन्तं यत्किञ्चिद् दृश्यते त्विह ।\nतत्सर्वं शिव एवास्ति मिथ्या नानात्वकल्पना ॥",
+   "hi": "यहाँ ब्रह्मा से लेकर तिनके तक जो कुछ दिखाई देता है, वह सब शिव ही है; नानात्व की कल्पना मिथ्या है।",
+   "en": "Whatever is seen here, from Brahma down to a blade of grass, all of it is Shiva alone; the idea that things are many is false."
+  },
+  {
+   "n": 20,
+   "sa": "सृष्टेः पूर्वं शिवः प्रोक्तः सृष्टेर्मध्ये शिवस्तथा ।\nसृष्टेरन्ते शिवः प्रोक्तः सर्वशून्ये सदाशिवः ॥",
+   "hi": "सृष्टि से पहले शिव कहे गए, सृष्टि के बीच भी शिव, सृष्टि के अंत में भी शिव, और जब सब शून्य होता है तब सदाशिव।",
+   "en": "Before creation there is said to be Shiva, in the midst of creation Shiva, at the end of creation Shiva, and when all is empty, Sadashiva."
+  },
+  {
+   "n": 21,
+   "sa": "तस्माच्चतुर्गुणः प्रोक्तः शिव एव मुनीश्वराः ।\nस एव सगुणो ज्ञेयः शक्तिमत्त्वाद् द्विधापि सः ॥",
+   "hi": "हे मुनीश्वरो, इसलिए शिव ही चार गुणों वाले कहे गए; शक्ति से युक्त होने से उन्हें सगुण और दो प्रकार का भी जानना चाहिए।",
+   "en": "So, lords of sages, Shiva alone is called fourfold; because he possesses power, he should be known also as having qualities and as twofold."
+  },
+  {
+   "n": 22,
+   "sa": "येनैव विष्णवे दत्ताः सर्वे वेदाः सनातनाः ।\nवर्णा मात्रा ह्यनेकाश्च ध्यानं स्वस्य च पूजनम् ॥",
+   "hi": "जिन्होंने विष्णु को सब सनातन वेद, अनेक वर्ण और मात्राएँ, और अपना ध्यान तथा पूजन दिया,",
+   "en": "He who gave Vishnu all the eternal Vedas, the many letters and measures, and the way to meditate on him and worship him,"
+  },
+  {
+   "n": 23,
+   "sa": "ईशानः सर्वविद्यानां श्रुतिरेषा सनातनी ।\nवेदकर्ता वेदपतिस्तस्माच्छम्भुरुदाहृतः ॥",
+   "hi": "वे सब विद्याओं के ईशान हैं, यह सनातन श्रुति है; वेदों के कर्ता और वेदों के स्वामी होने से वे शम्भु कहे गए।",
+   "en": "he is the Lord of all knowledge, so says the eternal scripture; as maker and master of the Vedas he is called Shambhu."
+  },
+  {
+   "n": 24,
+   "sa": "स एव शङ्करः साक्षात्सर्वानुग्रहकारकः ।\nकर्ता भर्ता च हर्ता च साक्षी निर्गुण एव सः ॥",
+   "hi": "वही साक्षात् शंकर सब पर अनुग्रह करने वाले हैं; वे कर्ता, भर्ता, हर्ता, साक्षी और निर्गुण ही हैं।",
+   "en": "That very Shankara shows grace to all; he is the maker, the sustainer, the destroyer, the witness, and yet beyond all qualities."
+  },
+  {
+   "n": 25,
+   "sa": "अन्येषां कालमानं च कालस्य कलना न हि ।\nमहाकालः स्वयं साक्षान्महाकालीसमाश्रितः ॥",
+   "hi": "दूसरों के लिए काल का माप है, पर (उनके लिए) काल की गणना नहीं; वे स्वयं साक्षात् महाकाल हैं, महाकाली जिनकी आश्रित हैं।",
+   "en": "For others time is measured, but for him time is not counted; he himself is Mahakala, Great Time, with Mahakali at his side."
+  },
+  {
+   "n": 26,
+   "sa": "तथा च ब्राह्मणा रुद्रं तथा कालीं प्रचक्षते ।\nसर्वं ताभ्यां ततः प्राप्तमिच्छया सत्यलीलया ॥",
+   "hi": "ब्राह्मण वैसे ही रुद्र और काली का वर्णन करते हैं; उन दोनों से ही इच्छा और सच्ची लीला द्वारा सब कुछ प्राप्त हुआ।",
+   "en": "So the Brahmins speak of Rudra and of Kali; from the two of them, by their will and their true play, all things have come."
+  },
+  {
+   "n": 27,
+   "sa": "न तस्योत्पादकः कश्चिद्भर्ता हर्ता न तस्य हि ।\nस्वयं सर्वस्य हेतुस्ते कार्यभूताच्युतादयः ॥",
+   "hi": "उनका कोई उत्पादक नहीं, न कोई पालक, न कोई हर्ता; वे स्वयं सबके कारण हैं, और अच्युत आदि (उनके) कार्य हैं।",
+   "en": "No one brings him forth, no one sustains him, no one destroys him; he himself is the cause of all, and Achyuta and the others are his effects."
+  },
+  {
+   "n": 28,
+   "sa": "स्वयं च कारणं कार्यं स्वस्य नैव कदाचन ।\nएकोऽप्यनेकतां यातोऽप्यनेकोऽप्येकतां व्रजेत् ॥",
+   "hi": "वे स्वयं कारण हैं, (पर) कभी अपना कार्य नहीं; एक होकर भी वे अनेक होते हैं, और अनेक होकर भी एक हो जाते हैं।",
+   "en": "He himself is the cause, yet never the effect of himself; though one he becomes many, and though many he becomes one again."
+  },
+  {
+   "n": 29,
+   "sa": "एकं बीजं बहिर्भूत्वा पुनर्बीजं च जायते ।\nबहुत्वे च स्वयं सर्वं शिवरूपी महेश्वरः ॥",
+   "hi": "जैसे एक बीज बाहर (वृक्ष) होकर फिर बीज बन जाता है, वैसे ही बहुत होने पर भी शिव-रूप महेश्वर स्वयं सब कुछ हैं।",
+   "en": "As a single seed grows out into a tree and becomes seed again, so, even in being many, Maheshvara, whose form is Shiva, is himself everything."
+  },
+  {
+   "n": 30,
+   "sa": "एतत्परं शिवज्ञानं तत्त्वतस्तदुदाहृतम् ।\nजानाति ज्ञानवानेव नान्यः कश्चिदृषीश्वराः ॥",
+   "hi": "हे ऋषीश्वरो, यह परम शिव-ज्ञान तत्त्व से कहा गया; ज्ञानी ही इसे जानता है, और कोई नहीं।",
+   "en": "Lords of seers, this is the supreme knowledge of Shiva, told as it truly is; only the wise know it, and no one else."
+  },
+  {
+   "n": 31,
+   "sa": "ज्ञानं सलक्षणं ब्रूहि यज्ज्ञात्वा शिवतां व्रजेत् ।\nकथं शिवश्च तत्सर्वं सर्वं वा शिव एव च ॥",
+   "hi": "लक्षण सहित ज्ञान बताइए, जिसे जानकर (मनुष्य) शिवत्व पाता है; शिव ही वह सब कैसे हैं, या सब कुछ शिव ही कैसे है?",
+   "en": "Tell us what knowledge is, with its marks, knowing which one attains oneness with Shiva; how is Shiva all this, and how is everything Shiva alone?",
+   "speaker_sa": "मुनय ऊचुः",
+   "speaker_hi": "मुनियों ने कहा",
+   "speaker_en": "The sages said"
+  },
+  {
+   "n": 32,
+   "sa": "एतदाकर्ण्य वचनं सूतः पौराणिकोत्तमः ।\nस्मृत्वा शिवपदाम्भोजं मुनींस्तानब्रवीद्वचः ॥",
+   "hi": "यह वचन सुनकर पुराणवेत्ताओं में श्रेष्ठ सूत ने शिव के चरणकमलों का स्मरण करके उन मुनियों से कहा:",
+   "en": "Hearing these words, Suta, best of those who know the Puranas, remembered Shiva's lotus feet and said to the sages:",
+   "speaker_sa": "व्यास उवाच",
+   "speaker_hi": "व्यास ने कहा",
+   "speaker_en": "Vyasa said"
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

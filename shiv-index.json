@@ -2261,16 +2261,16 @@
     {
      "n": 42,
      "sa": "सगुणनिर्गुणभेदवर्णनम्",
-     "title_hi": "सगुणनिर्गुणभेदवर्णनम्",
-     "title_en": "सगुणनिर्गुणभेदवर्णनम्",
-     "ready": false
+     "title_hi": "सगुण और निर्गुण का भेद",
+     "title_en": "The With-Qualities and the Beyond-Qualities",
+     "ready": true
     },
     {
      "n": 43,
      "sa": "ज्ञाननिरूपणम्",
-     "title_hi": "ज्ञाननिरूपणम्",
-     "title_en": "ज्ञाननिरूपणम्",
-     "ready": false
+     "title_hi": "ज्ञान का निरूपण",
+     "title_en": "On True Knowledge",
+     "ready": true
     }
    ]
   },

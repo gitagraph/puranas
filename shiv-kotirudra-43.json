@@ -1,0 +1,381 @@
+{
+ "chapter": 43,
+ "title_sa": "ज्ञाननिरूपणम्",
+ "title_hi": "ज्ञान का निरूपण",
+ "title_en": "On True Knowledge",
+ "summary_hi": "सूत सनक, नारद, कुमारों, व्यास और कपिल की सभा में निश्चित किया गया शिव-ज्ञान बताते हैं: सारा जगत शिवमय है; ब्रह्मा से तिनके तक सब शिव ही है। शिव सृष्टि रचकर उसमें प्रवेश करते हुए भी जल में सूर्य के प्रतिबिंब की तरह अलिप्त रहते हैं; अविद्या से मोहित जीव स्वयं को अलग मानता है। लकड़ी में छिपी अग्नि की तरह शिव सब में हैं और भक्ति आदि साधनों से दिखते हैं। अहंकार से युक्त जीव मिलावटी सोने जैसा है, जो गुरु, भक्ति और पूजा से शुद्ध होकर फिर शिवत्व पाता है। इस ज्ञान की परंपरा शिव से विष्णु, ब्रह्मा, सनकादि, नारद, व्यास और सूत तक आई। ऋषि प्रसन्न होकर सूत की पूजा करते हैं, और कोटिरुद्र संहिता पूर्ण होती है।",
+ "summary_en": "Suta sets out the knowledge of Shiva agreed upon in the assembly of Sanaka, Narada, the Kumaras, Vyasa and Kapila: the whole world is filled with Shiva; everything from Brahma to a blade of grass is Shiva alone. Though Shiva creates the world and enters it, he stays untouched, like the sun reflected in water; the soul, deluded by ignorance, takes itself to be separate. Like fire hidden in wood, Shiva is in all things and is seen through devotion and other disciplines. The soul bound by ego is like gold mixed with base metal; purified through a teacher, devotion and worship, it regains oneness with Shiva. This knowledge came down from Shiva to Vishnu, Brahma, Sanaka and his brothers, Narada, Vyasa and Suta. The seers, delighted, honour Suta, and the Kotirudra Samhita comes to an end.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "श्रूयतामृषयः सर्वे शिवज्ञानं यथा श्रुतम् ।\nकथयामि महागुह्यं परमुक्तिस्वरूपकम् ॥",
+   "hi": "हे सब ऋषियो, सुनिए; जैसा सुना है, वैसा परम गुह्य, परम मुक्ति-स्वरूप शिव-ज्ञान मैं कहता हूँ।",
+   "en": "Listen, all you seers; I will tell you, as I heard it, the most secret knowledge of Shiva, which is itself the highest liberation.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 2,
+   "sa": "कनारदकुमाराणां व्यासस्य कपिलस्य च ।\nएतेषां च समाजे तैर्निश्चित्य समुदाहृतम् ॥",
+   "hi": "सनक, नारद, कुमारों, व्यास और कपिल की सभा में उन्होंने निश्चय करके इसे कहा था।",
+   "en": "In the assembly of Sanaka, Narada, the Kumaras, Vyasa and Kapila, they settled it and declared it."
+  },
+  {
+   "n": 3,
+   "sa": "इति ज्ञानं सदा ज्ञेयं सर्वं शिवमयं जगत् ।\nशिवः सर्वमयो ज्ञेयः सर्वज्ञेन विपश्चिता ॥",
+   "hi": "यह ज्ञान सदा जानना चाहिए: सारा जगत शिवमय है; सर्वज्ञ विद्वान को शिव को सर्वमय जानना चाहिए।",
+   "en": "This knowledge should always be held: the whole world is filled with Shiva; the wise and all-knowing should know Shiva as being everything."
+  },
+  {
+   "n": 4,
+   "sa": "आब्रह्मतृणपर्यन्तं यत्किञ्चिद् दृश्यते जगत् ।\nतत्सर्वं शिव एवास्ति स देवः शिव उच्यते ॥",
+   "hi": "ब्रह्मा से तिनके तक जो कुछ जगत दिखाई देता है, वह सब शिव ही है; वही देव शिव कहे जाते हैं।",
+   "en": "Whatever world is seen, from Brahma down to a blade of grass, all of it is Shiva alone; that God is called Shiva."
+  },
+  {
+   "n": 5,
+   "sa": "यदेच्छा तस्य जायेत तदा च क्रियते त्विदम् ।\nसर्वं स एव जानाति तं न जानाति कश्चन ॥",
+   "hi": "जब उनकी इच्छा होती है, तब यह (सृष्टि) की जाती है; वे सब कुछ जानते हैं, उन्हें कोई नहीं जानता।",
+   "en": "When he wills it, this world is made; he knows everything, and no one knows him."
+  },
+  {
+   "n": 6,
+   "sa": "रचयित्वा स्वयं तच्च प्रविश्य दूरतः स्थितः ।\nन तत्र च प्रविष्टोऽसौ निर्लिप्तश्चित्स्वरूपवान् ॥",
+   "hi": "स्वयं उसे रचकर, उसमें प्रवेश करके भी वे दूर स्थित हैं; वे उसमें प्रविष्ट नहीं, अलिप्त और चैतन्य-स्वरूप हैं।",
+   "en": "Having made it himself and entered it, he still stands apart; he has not truly entered it, untouched, his nature pure consciousness."
+  },
+  {
+   "n": 7,
+   "sa": "यथा च ज्योतिषश्चैव जलादौ प्रतिबिम्बता ।\nवस्तुतो न प्रवेशो वै तथैव च शिवः स्वयम् ॥",
+   "hi": "जैसे प्रकाश का जल आदि में प्रतिबिंब होता है, पर वास्तव में (उसका) प्रवेश नहीं होता, वैसे ही स्वयं शिव हैं।",
+   "en": "As light is reflected in water and the like but does not truly enter it, so it is with Shiva himself."
+  },
+  {
+   "n": 8,
+   "sa": "वस्तुतस्तु स्वयं सर्वं क्रमो हि भासते शुभः ।\nअज्ञानं च मतेर्भेदो नास्त्यन्यच्च द्वयं पुनः ॥",
+   "hi": "वास्तव में वे स्वयं ही सब कुछ हैं; (सृष्टि का) क्रम शुभ रूप से प्रकट होता है; अज्ञान और बुद्धि का भेद (ही दिखता है), दूसरा कुछ नहीं, द्वैत नहीं।",
+   "en": "In truth he himself is everything; the unfolding of creation merely appears, fair to see; what seems other is only ignorance and a difference of understanding; there is no second, no duality."
+  },
+  {
+   "n": 9,
+   "sa": "दर्शनेषु च सर्वेषु मतिभेदः प्रदर्श्यते ।\nपरं वेदान्तिनो नित्यमद्वैतं प्रतिचक्षते ॥",
+   "hi": "सब दर्शनों में मति का भेद दिखाया जाता है, पर वेदांती नित्य अद्वैत को ही कहते हैं।",
+   "en": "Every school of thought shows some difference of view, but the followers of Vedanta always declare non-duality."
+  },
+  {
+   "n": 10,
+   "sa": "स्वस्याप्यंशस्य जीवांऽशो ह्यविद्यामोहितोऽवशः ।\nअन्योऽहमिति जानाति तया मुक्तो भवेच्छिवः ॥",
+   "hi": "उनके अपने ही अंश, जीव-अंश, अविद्या से मोहित और विवश होकर \"मैं अलग हूँ\" ऐसा जानता है; उससे मुक्त होकर वह शिव हो जाता है।",
+   "en": "The soul, a part of him, deluded by ignorance and helpless, thinks \"I am other\"; freed from that ignorance, it becomes Shiva."
+  },
+  {
+   "n": 11,
+   "sa": "सर्वं व्याप्य शिवः साक्षाद् व्यापकः सर्वजन्तुषु ।\nचेतनाचेतनेशोऽपि सर्वत्र शङ्करः स्वयम् ॥",
+   "hi": "शिव साक्षात् सबमें व्याप्त, सब जीवों में व्यापक हैं; चेतन और अचेतन के ईश होकर भी शंकर स्वयं सर्वत्र हैं।",
+   "en": "Shiva himself pervades all, present in every creature; Lord of the conscious and the unconscious, Shankara himself is everywhere."
+  },
+  {
+   "n": 12,
+   "sa": "उपायं यः करोत्यस्य दर्शनार्थं विचक्षणः ।\nवेदान्तमार्गमाश्रित्य तद्दर्शनफलं लभेत् ॥",
+   "hi": "जो बुद्धिमान उनके दर्शन के लिए वेदांत-मार्ग का आश्रय लेकर उपाय करता है, वह उनके दर्शन का फल पाता है।",
+   "en": "The wise one who strives to see him, following the path of Vedanta, gains the fruit of seeing him."
+  },
+  {
+   "n": 13,
+   "sa": "यथाग्निर्व्यापकश्चैव काष्ठे काष्ठे च तिष्ठति ।\nयो वै मन्थति तत्काष्ठं स वै पश्यत्यसंशयम् ॥",
+   "hi": "जैसे व्यापक अग्नि हर लकड़ी में रहती है, और जो उस लकड़ी को मथता है, वह निःसंदेह उसे देखता है,",
+   "en": "As fire pervades and dwells in every piece of wood, and whoever churns that wood surely sees it,"
+  },
+  {
+   "n": 14,
+   "sa": "भक्त्यादिसाधनानीह यः करोति विचक्षणः ।\nस वै पश्यत्यवश्यं हि तं शिवं नात्र संशयः ॥",
+   "hi": "वैसे ही जो बुद्धिमान यहाँ भक्ति आदि साधन करता है, वह निश्चय ही उन शिव को देखता है; इसमें संशय नहीं।",
+   "en": "so the wise one who practises devotion and the other disciplines here surely sees Shiva; there is no doubt."
+  },
+  {
+   "n": 15,
+   "sa": "शिवःशिवःशिवश्चैव नान्यदस्तीति किञ्चन ।\nभ्रान्त्या नानास्वरूपो हि भासते शङ्करः सदा ॥",
+   "hi": "शिव, शिव और शिव ही है, दूसरा कुछ नहीं; भ्रांति से शंकर सदा नाना रूपों वाले दिखते हैं।",
+   "en": "Shiva, Shiva and Shiva alone; there is nothing else; only through delusion does Shankara always seem to take many forms."
+  },
+  {
+   "n": 16,
+   "sa": "यथा समुद्रो मृच्चैव सुवर्णमथवा पुनः ।\nउपाधितो हि नानात्वं लभते शङ्करस्तथा ॥",
+   "hi": "जैसे समुद्र, मिट्टी या सोना उपाधि से नानात्व पाते हैं, वैसे ही शंकर (उपाधि से अनेक दिखते हैं)।",
+   "en": "As the ocean, clay or gold take many forms through limiting conditions, so too does Shankara."
+  },
+  {
+   "n": 17,
+   "sa": "कार्यकारणयोर्भेदो वस्तुतो न प्रवर्तते ।\nकेवलं भ्रान्तिबुद्ध्यैव तदभावे स नश्यति ॥",
+   "hi": "कार्य और कारण का भेद वास्तव में नहीं होता; वह केवल भ्रांत बुद्धि से (दिखता) है, और उसके न रहने पर मिट जाता है।",
+   "en": "The difference between effect and cause does not really exist; it appears only to a deluded mind, and when that delusion goes, it vanishes."
+  },
+  {
+   "n": 18,
+   "sa": "यदा बीजात्प्ररोहश्च नानात्वं हि प्रकाशयेत् ।\nअन्ते च बीजमेव स्यात्तत्प्ररोहश्च नश्यति ॥",
+   "hi": "जैसे बीज से अंकुर नानात्व प्रकट करता है, पर अंत में बीज ही रहता है और अंकुर नष्ट हो जाता है,",
+   "en": "As a sprout from a seed displays many forms, yet in the end only seed remains and the sprout perishes,"
+  },
+  {
+   "n": 19,
+   "sa": "ज्ञानी च बीजमेव स्यात्प्ररोहो विकृतीर्मता ।\nतन्निवृत्तौ पुनर्ज्ञानी नात्र कार्या विचारणा ॥",
+   "hi": "(वैसे ही) ज्ञानी बीज ही है, और अंकुर विकार माने गए हैं; उनके मिटने पर (वह) फिर ज्ञानी (शुद्ध) हो जाता है; इसमें विचार की आवश्यकता नहीं।",
+   "en": "so the knower is the seed, and the sprouts are held to be changes; when they cease, he is the knower once more; there is no doubt."
+  },
+  {
+   "n": 20,
+   "sa": "सर्वं शिवः शिवः सर्वो नास्ति भेदश्च कश्चन ।\nकथं च विविधं पश्यत्येकत्वं च कथं पुनः ॥",
+   "hi": "सब शिव है और शिव सब है, कोई भेद नहीं; (फिर मनुष्य) अनेक कैसे देखता है, और एकत्व कैसे?",
+   "en": "All is Shiva and Shiva is all; there is no difference; how then does one see many, and how does one see the One?"
+  },
+  {
+   "n": 21,
+   "sa": "यथैकं चैव सूर्याख्यं ज्योतिर्नानाविधं जनैः ।\nजलादौ च विशेषेण दृश्यते तत्तथैव सः ॥",
+   "hi": "जैसे सूर्य नाम की एक ही ज्योति लोगों को विशेष रूप से जल आदि में अनेक प्रकार की दिखती है, वैसे ही वे हैं।",
+   "en": "Just as the one light called the sun appears to people in many forms, especially when reflected in water, so is he."
+  },
+  {
+   "n": 22,
+   "sa": "सर्वत्र व्यापकश्चैव स्पर्शत्वं न विबध्यते ।\nतथैव व्यापको देवो बध्यते न क्वचित्स वै ॥",
+   "hi": "जैसे सर्वत्र व्यापक (आकाश) स्पर्श से नहीं बँधता, वैसे ही व्यापक देव कहीं भी बँधते नहीं।",
+   "en": "As space, pervading everything, is never bound by touch, so the all-pervading God is never bound anywhere."
+  },
+  {
+   "n": 23,
+   "sa": "साहङ्कारस्तथा जीवस्तन्मुक्तः शङ्करः स्वयम् ।\nजीवस्तुच्छः कर्मभोगी निर्लिप्तः शङ्करो महान् ॥",
+   "hi": "अहंकार से युक्त होकर जीव है, उससे मुक्त होकर स्वयं शंकर; जीव तुच्छ और कर्म भोगने वाला है, शंकर महान और अलिप्त हैं।",
+   "en": "With ego it is the soul; free of it, it is Shankara himself; the soul is small and reaps its deeds, Shankara is great and untouched."
+  },
+  {
+   "n": 24,
+   "sa": "यथैकं च सुवर्णादि मिलितं रजतादिना ।\nअल्पमूल्यं प्रजायेत तथा जीवोऽप्यहंयुतः ॥",
+   "hi": "जैसे सोना आदि चाँदी आदि से मिलकर कम मूल्य का हो जाता है, वैसे ही अहंकार से युक्त जीव है।",
+   "en": "As gold mixed with silver and other metals becomes of lesser worth, so is the soul joined with ego."
+  },
+  {
+   "n": 25,
+   "sa": "यथैव हि सुवर्णादि क्षारादेः शोधितं शुभम् ।\nपूर्ववन्मूल्यतां याति तथा जीवोऽपि संस्कृतेः ॥",
+   "hi": "जैसे सोना आदि क्षार आदि से शुद्ध होकर फिर पहले जैसा मूल्य पाता है, वैसे ही जीव भी संस्कारों से (शुद्ध होता है)।",
+   "en": "As gold refined with alkali and the like regains its former worth, so the soul too is purified by sacred disciplines."
+  },
+  {
+   "n": 26,
+   "sa": "प्रथमं सद्गुरुं प्राप्य भक्तिभावसमन्वितः ।\nशिवबुद्ध्या करोत्युच्चैः पूजनं स्मरणादिकम् ॥",
+   "hi": "पहले सद्गुरु को पाकर, भक्ति-भाव से युक्त होकर, शिव-बुद्धि से (मनुष्य) पूजा, स्मरण आदि उत्साह से करता है।",
+   "en": "First, finding a true teacher and filled with devotion, one worships, remembers and so on with fervour, seeing all as Shiva."
+  },
+  {
+   "n": 27,
+   "sa": "तद्बुध्या देहतो याति सर्वपापादिको मलः ।\nतदाज्ञानं च नश्येत ज्ञानवाञ्जायते यदा ॥",
+   "hi": "उस बुद्धि से सब पाप आदि का मैल देह से चला जाता है; तब अज्ञान नष्ट होता है, जब वह ज्ञानवान होता है।",
+   "en": "With that understanding the stain of all sins leaves the body; then ignorance is destroyed, and one becomes wise."
+  },
+  {
+   "n": 28,
+   "sa": "तदाहङ्कारनिर्मुक्तो जीवो निर्मलबुद्धिमान् ।\nशङ्करस्य प्रसादेन याति शङ्करतां पुनः ॥",
+   "hi": "तब अहंकार से मुक्त, निर्मल बुद्धि वाला जीव शंकर की कृपा से फिर शंकरत्व पाता है।",
+   "en": "Then the soul, freed from ego and pure in understanding, by Shankara's grace regains oneness with Shankara."
+  },
+  {
+   "n": 29,
+   "sa": "यथादर्शस्वरूपे च स्वीयरूपं प्रदृश्यते ।\nतथा सर्वत्रगं शम्भुं पश्यतीति सुनिश्चितम् ॥",
+   "hi": "जैसे दर्पण में अपना रूप दिखता है, वैसे ही वह सर्वत्र व्याप्त शम्भु को देखता है; यह निश्चित है।",
+   "en": "As one's own form is seen in a mirror, so he sees Shambhu everywhere; this is certain."
+  },
+  {
+   "n": 30,
+   "sa": "जीवन्मुक्तः स एवासौ देहः शिर्णः शिवे मिलेत् ।\nप्रारब्धवशगो देहस्तद्भिन्नो ज्ञानवान् मतः ॥",
+   "hi": "वही जीवन्मुक्त है; उसका देह गिरने पर वह शिव में मिल जाता है; देह प्रारब्ध के वश है, ज्ञानी उससे भिन्न माना गया है।",
+   "en": "He is liberated while living; when his body falls away, he merges into Shiva; the body is ruled by past karma, while the knower is held to be distinct from it."
+  },
+  {
+   "n": 31,
+   "sa": "शुभं लब्ध्वा न हृष्येत कुप्येल्लब्ध्वाशुभं न हि ।\nद्वन्द्वेषु समता यस्य ज्ञानवानुच्यते हि सः ॥",
+   "hi": "जो शुभ पाकर हर्षित न हो और अशुभ पाकर क्रुद्ध न हो, जिसकी द्वंद्वों में समता हो, वही ज्ञानी कहा जाता है।",
+   "en": "One who is not elated by good fortune and not angered by misfortune, who is even-minded among the pairs of opposites, is called wise."
+  },
+  {
+   "n": 32,
+   "sa": "आत्मयोगेन तत्त्वानामथवा च विवेकतः ।\nयथा शरीरतो यायाच्छरीरं मुक्तिमिच्छता ॥",
+   "hi": "आत्म-योग से या तत्त्वों के विवेक से, मुक्ति चाहने वाले को शरीर से (अलग होकर) जाना चाहिए।",
+   "en": "Through the yoga of the self, or through discernment of the principles, one who seeks liberation should go beyond identification with the body."
+  },
+  {
+   "n": 33,
+   "sa": "सदाशिवो विलीयेत मुक्तो विरहमेव च ।\nज्ञानमूलं तथाध्यात्म्यं तस्य भक्तिः शिवस्य च ॥",
+   "hi": "(तब) वह सदाशिव में लीन होता है, मुक्त होता है और (संसार से) विरक्त; ज्ञान का मूल अध्यात्म है, और उसका (मूल) शिव की भक्ति।",
+   "en": "Then he dissolves into Sadashiva, liberated and detached; the root of knowledge is inquiry into the self, and its root is devotion to Shiva."
+  },
+  {
+   "n": 34,
+   "sa": "भक्तेश्च प्रेम सम्प्रोक्तं प्रेम्णश्च श्रवणं तथा ।\nश्रवणाच्चापि सत्सङ्गः सत्सङ्गाच्च गुरुर्बुधः ॥",
+   "hi": "भक्ति का (मूल) प्रेम कहा गया, प्रेम का श्रवण, श्रवण का सत्संग, और सत्संग का (मूल) ज्ञानी गुरु।",
+   "en": "The root of devotion is said to be love, the root of love is listening, the root of listening is good company, and the root of good company is a wise teacher."
+  },
+  {
+   "n": 35,
+   "sa": "सम्पन्ने च तथा ज्ञाने मुक्तो भवति निश्चितम् ।\nइति चेज्ज्ञानवान्यो वै शम्भुमेव सदा भजेत् ॥",
+   "hi": "ज्ञान के पूर्ण होने पर (मनुष्य) निश्चय ही मुक्त होता है; इसलिए जो ज्ञानी है, उसे सदा शम्भु को ही भजना चाहिए।",
+   "en": "When knowledge is complete one is surely liberated; so whoever is wise should always worship Shambhu alone."
+  },
+  {
+   "n": 36,
+   "sa": "अनन्यया च भक्त्या वै युक्तः शम्भुं भजेत्पुनः ।\nअन्ते च मुक्तिमायाति नात्र कार्या विचारणा ॥",
+   "hi": "अनन्य भक्ति से युक्त होकर (मनुष्य) शम्भु को भजे; अंत में वह मुक्ति पाता है, इसमें विचार की आवश्यकता नहीं।",
+   "en": "Endowed with single-minded devotion, one should worship Shambhu; at the end one attains liberation, without doubt."
+  },
+  {
+   "n": 37,
+   "sa": "अतोऽधिको न देवोऽस्ति मुक्तिप्राप्त्यै च शङ्करात् ।\nशरणं प्राप्य यं चैव संसाराद्विनिवर्तते ॥",
+   "hi": "मुक्ति की प्राप्ति के लिए शंकर से बढ़कर कोई देव नहीं, जिनकी शरण पाकर (मनुष्य) संसार से लौट आता है।",
+   "en": "For gaining liberation there is no god greater than Shankara, taking refuge in whom one turns away from worldly life."
+  },
+  {
+   "n": 38,
+   "sa": "इति मे विविधं वाक्यमृषीणां च समागतैः ।\nनिश्चित्य कथितं विप्रा धिया धार्यं प्रयत्नतः ॥",
+   "hi": "हे विप्रो, ऋषियों की सभा में इकट्ठे हुए (मुनियों) द्वारा निश्चित यह नाना प्रकार का वचन मैंने कहा; इसे बुद्धि से प्रयत्नपूर्वक धारण करना चाहिए।",
+   "en": "Brahmins, I have told you these many teachings, settled by the seers gathered in assembly; they should be held carefully in the mind."
+  },
+  {
+   "n": 39,
+   "sa": "प्रथमं विष्णवे दत्तं शम्भुना लिङ्गसम्मुखे ।\nविष्णुना ब्रह्मणे दत्तं ब्रह्मणा सनकादिषु ॥",
+   "hi": "पहले शम्भु ने लिंग के सामने विष्णु को यह (ज्ञान) दिया, विष्णु ने ब्रह्मा को, और ब्रह्मा ने सनक आदि को।",
+   "en": "First Shambhu gave this knowledge to Vishnu before the linga; Vishnu gave it to Brahma, and Brahma to Sanaka and his brothers."
+  },
+  {
+   "n": 40,
+   "sa": "नारदाय ततः प्रोक्तं तज्ज्ञानं सनकादिभिः ।\nव्यासाय नारदेनोक्तं तेन मह्यं कृपालुना ॥",
+   "hi": "फिर सनक आदि ने वह ज्ञान नारद को कहा, नारद ने व्यास को, और कृपालु उन्होंने मुझे।",
+   "en": "Then Sanaka and the others told that knowledge to Narada, Narada told it to Vyasa, and he in his kindness told it to me."
+  },
+  {
+   "n": 41,
+   "sa": "मया चैव भवद्भ्यश्च भवद्भिर्लोकहेतवे ।\nस्थापनीयं प्रयत्नेन शिवप्राप्तिकरं च तत् ॥",
+   "hi": "मैंने आपसे कहा; आपको लोकहित के लिए शिव की प्राप्ति कराने वाले इस (ज्ञान) को प्रयत्न से स्थापित करना चाहिए।",
+   "en": "I have told it to you; for the good of the world you must carefully preserve this knowledge, which leads to Shiva."
+  },
+  {
+   "n": 42,
+   "sa": "इति वश्च समाख्यातं यत्पृष्टोऽहं मुनीश्वराः ।\nगोपनीयं प्रयत्नेन किमन्यच्छ्रोतुमिच्छथ ॥",
+   "hi": "हे मुनीश्वरो, आपने जो पूछा, वह कहा गया; इसे प्रयत्न से गुप्त रखना चाहिए; और क्या सुनना चाहते हैं?",
+   "en": "Lords of sages, what you asked has been told; it should be carefully guarded; what else would you hear?"
+  },
+  {
+   "n": 43,
+   "sa": "एतचछ्रुत्वा तु ऋषय आनन्दं परमं गताः ।\nहर्षगद्गदया वाचा नत्वा ते तुष्टुवुर्मुहुः ॥",
+   "hi": "यह सुनकर ऋषि परम आनंदित हुए, और हर्ष से गद्गद वाणी में प्रणाम करके बार-बार स्तुति करने लगे।",
+   "en": "Hearing this, the seers were filled with the highest joy, and, bowing, they praised Suta again and again in voices choked with delight.",
+   "speaker_sa": "व्यास उवाच",
+   "speaker_hi": "व्यास ने कहा",
+   "speaker_en": "Vyasa said"
+  },
+  {
+   "n": 44,
+   "sa": "व्यासशिष्य नमस्तेऽस्तु धन्यस्त्वं शैवसत्तम ।\nश्रावितं नः परं वस्तु शैवं ज्ञानमनुत्तमम् ॥",
+   "hi": "हे व्यास-शिष्य, आपको नमस्कार; हे शैवश्रेष्ठ, आप धन्य हैं; आपने हमें परम वस्तु, सर्वोत्तम शैव ज्ञान सुनाया।",
+   "en": "Disciple of Vyasa, salutations to you; best of Shiva's devotees, you are blessed; you have told us the supreme truth, the unsurpassed knowledge of Shiva.",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The seers said"
+  },
+  {
+   "n": 45,
+   "sa": "अस्माकं चेतसो भ्रान्तिर्गता हि कृपया तव ।\nसन्तुष्टाः शिवसज्ज्ञानं प्राप्य त्वत्तो विमुक्तिदम् ॥",
+   "hi": "आपकी कृपा से हमारे मन की भ्रांति चली गई; आपसे मुक्ति देने वाला शिव का सच्चा ज्ञान पाकर हम संतुष्ट हैं।",
+   "en": "By your grace the confusion in our minds is gone; having received from you the true knowledge of Shiva, which grants liberation, we are content."
+  },
+  {
+   "n": 46,
+   "sa": "नास्तिकाय न वक्तव्यमश्रद्धाय शठाय च ।\nअभक्ताय महेशस्य न चाशुश्रुषवे द्विजाः ॥",
+   "hi": "हे द्विजो, इसे नास्तिक, अश्रद्धालु, शठ, महेश के अभक्त और सुनने की इच्छा न रखने वाले से नहीं कहना चाहिए।",
+   "en": "Brahmins, this should not be told to an unbeliever, one without faith, the deceitful, one not devoted to Mahesha, or one with no wish to listen.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 47,
+   "sa": "इतिहासपुराणानि वेदाच्छास्त्राणि चासकृत् ।\nविचार्य्योद्धृत्य तत्सारं मह्यं व्यासेन भाषितम् ॥",
+   "hi": "इतिहास, पुराण, वेद और शास्त्रों पर बार-बार विचार करके, उनका सार निकालकर व्यास ने मुझसे यह कहा।",
+   "en": "Having reflected again and again on the histories, the Puranas, the Vedas and the shastras, and drawn out their essence, Vyasa told this to me."
+  },
+  {
+   "n": 48,
+   "sa": "एतच्छ्रुत्वा ह्येकवारं भवेत्पापं हि भस्मसात् ।\nअभक्तो भक्तिमाप्नोति भक्तस्य भक्तिवर्धनम् ॥",
+   "hi": "इसे एक बार सुनने से पाप भस्म हो जाता है; अभक्त भक्ति पाता है, और भक्त की भक्ति बढ़ती है।",
+   "en": "Hearing it even once turns sin to ashes; one without devotion gains it, and the devotee's devotion grows."
+  },
+  {
+   "n": 49,
+   "sa": "पुनः श्रुते च सद्भक्तिर्मुक्तिः स्याच्च श्रुतेः पुनः ।\nतस्मात्पुनः पुनः श्राव्यं भुक्तिमुक्तिफलेप्सुभिः ॥",
+   "hi": "फिर सुनने से सच्ची भक्ति होती है, और फिर सुनने से मुक्ति; इसलिए भोग और मोक्ष का फल चाहने वालों को इसे बार-बार सुनना चाहिए।",
+   "en": "Hearing it again brings true devotion, and hearing it yet again brings liberation; so those who seek enjoyment and liberation should hear it again and again."
+  },
+  {
+   "n": 50,
+   "sa": "आवृत्तयः पञ्च कार्याः समुद्दिश्य फलं परम् ।\nतत्प्राप्नोति न सन्देहो व्यासस्य वचनं त्विदम् ॥",
+   "hi": "परम फल के उद्देश्य से इसकी पाँच आवृत्तियाँ करनी चाहिए; (मनुष्य) वह पाता है, इसमें संदेह नहीं; यह व्यास का वचन है।",
+   "en": "For the highest fruit it should be recited five times; one surely gains it, without doubt; this is the word of Vyasa."
+  },
+  {
+   "n": 51,
+   "sa": "न दुर्लभं हि तस्यैव येनेदं श्रुतमुत्तमम् ।\nपञ्चकृत्वस्तदावृत्त्या लभ्यते शिवदर्शनम् ॥",
+   "hi": "जिसने यह उत्तम (ज्ञान) सुना, उसके लिए कुछ भी दुर्लभ नहीं; पाँच बार इसकी आवृत्ति से शिव के दर्शन मिलते हैं।",
+   "en": "For one who has heard this excellent teaching, nothing is out of reach; by repeating it five times one gains the sight of Shiva."
+  },
+  {
+   "n": 52,
+   "sa": "पुरातनाश्च राजानो विप्रा वैश्याश्च सत्तमाः ।\nइदं श्रुत्वा पञ्चकृत्वो धिया सिद्धिं परां गताः ॥",
+   "hi": "प्राचीन राजा, ब्राह्मण और श्रेष्ठ वैश्य इसे पाँच बार बुद्धि से सुनकर परम सिद्धि को गए।",
+   "en": "Kings of old, Brahmins and excellent merchants, having heard this five times with understanding, reached the highest success."
+  },
+  {
+   "n": 53,
+   "sa": "श्रोष्यत्यद्यापि यश्चेदं मानवो भक्तितत्परः ।\nविज्ञानं शिवसंज्ञं वै भुक्तिं मुक्तिं लभेच्च सः ॥",
+   "hi": "आज भी जो भक्ति में लगा मनुष्य इसे सुनेगा, वह शिव नाम का विज्ञान, भोग और मुक्ति पाएगा।",
+   "en": "Even today, whoever devoted to Shiva hears this will gain the knowledge called Shiva, and enjoyment and liberation."
+  },
+  {
+   "n": 54,
+   "sa": "इति तद्वचनं श्रुत्वा परमानन्दमागताः ।\nसमानर्चुश्च ते सूतं नानावस्तुभिरादरात् ॥",
+   "hi": "उनका यह वचन सुनकर परम आनंदित हुए (ऋषियों ने) नाना वस्तुओं से आदर से सूत की पूजा की।",
+   "en": "Hearing these words, the seers, filled with the highest joy, honoured Suta with many gifts.",
+   "speaker_sa": "व्यास उवाच",
+   "speaker_hi": "व्यास ने कहा",
+   "speaker_en": "Vyasa said"
+  },
+  {
+   "n": 55,
+   "sa": "नमस्कारैः स्तवैश्चैव स्वस्तिवाचनपूर्वकम् ।\nआशीर्भिर्वर्धयामासुः सन्तुष्टाश्छिन्नसंशयाः ॥",
+   "hi": "प्रणाम, स्तुति और स्वस्तिवाचन सहित, संतुष्ट और संशयरहित होकर उन्होंने आशीर्वादों से उन्हें बढ़ाया।",
+   "en": "With bows, hymns of praise and the recitation of blessings, content and freed of doubt, they honoured him with their good wishes."
+  },
+  {
+   "n": 56,
+   "sa": "परस्परं च सन्तुष्टाः सूतस्ते च सुबुद्धयः ।\nशम्भुं देवं परं मत्वा नमन्ति स्म भजन्ति च ॥",
+   "hi": "सूत और वे बुद्धिमान (ऋषि) एक-दूसरे से संतुष्ट होकर शम्भु देव को परम मानकर नमस्कार और भजन करने लगे।",
+   "en": "Suta and those wise seers, pleased with one another, held the god Shambhu to be supreme and bowed to him and worshipped him."
+  },
+  {
+   "n": 57,
+   "sa": "एतच्छिवसुविज्ञानं शिवस्यातिप्रियं महत् ।\nभुक्तिमुक्तिप्रदं दिव्यं शिवभक्तिविवर्धनम् ॥",
+   "hi": "यह शिव का उत्तम विज्ञान शिव को अत्यंत प्रिय, महान, भोग-मोक्ष देने वाला, दिव्य और शिव-भक्ति बढ़ाने वाला है।",
+   "en": "This fine knowledge of Shiva is great and most dear to Shiva; it is divine, grants enjoyment and liberation, and increases devotion to Shiva."
+  },
+  {
+   "n": 58,
+   "sa": "इयं हि संहिता पुण्या कोटिरुद्राह्वया परा ।\nचतुर्थी शिवपुराणस्य कथिता मे मुदावहा ॥",
+   "hi": "कोटिरुद्र नाम की यह पवित्र, श्रेष्ठ, शिव पुराण की चौथी संहिता मैंने आनंद देने वाली (रूप में) कही।",
+   "en": "This holy and supreme collection named Kotirudra, the fourth of the Shiva Purana, I have told you, a source of delight."
+  },
+  {
+   "n": 59,
+   "sa": "एतां यः श‍ृणुयाद्भक्त्या श्रावयेद्वा समाहितः ।\nस भुक्त्वेहाखिलान्भोगानन्ते परगतिं लभेत् ॥",
+   "hi": "जो इसे भक्ति से सुनता है या एकाग्र होकर सुनाता है, वह यहाँ सब भोग भोगकर अंत में परम गति पाता है।",
+   "en": "Whoever hears it with devotion, or tells it to others with a focused mind, enjoys every pleasure here and at the end reaches the highest state."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
