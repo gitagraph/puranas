@@ -1,0 +1,363 @@
+{
+ "chapter": 6,
+ "title_sa": "पापभेदवर्णनम्",
+ "title_hi": "पापों के भेद",
+ "title_en": "The Kinds of Sin",
+ "summary_hi": "सनत्कुमार उपपातकों और नरक ले जाने वाले अनेक कर्मों की सूची देते हैं: ब्राह्मण का धन हरना, अहंकार, दंभ, कृतघ्नता, पराई स्त्री, बड़े भाई से पहले विवाह, आश्रमों और वृक्षों का नाश, स्त्री-धन पर जीना, विष और अभिचार, नास्तिकता, अनुचित समय और स्थान में मैथुन, गायों और बैलों पर क्रूरता, अतिथि और दीनों की उपेक्षा, छोटी-से-छोटी चोरी, अन्यायी राजा और उसका दान लेने वाले ब्राह्मण। ऐसे पापी मरकर यम के दूतों द्वारा यमलोक ले जाए जाते हैं; छिपे पापियों के शासक धर्मराज हैं। इसलिए किए हुए पाप का प्रायश्चित्त करना चाहिए, क्योंकि बिना भोगे वह करोड़ों कल्पों में भी नष्ट नहीं होता।",
+ "summary_en": "Sanatkumara lists the lesser sins and the many deeds that lead to hell: stealing from Brahmins, arrogance, hypocrisy, ingratitude, adultery, marrying before an elder brother, destroying hermitages and trees, living off a wife's property, poisoning and black magic, unbelief, union at forbidden times and places, cruelty to cows and oxen, neglect of guests and the needy, even the smallest theft, an unjust king and Brahmins who accept his gifts. Such sinners are dragged after death by Yama's messengers to Yama's world; Dharmaraja is the ruler of hidden sinners. So one should atone for sins committed, for without being lived out they do not wear away even in billions of aeons.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "द्विजद्रव्यापहरणमपि दायव्यतिक्रमः ।\nअतिमानोऽतिकोपश्च दाम्भिकत्वं कृतघ्नता ॥",
+   "hi": "ब्राह्मण का धन हरना, उत्तराधिकार का उल्लंघन, अत्यधिक अभिमान, अत्यधिक क्रोध, दंभ, कृतघ्नता,",
+   "en": "Stealing a Brahmin's property, violating inheritance, excessive pride, excessive anger, hypocrisy, ingratitude,",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 2,
+   "sa": "अत्यन्तविषयासक्तिः कार्पण्यं साधुमत्सरम् ।\nपरदाराभिगमनं साधुकन्यासु दूषणम् ॥",
+   "hi": "विषयों में अत्यधिक आसक्ति, कंजूसी, सज्जनों से ईर्ष्या, पराई स्त्री के पास जाना, सज्जनों की कन्याओं को दूषित करना,",
+   "en": "excessive attachment to pleasures, miserliness, envy of the good, going to another's wife, defiling the daughters of good people,"
+  },
+  {
+   "n": 3,
+   "sa": "परिवित्तिः परिवेत्ता यया च परिविद्यते ।\nतयोर्दानं च कन्यायास्तयोरेव च याजनम् ॥",
+   "hi": "बड़े भाई से पहले विवाह करने वाला, (वह छोटा भाई) और जिस कन्या से (ऐसा) विवाह हो, उन दोनों को कन्या देना और उनका यज्ञ कराना,",
+   "en": "the elder brother passed over in marriage, the younger who marries first, the bride through whom this happens, giving a daughter to them and officiating at their rites,"
+  },
+  {
+   "n": 4,
+   "sa": "शिवाश्रमतरूणां च पुष्पारामविनाशनम् ।\nयः पीडामाश्रमस्थानामाचरेदल्पिकामपि ॥",
+   "hi": "शिव के आश्रम के वृक्षों और फूलों के बगीचों का नाश; और जो आश्रम में रहने वालों को थोड़ी भी पीड़ा देता है,",
+   "en": "destroying the trees and flower gardens of Shiva's hermitages; and whoever causes even slight pain to those who live in hermitages,"
+  },
+  {
+   "n": 5,
+   "sa": "सभृत्यपरिवारस्य पशुधान्यधनस्य च ।\nकुप्यधान्यपशुस्तेयमपां व्यापावनं तथा ॥",
+   "hi": "सेवकों और परिवार की, पशु, धान्य और धन की, धातु, धान्य और पशुओं की चोरी, और जल को दूषित करना,",
+   "en": "stealing servants and household, cattle, grain and wealth, stealing base metals, grain and animals, and fouling water,"
+  },
+  {
+   "n": 6,
+   "sa": "यज्ञारामतडागानां दारापत्यस्य विक्रयम् ।\nतीर्थयात्रोपवासानां व्रतोपनयकर्मिणाम् ॥",
+   "hi": "यज्ञ (भूमि), बगीचों, तालाबों, पत्नी और संतान को बेचना; तीर्थयात्रा, उपवास, व्रत और उपनयन करने वालों के,",
+   "en": "selling sacrificial grounds, gardens, ponds, one's wife and children; living off the property of women"
+  },
+  {
+   "n": 7,
+   "sa": "स्त्रीधनान्युपजीवन्ति स्त्रीभिरत्यन्तनिर्जिताः ।\nअरक्षणं च नारीणां मायया स्त्रीनिषेवणम् ॥",
+   "hi": "स्त्री-धन पर जो जीते हैं, स्त्रियों से पूरी तरह जीते हुए; स्त्रियों की रक्षा न करना, छल से स्त्री का सेवन,",
+   "en": "of those on pilgrimage, fasting, keeping vows or undergoing initiation, being wholly ruled by women; failing to protect women, enjoying a woman by deceit,"
+  },
+  {
+   "n": 8,
+   "sa": "कालागताप्रदानं च धान्यवृद्ध्युपसेवनम् ।\nनिन्दिताच्च धनादानं पण्यानां कूटजीवनम् ॥",
+   "hi": "समय पर (ऋण आदि) न लौटाना, अनाज के ब्याज पर जीना, निंदित (व्यक्ति) से धन लेना, व्यापार में छल से जीना,",
+   "en": "not repaying what is due on time, living on interest from grain, taking money from the disgraced, living by cheating in trade,"
+  },
+  {
+   "n": 9,
+   "sa": "विषमारणमन्त्राणां सततं वृषवाहनम् ।\nउच्चाटनाभिचारं च धान्यादानं भिषक्क्रिया ॥",
+   "hi": "विष और मारण-मंत्रों का (प्रयोग), सदा बैल से (हल) चलवाना, उच्चाटन और अभिचार, अनाज लेना, (अनधिकृत) चिकित्सा,",
+   "en": "using poison and killing spells, constantly working oxen, magic to drive others away and hostile sorcery, taking grain, practising medicine for gain,"
+  },
+  {
+   "n": 10,
+   "sa": "जिह्वाकामोपभोगार्थं यस्यारम्भः सुकर्मसु ।\nमूलेनाध्यापको नित्यं वेदज्ञानादिकं च यत् ॥",
+   "hi": "जिसका सत्कर्मों में आरंभ जीभ और काम के भोग के लिए हो, जो सदा मूल्य लेकर वेद-ज्ञान आदि पढ़ाता है,",
+   "en": "one who begins good works only to gratify tongue and lust, one who always instructs others in the Veda and other sacred knowledge for payment,"
+  },
+  {
+   "n": 11,
+   "sa": "ब्राह्म्यादिव्रतसन्त्यागश्चान्याचारनिषेवणम् ।\nअसच्छास्त्राधिगमनं शुष्कतर्कावलम्बनम् ॥",
+   "hi": "ब्राह्म आदि व्रतों का त्याग, दूसरों के आचार का पालन, बुरे शास्त्रों का अध्ययन, सूखे तर्क का सहारा,",
+   "en": "abandoning the vows of a Brahmin and the like, following others' ways, studying false scriptures, relying on dry argument,"
+  },
+  {
+   "n": 12,
+   "sa": "देवाग्निगुरुसाधूनां निन्दा या ब्राह्मणस्य च ।\nप्रत्यक्षं वा परोक्षं वा राज्ञां मण्डलिनामपि ॥",
+   "hi": "देवता, अग्नि, गुरु, साधु, ब्राह्मण, राजाओं और मंडल-अधिपतियों की प्रत्यक्ष या परोक्ष निंदा,",
+   "en": "reviling gods, the sacred fire, teachers, holy men, Brahmins, kings and governors, to their face or behind their backs,"
+  },
+  {
+   "n": 13,
+   "sa": "उत्सन्नपितृदेवेज्याः स्वकर्मत्यागिनश्च ये ।\nदुःशीला नास्तिकाः पापाः सदा वासत्यवादिनः ॥",
+   "hi": "जिन्होंने पितरों और देवताओं का यजन छोड़ दिया, जो अपना कर्म त्यागते हैं, दुष्ट शील वाले, नास्तिक, पापी और सदा झूठ बोलने वाले,",
+   "en": "those who have abandoned worship of ancestors and gods, who forsake their own duties, the ill-behaved, unbelievers, sinners and habitual liars,"
+  },
+  {
+   "n": 14,
+   "sa": "पर्वकाले दिवा वाप्सु वियोनौ पशुयोनिषु ।\nरजस्वलाया योनौ च मैथुनं यः समाचरेत् ॥",
+   "hi": "जो पर्व के समय, दिन में, जल में, अनुचित योनि में, पशु-योनि में और रजस्वला से मैथुन करता है,",
+   "en": "one who has intercourse on holy days, by day, in water, in an unnatural way, with animals, or with a woman in her period,"
+  },
+  {
+   "n": 15,
+   "sa": "स्त्रीपुत्रमित्रसम्प्राप्ते आशाच्छेदकराश्च ये ।\nजनस्याप्रियवक्तारः क्रूराः समयभेदिनः ॥",
+   "hi": "जो पत्नी, पुत्र और मित्र के आने पर उनकी आशा तोड़ते हैं, लोगों से अप्रिय बोलने वाले, क्रूर, वचन तोड़ने वाले,",
+   "en": "those who dash the hopes of wife, son or friend when they come asking, who speak unkindly to people, the cruel, the breakers of agreements,"
+  },
+  {
+   "n": 16,
+   "sa": "भेत्ता तडागकूपानां विक्रतारो रसस्य च ।\nएकपङ्क्तिस्थितानां च पाकभेदं करोति यः ॥",
+   "hi": "तालाबों और कुओं को तोड़ने वाला, रस बेचने वाला, और जो एक पंक्ति में बैठे लोगों को भोजन में भेद करता है,",
+   "en": "one who breaches ponds and wells, one who sells essences, and one who serves different food to people seated in the same row:"
+  },
+  {
+   "n": 17,
+   "sa": "इत्येतैः स्त्रीनराः पापैरुपपातकिनः स्मृताः ।\nयुक्ता एभिस्तथान्येऽपि श‍ृणु तांस्तु ब्रवीमि ते ॥",
+   "hi": "इन पापों से स्त्री-पुरुष उपपातकी माने गए हैं; इनसे युक्त दूसरे भी हैं; उन्हें सुनो, मैं तुमसे कहता हूँ।",
+   "en": "by these sins women and men are counted lesser sinners; there are others too joined to them; hear them, and I will tell you."
+  },
+  {
+   "n": 18,
+   "sa": "ये गोब्राह्मणकन्यानां स्वामिमित्रतपस्विनाम् ।\nविनाशयन्ति कार्याणि ते नरा नारकाः स्मृताः ॥",
+   "hi": "जो गाय, ब्राह्मण, कन्या, स्वामी, मित्र और तपस्वी के कार्य बिगाड़ते हैं, वे मनुष्य नरकगामी माने गए हैं।",
+   "en": "Those who ruin the affairs of cows, Brahmins, maidens, masters, friends and ascetics are held to be bound for hell."
+  },
+  {
+   "n": 19,
+   "sa": "परस्त्रियाभितप्यन्ते ये परद्रव्यसूचकाः ।\nपरद्रव्यहरा नित्यं तौलमिथ्यानुसारकाः ॥",
+   "hi": "जो पराई स्त्री के लिए तपते हैं, दूसरों के धन की चुगली करते हैं, सदा पराया धन हरते हैं और झूठी तौल रखते हैं,",
+   "en": "those who burn for another's wife, who point out others' wealth to thieves, who always steal what belongs to others and use false weights,"
+  },
+  {
+   "n": 20,
+   "sa": "द्विजदुःखकरा ये च प्रहारं चोद्धरन्ति ये ।\nसेवन्ते तु द्विजाः शूद्रां सुरां बध्नन्ति कामतः ॥",
+   "hi": "जो ब्राह्मणों को दुःख देते हैं और उन पर प्रहार करते हैं, जो द्विज शूद्र स्त्री का सेवन करते हैं और इच्छा से मदिरा बनाते हैं,",
+   "en": "those who cause Brahmins pain and raise their hands against them, twice-born men who consort with Shudra women and brew liquor at will,"
+  },
+  {
+   "n": 21,
+   "sa": "ये पापनिरताः क्रूराः येऽपि हिंसाप्रिया नराः ।\nवृत्त्यर्थं येऽपि कुर्वन्ति दानयज्ञादिकाः क्रियाः ॥",
+   "hi": "जो पाप में लगे, क्रूर और हिंसा-प्रिय मनुष्य हैं, और जो जीविका के लिए दान, यज्ञ आदि क्रियाएँ करते हैं,",
+   "en": "those men who are given to sin, cruel and fond of violence, and those who perform gifts, sacrifices and other rites only for a living,"
+  },
+  {
+   "n": 22,
+   "sa": "गोष्ठाग्निजलरथ्यासु तरुच्छायानगेषु च ।\nत्यजन्ति ये पुरीषाद्यानारामायतनेषु च ॥",
+   "hi": "जो गोशाला, अग्नि, जल, सड़क, वृक्षों की छाया, पर्वतों, बगीचों और मंदिरों में मल आदि त्यागते हैं,",
+   "en": "those who leave their filth in cowsheds, near fires, in water, on roads, in the shade of trees, on hills, in gardens and in temples,"
+  },
+  {
+   "n": 23,
+   "sa": "लज्जाश्रमप्रासादेषु मद्यपानरताश्च ये ।\nकृतकेलिभुजङ्गाश्च रन्ध्रान्वेषणतत्पराः ॥",
+   "hi": "जो लज्जा के स्थानों, आश्रमों और महलों में मदिरा-पान में लगे रहते हैं, (दूसरों के साथ) क्रीड़ा करने वाले लंपट और (दूसरों के) छिद्र खोजने में लगे,",
+   "en": "those given to drinking in places of modesty, in hermitages and in palaces, the dissolute who sport with others' women, ever searching for others' faults,"
+  },
+  {
+   "n": 24,
+   "sa": "वंशेष्टकाशिलाकाष्ठैः श‍ृङ्गैः शङ्कुभिरेव च ।\nये मार्गमनुरुन्धन्ति परसीमां हरन्ति ये ॥",
+   "hi": "जो बाँस, ईंट, पत्थर, लकड़ी, सींग और खूँटियों से मार्ग रोकते हैं, और जो दूसरों की सीमा हड़पते हैं,",
+   "en": "those who block roads with bamboo, bricks, stones, wood, horns and stakes, and those who seize others' boundaries,"
+  },
+  {
+   "n": 25,
+   "sa": "कूटशासनकर्तारः कूटकर्मक्रियारताः ।\nकूटपाकान्नवस्त्राणां कूटसंव्यवहारिणः ॥",
+   "hi": "झूठे शासन-पत्र बनाने वाले, झूठे कर्म में लगे, खाना, अन्न और वस्त्र में मिलावट करने वाले और छल से व्यवहार करने वाले,",
+   "en": "forgers of royal decrees, those engaged in fraudulent dealings, those who adulterate cooked food, grain and cloth, and those who trade dishonestly,"
+  },
+  {
+   "n": 26,
+   "sa": "धनुषः शस्त्रशल्यानां कर्ता यः क्रयविक्रयी ।\nनिर्दयोऽतीव भृत्येषु पशूनां दमनश्च यः ॥",
+   "hi": "जो धनुष, शस्त्र और बाण बनाता और खरीदता-बेचता है, जो सेवकों पर अत्यंत निर्दय है और पशुओं को (क्रूरता से) दबाता है,",
+   "en": "one who makes and trades in bows, weapons and arrows, who is utterly merciless to servants and cruel in breaking animals,"
+  },
+  {
+   "n": 27,
+   "sa": "मिथ्या प्रवदतो वाच आकर्णयति यः शनैः ।\nस्वामिमित्रगुरुद्रोही मायावी चपलः शठः ॥",
+   "hi": "जो झूठ बोलने वालों की बात धीरे-धीरे (चाव से) सुनता है, स्वामी, मित्र और गुरु से द्रोह करने वाला, मायावी, चपल और शठ,",
+   "en": "one who listens eagerly to the words of liars, the betrayer of master, friend and teacher, the deceiver, the fickle, the crooked,"
+  },
+  {
+   "n": 28,
+   "sa": "ये भार्यापुत्रमित्राणि बालवृद्धकृशातुरान् ।\nभृत्यानतिथिबन्धूंश्च त्यक्त्वाश्नन्ति बुभुक्षितान् ॥",
+   "hi": "जो भूखे पत्नी, पुत्र, मित्र, बालक, वृद्ध, दुर्बल, रोगी, सेवक, अतिथि और बंधुओं को छोड़कर (स्वयं) खाते हैं,",
+   "en": "those who eat while leaving hungry their wife, sons, friends, children, the old, the weak, the sick, servants, guests and kin,"
+  },
+  {
+   "n": 29,
+   "sa": "यः स्वयं मिष्टमश्नाति विप्रेभ्यो न प्रयच्छति ।\nवृथापाकः स विज्ञेयो ब्रह्मवादिषु गर्हितः ॥",
+   "hi": "जो स्वयं मीठा खाता है और ब्राह्मणों को नहीं देता, उसे व्यर्थ पकाने वाला जानना चाहिए; ब्रह्मवादियों में वह निंदित है।",
+   "en": "one who eats sweets himself and gives none to Brahmins should be known as one who cooks in vain; he is despised among those who speak of Brahman."
+  },
+  {
+   "n": 30,
+   "sa": "नियमान् स्वयमादाय ये त्यजन्त्यजितेन्द्रियाः ।\nप्रव्रज्यावासिता ये च हरस्यास्यप्रभेदकाः ॥",
+   "hi": "अजितेंद्रिय जो स्वयं नियम लेकर छोड़ देते हैं, जो संन्यास (के वेश) में रहते हैं, और जो हर (की उपासना) को तोड़ते हैं,",
+   "en": "those without self-control who take up vows and then abandon them, those who wear the renunciant's garb falsely, and those who disparage Hara,"
+  },
+  {
+   "n": 31,
+   "sa": "ये ताडयन्ति गां क्रूरा दमयन्ते मुहुर्मुहुः ।\nदुर्बलान्ये न पुष्णन्ति सततं ये त्यजन्ति च ॥",
+   "hi": "जो क्रूर गाय को मारते हैं और बार-बार दबाते हैं, जो दुर्बल (पशुओं) का पोषण नहीं करते और सदा उन्हें छोड़ देते हैं,",
+   "en": "the cruel who beat a cow and break her again and again, who do not feed weak animals and always abandon them,"
+  },
+  {
+   "n": 32,
+   "sa": "पीडयन्त्यतिभारेणासहन्तं वाहयन्ति च ।\nयोजयन्त्यकृताहारान्न विमुञ्चन्ति संयतान् ॥",
+   "hi": "जो अत्यधिक भार से पीड़ा देते हैं, न सह सकने वाले से (भार) ढुलवाते हैं, भूखे (पशु) को जोतते हैं और बँधे को नहीं छोड़ते,",
+   "en": "who torment them with heavy loads, make those that cannot bear it carry burdens, yoke them unfed and do not release them when tied,"
+  },
+  {
+   "n": 33,
+   "sa": "ये भारक्षतरोगार्तान् गोवृषांश्च क्षुधातुरान् ।\nन पालयन्ति यत्नेन गोघ्नास्ते नारकाः स्मृताः ॥",
+   "hi": "जो भार और घावों से पीड़ित, रोगी और भूखी गायों और बैलों का यत्न से पालन नहीं करते, वे गो-हत्यारे और नरकगामी माने गए हैं।",
+   "en": "those who do not carefully tend cows and oxen hurt by loads and wounds, sick or starving, are held to be cow-killers bound for hell."
+  },
+  {
+   "n": 34,
+   "sa": "वृषाणां वृषणान्ये च पापिष्ठा गालयन्ति च ।\nवाहयन्ति च गां वन्ध्यां महानारकिनो नराः ॥",
+   "hi": "जो पापी बैलों के अंडकोष गलाते (बधिया करते) हैं और बाँझ गाय से (भार) ढुलवाते हैं, वे मनुष्य महानरकी हैं।",
+   "en": "those sinners who crush the testicles of bulls and work a barren cow are bound for the great hells."
+  },
+  {
+   "n": 35,
+   "sa": "आशया समनुप्राप्तान् क्षुत्तृष्णाश्रमकर्शितान् ।\nअतिथींश्च तथानाथान् स्वतन्त्रान् गृहमागतान् ॥",
+   "hi": "आशा से आए, भूख, प्यास और थकान से दुर्बल अतिथियों और अनाथों को, घर आए स्वतंत्र लोगों को,",
+   "en": "Guests who come full of hope, worn out by hunger, thirst and fatigue, the helpless, free folk who come to one's door,"
+  },
+  {
+   "n": 36,
+   "sa": "अन्नाभिलाषान् दीनान्वा बालवृद्धकृशातुरान् ।\nनानुकम्पन्ति ये मूढास्ते यान्ति नरकार्णवम् ॥",
+   "hi": "अन्न की इच्छा वाले दीनों, बालकों, वृद्धों, दुर्बलों और रोगियों पर जो मूढ़ दया नहीं करते, वे नरक-सागर में जाते हैं।",
+   "en": "the wretched who long for food, children, the old, the weak and the sick: those fools who show them no pity go to the ocean of hell."
+  },
+  {
+   "n": 37,
+   "sa": "गृहेष्वर्था निवर्तन्ते श्मशानादपि बान्धवाः ।\nसुकृतं दुष्कृतं चैव गच्छन्तमनुगच्छति ॥",
+   "hi": "धन घर में ही रह जाता है, बंधु श्मशान से लौट आते हैं; केवल पुण्य और पाप जाने वाले के पीछे जाते हैं।",
+   "en": "Wealth stays behind in the house, kinsmen turn back from the cremation ground; only one's good and bad deeds follow one who departs."
+  },
+  {
+   "n": 38,
+   "sa": "अजाविको माहिषिकः सामुद्रो वृषलीपतिः ।\nशूद्रवत्क्षत्रवृत्तिश्च नारकी स्याद् द्विजाधमः ॥",
+   "hi": "बकरी-भेड़ पालने वाला, भैंस पालने वाला, समुद्र-यात्री, शूद्र स्त्री का पति, और शूद्र की भाँति क्षत्रिय-वृत्ति वाला अधम द्विज नरकगामी होता है।",
+   "en": "A twice-born man who herds goats and sheep or buffaloes, who goes to sea, who is husband to a Shudra woman, or who lives like a Shudra by a warrior's trade, is a degraded man bound for hell."
+  },
+  {
+   "n": 39,
+   "sa": "शिल्पिनः कारवो वैद्या हेमकारा नृपध्वजाः ।\nभृतकाः कूटसंयुक्ताः सर्वे ते नारकाः स्मृताः ॥",
+   "hi": "शिल्पी, कारीगर, वैद्य, सुनार, राजा के ध्वजवाहक, और छल से युक्त सेवक, ये सब नरकगामी माने गए हैं।",
+   "en": "Craftsmen, artisans, physicians, goldsmiths, royal standard-bearers and servants given to fraud are all held to be bound for hell, when dishonest."
+  },
+  {
+   "n": 40,
+   "sa": "यश्चोचितमतिक्रम्य स्वेच्छयैवाहरेत्करम् ।\nनरके पच्यते सोऽपि योऽपि दण्डरुचिर्नरः ॥",
+   "hi": "जो उचित (कर) से अधिक अपनी इच्छा से कर वसूलता है, और जो दंड देने में रुचि रखता है, वह मनुष्य भी नरक में पकता है।",
+   "en": "One who exceeds the proper tax and collects it at will, and one who delights in punishing, is cooked in hell too."
+  },
+  {
+   "n": 41,
+   "sa": "उत्कोचकै रुचिक्रीतैस्तस्करैश्च प्रपीड्यते ।\nयस्य राज्ञः प्रजा राष्ट्रे पच्यते नरकेषु सः ॥",
+   "hi": "जिस राजा के राज्य में प्रजा घूसखोरों, बिके हुए (अधिकारियों) और चोरों से पीड़ित होती है, वह नरकों में पकता है।",
+   "en": "The king in whose realm the people are oppressed by bribe-takers, corrupt officials and thieves is cooked in the hells."
+  },
+  {
+   "n": 42,
+   "sa": "ये द्विजाः परिगृह्णन्ति नृपस्यान्यायवर्तिनः ।\nते प्रयान्ति तु घोरेषु नरकेषु न संशयः ॥",
+   "hi": "जो ब्राह्मण अन्याय में चलने वाले राजा का (दान) ग्रहण करते हैं, वे निःसंदेह घोर नरकों में जाते हैं।",
+   "en": "Brahmins who accept gifts from a king who acts unjustly surely go to terrible hells."
+  },
+  {
+   "n": 43,
+   "sa": "अन्यायात्समुपादाय द्विजेभ्यो यः प्रयच्छति ।\nप्रजाभ्यः पच्यते सोऽपि नरकेषु नृपो यथा ॥",
+   "hi": "जो (राजा) प्रजा से अन्याय से लेकर ब्राह्मणों को देता है, वह भी राजा की तरह नरकों में पकता है।",
+   "en": "A king who takes from his people unjustly and gives it to Brahmins is likewise cooked in the hells."
+  },
+  {
+   "n": 44,
+   "sa": "पारदारिकचौराणां चण्डानां विद्यते त्वघम् ।\nपरदाररतस्यापि राज्ञो भवति नित्यशः ॥",
+   "hi": "परस्त्रीगामी, चोर और क्रूर लोगों का जो पाप है, वह (उन्हें दंड न देने वाले) राजा को सदा लगता है, और परस्त्री-रत (राजा) को भी।",
+   "en": "The sin of adulterers, thieves and the violent falls always on the king who does not punish them, and on a king who himself pursues others' wives."
+  },
+  {
+   "n": 45,
+   "sa": "अचौरं चौरवत्पश्येच्चौरं वाचौररूपिणम् ।\nअविचार्य नृपस्तस्माद् घातयन्नरकं व्रजेत् ॥",
+   "hi": "जो राजा बिना विचारे निर्दोष को चोर और चोर को निर्दोष देखकर (निर्दोष को) मरवाता है, वह नरक जाता है।",
+   "en": "A king who, without proper inquiry, takes the innocent for a thief and the thief for innocent, and has the innocent put to death, goes to hell."
+  },
+  {
+   "n": 46,
+   "sa": "घृततैलान्नपानानि मधुमांससुरासवम् ।\nगुडेक्षुशाकदुग्धानि दधिमूलफलानि च ॥",
+   "hi": "घी, तेल, अन्न, पेय, मधु, मांस, सुरा, आसव, गुड़, ईख, शाक, दूध, दही, मूल और फल,",
+   "en": "Ghee, oil, food, drink, honey, meat, liquor and spirits, jaggery, sugarcane, vegetables, milk, curd, roots and fruits,"
+  },
+  {
+   "n": 47,
+   "sa": "तृणं काष्ठं पत्रपुष्पमौषधं चात्मभोजनम् ।\nउपानच्छत्रशकटमासनं च कमण्डलुम् ॥",
+   "hi": "घास, लकड़ी, पत्ते, फूल, औषधि, अपना भोजन, जूते, छाता, गाड़ी, आसन और कमंडलु,",
+   "en": "grass, wood, leaves, flowers, medicines, one's own food, shoes, umbrellas, carts, seats and water pots,"
+  },
+  {
+   "n": 48,
+   "sa": "ताम्रसीसत्रपुः शस्त्रं शङ्खाद्यं च जलोद्भवम् ।\nवाद्यं च वैणवं चान्यद्गृहोपस्करणानि च ॥",
+   "hi": "ताँबा, सीसा, राँगा, शस्त्र, शंख आदि जल से उत्पन्न (वस्तुएँ), बाँसुरी आदि वाद्य और घर की दूसरी सामग्रियाँ,",
+   "en": "copper, lead, tin, weapons, conches and other things born of water, flutes and other instruments, and other household goods,"
+  },
+  {
+   "n": 49,
+   "sa": "और्ण्णकार्पासकौशेयपट्टसूत्रोद्भवानि च ।\nस्थूलसूक्ष्माणि वस्त्राणि ये लोभाद्धि हरन्ति च ॥",
+   "hi": "ऊन, कपास, रेशम, पट्ट और सूत से बने मोटे और महीन वस्त्र, जो लोभ से हरते हैं,",
+   "en": "garments coarse and fine of wool, cotton, silk and thread: those who steal these out of greed,"
+  },
+  {
+   "n": 50,
+   "sa": "एवमादीनि चान्यानि द्रव्याणि विविधानि च ।\nनरकेषु ध्रुवं यान्ति चापहृत्याल्पकानि च ॥",
+   "hi": "ऐसी और दूसरी नाना वस्तुएँ, थोड़ी भी हरकर, (मनुष्य) निश्चय ही नरकों में जाते हैं।",
+   "en": "and other things of every kind like these, stealing even a little of them, surely go to the hells."
+  },
+  {
+   "n": 51,
+   "sa": "तद्वा यद्वा परद्रव्यमपि सर्षपमात्रकम् ।\nअपहृत्य नरा यान्ति नरकं नात्र संशयः ॥",
+   "hi": "यह हो या वह, सरसों भर भी पराया धन हरकर मनुष्य नरक जाते हैं, इसमें संशय नहीं।",
+   "en": "Whatever it may be, stealing another's property even the size of a mustard seed, people go to hell, without doubt."
+  },
+  {
+   "n": 52,
+   "sa": "एवमाद्यैर्नरः पापैरुत्क्रान्तिसमनन्तरम् ।\nशरीरयातनार्थाय सर्वाकारमवाप्नुयात् ॥",
+   "hi": "ऐसे पापों से मनुष्य प्राण निकलने के तुरंत बाद शरीर की यातना के लिए सब प्रकार का (शरीर) पाता है।",
+   "en": "Through such sins, right after the breath departs, a person receives a body of every kind in order to suffer torment."
+  },
+  {
+   "n": 53,
+   "sa": "यमलोकं व्रजन्त्येते शरीरेण यमाज्ञया ।\nयमदूतैर्महाघोरैर्नीयमानाः सुदुःखिताः ॥",
+   "hi": "यम की आज्ञा से अत्यंत भयानक यमदूतों द्वारा ले जाए जाते हुए, अत्यंत दुःखी ये शरीर से यमलोक जाते हैं।",
+   "en": "At Yama's command, dragged off by Yama's most terrible messengers, in deep misery, they go in that body to Yama's world."
+  },
+  {
+   "n": 54,
+   "sa": "देवतिर्यङ्मनुष्याणामधर्मनिरतात्मनाम् ।\nधर्मराजः स्मृतः शास्ता सुघोरैर्विविधैर्वधैः ॥",
+   "hi": "अधर्म में लगे देवता, पशु-पक्षी और मनुष्यों के शासक धर्मराज माने गए हैं, जो नाना भयानक दंडों से (दंड देते हैं)।",
+   "en": "Dharmaraja is held to be the ruler of gods, beasts and humans given to unrighteousness, punishing them with many terrible penalties."
+  },
+  {
+   "n": 55,
+   "sa": "नियमाचारयुक्तानां प्रमादात्स्खलितात्मनाम् ।\nप्रायश्चित्तैर्गुरुः शास्ता न बुधैरिष्यते यमः ॥",
+   "hi": "नियम और आचार से युक्त जो प्रमाद से फिसल गए हैं, उनके शासक प्रायश्चित्तों द्वारा गुरु हैं; ज्ञानी (उनके लिए) यम को नहीं मानते।",
+   "en": "For those who keep rule and right conduct but slip through carelessness, the teacher is the ruler, through penances; the wise do not hold Yama to be their judge."
+  },
+  {
+   "n": 56,
+   "sa": "पारदारिकचौराणामन्यायव्यवहारिणाम् ।\nनृपतिः शासकः प्रोक्तः प्रच्छन्नानां स धर्म्मराट् ॥",
+   "hi": "परस्त्रीगामी, चोर और अन्याय से व्यवहार करने वालों का शासक राजा कहा गया है; छिपे (पापियों) के (शासक) धर्मराज हैं।",
+   "en": "The king is said to be the ruler of adulterers, thieves and the unjust in their dealings; of hidden sinners the ruler is Dharmaraja."
+  },
+  {
+   "n": 57,
+   "sa": "तस्मात् कृतस्य पापस्य प्रायश्चित्तं समाचरेत् ।\nनाभुक्तस्यान्यथा नाशः कल्पकोटिशतैरपि ॥",
+   "hi": "इसलिए किए हुए पाप का प्रायश्चित्त करना चाहिए; अन्यथा बिना भोगे (उसका) नाश करोड़ों कल्पों में भी नहीं होता।",
+   "en": "So one should atone for the sins one has committed; otherwise, without being lived out, they will not be destroyed even in billions of aeons."
+  },
+  {
+   "n": 58,
+   "sa": "यः करोति स्वयं कर्म कारयेच्चानुमोदयेत् ।\nकायेन मनसा वाचा तस्य पापगतिः फलम् ॥",
+   "hi": "जो शरीर, मन और वाणी से स्वयं कर्म करता है, (दूसरों से) करवाता है और अनुमोदन करता है, उसे पाप की गति का फल (मिलता है)।",
+   "en": "Whoever does a deed himself, has it done by others or approves of it, in body, mind or speech, receives the fruit of sin's course."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

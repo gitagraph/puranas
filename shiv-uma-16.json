@@ -1,0 +1,255 @@
+{
+ "chapter": 16,
+ "title_sa": "नरकोद्धारवर्णनम्",
+ "title_hi": "नरकों और उनसे उद्धार का वर्णन",
+ "title_en": "The Hells and Deliverance from Them",
+ "summary_hi": "सनत्कुमार पातालों के नीचे स्थित नरकों (रौरव, तप्तकुंभ, कृमिभक्ष, लालाभक्ष, वैतरणी, असिपत्रवन, वह्निज्वाल, संदंश, श्वभोजन आदि) के नाम बताते हैं और कौन-से पाप किस नरक में ले जाते हैं, यह गिनाते हैं। नरक में रहने वाले उतने ही हैं जितने स्वर्ग में। मनु ने पापों के लिए प्रायश्चित्त बताए हैं, पर सबसे बड़ा प्रायश्चित्त पश्चात्ताप के साथ शिव का स्मरण है; दिन-रात शिव का स्मरण करने वाला नरक नहीं जाता। अंत में वे कहते हैं कि सुख-दुःख मन का परिणाम है, और ज्ञान ही परम ब्रह्म है।",
+ "summary_en": "Sanatkumara names the hells that lie below the nether worlds (Raurava, Taptakumbha, Krimibhaksha, Lalabhaksha, Vaitarani, the forest of sword-leaves, Vahnijvala, Sandamsha, Shvabhojana and others) and lists which sins lead to which hell. There are as many dwellers in hell as in heaven. Manu has prescribed penances for sins, but the greatest penance is remembering Shiva with remorse; one who remembers Shiva day and night does not go to hell. Finally he says that pleasure and pain are changes of the mind, and knowledge alone is the supreme Brahman.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "तेषां मूर्धोपरिष्टाद्वै नरकांस्तान् श्रुणुष्व च ।\nमत्तो मुनिवरश्रेष्ठ पच्यन्ते यत्र पापिनः ॥",
+   "hi": "हे मुनिश्रेष्ठ, उनके नीचे जो नरक हैं, जहाँ पापी पकाए जाते हैं, उन्हें मुझसे सुनो।",
+   "en": "Best of sages, hear from me of the hells beneath them, where sinners are cooked.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 2,
+   "sa": "रौरवः शूकरो रोधस्तालो विवसनस्तथा ।\nमहाज्वालस्तप्तकुम्भो लवणोऽपि विलोहितः ॥",
+   "hi": "रौरव, शूकर, रोध, ताल, विवसन, महाज्वाल, तप्तकुंभ, लवण, विलोहित,",
+   "en": "Raurava, Shukara, Rodha, Tala, Vivasana, Mahajvala, Taptakumbha, Lavana, Vilohita,"
+  },
+  {
+   "n": 3,
+   "sa": "वैतरणी पूयवहा कृमिशः कृमिभोजनः ।\nअसिपत्रवनं घोरं लालाभक्षश्च दारुणः ॥",
+   "hi": "वैतरणी, पूयवहा, कृमिश, कृमिभोजन, घोर असिपत्रवन और दारुण लालाभक्ष,",
+   "en": "Vaitarani, Puyavaha, Krimisha, Krimibhojana, the terrible Asipatravana and cruel Lalabhaksha,"
+  },
+  {
+   "n": 4,
+   "sa": "तथा पूयवहः प्रायो वह्निज्वालो ह्यधश्शिराः ।\nसन्दंशः कालसूत्रश्च तमश्चावीचिरोधनः ॥",
+   "hi": "पूयवह, प्राय, वह्निज्वाल, अधःशिरा, संदंश, कालसूत्र, तम, अवीचि, रोधन,",
+   "en": "Puyavaha, Praya, Vahnijvala, Adhahshira, Sandamsha, Kalasutra, Tama, Avichi, Rodhana,"
+  },
+  {
+   "n": 5,
+   "sa": "श्वभोजनोऽथ रुष्टश्च महारौरवशाल्मली ।\nइत्याद्या बहवस्तत्र नरका दुःखदायकाः ॥",
+   "hi": "श्वभोजन, रुष्ट, महारौरव और शाल्मली: वहाँ ऐसे अनेक दुःखदायक नरक हैं।",
+   "en": "Shvabhojana, Rushta, Maharaurava and Shalmali: there are many such painful hells there."
+  },
+  {
+   "n": 6,
+   "sa": "पच्यन्ते तेषु पुरुषाः पापकर्मरतास्तु ये ।\nक्रमाद्वक्ष्ये तु तान् व्यास सावधानतया श‍ृणु ॥",
+   "hi": "जो पुरुष पाप कर्मों में लगे रहते हैं, वे उनमें पकाए जाते हैं; हे व्यास, उन्हें क्रम से कहूँगा, ध्यान से सुनो।",
+   "en": "People given to sinful deeds are cooked in them; Vyasa, I will tell of them in order; listen carefully."
+  },
+  {
+   "n": 7,
+   "sa": "कूटसाक्ष्यं तु यो वक्ति विना विप्रान् सुरांश्च गाः ।\nसदानृतं वदेद्यस्तु स नरो याति रौरवम् ॥",
+   "hi": "जो ब्राह्मणों, देवताओं और गायों के (हित के) बिना झूठी गवाही देता है, और जो सदा झूठ बोलता है, वह मनुष्य रौरव जाता है।",
+   "en": "One who bears false witness, other than to save Brahmins, gods or cows, and one who always lies, goes to Raurava."
+  },
+  {
+   "n": 8,
+   "sa": "भ्रूणहा स्वर्णहर्ता च गोरोधी विश्वघातकः ।\nसुरापो ब्रह्महन्ता च परद्रव्यापहारकः ॥",
+   "hi": "भ्रूण-हत्यारा, सोना चुराने वाला, गायों को रोकने वाला, विश्वासघाती, सुरा पीने वाला, ब्रह्महत्यारा, पराया धन हरने वाला,",
+   "en": "The killer of an unborn child, the thief of gold, one who confines cows, the betrayer of trust, the drinker of liquor, the killer of a Brahmin, the stealer of others' property,"
+  },
+  {
+   "n": 9,
+   "sa": "यस्तत्सङ्गी स वै याति मृतो व्यास गुरोर्वधात् ।\nतप्तकुम्भे स्वसुर्मातुर्गोश्चैव दुहितुस्तथा ॥",
+   "hi": "और जो इनका संगी है, हे व्यास, वह मरकर, और गुरु-वध से (भी), तप्तकुंभ में जाता है; और जो बहन, माता, गाय और पुत्री के साथ (पाप करता है),",
+   "en": "and their companions go after death, Vyasa, to Taptakumbha, as does one who kills his teacher; and those who sin with sister, mother, cow or daughter,"
+  },
+  {
+   "n": 10,
+   "sa": "साध्व्या विक्रयकृच्चाथ वार्द्धकी केशविक्रयी ।\nतप्तलोहेषु पच्यन्ते यश्च भक्तं परित्यजेत् ॥",
+   "hi": "और साध्वी स्त्री को बेचने वाला, सूदखोर, बाल बेचने वाला और जो भक्त को त्याग देता है, वे तपे लोहे (के नरकों) में पकाए जाते हैं।",
+   "en": "one who sells a virtuous woman, the usurer, the seller of hair and one who abandons a devotee are cooked in the hells of red-hot iron."
+  },
+  {
+   "n": 11,
+   "sa": "अवमन्ता गुरूणां यः पश्चाद्भोक्ता नराधमः ।\nदेवदूषयिता चैव देवविक्रयिकश्च यः ॥",
+   "hi": "जो गुरुओं का अपमान करता है, जो अधम (दूसरों के) बाद (बिना बाँटे) खाता है, देवता को दूषित करने वाला और देवता (की मूर्ति) को बेचने वाला,",
+   "en": "One who insults his teachers, the vile man who eats afterwards without sharing, one who defiles a deity and one who sells sacred images,"
+  },
+  {
+   "n": 12,
+   "sa": "अगम्यगामी यश्चान्ते याति सप्तबलं द्विज ।\nचौरो गोघ्नो हि पतितो मर्यादादूषकस्तथा ॥",
+   "hi": "और जो अगम्या स्त्री से गमन करता है, हे द्विज, वह अंत में सप्तबल जाता है; चोर, गो-हत्यारा, पतित और मर्यादा को दूषित करने वाला,",
+   "en": "and one who goes to a forbidden woman, twice-born one, goes in the end to Saptabala; the thief, the cow-killer, the outcast and the breaker of bounds,"
+  },
+  {
+   "n": 13,
+   "sa": "देवद्विजपितृद्वेष्टा रत्नदूषयिता च यः ।\nस याति कृमिभक्षं वै कृमीनत्ति दुरिष्टिकृत् ॥",
+   "hi": "देवता, ब्राह्मण और पितरों से द्वेष करने वाला और रत्नों को दूषित करने वाला, वह कृमिभक्ष जाता है; बुरा यज्ञ करने वाला कीड़े खाता है।",
+   "en": "one who hates gods, Brahmins and ancestors and one who spoils gems go to Krimibhaksha; one who performs wicked rites eats worms."
+  },
+  {
+   "n": 14,
+   "sa": "पितृदेवसुरान् यस्तु पर्यश्नाति नराधमः ।\nलालाभक्षं स यात्यज्ञो यः शास्त्रकूटकृन्नरः ॥",
+   "hi": "जो अधम पितरों, देवताओं और सुरों से पहले (स्वयं) खाता है, और जो शास्त्रों में जालसाज़ी करता है, वह अज्ञानी लालाभक्ष जाता है।",
+   "en": "The vile man who eats before the ancestors and gods are served, and one who forges scripture, goes in his ignorance to Lalabhaksha."
+  },
+  {
+   "n": 15,
+   "sa": "यश्चान्त्यजेन संसेव्यो ह्यसद्ग्राही तु यो द्विजः ।\nअयाज्ययाजकश्चैव तथैवाभक्ष्यभक्षकः ॥",
+   "hi": "जो द्विज अंत्यज की सेवा पाता है, जो अनुचित (दान) ग्रहण करता है, जो अयोग्य का यज्ञ कराता है और जो अभक्ष्य खाता है,",
+   "en": "The twice-born who is served by an outcaste, who accepts improper gifts, who officiates for those unfit to sacrifice, and who eats forbidden food,"
+  },
+  {
+   "n": 16,
+   "sa": "रुधिरौघे पतन्त्येते सोमविक्रयिणश्च ये ।\nमधुहा ग्रामहा याति क्रूरां वैतरणीं नदीम् ॥",
+   "hi": "ये रक्त की धारा (के नरक) में गिरते हैं, और जो सोमरस बेचते हैं; मधु का नाश करने वाला और गाँव का नाश करने वाला क्रूर वैतरणी नदी को जाता है।",
+   "en": "fall into the hell of streaming blood, as do those who sell soma; one who destroys honeycombs and one who destroys a village go to the cruel river Vaitarani."
+  },
+  {
+   "n": 17,
+   "sa": "नवयौवनमत्ताश्च मर्यादाभेदिनश्च ये ।\nते कृम्यं यान्त्यशौचाश्च कुलटाजीविनश्च ये ॥",
+   "hi": "जो नई जवानी में मतवाले, मर्यादा तोड़ने वाले, अपवित्र और कुलटा स्त्रियों पर जीने वाले हैं, वे कृम्य (नरक) में जाते हैं।",
+   "en": "Those drunk with fresh youth, breakers of bounds, the unclean and those who live off unchaste women go to the hell of worms."
+  },
+  {
+   "n": 18,
+   "sa": "असिपत्रवनं याति वृक्षच्छेदी वृथैव यः ।\nक्षुरभ्रका मृगव्याधा वह्निज्वाले पतन्ति ते ॥",
+   "hi": "जो व्यर्थ ही वृक्ष काटता है, वह असिपत्रवन जाता है; जो उस्तरे से (पशु) मारने वाले और मृगों के शिकारी हैं, वे वह्निज्वाल में गिरते हैं।",
+   "en": "One who cuts down trees for no reason goes to the forest of sword-leaves; butchers and hunters of deer fall into Vahnijvala."
+  },
+  {
+   "n": 19,
+   "sa": "भ्रष्टाचारो हि यो विप्रः क्षत्रियो वैश्य एव च ।\nयात्यन्ते द्विज तत्रैव यः श्वपाकेषु वह्निदः ॥",
+   "hi": "आचार से भ्रष्ट ब्राह्मण, क्षत्रिय और वैश्य, और जो चांडालों (के घरों) में आग लगाता है, हे द्विज, वह अंत में वहीं जाता है।",
+   "en": "The Brahmin, Kshatriya or Vaishya fallen from right conduct, and one who sets fire to the homes of outcastes, go in the end to that same hell, twice-born one."
+  },
+  {
+   "n": 20,
+   "sa": "व्रतस्य लोपका ये च स्वाश्रमाद्विच्युताश्च ये ।\nसन्दंशयातनामध्ये पतन्ति भृशदारुणे ॥",
+   "hi": "जो व्रत तोड़ने वाले और अपने आश्रम से च्युत हुए हैं, वे अत्यंत दारुण संदंश (नरक) की यातनाओं के बीच गिरते हैं।",
+   "en": "Those who break their vows and those who have fallen from their stage of life fall amid the most cruel torments of Sandamsha."
+  },
+  {
+   "n": 21,
+   "sa": "वीर्यं स्वप्नेषु स्कन्देयुर्ये नरा ब्रह्मचारिणः ।\nपुत्रा नाध्यापिता यैश्च ते पतन्ति श्वभोजने ॥",
+   "hi": "जो ब्रह्मचारी स्वप्न में वीर्य-पात करते हैं, और जिन्होंने अपने पुत्रों को नहीं पढ़ाया, वे श्वभोजन में गिरते हैं।",
+   "en": "Celibate students who spill their seed in dreams, and those who did not have their sons educated, fall into Shvabhojana."
+  },
+  {
+   "n": 22,
+   "sa": "एते चान्ये च नरकाः शतशोऽथ सहस्रशः ।\nयेषु दुष्कृतकर्माणः पच्यन्ते यातनागताः ॥",
+   "hi": "ये और दूसरे सैकड़ों-हज़ारों नरक हैं, जिनमें दुष्कर्म करने वाले यातना पाते हुए पकाए जाते हैं।",
+   "en": "These and hundreds and thousands of other hells exist, in which evildoers are cooked in torment."
+  },
+  {
+   "n": 23,
+   "sa": "तथैव पापान्येतानि तथान्यानि सहस्रशः ।\nभुज्यन्ते यानि पुरुषैर्नरकान्तरगोचरैः ॥",
+   "hi": "इसी प्रकार ये पाप और दूसरे हज़ारों (पाप) हैं, जिनका फल नरकों के भीतर विचरने वाले पुरुष भोगते हैं।",
+   "en": "Likewise there are these sins and thousands of others, whose consequences are lived out by those who wander the hells."
+  },
+  {
+   "n": 24,
+   "sa": "वर्णाश्रमविरुद्धं च कर्म कुर्वन्ति ये नराः ।\nकर्मणा मनसा वाचा निरये तु पतन्ति ते ॥",
+   "hi": "जो मनुष्य वर्ण और आश्रम के विरुद्ध कर्म, वाणी और मन से कर्म करते हैं, वे नरक में गिरते हैं।",
+   "en": "Those who act against their class and stage of life, in deed, word or thought, fall into hell."
+  },
+  {
+   "n": 25,
+   "sa": "अधःशिरोभिर्दृश्यन्ते नारका दिवि दैवतैः ।\nदेवानधोमुखान् सर्वानधः पश्यन्ति नारकाः ॥",
+   "hi": "स्वर्ग में देवताओं को नरक में रहने वाले सिर नीचे किए दिखते हैं, और नरक में रहने वाले सब देवताओं को नीचे मुख किए देखते हैं।",
+   "en": "From heaven the gods see the dwellers in hell hanging upside down, and the dwellers in hell see all the gods with their faces turned down."
+  },
+  {
+   "n": 26,
+   "sa": "स्थावराः कृमयोऽब्जाश्च पक्षिणः पशवो नराः ।\nधार्मिकास्त्रिदशास्तद्वन्मोक्षिणश्च यथाक्रमम् ॥",
+   "hi": "स्थावर, कृमि, जलचर, पक्षी, पशु, मनुष्य, धार्मिक (मनुष्य), देवता और मोक्ष पाने वाले, (ये) क्रम से (ऊपर) हैं।",
+   "en": "Plants, worms, water creatures, birds, beasts, humans, the righteous, the gods and the liberated stand in this rising order."
+  },
+  {
+   "n": 27,
+   "sa": "यावन्तो जन्तवः स्वर्गे तावन्तो नरकौकसः ।\nपापकृद्याति नरकं प्रायश्चित्तपराङ्मुखः ॥",
+   "hi": "स्वर्ग में जितने प्राणी हैं, उतने ही नरक में रहते हैं; प्रायश्चित्त से मुँह मोड़ने वाला पापी नरक जाता है।",
+   "en": "There are as many creatures dwelling in hell as there are in heaven; the sinner who turns away from penance goes to hell."
+  },
+  {
+   "n": 28,
+   "sa": "गुरूणि गुरुभिश्चैव लघूनि लघुभिस्तथा ।\nप्रायश्चित्तानि कालेय मनुः स्वायम्भुवोऽब्रवीत् ॥",
+   "hi": "हे कालेय, स्वायंभुव मनु ने भारी (पापों) के लिए भारी और हल्के (पापों) के लिए हल्के प्रायश्चित्त बताए।",
+   "en": "Son of Kali, Svayambhuva Manu prescribed heavy penances for heavy sins and light ones for light sins."
+  },
+  {
+   "n": 29,
+   "sa": "यानि तेषामशेषाणां कर्माण्युक्तानि तेषु वै ।\nप्रायश्चित्तमशेषेण हरानुस्मरणं परम् ॥",
+   "hi": "उन सब (पापों) के लिए जो कर्म बताए गए हैं, उनमें सबसे बड़ा प्रायश्चित्त हर का स्मरण है।",
+   "en": "Of all the acts of atonement prescribed for those sins, the supreme penance is remembering Hara."
+  },
+  {
+   "n": 30,
+   "sa": "प्रायश्चित्तं तु तस्यैकं यस्य पुंसः प्रजायते ।\nकृते पापेऽनुतापोऽपि शिवसंस्मरणं परम् ॥",
+   "hi": "पाप करने पर जिस पुरुष को पश्चात्ताप होता है, उसके लिए एक ही परम प्रायश्चित्त है: शिव का स्मरण।",
+   "en": "For the person who feels remorse after sinning, there is one supreme penance: remembering Shiva."
+  },
+  {
+   "n": 31,
+   "sa": "माहेश्वरमवाप्नोति मध्याह्नादिषु संस्मरन् ।\nप्रातर्निशि च सन्ध्यायां क्षीणपापो भवेन्नरः ॥",
+   "hi": "दोपहर आदि (समयों) में स्मरण करने वाला माहेश्वर (पद) पाता है; सुबह, रात और संध्या में (स्मरण करने से) मनुष्य के पाप क्षीण होते हैं।",
+   "en": "One who remembers him at midday and other times reaches the realm of Maheshvara; by remembering him at dawn, at night and at twilight a person's sins waste away."
+  },
+  {
+   "n": 32,
+   "sa": "मुक्तिं प्रयाति स्वर्गं वा समस्तक्लेशसङ्क्षयम् ।\nशिवस्य स्मरणादेव तस्य शम्भोरुमापतेः ॥",
+   "hi": "उमापति शंभु शिव के स्मरण से ही (मनुष्य) सब क्लेशों के नाश वाली मुक्ति या स्वर्ग पाता है।",
+   "en": "Through remembering Shiva alone, Shambhu, lord of Uma, one attains liberation, or heaven, with the end of all affliction."
+  },
+  {
+   "n": 33,
+   "sa": "पापन्तरायो विप्रेन्द्र जपहोमार्चनादि च ।\nभवत्येव न कुत्रापि त्रैलोक्ये मुनिसत्तम ॥",
+   "hi": "हे विप्रेंद्र, हे मुनिश्रेष्ठ, (शिव के स्मरण के साथ) जप, होम, पूजा आदि में तीनों लोकों में कहीं भी पाप बाधा नहीं बनता।",
+   "en": "Best of Brahmins, best of sages, when one remembers Shiva, sin becomes no obstacle anywhere in the three worlds to prayer, fire offering, worship and the rest."
+  },
+  {
+   "n": 34,
+   "sa": "महेश्वरे मतिर्यस्य जपहोमार्चनादिषु ।\nयत्पुण्यं तत्कृतं तेन देवेन्द्रत्वादिकं फलम् ॥",
+   "hi": "जिसकी बुद्धि जप, होम, पूजा आदि में महेश्वर में (लगी) है, उसने जो पुण्य किया, उसका फल देवेंद्र-पद आदि है।",
+   "en": "For one whose mind rests on Maheshvara in prayer, offering and worship, the merit he earns bears fruit such as the rank of king of the gods."
+  },
+  {
+   "n": 35,
+   "sa": "पुमान्न नरकं याति यः स्मरेद् भक्तितो मुने ।\nअहर्निशं शिवं तस्मात् स क्षीणाशेषपातकः ॥",
+   "hi": "हे मुनि, जो पुरुष भक्ति से दिन-रात शिव का स्मरण करता है, वह नरक नहीं जाता, क्योंकि उसके सब पातक क्षीण हो जाते हैं।",
+   "en": "Sage, the person who remembers Shiva with devotion day and night does not go to hell, for all his sins are worn away."
+  },
+  {
+   "n": 36,
+   "sa": "नरकस्वर्गसंज्ञे वै पापपुण्ये द्विजोत्तम ।\nययोस्त्वेकं तु दुःखायान्यत्सुखायोद्भवाय च ॥",
+   "hi": "हे द्विजोत्तम, पाप और पुण्य ही नरक और स्वर्ग कहलाते हैं, जिनमें से एक दुःख के लिए और दूसरा सुख और उन्नति के लिए है।",
+   "en": "Best of the twice-born, sin and merit are what are called hell and heaven; one leads to suffering, the other to happiness and rising."
+  },
+  {
+   "n": 37,
+   "sa": "तदेव प्रीतये भूत्वा पुनर्दुःखाय जायते ।\nतत्स्माद्दुःखात्मकं नास्ति न च किञ्चित्सुखात्मकम् ॥",
+   "hi": "वही (वस्तु) प्रसन्नता देकर फिर दुःख देने वाली हो जाती है; इसलिए न कुछ दुःख-स्वरूप है, न कुछ सुख-स्वरूप।",
+   "en": "The very thing that once gave delight turns into a source of pain; so nothing is by nature painful, and nothing by nature pleasant."
+  },
+  {
+   "n": 38,
+   "sa": "मनसः परिणामोऽयं सुखदुःखोपलक्षणः ।\nज्ञानमेव परं ब्रह्म ज्ञानं तत्त्वाय कल्पते ॥",
+   "hi": "सुख-दुःख के रूप में दिखने वाला यह मन का परिणाम है; ज्ञान ही परम ब्रह्म है, ज्ञान तत्त्व (की प्राप्ति) के योग्य बनाता है।",
+   "en": "What appears as pleasure and pain is a transformation of the mind; knowledge alone is the supreme Brahman, and knowledge leads to the truth."
+  },
+  {
+   "n": 39,
+   "sa": "ज्ञानात्मकमिदं विश्वं सकलं सचराचरम् ।\nपरविज्ञानतः किञ्चित् विद्यते न परं मुने ॥",
+   "hi": "चर-अचर सहित यह सारा विश्व ज्ञान-स्वरूप है; हे मुनि, परम विज्ञान से बढ़कर कुछ नहीं है।",
+   "en": "This entire universe, moving and unmoving, is of the nature of knowledge; sage, there is nothing higher than supreme understanding."
+  },
+  {
+   "n": 40,
+   "sa": "एवमेतन्मयाख्यातं सर्वं नरकमण्डलम् ।\nअत ऊर्ध्वं प्रवक्ष्यामि साम्प्रतं मण्डलं भुवः ॥",
+   "hi": "इस प्रकार मैंने यह सारा नरक-मंडल कहा; इसके बाद अब पृथ्वी के मंडल का वर्णन करूँगा।",
+   "en": "Thus I have described to you the whole circle of the hells; next I will describe the circle of the earth."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
