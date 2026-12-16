@@ -1,0 +1,474 @@
+{
+ "chapter": 6,
+ "title_sa": "शिवतत्त्वज्ञानवर्णनम्",
+ "title_hi": "पति (शिव) का स्वरूप",
+ "title_en": "The Nature of the Lord",
+ "summary_hi": "मुनि पूछते हैं कि पशु और पाश से भिन्न उनका पति कौन है। वायु बताते हैं कि अचेतन प्रधान और परमाणु बुद्धिमान कर्ता के बिना जगत नहीं बना सकते, इसलिए पति शिव कर्ता हैं, और पशु भी उन्हीं की प्रेरणा से कर्ता है। फिर श्वेताश्वतर उपनिषद के वचनों से शिव का वर्णन: तिल में तेल और अरणी में अग्नि की तरह आत्मा में छिपे, एक रुद्र जिनके अतिरिक्त कोई दूसरा नहीं, सब ओर आँखों, मुखों, भुजाओं और पैरों वाले, आदित्य-वर्ण, अंधकार से परे, अणु से छोटे और महान से बड़े। एक अजा (प्रकृति) और दो अज, एक वृक्ष पर दो पक्षी, माया को प्रकृति और महेश्वर को मायावी जानना। कुछ लोग स्वभाव या काल को कारण मानते हैं, पर यह देव की महिमा है जिससे जगत घूमता है। उनकी परा शक्ति स्वाभाविक ज्ञान, बल और क्रिया है; उनका कोई पति, जनक या लिंग नहीं। जब मनुष्य आकाश को चमड़े की तरह लपेट सकेंगे, तभी शिव को जाने बिना दुःख का अंत होगा। यह ज्ञान केवल शांत, गुरु और देव में परा भक्ति वाले को देना चाहिए।",
+ "summary_en": "The sages ask who the Lord is, distinct from the bound soul and the bond. Vayu explains that inert primal nature and atoms cannot make the world without an intelligent maker, so the Lord, Shiva, is the maker, and the bound soul too acts only as he impels it. Then, in words from the Shvetashvatara Upanishad, he describes Shiva: hidden in the self like oil in sesame and fire in the kindling wood, the one Rudra with no second, with eyes, faces, arms and feet on every side, sun-coloured, beyond darkness, smaller than the atom and greater than the great. The one unborn female and the two unborn males, the two birds on one tree, Maya to be known as nature and Maheshvara as its master. Some take inherent nature or time to be the cause, but it is the god's glory by which the world revolves. His supreme power is innate knowledge, strength and action; he has no master, no begetter, no mark. Only when people can roll up the sky like a hide will sorrow end without knowing Shiva. This knowledge should be given only to one who is calm and has supreme devotion to God and to the teacher.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "योऽयं पशुरिति प्रोक्तो यश्च पाश उदाहृतः ।\nआभ्यां विलक्षणः कश्चित्कोऽयमस्ति तयोः पतिः ॥",
+   "hi": "जो यह पशु कहा गया है और जो पाश बताया गया है, इन दोनों से भिन्न उनका पति यह कौन है?",
+   "en": "The one called the bound soul and the one called the bond: who is their Lord, distinct from both?",
+   "speaker_sa": "मुनय ऊचुः",
+   "speaker_hi": "मुनियों ने कहा",
+   "speaker_en": "The sages said"
+  },
+  {
+   "n": 2,
+   "sa": "अस्ति कश्चिदपर्यन्तरमणीयगुणाश्रयः ।\nपतिर्विश्वस्य निर्माता पशुपाशविमोचनः ॥",
+   "hi": "अनंत रमणीय गुणों के आश्रय कोई पति हैं, (जो) विश्व के निर्माता, पशु और पाश से छुड़ाने वाले हैं।",
+   "en": "There is a Lord, the abode of endless lovely qualities, the maker of the universe, who frees the bound soul from the bond.",
+   "speaker_sa": "वायुरुवाच",
+   "speaker_hi": "वायु ने कहा",
+   "speaker_en": "Vayu said"
+  },
+  {
+   "n": 3,
+   "sa": "अभावे तस्य विश्वस्य सृष्टिरेषा कथं भवेत् ।\nअचेतनत्वादज्ञानादनयोः पशुपाशयोः ॥",
+   "hi": "उनके न होने पर विश्व की यह सृष्टि कैसे होगी, जबकि ये पशु और पाश अचेतन और अज्ञानी हैं?",
+   "en": "Without him, how could this creation of the universe come about, since the bound soul and the bond are unconscious and ignorant?"
+  },
+  {
+   "n": 4,
+   "sa": "प्रधानपरमाण्वादि यावत्किञ्चिदचेतनम् ।\nतत्कर्तृकं स्वयं दृष्टं बुद्धिमत्कारणं विना ॥",
+   "hi": "प्रधान, परमाणु आदि जो कुछ भी अचेतन है, वह बुद्धिमान कारण के बिना स्वयं कर्ता के रूप में नहीं देखा गया।",
+   "en": "Whatever is unconscious, primal nature, atoms and the rest, is never seen to act on its own without an intelligent cause."
+  },
+  {
+   "n": 5,
+   "sa": "जगच्च कर्तृसापेक्षं कार्यं सावयवं यतः ।\nतस्मात्कार्यस्य कर्तृत्वं पत्युर्न पशुपाशयोः ॥",
+   "hi": "और जगत कार्य है, अवयवों वाला है, इसलिए कर्ता की अपेक्षा रखता है; इसलिए कार्य का कर्तृत्व पति का है, पशु और पाश का नहीं।",
+   "en": "And the world, being an effect made of parts, requires a maker; so the making of it belongs to the Lord, not to the bound soul or the bond."
+  },
+  {
+   "n": 6,
+   "sa": "पशोरपि च कर्तृत्वं पत्युः प्रेरणपूर्वकम् ।\nअयथाकरणज्ञानमन्धस्य गमनं यथा ॥",
+   "hi": "पशु का भी कर्तृत्व पति की प्रेरणा से है, जैसे करने के ठीक ज्ञान के बिना अंधे का चलना।",
+   "en": "Even the bound soul's acting comes from the Lord's impulse, like the walking of a blind man who does not rightly know the way."
+  },
+  {
+   "n": 7,
+   "sa": "आत्मानं च पृथङ्मत्वा प्रेरितारं ततः पृथक् ।\nअसौ जुष्टस्ततस्तेन ह्यमृतत्वाय कल्पते ॥",
+   "hi": "अपने को और प्रेरक को उससे अलग मानकर, फिर उससे स्नेह पाकर यह (आत्मा) अमरता के योग्य होता है।",
+   "en": "Knowing itself and the impeller as distinct, and then being favoured by him, the self becomes fit for immortality."
+  },
+  {
+   "n": 8,
+   "sa": "पशोः पाशस्य पत्युश्च तत्त्वतोऽस्ति पदं परम् ।\nब्रह्मवित् तद्विदित्वैव योनिमुक्तो भविष्यति ॥",
+   "hi": "तत्त्व से पशु, पाश और पति का परम पद है; ब्रह्मवेत्ता उसे जानकर ही योनि (जन्म) से मुक्त होगा।",
+   "en": "In truth there is a state beyond the bound soul, the bond and the Lord; the knower of Brahman, knowing it, will be freed from birth."
+  },
+  {
+   "n": 9,
+   "sa": "संयुक्तमेतद् द्वितयं क्षरमक्षरमेव च ।\nव्यक्ताव्यक्तं बिभर्तीशो विश्वं विश्वविमोचकः ॥",
+   "hi": "क्षर और अक्षर, ये दोनों जुड़े हुए हैं; विश्व को छुड़ाने वाले ईश व्यक्त और अव्यक्त विश्व को धारण करते हैं।",
+   "en": "The perishable and the imperishable are joined together; the Lord, who frees the universe, upholds the universe, manifest and unmanifest."
+  },
+  {
+   "n": 10,
+   "sa": "भोक्ता भोग्यं प्रेरयिता मन्तव्यं त्रिविधं स्मृतम् ।\nनातः परं विजानद्भिर्वेदितव्यं हि किञ्चन ॥",
+   "hi": "भोक्ता, भोग्य और प्रेरक, (ये) तीन प्रकार का मनन करने योग्य माना गया है; जानने वालों के लिए इससे परे जानने योग्य कुछ नहीं है।",
+   "en": "The enjoyer, the enjoyed and the impeller: this triad is to be reflected on; for those who know, there is nothing beyond it to be known."
+  },
+  {
+   "n": 11,
+   "sa": "तिलेषु वा यथा तैलं दध्नि वा सर्पिरर्पितम् ।\nयथापः स्रोतसि व्याप्ता यथारण्यां हुताशनः ॥",
+   "hi": "जैसे तिलों में तेल, या दही में घी, जैसे स्रोत में व्याप्त जल, जैसे अरणी में अग्नि,",
+   "en": "As oil in sesame seeds, or ghee in curd, as water within a spring, as fire within the kindling wood,"
+  },
+  {
+   "n": 12,
+   "sa": "एवमेव महात्मानमात्मन्यात्मविलक्षणम् ।\nसत्येन तपसा चैव नित्ययुक्तोऽनुपश्यति ॥",
+   "hi": "वैसे ही आत्मा में, आत्मा से भिन्न महात्मा (परमात्मा) को सत्य और तप से नित्य युक्त (साधक) देखता है।",
+   "en": "so the one ever disciplined by truth and austerity sees the great Self within the self, yet distinct from it."
+  },
+  {
+   "n": 13,
+   "sa": "य एको जालवानीश ईशानीभिः स्वशक्तिभिः ।\nसर्वांल्लोकानिमान् कृत्वा एक एव स ईशते ॥",
+   "hi": "जो एक, जाल वाले ईश अपनी शासन करने वाली शक्तियों से इन सब लोकों को रचकर अकेले ही (उन पर) शासन करते हैं,",
+   "en": "The one Lord who holds the net, having made all these worlds with his own ruling powers, rules them alone."
+  },
+  {
+   "n": 14,
+   "sa": "एक एव सदा रुद्रो न द्वितीयोऽस्ति कश्चन ।\nसंसृज्य विश्वभुवनं गोप्ता ते सञ्चुकोच यः ॥",
+   "hi": "रुद्र सदा एक ही हैं, कोई दूसरा नहीं है, जो विश्व-भुवन को रचकर, (उसके) रक्षक होकर, (अंत में) समेट लेते हैं।",
+   "en": "Rudra is ever one, and there is no second; having created the world and protected it, he draws it back in."
+  },
+  {
+   "n": 15,
+   "sa": "विश्वतश्चक्षुरेवायमुतायं विश्वतोमुखः ।\nतथैव विश्वतोबाहुर्विश्वतः पादसंयुतः ॥",
+   "hi": "इनके सब ओर नेत्र हैं, सब ओर मुख हैं, वैसे ही सब ओर भुजाएँ हैं, सब ओर पैर हैं।",
+   "en": "His eyes are everywhere, his faces everywhere, likewise his arms everywhere and his feet everywhere."
+  },
+  {
+   "n": 16,
+   "sa": "द्यावाभूमी च जनयन् देव एको महेश्वरः ।\nस एव सर्वदेवानां प्रभवश्चोद्भवस्तथा ॥",
+   "hi": "स्वर्ग और पृथ्वी को उत्पन्न करते हुए एक देव महेश्वर हैं; वे ही सब देवताओं के प्रभव और उद्भव हैं।",
+   "en": "The one god Maheshvara brings forth heaven and earth; he alone is the source and origin of all the gods."
+  },
+  {
+   "n": 17,
+   "sa": "हिरण्यगर्भं देवानां प्रथमं जनयेदयम् ।\nविश्वस्मादधिको रुद्रो महर्षिरिति हि श्रुतिः ॥",
+   "hi": "ये देवताओं में पहले हिरण्यगर्भ को उत्पन्न करते हैं; \"रुद्र विश्व से अधिक, महर्षि हैं\", ऐसी श्रुति है।",
+   "en": "He brings forth Hiranyagarbha first among the gods; \"Rudra is greater than the universe, the great seer\", says the Veda."
+  },
+  {
+   "n": 18,
+   "sa": "वेदाहमेतं पुरुषं महान्तममृतं ध्रुवम् ।\nआदित्यवर्णं तमसः परस्तात्संस्थितं प्रभुम् ॥",
+   "hi": "मैं इस महान, अमृत, ध्रुव, आदित्य-वर्ण, अंधकार से परे स्थित प्रभु पुरुष को जानता हूँ।",
+   "en": "I know this great Person, immortal and unchanging, sun-coloured, the Lord who stands beyond darkness."
+  },
+  {
+   "n": 19,
+   "sa": "अस्मान्नास्ति परं किञ्चिदपरं परमात्मनः ।\nनाणीयोऽस्ति न च ज्यायस्तेन पूर्णमिदं जगत् ॥",
+   "hi": "इस परमात्मा से परे कुछ नहीं, न (इससे) अपर; न (इससे) छोटा कुछ है, न बड़ा; उससे यह जगत पूर्ण है।",
+   "en": "There is nothing higher than this Supreme Self, nothing lower, nothing smaller, nothing greater; by him this world is filled."
+  },
+  {
+   "n": 20,
+   "sa": "सर्वाननशिरोग्रीवः सर्वभूतगुहाशयः ।\nसर्वव्यापी च भगवांस्तस्मात्सर्वगतश्शिवः ॥",
+   "hi": "सबके मुख, सिर और गर्दन वाले, सब प्राणियों की गुफा (हृदय) में रहने वाले, सर्वव्यापी भगवान हैं, इसलिए शिव सर्वगत हैं।",
+   "en": "With the faces, heads and necks of all, dwelling in the cave of every being's heart, the Lord pervades all; therefore Shiva is everywhere."
+  },
+  {
+   "n": 21,
+   "sa": "सर्वतः पाणिपादोऽयं सर्वतोऽक्षिशिरोमुखः ।\nसर्वतः श्रुतिमांल्लोके सर्वमावृत्य तिष्ठति ॥",
+   "hi": "इनके सब ओर हाथ-पैर, सब ओर आँखें, सिर और मुख, सब ओर कान हैं; ये लोक में सबको घेरकर स्थित हैं।",
+   "en": "His hands and feet are everywhere, his eyes, heads and faces everywhere, his ears everywhere; he stands in the world enfolding all."
+  },
+  {
+   "n": 22,
+   "sa": "सर्वेन्द्रियगुणाभासः सर्वेन्द्रियविवर्जितः ।\nसर्वस्य प्रभुरीशानः सर्वस्य शरणं सुहृत् ॥",
+   "hi": "सब इंद्रियों के गुणों से प्रकाशित, (पर) सब इंद्रियों से रहित, सबके प्रभु, ईशान, सबकी शरण और सुहृद।",
+   "en": "Shining through the qualities of all the senses yet free of all senses, the master of all, the ruler, the refuge and friend of all."
+  },
+  {
+   "n": 23,
+   "sa": "अचक्षुरपि यः पश्यत्यकर्णोऽपि श‍ृणोति यः ।\nसर्वं वेत्ति न वेत्तास्य तमाहुः पुरुषं परम् ॥",
+   "hi": "जो बिना आँख के भी देखते हैं, बिना कान के भी सुनते हैं, सब जानते हैं (पर) उनका जानने वाला (कोई) नहीं, उन्हें परम पुरुष कहते हैं।",
+   "en": "He who sees without eyes, hears without ears, knows all yet has no knower: him they call the supreme Person."
+  },
+  {
+   "n": 24,
+   "sa": "अणोरणीयान्महतो महीयानयमव्ययः ।\nगुहायां निहितश्चापि जन्तोरस्य महेश्वरः ॥",
+   "hi": "ये अविनाशी महेश्वर अणु से भी छोटे और महान से भी बड़े हैं, और इस जीव की गुफा (हृदय) में स्थित हैं।",
+   "en": "Smaller than the atom, greater than the great, this imperishable Maheshvara is set within the cave of this creature's heart."
+  },
+  {
+   "n": 25,
+   "sa": "तमक्रतुं क्रतुप्रायं महिमातिशयान्वितम् ।\nधातुः प्रसादादीशानं वीतशोकः प्रपश्यति ॥",
+   "hi": "संकल्प-रहित, यज्ञ-स्वरूप, अतिशय महिमा से युक्त उन ईशान को धाता की कृपा से शोक-रहित (होकर साधक) देखता है।",
+   "en": "That Lord, free of desire yet the very sacrifice, abounding in glory, one sees by the creator's grace, freed from sorrow."
+  },
+  {
+   "n": 26,
+   "sa": "वेदाहमेनमजरं पुराणं सर्वगं विभुम् ।\nनिरोधं जन्मनो यस्य वदन्ति ब्रह्मवादिनः ॥",
+   "hi": "मैं इन अजर, पुराण, सर्वव्यापी, विभु को जानता हूँ, जिनके जन्म का अभाव ब्रह्मवादी कहते हैं।",
+   "en": "I know him, unaging, ancient, all-pervading, mighty, of whom the knowers of Brahman say there is no birth."
+  },
+  {
+   "n": 27,
+   "sa": "एकोऽपि त्रीनिमांल्लोकान् बहुधा शक्तियोगतः ।\nविदधाति विचेत्यन्ते विश्वमादौ महेश्वरः ॥",
+   "hi": "एक होते हुए भी महेश्वर शक्ति के योग से इन तीनों लोकों को अनेक प्रकार से रचते हैं, और अंत में (उन्हें) समेट लेते हैं, आदि में विश्व (रचते हैं)।",
+   "en": "Though one, Maheshvara, through union with his power, makes these three worlds in many ways at the beginning and gathers the universe back in at the end."
+  },
+  {
+   "n": 28,
+   "sa": "विश्वधात्रीत्यजाख्या च शैवी चित्राकृतिः परा ।\nतामजां लोहितां शुक्लां कृष्णामेकां त्वजः प्रजाम् ॥",
+   "hi": "विश्व को धारण करने वाली, अजा नाम की, शिव की परा, अद्भुत आकार वाली (शक्ति है); उस एक अजा, लाल, श्वेत और काली, प्रजा (को उत्पन्न करने वाली) को एक अज",
+   "en": "The sustainer of the universe, called the unborn, Shiva's supreme power of wondrous form: that one unborn female, red, white and black, bearer of offspring,"
+  },
+  {
+   "n": 29,
+   "sa": "जनित्रीमनुशेतेऽन्योजुषमाणः स्वरूपिणीम् ।\nतामेवाजामजोऽन्यस्तु भक्तभोगां जहाति च ॥",
+   "hi": "जनने वाली, अपने रूप वाली (उस अजा) का सेवन करता हुआ (उसके साथ) सोता है; और दूसरा अज भोगी हुई उसी अजा को छोड़ देता है।",
+   "en": "the mother of creatures, one unborn male lies with, enjoying her; and the other unborn male leaves that same unborn female whose pleasures have been tasted."
+  },
+  {
+   "n": 30,
+   "sa": "द्वौ सुपर्णौ च सयुजौ समानं वृक्षमास्थितौ ।\nएकोऽत्ति पिप्पलं स्वादु परोऽनश्नन् प्रपश्यति ॥",
+   "hi": "दो पक्षी, साथ रहने वाले मित्र, एक ही वृक्ष पर बैठे हैं; एक स्वादिष्ट पीपल-फल खाता है, दूसरा न खाता हुआ देखता है।",
+   "en": "Two birds, close companions, perch on the same tree; one eats the sweet fig, the other, not eating, looks on."
+  },
+  {
+   "n": 31,
+   "sa": "वृक्षेऽस्मिन् पुरुषो मग्नो गुह्यमानश्च शोचति ।\nजुष्टमन्यं यदा पश्येदीशं परमकारणम् ॥",
+   "hi": "इस वृक्ष में डूबा, मोहित पुरुष शोक करता है; जब (वह) सेवित, दूसरे, परम कारण ईश को देखता है,",
+   "en": "Sunk in this tree, bewildered, the person grieves; when he sees the other, the beloved Lord, the supreme cause,"
+  },
+  {
+   "n": 32,
+   "sa": "तदास्य महिमानं च वीतशोकः सुखी भवेत् ।\nछन्दांसि यज्ञाः क्रतवो यद्भूतं भव्यमेव च ॥",
+   "hi": "और उनकी महिमा को, तब (वह) शोक-रहित होकर सुखी हो जाता है। छंद, यज्ञ, क्रतु, जो हुआ और जो होगा,",
+   "en": "and his glory, then he is freed from sorrow and becomes happy. The metres, sacrifices, rites, what has been and what will be:"
+  },
+  {
+   "n": 33,
+   "sa": "मायी विश्वं सृजत्यस्मिन्निविष्टो मायया परः ।\nमायां तु प्रकृतिं विद्यान्मायिनं तु महेश्वरम् ॥",
+   "hi": "(यह सब) विश्व मायावी रचता है; परम (शिव) माया से इसमें प्रविष्ट हैं। माया को प्रकृति जानो और मायावी को महेश्वर।",
+   "en": "all this the master of Maya creates, and the Supreme has entered into it through Maya. Know Maya to be nature, and Maheshvara its master."
+  },
+  {
+   "n": 34,
+   "sa": "तस्यास्त्ववयवैरेव व्याप्तं सर्वमिदं जगत् ।\nसूक्ष्मातिसूक्ष्ममीशानं कललस्यापि मध्यतः ॥",
+   "hi": "उसके अवयवों से ही यह सारा जगत व्याप्त है; सूक्ष्म से भी सूक्ष्म, गर्भ के कलल के भी बीच (स्थित) ईशान को,",
+   "en": "By its parts this whole world is pervaded; the Lord, subtler than the subtle, even in the heart of the embryo,"
+  },
+  {
+   "n": 35,
+   "sa": "स्रष्टारमपि विश्वस्य चेष्टितारं च तस्य तु ।\nशिवमेवेश्वरं ज्ञात्वा शान्तिमत्यन्तमृच्छति ॥",
+   "hi": "विश्व के स्रष्टा और उसे चलाने वाले शिव को ही ईश्वर जानकर (मनुष्य) परम शांति पाता है।",
+   "en": "the creator of the universe and the one who moves it: knowing Shiva alone to be the Lord, one attains utter peace."
+  },
+  {
+   "n": 36,
+   "sa": "स एव कालो गोप्ता च विश्वस्याधिपतिः प्रभुः ।\nतं विश्वाधिपतिं ज्ञात्वा मृत्युपाशात्प्रमुच्यते ॥",
+   "hi": "वही काल, रक्षक, विश्व के अधिपति, प्रभु हैं; उन विश्वाधिपति को जानकर (मनुष्य) मृत्यु के पाश से छूट जाता है।",
+   "en": "He is time, the protector, the sovereign lord of the universe; knowing him, the ruler of the universe, one is freed from the noose of death."
+  },
+  {
+   "n": 37,
+   "sa": "घृतात्परं मण्डमिव सूक्ष्मं ज्ञात्वा स्थितं प्रभुम् ।\nसर्वभूतेषु गूढं च सर्वपापैः प्रमुच्यते ॥",
+   "hi": "घी के ऊपर की मलाई की तरह सूक्ष्म, सब प्राणियों में छिपे स्थित प्रभु को जानकर (मनुष्य) सब पापों से छूट जाता है।",
+   "en": "Knowing the Lord, subtle as the cream on clarified butter, hidden in all beings, one is freed from all sins."
+  },
+  {
+   "n": 38,
+   "sa": "एष एव परो देवो विश्वकर्मा महेश्वरः ।\nहृदये सन्निविष्टं तं ज्ञात्वैवामृतमश्नुते ॥",
+   "hi": "यही परम देव, विश्वकर्मा महेश्वर हैं; हृदय में स्थित उन्हें जानकर ही (मनुष्य) अमृत पाता है।",
+   "en": "He alone is the supreme god, Maheshvara, maker of all; knowing him seated in the heart, one tastes immortality."
+  },
+  {
+   "n": 39,
+   "sa": "यदा समस्तं न दिवा न रात्रिर्न सदप्यसत् ।\nकेवलश्शिव एवैको यतः प्रज्ञा पुरातनी ॥",
+   "hi": "जब न दिन था, न रात, न सत् न असत्, केवल एक शिव ही (थे), जिनसे पुरातन प्रज्ञा (निकली)।",
+   "en": "When there was neither day nor night, neither being nor non-being, Shiva alone was, from whom ancient wisdom came forth."
+  },
+  {
+   "n": 40,
+   "sa": "नैनमूर्ध्वं न तिर्यक्च न मध्यं पर्यजिग्रहत् ।\nन तस्य प्रतिमा चास्ति यस्य नाम महद्यशः ॥",
+   "hi": "इन्हें न ऊपर से, न तिरछे, न बीच से किसी ने पकड़ा; जिनका नाम महान यश है, उनकी कोई प्रतिमा (उपमा) नहीं है।",
+   "en": "No one has grasped him from above, across or in the middle; there is no likeness of him whose name is great glory."
+  },
+  {
+   "n": 41,
+   "sa": "अजातमिममेवैकं बुद्ध्वा जन्मनि भीरवः ।\nरुद्रस्यास्य प्रपद्यन्ते रक्षार्थं दक्षिणं मुखम् ॥",
+   "hi": "इन्हीं एक अजन्मा को जानकर जन्म से डरने वाले (लोग) रक्षा के लिए इन रुद्र के दक्षिण मुख की शरण लेते हैं।",
+   "en": "Knowing him alone as unborn, those who fear birth take refuge in the gracious face of this Rudra for protection."
+  },
+  {
+   "n": 42,
+   "sa": "द्वे अक्षरे ब्रह्मपरे त्वनन्ते समुदाहृते ।\nविद्याविद्ये समाख्याते निहिते यत्र गूढवत् ॥",
+   "hi": "ब्रह्म से परे दो अनंत अक्षर कहे गए हैं, विद्या और अविद्या कहलाने वाले, जहाँ (वे) छिपे हुए स्थित हैं।",
+   "en": "Two infinite imperishables, beyond Brahma, are spoken of, called knowledge and ignorance, where they lie hidden."
+  },
+  {
+   "n": 43,
+   "sa": "क्षरं त्वविद्या ह्यमृतं विद्येति परिगीयते ।\nते उभे ईशते यस्तु सोऽन्यः खलु महेश्वरः ॥",
+   "hi": "क्षर अविद्या है, और अमृत विद्या कही जाती है; जो उन दोनों पर शासन करते हैं, वे दूसरे महेश्वर ही हैं।",
+   "en": "The perishable is ignorance, and the immortal is called knowledge; the one who rules them both is another, Maheshvara himself."
+  },
+  {
+   "n": 44,
+   "sa": "एकैकं बहुधा जालं विकुर्वन्नेकवच्च यः ।\nसर्वाधिपत्यं कुरुते सृष्ट्वा सर्वान् प्रतापवान् ॥",
+   "hi": "जो एक-एक जाल को अनेक प्रकार से बदलते हुए भी एक की तरह (रहते हैं), (वे) प्रतापी सबको रचकर सब पर आधिपत्य करते हैं।",
+   "en": "He who spreads each net in many ways and yet remains as one, the mighty one, having created all, rules over all."
+  },
+  {
+   "n": 45,
+   "sa": "दिश ऊर्ध्वमधस्तिर्यक् भासयन् भ्राजते स्वयम् ।\nयो निःस्वभावादप्येको वरेण्यस्त्वधितिष्ठति ॥",
+   "hi": "दिशाओं को, ऊपर, नीचे और तिरछे (सबको) प्रकाशित करते हुए स्वयं चमकते हैं; जो एक, वरेण्य, स्वभाव-रहित (वस्तुओं) पर भी अधिष्ठित हैं,",
+   "en": "Lighting up the quarters, above, below and across, he shines by himself; the one, the adorable, presides even over things without nature of their own,"
+  },
+  {
+   "n": 46,
+   "sa": "स्वभावं वाचकान् सर्वान् वाच्यांश्च परिणामयन् ।\nगुणांश्च भोग्यभोक्तृत्वे तद्विश्वमधितिष्ठति ॥",
+   "hi": "स्वभाव को, सब वाचकों और वाच्यों को, और गुणों को भोग्य और भोक्ता के रूप में परिणत करते हुए, वे विश्व पर अधिष्ठित हैं।",
+   "en": "transforming inherent nature, all words and their meanings, and the qualities into the enjoyed and the enjoyer, he presides over the universe."
+  },
+  {
+   "n": 47,
+   "sa": "तं वै गुह्योपनिषदि गूढं ब्रह्म परात्परम् ।\nब्रह्मयोनिं जगत्पूर्वं विदुर्देवा महर्षयः ॥",
+   "hi": "उन्हें, गुप्त उपनिषद में छिपे, परात्पर ब्रह्म, ब्रह्मा के कारण, जगत से पूर्व (स्थित को) देवता और महर्षि जानते हैं।",
+   "en": "Him, hidden in the secret Upanishad, Brahman beyond the beyond, the source of Brahma, prior to the world, the gods and great seers know."
+  },
+  {
+   "n": 48,
+   "sa": "भावग्राह्यमनीहाख्यं भावाभावकरं शिवम् ।\nकलासर्गकरं देवं ये विदुस्ते जहुस्तनुम् ॥",
+   "hi": "भाव से ग्रहण होने वाले, इच्छा-रहित कहलाने वाले, भाव और अभाव करने वाले, कलाओं की सृष्टि करने वाले देव शिव को जो जानते हैं, उन्होंने शरीर छोड़ दिया।",
+   "en": "Those who know Shiva, the god grasped through devotion, called desireless, who makes being and non-being and brings forth the parts, have left the body behind."
+  },
+  {
+   "n": 49,
+   "sa": "स्वभावमेके मन्यन्ते कालमेके विमोहिताः ।\nदेवस्य महिमा ह्येष येनेदं भ्राम्यते जगत् ॥",
+   "hi": "कुछ मोहित लोग स्वभाव को (कारण) मानते हैं, कुछ काल को; यह देव की महिमा ही है जिससे यह जगत घुमाया जाता है।",
+   "en": "Some, deluded, hold inherent nature to be the cause, others time; but it is the god's glory by which this world is made to turn."
+  },
+  {
+   "n": 50,
+   "sa": "येनेदमावृतं नित्यं कालकालात्मना यतः ।\nतेनेरितमिदं कर्म भूतैः सह विवर्तते ॥",
+   "hi": "जिनसे यह (जगत) सदा ढका है, क्योंकि (वे) काल के भी काल हैं; उनसे प्रेरित यह कर्म भूतों के साथ घूमता है।",
+   "en": "By him, the time of time, this is ever enfolded; impelled by him, this work revolves together with the elements."
+  },
+  {
+   "n": 51,
+   "sa": "तत्कर्म भूयशः कृत्वा विनिवर्त्य च भूयशः ।\nतत्त्वस्य सह सत्त्वेन योगं चापि समेत्य वै ॥",
+   "hi": "उस कर्म को बार-बार करके और बार-बार लौटाकर, तत्त्व के साथ सत्त्व का योग भी करके,",
+   "en": "Having performed that work again and again and withdrawn it again and again, and joining principle with principle,"
+  },
+  {
+   "n": 52,
+   "sa": "अष्टाभिश्च त्रिभिश्चैव द्वाभ्यां चैकेन वा पुनः ।\nकालेनात्मगुणैश्चापि कृत्स्नमेव जगत् स्वयम् ॥",
+   "hi": "आठ, तीन, दो या एक से, काल से और आत्मा के गुणों से भी स्वयं सारे जगत को (रचते हैं)।",
+   "en": "with eight, with three, with two or with one, with time and with the qualities of the self, he himself makes the whole world."
+  },
+  {
+   "n": 53,
+   "sa": "गुणैरारभ्य कर्माणि स्वभावादीनि योजयेत् ।\nतेषामभावे नाशः स्यात्कृतस्यापि च कर्मणः ॥",
+   "hi": "गुणों से कर्मों को आरंभ करके स्वभाव आदि को जोड़ते हैं; उनके अभाव में किए गए कर्म का भी नाश होता है।",
+   "en": "Beginning actions through the qualities, he joins them with inherent nature and the rest; in their absence even the work already done is destroyed."
+  },
+  {
+   "n": 54,
+   "sa": "कर्मक्षये पुनश्चान्यत्ततो याति स तत्त्वतः ।\nस एवादिः स्वयं योगनिमित्तं भोक्तृभोगयोः ॥",
+   "hi": "कर्म के क्षय होने पर वह तत्त्व से फिर अलग (अवस्था) को जाता है; वही आदि, स्वयं भोक्ता और भोग के योग का निमित्त हैं।",
+   "en": "When karma is exhausted, he truly moves on to another state; he himself is the beginning, the cause of the union of enjoyer and enjoyed."
+  },
+  {
+   "n": 55,
+   "sa": "परस्त्रिकालादकलः स एव परमेश्वरः ।\nसर्ववित् त्रिगुणाधीशो ब्रह्म साक्षात् परात्परः ॥",
+   "hi": "तीनों कालों से परे, कला-रहित वही परमेश्वर हैं, सर्वज्ञ, तीन गुणों के स्वामी, साक्षात परात्पर ब्रह्म।",
+   "en": "Beyond the three times, without parts, he is the Supreme Lord, all-knowing, master of the three qualities, Brahman itself, beyond the beyond."
+  },
+  {
+   "n": 56,
+   "sa": "तं विश्वरूपमभवं भवमीड्यं प्रजापतिम् ।\nदेवदेवं जगत्पूज्यं स्वचित्तस्थमुपास्महे ॥",
+   "hi": "उन विश्व-रूप, अजन्मा, सबके उत्पत्ति-स्थान, स्तुति योग्य, प्रजापति, देवों के देव, जगत से पूज्य, अपने चित्त में स्थित (शिव) की हम उपासना करते हैं।",
+   "en": "We worship him, the all-formed, unborn, the source of all, worthy of praise, lord of creatures, God of gods, adored by the world, dwelling in our own heart."
+  },
+  {
+   "n": 57,
+   "sa": "कालादिभिः परो यस्मात् प्रपञ्चः परिवर्तते ।\nधर्मावहं पापनुदं भोगेशं विश्वधाम च ॥",
+   "hi": "जो काल आदि से परे हैं, जिनसे प्रपंच घूमता है, धर्म को लाने वाले, पाप को दूर करने वाले, भोगों के ईश, विश्व के धाम।",
+   "en": "He is beyond time and the rest; from him the manifest world revolves; he brings dharma, drives away sin, is lord of enjoyments and the abode of the universe."
+  },
+  {
+   "n": 58,
+   "sa": "तमीश्वराणां परमं महेश्वरं\nतं देवतानां परमं च दैवतम् ।\nपतिं पतीनां परमं परस्ताद्\nविदाम देवं भुवनेश्वरेश्वरम् ॥",
+   "hi": "ईश्वरों के परम महेश्वर, देवताओं के परम देवता, पतियों के परम पति, (सबसे) परे, भुवनों के ईश्वरों के ईश्वर उन देव को हम जानें।",
+   "en": "May we know that god, the supreme great Lord of lords, the supreme deity of deities, the supreme master of masters, beyond all, Lord of the lords of the worlds."
+  },
+  {
+   "n": 59,
+   "sa": "न तस्य विद्यते कार्यं कारणं च न विद्यते ।\nन तत्समोऽधिकश्चापि क्वचिज्जगति दृश्यते ॥",
+   "hi": "उनका न कोई कार्य है, न कारण; न उनके समान, न अधिक कोई जगत में कहीं दिखाई देता है।",
+   "en": "He has no work to do and no cause; none equal to him or greater is seen anywhere in the world."
+  },
+  {
+   "n": 60,
+   "sa": "परास्य विविधा शक्तिः श्रुतौ स्वाभाविकी श्रुता ।\nज्ञानं बलं क्रियां चैव याभ्यो विश्वमिदं कृतम् ॥",
+   "hi": "श्रुति में उनकी परा, विविध, स्वाभाविक शक्ति सुनी गई है: ज्ञान, बल और क्रिया, जिनसे यह विश्व रचा गया।",
+   "en": "The Veda speaks of his supreme, manifold and innate power: knowledge, strength and action, by which this universe was made."
+  },
+  {
+   "n": 61,
+   "sa": "न तस्यास्ति पतिः कश्चिन्नैव लिङ्गं न चेशिता ।\nकारणं कारणानां च स तेषामधिपाधिपः ॥",
+   "hi": "उनका न कोई पति है, न कोई चिह्न, न शासक; (वे) कारणों के कारण और उनके अधिपतियों के अधिपति हैं।",
+   "en": "He has no master, no mark and no ruler; he is the cause of causes and the lord of their lords."
+  },
+  {
+   "n": 62,
+   "sa": "न चास्य जनिता कश्चिन्न च जन्म कुतश्चन ।\nन जन्महेतवस्तद्वन्मलमायादिसंज्ञकाः ॥",
+   "hi": "उनका न कोई जनक है, न कहीं से जन्म; वैसे ही मल, माया आदि नाम वाले जन्म के कारण (भी नहीं)।",
+   "en": "He has no begetter, nor any birth from anywhere; nor do the causes of birth called impurity, Maya and the rest touch him."
+  },
+  {
+   "n": 63,
+   "sa": "स एकः सर्वभूतेषु गूढो व्याप्तश्च विश्वतः ।\nसर्वभूतान्तरात्मा च धर्माध्यक्षः स कथ्यते ॥",
+   "hi": "वे एक सब प्राणियों में छिपे और सब ओर व्याप्त हैं; वे सब प्राणियों की अंतरात्मा और धर्म के अध्यक्ष कहे जाते हैं।",
+   "en": "He, the one, is hidden in all beings and pervades all; he is called the inner self of all beings and the overseer of dharma."
+  },
+  {
+   "n": 64,
+   "sa": "सर्वभूताधिवासश्च साक्षी चेता च निर्गुणः ।\nएको वशी निष्क्रियाणां बहूनां विवशात्मनाम् ॥",
+   "hi": "सब प्राणियों के निवास, साक्षी, चेतना देने वाले, निर्गुण; बहुत-से निष्क्रिय, पराधीन जीवों के एक वशी (स्वामी)।",
+   "en": "The dwelling of all beings, the witness, the giver of awareness, beyond qualities; the one master of the many inactive, helpless selves."
+  },
+  {
+   "n": 65,
+   "sa": "नित्यानामप्यसौ नित्यश्चेतनानां च चेतनः ।\nएको बहूनां चाकामः कामानीशः प्रयच्छति ॥",
+   "hi": "ये नित्यों में भी नित्य और चेतनों में चेतन हैं; एक, कामना-रहित ईश बहुतों को कामनाएँ देते हैं।",
+   "en": "He is the eternal among the eternal, the conscious among the conscious; the one Lord, himself desireless, grants the desires of many."
+  },
+  {
+   "n": 66,
+   "sa": "साङ्ख्ययोगाधिगम्यं यत् कारणं जगतां पतिम् ।\nज्ञात्वा देवं पशुः पाशैः सर्वैरेव विमुच्यते ॥",
+   "hi": "सांख्य और योग से जाने जाने वाले, जगतों के कारण, पति देव को जानकर पशु सब पाशों से छूट जाता है।",
+   "en": "Knowing the god, the cause and Lord of the worlds, reached through Sankhya and yoga, the bound soul is freed from all bonds."
+  },
+  {
+   "n": 67,
+   "sa": "विश्वकृद् विश्ववित् स्वात्मयोनिज्ञः कालकृद् गुणी ।\nप्रधानः क्षेत्रज्ञपतिर्गुणेशः पाशमोचकः ॥",
+   "hi": "विश्व के कर्ता, विश्व के ज्ञाता, अपनी आत्मा के कारण को जानने वाले, काल के कर्ता, गुणी, प्रधान, क्षेत्रज्ञों के पति, गुणों के ईश, पाशों से छुड़ाने वाले,",
+   "en": "Maker of the universe, knower of the universe, knower of his own source, maker of time, possessed of qualities, the chief, master of the knowers of the field, lord of the qualities, releaser from bonds,"
+  },
+  {
+   "n": 68,
+   "sa": "ब्रह्माणं विदधे पूर्वं वेदांश्चोपादिशत्स्वयम् ।\nयो देवस्तमहं बुद्ध्वा स्वात्मबुद्धिप्रसादतः ॥",
+   "hi": "जिन देव ने पहले ब्रह्मा को रचा और स्वयं वेदों का उपदेश दिया, उन्हें अपनी बुद्धि की प्रसन्नता से जानकर,",
+   "en": "the god who first made Brahma and himself taught him the Vedas: knowing him through the clarity of my own mind,"
+  },
+  {
+   "n": 69,
+   "sa": "मुमुक्षुरस्मात् संसारात् प्रपद्ये शरणं शिवम् ।\nनिष्कलं निष्क्रियं शान्तं निरवद्यं निरञ्जनम् ॥",
+   "hi": "इस संसार से मुक्ति चाहने वाला मैं शिव की शरण जाता हूँ, (जो) निष्कल, निष्क्रिय, शांत, निर्दोष, निरंजन,",
+   "en": "I, seeking release from this round of existence, take refuge in Shiva, without parts, without action, at peace, faultless, stainless,"
+  },
+  {
+   "n": 70,
+   "sa": "अमृतस्य परं सेतुं दग्धेन्धनमिवानलम् ॥",
+   "hi": "अमृत के परम सेतु, जले हुए ईंधन वाली अग्नि जैसे (हैं)।",
+   "en": "the supreme bridge to immortality, like a fire whose fuel has burned away."
+  },
+  {
+   "n": 71,
+   "sa": "यदा चर्मवदाकाशं वेष्टयिष्यन्ति मानवाः ।\nतदा शिवमविज्ञाय दुःखस्यान्तो भविष्यति ॥",
+   "hi": "जब मनुष्य आकाश को चमड़े की तरह लपेट लेंगे, तब शिव को जाने बिना दुःख का अंत होगा।",
+   "en": "When people can roll up the sky like a hide, then, without knowing Shiva, there will be an end of sorrow."
+  },
+  {
+   "n": 72,
+   "sa": "तपःप्रभावाद्देवस्य प्रसादाच्च महर्षयः ।\nआत्माश्रमोचितज्ञानं पवित्रं पापनाशनम् ॥",
+   "hi": "हे महर्षियो, तप के प्रभाव और देव की कृपा से, आश्रम से परे (संन्यासियों) के योग्य, पवित्र, पाप-नाशक ज्ञान,",
+   "en": "Great seers, through the power of austerity and the grace of the god, this knowledge, fit for those beyond the stages of life, holy and destroying sin,"
+  },
+  {
+   "n": 73,
+   "sa": "वेदान्ते परमं गुह्यं पुरा कल्पप्रचोदितम् ।\nब्रह्मणो वदनाल्लब्धं मयेदं भाग्यगौरवात् ॥",
+   "hi": "वेदांत में परम गुह्य, जो पहले (श्वेत) कल्प में प्रेरित हुआ था, वह मैंने भाग्य की महिमा से ब्रह्मा के मुख से पाया।",
+   "en": "the deepest secret of the Vedanta, revealed long ago in the Shveta aeon, I received from Brahma's mouth by great good fortune."
+  },
+  {
+   "n": 74,
+   "sa": "नाप्रशान्ताय दातव्यमेतज्ज्ञानमनुत्तमम् ।\nन पुत्रायासुवृत्ताय नाशिष्याय च सर्वथा ॥",
+   "hi": "यह अनुपम ज्ञान अशांत को नहीं देना चाहिए, न दुराचारी पुत्र को, और न किसी प्रकार शिष्य न होने वाले को।",
+   "en": "This unsurpassed knowledge should not be given to one who is not calm, nor to an ill-behaved son, nor in any case to one who is not a disciple."
+  },
+  {
+   "n": 75,
+   "sa": "यस्य देवे पराभक्तिर्यथा देवे तथा गुरौ ।\nतस्यैते कथिता ह्यर्थाः प्रकाशन्ते महात्मनः ॥",
+   "hi": "जिसकी देव में परा भक्ति है, और जैसी देव में वैसी गुरु में, उस महात्मा के लिए कहे गए ये अर्थ प्रकाशित होते हैं।",
+   "en": "To the great soul who has supreme devotion to God, and to his teacher as to God, these truths, when told, shine forth."
+  },
+  {
+   "n": 76,
+   "sa": "अतश्च सङ्क्षेपमिदं श‍ृणुध्वं\nशिवः परस्तात्प्रकृतेश्च पुंसः ।\nस सर्गकाले च करोति सर्वं\nसंहारकाले पुनराददाति ॥",
+   "hi": "इसलिए यह संक्षेप सुनो: शिव प्रकृति और पुरुष से परे हैं; वे सृष्टि के समय सब करते हैं और संहार के समय फिर (सब) वापस ले लेते हैं।",
+   "en": "So hear this in brief: Shiva is beyond nature and spirit; at the time of creation he makes all, and at the time of dissolution he takes it all back again."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

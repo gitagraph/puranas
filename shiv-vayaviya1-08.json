@@ -1,0 +1,204 @@
+{
+ "chapter": 8,
+ "title_sa": "कालप्रभावे त्रिदेवायुर्वर्णनम्",
+ "title_hi": "काल का माप और त्रिदेवों की आयु",
+ "title_en": "The Measures of Time and the Life-spans of the Gods",
+ "summary_hi": "वायु काल के माप बताते हैं: पलक झपकना निमेष; पंद्रह निमेष की काष्ठा, तीस काष्ठा की कला, तीस कला का मुहूर्त, तीस मुहूर्त का दिन-रात, तीस दिन-रात का मास, छह मास का अयन, दो अयन का वर्ष। मनुष्यों का एक वर्ष देवताओं का एक दिन-रात है (उत्तरायण दिन, दक्षिणायन रात), और तीन सौ साठ मानव वर्ष एक दिव्य वर्ष। कृत युग चार हज़ार दिव्य वर्ष का, संध्या और संध्यांश सहित, और त्रेता, द्वापर और कलि क्रम से एक-एक हज़ार कम; बारह हज़ार दिव्य वर्षों का चतुर्युग, इकहत्तर चतुर्युग का मन्वंतर, एक कल्प में चौदह मनु। हज़ार चतुर्युग का कल्प ब्रह्मा का दिन है; ब्रह्मा के एक दिन में चौदह इंद्र बीतते हैं। ब्रह्मा विष्णु के एक दिन, विष्णु रुद्र के, रुद्र ईश्वर के और ईश्वर सदाशिव के एक दिन में (जीवन पूरा करते) हैं। परमेश्वर के दिन में सृष्टि और रात में प्रलय कहा जाता है, पर उनके लिए वास्तव में न दिन है न रात; यह लोक-हित के लिए उपचार से कहा जाता है।",
+ "summary_en": "Vayu gives the measures of time: the blink of an eye is a nimesha; fifteen nimeshas make a kashtha, thirty kashthas a kala, thirty kalas a muhurta, thirty muhurtas a day and night, thirty days and nights a month, six months a half-year, and two half-years a year. A human year is one day and night of the gods, the northern course their day and the southern their night, and three hundred and sixty human years make a divine year. The Krita age lasts four thousand divine years with its twilights, and the Treta, Dvapara and Kali each a thousand fewer in turn; twelve thousand divine years make a cycle of four ages, seventy-one such cycles make a Manu's age, and there are fourteen Manus in one aeon. An aeon of a thousand cycles is a day of Brahma, in which fourteen Indras pass. Brahma lives out his span in one day of Vishnu, Vishnu in one day of Rudra, Rudra in one day of Ishvara, and Ishvara in one day of Sadashiva. Creation is called the Supreme Lord's day and dissolution his night, yet in truth he has neither day nor night; this is said figuratively for the good of the worlds.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "केन मानेन कालेऽस्मिन्नायुः सङ्ख्या प्रकल्प्यते ।\nसङ्ख्यारूपस्य कालस्य कः पुनः परमोऽवधिः ॥",
+   "hi": "इस काल में किस माप से आयु की गिनती की जाती है? और गिनती रूप वाले काल की परम सीमा क्या है?",
+   "en": "By what measure is the span of life reckoned in this time? And what is the farthest limit of time, which takes the form of number?",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The seers said"
+  },
+  {
+   "n": 2,
+   "sa": "आयुषोऽत्र निमेषाख्यमाद्यमानं प्रचक्षते ।\nसङ्ख्यारूपस्य कालस्य शान्त्यतीतकलावधिः ॥",
+   "hi": "यहाँ आयु का पहला माप निमेष नाम का बताते हैं; गिनती रूप वाले काल की सीमा शांत्यतीता कला है।",
+   "en": "The first measure of life here is called the nimesha; the limit of time, which takes the form of number, is the Shantyatita part.",
+   "speaker_sa": "वायुरुवाच",
+   "speaker_hi": "वायु ने कहा",
+   "speaker_en": "Vayu said"
+  },
+  {
+   "n": 3,
+   "sa": "अक्षिपक्ष्मपरिक्षेपो निमेषः परिकल्पितः ।\nतादृशानां निमेषाणां काष्ठा दश च पञ्च च ॥",
+   "hi": "आँख की पलक का झपकना निमेष माना गया है; ऐसे पंद्रह निमेषों की काष्ठा (होती है)।",
+   "en": "The blink of an eyelid is reckoned a nimesha; fifteen such nimeshas make a kashtha."
+  },
+  {
+   "n": 4,
+   "sa": "काष्ठास्त्रिंशत्कला नाम कलास्त्रिंशन्मुहूर्तकः ।\nमुहूर्त्तानामपि त्रिंशदहोरात्रं प्रचक्षते ॥",
+   "hi": "तीस काष्ठाओं की कला नाम (होती है), तीस कलाओं का मुहूर्त, और तीस मुहूर्तों का भी दिन-रात कहते हैं।",
+   "en": "Thirty kashthas make what is called a kala, thirty kalas a muhurta, and thirty muhurtas are called a day and night."
+  },
+  {
+   "n": 5,
+   "sa": "त्रिंशत्सङ्ख्यैरहोरात्रैर्मासः पक्षद्वयात्मकः ॥",
+   "hi": "तीस संख्या वाले दिन-रातों से दो पक्षों वाला मास (होता है)।",
+   "en": "Thirty days and nights make a month of two fortnights."
+  },
+  {
+   "n": 6,
+   "sa": "ज्ञेयं पित्र्यमहोरात्रं मासः कृष्णसितात्मकः ॥",
+   "hi": "कृष्ण और शुक्ल (पक्ष) वाला मास पितरों का दिन-रात जानना चाहिए।",
+   "en": "A month, with its dark and bright halves, should be known as one day and night of the ancestors."
+  },
+  {
+   "n": 7,
+   "sa": "मासैस्तैरयनं षड्भिर्वर्षं द्वे चायनं मतम् ।\nलौकिकेनैव मानेन ह्यब्दो यो मानुषः स्मृतः ॥",
+   "hi": "उन छह मासों से अयन, और दो अयन का वर्ष माना गया है; लौकिक माप से ही जो वर्ष है, वह मानव (वर्ष) कहा गया है।",
+   "en": "Six of those months make a half-year, and two half-years a year; the year reckoned by worldly measure is called the human year."
+  },
+  {
+   "n": 8,
+   "sa": "एतद्दिव्यमहोरात्रमिति शास्त्रस्य निश्चयः ।\nदक्षिणं चायनं रात्रिस्तथोदगयनं दिनम् ॥",
+   "hi": "यह दिव्य दिन-रात है, ऐसा शास्त्र का निश्चय है: दक्षिणायन रात है और उत्तरायण दिन।",
+   "en": "This is a divine day and night: so the scriptures settle it; the southern course is night and the northern course is day."
+  },
+  {
+   "n": 9,
+   "sa": "मासस्त्रिंशदहोरात्रैर्दिव्यो मानुषवत्स्मृतः ।\nसंवत्सरोऽपि देवानां मासैर्द्वादशभिस्तथा ॥",
+   "hi": "तीस दिन-रातों से दिव्य मास मानव (मास) की तरह माना गया है, और वैसे ही बारह मासों से देवताओं का वर्ष।",
+   "en": "A divine month is reckoned like a human one, of thirty days and nights, and likewise a year of the gods has twelve months."
+  },
+  {
+   "n": 10,
+   "sa": "त्रीणि वर्षशतान्येव षष्टिवर्षयुतान्यपि ।\nदिव्यः संवत्सरो ज्ञेयो मानुषेण प्रकीर्तितः ॥",
+   "hi": "तीन सौ साठ मानव वर्षों से एक दिव्य वर्ष जानना चाहिए।",
+   "en": "Three hundred and sixty human years should be known as one divine year."
+  },
+  {
+   "n": 11,
+   "sa": "दिव्येनैव प्रमाणेन युगसङ्ख्या प्रवर्तते ।\nचत्वारि भारते वर्षे युगानि कवयो विदुः ॥",
+   "hi": "दिव्य माप से ही युगों की गिनती चलती है; विद्वान भारतवर्ष में चार युग जानते हैं।",
+   "en": "The ages are counted by divine measure; the wise know four ages in the land of Bharata."
+  },
+  {
+   "n": 12,
+   "sa": "पूर्वं कृतयुगं नाम ततस्त्रेता विधीयते ।\nद्वापरं च कलिश्चैव युगान्येतानि कृत्स्नशः ॥",
+   "hi": "पहला कृत युग नाम का, फिर त्रेता, द्वापर और कलि; ये पूरे युग हैं।",
+   "en": "First is the age called Krita, then Treta, Dvapara and Kali: these are the ages in full."
+  },
+  {
+   "n": 13,
+   "sa": "चत्वारि तु सहस्राणि वर्षाणां तत्कृतं युगम् ।\nतस्य तावच्छती सन्ध्या सन्ध्यांशश्च तथाविधः ॥",
+   "hi": "वह कृत युग चार हज़ार वर्षों का है; उसकी उतने ही सौ (वर्षों) की संध्या है, और वैसा ही संध्यांश।",
+   "en": "The Krita age lasts four thousand years; its dawn is as many hundreds, and its dusk the same."
+  },
+  {
+   "n": 14,
+   "sa": "इतरेषु ससन्ध्येषु ससन्ध्यांशेषु च त्रिषु ।\nएकापायेन वर्तन्ते सहस्राणि शतानि च ॥",
+   "hi": "संध्या और संध्यांश सहित दूसरे तीन (युगों) में हज़ार और सैकड़े एक-एक घटते जाते हैं।",
+   "en": "In the other three, with their dawns and dusks, the thousands and the hundreds each decrease by one."
+  },
+  {
+   "n": 15,
+   "sa": "एतद्द्वादशसाहस्रं साधिकं च चतुर्युगम् ।\nचतुर्युगसहस्रं यत्सङ्कल्प इति कथ्यते ॥",
+   "hi": "यह बारह हज़ार और कुछ अधिक (वर्षों) का चतुर्युग है; जो हज़ार चतुर्युग हैं, वह कल्प कहलाता है।",
+   "en": "This cycle of four ages comes to twelve thousand years; a thousand such cycles are called an aeon."
+  },
+  {
+   "n": 16,
+   "sa": "चतुर्युगैकसप्तत्या मनोरन्तरमुच्यते ।\nकल्पे चतुर्दशैकस्मिन्मनूनां परिवृत्तयः ॥",
+   "hi": "इकहत्तर चतुर्युगों से मन्वंतर कहा जाता है; एक कल्प में मनुओं के चौदह परिवर्तन होते हैं।",
+   "en": "Seventy-one cycles of four ages make the age of a Manu; in one aeon there are fourteen successions of Manus."
+  },
+  {
+   "n": 17,
+   "sa": "एतेन क्रमयोगेन कल्पमन्वन्तराणि च ।\nसप्रजानि व्यतीतानि शतशोऽथ सहस्रशः ॥",
+   "hi": "इसी क्रम से प्रजाओं सहित सैकड़ों और हज़ारों कल्प और मन्वंतर बीत चुके हैं।",
+   "en": "In this way hundreds and thousands of aeons and ages of Manus, with their creatures, have passed."
+  },
+  {
+   "n": 18,
+   "sa": "अज्ञेयत्वाच्च सर्वेषामसङ्ख्येयतया पुनः ।\nशक्यो नैवानुपूर्व्याद्वै तेषां वक्तुं सुविस्तरः ॥",
+   "hi": "सबके अज्ञेय और फिर असंख्य होने के कारण क्रम से उनका विस्तार से वर्णन करना संभव नहीं है।",
+   "en": "Since they are all unknowable and beyond counting, it is not possible to describe them in detail one by one."
+  },
+  {
+   "n": 19,
+   "sa": "कल्पो नाम दिवा प्रोक्तो ब्रह्मणोऽव्यक्तजन्मनः ।\nकल्पानां वै सहस्रं च ब्राह्मं वर्षमिहोच्यते ॥",
+   "hi": "अव्यक्त से जन्मे ब्रह्मा का दिन कल्प कहा गया है; और यहाँ हज़ार कल्पों का ब्रह्मा का वर्ष कहा जाता है।",
+   "en": "A day of Brahma, born of the unmanifest, is called an aeon; and here a thousand aeons are called a year of Brahma."
+  },
+  {
+   "n": 20,
+   "sa": "वर्षाणामष्टसाहस्रं यच्च तद्ब्रह्मणो युगम् ।\nसवनं युगसाहस्रं ब्रह्मणः पद्मजन्मनः ॥",
+   "hi": "जो आठ हज़ार वर्ष हैं, वह ब्रह्मा का युग है; कमल से जन्मे ब्रह्मा का हज़ार युगों का सवन है।",
+   "en": "Eight thousand such years make an age of Brahma; a thousand such ages make a savana of Brahma, born of the lotus."
+  },
+  {
+   "n": 21,
+   "sa": "सवनानां सहस्रं च त्रिगुणं त्रिवृतं तथा ।\nकल्प्यते सकलः कालो ब्रह्मणः परमेष्ठिनः ॥",
+   "hi": "हज़ार सवनों को तीन गुना, तीन बार (करके) परमेष्ठी ब्रह्मा का पूरा काल कल्पित किया जाता है।",
+   "en": "A thousand savanas, tripled and tripled again, is reckoned the whole span of Brahma, the supreme creator."
+  },
+  {
+   "n": 22,
+   "sa": "तस्य वै दिवसे यान्ति चतुर्दश पुरन्दराः ।\nशतानि मासे चत्वारि विंशत्या सहितानि च ॥",
+   "hi": "उनके एक दिन में चौदह इंद्र बीतते हैं; एक मास में चार सौ बीस,",
+   "en": "In one of his days fourteen Indras pass; in a month four hundred and twenty;"
+  },
+  {
+   "n": 23,
+   "sa": "अब्दे पञ्च सहस्राणि चत्वारिंशद्युतानि च ।\nचत्वारिंशत्सहस्राणि पञ्च लक्षाणि चायुषि ॥",
+   "hi": "एक वर्ष में पाँच हज़ार चालीस, और (पूरी) आयु में पाँच लाख चालीस हज़ार।",
+   "en": "in a year five thousand and forty; and in his whole life five hundred and forty thousand."
+  },
+  {
+   "n": 24,
+   "sa": "ब्रह्मा विष्णोर्दिने चैको विष्णू रुद्रदिने तथा ।\nईश्वरस्य दिने रुद्रः सदाख्यस्य तथेश्वरः ॥",
+   "hi": "विष्णु के एक दिन में एक ब्रह्मा, वैसे ही रुद्र के दिन में (एक) विष्णु, ईश्वर के दिन में (एक) रुद्र, और सदाशिव के (दिन में एक) ईश्वर (बीतते हैं)।",
+   "en": "In one day of Vishnu one Brahma passes; likewise one Vishnu in a day of Rudra, one Rudra in a day of Ishvara, and one Ishvara in a day of Sadashiva."
+  },
+  {
+   "n": 25,
+   "sa": "साक्षाच्छिवस्य तत्सङ्ख्यस्तथा सोऽपि सदाशिवः ।\nचत्वारिंशत्सहस्राणि पञ्चलक्षाणि चायुषि ॥",
+   "hi": "वैसे ही साक्षात शिव के (दिन की) उतनी गिनती में वह सदाशिव भी (बीतते हैं), (जिनकी) आयु में पाँच लाख चालीस हज़ार (होते हैं)।",
+   "en": "Likewise, in that same count of a day of Shiva himself, that Sadashiva too passes, whose life holds five hundred and forty thousand."
+  },
+  {
+   "n": 26,
+   "sa": "तस्मिन्साक्षाच्छिवेनैष कालात्मा सम्प्रवर्तते ।\nयत्तत्सृष्टेः समाख्यातं कालान्तरमिह द्विजाः ॥",
+   "hi": "हे द्विजो, उस (अवधि) में साक्षात शिव द्वारा यह कालात्मा चलाया जाता है, जो यहाँ सृष्टि का कालांतर कहा गया है।",
+   "en": "In that span, twice-born ones, this self of time is set in motion by Shiva himself; it is what is called here the interval of creation."
+  },
+  {
+   "n": 27,
+   "sa": "एतत्कालान्तरं ज्ञेयमहर्वै पारमेश्वरम् ।\nरात्रिश्च तावती ज्ञेया परमेशस्य कृत्स्नशः ॥",
+   "hi": "यह कालांतर परमेश्वर का दिन जानना चाहिए, और परमेश्वर की उतनी ही पूरी रात जाननी चाहिए।",
+   "en": "This interval should be known as the Supreme Lord's day, and his night should be known to be just as long."
+  },
+  {
+   "n": 28,
+   "sa": "अहस्तस्य तु या सृष्टी रात्रिश्च प्रलयः स्मृतः ।\nअहर्न विद्यते तस्य न रात्रिरिति धारयेत् ॥",
+   "hi": "उनका दिन सृष्टि और रात प्रलय मानी गई है; (पर) उनका न दिन है न रात, ऐसा समझना चाहिए।",
+   "en": "His day is held to be creation and his night dissolution; yet one should understand that he has neither day nor night."
+  },
+  {
+   "n": 29,
+   "sa": "एषोपचारः क्रियते लोकानां हितकाम्यया ।\nप्रजाः प्रजानां पतयो मूर्तयश्च सुरासुराः ॥",
+   "hi": "यह उपचार लोकों के हित की इच्छा से किया जाता है। प्रजाएँ, प्रजापति, मूर्तियाँ, देवता और असुर,",
+   "en": "This figure of speech is used for the good of the worlds. Creatures, the lords of creatures, embodied forms, gods and asuras,"
+  },
+  {
+   "n": 30,
+   "sa": "इन्द्रियाणीन्द्रियार्थाश्च महाभूतानि पञ्च च ।\nतन्मात्राण्यथ भूतादिर्बुद्धिश्च सह दैवतैः ॥",
+   "hi": "इंद्रियाँ, इंद्रियों के विषय, पाँच महाभूत, तन्मात्राएँ, भूतादि (अहंकार) और देवताओं सहित बुद्धि,",
+   "en": "the senses, their objects, the five great elements, the subtle elements, the source of elements and the intellect with its deities:"
+  },
+  {
+   "n": 31,
+   "sa": "अहस्तिष्ठन्ति सर्वाणि परमेशस्य धीमतः ।\nअहरन्ते प्रलीयन्ते रात्र्यन्ते विश्वसम्भवः ॥",
+   "hi": "ये सब बुद्धिमान परमेश्वर के दिन में स्थित रहते हैं; दिन के अंत में लीन हो जाते हैं, (और) रात के अंत में विश्व की उत्पत्ति (होती है)।",
+   "en": "all these abide in the day of the wise Supreme Lord; at the day's end they are dissolved, and at the night's end the universe arises again."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
