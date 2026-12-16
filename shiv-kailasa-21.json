@@ -1,0 +1,285 @@
+{
+ "chapter": 21,
+ "title_sa": "यतीनामेकादशाहकृत्यवर्णनम्",
+ "title_hi": "यतियों के ग्यारहवें दिन के कर्म",
+ "title_en": "The Rites for Renunciants on the Eleventh Day",
+ "summary_hi": "ग्यारहवें दिन वेदी को साफ़ और लीपकर पश्चिम से पूर्व तक पाँच मंडल बनाए जाते हैं, और उनमें आगे ले जाने वाली पाँच देवियों (जो यति को शिव-पद तक ले जाती हैं) का \"ॐ ह्रीम्\" से आवाहन होता है। उनका ध्यान लाल वस्त्रों, माणिक्य के मुकुटों, तीन नेत्रों और पाश, अंकुश, अभय और वर धारण किए रूप में किया जाता है; उन्हें पाद्य, अर्घ्य, स्नान, वस्त्र, आभूषण, चंदन, फूल, धूप, दीप और शहद मिली खीर अर्पित करके, शिव-पद चाहने वाले यति की रक्षा की प्रार्थना की जाती है, और प्रसाद कन्याओं को, गायों को या जल में दिया जाता है। यति के लिए केवल पार्वण श्राद्ध होता है, एकोद्दिष्ट नहीं: चार शिव-भक्त ब्राह्मणों को विश्वेदेव, आत्मा, अंतरात्मा और परमात्मा के लिए भोजन कराना और तीन पिंड देना। उसी दिन नारायण-बलि: विष्णु की महापूजा, बारह ब्राह्मणों की केशव आदि नामों से पूजा, जूते, छत्र और वस्त्र का दान, और भूमि पर खीर की बलि।",
+ "summary_en": "On the eleventh day the altar is swept and plastered, five diagrams are drawn from west to east, and the five goddesses who escort the renunciant to Shiva's abode are invoked in them with \"Om hrim\". They are envisioned in red garments, with ruby crowns and three eyes, holding a noose and a goad and showing fearlessness and boon-giving; water for the feet, water of honour, bathing, garments, ornaments, sandal, flowers, incense, lamps and rice pudding with honey are offered to them, they are asked to protect the renunciant who seeks Shiva's abode, and their blessed food is given to young girls, to cows or into water. For a renunciant only the parvana shraddha is performed, never the ekoddishta: four Brahmins devoted to Shiva are fed for the Vishvedevas, the self, the inner self and the Supreme Self, and three rice balls are offered. On the same day comes the Narayana offering: a great worship of Vishnu, honouring twelve Brahmins with the names beginning with Keshava, gifts of sandals, umbrellas and clothes, and an offering of rice pudding on the ground.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "एकादशेऽह्नि सम्प्राप्ते यो विधिः समुदाहृतः ।\nतं वक्ष्ये मुनिशार्दूल यतीनां स्नेहतस्तव ॥",
+   "hi": "हे मुनिशार्दूल, ग्यारहवाँ दिन आने पर यतियों की जो विधि कही गई है, वह तुम्हारे स्नेह से कहूँगा।",
+   "en": "Tiger among sages, out of affection for you I shall tell the rite prescribed for renunciants when the eleventh day comes.",
+   "speaker_sa": "सुब्रह्मण्य उवाच",
+   "speaker_hi": "सुब्रह्मण्य (स्कंद) ने कहा",
+   "speaker_en": "Skanda said"
+  },
+  {
+   "n": 2,
+   "sa": "सम्मार्ज्य वेदीमालिप्य कृत्वा पुण्याहवाचनम् ।\nप्रोक्ष्य पश्चिममारभ्य पूर्वान्तं पञ्च च क्रमात् ॥",
+   "hi": "वेदी को साफ़ करके, लीपकर, पुण्याहवाचन करके, प्रोक्षण करके, पश्चिम से आरंभ करके पूर्व तक क्रम से पाँच",
+   "en": "Sweeping and plastering the altar, having the auspicious day proclaimed and sprinkling it, beginning from the west and going to the east, in order, five"
+  },
+  {
+   "n": 3,
+   "sa": "मण्डलान्युत्तराशास्यः कुर्यात्स्वयमवस्थितः ।\nप्रादेशमात्रं सङ्कल्प्य चतुरस्रं च मध्यतः ॥",
+   "hi": "मंडल स्वयं उत्तर की ओर मुख करके खड़े होकर बनाए; बीच में एक बालिश्त का चौकोर कल्पित करके,",
+   "en": "diagrams one should draw oneself, standing and facing north; imagining a square of a span in the middle,"
+  },
+  {
+   "n": 4,
+   "sa": "बिन्दुत्रिकोणषट्कोणवृत्ताकाराणि च क्रमात् ।\nशङ्खं च पुरतः स्थाप्य पूजोक्तक्रममार्गतः ॥",
+   "hi": "क्रम से बिंदु, त्रिकोण, षट्कोण और वृत्त के आकार (बनाए); और सामने शंख रखकर पूजा के बताए क्रम के मार्ग से,",
+   "en": "and in order the shapes of point, triangle, hexagon and circle; and setting a conch in front, by the path given for worship,"
+  },
+  {
+   "n": 5,
+   "sa": "प्राणानायम्य सङ्कल्प्य पूजयित्वा सुरेश्वरीः ।\nदेवताः पञ्च पूर्वोक्ता अतिवाहिकरूपिणीः ॥",
+   "hi": "प्राणायाम करके, संकल्प करके, पहले कहे गए आगे ले जाने वाले रूप वाले पाँच देवताओं, देवेश्वरियों की पूजा करके,",
+   "en": "controlling the breath and making the resolve, one should worship the five goddesses mentioned before, the escorts;"
+  },
+  {
+   "n": 6,
+   "sa": "सन्त्यज्योत्तरतो दर्भानयश्च संस्पृशेत् ततः ।\nपश्चिमादि समारभ्य षडुत्थासनमार्गतः ॥",
+   "hi": "उत्तर की ओर दर्भ छोड़कर, फिर जल का स्पर्श करे; पश्चिम आदि से आरंभ करके छह उत्थापनों के आसन के मार्ग से",
+   "en": "casting darbha grass to the north, one should then touch water; and beginning from the west, by the path of the seat of six raisings,"
+  },
+  {
+   "n": 7,
+   "sa": "मण्डलानि च तेष्वन्तः पुष्पाण्याधाय पीठवत् ।\nॐ ह्रीमित्युक्त्वाग्निरूपां तामतिवाहिकदेवताम् ॥",
+   "hi": "उन मंडलों के भीतर पीठ की तरह फूल रखकर, \"ॐ ह्रीम्\" कहकर उस अग्नि-रूप आतिवाहिक देवता का",
+   "en": "placing flowers within the diagrams like a seat, saying \"Om hrim\", one should invoke that escorting deity in the form of fire,"
+  },
+  {
+   "n": 8,
+   "sa": "आवाहयामि नम इत्यन्तं सर्वत्र भावयेत् ।\nदर्शयेत्स्थापनाद्यास्तु मुद्राः प्रत्येकमादरात् ॥",
+   "hi": "\"आवाहयामि नमः\" अंत वाले (मंत्र से) सब जगह भावना करे; प्रत्येक को आदर से स्थापन आदि मुद्राएँ दिखाए।",
+   "en": "contemplating each with the mantra ending \"I invoke you, salutations\"; and to each one should reverently show the gestures of installation and the rest."
+  },
+  {
+   "n": 9,
+   "sa": "ह्रांह्रीमित्यादिना कुर्यादासामङ्गानि च क्रमात् ।\nपाशाङ्कुशाभयाभीष्टपाणिचन्द्रोपलप्रभाः ॥",
+   "hi": "\"ह्रां ह्रीम्\" आदि से क्रम से इनके अंगों (का न्यास) करे। (वे) पाश, अंकुश, अभय और वर हाथों में लिए, चंद्रकांत मणि जैसी प्रभा वाली,",
+   "en": "With \"hram hrim\" and the rest one should place their limbs in order. They hold a noose, a goad, and show fearlessness and boon-giving, shining like moonstone,"
+  },
+  {
+   "n": 10,
+   "sa": "रक्ताङ्गुलीयकच्छायरञ्जिताखिलदिङ्मुखाः ।\nरक्ताम्बरधराः हस्तपदपङ्कजशोभिताः ॥",
+   "hi": "लाल अँगूठियों की छाया से सब दिशाओं को रंगने वाली, लाल वस्त्र धारण किए, हाथ और पैर रूपी कमलों से शोभित,",
+   "en": "tinting every quarter with the glow of their red rings, clad in red, graced with lotus hands and feet,"
+  },
+  {
+   "n": 11,
+   "sa": "त्रिनेत्रोल्लासिवदनपूर्णचन्द्रमनोहराः ।\nमाणिक्यमुकुटोद्भासिचन्द्रलेखावतंसिताः ॥",
+   "hi": "तीन नेत्रों से चमकते मुख वाली, पूर्ण चंद्र जैसी मनोहर, माणिक्य के मुकुट पर चमकती चंद्रलेखा का आभूषण धारण किए,",
+   "en": "their faces bright with three eyes, lovely as the full moon, wearing the crescent shining on ruby crowns,"
+  },
+  {
+   "n": 12,
+   "sa": "कुण्डलामृष्टगण्डाश्च पीनोन्नतपयोधराः ।\nहारकेयूरकटककाञ्चीदाममनोहराः ॥",
+   "hi": "कुंडलों से छुए गालों वाली, भरे, उन्नत वक्ष वाली, हार, बाजूबंद, कंगन और करधनी से मनोहर,",
+   "en": "their cheeks brushed by earrings, full-bosomed, lovely with necklaces, armlets, bracelets and girdles,"
+  },
+  {
+   "n": 13,
+   "sa": "तनुमध्याः पृथुश्रोण्यो रक्तदिव्याम्बरावृताः ।\nमाणिक्यमयमञ्जीरसिञ्जत्पदसरोरुहाः ।\nपादाङ्गुलीयकश्रोणीर्मञ्जुलातिमनोहराः ॥",
+   "hi": "पतली कमर, चौड़े नितंबों वाली, लाल दिव्य वस्त्रों से ढकी, माणिक्य के नूपुरों से बजते चरण-कमलों वाली, पैरों की अँगूठियों और करधनी से सुंदर, अत्यंत मनोहर।",
+   "en": "slender-waisted, broad-hipped, wrapped in red divine garments, their lotus feet tinkling with ruby anklets, charming with toe rings and girdles, most lovely."
+  },
+  {
+   "n": 14,
+   "sa": "अनुग्रहेण मूर्तेन शिववत् किं नु साध्यते ।\nतस्माच्छक्त्यात्ममूर्तेन सर्वं साध्यं महेशवत् ॥",
+   "hi": "मूर्त अनुग्रह से शिव की तरह क्या सिद्ध नहीं होता? इसलिए शक्ति-स्वरूप मूर्ति से महेश की तरह सब सिद्ध होता है।",
+   "en": "What cannot be accomplished, as by Shiva, through grace made embodied? So through these forms, which are Shakti, everything can be accomplished, as by Mahesha."
+  },
+  {
+   "n": 15,
+   "sa": "सर्वानुग्रहकर्त्रैव स्वीकृताः पञ्चमूर्तयः ।\nसर्वकार्यकरा दिव्याः परानुग्रहतत्पराः ॥",
+   "hi": "सब पर अनुग्रह करने वाले (शिव) ने ही (ये) पाँच मूर्तियाँ स्वीकार की हैं, सब कार्य करने वाली, दिव्य, दूसरों पर अनुग्रह में तत्पर।",
+   "en": "These five forms have been taken on by the giver of grace to all himself; they accomplish every task, divine, intent on grace to others."
+  },
+  {
+   "n": 16,
+   "sa": "एवं ध्यात्वा तु ताः सर्वा अनुग्रहपराः शिवाः ।\nपादयोः पाद्यमेतासां दद्याच्छङ्खोदबिन्दुभिः ॥",
+   "hi": "अनुग्रह में तत्पर उन सब शिवाओं का ऐसा ध्यान करके शंख के जल की बूँदों से इनके पैरों पर पाद्य दे।",
+   "en": "Meditating thus on all those auspicious ones intent on grace, one should offer water at their feet with drops from the conch."
+  },
+  {
+   "n": 17,
+   "sa": "हस्तेष्वाचमनीयं च मौलिष्वर्घ्यं प्रदापयेत् ।\nशङ्खोदबिन्दुभिस्तासां स्नानकर्म च भावयेत् ॥",
+   "hi": "हाथों में आचमनीय और सिरों पर अर्घ्य दे; शंख के जल की बूँदों से उनके स्नान-कर्म की भावना करे।",
+   "en": "One should give water to sip in their hands and the water of honour on their heads; with drops of conch water one should imagine bathing them."
+  },
+  {
+   "n": 18,
+   "sa": "रक्ताम्बराणि दिव्यानि सोत्तरीयाणि दापयेत् ।\nमुकुटादीन्यनर्घ्याणि दद्यादाभरणानि च ॥",
+   "hi": "उत्तरीय सहित दिव्य लाल वस्त्र दे; मुकुट आदि अमूल्य आभूषण दे।",
+   "en": "One should offer divine red garments with upper cloths, and priceless ornaments, crowns and the rest."
+  },
+  {
+   "n": 19,
+   "sa": "सुवासितं च श्रीखण्डमक्षतांश्चातिशोभनान् ।\nसुरभीणि मनोज्ञानि कुसुमानि च दापयेत् ॥",
+   "hi": "सुगंधित चंदन, अत्यंत सुंदर अक्षत, और सुगंधित, मनोहर फूल दे।",
+   "en": "One should offer fragrant sandal, beautiful unbroken rice and sweet-smelling, lovely flowers."
+  },
+  {
+   "n": 20,
+   "sa": "धूपं च परमामोदं साज्यवर्तिं च दीपकम् ।\nसर्वं समर्पयामीति प्रणवं ह्रीमुपक्रमात् ॥",
+   "hi": "परम सुगंधित धूप और घी की बाती वाला दीप (देकर), \"सर्वं समर्पयामि\" (कहकर), प्रणव और \"ह्रीम्\" से आरंभ करके",
+   "en": "Incense of the finest fragrance and a lamp with a ghee wick, saying \"I offer all\", beginning with Om and \"hrim\""
+  },
+  {
+   "n": 21,
+   "sa": "नमोऽन्तं च ततो दद्यात्पायसं मधुनाप्लुतम् ।\nसाज्यशर्करयापूपकदलीगुडपूरितम् ॥",
+   "hi": "और नमः-अंत वाला (मंत्र कहकर) फिर शहद से भीगी खीर दे, घी, शक्कर, पुए, केले और गुड़ से भरी,",
+   "en": "and ending with \"namah\", one should then offer rice pudding soaked in honey, rich with ghee, sugar, cakes, bananas and jaggery,"
+  },
+  {
+   "n": 22,
+   "sa": "प्रत्येकं कदलीपत्रे भरितं च सुवासितम् ।\nभूर्भुवः स्वरिति प्रोच्य प्रोक्ष्णादीनि कारयेत् ॥",
+   "hi": "प्रत्येक केले के पत्ते पर भरी और सुगंधित; \"भूर्भुवः स्वः\" कहकर प्रोक्षण आदि करे।",
+   "en": "heaped and fragrant on a plantain leaf for each; saying \"Bhur bhuvah svah\", one should sprinkle it and so on."
+  },
+  {
+   "n": 23,
+   "sa": "ॐ ह्रीमिति समुच्चार्य नैवेद्यं वह्निजायया ।\nपानीयं नम इत्युक्त्वा परं प्रेम्णा समर्पयेत् ॥",
+   "hi": "\"ॐ ह्रीम्\" उच्चारित करके अग्नि-जाया (स्वाहा) से नैवेद्य, और \"पानीयं नमः\" कहकर परम प्रेम से जल अर्पित करे।",
+   "en": "Uttering \"Om hrim\", one should offer the food with \"svaha\", and with \"Water, salutations\" offer drink with the deepest love."
+  },
+  {
+   "n": 24,
+   "sa": "तत उद्वासयेत् प्रीत्या पूर्वतो मुनिसत्तम ।\nस्थलं विशोध्य गण्डूषाचमनार्घ्याणि दापयेत् ॥",
+   "hi": "हे श्रेष्ठ मुनि, फिर पूर्व से (आरंभ करके) प्रेम से (नैवेद्य) हटाए; स्थान शुद्ध करके कुल्ला, आचमन और अर्घ्य दे।",
+   "en": "Then, best of sages, one should lovingly remove it, beginning from the east; cleansing the place, one should offer water for rinsing, sipping and honour."
+  },
+  {
+   "n": 25,
+   "sa": "ताम्बूलं धूपदीपौ च प्रदक्षिणनमस्कृती ।\nविधाय प्रार्थयेदेताः शिरस्यञ्जलिमादधत् ॥",
+   "hi": "ताम्बूल, धूप-दीप, प्रदक्षिणा और नमस्कार करके सिर पर अंजलि रखकर इनसे प्रार्थना करे:",
+   "en": "Offering betel, incense and lamps, circling and bowing, with joined hands raised to the head, one should pray to them:"
+  },
+  {
+   "n": 26,
+   "sa": "श्रीमातरः सुप्रसन्ना यतिं शिवपदैषिणम् ।\nरक्षणीयं प्रब्रुवन्तु परमेशपदाब्जयोः ॥",
+   "hi": "\"अत्यंत प्रसन्न श्री माताएँ शिव-पद चाहने वाले (इस) यति को परमेश्वर के चरण-कमलों में रक्षणीय बताएँ।\"",
+   "en": "\"May the revered Mothers, well pleased, commend this renunciant who seeks Shiva's abode as one to be protected at the lotus feet of the Supreme Lord.\""
+  },
+  {
+   "n": 27,
+   "sa": "इति सम्प्रार्थ्य ताः सर्वा विसृज्य च यथागतम् ।\nतासां प्रसादमुद्धृत्य कन्यकाभ्यः प्रदापयेत् ॥",
+   "hi": "इस प्रकार उन सबसे प्रार्थना करके, (उन्हें) जैसे आईं वैसे विदा करके, उनका प्रसाद उठाकर कन्याओं को दे,",
+   "en": "Having so prayed to them all and sent them away as they came, one should take up their blessed food and give it to young girls,"
+  },
+  {
+   "n": 28,
+   "sa": "गोभ्यो वा जलमध्ये वा निक्षिपेन्नान्यथा क्वचित् ।\nअत्रैव पार्वणं कुर्यान्नैकोद्दिष्टं यतेः क्वचित् ॥",
+   "hi": "या गायों को दे, या जल के बीच डाले, कहीं अन्यथा नहीं। यहीं पार्वण (श्राद्ध) करे; यति का एकोद्दिष्ट कहीं नहीं (होता)।",
+   "en": "or to cows, or cast it into water, and nowhere else. Here one should perform the parvana shraddha; the ekoddishta is never performed for a renunciant."
+  },
+  {
+   "n": 29,
+   "sa": "अत्रायं पार्वणश्राद्धे नियमः प्रोच्यते मया ।\nतं श‍ृणुष्व मुनिश्रेष्ठ येन श्रेयो भवेत्ततः ॥",
+   "hi": "यहाँ पार्वण श्राद्ध में मैं यह नियम कहता हूँ; हे श्रेष्ठ मुनि, उसे सुनो, जिससे (सबका) कल्याण हो।",
+   "en": "Here I state the rule for this parvana shraddha; hear it, best of sages, so that good may come of it."
+  },
+  {
+   "n": 30,
+   "sa": "कर्ता स्नात्वा धृतप्राण उपवीती समाहितः ।\nसपवित्रकरस्त्वस्यां पुण्यतिथ्यामिति ब्रुवन् ॥",
+   "hi": "करने वाला स्नान करके, प्राण रोककर, यज्ञोपवीत पहने, एकाग्र, हाथ में पवित्री लिए \"इस पुण्य तिथि पर\" कहते हुए,",
+   "en": "The performer, having bathed, controlling his breath, wearing the sacred thread, focused, with a kusha ring on his hand, saying \"On this holy day\","
+  },
+  {
+   "n": 31,
+   "sa": "करिष्ये पार्वणं श्राद्धमिति सङ्कल्प्य चोत्तरे ।\nदद्याद्दर्भानुत्तमांश्च ह्यासनार्थं जलं स्पृशेत् ॥",
+   "hi": "\"पार्वण श्राद्ध करूँगा\" ऐसा संकल्प करके, उत्तर में आसन के लिए उत्तम दर्भ दे और जल का स्पर्श करे।",
+   "en": "and resolving, \"I shall perform the parvana shraddha\", should lay excellent darbha grass to the north for seats and touch water."
+  },
+  {
+   "n": 32,
+   "sa": "तत्रोपवेशयेद्भक्त्या साभ्यङ्गं कृतमज्जनान् ।\nआहूय चतुरो विप्रान् शिवभक्तान्दृढव्रतान् ॥",
+   "hi": "चार दृढ़ व्रत वाले, शिव-भक्त ब्राह्मणों को बुलाकर, (जिन्होंने) तेल लगाकर स्नान किया हो, भक्ति से वहाँ बैठाए।",
+   "en": "Inviting four Brahmins of firm vows, devoted to Shiva, who have bathed after oiling themselves, one should seat them there with devotion."
+  },
+  {
+   "n": 33,
+   "sa": "विश्वेदेवार्थं भवता प्रसादः क्रियतामिति ।\nआत्मने भवता पश्चादन्तरात्मन इत्यपि ॥",
+   "hi": "\"विश्वेदेवों के लिए आप कृपा करें\", फिर \"आत्मा के लिए आप\", और \"अंतरात्मा के लिए\" भी,",
+   "en": "\"Be gracious for the sake of the Vishvedevas\", then \"you, for the self\", and \"for the inner self\" too,"
+  },
+  {
+   "n": 34,
+   "sa": "परमात्मन इत्येवं प्रोच्य प्रार्थ्य च तान्यतिः ।\nश्रद्धया वरणं तेषां कुर्याद्याथार्थ्यमादरात् ॥",
+   "hi": "और \"परमात्मा के लिए\", ऐसा कहकर और उनसे प्रार्थना करके (यह) यति (का कर्ता) श्रद्धा और आदर से यथार्थ रूप से उनका वरण करे।",
+   "en": "and \"for the Supreme Self\": saying this and entreating them, the performer should choose them truly, with faith and respect."
+  },
+  {
+   "n": 35,
+   "sa": "पादौ प्रक्षाल्य तेषां तु प्राङ्मुखानुपवेश्य च ।\nगन्धादिभिरलङ्कृत्य भोजयेच्च शिवाग्रतः ॥",
+   "hi": "उनके पैर धोकर, पूर्व की ओर मुख करके बैठाकर, गंध आदि से सजाकर शिव के सामने भोजन कराए।",
+   "en": "Washing their feet, seating them facing east and adorning them with scents and the like, one should feed them before Shiva."
+  },
+  {
+   "n": 36,
+   "sa": "गोमयेनोपलिप्यात्र दर्भान्प्रागग्रकल्पितान् ।\nआस्तीर्य संयतप्राणः पिण्डानां च प्रदानकम् ॥",
+   "hi": "यहाँ गोबर से लीपकर, पूर्व की ओर नोक वाले दर्भ बिछाकर, प्राण रोककर \"पिंड-दान",
+   "en": "Plastering the place here with cow dung and spreading darbha grass with tips to the east, with breath controlled, resolving"
+  },
+  {
+   "n": 37,
+   "sa": "करिष्य इति सङ्कल्प्य मण्डलत्रयमर्च्य च ।\nआत्मानमन्तरात्मानं परमात्मनमप्यतः ॥",
+   "hi": "करूँगा\", ऐसा संकल्प करके, तीन मंडलों की पूजा करके, फिर आत्मा, अंतरात्मा और परमात्मा को",
+   "en": "\"I shall offer the rice balls\", and worshipping three diagrams, then to the self, the inner self and the Supreme Self,"
+  },
+  {
+   "n": 38,
+   "sa": "चतुर्थ्यन्तं वदन् पश्चादिमं पिण्डमितीरयन् ।\nददामीति च सम्प्रोच्य दद्यात्पिण्डान् स्वभक्तितः ॥",
+   "hi": "चतुर्थी-अंत में कहते हुए, फिर \"इमं पिण्डम्\" कहकर, \"ददामि\" बोलकर अपनी भक्ति से पिंड दे।",
+   "en": "naming them in the dative and then saying \"this rice ball\" and \"I give\", one should offer the rice balls with devotion."
+  },
+  {
+   "n": 39,
+   "sa": "कुशोदकं ततो दद्याद्यथाविधि विधानतः ।\nतत उत्थाय वै कुर्यात् प्रदक्षिणनमस्कृती ॥",
+   "hi": "फिर विधिपूर्वक कुश-जल दे; फिर उठकर प्रदक्षिणा और नमस्कार करे।",
+   "en": "Then one should offer kusha water according to the rite; then rise, circle and bow."
+  },
+  {
+   "n": 40,
+   "sa": "ततो दत्त्वा ब्राह्मणेभ्यो दक्षिणां च यथाविधि ।\nनारायणबलिं कुर्यात् तस्मिन्नेव स्थले दिने ॥",
+   "hi": "फिर ब्राह्मणों को विधिपूर्वक दक्षिणा देकर, उसी दिन उसी स्थान पर नारायण-बलि करे।",
+   "en": "Then, giving gifts to the Brahmins as prescribed, one should perform the Narayana offering on that same day and in that same place."
+  },
+  {
+   "n": 41,
+   "sa": "रक्षार्थमेव सर्वत्र विष्णोः पूजाविधिः स्मृतः ।\nकुर्याद्विष्णोर्महापूजां पायसान्नं निवेदयेत् ॥",
+   "hi": "सब जगह रक्षा के लिए ही विष्णु की पूजा-विधि कही गई है; विष्णु की महापूजा करे और खीर-अन्न निवेदित करे।",
+   "en": "Everywhere the worship of Vishnu is prescribed for protection; one should perform a great worship of Vishnu and offer rice pudding."
+  },
+  {
+   "n": 42,
+   "sa": "द्वादशाथ समाहूय ब्राह्मणान्वेदपारगान् ।\nकेशवादिभिरभ्यर्च्य गन्धपुष्पाक्षतादिभिः ॥",
+   "hi": "फिर वेदों में पारंगत बारह ब्राह्मणों को बुलाकर, केशव आदि (नामों) से गंध, पुष्प, अक्षत आदि से पूजा करके,",
+   "en": "Then, inviting twelve Brahmins versed in the Vedas and honouring them with the names beginning with Keshava, with scents, flowers, unbroken rice and the rest,"
+  },
+  {
+   "n": 43,
+   "sa": "उपानच्छत्रवस्त्रादि दत्त्वा तेभ्यो यथाविधि ।\nसन्तोषयेन्महाभक्त्या विविधैर्वचनैः शुभैः ॥",
+   "hi": "उन्हें विधिपूर्वक जूते, छत्र, वस्त्र आदि देकर, बड़ी भक्ति से विविध शुभ वचनों से संतुष्ट करे।",
+   "en": "and giving them sandals, umbrellas, clothes and the like as prescribed, one should please them with great devotion and many kind words."
+  },
+  {
+   "n": 44,
+   "sa": "आस्तीर्य दर्भान्पूर्वाग्रान्भूः स्वाहा च भुवः भुवः ।\nप्रणवादि प्रोच्य भूमौ पायसान्नं बलिं हरेत् ॥",
+   "hi": "पूर्व की ओर नोक वाले दर्भ बिछाकर, प्रणव से आरंभ करके \"भूः स्वाहा\", \"भुवः स्वाहा\" कहकर भूमि पर खीर की बलि दे।",
+   "en": "Spreading darbha grass with tips to the east and saying, beginning with Om, \"Bhuh svaha\", \"Bhuvah svaha\", one should offer the rice pudding on the ground."
+  },
+  {
+   "n": 45,
+   "sa": "एकादशाहसुविधिर्मया प्रोक्तो मुनीश्वर ।\nद्वादशाहविधिं वक्ष्ये श‍ृणुष्वादरतो द्विज ॥",
+   "hi": "हे मुनीश्वर, मैंने ग्यारहवें दिन की उत्तम विधि कही; हे द्विज, (अब) बारहवें दिन की विधि कहूँगा, आदर से सुनो।",
+   "en": "Lord of sages, I have told the excellent rite of the eleventh day; twice-born one, I shall now tell the rite of the twelfth day; listen with respect."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
