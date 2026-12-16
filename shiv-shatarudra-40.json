@@ -1,0 +1,345 @@
+{
+ "chapter": 40,
+ "title_sa": "किरातावतारवर्णने भिल्लार्जुनसंवादः",
+ "title_hi": "किरात अवतार: भील और अर्जुन का संवाद",
+ "title_en": "The Kirata Incarnation: The Bhil and Arjuna",
+ "summary_hi": "शिव अपने गण को बाण लाने भेजते हैं; अर्जुन भी बाण उठाने पहुँचते हैं। गण कहता है कि बाण उसके स्वामी का है, जिसने अर्जुन के शत्रु को मारा, और अर्जुन को झूठा, कृतघ्न तपस्वी कहता है। अर्जुन उत्तर देते हैं कि वे राजा हैं और भील से नहीं, उसके स्वामी से ही युद्ध करेंगे। संदेश लेकर गण लौटता है; किरात-रूप शिव सेना सहित आते हैं, फिर दूत भेजकर बाण छोड़ने और लौट जाने को कहते हैं। अर्जुन मना कर देते हैं: बाण देना कुल का कलंक होगा; सिंह सियार से नहीं डरता। तब शिव सेना लेकर अर्जुन की ओर बढ़ते हैं।",
+ "summary_en": "Shiva sends one of his ganas to fetch the arrow; Arjuna too comes to take it. The gana says the arrow belongs to his master, who killed Arjuna's enemy, and calls Arjuna a lying, ungrateful ascetic. Arjuna replies that he is a king and will fight not the Bhil but only his master. The gana returns with the message; Shiva in Kirata form comes with his army, then sends the messenger again to tell Arjuna to give up the arrow and go. Arjuna refuses: giving up the arrow would shame his family; a lion does not fear a jackal. Then Shiva advances on Arjuna with his army.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "सनत्कुमार सर्वज्ञ श‍ृणु लीलां परात्मनः ।\nभक्तवात्सल्यसंयुक्तां तद् दृढत्वविदर्भिताम् ॥",
+   "hi": "हे सर्वज्ञ सनत्कुमार, परमात्मा की वह लीला सुनो, जो भक्तवत्सलता से युक्त है और उस (भक्त) की दृढ़ता से भरी है।",
+   "en": "All-knowing Sanatkumara, hear the play of the Supreme Self, full of tenderness for his devotee and bringing out that devotee's steadfastness.",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 2,
+   "sa": "शिवोऽप्यथ स्वभृत्यं वै प्रेषयामास स द्रुतम् ।\nबाणार्थं च तदा तत्रार्जुनोऽपि समगात्ततः ॥",
+   "hi": "फिर शिव ने भी बाण के लिए अपने सेवक को शीघ्र भेजा; तब अर्जुन भी उसी (बाण) के लिए वहाँ आ गए।",
+   "en": "Then Shiva quickly sent his servant to fetch the arrow; at the same time Arjuna too came there for it."
+  },
+  {
+   "n": 3,
+   "sa": "एकस्मिन् समये प्राप्तौ बाणार्थं तद्गणार्जुनौ ।\nअर्जुनस्तं पराभर्त्स्य स्वबाणं चाग्रहीत्तदा ॥",
+   "hi": "बाण के लिए वह गण और अर्जुन एक ही समय पहुँचे; अर्जुन ने उसे डाँटकर तब अपना बाण उठा लिया।",
+   "en": "The gana and Arjuna reached it at the same moment for the arrow; Arjuna rebuked him and picked up his own arrow."
+  },
+  {
+   "n": 4,
+   "sa": "गणः प्रोवाच तं तत्र किमर्थं गृह्यते शरः ।\nबाणश्चैवास्मदीयो वै मुच्यतां ऋषिसत्तम ॥",
+   "hi": "गण ने वहाँ उनसे कहा: बाण क्यों ले रहे हो? यह बाण तो हमारा है; हे ऋषिश्रेष्ठ, इसे छोड़ दो।",
+   "en": "The gana said to him there: Why are you taking the arrow? This arrow is ours; best of seers, let it go."
+  },
+  {
+   "n": 5,
+   "sa": "इत्युक्तस्तेन भिल्लस्य गणेन मुनिसत्तम ।\nसोऽर्जुनः शङ्करं स्मृत्वा वचनं च तमब्रवीत् ॥",
+   "hi": "हे मुनिश्रेष्ठ, भील के उस गण के ऐसा कहने पर अर्जुन ने शंकर का स्मरण करके उससे यह वचन कहा:",
+   "en": "Best of sages, when the Bhil's gana said this, Arjuna remembered Shankara and spoke to him:"
+  },
+  {
+   "n": 6,
+   "sa": "अज्ञात्वा किं च वदसि मूर्खोऽसि त्वं वनेचर ।\nबाणश्च मोचितो मेऽद्य त्वदीयश्च कथं पुनः ॥",
+   "hi": "हे वनचर, बिना जाने क्या बोल रहे हो? तुम मूर्ख हो; बाण आज मैंने छोड़ा है, फिर वह तुम्हारा कैसे हुआ?",
+   "en": "Forest-dweller, why do you speak without knowing? You are a fool; I loosed this arrow today; how then is it yours?",
+   "speaker_sa": "अर्जुन उवाच",
+   "speaker_hi": "अर्जुन ने कहा",
+   "speaker_en": "Arjuna said"
+  },
+  {
+   "n": 7,
+   "sa": "रेखारूपं च पिच्छानि मन्नामाङ्कित एव च ।\nत्वदीयश्च कथं जातः स्वभावो दुस्त्यजस्तव ॥",
+   "hi": "इसकी रेखाएँ, पंख और यह मेरे नाम से अंकित है; यह तुम्हारा कैसे हुआ? तुम्हारा स्वभाव छूटना कठिन है।",
+   "en": "Its markings, its feathers, and it is inscribed with my name; how did it become yours? Your nature is hard to change."
+  },
+  {
+   "n": 8,
+   "sa": "इत्येवं तद्वचः श्रुत्वा विहस्य स गणेश्वरः ।\nअर्जुनं ऋषिरूपं तं भिल्लो वाक्यमुपाददे ॥",
+   "hi": "उनका यह वचन सुनकर वह गणेश्वर भील हँसा और ऋषि-रूप उन अर्जुन से बोला:",
+   "en": "Hearing these words, that chief of ganas in Bhil form laughed and said to Arjuna in his ascetic's guise:",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 9,
+   "sa": "तापस श्रूयतां रे त्वं न तपः क्रियते त्वया ।\nवेषतश्च तपस्वी त्वं न यथार्थं छलायते ॥",
+   "hi": "अरे तपस्वी, सुनो; तुम तप नहीं कर रहे; वेश से तुम तपस्वी हो, वास्तव में नहीं; (तुम) छल करते हो।",
+   "en": "Listen, ascetic; you are not doing penance; you are an ascetic only by your dress, not in truth; you deceive."
+  },
+  {
+   "n": 10,
+   "sa": "तपस्वी च कथं मिथ्या भाषणं कुरुते नरः ।\nनैकाकिनं च मां त्वं च जानीहि वाहिनीपतिम् ॥",
+   "hi": "तपस्वी मनुष्य झूठ कैसे बोलता है? और मुझे अकेला मत समझो; मुझे सेनापति (का सेवक) जानो।",
+   "en": "How can an ascetic tell lies? And do not think I am alone; know me as a man of the army's chief."
+  },
+  {
+   "n": 11,
+   "sa": "बहुभिर्वनभिल्लैश्च युक्तः स्वामी स आसते ।\nसमर्थः सर्वथा कर्तुं विग्रहानुग्रहौ पुनः ॥",
+   "hi": "मेरे स्वामी अनेक वनवासी भीलों के साथ विराजमान हैं; वे युद्ध और कृपा दोनों करने में सब प्रकार समर्थ हैं।",
+   "en": "My master stands at the head of many forest Bhils; he is fully able both to fight and to show favour."
+  },
+  {
+   "n": 12,
+   "sa": "वर्तते तस्य बाणोऽयं यो नीतश्च त्वयाधुना ।\nअयं बाणश्च ते पार्श्वे न स्थास्यति कदाचन ॥",
+   "hi": "यह बाण, जिसे तुमने अभी उठाया है, उन्हीं का है; यह बाण तुम्हारे पास कभी नहीं रहेगा।",
+   "en": "This arrow that you have just taken is his; it will never stay with you."
+  },
+  {
+   "n": 13,
+   "sa": "तपःफलं कथं त्वं च हातुमिच्छसि तापस ।\nचौर्याच्छलादर्द्यमानाद् विस्मयात्सत्यभञ्जनात् ॥",
+   "hi": "हे तापस, तुम अपने तप का फल क्यों खोना चाहते हो? चोरी, छल, पीड़ा देने, अहंकार और सत्य तोड़ने से,",
+   "en": "Ascetic, why do you want to throw away the fruit of your penance? By theft, deceit, causing pain, pride and breaking the truth,"
+  },
+  {
+   "n": 14,
+   "sa": "तपसा क्षीयते सत्यमेतदेव मया श्रुतम् ।\nतस्माच्च तपसस्तेऽद्य भविष्यति फलं कुतः ॥",
+   "hi": "तप क्षीण हो जाता है; यही मैंने सुना है; इसलिए आज तुम्हारे तप का फल कहाँ से होगा?",
+   "en": "penance wastes away; so I have heard; then where will the fruit of your penance come from today?"
+  },
+  {
+   "n": 15,
+   "sa": "तस्मादमुक्तबाणो हि कृतघ्नस्त्वं भविष्यसि ।\nममैव स्वामिना बाणस्तवार्थे मोचितो ध्रुवम् ॥",
+   "hi": "इसलिए बाण न छोड़ने से तुम कृतघ्न ठहरोगे; मेरे स्वामी ने ही निश्चय ही तुम्हारे लिए बाण छोड़ा था।",
+   "en": "So if you do not give up the arrow you will prove ungrateful; it was my master who surely loosed the arrow for your sake."
+  },
+  {
+   "n": 16,
+   "sa": "शत्रुश्च मारितस्तेन पुनर्बाणश्च रक्षितः ।\nअत्यन्तं च कृतघ्नोऽसि तपोऽशुभकरस्तथा ॥",
+   "hi": "उन्होंने शत्रु को मारा और फिर बाण भी बचाया; तुम अत्यंत कृतघ्न हो और तप को अशुभ करने वाले हो।",
+   "en": "He killed your enemy and then kept his arrow safe too; you are utterly ungrateful and you defile your penance."
+  },
+  {
+   "n": 17,
+   "sa": "सत्यं न भाषसे त्वं च किमतः सिद्धिमिच्छसि ।\nप्रयोजनं चेद् बाणेन स्वामी च याच्यतां मम ॥",
+   "hi": "तुम सच नहीं बोलते, फिर सिद्धि क्यों चाहते हो? यदि बाण से प्रयोजन है तो मेरे स्वामी से माँग लो।",
+   "en": "You do not speak the truth; why then do you want success? If you need an arrow, ask my master."
+  },
+  {
+   "n": 18,
+   "sa": "ईदृशांश्च बहून्बाणांस्तदा दातुं क्षमः स्वयम् ।\nराजा च वर्तते मेऽद्य किं त्वेवं याच्यते त्वया ॥",
+   "hi": "वे स्वयं ऐसे बहुत-से बाण देने में समर्थ हैं; मेरे राजा आज यहाँ हैं; तुम इस प्रकार क्यों माँगते हो?",
+   "en": "He himself can give many arrows like this; my king is here today; why do you ask in this way?"
+  },
+  {
+   "n": 19,
+   "sa": "उपकारं परित्यज्य ह्यपकारं समीहसे ।\nनैतद्युक्तं त्वयाद्यैव क्रियते त्यज चापलम् ॥",
+   "hi": "उपकार को छोड़कर तुम अपकार करना चाहते हो; आज तुम जो कर रहे हो, वह उचित नहीं; यह चंचलता छोड़ो।",
+   "en": "Setting aside a kindness, you want to repay it with harm; what you do today is not right; give up this rashness."
+  },
+  {
+   "n": 20,
+   "sa": "इत्येवं वचनं तस्य श्रुत्वा पार्थोऽर्जुनस्तदा ।\nक्रोधं कृत्वा शिवं स्मृत्वा मितं वाक्यमथाब्रवीत् ॥",
+   "hi": "उसका यह वचन सुनकर पृथा-पुत्र अर्जुन ने तब क्रोध करके, शिव का स्मरण करके, सधा हुआ वचन कहा:",
+   "en": "Hearing these words, Arjuna, son of Pritha, grew angry, remembered Shiva and spoke measured words:",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 21,
+   "sa": "श‍ृणु भिल्ल प्रवक्ष्यामि न सत्यं तव भाषणम् ।\nयथा जातिस्तथा त्वां च जानामि हि वनेचर ॥",
+   "hi": "हे भील, सुनो, मैं कहता हूँ: तुम्हारा कथन सत्य नहीं; हे वनचर, जैसी तुम्हारी जाति है वैसा ही तुम्हें जानता हूँ।",
+   "en": "Listen, Bhil, I will tell you: what you say is not true; forest-dweller, I know you for what your kind is.",
+   "speaker_sa": "अर्जुन उवाच",
+   "speaker_hi": "अर्जुन ने कहा",
+   "speaker_en": "Arjuna said"
+  },
+  {
+   "n": 22,
+   "sa": "अहं राजा भवान् चौरः कथं युद्धप्रयुक्तता ।\nयुद्धं मे सबलैः कार्यं नाधमैर्हि कदाचन ॥",
+   "hi": "मैं राजा हूँ, तुम चोर; (हमारा) युद्ध कैसे उचित है? मुझे बलवानों से युद्ध करना है, अधमों से कभी नहीं।",
+   "en": "I am a king, you are a thief; how can we fittingly fight? I must fight the mighty, never the lowly."
+  },
+  {
+   "n": 23,
+   "sa": "तस्मात्ते च तथा स्वामी भविष्यति भवादृशः ।\nदातारश्च वयं प्रोक्ताश्चौरा यूयं वनेचराः ॥",
+   "hi": "इसलिए तुम्हारे स्वामी भी तुम्हारे ही जैसे होंगे; हम दाता कहे जाते हैं और तुम वनचर चोर।",
+   "en": "So your master too must be like you; we are called givers, and you forest-dwellers are thieves."
+  },
+  {
+   "n": 24,
+   "sa": "कथं याच्यो मया भिल्लराज एवं च साम्प्रतम् ।\nत्वमेव याचसे नैव बाणं मां किं वनेचर ॥",
+   "hi": "हे भील, मैं अभी ऐसे भील-राज से क्यों माँगूँ? हे वनचर, तुम ही मुझसे बाण क्यों नहीं माँगते?",
+   "en": "Bhil, why should I now beg from such a chief of Bhils? Forest-dweller, why don't you ask me for the arrow yourself?"
+  },
+  {
+   "n": 25,
+   "sa": "ददामि ते तथा बाणान् सन्ति मे बहवो ध्रुवम् ।\nराजा च ग्रहणं चैव न दास्यति तथा भवेत् ॥",
+   "hi": "मैं तुम्हें बाण दे दूँगा, मेरे पास निश्चय ही बहुत हैं; (पर) राजा छीनने पर तो नहीं देगा; ऐसा ही होना चाहिए।",
+   "en": "I would give you arrows, I surely have many; but a king will not give up what is snatched from him; that is how it must be."
+  },
+  {
+   "n": 26,
+   "sa": "किं पुनश्च तथा बाणान्प्रयच्छामि वनेचर ।\nयदि मे या चिकीर्षा स्यात्कथं नागम्यतेऽधुना ॥",
+   "hi": "हे वनचर, मैं फिर ऐसे बाण क्यों दूँ? यदि (तुम्हारे स्वामी की) कोई इच्छा है, तो वह अभी क्यों नहीं आता?",
+   "en": "Forest-dweller, why then should I hand over arrows like this? If your master wants something, why does he not come now?"
+  },
+  {
+   "n": 27,
+   "sa": "यथागच्छेत्तु ते भर्ता किमर्थं भाषतेऽधुना ।\nआगत्य च मया सार्धं जित्वा युद्धे च मां पुनः ॥",
+   "hi": "तुम्हारा स्वामी जैसे आ सके (आए); अभी (तुम) क्यों बोलते हो? मेरे साथ आकर, युद्ध में मुझे जीतकर,",
+   "en": "Let your master come as he can; why do you talk now? Let him come and face me, defeat me in battle,"
+  },
+  {
+   "n": 28,
+   "sa": "नीत्वा बाणमिमं भिल्लस्वामी ते वाहिनीपतिः ।\nनिजालयं सुखं यातु विलम्बः क्रियते कथम् ॥",
+   "hi": "यह बाण लेकर तुम्हारा भील-स्वामी, सेनापति, सुख से अपने घर जाए; देर क्यों की जा रही है?",
+   "en": "take this arrow, and then your Bhil master, the army's chief, may go home happy; why the delay?"
+  },
+  {
+   "n": 29,
+   "sa": "महेश्वरकृपाप्राप्तसद्बलस्यार्जुनस्य हि ।\nइत्येतद्वचनं श्रुत्वा भिल्लो वाक्यमथाब्रवीत् ॥",
+   "hi": "महेश्वर की कृपा से उत्तम बल पाए अर्जुन का यह वचन सुनकर भील ने तब यह कहा:",
+   "en": "Hearing these words of Arjuna, who had gained true strength by Maheshvara's grace, the Bhil said:",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 30,
+   "sa": "अज्ञोऽसि त्वं ऋषिर्नासि मरणं त्वीहसे कथम् ।\nदेहि बाणं सुखं तिष्ठ त्वन्यथा क्लेशभाग्भवेः ॥",
+   "hi": "तुम अज्ञानी हो, ऋषि नहीं; मृत्यु क्यों चाहते हो? बाण दे दो और सुख से रहो, नहीं तो क्लेश पाओगे।",
+   "en": "You are ignorant, no seer; why do you seek death? Give up the arrow and live in peace, or you will suffer.",
+   "speaker_sa": "भिल्ल उवाच",
+   "speaker_hi": "भील ने कहा",
+   "speaker_en": "The Bhil said"
+  },
+  {
+   "n": 31,
+   "sa": "इत्युक्तस्तेन भिल्लेन शिवसच्छक्तिशोभिना ।\nगणेन पाण्डवस्तं च प्राह स्मृत्वा च शङ्करम् ॥",
+   "hi": "शिव की सच्ची शक्ति से शोभित उस भील-गण के ऐसा कहने पर पांडव ने शंकर का स्मरण करके उससे कहा:",
+   "en": "When the Bhil gana, shining with Shiva's true power, said this, the Pandava remembered Shankara and said to him:",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 32,
+   "sa": "मद्वाक्यं तत्त्वतो भिल्ल श‍ृणु त्वं च वनेचर ।\nआगमिष्यति ते स्वामी दर्शयिष्ये फलं तदा ॥",
+   "hi": "हे भील, हे वनचर, मेरी बात ठीक से सुनो; तुम्हारा स्वामी आएगा तो मैं तब (उसे) फल दिखाऊँगा।",
+   "en": "Bhil, forest-dweller, hear my words well; when your master comes I will show him what follows.",
+   "speaker_sa": "अर्जुन उवाच",
+   "speaker_hi": "अर्जुन ने कहा",
+   "speaker_en": "Arjuna said"
+  },
+  {
+   "n": 33,
+   "sa": "न शोभते त्वया युद्धं करिष्ये स्वामिना तव ।\nउपहासकरं ज्ञेयं युद्धं सिंहश‍ृगालयोः ॥",
+   "hi": "तुमसे युद्ध शोभा नहीं देता; मैं तुम्हारे स्वामी से युद्ध करूँगा; सिंह और सियार का युद्ध हँसी का कारण जानो।",
+   "en": "A fight with you would not be fitting; I will fight your master; a fight between a lion and a jackal is a laughing matter."
+  },
+  {
+   "n": 34,
+   "sa": "श्रुतं च मद्वचस्तेऽद्य द्रक्ष्यसि त्वं महाबलम् ।\nगच्छस्व स्वामिनं भिल्ल यथेच्छसि तथा कुरु ॥",
+   "hi": "आज तुमने मेरा वचन सुन लिया; तुम महाबल (मेरा) देखोगे; हे भील, अपने स्वामी के पास जाओ और जैसा चाहो वैसा करो।",
+   "en": "Today you have heard my words; you will see great might; go to your master, Bhil, and do as you please."
+  },
+  {
+   "n": 35,
+   "sa": "इत्युक्तस्तु गतस्तत्र भिल्लः पार्थेन वै मुने ।\nशिवावतारो यत्रास्ते किरातो वाहिनीपतिः ॥",
+   "hi": "हे मुनि, पार्थ के ऐसा कहने पर वह भील वहाँ गया, जहाँ शिव के अवतार किरात सेनापति थे।",
+   "en": "Sage, told this by Partha, the Bhil went to where the Kirata, Shiva's incarnation, chief of the army, stood.",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 36,
+   "sa": "अथार्जुनस्य वचनं भिल्लनाथाय विस्तरात् ।\nसर्वं निवेदयामास तस्यै भिल्लपरात्मने ॥",
+   "hi": "फिर उसने अर्जुन का वचन विस्तार से भीलों के स्वामी, उन भील-रूप परमात्मा को सब सुना दिया।",
+   "en": "Then he reported Arjuna's words in full to the lord of the Bhils, the Supreme Self in Bhil form."
+  },
+  {
+   "n": 37,
+   "sa": "स किरातेश्वरः श्रुत्वा तद्वचो हर्षमागतः ।\nआजगाम स्वसैन्येन शङ्करो भिल्लरूपधृक् ॥",
+   "hi": "वह वचन सुनकर किरातों के स्वामी, भील-रूपधारी शंकर हर्षित हुए और अपनी सेना के साथ आए।",
+   "en": "Hearing it, the lord of the Kiratas, Shankara in the guise of a Bhil, was delighted and came with his army."
+  },
+  {
+   "n": 38,
+   "sa": "अर्जुनश्च तदा सेनां किरातस्य च पाण्डवः ।\nदृष्ट्वा गृहीत्वा सशरं धनुः सम्मुख आययौ ॥",
+   "hi": "तब पांडव अर्जुन भी किरात की सेना देखकर, बाण सहित धनुष उठाकर सामने आ गए।",
+   "en": "Then Arjuna the Pandava, seeing the Kirata's army, took up his bow with an arrow and came forward to face it."
+  },
+  {
+   "n": 39,
+   "sa": "अथो किरातश्च पुनः प्रेषयामास तं चरम् ।\nतन्मुखेन जगौ वाक्यं भारताय महात्मने ॥",
+   "hi": "फिर किरात ने उस दूत को दोबारा भेजा और उसके मुख से महात्मा भारत (अर्जुन) से वचन कहलवाया:",
+   "en": "Then the Kirata sent that messenger again and through his mouth spoke to the great-souled descendant of Bharata:"
+  },
+  {
+   "n": 40,
+   "sa": "पश्य सैन्यं तपस्विस्त्वं मुञ्च बाणं व्रजाधुना ।\nमरणं स्वल्पकार्यार्थं कथमिच्छसि साम्प्रतम् ॥",
+   "hi": "हे तपस्वी, सेना देखो; बाण छोड़ दो और अब चले जाओ; थोड़े-से काम के लिए अभी मृत्यु क्यों चाहते हो?",
+   "en": "Ascetic, look at this army; let the arrow go and leave now; why seek death now over so small a matter?",
+   "speaker_sa": "किरात उवाच",
+   "speaker_hi": "किरात ने कहा",
+   "speaker_en": "The Kirata said"
+  },
+  {
+   "n": 41,
+   "sa": "भ्रातरस्तव दुःखार्ताः कलत्रं च ततः परम् ।\nपृथिवी हस्ततस्तेऽद्य यास्यतीति मतिर्मम ॥",
+   "hi": "तुम्हारे भाई दुःख से पीड़ित होंगे और उससे भी अधिक पत्नी; आज पृथ्वी तुम्हारे हाथ से चली जाएगी, ऐसा मेरा विचार है।",
+   "en": "Your brothers will be stricken with grief, and your wife even more; today the earth will slip from your hands, I think."
+  },
+  {
+   "n": 42,
+   "sa": "इत्युक्तं परमेशेन पार्थदार्ढ्यपरीक्षया ।\nसर्वथार्जुनरक्षार्थं धृतरूपेण शम्भुना ॥",
+   "hi": "पार्थ की दृढ़ता की परीक्षा के लिए, और सब प्रकार अर्जुन की रक्षा के लिए रूप धारण किए परमेश्वर शम्भु ने ऐसा कहा।",
+   "en": "So spoke Shambhu, the Supreme Lord, who had taken this form to test Partha's firmness and in every way to protect Arjuna.",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 43,
+   "sa": "इत्युक्तस्तु तदागत्य स गणः शाङ्करश्च तत् ।\nविस्तराद् वृत्तमखिलमर्जुनाय न्यवेदयत् ॥",
+   "hi": "ऐसा कहे जाने पर शंकर का वह गण तब आकर (अर्जुन के पास) सारा वृत्तांत विस्तार से अर्जुन को सुना गया।",
+   "en": "Told this, Shankara's gana came and recounted the whole message to Arjuna in full."
+  },
+  {
+   "n": 44,
+   "sa": "तच्छ्रुत्वा तु पुनः प्राह प्रार्थस्तं दूतमागतम् ।\nवाहिनीपतये वाच्यं विपरीतं भविष्यति ॥",
+   "hi": "वह सुनकर पार्थ ने फिर आए हुए उस दूत से कहा: सेनापति से कहना, (परिणाम) उलटा होगा।",
+   "en": "Hearing it, Partha said to the messenger who had come: Tell your army's chief that it will turn out the other way."
+  },
+  {
+   "n": 45,
+   "sa": "यद्यहं चैव ते बाणं यच्छामि च मदीयकम् ।\nकुलस्य दूषणं चाहं भविष्यामि न संशयः ॥",
+   "hi": "यदि मैं तुम्हें अपना बाण दे दूँ तो मैं निःसंदेह कुल का कलंक बनूँगा।",
+   "en": "If I give you my arrow I will surely become a stain on my family."
+  },
+  {
+   "n": 46,
+   "sa": "भ्रातरश्चैव दुःखार्ताः भवन्तु च तथा ध्रुवम् ।\nविद्याश्च निष्फला मे स्युस्तस्मादागच्छ वै ध्रुवम् ॥",
+   "hi": "भाई दुःख से पीड़ित हों तो निश्चय ही हों, (नहीं तो) मेरी विद्याएँ निष्फल हो जाएँ; इसलिए (तुम्हारा स्वामी) निश्चय ही आए।",
+   "en": "Let my brothers be stricken with grief if they must, or else all my learning would be in vain; so let your master surely come."
+  },
+  {
+   "n": 47,
+   "sa": "सिंहश्चैव श‍ृगालाद्वा भीतो नैव मया श्रुतः ।\nतथा वनेचराद्राजा न बिभेति कदाचन ॥",
+   "hi": "मैंने कभी नहीं सुना कि सिंह सियार से डरा हो; वैसे ही राजा वनचर से कभी नहीं डरता।",
+   "en": "I have never heard of a lion afraid of a jackal; in the same way a king is never afraid of a forest-dweller."
+  },
+  {
+   "n": 48,
+   "sa": "इत्युक्तस्तं पुनर्गत्वा स्वामिनं पाण्डवेन सः ।\nसर्वं निवेदयामास तदुक्तं हि विशेषतः ॥",
+   "hi": "पांडव के ऐसा कहने पर वह फिर स्वामी के पास गया और उनके कहे हुए को विशेष रूप से सब निवेदन किया।",
+   "en": "Told this by the Pandava, he went back to his master and reported everything he had said in detail.",
+   "speaker_sa": "नन्दीश्वर उवाच",
+   "speaker_hi": "नंदीश्वर ने कहा",
+   "speaker_en": "Nandishvara said"
+  },
+  {
+   "n": 49,
+   "sa": "अथ सोऽपि किराताह्वो महादेवः ससैन्यकः ।\nतच्छ्रुत्वा सैन्यसंयुक्तो ह्यर्जुनं चागमत्तदा ॥",
+   "hi": "तब वह सुनकर किरात नाम वाले महादेव भी सेना सहित अर्जुन की ओर आए।",
+   "en": "Then, hearing it, Mahadeva who bore the name of the Kirata came with his army towards Arjuna."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
