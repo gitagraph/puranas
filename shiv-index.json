@@ -2943,23 +2943,23 @@
     {
      "n": 20,
      "sa": "यज्ञविध्वंसनः",
-     "title_hi": "यज्ञविध्वंसनः",
-     "title_en": "यज्ञविध्वंसनः",
-     "ready": false
+     "title_hi": "यज्ञ का विध्वंस",
+     "title_en": "The Destruction of the Sacrifice",
+     "ready": true
     },
     {
      "n": 21,
      "sa": "देवदण्डवर्णनम्",
-     "title_hi": "देवदण्डवर्णनम्",
-     "title_en": "देवदण्डवर्णनम्",
-     "ready": false
+     "title_hi": "देवताओं का दंड",
+     "title_en": "The Punishment of the Gods",
+     "ready": true
     },
     {
      "n": 22,
      "sa": "दक्षयज्ञविध्वंसवर्णनम्",
-     "title_hi": "दक्षयज्ञविध्वंसवर्णनम्",
-     "title_en": "दक्षयज्ञविध्वंसवर्णनम्",
-     "ready": false
+     "title_hi": "दक्ष-यज्ञ का विध्वंस",
+     "title_en": "The Ruin of Daksha's Sacrifice",
+     "ready": true
     },
     {
      "n": 23,
