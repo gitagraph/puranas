@@ -1,0 +1,408 @@
+{
+ "chapter": 25,
+ "title_sa": "गौतमव्यवस्थावर्णनम्",
+ "title_hi": "गौतम पर झूठा गोहत्या का दोष",
+ "title_en": "Gautama Falsely Charged with Killing a Cow",
+ "summary_hi": "जल भरने को लेकर गौतम के शिष्यों और ऋषि-पत्नियों में झगड़ा होता है; ऋषि-पत्नियाँ अपने पतियों से उलटी बातें कहती हैं, और क्रुद्ध ऋषि गौतम को आश्रम से निकलवाने के लिए गणेश की पूजा करते हैं। गणेश उन्हें समझाते हैं कि उपकारी को दुःख देना अनुचित है, पर हठ करने पर अनिच्छा से वर दे देते हैं। गणेश दुर्बल गाय बनकर गौतम के खेत में अनाज खाते हैं; गौतम घास के तिनके से उसे हटाते हैं, और वह गिरकर मर जाती है। ऋषि गौतम को गोहत्यारा कहकर पत्थर मारते और निकाल देते हैं। प्रायश्चित्त पूछने पर वे पृथ्वी की तीन परिक्रमा, या गंगा लाकर स्नान, करोड़ पार्थिव लिंगों की पूजा और ब्रह्मगिरि की परिक्रमा बताते हैं; गौतम और अहल्या वैसा ही करते हैं।",
+ "summary_en": "A quarrel over drawing water breaks out between Gautama's disciples and the seers' wives; the wives give their husbands a twisted account, and the angry seers worship Ganesha so as to have Gautama driven from the hermitage. Ganesha warns them that harming a benefactor is wrong, but when they insist he grants the boon unwillingly. Ganesha becomes a feeble cow and eats the grain in Gautama's field; Gautama shoos it away with a blade of grass, and it falls down dead. The seers call Gautama a cow-killer, stone him and drive him out. When he asks for a penance, they tell him to go round the earth three times, or else bring the Ganga there and bathe, worship ten million earthen lingas and walk round the Brahmagiri mountain; Gautama and Ahalya do just that.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "कदाचिद्गौतमेनैव जलार्थं प्रेषिता निजाः ।\nशिष्यास्तत्र गता भक्त्या कमण्डलुकरा द्विजाः ॥",
+   "hi": "एक बार गौतम ने अपने शिष्यों को जल लाने भेजा; हे द्विजो, वे शिष्य भक्ति से हाथ में कमंडलु लेकर वहाँ गए।",
+   "en": "Once Gautama sent his disciples to fetch water; Brahmins, the disciples went there devoutly, water pots in hand.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 2,
+   "sa": "शिष्यान् जलसमीपे तु गतान्दृष्ट्वा न्यषेधयन् ।\nजलार्थमागतास्तत्र चर्षिपत्न्योऽप्यनेकशः ॥",
+   "hi": "शिष्यों को जल के पास पहुँचा देखकर, जल के लिए आई अनेक ऋषि-पत्नियों ने उन्हें रोक दिया।",
+   "en": "Seeing the disciples reach the water, many of the seers' wives who had also come for water stopped them."
+  },
+  {
+   "n": 3,
+   "sa": "ऋषिपत्न्यो वयं पूर्वं ग्रहीष्यामो विदूरतः ।\nपश्चाच्चैव जलं ग्राह्यमित्येवं पर्यभर्त्सयन् ॥",
+   "hi": "\"हम ऋषि-पत्नियाँ पहले (जल) लेंगी; बाद में तुम दूर से जल लेना\", ऐसा कहकर उन्होंने उन्हें डाँटा।",
+   "en": "\"We seers' wives will draw water first; you can take your water afterwards, from further off,\" they said, scolding them."
+  },
+  {
+   "n": 4,
+   "sa": "परावृत्य तदा तैश्च ऋषिपत्न्यै निवेदितम् ।\nसा चापि तान्समादाय समाश्वास्य च तैः स्वयम् ॥",
+   "hi": "तब उन्होंने लौटकर ऋषि-पत्नी (अहल्या) को बताया; उसने स्वयं उन्हें साथ लेकर, आश्वासन देकर,",
+   "en": "Then they went back and told the seer's wife, Ahalya; she herself took them along and reassured them,"
+  },
+  {
+   "n": 5,
+   "sa": "जलं नीत्वा ददौ तस्मै गौतमाय तपस्विनी ।\nनित्यं निर्वाहयामास जलेन ऋषिसत्तमः ॥",
+   "hi": "उस तपस्विनी ने जल लाकर गौतम को दिया, और ऋषिश्रेष्ठ ने उस जल से नित्य कर्म किया।",
+   "en": "and that ascetic woman fetched the water and gave it to Gautama, and the best of seers performed his daily rites with it."
+  },
+  {
+   "n": 6,
+   "sa": "ताश्चैवमृषिपत्न्यस्तु क्रुद्धास्तां पर्यभर्त्सयन् ।\nपरावृत्य गताः सर्वास्तूटजान्कुटिलाशयाः ॥",
+   "hi": "वे ऋषि-पत्नियाँ क्रुद्ध होकर उसे डाँटने लगीं, और कुटिल मन वाली वे सब लौटकर अपनी कुटियों में गईं।",
+   "en": "Those seers' wives grew angry and reviled her, and all of them, crooked of heart, went back to their huts."
+  },
+  {
+   "n": 7,
+   "sa": "स्वाम्यग्रे विपरीतं च तद्वृत्तं निखिलं ततः ।\nदुष्टाशयाभिः स्त्रीभिश्च ताभिर्वै विनिवेदितम् ॥",
+   "hi": "फिर उन दुष्ट मन वाली स्त्रियों ने स्वामियों के सामने वह सारा वृत्तांत उलटा करके बताया।",
+   "en": "Then those evil-minded women told the whole affair to their husbands, twisting it all."
+  },
+  {
+   "n": 8,
+   "sa": "अथ तासां वचः श्रुत्वा भाविकर्मवशात्तदा ।\nगौतमाय च सङ्क्रुद्धाश्चासंस्ते परमर्षयः ॥",
+   "hi": "तब उनकी बात सुनकर, होनी के वश, वे परम ऋषि गौतम पर क्रुद्ध हो गए।",
+   "en": "Hearing them, by the force of what was fated, those great seers grew angry with Gautama."
+  },
+  {
+   "n": 9,
+   "sa": "विघ्नार्थं गौतमस्यैव नानापूजोपहारकैः ।\nगणेशं पूजयामासुः सङ्क्रुद्धास्ते कुबुद्धयः ॥",
+   "hi": "गौतम के विघ्न के लिए उन क्रुद्ध, कुबुद्धि (ऋषियों) ने नाना पूजा-उपहारों से गणेश की पूजा की।",
+   "en": "To bring Gautama to grief, those angry, misguided seers worshipped Ganesha with many offerings."
+  },
+  {
+   "n": 10,
+   "sa": "आविर्बभूव च तदा प्रसन्नो हि गणेश्वरः ।\nउवाच वचनं तत्र भक्ताधीनः फलप्रदः ॥",
+   "hi": "तब भक्तों के अधीन, फल देने वाले गणेश्वर प्रसन्न होकर प्रकट हुए और वहाँ यह वचन कहा:",
+   "en": "Then Ganeshvara, who yields to his devotees and grants rewards, appeared, pleased, and said:"
+  },
+  {
+   "n": 11,
+   "sa": "प्रसन्नोऽस्मि वरं ब्रूत यूयं किं करवाण्यहम् ।\nतदीयं तद्वचः श्रुत्वा ऋषयस्तेऽब्रुवंस्तदा ॥",
+   "hi": "मैं प्रसन्न हूँ; वर माँगो; मैं तुम्हारा क्या करूँ? उनका वह वचन सुनकर तब वे ऋषि बोले:",
+   "en": "I am pleased; ask for a boon; what shall I do for you? Hearing his words, the seers said:",
+   "speaker_sa": "गणेश उवाच",
+   "speaker_hi": "गणेश ने कहा",
+   "speaker_en": "Ganesha said"
+  },
+  {
+   "n": 12,
+   "sa": "त्वया यदि वरो देयो गौतमः स्वाश्रमाद बहिः ।\nनिष्काश्यमानो ऋषिभिः परिभर्त्स्य तथा कुरु ॥",
+   "hi": "यदि आपको वर देना है, तो ऐसा कीजिए कि गौतम ऋषियों से धिक्कारा जाकर अपने आश्रम से बाहर निकाला जाए।",
+   "en": "If you are to grant us a boon, see to it that Gautama is reviled by the seers and driven out of his hermitage.",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The seers said"
+  },
+  {
+   "n": 13,
+   "sa": "स एवं प्रार्थितस्तैस्तु विहस्य वचनं पुनः ।\nप्रोवाचेभमुखः प्रीत्या बोधयंस्तान्सतां गतिः ॥",
+   "hi": "उनके ऐसा प्रार्थना करने पर सज्जनों के आश्रय, गजमुख (गणेश) ने हँसकर, उन्हें समझाते हुए प्रेम से फिर कहा:",
+   "en": "Asked this, the elephant-faced one, refuge of the good, laughed and spoke to them again kindly, trying to make them see sense:",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 14,
+   "sa": "श्रूयतामृषयः सर्वे युक्तं न क्रियतेऽधुना ।\nअपराधं विना तस्मै क्रुध्यतां हानिरेव च ॥",
+   "hi": "हे सब ऋषियो, सुनो; अभी जो किया जा रहा है, वह उचित नहीं; बिना अपराध के उन पर क्रोध करने वालों की हानि ही होती है।",
+   "en": "Listen, all you seers; what you are doing now is not right; those who are angry with him though he has done no wrong only harm themselves.",
+   "speaker_sa": "गणेश उवाच",
+   "speaker_hi": "गणेश ने कहा",
+   "speaker_en": "Ganesha said"
+  },
+  {
+   "n": 15,
+   "sa": "उपस्कृतं पुरा यैस्तु तेभ्यो दुःखं हितं न हि ।\nयदा च दीयते दुःखं तदा नाशो भवेदिह ॥",
+   "hi": "जिन्होंने पहले उपकार किया हो, उन्हें दुःख देना हितकर नहीं; जब (उन्हें) दुःख दिया जाता है, तब यहाँ (अपना) नाश होता है।",
+   "en": "It does no good to bring sorrow on those who have helped you before; when you hurt them, you bring ruin on yourselves here."
+  },
+  {
+   "n": 16,
+   "sa": "ईदृशं च तपः कृत्वा साध्यते फलमुत्तमम् ।\nशुभं फलं स्वयं हित्वा साध्यते नाहितं पुनः ॥",
+   "hi": "ऐसा तप करके उत्तम फल साधा जाता है; अपना शुभ फल छोड़कर अहित नहीं साधना चाहिए।",
+   "en": "By such penance as you have done, the highest fruit is won; do not throw away your own good fruit to bring about harm."
+  },
+  {
+   "n": 17,
+   "sa": "इत्येवं वचनं श्रुत्वा तस्य ते मुनिसत्तमाः ।\nबुद्धिमोहं तदा प्राप्ता इदमेव वचोऽब्रुवन् ॥",
+   "hi": "उनका यह वचन सुनकर बुद्धि के मोह में पड़े वे श्रेष्ठ मुनि यही बात फिर कहने लगे:",
+   "en": "Hearing his words, those eminent sages, their judgment clouded, said the same thing again:",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 18,
+   "sa": "ऋषय ऊचुः ॥\nकर्तव्यं हि त्वया स्वामिन्निदमेव न चान्यथा ।\nइत्युक्तस्तु तदा देवो गणेशो वाक्यमब्रवीत् ॥",
+   "hi": "हे स्वामी, आपको यही करना है, और कुछ नहीं। ऐसा कहे जाने पर गणेश देव ने कहा:",
+   "en": "Master, you must do just this and nothing else. Told this, the god Ganesha said:"
+  },
+  {
+   "n": 19,
+   "sa": "असाधुः साधुतां चैव साधुश्चासाधुतां तथा ।\nकदाचिदपि नाप्नोति ब्रह्मोक्तमिति निश्चितम् ॥",
+   "hi": "असाधु कभी साधुता नहीं पाता और साधु कभी असाधुता नहीं पाता; ब्रह्मा का यह कथन निश्चित है।",
+   "en": "The bad never become good, and the good never become bad; this word of Brahma is certain.",
+   "speaker_sa": "गणेश उवाच",
+   "speaker_hi": "गणेश ने कहा",
+   "speaker_en": "Ganesha said"
+  },
+  {
+   "n": 20,
+   "sa": "यदा च भवतां दुःखं जातं चानशनात्पुरा ।\nतदा सुखं प्रदत्तं वै गौतमेन महर्षिणा ॥",
+   "hi": "जब पहले भूखे रहने से तुम्हें दुःख हुआ, तब महर्षि गौतम ने ही तुम्हें सुख दिया।",
+   "en": "When you suffered from hunger before, it was the great seer Gautama who gave you relief."
+  },
+  {
+   "n": 21,
+   "sa": "इदानीं वै भवद्भिश्च तस्मै दुःखं प्रदीयते ।\nनैतद्युक्ततमं लोके सर्वथा सुविचार्यताम् ॥",
+   "hi": "अब तुम उन्हें दुःख दे रहे हो; यह लोक में बिल्कुल उचित नहीं; भली-भाँति विचार करो।",
+   "en": "And now you would bring him sorrow; that is not right at all in this world; think it over carefully."
+  },
+  {
+   "n": 22,
+   "sa": "स्त्रीबलान्मोहिता यूयं न मे वाक्यं करिष्यथ ।\nएतद्धिततमं तस्य भविष्यति न संशयः ॥",
+   "hi": "स्त्रियों के प्रभाव से मोहित तुम मेरी बात नहीं मानोगे; (पर) यह उनके लिए परम हितकर ही होगा, इसमें संशय नहीं।",
+   "en": "Led astray by your wives, you will not heed me; yet this will turn out to be greatly to his good, without doubt."
+  },
+  {
+   "n": 23,
+   "sa": "पुनश्चायमृषिश्रेष्ठो दास्यते वः सुखं ध्रुवम् ।\nतारणं न च युक्तं स्याद्वरमन्यं वृणीत वै ॥",
+   "hi": "यह ऋषिश्रेष्ठ फिर तुम्हें निश्चय ही सुख देंगे; उन्हें निकालना उचित नहीं; कोई और वर माँगो।",
+   "en": "This best of seers will surely bring you happiness again; driving him out is not right; ask for some other boon."
+  },
+  {
+   "n": 24,
+   "sa": "इत्येवं वचनं तेन गणेशेन महात्मना ।\nयद्यप्युक्तमृषिभ्यश्च तदप्येते न मेनिरे ॥",
+   "hi": "महात्मा गणेश के ऋषियों से ऐसा कहने पर भी उन्होंने नहीं माना।",
+   "en": "Though the great-souled Ganesha said this to the seers, they would not listen.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 25,
+   "sa": "भक्ताधीनतया सोऽथ शिवपुत्रोऽब्रवीत्तदा ।\nउदासीनेन मनसा तानृषीन्दुष्टशेमुषीन् ॥",
+   "hi": "तब भक्तों के अधीन होने से वे शिव-पुत्र उदासीन मन से उन दुष्ट बुद्धि वाले ऋषियों से बोले:",
+   "en": "Then, because he yields to his devotees, Shiva's son said to those wrong-minded seers with an indifferent heart:"
+  },
+  {
+   "n": 26,
+   "sa": "भवद्भिः प्रार्थ्यते यच्च करिष्येऽहं तथा खलु ।\nपश्चाद्भावि भवेदेव इत्युक्त्वान्तर्दधे पुनः ॥",
+   "hi": "तुम जो माँगते हो, मैं वैसा ही करूँगा; बाद में जो होना है वह होगा ही। ऐसा कहकर वे फिर अंतर्धान हो गए।",
+   "en": "What you ask I will indeed do; what follows afterwards must follow. Having said this, he vanished.",
+   "speaker_sa": "गणेश उवाच",
+   "speaker_hi": "गणेश ने कहा",
+   "speaker_en": "Ganesha said"
+  },
+  {
+   "n": 27,
+   "sa": "गौतमः स न जानाति मुनीनां वै दुराशयम् ।\nआनन्दमनसा नित्यं पत्न्या कर्म चकार तत् ॥",
+   "hi": "गौतम मुनियों के उस दुष्ट आशय को नहीं जानते थे; वे आनंदित मन से पत्नी के साथ नित्य अपना कर्म करते रहे।",
+   "en": "Gautama knew nothing of the sages' evil intent; with a happy heart he went on doing his daily rites with his wife."
+  },
+  {
+   "n": 28,
+   "sa": "तदन्तरे च यज्जातं चरित्रं वरयोगतः ।\nतद्दुष्टर्षिप्रभावात्तु श्रूयतां तन्मुनीश्वराः ॥",
+   "hi": "हे मुनीश्वरो, इसी बीच उन दुष्ट ऋषियों के प्रभाव से, उस वर के योग से जो घटना हुई, उसे सुनिए।",
+   "en": "Lords of sages, hear what happened meanwhile through the power of those wicked seers and the working of that boon."
+  },
+  {
+   "n": 29,
+   "sa": "गौतमस्य च केदारे तत्रासन्व्रीहयो यवाः ।\nगणेशस्तत्र गौर्भूत्वा जगाम किल दुर्बला ॥",
+   "hi": "गौतम के खेत में धान और जौ थे; गणेश वहाँ एक दुर्बल गाय बनकर गए।",
+   "en": "In Gautama's field there were rice and barley; Ganesha went there in the form of a feeble cow."
+  },
+  {
+   "n": 30,
+   "sa": "कम्पमाना च सा गत्वा तत्र तद्वरयोगतः ।\nव्रीहीन्सम्भक्षयामास यवांश्च मुनिसत्तमाः ॥",
+   "hi": "हे मुनिश्रेष्ठो, उस वर के योग से काँपती हुई वह वहाँ जाकर धान और जौ खाने लगी।",
+   "en": "Best of sages, through the working of that boon, she went there trembling and began to eat the rice and barley."
+  },
+  {
+   "n": 31,
+   "sa": "एतस्मिन्नन्तरे दैवाद् गौतमस्तत्र चागतः ।\nस दयालुस्तृणस्तम्बैर्वारयामास तां तदा ॥",
+   "hi": "इसी बीच दैववश गौतम वहाँ आ गए; उन दयालु ने तब घास के तिनकों के गुच्छे से उसे हटाया।",
+   "en": "Meanwhile, as fate would have it, Gautama came there; the kind-hearted sage shooed her away with a tuft of grass."
+  },
+  {
+   "n": 32,
+   "sa": "तृणस्तम्बेन सा स्पृष्टा पपात पृथिवीतले ।\nमृता च तत्क्षणादेव तदृषेः पश्यतस्तदा ॥",
+   "hi": "घास के तिनके से छूते ही वह पृथ्वी पर गिर पड़ी और उस ऋषि के देखते-देखते उसी क्षण मर गई।",
+   "en": "Touched by the tuft of grass, she fell to the ground and died that very moment, as the seer looked on."
+  },
+  {
+   "n": 33,
+   "sa": "ऋषयश्छन्नरूपास्ते ऋषिपत्न्यस्तथाशुभाः ।\nऊचुस्तत्र तदा सर्वे किं कृतं गौतमेन च ॥",
+   "hi": "छिपे हुए वे ऋषि और वैसी ही अशुभ ऋषि-पत्नियाँ तब वहाँ सब कहने लगीं: गौतम ने यह क्या किया!",
+   "en": "The seers, who had been hiding, and their wives, as wicked as they, all cried out there: What has Gautama done!"
+  },
+  {
+   "n": 34,
+   "sa": "गौतमोऽपि तथाहल्यामाहूयासीत्सुविस्मितः ।\nउवाच दुःखतो विप्रा दूयमानेन चेतसा ॥",
+   "hi": "गौतम भी अत्यंत विस्मित होकर अहल्या को बुलाकर, हे विप्रो, दुःख से व्यथित मन से बोले:",
+   "en": "Gautama too, utterly astonished, called Ahalya and, Brahmins, said with a heart wrung by grief:"
+  },
+  {
+   "n": 35,
+   "sa": "किं जातं च कथं देवि कुपितः परमेश्वरः ।\nकिं कर्तव्यं क्व गन्तव्यं हत्या च समुपस्थिता ॥",
+   "hi": "हे देवी, यह क्या और कैसे हुआ? क्या परमेश्वर कुपित हैं? क्या करूँ, कहाँ जाऊँ? (गो)हत्या का पाप आ पड़ा है।",
+   "en": "Lady, what has happened, and how? Is the Supreme Lord angry with us? What shall I do, where shall I go? The sin of killing has fallen upon us.",
+   "speaker_sa": "गौतम उवाच",
+   "speaker_hi": "गौतम ने कहा",
+   "speaker_en": "Gautama said"
+  },
+  {
+   "n": 36,
+   "sa": "एतस्मिन्नन्तरे विप्रा गौतमं पर्यभर्त्सयन् ।\nविप्रपत्न्यस्तथाहल्यां दुर्वचोभिर्व्यथां ददुः ॥",
+   "hi": "हे विप्रो, इसी बीच ब्राह्मण गौतम को धिक्कारने लगे, और ब्राह्मण-पत्नियों ने कटु वचनों से अहल्या को पीड़ा दी।",
+   "en": "Brahmins, meanwhile the Brahmins reviled Gautama, and their wives hurt Ahalya with harsh words.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 37,
+   "sa": "दुर्बुद्धयश्च तच्छिष्याः सुतास्तेषां तथैव च ।\nगौतमं परिभर्त्स्यैव प्रत्यूचुर्धिग्वचो मुहुः ॥",
+   "hi": "उनके दुर्बुद्धि शिष्य और पुत्र भी गौतम को धिक्कारकर बार-बार \"धिक्कार है\" कहने लगे।",
+   "en": "Their foolish disciples and their sons too reviled Gautama, saying \"Shame on you!\" again and again."
+  },
+  {
+   "n": 38,
+   "sa": "मुखं न दर्शनीयं ते गम्यतां गम्यतामिति ।\nदृष्ट्वा गोघ्नमुखं सद्यः सचैलं स्नानमाचरेत् ॥",
+   "hi": "तुम्हें मुँह नहीं दिखाना चाहिए; जाओ, जाओ; गोहत्यारे का मुँह देखकर तुरंत वस्त्रों सहित स्नान करना चाहिए।",
+   "en": "You must not show your face; go, go; one who sees the face of a cow-killer must bathe at once, clothes and all.",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The seers said"
+  },
+  {
+   "n": 39,
+   "sa": "यावदाश्रममध्ये त्वं तावदेव हविर्भुजः ।\nपितरश्च न गृह्णन्ति ह्यस्मद्दत्तं हि किञ्चन ॥",
+   "hi": "जब तक तुम आश्रम के बीच हो, तब तक अग्निदेव और पितर हमारा दिया हुआ कुछ भी ग्रहण नहीं करते।",
+   "en": "As long as you are in the hermitage, neither the fire god nor the ancestors will accept anything we offer."
+  },
+  {
+   "n": 40,
+   "sa": "तस्माद्गच्छान्यतस्त्वं च परिवारसमन्वितः ।\nविलम्बं कुरु नैव त्वं धेनुहन्पापकारक ॥",
+   "hi": "इसलिए हे पापी गोहत्यारे, तुम परिवार सहित कहीं और जाओ; देर मत करो।",
+   "en": "So go somewhere else with your family, you sinful cow-killer; do not delay."
+  },
+  {
+   "n": 41,
+   "sa": "इत्युक्त्वा ते च तं सर्वे पाषाणैः समताडयन् ।\nव्यथां ददुरतीवास्मै त्वहल्यां च दुरुक्तिभिः ॥",
+   "hi": "ऐसा कहकर वे सब उन्हें पत्थरों से मारने लगे, और कटु वचनों से उन्हें और अहल्या को बहुत पीड़ा दी।",
+   "en": "Having said this, they all pelted him with stones and caused him and Ahalya great pain with their harsh words.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 42,
+   "sa": "ताडितो भर्त्सितो दुष्टैर्गौतमो गिरमब्रवीत् ।\nइतो गच्छामि मुनयो ह्यन्यत्र निवसाम्यहम् ॥",
+   "hi": "दुष्टों से पिटे और धिक्कारे गए गौतम ने कहा: हे मुनियो, मैं यहाँ से जाता हूँ, कहीं और रहूँगा।",
+   "en": "Beaten and reviled by the wicked, Gautama said: Sages, I will go from here and live somewhere else."
+  },
+  {
+   "n": 43,
+   "sa": "इत्युक्त्वा गौतमस्तस्मात्स्थानाच्च निर्गतस्तदा ।\nगत्वा क्रोशं तदा चक्रे ह्याश्रमं तदनुज्ञया ॥",
+   "hi": "ऐसा कहकर गौतम तब उस स्थान से निकल गए और एक कोस जाकर उनकी अनुमति से आश्रम बनाया।",
+   "en": "Having said this, Gautama left that place, went a krosha away and, with their leave, made a hermitage there."
+  },
+  {
+   "n": 44,
+   "sa": "यावच्चैवाभिशापो वै तावत्कार्यं न किञ्चन ।\nन कर्मण्यधिकारोऽस्ति दैवे पित्र्येऽथ वैदिके ॥",
+   "hi": "(उन्होंने कहा:) जब तक शाप है, तब तक तुम कुछ कार्य नहीं कर सकते; देव, पितृ और वैदिक कर्म में तुम्हारा अधिकार नहीं।",
+   "en": "They said: As long as this curse lasts you may do no rites; you have no right to rites for the gods, for the ancestors or of the Vedas."
+  },
+  {
+   "n": 45,
+   "sa": "मासार्धं च ततो नीत्वा मुनीन्सम्प्रार्थयत्तदा ।\nगौतमो मुनिवर्यः स तेन दुःखेन दुखितः ॥",
+   "hi": "फिर आधा महीना बिताकर उस दुःख से दुःखी श्रेष्ठ मुनि गौतम ने तब मुनियों से प्रार्थना की:",
+   "en": "Then, after half a month had passed, Gautama, the eminent sage, grieved by that sorrow, entreated the sages:"
+  },
+  {
+   "n": 46,
+   "sa": "अनुकम्प्यो भवद्भिश्च कथ्यतां क्रियते मया ।\nयथा मदीयं पापं च गच्छत्विति निवेद्यताम् ॥",
+   "hi": "आप मुझ पर दया कीजिए और बताइए; मैं वैसा करूँगा जिससे मेरा पाप चला जाए; यह बताइए।",
+   "en": "Have pity on me and tell me what to do; I will do whatever will rid me of my sin; tell me this.",
+   "speaker_sa": "गौतम उवाच",
+   "speaker_hi": "गौतम ने कहा",
+   "speaker_en": "Gautama said"
+  },
+  {
+   "n": 47,
+   "sa": "इत्युक्तास्ते तदा विप्रा नोचुश्चैव परस्परम् ।\nअत्यन्तं सेवया पृष्टा मिलिता ह्येकतः स्थिताः ॥",
+   "hi": "ऐसा कहे जाने पर वे ब्राह्मण आपस में कुछ नहीं बोले; बड़ी सेवा से पूछे जाने पर वे मिलकर एक ओर खड़े हो गए।",
+   "en": "Asked thus, the Brahmins said nothing even to one another; when he pressed them with great humility, they gathered together on one side.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 48,
+   "sa": "गौतमो दूरतः स्थित्वा नत्वा तानृषिसत्तमान् ।\nपप्रच्छ विनयाविष्टः किं कार्यं हि मयाधुना ॥",
+   "hi": "गौतम ने दूर खड़े होकर, उन श्रेष्ठ ऋषियों को नमस्कार करके विनय से पूछा: अब मुझे क्या करना चाहिए?",
+   "en": "Gautama, standing at a distance, bowed to those eminent seers and asked humbly: What must I do now?"
+  },
+  {
+   "n": 49,
+   "sa": "इत्युक्ते मुनिना तेन गौतमेन महात्मना ।\nमिलिताः सकलास्ते वै मुनयो वाक्यमब्रुवन् ॥",
+   "hi": "उन महात्मा मुनि गौतम के ऐसा कहने पर वे सब मुनि मिलकर बोले:",
+   "en": "When the great-souled sage Gautama said this, all the sages together replied:"
+  },
+  {
+   "n": 50,
+   "sa": "निष्कृतिं हि विना शुद्धिर्जायते न कदाचन ।\nतस्मात्त्वं देहशुद्ध्यर्थं प्रायश्चित्तं समाचर ॥",
+   "hi": "प्रायश्चित्त के बिना शुद्धि कभी नहीं होती; इसलिए तुम देह की शुद्धि के लिए प्रायश्चित्त करो।",
+   "en": "Without atonement there is never purity; so perform a penance to purify your body.",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The seers said"
+  },
+  {
+   "n": 51,
+   "sa": "त्रिवारं पृथिवीं सर्वां क्रम पापं प्रकाशयन् ।\nपुनरागत्य चात्रैव चर मासव्रतं तथा ॥",
+   "hi": "अपना पाप प्रकट करते हुए तीन बार सारी पृथ्वी की परिक्रमा करो; फिर यहीं लौटकर एक महीने का व्रत करो।",
+   "en": "Go round the whole earth three times, proclaiming your sin; then come back here and keep a month-long vow."
+  },
+  {
+   "n": 52,
+   "sa": "शतमेकोत्तरं चैव ब्रह्मणोऽस्य गिरेस्तथा ।\nप्रक्रमणं विधायैवं शुद्धिस्ते च भविष्यति ॥",
+   "hi": "फिर इस ब्रह्मगिरि की एक सौ एक परिक्रमा करो; ऐसा करने पर तुम्हारी शुद्धि होगी।",
+   "en": "Then walk round this Brahma mountain a hundred and one times; doing so, you will be purified."
+  },
+  {
+   "n": 53,
+   "sa": "अथवा त्वं समानीय गङ्गास्नानं समाचर ।\nपार्थिवानां तथा कोटिं कृत्वा देवं निषेवय ॥",
+   "hi": "अथवा तुम गंगा को यहाँ लाकर गंगा-स्नान करो, और करोड़ पार्थिव लिंग बनाकर देव की उपासना करो।",
+   "en": "Or else bring the Ganga here and bathe in her, and worship the god by making ten million earthen lingas."
+  },
+  {
+   "n": 54,
+   "sa": "गङ्गायां च ततः स्नात्वा पूतश्चैव भविष्यसि ।\nपुरा दश तथा चैकं गिरेस्त्वं क्रमणं कुरु ॥",
+   "hi": "फिर गंगा में स्नान करके तुम पवित्र हो जाओगे; पहले पर्वत की ग्यारह परिक्रमा करो।",
+   "en": "Then, bathing in the Ganga, you will be purified; first walk round the mountain eleven times."
+  },
+  {
+   "n": 55,
+   "sa": "शतकुम्म्भैस्तथा स्नात्वा पार्थिवं निष्कृतिर्भवेत् ।\nइति तैरॄषिभिः प्रोक्तस्तथेत्योमिति तद्वचः ॥",
+   "hi": "सौ घड़ों (के जल) से स्नान करके पार्थिव (पूजा) करने से प्रायश्चित्त होगा। उन ऋषियों के ऐसा कहने पर (गौतम ने) \"ठीक है, ॐ\" कहकर वह वचन (माना)।",
+   "en": "Bathing with a hundred pots of water and worshipping earthen lingas will be your atonement. When the seers said this, Gautama accepted it, saying \"So be it, Om\"."
+  },
+  {
+   "n": 56,
+   "sa": "पार्थिवानां तथा पूजां गिरेः प्रक्रमणं तथा ।\nकरिष्यामि मुनिश्रेष्ठा आज्ञया श्रीमतामिह ॥",
+   "hi": "(बोले:) हे श्रेष्ठ मुनियो, आप श्रीमानों की आज्ञा से मैं यहाँ पार्थिवों की पूजा और पर्वत की परिक्रमा करूँगा।",
+   "en": "He said: Best of sages, at your worshipful command I will worship the earthen lingas here and walk round the mountain."
+  },
+  {
+   "n": 57,
+   "sa": "इत्युक्त्वा सर्षिवर्यश्च कृत्वा प्रक्रमणं गिरेः ।\nपूजयामास निर्माय पार्थिवान्मुनिसत्तमः ॥",
+   "hi": "ऐसा कहकर श्रेष्ठ ऋषि ने पर्वत की परिक्रमा की और पार्थिव (लिंग) बनाकर पूजा की।",
+   "en": "Having said this, the eminent seer walked round the mountain and worshipped, making earthen lingas."
+  },
+  {
+   "n": 58,
+   "sa": "अहल्या च ततः साध्वी तच्च सर्वं चकार सा ।\nशिष्याश्च प्रतिशिष्याश्च चक्रुः सेवां तयोस्तदा ॥",
+   "hi": "फिर साध्वी अहल्या ने भी वह सब किया; तब शिष्यों और प्रशिष्यों ने दोनों की सेवा की।",
+   "en": "Then the virtuous Ahalya did all of it too; and their disciples and their disciples' disciples served them both."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

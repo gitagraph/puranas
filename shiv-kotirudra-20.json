@@ -1,0 +1,468 @@
+{
+ "chapter": 20,
+ "title_sa": "भीमासुरकृतोपद्रववर्णनम्",
+ "title_hi": "भीमासुर का उपद्रव",
+ "title_en": "The Ravages of the Demon Bhima",
+ "summary_hi": "कुंभकर्ण और कर्कटी का पुत्र भीम सह्य पर्वत पर माँ के साथ रहता है। माँ से जानकर कि राम (विष्णु) ने उसके पिता, नाना-नानी और विराध को मारा, वह बदले के लिए हज़ार वर्ष तप करता है और ब्रह्मा से अतुल बल का वर पाता है। वह इंद्र आदि देवताओं और विष्णु को हराकर कामरूप के शिवभक्त राजा सुदक्षिण को जीतकर बेड़ियों में डाल देता है; बंदी राजा और रानी दक्षिणा पार्थिव लिंग बनाकर शिव की पूजा करते रहते हैं। भीम सारे वैदिक धर्म का लोप कर देता है। देवता महाकोशी के तट पर पार्थिव पूजा से शिव को प्रसन्न करते हैं; शिव भीम को मारने का वचन देते हैं और राजा को संदेश भेजते हैं।",
+ "summary_en": "Bhima, son of Kumbhakarna and Karkati, lives with his mother on the Sahya mountain. Learning from her that Rama, Vishnu, killed his father, his grandparents and Viradha, he performs penance for a thousand years for revenge and wins from Brahma the boon of matchless strength. He defeats Indra and the gods and Vishnu, conquers Sudakshina, the Shiva-devoted king of Kamarupa, and puts him in chains; the captive king and Queen Dakshina keep on worshipping Shiva in an earthen linga. Bhima abolishes all Vedic dharma. The gods please Shiva by earthen-linga worship on the bank of the Mahakoshi; Shiva promises to slay Bhima and sends a message to the king.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "अतः परं प्रवक्ष्यामि माहात्म्यं भैमशङ्करम् ।\nयस्य श्रवणमात्रेण सर्वाभीष्टं लभेन्नरः ॥",
+   "hi": "अब मैं भीमशंकर की महिमा कहूँगा, जिसके सुनने मात्र से मनुष्य सब मनचाहा पाता है।",
+   "en": "Next I will tell the glory of Bhimashankara, by merely hearing which a person gains all he desires.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 2,
+   "sa": "कामरूपाभिधे देशे शङ्करो लोककाम्यया ।\nअवतीर्णः स्वयं साक्षात्कल्याणसुखभाजनम् ॥",
+   "hi": "कामरूप नाम के देश में लोकहित की इच्छा से कल्याण और सुख के पात्र शंकर स्वयं साक्षात् अवतरित हुए।",
+   "en": "In the land called Kamarupa, wishing for the good of the world, Shankara, vessel of welfare and happiness, descended in person."
+  },
+  {
+   "n": 3,
+   "sa": "यदर्थमवतीर्णोऽसौ शङ्करो लोकशङ्करः ।\nश‍ृणुतादरतस्तच्च कथयामि मुनीश्वराः ॥",
+   "hi": "हे मुनीश्वरो, लोकों का कल्याण करने वाले शंकर जिस कारण अवतरित हुए, वह आदर से सुनिए; मैं कहता हूँ।",
+   "en": "Lords of sages, hear with care why Shankara, who does good to the worlds, descended; I will tell you."
+  },
+  {
+   "n": 4,
+   "sa": "भीमो नाम महोवीर्यो राक्षसोऽभूत्पुरा द्विजाः ।\nदुःखदः सर्वभूतानां धर्मध्वंसकरः सदा ॥",
+   "hi": "हे द्विजो, पहले भीम नाम का महापराक्रमी राक्षस था, जो सब प्राणियों को दुःख देता और सदा धर्म का नाश करता था।",
+   "en": "Brahmins, long ago there was a demon of great might named Bhima, who brought sorrow to all creatures and always destroyed dharma."
+  },
+  {
+   "n": 5,
+   "sa": "कुम्भकर्णात्समुत्पन्नः कर्कट्यां सुमहाबलः ।\nसह्ये च पर्वते सोऽपि मात्रावासं चकार ह ॥",
+   "hi": "कुंभकर्ण से कर्कटी में उत्पन्न वह महाबली सह्य पर्वत पर अपनी माता के साथ रहता था।",
+   "en": "Born to Karkati by Kumbhakarna, that mighty one lived with his mother on the Sahya mountain."
+  },
+  {
+   "n": 6,
+   "sa": "कुम्भकर्णे च रामेण हते लोकभयङ्करे ।\nराक्षसी पुत्रसंयुक्ता सह्येऽतिष्ठत्स्वयं तदा ॥",
+   "hi": "लोकों को भयभीत करने वाले कुंभकर्ण के राम द्वारा मारे जाने पर वह राक्षसी पुत्र के साथ स्वयं सह्य पर रहती थी।",
+   "en": "After Kumbhakarna, the terror of the worlds, was killed by Rama, that demoness lived on the Sahya with her son."
+  },
+  {
+   "n": 7,
+   "sa": "स बाल एकदा भीमः कर्कटीं मातरं द्विजाः ।\nपप्रच्छ च खलो लोकदुःखदो भीमविक्रमः ॥",
+   "hi": "हे द्विजो, एक बार लोकों को दुःख देने वाले, भयानक पराक्रम वाले उस दुष्ट बालक भीम ने अपनी माता कर्कटी से पूछा:",
+   "en": "Brahmins, once that wicked boy Bhima, a torment to the worlds and of fearsome valour, asked his mother Karkati:"
+  },
+  {
+   "n": 8,
+   "sa": "मातर्मे कः पिता कुत्र कथं वैकाकिनी स्थिता ।\nज्ञातुमिच्छामि तत्सर्वं यथार्थं त्वं वदाधुना ॥",
+   "hi": "माँ, मेरे पिता कौन हैं, कहाँ हैं? तुम अकेली क्यों रहती हो? मैं सब जानना चाहता हूँ; अब ठीक-ठीक बताओ।",
+   "en": "Mother, who is my father, and where is he? Why do you live alone? I want to know everything; tell me truly now.",
+   "speaker_sa": "भीम उवाच",
+   "speaker_hi": "भीम ने कहा",
+   "speaker_en": "Bhima said"
+  },
+  {
+   "n": 9,
+   "sa": "एवं पृष्टा तदा तेन पुत्रेण राक्षसी च सा ।\nउवाच पुत्रं सा दुष्टा श्रूयतां कथयाम्यहम् ॥",
+   "hi": "पुत्र के ऐसा पूछने पर उस दुष्ट राक्षसी ने पुत्र से कहा: सुनो, मैं कहती हूँ।",
+   "en": "Asked thus by her son, the wicked demoness said to him: Listen, and I will tell you.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 10,
+   "sa": "पिता ते कुम्भकर्णश्च रावणानुज एव च ।\nरामेण मारितः सोऽयं भ्रात्रा सह महाबलः ॥",
+   "hi": "तुम्हारे पिता रावण के छोटे भाई कुंभकर्ण थे; उन महाबली को राम ने भाई सहित मार डाला।",
+   "en": "Your father was Kumbhakarna, Ravana's younger brother; Rama killed that mighty one together with his brother.",
+   "speaker_sa": "कर्कट्युवाच",
+   "speaker_hi": "कर्कटी ने कहा",
+   "speaker_en": "Karkati said"
+  },
+  {
+   "n": 11,
+   "sa": "अत्रागतः कदाचिद्वै कुम्भकर्णः स राक्षसः ।\nमद्भोगं कृतवांस्तात प्रसह्य बलवान्पुरा ॥",
+   "hi": "हे तात, एक बार वह राक्षस कुंभकर्ण यहाँ आया और पहले उस बलवान ने बलपूर्वक मुझसे भोग किया।",
+   "en": "My son, once that demon Kumbhakarna came here, and that strong one took me by force."
+  },
+  {
+   "n": 12,
+   "sa": "लङ्कां स गतवान् मां च त्यक्त्वात्रैव महाबलः ।\nमया न दृष्टा सा लङ्का ह्यत्रैव निवसाम्यहम् ॥",
+   "hi": "वह महाबली मुझे यहीं छोड़कर लंका चला गया; मैंने वह लंका नहीं देखी, मैं यहीं रहती हूँ।",
+   "en": "That mighty one left me here and went off to Lanka; I have never seen Lanka; I live right here."
+  },
+  {
+   "n": 13,
+   "sa": "पिता मे कर्कटो नाम माता मे पुष्कसी मता ।\nभर्ता मम विराधो हि रामेण निहतः पुरा ॥",
+   "hi": "मेरे पिता कर्कट थे, मेरी माता पुष्कसी; मेरे पति विराध थे, जिन्हें पहले राम ने मारा।",
+   "en": "My father was Karkata, my mother Pushkasi; my husband was Viradha, whom Rama killed long ago."
+  },
+  {
+   "n": 14,
+   "sa": "पित्रोः पार्श्वे स्थिता चाहं निहते स्वामिनि प्रिये ।\nपितरौ मे मृतौ चात्र ऋषिणा भस्मसात्कृतौ ॥",
+   "hi": "प्रिय स्वामी के मारे जाने पर मैं माता-पिता के पास रही; मेरे माता-पिता भी यहाँ मरे, एक ऋषि ने उन्हें भस्म कर दिया।",
+   "en": "When my dear husband was killed I stayed with my parents; my parents too died here, burned to ashes by a seer."
+  },
+  {
+   "n": 15,
+   "sa": "भक्षणार्थं गतौ तत्र क्रुद्धेन सुमहात्मना ।\nसुतीक्ष्णेन सुतपसागस्त्यशिष्येण वै तदा ॥",
+   "hi": "वे भोजन (के लिए किसी को खाने) वहाँ गए थे, तब अगस्त्य के शिष्य, महान तपस्वी, क्रुद्ध सुतीक्ष्ण ने (उन्हें भस्म किया)।",
+   "en": "They had gone there to make a meal of him, and Sutikshna, Agastya's disciple, a great ascetic, burned them in his anger."
+  },
+  {
+   "n": 16,
+   "sa": "साहमेकाकिनी जाता दुःखिता पर्वते पुरा ।\nनिवसामि स्म दुःखार्ता निरालम्बा निराश्रया ॥",
+   "hi": "तब मैं अकेली रह गई; दुःखी होकर, निराश्रय और बेसहारा होकर मैं पहले से इस पर्वत पर रहती हूँ।",
+   "en": "Then I was left alone; grieving, helpless and with no one to turn to, I have lived on this mountain ever since."
+  },
+  {
+   "n": 17,
+   "sa": "एतस्मिन्समये ह्यत्र राक्षसो रावणानुजः ।\nआगत्य कृतवान् सङ्गं मां विहाय गतो हि सः ॥",
+   "hi": "उसी समय रावण का छोटा भाई राक्षस (कुंभकर्ण) यहाँ आया, संग करके मुझे छोड़कर चला गया।",
+   "en": "At that time the demon, Ravana's younger brother, came here, lay with me and went away, leaving me."
+  },
+  {
+   "n": 18,
+   "sa": "ततस्त्वं च समुत्पन्नो महाबलपराक्रमः ।\nअवलम्ब्य पुनस्त्वां च कालक्षेपं करोम्यहम् ॥",
+   "hi": "फिर महाबली और पराक्रमी तुम उत्पन्न हुए; अब तुम्हारा सहारा लेकर मैं समय बिताती हूँ।",
+   "en": "Then you were born, of great strength and valour; now I pass my days with you as my support."
+  },
+  {
+   "n": 19,
+   "sa": "इति श्रुत्वा वचस्तस्या भीमो भीमपराक्रमः ।\nक्रुद्धश्च चिन्तयामास किं करोमि हरिं प्रति ॥",
+   "hi": "उसका यह वचन सुनकर भयानक पराक्रम वाला भीम क्रुद्ध होकर सोचने लगा: मैं हरि का क्या करूँ?",
+   "en": "Hearing her words, Bhima of fearsome valour grew angry and thought: What shall I do to Hari?",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 20,
+   "sa": "पितानेन हतो मे हि तथा मातामहा अपि ।\nविराधश्च हतोऽनेन दुःखं बहुतरं कृतम् ॥",
+   "hi": "इसने मेरे पिता को मारा, नाना-नानी को भी, और विराध को भी मारा; इसने बहुत दुःख दिया है।",
+   "en": "He killed my father, my grandparents too, and Viradha as well; he has caused great sorrow."
+  },
+  {
+   "n": 21,
+   "sa": "तत्पुत्रोऽहं भवेयं चेद्धरिं तं पीडयाम्यहम् ।\nइति कृत्वा मतिं भीमस्तपस्तप्तुं महद्ययौ ॥",
+   "hi": "यदि मैं उनका पुत्र हूँ तो उस हरि को सताऊँगा। ऐसा निश्चय करके भीम महान तप करने गया।",
+   "en": "If I am truly his son, I will torment that Hari. Resolving this, Bhima went off to perform a great penance."
+  },
+  {
+   "n": 22,
+   "sa": "ब्रह्माणं च समुद्दिश्य वर्षाणां च सहस्रकम् ।\nमनसा ध्यानमाश्रित्य तपश्चक्रे महत्तदा ॥",
+   "hi": "ब्रह्मा को लक्ष्य करके हज़ार वर्ष तक मन से ध्यान का आश्रय लेकर उसने तब महान तप किया।",
+   "en": "Directing it towards Brahma, for a thousand years, holding to meditation in his mind, he performed a great penance."
+  },
+  {
+   "n": 23,
+   "sa": "ऊर्ध्वबाहुश्चैकपादः सूर्ये दृष्टिं दधत्पुरा ।\nसंस्थितः स बभूवाथ भीमो राक्षसपुत्रकः ॥",
+   "hi": "ऊपर भुजाएँ उठाए, एक पैर पर, सूर्य पर दृष्टि लगाए वह राक्षस-पुत्र भीम स्थित रहा।",
+   "en": "Arms raised, standing on one foot, his gaze fixed on the sun, Bhima the demon's son stood there."
+  },
+  {
+   "n": 24,
+   "sa": "शिरसस्तस्य सञ्जातं तेजः परमदारुणम् ।\nतेन दग्धास्तदा देवा ब्रह्माणं शरणं ययुः ॥",
+   "hi": "उसके सिर से अत्यंत भयानक तेज उत्पन्न हुआ; उससे जलते हुए देवता ब्रह्मा की शरण गए।",
+   "en": "A most terrible radiance arose from his head; scorched by it, the gods went to Brahma for refuge."
+  },
+  {
+   "n": 25,
+   "sa": "प्रणम्य वेधसं भक्त्या तुष्टुवुर्विविधैः स्तवैः ।\nदुःखं निवेदयाञ्चक्रुर्ब्रह्मणे ते सवासवाः ॥",
+   "hi": "भक्ति से विधाता को प्रणाम करके उन्होंने नाना स्तुतियों से स्तुति की, और इंद्र सहित उन्होंने ब्रह्मा को अपना दुःख बताया।",
+   "en": "Bowing to the Ordainer with devotion, they praised him with many hymns, and together with Indra told Brahma of their suffering."
+  },
+  {
+   "n": 26,
+   "sa": "ब्रह्मन्वै रक्षसस्तेजो लोकान्पीडितुमुद्यतम् ।\nयत्प्रार्थ्यते च दुष्टेन तत्त्वं देहि वरं विधे ॥",
+   "hi": "हे ब्रह्मन्, राक्षस का तेज लोकों को पीड़ित करने पर तुला है; हे विधाता, वह दुष्ट जो माँगता है, वह वर उसे दे दीजिए।",
+   "en": "Brahma, the demon's radiance is set on tormenting the worlds; Ordainer, give that wicked one the boon he asks for.",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 27,
+   "sa": "नो चेदद्य वयं दग्धास्तीव्रतत्तेजसा पुनः ।\nयास्यामः सङ्क्षयं सर्वे तस्मात्तं देहि प्रार्थितम् ॥",
+   "hi": "नहीं तो आज उसके तीव्र तेज से जलकर हम सब नष्ट हो जाएँगे; इसलिए उसे माँगा हुआ (वर) दीजिए।",
+   "en": "Otherwise all of us will be burned by his fierce radiance this very day and perish; so give him what he asks."
+  },
+  {
+   "n": 28,
+   "sa": "इति तेषां वचः श्रुत्वा ब्रह्मा लोकपितामहः ।\nजगाम च वरं दातुं वचनं चेदमब्रवीत् ॥",
+   "hi": "उनका यह वचन सुनकर लोकपितामह ब्रह्मा वर देने गए और यह वचन कहा:",
+   "en": "Hearing their words, Brahma, grandfather of the worlds, went to grant the boon and said:",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 29,
+   "sa": "प्रसन्नोऽस्मि वरं ब्रूहि यत्ते मनसि वर्तते ।\nइति श्रुत्वा विधेर्वाक्यमब्रवीद्राक्षसो हि सः ॥",
+   "hi": "मैं प्रसन्न हूँ; जो तुम्हारे मन में है, वह वर माँगो। विधाता का वचन सुनकर उस राक्षस ने कहा:",
+   "en": "I am pleased; ask for whatever boon is in your heart. Hearing the Ordainer's words, the demon said:",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 30,
+   "sa": "यदि प्रसन्नो देवेश यदि देयो वरस्त्वया ।\nअतुलं च बलं मेऽद्य देहि त्वं कमलासन ॥",
+   "hi": "हे देवेश, यदि आप प्रसन्न हैं और यदि आपको वर देना है, तो हे कमलासन, आज मुझे अतुलनीय बल दीजिए।",
+   "en": "Lord of the gods, if you are pleased and must grant a boon, lotus-seated one, give me matchless strength today.",
+   "speaker_sa": "भीम उवाच",
+   "speaker_hi": "भीम ने कहा",
+   "speaker_en": "Bhima said"
+  },
+  {
+   "n": 31,
+   "sa": "इत्युक्त्वा तु नमश्चक्रे ब्रह्मणे स हि राक्षसः ।\nब्रह्मा चापि तदा तस्मै वरं दत्त्वा गृहं ययौ ॥",
+   "hi": "ऐसा कहकर उस राक्षस ने ब्रह्मा को नमस्कार किया, और ब्रह्मा भी उसे वर देकर घर चले गए।",
+   "en": "Having said this, the demon bowed to Brahma, and Brahma, granting him the boon, went home.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 32,
+   "sa": "राक्षसो गृहमागत्य ब्रह्माप्तातिबलस्तदा ।\nमातरं प्रणिपत्याशु स भीमः प्राह गर्ववान् ॥",
+   "hi": "ब्रह्मा से अत्यधिक बल पाकर घर आए उस घमंडी राक्षस भीम ने शीघ्र माता को प्रणाम करके कहा:",
+   "en": "Having gained enormous strength from Brahma, the proud demon Bhima came home, quickly bowed to his mother and said:"
+  },
+  {
+   "n": 33,
+   "sa": "पश्य मातर्बलं मेऽद्य करोमि प्रलयं महत् ।\nदेवानां शक्रमुख्यानां हरेर्वै तत्सहायिनः ॥",
+   "hi": "माँ, आज मेरा बल देखो; मैं इंद्र आदि देवताओं और उनके सहायक हरि का महान प्रलय करूँगा।",
+   "en": "Mother, see my strength today; I will bring a great destruction on the gods led by Indra and on Hari, their helper.",
+   "speaker_sa": "भीम उवाच",
+   "speaker_hi": "भीम ने कहा",
+   "speaker_en": "Bhima said"
+  },
+  {
+   "n": 34,
+   "sa": "इत्युक्त्वा प्रथमं भीमो जिग्ये देवान्सवासवान् ।\nस्थानान्निःसारयामास स्वात्स्वात्तान्भीमविक्रमः ॥",
+   "hi": "ऐसा कहकर भयानक पराक्रम वाले भीम ने पहले इंद्र सहित देवताओं को जीता और उन्हें उनके-उनके स्थानों से निकाल दिया।",
+   "en": "Having said this, Bhima of fearsome valour first conquered the gods with Indra and drove them out of their places.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 35,
+   "sa": "ततो जिग्ये हरिं युद्धे प्रार्थितं निर्जरैरपि ।\nततो जेतुं रसां दैत्यः प्रारम्भं कृतवान्मुदा ॥",
+   "hi": "फिर देवताओं द्वारा प्रार्थना किए गए हरि को युद्ध में जीता; फिर उस दैत्य ने प्रसन्नता से पृथ्वी को जीतना आरंभ किया।",
+   "en": "Then he defeated Hari in battle, though the gods had called on him; then the demon gladly set about conquering the earth."
+  },
+  {
+   "n": 36,
+   "sa": "पुरा सुदक्षिणं तत्र कामरूपेश्वरं प्रभुम् ।\nजेतुं गतस्ततस्तेन युद्धमासीद्भयङ्करम् ॥",
+   "hi": "पहले वह कामरूप के स्वामी प्रभु सुदक्षिण को जीतने गया; तब उनसे भयंकर युद्ध हुआ।",
+   "en": "First he went to conquer Lord Sudakshina, king of Kamarupa; a terrible battle followed between them."
+  },
+  {
+   "n": 37,
+   "sa": "भीमोऽथ तं महाराजं प्रभावाद् ब्रह्मणोऽसुरः ।\nजिग्ये वरप्रभावेण महावीरं शिवाश्रयम् ॥",
+   "hi": "फिर ब्रह्मा के वर के प्रभाव से उस असुर भीम ने शिव के आश्रित उस महावीर महाराज को जीत लिया।",
+   "en": "Then, by the power of Brahma's boon, the demon Bhima defeated that great hero-king, whose refuge was Shiva."
+  },
+  {
+   "n": 38,
+   "sa": "स हि जित्वा ततस्तं च कामरूपेश्वरं प्रभुम् ।\nबबन्ध ताडयामास भीमो भीमपराक्रमः ॥",
+   "hi": "कामरूप के स्वामी प्रभु को जीतकर भयानक पराक्रम वाले भीम ने उन्हें बाँधा और पीटा।",
+   "en": "Having conquered the lord of Kamarupa, Bhima of fearsome valour bound him and beat him."
+  },
+  {
+   "n": 39,
+   "sa": "गृहीतं तस्य सर्वस्वं राज्यं सोपस्करं द्विजाः ।\nतेन भीमेन दुष्टेन शिवदासस्य भूपतेः ॥",
+   "hi": "हे द्विजो, उस दुष्ट भीम ने शिवदास राजा का सर्वस्व, राज्य और सब सामग्री छीन ली।",
+   "en": "Brahmins, that wicked Bhima seized everything belonging to the king, Shiva's servant: his kingdom and all its wealth."
+  },
+  {
+   "n": 40,
+   "sa": "राजा चापि सुधर्मिष्ठः प्रियधर्मो हरप्रियः ।\nगृहीतो निगडैस्तेन ह्येकान्ते स्थापितश्च सः ॥",
+   "hi": "अत्यंत धर्मनिष्ठ, धर्मप्रिय, हर के प्रिय उस राजा को भी उसने बेड़ियों में जकड़कर एकांत में रख दिया।",
+   "en": "That king, most righteous, lover of dharma, dear to Hara, he put in chains and kept in a lonely place."
+  },
+  {
+   "n": 41,
+   "sa": "तत्र तेन तदा कृत्वा पार्थिवीं मूर्तिमुत्तमाम् ।\nभजनं च शिवस्यैव प्रारब्धं प्रियकाम्यया ॥",
+   "hi": "वहाँ उस (राजा) ने उत्तम पार्थिव मूर्ति बनाकर प्रेम से शिव का ही भजन आरंभ किया।",
+   "en": "There the king made a fine earthen image and, out of love, began to worship Shiva alone."
+  },
+  {
+   "n": 42,
+   "sa": "गङ्गायाः स्तवनं तेन बहुधा च तदा कृतम् ।\nमानसं स्नानकर्मादि कृत्वा शङ्करपूजनम् ॥",
+   "hi": "तब उसने बहुत प्रकार गंगा की स्तुति की, और मानसिक स्नान आदि कर्म करके शंकर की पूजा की।",
+   "en": "Then he praised the Ganga in many ways and, performing his bath and other rites in his mind, worshipped Shankara."
+  },
+  {
+   "n": 43,
+   "sa": "पार्थिवेन विधानेन चकार नृपसत्तमः ।\nतद्ध्यानं च यथा स्याद्वै कृत्वा च विधिपूर्वकम् ॥",
+   "hi": "उस श्रेष्ठ राजा ने पार्थिव विधि से, जैसा ध्यान होना चाहिए वैसा विधिपूर्वक करके (पूजा की)।",
+   "en": "That excellent king worshipped by the earthen-linga rite, performing the meditation as it should be done, according to rule."
+  },
+  {
+   "n": 44,
+   "sa": "प्रणिपातैस्तथा स्तोत्रैर्मुद्रासनपुरःसरम् ।\nकृत्वा हि सकलं तच्च स भेजे शङ्करं मुदा ॥",
+   "hi": "प्रणाम, स्तोत्र, मुद्रा, आसन आदि सब करके उसने प्रसन्नता से शंकर को भजा।",
+   "en": "With prostrations, hymns, ritual gestures, postures and everything else, he joyfully worshipped Shankara."
+  },
+  {
+   "n": 45,
+   "sa": "पञ्चाक्षरमयीं विद्यां जजाप प्रणवान्विताम् ।\nनान्यत्कार्यं स वै कर्तुं लब्धवानन्तरं तदा ॥",
+   "hi": "उसने प्रणव सहित पंचाक्षर विद्या का जप किया; तब उसे और कोई कार्य करने का अवसर ही नहीं मिला।",
+   "en": "He chanted the five-syllable mantra with Om; after that he had no chance to do anything else."
+  },
+  {
+   "n": 46,
+   "sa": "तत्पत्नी च तदा साध्वी दक्षिणानाम विश्रुता ।\nविधानं पार्थिवं प्रीत्या चकार नृपवल्लभा ॥",
+   "hi": "तब दक्षिणा नाम से विख्यात उसकी साध्वी पत्नी, राजा की प्रिया, ने भी प्रेम से पार्थिव विधि की।",
+   "en": "Then his virtuous wife, the king's beloved, known as Dakshina, also performed the earthen-linga rite with love."
+  },
+  {
+   "n": 47,
+   "sa": "दम्पती त्वेकभावेन शङ्करं भक्तशङ्करम् ।\nभेजाते तत्र तौ नित्यं शिवाराधनतत्परौ ॥",
+   "hi": "वहाँ वे दोनों पति-पत्नी एक भाव से, शिव की आराधना में तत्पर होकर, भक्तों का कल्याण करने वाले शंकर को नित्य भजते रहे।",
+   "en": "There husband and wife, of one heart, intent on worshipping Shiva, worshipped Shankara, the benefactor of devotees, every day."
+  },
+  {
+   "n": 48,
+   "sa": "राक्षसो यज्ञकर्मादि वरदर्पविमोहितः ।\nलोपयामास तत्सर्वं मह्यं वै दीयतामिति ॥",
+   "hi": "वर के घमंड से मोहित राक्षस ने \"सब मुझे दिया जाए\" कहकर यज्ञ-कर्म आदि सबका लोप कर दिया।",
+   "en": "The demon, deluded by the pride of his boon, said \"Let everything be offered to me\" and put an end to sacrifices and all such rites."
+  },
+  {
+   "n": 49,
+   "sa": "बहुसैन्यसमायुक्तो राक्षसानां दुरात्मनाम् ।\nचकार वसुधां सर्वां स्ववशे चर्षिसत्तमाः ॥",
+   "hi": "हे श्रेष्ठ ऋषियो, दुष्ट राक्षसों की बड़ी सेना लेकर उसने सारी पृथ्वी को अपने वश में कर लिया।",
+   "en": "Best of seers, with a great army of evil demons he brought the whole earth under his rule."
+  },
+  {
+   "n": 50,
+   "sa": "वेदधर्मं शास्त्रधर्मं स्मृतिधर्मं पुराणजम् ।\nलोपयित्वा च तत्सर्वं बुभुजे स्वयमूर्जितः ॥",
+   "hi": "वैदिक धर्म, शास्त्र-धर्म, स्मृति-धर्म और पुराणों का धर्म, सबका लोप करके वह शक्तिशाली स्वयं (सब) भोगने लगा।",
+   "en": "Abolishing Vedic dharma, the dharma of the shastras, of the smritis and of the Puranas, that mighty one enjoyed everything himself."
+  },
+  {
+   "n": 51,
+   "sa": "देवाश्च पीडितास्तेन सशक्रा ऋषयस्तथा ।\nअत्यन्तं दुःखमापन्ना लोकान्निःसारिता द्विजाः ॥",
+   "hi": "हे द्विजो, उससे पीड़ित इंद्र सहित देवता और ऋषि अत्यंत दुःखी होकर लोकों से निकाल दिए गए।",
+   "en": "Brahmins, tormented by him, the gods with Indra and the seers too were driven from their worlds in deep distress."
+  },
+  {
+   "n": 52,
+   "sa": "ते ततो विकलाः सर्वे सवासवसुरर्षयः ।\nब्रह्मविष्णू पुरोधाय शङ्करं शरणं ययुः ॥",
+   "hi": "तब वे सब व्याकुल देवता और ऋषि, इंद्र सहित, ब्रह्मा और विष्णु को आगे करके शंकर की शरण गए।",
+   "en": "Then all of them, distraught, gods and seers with Indra, putting Brahma and Vishnu in front, took refuge in Shankara."
+  },
+  {
+   "n": 53,
+   "sa": "स्तुत्वा स्तोत्रैरनेकैश्च शङ्करं लोकशङ्करम् ।\nप्रसन्नं कृतवन्तस्ते महाकोश्यास्तटे शुभे ॥",
+   "hi": "शुभ महाकोशी के तट पर अनेक स्तोत्रों से लोकों का कल्याण करने वाले शंकर की स्तुति करके उन्होंने उन्हें प्रसन्न किया।",
+   "en": "On the holy bank of the Mahakoshi, they praised Shankara, the benefactor of the worlds, with many hymns and pleased him."
+  },
+  {
+   "n": 54,
+   "sa": "कृत्वा च पार्थिवीं मूर्तिं पूजयित्वा विधानतः ।\nतुष्टुवुर्विविधैः स्तोत्रैर्नमस्कारादिभिः क्रमात् ॥",
+   "hi": "पार्थिव मूर्ति बनाकर, विधिपूर्वक पूजा करके उन्होंने क्रम से नमस्कार आदि और नाना स्तोत्रों से स्तुति की।",
+   "en": "Making an earthen image and worshipping it according to rule, they praised him in turn with salutations and many hymns."
+  },
+  {
+   "n": 55,
+   "sa": "एवं स्तुतस्तदा शम्भुर्देवानां स्तवनादिभिः ।\nसुप्रसन्नतरो भूत्वा तान्सुरानिदमब्रवीत् ॥",
+   "hi": "देवताओं की स्तुति आदि से इस प्रकार स्तुति किए गए शम्भु अत्यंत प्रसन्न होकर उन देवताओं से बोले:",
+   "en": "Praised thus by the gods' hymns and worship, Shambhu, greatly pleased, said to the gods:"
+  },
+  {
+   "n": 56,
+   "sa": "हे हरे हे विधे देवा ऋषयश्चाखिला अहम् ।\nप्रसन्नोऽस्मि वरं ब्रूत किं कार्यं करवाणि वः ॥",
+   "hi": "हे हरि, हे विधाता, हे देवताओ और सब ऋषियो, मैं प्रसन्न हूँ; वर माँगो; तुम्हारा कौन-सा कार्य करूँ?",
+   "en": "Hari, Ordainer, gods and all you seers, I am pleased; ask for a boon; what task shall I do for you?",
+   "speaker_sa": "शिव उवाच",
+   "speaker_hi": "शिव ने कहा",
+   "speaker_en": "Shiva said"
+  },
+  {
+   "n": 57,
+   "sa": "इत्युक्ते च तदा तेन शिवेन वचने द्विजाः ।\nसुप्रणम्य करौ बध्वा देवा ऊचुः शिवं तदा ॥",
+   "hi": "हे द्विजो, शिव के ऐसा कहने पर देवताओं ने भली-भाँति प्रणाम करके, हाथ जोड़कर शिव से कहा:",
+   "en": "Brahmins, when Shiva said this, the gods bowed deeply, joined their hands and said to Shiva:",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 58,
+   "sa": "सर्वं जानासि देवेश सर्वेषां मनसि स्थितम् ।\nअन्तर्यामी च सर्वस्य नाज्ञातं विद्यते तव ॥",
+   "hi": "हे देवेश, आप सबके मन में जो है, सब जानते हैं; आप सबके अंतर्यामी हैं; आपके लिए कुछ अज्ञात नहीं।",
+   "en": "Lord of the gods, you know all that is in everyone's heart; you are the inner guide of all; nothing is unknown to you.",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 59,
+   "sa": "तथापि श्रूयतां नाथ स्वदुःखं ब्रूमहे वयम् ।\nत्वदाज्ञया महादेव कृपादृष्ट्या विलोकय ॥",
+   "hi": "फिर भी हे नाथ, सुनिए; आपकी आज्ञा से हम अपना दुःख कहते हैं; हे महादेव, कृपा-दृष्टि से देखिए।",
+   "en": "Still, Lord, listen; at your bidding we tell you our sorrow; Mahadeva, look on us with compassion."
+  },
+  {
+   "n": 60,
+   "sa": "राक्षसः कर्कटीपुत्रः कुम्भकर्णोद्भवो बली ।\nपीडयत्यनिशं देवान्ब्रह्मदत्तवरोर्जितः ॥",
+   "hi": "कर्कटी का पुत्र, कुंभकर्ण से उत्पन्न बलवान राक्षस, ब्रह्मा के दिए वर से प्रबल होकर निरंतर देवताओं को सताता है।",
+   "en": "The demon son of Karkati, sprung from Kumbhakarna, mighty and made strong by Brahma's boon, torments the gods without rest."
+  },
+  {
+   "n": 61,
+   "sa": "तमिमं जहि भीमाह्वं राक्षसं दुःखदायकम् ।\nकृपां कुरु महेशान विलम्बं न कुरु प्रभो ॥",
+   "hi": "दुःख देने वाले इस भीम नाम के राक्षस को मारिए; हे महेशान, कृपा कीजिए; हे प्रभु, देर मत कीजिए।",
+   "en": "Slay this demon named Bhima, who brings us sorrow; great Lord, have mercy; Lord, do not delay."
+  },
+  {
+   "n": 62,
+   "sa": "इत्युक्तस्तु सुरैः सर्वैः शम्भुर्वै भक्तवत्सलः ।\nवधं तस्य करिष्यामीत्युक्त्वा देवांस्ततोऽब्रवीत् ॥",
+   "hi": "सब देवताओं के ऐसा कहने पर भक्तवत्सल शम्भु ने \"मैं उसका वध करूँगा\" कहकर फिर देवताओं से कहा:",
+   "en": "When all the gods said this, Shambhu, tender to devotees, said \"I will slay him\", and then spoke to the gods again:",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 63,
+   "sa": "कामरूपेश्वरो राजा मदीयो भक्त उत्तमः ।\nतस्मै ब्रूतेति वै देवाः कार्यं शीघ्रं भविष्यति ॥",
+   "hi": "कामरूप के स्वामी राजा मेरे उत्तम भक्त हैं; हे देवताओ, उनसे यह कहना; कार्य शीघ्र होगा:",
+   "en": "The king of Kamarupa is my finest devotee; gods, say this to him, and the task will soon be done:",
+   "speaker_sa": "शम्भुरुवाच",
+   "speaker_hi": "शम्भु ने कहा",
+   "speaker_en": "Shambhu said"
+  },
+  {
+   "n": 64,
+   "sa": "सुदक्षिण महाराज कामरूपेश्वर प्रभो ।\nमद्भक्तस्त्वं विशेषेण कुरु मद्भजनं रतेः ॥",
+   "hi": "\"हे सुदक्षिण, हे महाराज, हे कामरूप के स्वामी, हे प्रभु, तुम विशेष रूप से मेरे भक्त हो; प्रेम से मेरा भजन करते रहो।",
+   "en": "\"Sudakshina, great king, lord of Kamarupa, master, you are my devotee above all; keep worshipping me with love."
+  },
+  {
+   "n": 65,
+   "sa": "दैत्यं भीमाह्वयं दुष्टं ब्रह्मप्राप्तवरोर्जितम् ।\nहनिष्यामि न सन्देहस्त्वत्तिरस्कारकारिणम् ॥",
+   "hi": "ब्रह्मा से वर पाकर प्रबल, तुम्हारा तिरस्कार करने वाले भीम नाम के दुष्ट दैत्य को मैं निःसंदेह मारूँगा।\"",
+   "en": "I will surely slay the wicked demon named Bhima, made strong by Brahma's boon, who has humiliated you.\""
+  },
+  {
+   "n": 66,
+   "sa": "अथ ते निर्जराः सर्वे तत्र गत्वा मुदान्विताः ।\nतस्मै महानृपायोचुर्यदुक्तं शम्भुना च तत् ॥",
+   "hi": "फिर वे सब देवता प्रसन्नता से वहाँ जाकर उस महान राजा से वह कहा जो शम्भु ने कहा था।",
+   "en": "Then all the gods went there gladly and told that great king what Shambhu had said.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 67,
+   "sa": "तमित्युक्त्वा च वै देवा आनन्दं परमं गताः ।\nमहर्षयश्च ते सर्वे ययुः शीघ्रं निजाश्रमान् ॥",
+   "hi": "उससे ऐसा कहकर देवता परम आनंदित हुए, और वे सब महर्षि भी शीघ्र अपने आश्रमों को चले गए।",
+   "en": "Having said this to him, the gods were overjoyed, and all the great seers quickly returned to their hermitages."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
