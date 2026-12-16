@@ -3203,23 +3203,23 @@
     {
      "n": 21,
      "sa": "नित्यनैमित्तिककर्मवर्णनम्",
-     "title_hi": "नित्यनैमित्तिककर्मवर्णनम्",
-     "title_en": "नित्यनैमित्तिककर्मवर्णनम्",
-     "ready": false
+     "title_hi": "नित्य और नैमित्तिक कर्म",
+     "title_en": "Daily and Occasional Rites",
+     "ready": true
     },
     {
      "n": 22,
      "sa": "शिवशास्त्रोक्तनित्यनैमित्तिककर्मवर्णनम्",
-     "title_hi": "शिवशास्त्रोक्तनित्यनैमित्तिककर्मवर्णनम्",
-     "title_en": "शिवशास्त्रोक्तनित्यनैमित्तिककर्मवर्णनम्",
-     "ready": false
+     "title_hi": "न्यास और पाँच यज्ञ",
+     "title_en": "Placements and the Five Sacrifices",
+     "ready": true
     },
     {
      "n": 23,
      "sa": "पूजाविधान व्याख्यानवर्णनम्",
-     "title_hi": "पूजाविधान व्याख्यानवर्णनम्",
-     "title_en": "पूजाविधान व्याख्यानवर्णनम्",
-     "ready": false
+     "title_hi": "पूजा-विधि की व्याख्या",
+     "title_en": "The Rite of Worship Explained",
+     "ready": true
     },
     {
      "n": 24,
