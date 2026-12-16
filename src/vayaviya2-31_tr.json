@@ -1,0 +1,956 @@
+{
+"chapter": 31,
+"verses": [
+{
+"n": 1,
+"hi": "हे कृष्ण, मैं तुम्हें पाँच आवरणों के मार्ग से (वह) पवित्र योगेश्वर स्तोत्र कहूँगा, जिससे कर्म पूरा होता है।",
+"en": "Krishna, I shall tell you the holy Yogeshvara hymn, in the order of the five circles, by which the rite is completed.",
+"speaker_hi": "उपमन्यु ने कहा",
+"speaker_en": "Upamanyu said"
+},
+{
+"n": 2,
+"hi": "हे जगत के एकमात्र नाथ शंभु, जय हो, जय हो; हे स्वभाव से मनोहर, नित्य चेतन स्वभाव वाले, मलिन प्रपंच से परे, वाणी और मन की पहुँच से भी परे तत्त्व वाले।",
+"en": "Victory, victory, Shambhu, sole Lord of the world, lovely by nature, whose nature is eternal awareness, beyond the tainted manifold world, whose truth lies beyond the reach of speech and mind."
+},
+{
+"n": 3,
+"hi": "हे स्वभाव से निर्मल विस्तार वाले, सुंदर चेष्टा वाले, जय हो; हे अपने समान महाशक्ति वाले, शुद्ध गुणों के सागर, जय हो।",
+"en": "Victory to you, whose expanse is stainless by nature, of lovely deeds; victory to you, whose great power equals yourself, ocean of pure virtues."
+},
+{
+"n": 4,
+"hi": "हे अनंत कांति से संपन्न, अतुलनीय शरीर वाले, जय हो; हे अतर्क्य महिमा के आधार, अव्याकुल मंगल वाले, जय हो।",
+"en": "Victory to you, endowed with endless radiance, of matchless form; victory to you, ground of unfathomable greatness, of untroubled grace."
+},
+{
+"n": 5,
+"hi": "हे निरंजन, निराधार, अकारण उदय वाले, जय हो; हे निरंतर परमानंद, परम शांति के कारण, जय हो।",
+"en": "Spotless one, without support, who arise without cause, victory to you; unbroken supreme bliss, cause of final peace, victory to you."
+},
+{
+"n": 6,
+"hi": "हे अत्यंत परम ऐश्वर्य वाले, जय हो; हे अत्यंत करुणा के धाम, जय हो; हे स्वतंत्र सर्वस्व वाले, जय हो; हे अतुलनीय वैभव वाले, जय हो।",
+"en": "Victory to you of supreme sovereignty; victory to you, abode of great compassion; victory to you, whose all is free; victory to you of matchless splendour."
+},
+{
+"n": 7,
+"hi": "हे महान विश्व को ढकने वाले, जय हो; हे किसी से न ढके जाने वाले, जय हो; हे सबसे श्रेष्ठ, जय हो; हे जिनसे श्रेष्ठ कोई नहीं, जय हो।",
+"en": "Victory to you who enfold the great universe; victory to you, enfolded by none; victory to you, highest of all; victory to you, with none higher."
+},
+{
+"n": 8,
+"hi": "हे अद्भुत, जय; हे अक्षुद्र, जय; हे अक्षत, जय; हे अव्यय, जय; हे अमेय, जय; हे माया-रहित, जय; हे अभाव-रहित, जय; हे अमल, जय।",
+"en": "Victory, wondrous one; victory, never small; victory, unharmed; victory, unchanging; victory, immeasurable; victory, free of Maya; victory, never lacking; victory, stainless."
+},
+{
+"n": 9,
+"hi": "हे महाभुज, महासार, महागुण, महाकथ, महाबल, महामाय, महारस, महारथ!",
+"en": "Mighty-armed, great essence, great in virtue, great in story, great in strength, great in power of illusion, great in delight, great warrior!"
+},
+{
+"n": 10,
+"hi": "परम देव को नमस्कार, परम कारण को नमस्कार; शांत शिव को नमस्कार, आप शिवतर को नमस्कार।",
+"en": "Salutation to the supreme god, salutation to the supreme cause; salutation to Shiva the tranquil, salutation to you, more auspicious still."
+},
+{
+"n": 11,
+"hi": "देवताओं और असुरों सहित यह सारा जगत आपके अधीन है।",
+"en": "This whole world, with gods and demons, is in your power."
+},
+{
+"n": 12,
+"hi": "इसलिए आपकी बनाई आज्ञा को कौन लाँघ सकता है?",
+"en": "So who could overstep the command you have laid down?"
+},
+{
+"n": 13,
+"hi": "और यह जन सदा केवल आपके ही आश्रित है; इसलिए आप इस पर अनुग्रह करके (इसकी) प्रार्थना पूरी करें।",
+"en": "And this person has ever relied on you alone; so be gracious to him and grant what he asks."
+},
+{
+"n": 14,
+"hi": "हे अंबिके, जगन्माता, जय हो; हे सारे जगत से बनी, जय हो; हे असीम ऐश्वर्य वाली, जय हो; हे अनुपम शरीर वाली, जय हो।",
+"en": "Victory, Ambika, Mother of the world; victory, you who are the whole world; victory, you of boundless sovereignty; victory, you of matchless form."
+},
+{
+"n": 15,
+"hi": "हे वाणी और मन से परे, जय हो; हे अज्ञान के अंधकार को तोड़ने वाली, जय हो; हे जन्म और जरा से रहित, जय हो; हे काल से भी परे की भी परे, जय हो।",
+"en": "Victory, you beyond speech and mind; victory, breaker of the darkness of unknowing; victory, you without birth or age; victory, you beyond what is beyond time."
+},
+{
+"n": 16,
+"hi": "हे अनेक विधानों में स्थित, जय हो; हे विश्वेश्वर की प्रिया, जय हो; हे सब देवताओं द्वारा आराध्य, जय हो; हे विश्व में फैलने वाली, जय हो।",
+"en": "Victory, you present in many forms; victory, beloved of the Lord of all; victory, you worshipped by all the gods; victory, you who unfold as the universe."
+},
+{
+"n": 17,
+"hi": "हे मंगल दिव्य अंगों वाली, जय हो; हे मंगल को प्रकाशित करने वाली, जय हो; हे मंगल चरित्र वाली, जय हो; हे मंगल देने वाली, जय हो।",
+"en": "Victory, you of auspicious divine limbs; victory, lamp of the auspicious; victory, you of auspicious deeds; victory, giver of the auspicious."
+},
+{
+"n": 18,
+"hi": "परम कल्याणकारी गुणों के समूह की मूर्ति को नमस्कार; जगत आपसे ही उत्पन्न हुआ और आपमें ही लीन होता है।",
+"en": "Salutation to you, embodiment of a host of supremely good qualities; the world came forth from you and dissolves in you alone."
+},
+{
+"n": 19,
+"hi": "इसलिए आपके बिना ईश्वर भी फल देने में समर्थ नहीं; हे देवेशी, यह जन जन्म से ही आपके आश्रित है।",
+"en": "So without you even the Lord cannot grant fruit; Queen of the gods, this person has relied on you since birth."
+},
+{
+"n": 20,
+"hi": "इसलिए अपने इस भक्त का मनोरथ पूरा कीजिए। पाँच मुखों वाले, दस भुजाओं वाले, शुद्ध स्फटिक जैसे,",
+"en": "So fulfil the wish of this devotee of yours. Five-faced, ten-armed, clear as pure crystal,"
+},
+{
+"n": 21,
+"hi": "वर्ण, ब्रह्म और कलाओं के शरीर वाले, सकल और निष्कल देव, शिव-मूर्ति पर आरूढ़, शांत्यतीत सदाशिव, मेरे द्वारा भक्ति से पूजित, मुझे प्रार्थित कल्याण दें।",
+"en": "the god whose body is the letters, the Brahmans and the parts, with form and beyond form, seated on Shiva's form, Sadashiva beyond Shantyatita, worshipped by me with devotion: may he grant me the good I ask."
+},
+{
+"n": 22,
+"hi": "सदाशिव की गोद में आरूढ़, शिवा नाम वाली इच्छा-शक्ति, सब लोकों की जननी, मनोरथ दें।",
+"en": "The power of will called Shiva, seated on Sadashiva's lap, mother of all the worlds: may she grant my wish."
+},
+{
+"n": 23,
+"hi": "शिव-शिवा के प्रिय पुत्र, हेरंब और षण्मुख देव, शिव के प्रभाव वाले, सर्वज्ञ, शिव-ज्ञान रूपी अमृत पीने वाले,",
+"en": "The dear sons of Shiva and the Goddess, the gods Heramba and Shanmukha, sharing Shiva's power, all-knowing, feeding on the nectar of Shiva's knowledge,"
+},
+{
+"n": 24,
+"hi": "तृप्त, एक-दूसरे से स्नेह करने वाले, शिव-शिवा द्वारा नित्य सम्मानित, और ब्रह्मा आदि देवताओं द्वारा भी सदा सम्मानित देव,",
+"en": "content, loving each other, ever honoured by Shiva and the Goddess, the gods always honoured too by Brahma and the other gods,"
+},
+{
+"n": 25,
+"hi": "सब लोकों की रक्षा करने को सदा उद्यत, अपने अंशों के भेद से अनेक बार इच्छा से अवतार लेने वाले,",
+"en": "ever risen to protect all the worlds, taking birth at will again and again through parts of themselves:"
+},
+{
+"n": 26,
+"hi": "शिव-शिवा के पास इस प्रकार मेरे द्वारा नित्य पूजित वे दोनों, उनकी आज्ञा को आगे रखकर, मुझे प्रार्थित (फल) दें।",
+"en": "may these two, thus ever worshipped by me beside Shiva and the Goddess, honouring their command, grant what I ask."
+},
+{
+"n": 27,
+"hi": "शुद्ध स्फटिक जैसे, ईशान नाम वाले सदाशिव, परमात्मा शिव की मूर्धा की अभिमानी मूर्ति,",
+"en": "Like pure crystal, Sadashiva called Ishana, the form of Shiva, the Supreme Self, that presides over the head,"
+},
+{
+"n": 28,
+"hi": "शिव-अर्चना में रत, शांत, शांत्यतीता (कला) वाले, आकाश में स्थित, पंचाक्षर का अंतिम बीज, पाँच कलाओं से युक्त,",
+"en": "devoted to Shiva's worship, tranquil, of the part Shantyatita, abiding in space, the last seed of the five syllables, joined with five parts,"
+},
+{
+"n": 29,
+"hi": "पहले आवरण में पहले शक्ति सहित पूजित, पवित्र परम ब्रह्म मुझे प्रार्थित (फल) दें।",
+"en": "worshipped first in the first circle with his power: may the holy supreme Brahman grant what I ask."
+},
+{
+"n": 30,
+"hi": "बाल-सूर्य जैसे, पुरुष नाम वाले पुरातन, परमेष्ठी शिव के पूर्व मुख के अभिमानी,",
+"en": "Like the young sun, the ancient one called Tatpurusha, presiding over the eastern face of Shiva the Highest,"
+},
+{
+"n": 31,
+"hi": "शांति-रूप, वायु में स्थित, शंभु के चरणों की अर्चना में रत, शिव-बीजों में पहले, और कलाओं में चार कलाओं वाले,",
+"en": "whose nature is Shanti, abiding in wind, devoted to worshipping Shambhu's feet, first among Shiva's seeds and of four parts,"
+},
+{
+"n": 32,
+"hi": "पूर्व भाग में मेरे द्वारा भक्ति से शक्ति सहित पूजित, पवित्र परम ब्रह्म मुझे प्रार्थित (फल) दें।",
+"en": "worshipped by me with devotion in the east with his power: may the holy supreme Brahman grant what I ask."
+},
+{
+"n": 33,
+"hi": "अंजन-पर्वत जैसे, घोर शरीर वाले अघोर, देव का दक्षिण मुख, देवदेव के चरणों के पूजक,",
+"en": "Like a mountain of collyrium, Aghora of fearsome form, the god's southern face, worshipper of the feet of the god of gods,"
+},
+{
+"n": 34,
+"hi": "विद्या-पद पर आरूढ़, अग्नि-मंडल के बीच स्थित, शिव-बीजों में दूसरे, कलाओं में आठ कलाओं से युक्त,",
+"en": "seated in the state of Vidya, abiding in the middle of the orb of fire, second among Shiva's seeds, joined with eight parts,"
+},
+{
+"n": 35,
+"hi": "शंभु के दक्षिण भाग में शक्ति सहित पूजित, पवित्र परम ब्रह्म मुझे प्रार्थित (फल) दें।",
+"en": "worshipped with his power to Shambhu's south: may the holy supreme Brahman grant what I ask."
+},
+{
+"n": 36,
+"hi": "कुंकुम के चूर्ण जैसे, वाम नाम वाले, सुंदर वेश धारण किए, ईश का उत्तरी मुख, प्रतिष्ठा में प्रतिष्ठित,",
+"en": "Like powdered saffron, called Vamadeva, finely dressed, the Lord's northern face, established in Pratishtha,"
+},
+{
+"n": 37,
+"hi": "जल-मंडल के बीच स्थित, महादेव की अर्चना में रत, शिव-बीजों में चौथे, तेरह कलाओं से युक्त,",
+"en": "abiding in the middle of the orb of water, devoted to Mahadeva's worship, fourth among Shiva's seeds, joined with thirteen parts,"
+},
+{
+"n": 38,
+"hi": "देव के उत्तर भाग में शक्ति सहित पूजित, पवित्र परम ब्रह्म मुझे प्रार्थित (फल) दें।",
+"en": "worshipped with his power to the god's north: may the holy supreme Brahman grant what I ask."
+},
+{
+"n": 39,
+"hi": "शंख, कुंद और चंद्र जैसे श्वेत, सद्य नाम वाले, सौम्य लक्षणों वाले, शिव का पश्चिमी मुख, शिव के चरणों की अर्चना में रत,",
+"en": "White as conch, jasmine and the moon, called Sadyojata, of gentle marks, Shiva's western face, devoted to worshipping Shiva's feet,"
+},
+{
+"n": 40,
+"hi": "निवृत्ति-पद में निष्ठ, पृथ्वी में स्थित, शिव-बीजों में तीसरे, और आठ कलाओं से युक्त,",
+"en": "steadfast in the state of Nivritti, abiding in earth, third among Shiva's seeds and joined with eight parts,"
+},
+{
+"n": 41,
+"hi": "देव के पश्चिम भाग में शक्ति सहित पूजित, पवित्र परम ब्रह्म मुझे प्रार्थित (फल) दें।",
+"en": "worshipped with his power to the god's west: may the holy supreme Brahman grant what I ask."
+},
+{
+"n": 42,
+"hi": "शिव और शिवा की, शिव से भावित, हृदय-मूर्तियाँ, उनकी आज्ञा को आगे रखकर, मुझे कामना दें।",
+"en": "The heart-forms of Shiva and the Goddess, filled with Shiva: honouring their command, may they grant my desire."
+},
+{
+"n": 43,
+"hi": "शिव और शिवा की, शिव के आश्रित, शिखा-मूर्तियाँ, शिव-शिवा की आज्ञा का सम्मान करके, मुझे कामना दें।",
+"en": "The topknot-forms of Shiva and the Goddess, resting on Shiva: honouring the command of Shiva and the Goddess, may they grant my desire."
+},
+{
+"n": 44,
+"hi": "शिव और शिवा के, शिव से भावित, कवच, शिव-शिवा की आज्ञा का सम्मान करके, मुझे कामना दें।",
+"en": "The armours of Shiva and the Goddess, filled with Shiva: honouring their command, may they grant my desire."
+},
+{
+"n": 45,
+"hi": "शिव और शिवा की, शिव के आश्रित, नेत्र-मूर्तियाँ, शिव-शिवा की आज्ञा का सम्मान करके, मुझे कामना दें।",
+"en": "The eye-forms of Shiva and the Goddess, resting on Shiva: honouring their command, may they grant my desire."
+},
+{
+"n": 46,
+"hi": "शिव-शिवा की नित्य अर्चना में तत्पर अस्त्र-मूर्तियाँ, शिव-शिवा की आज्ञा का सम्मान करके, मुझे कामना दें।",
+"en": "The weapon-forms of Shiva and the Goddess, ever intent on their worship: honouring their command, may they grant my desire."
+},
+{
+"n": 47,
+"hi": "वाम, ज्येष्ठ, रुद्र, काल, कलविकरण, बलविकरण, परम बलप्रमथन,",
+"en": "Vama, Jyeshtha, Rudra, Kala, Kalavikarana, Balavikarana, the supreme Balapramathana,"
+},
+{
+"n": 48,
+"hi": "सर्वभूतदमन, और वैसी ही आठ शक्तियाँ, शिव-शिवा के ही शासन से मुझे प्रार्थित (फल) दें।",
+"en": "and Sarvabhutadamana, and their eight powers likewise: by the command of Shiva and the Goddess alone, may they grant what I ask."
+},
+{
+"n": 49,
+"hi": "फिर अनंत, सूक्ष्म, शिव (उत्तम), एकनेत्र, एकरुद्र, त्रिमूर्ति, श्रीकंठ और शिखंडी,",
+"en": "Then Ananta, Sukshma, Shivottama, Ekanetra, Ekarudra, Trimurti, Shrikantha and Shikhandi,"
+},
+{
+"n": 50,
+"hi": "और वैसे ही दूसरे आवरण में पूजित उनकी आठ शक्तियाँ, शिव-शिवा के ही शासन से मुझे कामना दें।",
+"en": "and likewise their eight powers worshipped in the second circle: by the command of Shiva and the Goddess alone, may they grant my desire."
+},
+{
+"n": 51,
+"hi": "भव आदि आठ मूर्तियाँ, और उनकी शक्तियाँ भी, और महादेव आदि दूसरी ग्यारह मूर्तियाँ,",
+"en": "The eight forms beginning with Bhava and their powers too, and the other eleven forms beginning with Mahadeva,"
+},
+{
+"n": 52,
+"hi": "शक्तियों सहित तीसरे आवरण में स्थित सब, शिव-शिवा की आज्ञा का सम्मान करके मनचाहा फल दें।",
+"en": "all with their powers, abiding in the third circle: honouring the command of Shiva and the Goddess, may they grant the fruit I desire."
+},
+{
+"n": 53,
+"hi": "महातेजस्वी, महामेघ जैसी गर्जना वाले वृषराज, मेरु, मंदर, कैलास और हिमालय के शिखर जैसे,",
+"en": "The king of bulls, of great splendour, his bellow like a great cloud, like the peaks of Meru, Mandara, Kailasa and the Himalaya,"
+},
+{
+"n": 54,
+"hi": "श्वेत मेघ के शिखर जैसे आकार वाले, ककुद से शोभित, महान नागराज जैसी पूँछ से विराजमान,",
+"en": "shaped like a white cloud's crest, graced by his hump, splendid with a tail like a great serpent king,"
+},
+{
+"n": 55,
+"hi": "लाल मुख, सींग और पैरों वाले, प्रायः लाल नेत्रों वाले, मोटे और ऊँचे सब अंगों वाले, सुंदर चाल से उज्ज्वल,",
+"en": "with red mouth, horns and hooves, his eyes mostly red, every limb stout and tall, shining in his graceful gait,"
+},
+{
+"n": 56,
+"hi": "प्रशस्त लक्षणों वाले, श्रीमान, चमकते मणि-आभूषणों वाले, शिव के प्रिय, शिव में आसक्त, शिव-शिवा के ध्वज और वाहन,",
+"en": "of fine marks, glorious, adorned with blazing jewels, dear to Shiva, devoted to Shiva, banner and mount of Shiva and the Goddess,"
+},
+{
+"n": 57,
+"hi": "और उनके चरणों के रखने से पवित्र हुए दूसरे शरीर वाले, गोराज-पुरुष, श्रीमान, श्रेष्ठ शूल-आयुध वाले, उनकी आज्ञा को आगे रखकर, वे मुझे कामना दें।",
+"en": "and his other form, sanctified by the placing of their feet, the bull king in human form, glorious, bearing a fine trident: honouring their command, may he grant my desire."
+},
+{
+"n": 58,
+"hi": "महातेजस्वी नंदीश्वर, पर्वतराज की पुत्री के पुत्र, नारायण सहित देवताओं द्वारा नित्य पूजित और वंदित,",
+"en": "Nandishvara, of great splendour, son of the mountain king's daughter, ever worshipped and saluted by the gods with Narayana,"
+},
+{
+"n": 59,
+"hi": "शर्व के अंतःपुर के द्वार पर परिजनों सहित स्थित, सर्वेश्वर के समान प्रसिद्ध, सब असुरों को कुचलने वाले,",
+"en": "standing with his attendants at the door of Sharva's inner apartments, renowned like the Lord of all, crusher of all demons,"
+},
+{
+"n": 60,
+"hi": "सब शिव-धर्मों के अध्यक्ष-पद पर अभिषिक्त, शिव के प्रिय, शिव में आसक्त, श्रेष्ठ शूल-आयुध वाले श्रीमान,",
+"en": "consecrated as overseer of all Shiva's dharmas, dear to Shiva, devoted to Shiva, glorious, bearing a fine trident,"
+},
+{
+"n": 61,
+"hi": "शिव के आश्रितों में आसक्त, और उनसे भी प्रेम पाने वाले, शिव-शिवा की आज्ञा का सम्मान करके, वे मुझे कामना दें।",
+"en": "attached to those who rely on Shiva and loved by them in turn: honouring the command of Shiva and the Goddess, may he grant my desire."
+},
+{
+"n": 62,
+"hi": "महाबाहु महाकाल, मानो दूसरे महादेव, महादेव के आश्रितों की नित्य रक्षा करें।",
+"en": "Mahakala, mighty-armed, like a second Mahadeva: may he ever protect those who rely on Mahadeva."
+},
+{
+"n": 63,
+"hi": "शिव के प्रिय, शिव में आसक्त, सदा शिव-शिवा के पूजक, शिव-शिवा की आज्ञा का सम्मान करके, वे मुझे मनचाहा दें।",
+"en": "Dear to Shiva, devoted to Shiva, ever worshipper of Shiva and the Goddess: honouring their command, may he grant what I long for."
+},
+{
+"n": 64,
+"hi": "सब शास्त्रों के अर्थ और तत्त्व जानने वाले शास्ता, विष्णु का परम शरीर, महामोह-रूप (मोहिनी) के पुत्र, मधु, मांस और आसव के प्रिय, उनकी आज्ञा को आगे रखकर, वे मुझे कामना दें।",
+"en": "Shasta, who knows the meaning and truth of all scriptures, a supreme form of Vishnu, son of the Great Enchantress, fond of honey, meat and wine: honouring their command, may he grant my desire."
+},
+{
+"n": 65,
+"hi": "ब्रह्माणी, माहेशी, कौमारी, वैष्णवी, वाराही, माहेंद्री और प्रचंड पराक्रम वाली चामुंडा,",
+"en": "Brahmani, Maheshi, Kaumari, Vaishnavi, Varahi, Mahendri and Chamunda of fierce valour:"
+},
+{
+"n": 66,
+"hi": "ये सात मातृकाएँ, सब लोकों की माताएँ, परमेश्वर के शासन से मुझे प्रार्थित (फल) दें।",
+"en": "these seven Mothers, mothers of all the worlds: by the Supreme Lord's command, may they grant what I ask."
+},
+{
+"n": 67,
+"hi": "मतवाले हाथी के मुख वाले, गंगा, उमा और शंकर के पुत्र, आकाश-शरीर, दिशा-भुजाओं वाले, चंद्र, सूर्य और अग्नि-नेत्रों वाले,",
+"en": "Elephant-faced like a rutting tusker, son of Ganga, Uma and Shankara, whose body is the sky, whose arms are the directions, whose eyes are moon, sun and fire,"
+},
+{
+"n": 68,
+"hi": "ऐरावत आदि दिव्य दिग्गजों द्वारा नित्य पूजित, शिव-ज्ञान के मद से भरे, देवताओं के विघ्न न करने वाले,",
+"en": "ever worshipped by the divine elephants of the quarters led by Airavata, bursting with the ecstasy of Shiva's knowledge, who puts no obstacle before the gods,"
+},
+{
+"n": 69,
+"hi": "और असुरों आदि के विघ्न करने वाले, शिव से भावित विघ्नेश, शिव-शिवा की आज्ञा का सम्मान करके, वे मुझे मनचाहा दें।",
+"en": "and who obstructs the demons and the like, the lord of obstacles, filled with Shiva: honouring the command of Shiva and the Goddess, may he grant what I long for."
+},
+{
+"n": 70,
+"hi": "शिव से उत्पन्न षण्मुख, शक्ति और वज्र धारण करने वाले प्रभु, अग्नि के पुत्र देव, और फिर अपर्णा के पुत्र,",
+"en": "Shanmukha, born of Shiva, the lord who bears spear and thunderbolt, the god who is son of Agni and again son of Aparna,"
+},
+{
+"n": 71,
+"hi": "गंगा, गणांबा और वैसे ही कृत्तिकाओं के (पुत्र), विशाख, शाख और नैगमेय से घिरे,",
+"en": "son of Ganga, of the mother of the hosts and likewise of the Krittikas, surrounded by Vishakha, Shakha and Naigameya,"
+},
+{
+"n": 72,
+"hi": "इंद्र को जीतने वाले, चंद्र के सेनापति, तारकासुर को जीतने वाले, और अपने तेज से मेरु आदि पर्वतों को भेदने वाले,",
+"en": "conqueror of Indra, commander of the moon's host, conqueror of the demon Taraka, who pierced Meru and the other mountains with his radiance,"
+},
+{
+"n": 73,
+"hi": "तपे सोने जैसे, कमल-दल जैसे नेत्रों वाले, कुमार, सुकुमारों के रूप का महान उदाहरण,",
+"en": "bright as heated gold, with eyes like lotus petals, Kumara, the great model of beauty among the tender,"
+},
+{
+"n": 74,
+"hi": "शिव के प्रिय, शिव में आसक्त, सदा शिव के चरणों के पूजक, शिव-शिवा की आज्ञा का सम्मान करके, वे मुझे मनचाहा दें।",
+"en": "dear to Shiva, devoted to Shiva, ever worshipper of Shiva's feet: honouring their command, may he grant what I long for."
+},
+{
+"n": 75,
+"hi": "ज्येष्ठा, वरिष्ठा, वरदा, शिव-शिवा के यजन में रत, उनकी आज्ञा को आगे रखकर, वे मुझे मनचाहा दें।",
+"en": "Jyeshtha, the eldest, best, giver of boons, devoted to the worship of Shiva and the Goddess: honouring their command, may she grant what I long for."
+},
+{
+"n": 76,
+"hi": "तीनों लोकों में वंदित, साक्षात् उल्का के आकार वाली गणांबिका, जगत की सृष्टि बढ़ाने के लिए ब्रह्मा द्वारा शिव से माँगी गई,",
+"en": "Ganambika, saluted by the three worlds, shaped like a meteor, asked of Shiva by Brahma to increase the world's creation,"
+},
+{
+"n": 77,
+"hi": "विभक्त हुई शिवा की भौंहों के बीच से निकली; दाक्षायणी सती, मेना और वैसे ही हैमवती उमा,",
+"en": "came forth from between the brows of the divided Goddess; Dakshayani Sati, Mena, and likewise Haimavati Uma,"
+},
+{
+"n": 78,
+"hi": "कौशिकी की जननी, और वैसे ही भद्रकाली की, अपर्णा की जननी, और वैसे ही पाटला की,",
+"en": "mother of Kaushiki and likewise of Bhadrakali, mother of Aparna and likewise of Patala,"
+},
+{
+"n": 79,
+"hi": "नित्य शिव-अर्चना में रत, रुद्राणी, रुद्र की प्रिया, शिव-शिवा की आज्ञा का सम्मान करके, वे मुझे मनचाहा दें।",
+"en": "ever devoted to Shiva's worship, Rudrani, Rudra's beloved: honouring the command of Shiva and the Goddess, may she grant what I long for."
+},
+{
+"n": 80,
+"hi": "सब गणों के स्वामी, शंभु के मुख से उत्पन्न चंड, शिव-शिवा की आज्ञा का सम्मान करके, मुझे मनचाहा दें।",
+"en": "Chanda, lord of all the hosts, born from Shambhu's mouth: honouring the command of Shiva and the Goddess, may he grant what I long for."
+},
+{
+"n": 81,
+"hi": "श्रीमान गणपति पिंगल, शिव में आसक्त, शिव के प्रिय, शिव-शिवा की आज्ञा से ही, मुझे कामना दें।",
+"en": "Pingala, glorious leader of the hosts, devoted to Shiva, dear to Shiva: by the command of Shiva and the Goddess alone, may he grant my desire."
+},
+{
+"n": 82,
+"hi": "शिव की आराधना में तत्पर भृंगीश नाम के गणपति, स्वामी की आज्ञा को आगे रखकर, मुझे कामना दें।",
+"en": "The leader of the hosts named Bhringisha, intent on worshipping Shiva: honouring his Lord's command, may he grant my desire."
+},
+{
+"n": 83,
+"hi": "महातेजस्वी वीरभद्र, हिम, कुंद और चंद्र जैसे, नित्य भद्रकाली के प्रिय और मातृकाओं के रक्षक,",
+"en": "Virabhadra, of great splendour, white as snow, jasmine and the moon, ever dear to Bhadrakali and protector of the Mothers,"
+},
+{
+"n": 84,
+"hi": "यज्ञ और दुष्ट दक्ष का सिर काटने वाले, उपेंद्र, इंद्र, यम आदि देवताओं के अंग काटने वाले,",
+"en": "who cut off the heads of the sacrifice and of wicked Daksha, who maimed gods like Upendra, Indra and Yama,"
+},
+{
+"n": 85,
+"hi": "शिव के श्रीमान अनुचर, शिव के शासन के पालक, शिव-शिवा के शासन से ही मुझे मनचाहा दें।",
+"en": "Shiva's glorious attendant, keeper of Shiva's command: by the command of Shiva and the Goddess alone, may he grant what I long for."
+},
+{
+"n": 86,
+"hi": "महेश के वाणी रूपी कमल से उत्पन्न सरस्वती, शिव-शिवा की पूजा में आसक्त, मुझे मनचाहा दें।",
+"en": "Sarasvati, born from the lotus of the Great Lord's speech, devoted to worshipping Shiva and the Goddess: may she grant what I long for."
+},
+{
+"n": 87,
+"hi": "विष्णु के वक्ष पर स्थित लक्ष्मी, शिव-शिवा की पूजा में रत, शिव-शिवा के शासन से ही मुझे मनचाहा दें।",
+"en": "Lakshmi, who dwells on Vishnu's chest, devoted to worshipping Shiva and the Goddess: by their command alone, may she grant what I long for."
+},
+{
+"n": 88,
+"hi": "महादेवी के चरणों की पूजा में लगी महामोटी, उन्हीं की आज्ञा से मुझे मनचाहा दें।",
+"en": "Mahamoti, devoted to worshipping the great Goddess's feet: by her command alone, may she grant what I long for."
+},
+{
+"n": 89,
+"hi": "सिंह पर आरूढ़ कौशिकी, पार्वती की श्रेष्ठ पुत्री, विष्णु की निद्रा, महामाया, महिषासुर को मर्दन करने वाली,",
+"en": "Kaushiki, riding a lion, the excellent daughter of Parvati, Vishnu's sleep, the great Maya, slayer of the great buffalo demon,"
+},
+{
+"n": 90,
+"hi": "निशुंभ और शुंभ का संहार करने वाली, मधु, मांस और आसव की प्रिया, माता की आज्ञा का सम्मान करके, मुझे मनचाहा दें।",
+"en": "destroyer of Nishumbha and Shumbha, fond of honey, meat and wine: honouring her mother's command, may she grant what I long for."
+},
+{
+"n": 91,
+"hi": "रुद्र, रुद्र के समान प्रसिद्ध, प्रसिद्ध ओज वाले प्रमथ, और भूत नाम वाले महावीर्य, महादेव जैसी प्रभा वाले,",
+"en": "The Rudras, renowned like Rudra, the Pramathas of famed vigour, and those called Bhutas, of great might, shining like Mahadeva,"
+},
+{
+"n": 92,
+"hi": "नित्य मुक्त, अनुपम, द्वंद्व-रहित, उपद्रव-रहित, शक्तियों सहित, अनुचरों सहित, सब लोकों द्वारा नमस्कृत,",
+"en": "ever free, matchless, beyond opposites, untroubled, with their powers and their followers, saluted by all the worlds,"
+},
+{
+"n": 93,
+"hi": "सब लोकों की सृष्टि और संहार में समर्थ, एक-दूसरे में अनुरक्त और एक-दूसरे के अनुगामी,",
+"en": "able to create and destroy all the worlds, devoted to one another and following one another,"
+},
+{
+"n": 94,
+"hi": "एक-दूसरे से अत्यंत स्नेह करने वाले, एक-दूसरे को नमस्कार करने वाले, नित्य शिव के सबसे प्रिय, शिव के लक्षणों से चिह्नित,",
+"en": "deeply loving one another and bowing to one another, ever dearest to Shiva, bearing Shiva's marks,"
+},
+{
+"n": 95,
+"hi": "सौम्य, घोर, और वैसे ही मिश्र, दोनों के बीच के स्वभाव वाले, विरूप, सुरूप और अनेक रूप धारण करने वाले,",
+"en": "gentle, fierce and mixed, of natures between the two, misshapen, handsome and of many forms:"
+},
+{
+"n": 96,
+"hi": "शिव-शिवा की आज्ञा का सम्मान करके, वे मुझे कामना दें। देवी के लक्षणों से चिह्नित देवी का प्रिय सखी-वर्ग,",
+"en": "honouring the command of Shiva and the Goddess, may they grant my desire. The Goddess's band of dear companions, bearing the Goddess's marks,"
+},
+{
+"n": 97,
+"hi": "रुद्र-कन्याओं और अनेक शक्तियों सहित, तीसरे आवरण में शंभु की भक्ति से नित्य पूजित,",
+"en": "with the daughters of Rudra and many powers, ever worshipped with devotion to Shambhu in the third circle:"
+},
+{
+"n": 98,
+"hi": "शिव-शिवा की आज्ञा का सम्मान करके, वह मुझे मंगल दे। महेश की मूर्ति सूर्य, दीप्ति के सुंदर मंडल वाले,",
+"en": "honouring the command of Shiva and the Goddess, may it grant me blessing. The sun, a form of the Great Lord, with a lovely orb of light,"
+},
+{
+"n": 99,
+"hi": "निर्गुण, गुणों से मिश्रित, और वैसे ही केवल गुण, अविकारी और आदि, एक, सामान्य विकार वाले,",
+"en": "beyond the qualities, mixed with the qualities and likewise the qualities alone, unchanging and first, one, with ordinary transformation,"
+},
+{
+"n": 100,
+"hi": "सृष्टि, स्थिति और लय के क्रम से असाधारण कर्म वाले, इस प्रकार तीन, चार और फिर पाँच प्रकार से विभक्त,",
+"en": "whose deeds in creation, preservation and dissolution are unique, thus divided threefold, fourfold and again fivefold,"
+},
+{
+"n": 101,
+"hi": "चौथे आवरण में अनुचरों सहित शंभु के (साथ) पूजित, शिव के प्रिय, शिव में आसक्त, शिव के चरणों की अर्चना में रत,",
+"en": "worshipped with his followers in Shambhu's fourth circle, dear to Shiva, devoted to Shiva, delighting in worshipping Shiva's feet:"
+},
+{
+"n": 102,
+"hi": "शिव-शिवा की आज्ञा का सम्मान करके, वे मुझे मंगल दें। सूर्य के षडंग, दीप्ता आदि आठ शक्तियाँ,",
+"en": "honouring the command of Shiva and the Goddess, may he grant me blessing. The sun's six limbs, the eight powers beginning with Dipta,"
+},
+{
+"n": 103,
+"hi": "आदित्य, भास्कर, भानु और रवि क्रम से, अर्क, ब्रह्मा, रुद्र और विष्णु, (ये) आदित्य की मूर्तियाँ,",
+"en": "Aditya, Bhaskara, Bhanu and Ravi in order, Arka, Brahma, Rudra and Vishnu, the forms of the sun,"
+},
+{
+"n": 104,
+"hi": "विस्तरा, सुतरा, बोधिनी, आप्यायिनी, और फिर दूसरी उषा, प्रभा, प्राज्ञा और संध्या, ये शक्तियाँ भी,",
+"en": "Vistara, Sutara, Bodhini, Apyayini, and the others, Usha, Prabha, Prajna and Sandhya, these powers too,"
+},
+{
+"n": 105,
+"hi": "और सोम से केतु तक, शिव से भावित ग्रह, शिव-शिवा की आज्ञा से प्रेरित होकर मुझे मंगल दें।",
+"en": "and the planets from the moon to Ketu, filled with Shiva: impelled by the command of Shiva and the Goddess, may they grant me blessing."
+},
+{
+"n": 106,
+"hi": "या बारह आदित्य, और वैसे ही बारह शक्तियाँ, ऋषि, देव, गंधर्व, नागों और अप्सराओं के समूह,",
+"en": "Or the twelve Adityas and likewise the twelve powers, the seers, gods, gandharvas, troupes of serpents and apsaras,"
+},
+{
+"n": 107,
+"hi": "ग्रामणी, और वैसे ही यक्ष, राक्षस और सुर, ये सात-सात के गण, सात छंदों से बने घोड़े,",
+"en": "the leaders, and likewise yakshas, rakshasas and gods, these groups of seven, the horses made of the seven metres,"
+},
+{
+"n": 108,
+"hi": "और वालखिल्य आदि, सब शिव के चरणों के पूजक, शिव-शिवा की आज्ञा का सम्मान करके, मुझे मंगल दें।",
+"en": "and the Valakhilyas and others, all worshippers of Shiva's feet: honouring the command of Shiva and the Goddess, may they grant me blessing."
+},
+{
+"n": 109,
+"hi": "फिर देवदेव की मूर्ति ब्रह्मा, भूमंडल के स्वामी, चौंसठ गुणों के ऐश्वर्य वाले, बुद्धि-तत्त्व में प्रतिष्ठित,",
+"en": "Then Brahma, a form of the god of gods, lord of the earth's orb, sovereign of sixty-four powers, established in the principle of intellect,"
+},
+{
+"n": 110,
+"hi": "निर्गुण, गुणों से मिश्रित, और वैसे ही केवल गुण, अविकारी देव, फिर आगे साधारण,",
+"en": "beyond the qualities, mixed with them and likewise the qualities alone, the unchanging god, then the common one,"
+},
+{
+"n": 111,
+"hi": "सृष्टि, स्थिति और लय के क्रम से असाधारण कर्म वाले, इस प्रकार तीन, चार और फिर पाँच प्रकार से विभक्त,",
+"en": "whose deeds in creation, preservation and dissolution are unique, thus divided threefold, fourfold and again fivefold,"
+},
+{
+"n": 112,
+"hi": "चौथे आवरण में अनुचरों सहित शंभु के (साथ) पूजित, शिव के प्रिय, शिव में आसक्त, शिव के चरणों की अर्चना में रत,",
+"en": "worshipped with his followers in Shambhu's fourth circle, dear to Shiva, devoted to Shiva, delighting in worshipping Shiva's feet:"
+},
+{
+"n": 113,
+"hi": "शिव-शिवा की आज्ञा का सम्मान करके, वे मुझे मंगल दें। हिरण्यगर्भ, लोकेश, विराट्, काल और पुरुष,",
+"en": "honouring the command of Shiva and the Goddess, may he grant me blessing. Hiranyagarbha, lord of the worlds, Viraj, Kala and Purusha,"
+},
+{
+"n": 114,
+"hi": "सनत्कुमार, सनक, सनंद और सनातन, और प्रजाओं के पति, दक्ष आदि ब्रह्मा के पुत्र,",
+"en": "Sanatkumara, Sanaka, Sananda and Sanatana, and the lords of creatures, Daksha and the other sons of Brahma,"
+},
+{
+"n": 115,
+"hi": "पत्नियों सहित ग्यारह, धर्म और संकल्प, ये शिव-अर्चना में रत, शिव-भक्ति में परायण,",
+"en": "eleven with their wives, Dharma and Sankalpa: these, devoted to Shiva's worship and given to devotion to Shiva,"
+},
+{
+"n": 116,
+"hi": "सब शिव की आज्ञा के वश में (रहकर) मुझे मंगल दें। और वैसे ही इतिहास-पुराणों सहित चारों वेद,",
+"en": "all obedient to Shiva's command, may they grant me blessing. And likewise the four Vedas with the epics and Puranas,"
+},
+{
+"n": 117,
+"hi": "वैदिक विद्याओं सहित धर्मशास्त्र, एक-दूसरे से अविरोधी अर्थ वाले, शिव के स्वरूप का प्रतिपादन करने वाले,",
+"en": "the law books with the Vedic sciences, not contradicting one another in meaning, setting forth Shiva's nature:"
+},
+{
+"n": 118,
+"hi": "शिव-शिवा की आज्ञा का सम्मान करके, मुझे मंगल दें। फिर रुद्र महादेव, शंभु की श्रेष्ठ मूर्ति,",
+"en": "honouring the command of Shiva and the Goddess, may they grant me blessing. Then Rudra, Mahadeva, Shambhu's weighty form,"
+},
+{
+"n": 119,
+"hi": "अग्नि-मंडल के स्वामी, पुरुष के ऐश्वर्य वाले प्रभु, शिव-अभिमान से संपन्न, निर्गुण और त्रिगुण-रूप,",
+"en": "lord of the orb of fire, the master with the sovereignty of the spirit, filled with the sense of being Shiva, beyond the qualities and made of the three,"
+},
+{
+"n": 120,
+"hi": "केवल सात्त्विक भी, राजस और तामस भी, पहले अविकार में रत, फिर समान विकार वाले,",
+"en": "purely of goodness, and of passion and of darkness too, first given to changelessness and then to balanced change,"
+},
+{
+"n": 121,
+"hi": "सृष्टि आदि करने से अलग, असाधारण कर्म वाले, ब्रह्मा का भी सिर काटने वाले, उनके जनक और उनके पुत्र,",
+"en": "of unique deeds apart from creation and the rest, who cut off even Brahma's head, his father and his son,"
+},
+{
+"n": 122,
+"hi": "जनक और पुत्र भी, विष्णु के भी नियामक, और उन दोनों के बोधक, नित्य अनुग्रह करने वाले प्रभु,",
+"en": "father and son both, ruler even of Vishnu, who awakens both of them, the Lord ever showing grace,"
+},
+{
+"n": 123,
+"hi": "ब्रह्मांड के भीतर और बाहर रहने वाले, दोनों लोकों के स्वामी रुद्र, शिव के प्रिय, शिव में आसक्त, शिव के चरणों की अर्चना में रत,",
+"en": "Rudra, dwelling within and beyond the cosmic egg, lord of both worlds, dear to Shiva, devoted to Shiva, delighting in worshipping Shiva's feet:"
+},
+{
+"n": 124,
+"hi": "शिव की आज्ञा को आगे रखकर, वे मुझे मंगल दें। उनके ब्रह्म-मंत्र, षडंग, और वैसे ही आठ विद्येश,",
+"en": "honouring Shiva's command, may he grant me blessing. His Brahman mantras, six limbs, and likewise the eight lords of knowledge,"
+},
+{
+"n": 125,
+"hi": "और शिव से आरंभ होने वाले, शिव के पूजक चार मूर्ति-भेद, शिव, भव, हर और फिर मृड, शिव की आज्ञा को आगे रखकर, मुझे मंगल दें।",
+"en": "and his four forms beginning with Shiva, worshippers of Shiva, Shiva, Bhava, Hara and Mrida: honouring Shiva's command, may they grant me blessing."
+},
+{
+"n": 126,
+"hi": "फिर विष्णु, महेश शिव का ही परम शरीर, साक्षात् जल-तत्त्व के स्वामी, अव्यक्त पद में स्थित,",
+"en": "Then Vishnu, the supreme body of Shiva the Great Lord himself, lord of the principle of water, abiding in the unmanifest state,"
+},
+{
+"n": 127,
+"hi": "निर्गुण, सत्त्व-प्रधान, और वैसे ही केवल गुण, अविकार के अभिमानी, तीनों के साधारण विकार वाले,",
+"en": "beyond the qualities, abounding in goodness and likewise the qualities alone, holding to changelessness, with the change shared by the three,"
+},
+{
+"n": 128,
+"hi": "सृष्टि आदि करने से अलग, असाधारण कर्म वाले, (शिव के) दाएँ अंग से उत्पन्न स्वयंभू (ब्रह्मा) से स्पर्धा करने वाले,",
+"en": "of unique deeds apart from creation and the rest, rivalling the self-born Brahma born of Shiva's right side,"
+},
+{
+"n": 129,
+"hi": "साक्षात् आदि ब्रह्मा द्वारा रचे गए और उनके रचयिता भी, ब्रह्मांड के भीतर और बाहर रहने वाले, दोनों लोकों के स्वामी विष्णु,",
+"en": "created by the first Brahma himself and also his creator, dwelling within and beyond the cosmic egg, Vishnu, lord of both worlds,"
+},
+{
+"n": 130,
+"hi": "असुरों का अंत करने वाले, चक्रधारी, इंद्र के छोटे भाई भी, भृगु के शाप के बहाने यहाँ दस प्रकार से प्रकट हुए,",
+"en": "ender of demons, bearer of the discus, younger brother of Indra too, who appeared here in ten forms on the pretext of Bhrigu's curse,"
+},
+{
+"n": 131,
+"hi": "पृथ्वी का भार दूर करने के लिए अपनी इच्छा से पृथ्वी पर अवतरित हुए, अपार बल वाले, मायावी, माया से जगत को मोहित करते हुए,",
+"en": "who came down to earth by his own will to lighten its burden, of measureless strength, master of Maya, deluding the world with Maya,"
+},
+{
+"n": 132,
+"hi": "महाविष्णु या सदाविष्णु को मूर्त करके, तीन मूर्तियों से बने आसन पर वैष्णवों द्वारा नित्य पूजित,",
+"en": "ever worshipped by Vaishnavas on a seat made of the three forms, taking form as Mahavishnu or Sadavishnu,"
+},
+{
+"n": 133,
+"hi": "शिव के प्रिय, शिव में आसक्त, शिव के चरणों की अर्चना में रत, शिव की आज्ञा को आगे रखकर, वे मुझे मंगल दें।",
+"en": "dear to Shiva, devoted to Shiva, delighting in worshipping Shiva's feet: honouring Shiva's command, may he grant me blessing."
+},
+{
+"n": 134,
+"hi": "वासुदेव, अनिरुद्ध, और उसके बाद प्रद्युम्न और संकर्षण, (ये) हरि की चार मूर्तियाँ कही गई हैं;",
+"en": "Vasudeva, Aniruddha, then Pradyumna and Sankarshana: these are called the four forms of Hari;"
+},
+{
+"n": 135,
+"hi": "मत्स्य, कूर्म, वराह, नरसिंह, वामन, तीन राम, कृष्ण और घोड़े के मुख वाले विष्णु,",
+"en": "the Fish, the Tortoise, the Boar, the Man-lion, the Dwarf, the three Ramas, Krishna and Vishnu with a horse's head,"
+},
+{
+"n": 136,
+"hi": "चक्र, नारायण का अस्त्र, पांचजन्य और शार्ङ्ग, शिव-शिवा की आज्ञा का सम्मान करके, मुझे मंगल दें।",
+"en": "the discus, Narayana's weapon, Panchajanya and Sharnga: honouring the command of Shiva and the Goddess, may they grant me blessing."
+},
+{
+"n": 137,
+"hi": "प्रभा, सरस्वती, गौरी और शिव से भावित लक्ष्मी, ये शिव-शिवा के शासन से मुझे मंगल दें।",
+"en": "Prabha, Sarasvati, Gauri and Lakshmi, filled with Shiva: by the command of Shiva and the Goddess, may they grant me blessing."
+},
+{
+"n": 138,
+"hi": "इंद्र, अग्नि, यम, निर्ऋति, वरुण, वायु, सोम, कुबेर और वैसे ही त्रिशूलधारी ईशान,",
+"en": "Indra, Agni, Yama, Nirriti, Varuna, Vayu, Soma, Kubera and likewise Ishana, bearer of the trident,"
+},
+{
+"n": 139,
+"hi": "सब शिव-अर्चना में रत, शिव के सद्भाव से भावित, शिव-शिवा की आज्ञा का सम्मान करके, मुझे मंगल दें।",
+"en": "all devoted to Shiva's worship, filled with true feeling for Shiva: honouring the command of Shiva and the Goddess, may they grant me blessing."
+},
+{
+"n": 140,
+"hi": "फिर त्रिशूल, वज्र, और वैसे ही परशु और बाण, खड्ग, पाश और अंकुश, और श्रेष्ठ आयुध पिनाक,",
+"en": "Then the trident, the thunderbolt, and likewise the axe and the arrow, the sword, the noose and the goad, and the finest weapon, the Pinaka:"
+},
+{
+"n": 141,
+"hi": "देव और देवी के ये दिव्य आयुध, शिव-शिवा की आज्ञा का सम्मान करके, सदा मेरी रक्षा करें।",
+"en": "these divine weapons of the God and the Goddess, honouring the command of Shiva and the Goddess, may they always protect me."
+},
+{
+"n": 142,
+"hi": "वृष का रूप धारण किए देव, सुरभि के पुत्र, महाबली, वडवानल से स्पर्धा करने वाले, पाँच गो-माताओं से घिरे,",
+"en": "The god in the form of a bull, son of Surabhi, of great strength, rivalling the submarine fire, surrounded by five mother cows,"
+},
+{
+"n": 143,
+"hi": "तप से परमेश्वर और परमेश्वरी के वाहन-पद को प्राप्त, उनकी आज्ञा को आगे रखकर, वे मुझे कामना दें।",
+"en": "who won by austerity the place of mount of the Supreme Lord and Lady: honouring their command, may he grant my desire."
+},
+{
+"n": 144,
+"hi": "नंदा, सुनंदा, सुरभि, सुशीला और सुमना, ये पाँच गो-माताएँ शिवलोक में स्थित हैं,",
+"en": "Nanda, Sunanda, Surabhi, Sushila and Sumana: these five mother cows dwell in Shiva's world,"
+},
+{
+"n": 145,
+"hi": "नित्य शिव-भक्ति में परायण, शिव-अर्चना में लगी, शिव-शिवा के शासन से ही मुझे वांछित दें।",
+"en": "ever devoted to Shiva, given to Shiva's worship: by the command of Shiva and the Goddess alone, may they grant what I wish."
+},
+{
+"n": 146,
+"hi": "महातेजस्वी क्षेत्रपाल, नीले मेघ जैसे, दाढ़ों से भयंकर मुख वाले, फड़कते लाल होंठों से उज्ज्वल,",
+"en": "The guardian of the field, of great splendour, like a dark cloud, his face terrible with fangs, bright with quivering red lips,"
+},
+{
+"n": 147,
+"hi": "लाल ऊपर उठे बालों वाले, श्रीमान, टेढ़ी भौंहों और आँखों वाले, लाल गोल तीन नेत्रों वाले, चंद्र और सर्पों के आभूषण वाले,",
+"en": "with red hair standing up, glorious, his brows and eyes knit, with three round red eyes, adorned with the moon and serpents,"
+},
+{
+"n": 148,
+"hi": "नग्न, हाथों में त्रिशूल, पाश, खड्ग और कपाल उठाए, भैरवों, सिद्धों और योगिनियों से घिरे भैरव,",
+"en": "naked, his hands raising trident, noose, sword and skull, Bhairava surrounded by bhairavas, siddhas and yoginis,"
+},
+{
+"n": 149,
+"hi": "हर क्षेत्र में बैठे, जो सज्जनों के रक्षक हैं, शिव को प्रणाम करने में परम, शिव के सद्भाव से भावित,",
+"en": "seated in every sacred field, protector of the good, foremost in bowing to Shiva, filled with true feeling for Shiva,"
+},
+{
+"n": 150,
+"hi": "शिव के आश्रितों की विशेष रूप से अपने पुत्रों की तरह रक्षा करते हुए, शिव-शिवा की आज्ञा का सम्मान करके, वे मुझे मंगल दें।",
+"en": "guarding those who rely on Shiva especially, as his own sons: honouring the command of Shiva and the Goddess, may he grant me blessing."
+},
+{
+"n": 151,
+"hi": "उनके पहले आवरण में पूजित तालजंघ आदि चार, शिव-शिवा की आज्ञा का सम्मान करके, मेरी रक्षा करें।",
+"en": "Talajangha and the other three, worshipped in his first circle: honouring the command of Shiva and the Goddess, may they protect me."
+},
+{
+"n": 152,
+"hi": "और भैरव आदि जो दूसरे उनके चारों ओर घेरे हुए हैं, वे भी शिव के शासन के गौरव से मुझ पर अनुग्रह करें।",
+"en": "And the bhairavas and others who surround him on every side: by the weight of Shiva's command, may they too show me favour."
+},
+{
+"n": 153,
+"hi": "नारद आदि दिव्य मुनि, देवताओं द्वारा पूजित, साध्य, नाग, और जो देवता जनलोक में रहते हैं,",
+"en": "Narada and the other divine sages, worshipped by the gods, the Sadhyas, the serpents, and the gods who dwell in Janaloka,"
+},
+{
+"n": 154,
+"hi": "अधिकार से निवृत्त, महर्लोक में रहने वाले, सप्तर्षि, और वैसे ही दूसरे विमान वाले गणों सहित,",
+"en": "those retired from office who dwell in Maharloka, the seven seers, and others with the hosts who travel in celestial cars,"
+},
+{
+"n": 155,
+"hi": "सब शिव-अर्चना में रत, शिव की आज्ञा के वश में रहने वाले, शिव-शिवा की आज्ञा से मुझे मनचाहा दें।",
+"en": "all devoted to Shiva's worship and obedient to Shiva's command: by the command of Shiva and the Goddess, may they grant what I long for."
+},
+{
+"n": 156,
+"hi": "गंधर्व से पिशाच तक चार देव-योनियाँ, सिद्ध, विद्याधर आदि, और जो दूसरे आकाशचारी हैं,",
+"en": "The four divine races from gandharvas to pishachas, the siddhas, the vidyadharas and others, and all others who move in the sky,"
+},
+{
+"n": 157,
+"hi": "असुर, राक्षस, पाताल-तल में रहने वाले, अनंत आदि नागराज, वैनतेय (गरुड़) आदि पक्षी,",
+"en": "demons, rakshasas, the dwellers of the netherworlds, the serpent kings beginning with Ananta, the birds beginning with Garuda,"
+},
+{
+"n": 158,
+"hi": "कूष्मांड, प्रेत, वेताल, ग्रह, दूसरे भूत-गण, डाकिनियाँ, योगिनियाँ और वैसी ही शाकिनियाँ,",
+"en": "kushmandas, pretas, vetalas, grahas, the other hosts of spirits, dakinis, yoginis and likewise shakinis,"
+},
+{
+"n": 159,
+"hi": "क्षेत्र, उद्यान, घर आदि, तीर्थ और मंदिर, द्वीप, समुद्र, नदियाँ, नद और दूसरे सरोवर,",
+"en": "fields, gardens, houses and the like, holy fords and shrines, islands, oceans, rivers, streams and other lakes,"
+},
+{
+"n": 160,
+"hi": "सुमेरु आदि पर्वत, चारों ओर के वन, पशु, पक्षी, वृक्ष, कृमि, कीड़े आदि और मृग,",
+"en": "the mountains beginning with Sumeru, the forests all around, cattle, birds, trees, worms, insects and the like, and wild beasts,"
+},
+{
+"n": 161,
+"hi": "सब भुवन भी, भुवनों के स्वामी, आवरणों सहित ब्रह्मांड, दिशाएँ और दस दिग्गज,",
+"en": "all the worlds too, the lords of the worlds, the cosmic eggs with their coverings, the directions and the ten elephants of the quarters,"
+},
+{
+"n": 162,
+"hi": "वर्ण, पद, मंत्र, और स्वामियों सहित तत्त्व भी, ब्रह्मांड को धारण करने वाले रुद्र, और शक्तियों सहित दूसरे रुद्र,",
+"en": "the letters, words and mantras, and the principles too with their rulers, the Rudras who uphold the cosmic egg, and other Rudras with their powers,"
+},
+{
+"n": 163,
+"hi": "और इस जगत में जो कुछ देखा, अनुमान किया या सुना गया है, सब शिव-शिवा के शासन से ही मुझे कामना दें।",
+"en": "and whatever in this world is seen, inferred or heard: by the command of Shiva and the Goddess alone, may all of them grant my desire."
+},
+{
+"n": 164,
+"hi": "फिर पशु और पाश से छुड़ाने वाली परा शैवी विद्या, पाँच अर्थों वाली नाम वाली, दिव्य, पशु-विद्याओं से अलग,",
+"en": "Then the supreme knowledge of Shiva, which frees the bound creature from its bonds, named for its five topics, divine, set apart from the knowledges of the bound,"
+},
+{
+"n": 165,
+"hi": "और शिव-धर्म नाम का शास्त्र, और उसके बाद का धर्म नाम का (उत्तर), शैव नाम का, शिव-धर्म नाम का, श्रुति-सम्मत पुराण,",
+"en": "and the scripture called Shivadharma and the one after it called Dharmottara, the Purana called Shaiva or Shivadharma, in accord with revelation,"
+},
+{
+"n": 166,
+"hi": "और कामिक आदि चार प्रकार के जो दूसरे शैव आगम हैं, यहाँ शिव-शिवा के साथ बिना भेद के सम्मान से पूजित,",
+"en": "and the other Shaiva Agamas of four kinds beginning with the Kamika, honoured and worshipped here without distinction from Shiva and the Goddess,"
+},
+{
+"n": 167,
+"hi": "उन्हीं से आज्ञा पाकर, मेरे अभीष्ट की सिद्धि के लिए, भली प्रकार किए गए इस कर्म को सफल मानें।",
+"en": "commanded by them alone, for the fulfilment of my aim: may they deem this rite, well performed, fruitful."
+},
+{
+"n": 168,
+"hi": "श्वेत से नकुलीश तक, शिष्यों सहित गुरु, उनकी परंपरा के गुरु, और विशेष रूप से मेरे गुरु,",
+"en": "The teachers from Shveta to Nakulisha with their disciples, the teachers of their line, and especially my own teachers,"
+},
+{
+"n": 169,
+"hi": "ज्ञान और कर्म में लगे शैव और माहेश्वर, भली प्रकार किए गए इस कर्म को सफल मानें।",
+"en": "the Shaivas and Maheshvaras devoted to knowledge and ritual: may they deem this rite, well performed, fruitful."
+},
+{
+"n": 170,
+"hi": "सब लौकिक ब्राह्मण, क्षत्रिय और वैश्य क्रम से, वेद और वेदांगों के तत्त्व जानने वाले, सब शास्त्रों में निपुण,",
+"en": "All the Brahmins of the world, and the Kshatriyas and Vaishyas in order, who know the truth of the Veda and its limbs, skilled in every science,"
+},
+{
+"n": 171,
+"hi": "सांख्य, वैशेषिक, योग और न्याय वाले मनुष्य, सौर, ब्राह्म, रौद्र, वैष्णव, और दूसरे मनुष्य,",
+"en": "followers of Sankhya, Vaisheshika, Yoga and Nyaya, worshippers of the sun, of Brahma, of Rudra, of Vishnu, and others,"
+},
+{
+"n": 172,
+"hi": "सब शिष्ट और विशिष्ट, शिव के शासन से नियंत्रित, मेरे अभीष्ट को सिद्ध करने वाले इस कर्म को मानें।",
+"en": "all the cultured and distinguished, guided by Shiva's command: may they approve this rite that accomplishes my aim."
+},
+{
+"n": 173,
+"hi": "सिद्धांत-मार्ग में स्थित शैव, वैसे ही पाशुपत शैव, महाव्रत धारण करने वाले शैव, और दूसरे कापालिक शैव,",
+"en": "Shaivas on the path of the Siddhanta, likewise Pashupata Shaivas, Shaivas who keep the great vow, and other Shaivas, the Kapalikas,"
+},
+{
+"n": 174,
+"hi": "शिव की आज्ञा के पालक, शिव के शासन से मेरे भी पूज्य, सब मुझ पर अनुग्रह करें और (मेरी) क्रिया को सफल बताएँ।",
+"en": "keepers of Shiva's command and worthy of my honour by Shiva's teaching: may all show me favour and declare my rite fruitful."
+},
+{
+"n": 175,
+"hi": "दक्षिण (मार्ग के) ज्ञान में निष्ठ, और दक्षिण और उत्तर मार्ग पर चलने वाले, मेरे कल्याण चाहने वाले, मंत्र के साथ अविरोध से रहें।",
+"en": "Those steadfast in the knowledge of the right-hand path, and those who walk the right and left paths, wishing me well: may they abide in harmony with the mantra."
+},
+{
+"n": 176,
+"hi": "नास्तिक, कपटी, कृतघ्न, तामसी, पाखंडी और अत्यंत पापी मुझसे दूर रहें।",
+"en": "Unbelievers, the deceitful, the ungrateful, those of dark nature, heretics and the very sinful: may they keep far from me."
+},
+{
+"n": 177,
+"hi": "यहाँ बहुत स्तुति से क्या? जो कोई भी आस्तिक हैं, सब मुझ पर अनुग्रह करें, (और) सज्जन मंगल कहें।",
+"en": "What need of more praise? Whoever have faith in the unseen, may all of them show me favour, and may the good speak blessings."
+},
+{
+"n": 178,
+"hi": "अंबा सहित, पुत्रों सहित, आदि कारण शिव को, पाँच आवरणों के रूप में प्रपंच से घिरे आपको नमस्कार।",
+"en": "Salutation to you, Shiva, with Amba and your sons, the first cause, surrounded by the manifold world in the form of the five circles."
+},
+{
+"n": 179,
+"hi": "ऐसा कहकर, भूमि पर दंड की तरह शिव और शिवा को प्रणाम करके, कम से कम एक सौ आठ बार पंचाक्षरी विद्या का जप करे।",
+"en": "Saying this and falling prostrate on the ground like a staff before Shiva and the Goddess, one should recite the five-syllable knowledge at least a hundred and eight times."
+},
+{
+"n": 180,
+"hi": "और वैसे ही शक्ति-विद्या का जप करके, उसका समर्पण करके, ईश से क्षमा माँगकर, पूजा का शेष समाप्त करे।",
+"en": "And likewise reciting the knowledge of Shakti and offering it up, asking the Lord's forgiveness, one should complete the rest of the worship."
+},
+{
+"n": 181,
+"hi": "यह अत्यंत पवित्र स्तोत्र शिव-शिवा के हृदय को छूने वाला, सब अभीष्ट देने वाला, साक्षात् भोग और मोक्ष का एकमात्र साधन है।",
+"en": "This most holy hymn touches the hearts of Shiva and the Goddess, grants every wish, and is truly the one means to enjoyment and liberation."
+},
+{
+"n": 182,
+"hi": "जो इसका नित्य कीर्तन करता है या एकाग्र होकर सुनता है, वह शीघ्र पापों को झाड़कर शिव-सायुज्य पाता है।",
+"en": "One who recites it daily or hears it attentively soon shakes off his sins and attains union with Shiva."
+},
+{
+"n": 183,
+"hi": "गौ-हत्यारा, कृतघ्न, वीर-हत्यारा, या भ्रूण-हत्यारा भी, शरणागत का घात करने वाला, मित्र के विश्वास का घात करने वाला,",
+"en": "One who has killed a cow, the ungrateful, one who has killed a hero or an unborn child, who has killed one who sought refuge, who has betrayed a friend's trust,"
+},
+{
+"n": 184,
+"hi": "दुष्ट पापाचारी, माता का हत्यारा, या पिता का हत्यारा भी, इस स्तोत्र के जप से उन-उन पापों से छूट जाता है।",
+"en": "a wicked sinner, one who has killed his mother or even his father: by reciting this hymn he is freed from each of those sins."
+},
+{
+"n": 185,
+"hi": "बुरे स्वप्न आदि, बड़े अनर्थ के सूचक भयों में, यदि इसका कीर्तन करे, तो उससे अनर्थ का भागी नहीं होता।",
+"en": "In bad dreams and other fears that foretell great misfortune, if one recites this, one does not suffer that misfortune."
+},
+{
+"n": 186,
+"hi": "आयु, आरोग्य, ऐश्वर्य, और जो दूसरा भी वांछित है, इस स्तोत्र के जप में स्थित मनुष्य वह सब पाता है।",
+"en": "Long life, health, sovereignty and whatever else is wished for: a person who keeps to the recitation of this hymn gains it all."
+},
+{
+"n": 187,
+"hi": "बिना पूजा किए शिव-स्तोत्र के जप का फल (यह) कहा गया; पूजा करके इसके जप का फल कहा नहीं जा सकता।",
+"en": "This is the fruit said for reciting the hymn to Shiva without worship; the fruit of reciting it after worship cannot be told."
+},
+{
+"n": 188,
+"hi": "यह फल की प्राप्ति तो रहने दो; इसके कीर्तन होने पर, अंबिका के साथ देव सुनकर ही आकाश में (आकर) स्थित हो जाते हैं।",
+"en": "Leave aside this gaining of fruit: when it is recited, the god with Ambika, merely on hearing it, comes and stands in the sky."
+},
+{
+"n": 189,
+"hi": "इसलिए आकाश में उमा सहित देवदेव की पूजा करके, हाथ जोड़कर खड़े होकर यह स्तोत्र बोले।",
+"en": "So, worshipping the god of gods with Uma in the sky, one should stand with joined hands and recite this hymn."
+}
+],
+"title_hi": "शिव का महास्तोत्र",
+"title_en": "The Great Hymn to Shiva",
+"summary_hi": "उपमन्यु कृष्ण को पाँच आवरणों के क्रम से वह स्तोत्र सुनाते हैं जिससे योगेश्वर याग पूरा होता है। यह जगत के एकमात्र नाथ शंभु की जय-जयकार से आरंभ होता है, फिर जगन्माता अंबिका की, और फिर हर आवरण के देवताओं से, शिव-शिवा की आज्ञा को आगे रखकर, मनचाहा फल देने की प्रार्थना करता है: पंचमुख सदाशिव और उनकी इच्छा-शक्ति, हेरंब और षण्मुख, ईशान आदि पाँच ब्रह्म, हृदय आदि अंग, वामा आदि आठ शक्तियाँ, अनंत आदि विद्येश्वर, भव आदि आठ और महादेव आदि ग्यारह मूर्तियाँ, वृषराज, नंदीश्वर, महाकाल, शास्ता, सात मातृकाएँ, विघ्नेश, षण्मुख, ज्येष्ठा, गणांबिका, चंड, ऋषभ, भृंगी, वीरभद्र, सरस्वती, श्री, दुर्गा और गण; फिर चौथे आवरण में सूर्य और उनका परिवार, ग्रह और राशियाँ, ब्रह्मा और उनका परिवार, प्रजापति और उनकी पत्नियाँ, वेद और शास्त्र, रुद्र और उनकी मूर्तियाँ, विष्णु, उनके व्यूह और अवतार और आयुध, लोकपाल; पाँचवें में शिव के आयुध, क्षेत्रपाल, और अंत में सारे चर-अचर जगत से, जो शिव-शिवा के आश्रित है। अंत में फिर शिव से प्रार्थना है।",
+"summary_en": "Upamanyu recites to Krishna, in the order of the five surrounding circles, the hymn with which the Yogeshvara sacrifice is completed. It opens with cries of victory to Shambhu, sole Lord of the world, then to Ambika, Mother of the world, and then, honouring the command of Shiva and the Goddess, asks the deities of each circle to grant what is desired: five-faced Sadashiva and his power of will, Heramba and Shanmukha, the five Brahmans beginning with Ishana, the limbs beginning with the heart, the eight powers beginning with Vama, the lords of knowledge beginning with Ananta, the eight forms beginning with Bhava and the eleven beginning with Mahadeva, the king of bulls, Nandishvara, Mahakala, Shasta, the seven Mothers, the lord of obstacles, Shanmukha, Jyeshtha, Ganambika, Chanda, Rishabha, Bhringi, Virabhadra, Sarasvati, Shri, Durga and the hosts; then in the fourth circle the sun and his retinue, the planets and signs, Brahma and his retinue, the lords of creatures and their wives, the Vedas and sciences, Rudra and his forms, Vishnu with his emanations, descents and weapons, and the world guardians; in the fifth, Shiva's weapons, the guardian of the field, and finally the whole world, moving and unmoving, which rests on Shiva and the Goddess. It closes with a prayer to Shiva again."
+}
