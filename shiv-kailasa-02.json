@@ -1,0 +1,204 @@
+{
+ "chapter": 2,
+ "title_sa": "देवीदेवसंवादे देवीकृतप्रश्नवर्णनम्",
+ "title_hi": "देवी द्वारा किए गए प्रश्न",
+ "title_en": "The Goddess's Questions",
+ "summary_hi": "व्यास बताते हैं कि प्रणव का अर्थ प्रकट करने वाला शिव-ज्ञान केवल उन्हीं को मिलता है जिन पर शिव प्रसन्न हों, और वे उमा-महेश्वर का संवाद सुनाते हैं। दक्ष के यज्ञ में देह त्यागकर हिमवान की पुत्री के रूप में जन्मी पार्वती ने शिव से विवाह के बाद मंत्र-दीक्षा माँगी। कैलास पर शिव ने उन्हें प्रणव आदि मंत्र दिए, फिर देव-उद्यान में उन्हें गोद में बिठाया। तब देवी ने प्रणव के बारे में विस्तार से पूछा: उसकी उत्पत्ति, मात्राएँ, देवता, कलाएँ, वाच्य-वाचक संबंध, अधिकारी, उपासना, पूजा-स्थान, मंडल, न्यास, जप और पूजा-विधि का क्रम।",
+ "summary_en": "Vyasa explains that the knowledge of Shiva which reveals the meaning of Om comes only to those with whom Shiva is pleased, and he recounts the dialogue between Uma and Maheshvara. Parvati, born as Himavan's daughter after giving up her body at Daksha's sacrifice, asked Shiva for initiation into the mantras after their marriage. On Kailasa Shiva gave her Om and the other mantras, and then, in the garden of the gods, seated her on his lap. Then the Goddess asked him in detail about Om: its origin, its measures, its deities, its parts, the relation of word and meaning, who is fit for it, how it is worshipped, the place of worship, the diagram, the placing of mantras on the body, recitation and the order of worship.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "साधु पृष्टमिदं विप्रा भवद्भिर्भाग्यवत्तमैः ।\nदुर्लभं हि शिवज्ञानं प्रणवार्थप्रकाशकम् ॥",
+   "hi": "हे विप्रो, आप अत्यंत भाग्यशालियों ने यह अच्छा पूछा; प्रणव का अर्थ प्रकाशित करने वाला शिव-ज्ञान दुर्लभ है।",
+   "en": "Brahmins, most fortunate ones, you have asked well; the knowledge of Shiva which reveals the meaning of Om is rare.",
+   "speaker_sa": "व्यास उवाच",
+   "speaker_hi": "व्यास ने कहा",
+   "speaker_en": "Vyasa said"
+  },
+  {
+   "n": 2,
+   "sa": "येषां प्रसन्नो भगवान्साक्षाच्छूलवरायुधः ।\nतेषामेव शिवज्ञानं प्रणवार्थप्रकाशकम् ॥",
+   "hi": "जिन पर श्रेष्ठ शूल-आयुध वाले भगवान साक्षात प्रसन्न हैं, उन्हीं को प्रणव का अर्थ प्रकाशित करने वाला शिव-ज्ञान",
+   "en": "Only to those with whom the Lord, bearer of the excellent trident, is truly pleased does the knowledge of Shiva which reveals the meaning of Om"
+  },
+  {
+   "n": 3,
+   "sa": "जायते न हि सन्देहो नेतरेषामिति श्रुतिः ।\nशिवभक्तिविहीनानामिति तत्त्वार्थनिश्चयः ॥",
+   "hi": "उत्पन्न होता है, इसमें संदेह नहीं; शिवभक्ति से रहित दूसरों को नहीं, ऐसा श्रुति कहती है; यह तत्त्व के अर्थ का निश्चय है।",
+   "en": "arise, without doubt; not to others who lack devotion to Shiva, so scripture says; this is the settled truth."
+  },
+  {
+   "n": 4,
+   "sa": "दीर्घसत्रेण युष्माभिर्भगवानम्बिकापतिः ।\nउपासित इतीदं मे दृष्टमद्य विनिश्चितम् ॥",
+   "hi": "तुमने दीर्घ यज्ञ से भगवान अंबिकापति की उपासना की है, यह मैंने आज देख लिया और निश्चय कर लिया।",
+   "en": "I have seen today and am certain that you have worshipped the Lord, husband of Ambika, with a long sacrifice."
+  },
+  {
+   "n": 5,
+   "sa": "तस्माद्वक्ष्यामि युष्माकमितिहासं पुरातनम् ।\nउमामहेशसंवादरूपमद्भुतमास्तिकाः ॥",
+   "hi": "इसलिए, हे आस्तिको, मैं तुमसे उमा और महेश के संवाद रूप अद्भुत पुराना इतिहास कहूँगा।",
+   "en": "So, you of faith, I will tell you an ancient and wondrous story in the form of a dialogue between Uma and Mahesha."
+  },
+  {
+   "n": 6,
+   "sa": "पुराखिलजगन्माता सती दाक्षायणी तनुम् ।\nशिवनिन्दाप्रसङ्गेन त्यक्त्वा च जनकाध्वरे ॥",
+   "hi": "पहले सारे जगत की माता दाक्षायणी सती ने पिता के यज्ञ में शिव-निंदा के प्रसंग में शरीर त्याग दिया।",
+   "en": "Long ago Sati, daughter of Daksha, mother of the whole world, gave up her body at her father's sacrifice when Shiva was reviled there."
+  },
+  {
+   "n": 7,
+   "sa": "ततः प्रभावात्सा देवी सुताभूद्धिमवद्गिरेः ।\nशिवार्थमतपत्सा वै नारदस्योपदेशतः ॥",
+   "hi": "फिर (अपने) प्रभाव से वह देवी हिमवान पर्वत की पुत्री हुई; नारद के उपदेश से उसने शिव के लिए तप किया।",
+   "en": "Then by her own power that goddess was born as the daughter of Mount Himavan; at Narada's counsel she practised austerity to win Shiva."
+  },
+  {
+   "n": 8,
+   "sa": "तस्मिन्भूधरवर्ये तु स्वयंवरविधानतः ।\nदेवेशे च कृतोद्वाहे पार्वती सुखमाप सा ॥",
+   "hi": "उस श्रेष्ठ पर्वत पर स्वयंवर की विधि से देवेश के साथ विवाह होने पर उस पार्वती ने सुख पाया।",
+   "en": "When she had been married to the lord of the gods on that great mountain by the rite of choosing a husband, Parvati was happy."
+  },
+  {
+   "n": 9,
+   "sa": "तथैकस्मिन्महादेवी समये पतिना सह ।\nसूपविष्टा महाशैले गौरी देवमभाषत ॥",
+   "hi": "फिर एक समय महादेवी गौरी पति के साथ महापर्वत पर भली प्रकार बैठी हुई देव से बोलीं:",
+   "en": "Then one day the great goddess Gauri, seated comfortably with her husband on the great mountain, spoke to the god:"
+  },
+  {
+   "n": 10,
+   "sa": "भगवन्परमेशान पञ्चकृत्यविधायक ।\nसर्वज्ञ भक्तिसुलभ परमामृतविग्रह ॥",
+   "hi": "\"हे भगवन्, हे परमेशान, हे पाँच कृत्यों के विधायक, हे सर्वज्ञ, भक्ति से सुलभ, परम अमृत-स्वरूप शरीर वाले,",
+   "en": "\"Lord, supreme master, ordainer of the five acts, all-knowing, easily reached through devotion, whose body is the highest nectar,",
+   "speaker_sa": "महादेव्युवाच",
+   "speaker_hi": "महादेवी ने कहा",
+   "speaker_en": "The great Goddess said"
+  },
+  {
+   "n": 11,
+   "sa": "दाक्षायणीं तनुं त्यक्त्वा तव निन्दाप्रसङ्गतः ।\nआसमद्य महेशान पुत्री हिमवतो गिरेः ॥",
+   "hi": "हे महेशान, तुम्हारी निंदा के प्रसंग में दाक्षायणी शरीर त्यागकर आज मैं हिमवान पर्वत की पुत्री हूँ।",
+   "en": "Mahesha, having given up my body as Daksha's daughter when you were reviled, I am now the daughter of Mount Himavan."
+  },
+  {
+   "n": 12,
+   "sa": "कृपया परमेशान मन्त्रदीक्षाविधानतः ।\nमां विशुद्धात्मतत्त्वस्थां कुरु नित्यं महेश्वर ॥",
+   "hi": "हे परमेशान, हे महेश्वर, कृपा करके मंत्र-दीक्षा की विधि से मुझे सदा विशुद्ध आत्म-तत्त्व में स्थित करो।\"",
+   "en": "Supreme Lord, Maheshvara, in your kindness, by the rite of initiation into the mantras, establish me forever in the pure truth of the Self.\""
+  },
+  {
+   "n": 13,
+   "sa": "इति सम्प्रार्थितो देव्या देवः शीतांशुभूषणः ।\nप्रत्युवाच ततो देवीं प्रहृष्टेनान्तरात्मना ॥",
+   "hi": "देवी द्वारा ऐसी प्रार्थना किए जाने पर चंद्रमा से भूषित देव ने तब प्रसन्न अंतरात्मा से देवी को उत्तर दिया:",
+   "en": "Asked thus by the Goddess, the god adorned with the cool-rayed moon answered her with a joyful heart:"
+  },
+  {
+   "n": 14,
+   "sa": "धन्या त्वं देवदेवशि यदि जातेदृशी मतिः ।\nकैलासशिखरं गत्वा करिष्ये त्वां च तादृशीम् ॥",
+   "hi": "\"हे देवों के देव की ईश्वरी, यदि (तुम्हारी) ऐसी बुद्धि हुई है तो तुम धन्य हो; कैलास के शिखर पर जाकर मैं तुम्हें वैसा ही बनाऊँगा।\"",
+   "en": "\"Queen of the God of gods, you are blessed if such a wish has arisen in you; when we go to the peak of Kailasa I will make you so.\"",
+   "speaker_sa": "महादेव उवाच",
+   "speaker_hi": "महादेव ने कहा",
+   "speaker_en": "Mahadeva said"
+  },
+  {
+   "n": 15,
+   "sa": "ततो हिमवतो गत्वा कैलासं भूधरेश्वरम् ।\nजगौ दीक्षाविधानेन प्रणवादीन्मनून् क्रमात् ॥",
+   "hi": "फिर हिमवान से पर्वतराज कैलास जाकर (उन्होंने) दीक्षा की विधि से प्रणव आदि मंत्र क्रम से कहे।",
+   "en": "Then, going from Himavan to Kailasa, king of mountains, he imparted Om and the other mantras in order, by the rite of initiation."
+  },
+  {
+   "n": 16,
+   "sa": "उक्त्वा मन्त्रांश्च तान्देवीं कृत्वा शुद्धात्मनि स्थिताम् ।\nसार्धं देव्या महादेवो देवोद्यानं गतोऽभवत् ॥",
+   "hi": "उन मंत्रों को कहकर और देवी को शुद्ध आत्मा में स्थित करके महादेव देवी के साथ देव-उद्यान गए।",
+   "en": "Having imparted those mantras and established the Goddess in the pure Self, Mahadeva went with the Goddess to the garden of the gods."
+  },
+  {
+   "n": 17,
+   "sa": "ततः सुमालिनीमुख्यैर्देव्याः प्रियसखीजनैः ।\nसमाहृतैः प्रफुल्लैस्तैः पुष्पैः कल्पतरूद्भवैः ॥",
+   "hi": "तब सुमालिनी आदि देवी की प्रिय सखियों द्वारा लाए गए, कल्पवृक्ष से उत्पन्न खिले हुए फूलों से",
+   "en": "Then, with blossoming flowers from the wish-fulfilling tree, gathered by Sumalini and the Goddess's other dear companions,"
+  },
+  {
+   "n": 18,
+   "sa": "अलङ्कृत्य महादेवीं स्वाङ्कमारोप्य शङ्करः ।\nप्रहृष्टवदनस्तस्थौ विलोक्य च तदाननम् ॥",
+   "hi": "महादेवी को सजाकर, अपनी गोद में बिठाकर शंकर उनका मुख देखकर प्रसन्न मुख से बैठे रहे।",
+   "en": "Shankara adorned the great Goddess, seated her on his lap and stayed there, his face shining with joy as he gazed at her face."
+  },
+  {
+   "n": 19,
+   "sa": "ततः प्रियकथा जाताः पार्वतीपरमेशयोः ।\nहिताय सर्वलोकानां साक्षाच्छ्रुत्यर्थसम्मिताः ॥",
+   "hi": "तब सब लोकों के हित के लिए, साक्षात श्रुति के अर्थ के अनुकूल, पार्वती और परमेश की प्रिय बातें हुईं।",
+   "en": "Then Parvati and the Supreme Lord spoke lovingly together, for the good of all worlds, in words true to the meaning of scripture."
+  },
+  {
+   "n": 20,
+   "sa": "तदा सर्वजगन्माता भर्तुरङ्कं समाश्रिता ।\nविलोक्य वदनं भर्तुरिदमाहः तपोधनाः ॥",
+   "hi": "हे तपोधनो, तब पति की गोद में बैठी सारे जगत की माता ने पति का मुख देखकर यह कहा:",
+   "en": "Then, ascetics, the Mother of the whole world, seated on her husband's lap, looked at his face and said:"
+  },
+  {
+   "n": 21,
+   "sa": "उपदिष्टास्त्वया देव मन्त्राः सप्रणवा मताः ।\nतत्रादौ श्रोतुमिच्छामि प्रणवार्थं विनिश्चितम् ॥",
+   "hi": "\"हे देव, आपने प्रणव सहित मंत्रों का उपदेश दिया; उनमें पहले मैं प्रणव का निश्चित अर्थ सुनना चाहती हूँ।",
+   "en": "\"Lord, you have imparted to me the mantras together with Om; first of all I wish to hear the settled meaning of Om.",
+   "speaker_sa": "श्रीदेव्युवाच",
+   "speaker_hi": "श्रीदेवी ने कहा",
+   "speaker_en": "The Goddess said"
+  },
+  {
+   "n": 22,
+   "sa": "कथं प्रणव उत्पन्नः कथं प्रणव उच्यते ।\nमात्राः कति समाख्याताः कथं वेदादिरुच्यते ॥",
+   "hi": "प्रणव कैसे उत्पन्न हुआ, प्रणव क्यों कहलाता है, कितनी मात्राएँ बताई गई हैं, (वह) वेद का आदि कैसे कहलाता है?",
+   "en": "How did Om arise? Why is it called pranava? How many measures does it have? How is it called the beginning of the Veda?"
+  },
+  {
+   "n": 23,
+   "sa": "देवताः कति च प्रोक्ताः कथं देवादिभावना ।\nक्रियाः कतिविधाः प्रोक्ता व्याप्यव्यापकता कथम् ॥",
+   "hi": "कितने देवता कहे गए हैं, देवताओं आदि की भावना कैसे (हो), क्रियाएँ कितने प्रकार की कही गई हैं, व्याप्य-व्यापकता कैसे है?",
+   "en": "How many deities are named for it, and how should one contemplate them? How many kinds of action are there, and how does it pervade and how is it pervaded?"
+  },
+  {
+   "n": 24,
+   "sa": "ब्रह्माणि पञ्च मन्त्रेऽस्मिन्कथं तिष्ठन्त्यनुक्रमात् ।\nकलाः कति समाख्याताः प्रपञ्चात्मकता कथम् ॥",
+   "hi": "इस मंत्र में पाँच ब्रह्म क्रम से कैसे स्थित हैं, कितनी कलाएँ कही गई हैं, (इसकी) प्रपंच-रूपता कैसे है?",
+   "en": "How do the five Brahmans dwell in order within this mantra? How many parts are named? How does it contain the whole manifest world?"
+  },
+  {
+   "n": 25,
+   "sa": "वाच्यवाचकसम्बन्धस्थानानि च कथं शिव ।\nकोऽत्राधिकारी विज्ञेयो विषयः क उदाहृतः ॥",
+   "hi": "हे शिव, वाच्य-वाचक संबंध और (उसके) स्थान कैसे हैं? इसमें अधिकारी किसे जानना चाहिए, और विषय क्या कहा गया है?",
+   "en": "Shiva, what is the relation of word and meaning, and what are its seats? Who should be known as fit for it, and what is its subject said to be?"
+  },
+  {
+   "n": 26,
+   "sa": "सम्बन्धः कोऽत्र विज्ञेयः किं प्रयोजनमुच्यते ।\nउपासकस्तु किंरूपः किं वा स्थानमुपासनम् ॥",
+   "hi": "इसमें संबंध क्या जानना चाहिए, प्रयोजन क्या कहा जाता है, उपासक किस रूप का है, और उपासना का स्थान क्या है?",
+   "en": "What connection should be known here, what purpose is it said to have, what kind of person is the worshipper, and where is the place of worship?"
+  },
+  {
+   "n": 27,
+   "sa": "उपास्यं वस्तु किंरूपं किं वा फलमुपासितुः ।\nअनुष्ठानविधिः कोवा पूजास्थानं च किं प्रभो ॥",
+   "hi": "उपास्य वस्तु किस रूप की है, उपासक का फल क्या है, अनुष्ठान की विधि कौन-सी है, और हे प्रभु, पूजा का स्थान क्या है?",
+   "en": "What is the form of the one worshipped, what is the worshipper's reward, what is the method of practice, and, lord, what is the place of worship?"
+  },
+  {
+   "n": 28,
+   "sa": "पूजायां मण्डलं किं वा किं वा ऋष्यादिकं हर ।\nन्यासजापविधिः को वा को वा पूजाविधिक्रमः ॥",
+   "hi": "हे हर, पूजा में मंडल क्या है, और ऋषि आदि क्या हैं? न्यास और जप की विधि कौन-सी है, और पूजा की विधि का क्रम क्या है?",
+   "en": "Hara, what diagram is used in worship, and who are the seer and the rest? What is the method of placing the mantras and of recitation, and what is the order of worship?"
+  },
+  {
+   "n": 29,
+   "sa": "एतत्सर्वं महेशान समाचक्ष्व विशेषतः ।\nश्रोतुमिच्छामि तत्त्वेन यद्यस्ति मयि ते कृपा ॥",
+   "hi": "हे महेशान, यह सब विशेष रूप से बताइए; यदि मुझ पर आपकी कृपा है, तो मैं इसे तत्त्व से सुनना चाहती हूँ।\"",
+   "en": "Mahesha, explain all this in detail; if you have any kindness for me, I wish to hear it truly.\""
+  },
+  {
+   "n": 30,
+   "sa": "इति देव्या समापृष्टो भगवानिन्दुभूषणः ।\nसम्प्रशस्य महेशानीं वक्तुं समुपचक्रमे ॥",
+   "hi": "देवी द्वारा ऐसा पूछे जाने पर चंद्रमा से भूषित भगवान ने महेशानी की प्रशंसा करके बोलना आरंभ किया।",
+   "en": "Asked this by the Goddess, the Lord adorned with the moon praised the great Goddess and began to speak."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

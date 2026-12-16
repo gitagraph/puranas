@@ -2648,51 +2648,51 @@
     {
      "n": 1,
      "sa": "व्यासशौनकादिसंवादः",
-     "title_hi": "व्यासशौनकादिसंवादः",
-     "title_en": "व्यासशौनकादिसंवादः",
-     "ready": false
+     "title_hi": "व्यास, शौनक आदि का संवाद",
+     "title_en": "The Dialogue of Vyasa, Shaunaka and the Sages",
+     "ready": true
     },
     {
      "n": 2,
      "sa": "देवीदेवसंवादे देवीकृतप्रश्नवर्णनम्",
-     "title_hi": "देवीदेवसंवादे देवीकृतप्रश्नवर्णनम्",
-     "title_en": "देवीदेवसंवादे देवीकृतप्रश्नवर्णनम्",
-     "ready": false
+     "title_hi": "देवी द्वारा किए गए प्रश्न",
+     "title_en": "The Goddess's Questions",
+     "ready": true
     },
     {
      "n": 3,
      "sa": "संन्यासपद्धतिवर्णनम्",
-     "title_hi": "संन्यासपद्धतिवर्णनम्",
-     "title_en": "संन्यासपद्धतिवर्णनम्",
-     "ready": false
+     "title_hi": "प्रणव का अर्थ और संन्यास की पद्धति",
+     "title_en": "The Meaning of Om and the Method of Renunciation",
+     "ready": true
     },
     {
      "n": 4,
      "sa": "संन्यासाचारवर्णनम्",
-     "title_hi": "संन्यासाचारवर्णनम्",
-     "title_en": "संन्यासाचारवर्णनम्",
-     "ready": false
+     "title_hi": "संन्यासी का दैनिक आचार",
+     "title_en": "The Daily Conduct of the Renunciant",
+     "ready": true
     },
     {
      "n": 5,
      "sa": "संन्यासमण्डलविधिवर्णनम्",
-     "title_hi": "संन्यासमण्डलविधिवर्णनम्",
-     "title_en": "संन्यासमण्डलविधिवर्णनम्",
-     "ready": false
+     "title_hi": "संन्यास-मंडल की विधि",
+     "title_en": "How to Draw the Renunciant's Diagram",
+     "ready": true
     },
     {
      "n": 6,
      "sa": "अन्न्यासपद्धतौ न्यासवर्णनम्",
-     "title_hi": "अन्न्यासपद्धतौ न्यासवर्णनम्",
-     "title_en": "अन्न्यासपद्धतौ न्यासवर्णनम्",
-     "ready": false
+     "title_hi": "सूर्य-पूजा और न्यास",
+     "title_en": "Worship of the Sun and the Placing of Mantras",
+     "ready": true
     },
     {
      "n": 7,
      "sa": "शिवध्यानपूजनवर्णनम्",
-     "title_hi": "शिवध्यानपूजनवर्णनम्",
-     "title_en": "शिवध्यानपूजनवर्णनम्",
-     "ready": false
+     "title_hi": "शिव का ध्यान और पूजन",
+     "title_en": "Meditation on Shiva and His Worship",
+     "ready": true
     },
     {
      "n": 8,
