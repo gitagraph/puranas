@@ -1,0 +1,456 @@
+{
+ "chapter": 10,
+ "title_sa": "शिवभक्तिवर्णनम्",
+ "title_hi": "शिव-भक्ति",
+ "title_en": "Devotion to Shiva",
+ "summary_hi": "कृष्ण उपमन्यु से पूछते हैं कि शिव की गोद में बैठी देवी ने उनसे क्या पूछा था। उपमन्यु बताते हैं कि मंदर पर्वत पर देवी की सखी शुभावती के लाए फूलों से सजी देवी ने पूछा कि मंदबुद्धि मनुष्यों के वश में महादेव कैसे होते हैं। शिव कहते हैं कि वे कर्म, तप, जप, आसन या ज्ञान से नहीं, केवल श्रद्धा से वश में होते हैं; स्वधर्म में चलने वाले में श्रद्धा उत्पन्न होती है। ब्रह्मा का बताया धर्म बहुत खर्च और कष्ट वाला है; शिव ने अपने भक्तों के लिए सरल मार्ग बनाया, जिसमें उनके भक्तों का ही अधिकार है। उनका सनातन धर्म चार पाद वाला है: ज्ञान (पशु, पाश और पति का), क्रिया (गुरु के अधीन छह अध्वों की शुद्धि), चर्या (वर्णाश्रम के अनुसार पूजा) और योग (मन का शिव में स्थिर होना)। वैराग्य से ज्ञान, ज्ञान से योग; योगी पुण्य-पाप दोनों छोड़े, फल की कामना छोड़े। पूजा बाहरी और भीतरी है; शिव की पूजा ही कर्म, उनके लिए शरीर सुखाना ही तप, पंचाक्षर और प्रणव का अभ्यास ही जप, उनके रूप का चिंतन ही ध्यान, और आगम का ज्ञान ही ज्ञान है। भीतरी पूजा सौ गुना श्रेष्ठ है, और भाव के बिना पूजा केवल धोखा है। फल चाहने वाले भक्त भी प्रिय हैं, पर जो बिना सोचे उनकी शरण आते हैं वे सबसे प्रिय हैं। भक्त के आठ लक्षण (भक्तों से स्नेह, पूजा का अनुमोदन, स्वयं पूजा, उनके लिए शारीरिक सेवा, उनकी कथा में भक्ति, भाव से स्वर-नेत्र-अंग में विकार, नित्य स्मरण, उन्हीं पर जीवन) जिसमें हों, वह म्लेच्छ भी श्रेष्ठ ब्राह्मण, मुनि और पंडित है; चारों वेद जानने वाला भी प्रिय नहीं यदि भक्त नहीं, और श्वपच भक्त भी पूज्य है।",
+ "summary_en": "Krishna asks Upamanyu what the Goddess, seated on Shiva's lap, once asked him. Upamanyu tells how on Mount Mandara, adorned with flowers brought by her friend Shubhavati, the Goddess asked how Mahadeva comes within reach of mortals of little understanding. Shiva says he is won not by ritual, austerity, recitation, posture or knowledge, but only by faith; faith arises in one who keeps to his own duty. The dharma taught by Brahma is costly and full of hardship; Shiva laid down an easier path for his devotees, open only to those devoted to him. His eternal dharma has four parts: knowledge (of the bound creature, the bond and the Lord), ritual (purification of the six paths under a teacher), conduct (worship according to class and stage of life) and yoga (the mind held steady in him). From detachment comes knowledge and from knowledge yoga; the yogi gives up both merit and sin and the desire for fruits. Worship is outer and inner: worship of Shiva is the true ritual, wasting the body for him the true austerity, practising the five syllables and Om the true recitation, contemplating his form the true meditation, and understanding his Agamas the true knowledge. Inner worship is a hundred times better, and worship without feeling is mere deception. Devotees who seek fruits are dear, but those who come to him helplessly, without weighing gain or loss, are dearest. One who shows the eight signs of devotion (love for his devotees, delight in his worship, worshipping him oneself, bodily effort for him, devotion to his stories, changes of voice, eyes and limbs from feeling, constant remembrance, and living for him) is a great Brahmin, sage and scholar even if a foreigner; a knower of four Vedas is not dear to him without devotion, while a devotee born among outcastes is to be honoured like Shiva himself.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "भगवन् सर्वयोगीन्द्र गणेश्वर मुनीश्वर ।\nषडाननसमप्रख्य सर्वज्ञाननिधे गुरो ॥",
+   "hi": "हे भगवन्, सब योगियों के स्वामी, गणेश्वर, मुनीश्वर, षडानन के समान प्रसिद्ध, सब ज्ञान के भंडार गुरु,",
+   "en": "Blessed one, lord of all yogis, lord of the hosts, lord of sages, renowned like the six-faced one, teacher and treasury of all knowledge,",
+   "speaker_sa": "कृष्ण उवाच",
+   "speaker_hi": "कृष्ण ने कहा",
+   "speaker_en": "Krishna said"
+  },
+  {
+   "n": 2,
+   "sa": "प्रायस्त्वमवतीर्योर्व्यां पाशविच्छित्तये नृणाम् ।\nमहर्षिवपुरास्थाय स्थितोऽसि परमेश्वर ॥",
+   "hi": "हे परमेश्वर, प्रायः आप मनुष्यों के पाश काटने के लिए महर्षि का शरीर धारण करके पृथ्वी पर अवतरित होकर स्थित हैं।",
+   "en": "Supreme Lord, it seems you have come down to earth in the body of a great seer to cut the bonds of human beings."
+  },
+  {
+   "n": 3,
+   "sa": "अन्यथा हि जगत्यस्मिन् देवो वा दानवोऽपि वा ।\nत्वत्तोऽन्यः परमं भावं को जानीयात् शिवात्मकम् ॥",
+   "hi": "अन्यथा इस जगत में देवता हो या दानव, आपके सिवा कौन शिव-रूप परम भाव को जान सकता है?",
+   "en": "Otherwise, in this world, god or demon, who but you could know the supreme state that is Shiva himself?"
+  },
+  {
+   "n": 4,
+   "sa": "तस्मात्तव मुखोद्गीर्णं साक्षादिव पिनाकिनः ।\nशिवज्ञानामृतं पीत्वा न मे तृप्तमभून्मनः ॥",
+   "hi": "इसलिए आपके मुख से निकला, मानो साक्षात् पिनाकी का (कहा), शिव-ज्ञान रूपी अमृत पीकर भी मेरा मन तृप्त नहीं हुआ।",
+   "en": "So, having drunk the nectar of Shiva's knowledge from your lips, as if from the Pinaka-bearer himself, my mind is still not satisfied."
+  },
+  {
+   "n": 5,
+   "sa": "साक्षात्सर्वजगत्कर्तुर्भर्तुरङ्कं समाश्रिता ।\nभगवन्किन्नु पप्रच्छ भर्तारं परमेश्वरी ॥",
+   "hi": "भगवन्, सारे जगत के कर्ता, पति की गोद में बैठी परमेश्वरी ने पति से क्या पूछा था?",
+   "en": "Blessed one, what did the Supreme Lady, seated on the lap of her husband, maker of the whole world, ask him?"
+  },
+  {
+   "n": 6,
+   "sa": "स्थाने पृष्टं त्वया कृष्ण तद्वक्ष्यामि यथातथम् ।\nभवभक्तस्य युक्तस्य तव कल्याणचेतसः ॥",
+   "hi": "हे कृष्ण, तुमने ठीक पूछा; भव के भक्त, युक्त और कल्याणकारी चित्त वाले तुमसे मैं वह जैसा है वैसा कहूँगा।",
+   "en": "Krishna, you have asked rightly; to you, devoted to Bhava, disciplined and good of heart, I shall tell it as it was.",
+   "speaker_sa": "उपमन्युरुवाच",
+   "speaker_hi": "उपमन्यु ने कहा",
+   "speaker_en": "Upamanyu said"
+  },
+  {
+   "n": 7,
+   "sa": "महीधरवरे दिव्ये मन्दरे चारुकन्दरे ।\nदेव्या सह महादेवो दिव्यो ध्यानगतोऽभवत् ॥",
+   "hi": "श्रेष्ठ, दिव्य, सुंदर कंदराओं वाले मंदर पर्वत पर दिव्य महादेव देवी के साथ ध्यान में स्थित थे।",
+   "en": "On Mandara, best of mountains, divine and full of lovely caves, the divine Mahadeva sat in meditation with the Goddess."
+  },
+  {
+   "n": 8,
+   "sa": "तदा देव्याः प्रियसखी सुस्मितास्या शुभावती ।\nफुल्लान्यतिमनोज्ञानि पुष्पाणि समुदाहरत् ॥",
+   "hi": "तब देवी की प्रिय सखी, सुंदर मुस्कान वाली शुभावती ने खिले हुए, अत्यंत मनोहर फूल लाकर दिए।",
+   "en": "Then the Goddess's dear friend Shubhavati, with a lovely smile, brought blossoming and most charming flowers."
+  },
+  {
+   "n": 9,
+   "sa": "ततः स्वमङ्कमारोप्य देवीं देववरोहरः ।\nअलङ्कृत्य च तैः पुष्पैरास्ते हृष्टतरः स्वयम् ॥",
+   "hi": "तब देवश्रेष्ठ हर देवी को अपनी गोद में बिठाकर, उन फूलों से सजाकर स्वयं अत्यंत प्रसन्न होकर बैठे।",
+   "en": "Then Hara, best of gods, set the Goddess on his lap, adorned her with those flowers and sat there full of delight."
+  },
+  {
+   "n": 10,
+   "sa": "अथान्तःपुरचारिण्यो देव्यो दिव्यविभूषणाः ।\nअन्तरङ्गा गणेन्द्राश्च सर्वलोकमहेश्वरीम् ॥",
+   "hi": "फिर अंतःपुर में विचरने वाली, दिव्य आभूषणों वाली देवियाँ और अंतरंग गणेंद्र, सब लोकों की महेश्वरी",
+   "en": "Then the goddesses of the inner apartments, in divine ornaments, and the intimate lords of the hosts, with whisks in their hands,"
+  },
+  {
+   "n": 11,
+   "sa": "भर्तारं परिपूर्णं च सर्वलोकमहेश्वरम् ।\nचामरासक्तहस्ताश्च देवीं देवं सिषेविरे ॥",
+   "hi": "और परिपूर्ण पति, सब लोकों के महेश्वर, देवी और देव की चँवर लिए हाथों से सेवा करने लगे।",
+   "en": "attended on the Goddess, great Lady of all worlds, and on her husband, the complete one, great Lord of all worlds."
+  },
+  {
+   "n": 12,
+   "sa": "ततः प्रियाः कथा वृत्ता विनोदाय महेशयोः ।\nत्राणाय च नृणां लोके ये शिवं शरणं गताः ॥",
+   "hi": "फिर महेश और महेशी के मनोरंजन के लिए, और लोक में जो शिव की शरण गए उन मनुष्यों की रक्षा के लिए प्रिय कथाएँ चलीं।",
+   "en": "Then pleasant talk followed, for the delight of the Lord and the Lady and for the protection of people in the world who had taken refuge in Shiva."
+  },
+  {
+   "n": 13,
+   "sa": "तदावसरमालोक्य सर्वलोकमहेश्वरी ।\nभर्तारं परिपप्रच्छ सर्वलोकमहेश्वरम् ॥",
+   "hi": "तब अवसर देखकर सब लोकों की महेश्वरी ने सब लोकों के महेश्वर पति से पूछा।",
+   "en": "Seeing the moment, the great Lady of all worlds asked her husband, the great Lord of all worlds."
+  },
+  {
+   "n": 14,
+   "sa": "केन वश्यो महादेवो मर्त्यानां मन्दचेतसाम् ।\nआत्मतत्त्वाद्यशक्तानामात्मनामकृतात्मनाम् ॥",
+   "hi": "आत्म-तत्त्व आदि में असमर्थ, असंयमी, मंदबुद्धि मनुष्यों के वश में महादेव किससे होते हैं?",
+   "en": "By what is Mahadeva won over by mortals of little understanding, unable to grasp the truth of the self, whose selves are unformed?",
+   "speaker_sa": "देव्युवाच",
+   "speaker_hi": "देवी ने कहा",
+   "speaker_en": "The Goddess said"
+  },
+  {
+   "n": 15,
+   "sa": "न कर्मणा न तपसा न जपैर्नासनादिभिः ।\nन ज्ञानेन न चान्येन वश्योऽहं श्रद्धया विना ॥",
+   "hi": "न कर्म से, न तप से, न जप से, न आसन आदि से, न ज्ञान से, न दूसरे (साधन) से, श्रद्धा के बिना मैं वश में होता हूँ।",
+   "en": "Not by ritual, not by austerity, not by recitation, not by postures and the like, not by knowledge, nor by anything else am I won without faith.",
+   "speaker_sa": "ईश्वर उवाच",
+   "speaker_hi": "ईश्वर ने कहा",
+   "speaker_en": "The Lord said"
+  },
+  {
+   "n": 16,
+   "sa": "श्रद्धा मय्यस्ति चेत्पुंसां येन केनापि हेतुना ।\nवश्यः स्पृश्यश्च दृश्यश्च पूज्यस्सम्भाष्य एव च ॥",
+   "hi": "यदि किसी भी कारण से मनुष्यों की मुझमें श्रद्धा है, तो मैं वश्य, स्पर्श योग्य, दर्शनीय, पूज्य और बात करने योग्य हो जाता हूँ।",
+   "en": "If people have faith in me, for whatever reason, I can be won, touched, seen, worshipped and spoken with."
+  },
+  {
+   "n": 17,
+   "sa": "साध्या तस्मान् मयि शद्धा मां वशीकर्तुमिच्छता ।\nश्रद्धा हेतुः स्वधर्मस्य रक्षणं वर्णिनामिह ॥",
+   "hi": "इसलिए मुझे वश में करना चाहने वाले को मुझमें श्रद्धा साधनी चाहिए; यहाँ वर्ण वालों के लिए श्रद्धा का कारण स्वधर्म की रक्षा है।",
+   "en": "So one who wishes to win me should cultivate faith in me; here, for those within the classes, the root of faith is keeping to one's own duty."
+  },
+  {
+   "n": 18,
+   "sa": "स्ववर्णाश्रमधर्मेऽथ वर्तते यस्तु मानवः ।\nतस्यैव भवति श्रद्धा मयि नान्यस्य कस्यचित् ॥",
+   "hi": "जो मनुष्य अपने वर्ण-आश्रम के धर्म में रहता है, उसी की मुझमें श्रद्धा होती है, दूसरे किसी की नहीं।",
+   "en": "A person who abides in the duty of his own class and stage of life is the one who comes to have faith in me, and no other."
+  },
+  {
+   "n": 19,
+   "sa": "आम्नायसिद्धमखिलं धर्ममाश्रमिणामिह ।\nब्रह्मणा कथितं पूर्वं ममैवाज्ञापुरः सरम् ॥",
+   "hi": "यहाँ आश्रम वालों का वेद से सिद्ध सारा धर्म पहले ब्रह्मा ने मेरी ही आज्ञा को आगे रखकर कहा था।",
+   "en": "The whole dharma of those in the stages of life, established by the Veda, was first taught by Brahma, under my command."
+  },
+  {
+   "n": 20,
+   "sa": "स तु पैतामहो धर्मो बहुवित्तक्रियान्वितः ।\nनात्यन्तफलभूयिष्ठः क्लेशायाससमन्वितः ।\nतेन धर्मेण महता श्रद्धां प्राप्य सुदुर्ल्लभाम् ॥",
+   "hi": "पर वह पितामह (ब्रह्मा) का धर्म बहुत धन और क्रियाओं से युक्त, अत्यंत फल वाला नहीं, और क्लेश और परिश्रम से युक्त है। उस महान धर्म से अत्यंत दुर्लभ श्रद्धा पाकर,",
+   "en": "But that dharma of the grandsire involves much wealth and ritual, does not yield the highest fruit and is full of hardship and toil. Having gained through that great dharma the faith that is so hard to win,"
+  },
+  {
+   "n": 21,
+   "sa": "वर्णिनो ये प्रपद्यन्ते मामनन्यसमाश्रयाः ।\nतेषां सुखेन मार्गेण धर्मकामार्थमुक्तयः ॥",
+   "hi": "जो वर्ण वाले अनन्य आश्रय वाले होकर मेरी शरण लेते हैं, उनके लिए सुखद मार्ग से धर्म, काम, अर्थ और मोक्ष (हैं)।",
+   "en": "those within the classes who take refuge in me with no other support reach dharma, desire, wealth and liberation by an easy road."
+  },
+  {
+   "n": 22,
+   "sa": "वर्णाश्रमसमाचारो मया भूयः प्रकल्पितः ।\nतस्मिन् भक्तिमतामेव मदीयानां तु वर्णिनाम् ॥",
+   "hi": "मैंने फिर से वर्ण-आश्रम का आचार बनाया; उसमें मेरे भक्त, मेरे ही वर्ण वालों का",
+   "en": "I have laid down the conduct of the classes and stages of life anew; in it only those within the classes who are mine and devoted to me"
+  },
+  {
+   "n": 23,
+   "sa": "अधिकारो न चान्येषामित्याज्ञा नैष्ठिकी मम ।\nतदाज्ञप्तेन मार्गेण वर्णिनो मदुपाश्रयाः ॥",
+   "hi": "अधिकार है, दूसरों का नहीं, यह मेरी दृढ़ आज्ञा है। उस आज्ञा किए गए मार्ग से मेरे आश्रित वर्ण वाले,",
+   "en": "are qualified, and no others: this is my firm command. By that commanded path those within the classes who rely on me,"
+  },
+  {
+   "n": 24,
+   "sa": "मलमायादिपाशेभ्यो विमुक्ता मत्प्रसादतः ।\nपरं मदीयमासाद्य पुनरावृत्तिदुर्लभम् ।\nपरमं मम साधर्म्यं प्राप्य निर्वृतिमाययुः ॥",
+   "hi": "मेरी कृपा से मल, माया आदि पाशों से मुक्त होकर, मेरा परम (धाम), जहाँ से लौटना दुर्लभ है, पाकर, मेरा परम साधर्म्य प्राप्त करके परम शांति को प्राप्त हुए।",
+   "en": "freed by my grace from the bonds of impurity, Maya and the rest, reached my supreme abode, from which return is rare, attained supreme likeness to me and came to final peace."
+  },
+  {
+   "n": 25,
+   "sa": "तस्मात् लब्ध्वाप्यलब्ध्वा वा वर्णधर्मं मयेरितम् ।\nआश्रित्य मम भक्तश्चेत्स्वात्मनात्मानमुद्धरेत् ॥",
+   "hi": "इसलिए मेरे कहे वर्ण-धर्म को पाकर या न पाकर भी, यदि मेरा भक्त (उसका) आश्रय ले, तो अपने से अपना उद्धार करे।",
+   "en": "So, whether or not one has received the duty of class I have declared, if one is my devotee and relies on it, one should raise oneself by oneself."
+  },
+  {
+   "n": 26,
+   "sa": "अलब्धलाभ एवैष कोटिकोटिगुणाधिकः ।\nतस्मान्मे मुखतो लब्धं वर्णधर्मं समाचरेत् ॥",
+   "hi": "न पाए हुए का यह लाभ करोड़ों-करोड़ गुना अधिक है; इसलिए मेरे मुख से प्राप्त वर्ण-धर्म का आचरण करे।",
+   "en": "This gain of what was not had before is worth millions of times more; so one should practise the duty of class received from my own lips."
+  },
+  {
+   "n": 27,
+   "sa": "ममावतारा हि शुभे योगाचार्यच्छलेन तु ।\nसर्वान्तरेषु सन्त्यार्ये सन्ततिश्च सहस्रशः ॥",
+   "hi": "हे शुभे, आर्ये, सब मन्वंतरों में योगाचार्य के बहाने मेरे अवतार हैं, और हज़ारों परंपराएँ।",
+   "en": "Fair and noble one, in every Manu period there are my descents in the guise of masters of yoga, and lineages by the thousand."
+  },
+  {
+   "n": 28,
+   "sa": "अयुक्तानामबुद्धीनामभक्तानां सुरेश्वरि ।\nदुर्लभं सन्ततिज्ञानं ततो यत्नात्समाश्रयेत् ॥",
+   "hi": "हे सुरेश्वरी, अयुक्त, अबुद्धि और अभक्तों के लिए परंपरा का ज्ञान दुर्लभ है; इसलिए यत्न से (उसका) आश्रय ले।",
+   "en": "Queen of the gods, knowledge of these lineages is hard for the undisciplined, the unwise and those without devotion to come by; so one should rely on it with care."
+  },
+  {
+   "n": 29,
+   "sa": "सा हानिस्तन्महच्छिद्रं स मोहस्सान्धमूकता ।\nयदन्यत्र श्रमं कुर्यान्मोक्षमार्गबहिष्कृतः ॥",
+   "hi": "वह हानि है, वह बड़ा छिद्र है, वह मोह है, वह अंधापन और गूँगापन है, कि मोक्ष-मार्ग से बाहर होकर (मनुष्य) अन्यत्र श्रम करे।",
+   "en": "It is loss, a great flaw, delusion, blindness and dumbness, when one shut out from the road to liberation toils elsewhere."
+  },
+  {
+   "n": 30,
+   "sa": "ज्ञानं क्रिया च चर्या च योगश्चेति सुरेश्वरि ।\nचतुष्पादः समाख्यातो मम धर्मः सनातनः ॥",
+   "hi": "हे सुरेश्वरी, ज्ञान, क्रिया, चर्या और योग, (ये) मेरा चार पाद वाला सनातन धर्म कहा गया है।",
+   "en": "Queen of the gods, knowledge, ritual, conduct and yoga: this is called my eternal four-footed dharma."
+  },
+  {
+   "n": 31,
+   "sa": "पशुपाशपतिज्ञानं ज्ञानमित्यभिधीयते ।\nषडध्वशुद्धिर्विधिना गुर्वधीना क्रियोच्यते ॥",
+   "hi": "पशु, पाश और पति का ज्ञान \"ज्ञान\" कहलाता है; गुरु के अधीन विधि से छह अध्वों की शुद्धि \"क्रिया\" कही जाती है।",
+   "en": "Knowledge of the bound creature, the bond and the Lord is called knowledge; the purification of the six paths by rule, under a teacher, is called ritual."
+  },
+  {
+   "n": 32,
+   "sa": "वर्णाश्रमप्रयुक्तस्य मयैव विहितस्य च ।\nममार्चनादिधर्मस्य चर्या चर्येति कथ्यते ॥",
+   "hi": "वर्ण-आश्रम के अनुसार प्रयुक्त और मेरे ही द्वारा विहित मेरी अर्चना आदि धर्म का आचरण \"चर्या\" कहलाता है।",
+   "en": "The practice of my worship and related duties, applied according to class and stage of life and laid down by me alone, is called conduct."
+  },
+  {
+   "n": 33,
+   "sa": "मदुक्तेनैव मार्गेण मय्यवस्थितचेतसः ।\nवृत्त्यन्तरनिरोधो यो योग इत्यभिधीयते ॥",
+   "hi": "मेरे ही कहे मार्ग से, मुझमें स्थित चित्त वाले का जो दूसरी वृत्तियों का निरोध है, वह \"योग\" कहलाता है।",
+   "en": "The stilling of all other movements of the mind in one whose mind rests in me, by the path I myself have taught, is called yoga."
+  },
+  {
+   "n": 34,
+   "sa": "अश्वमेधगणात् श्रेष्ठं देवि चित्तप्रसाधनम् ।\nमुक्तिदं च तथा ह्येतद्दुष्प्राप्यं विषयैषिणाम् ॥",
+   "hi": "हे देवी, चित्त को निर्मल करने वाला (योग) अश्वमेधों के समूह से श्रेष्ठ है, और मोक्ष देने वाला है; पर यह विषय चाहने वालों के लिए दुर्लभ है।",
+   "en": "Goddess, this yoga that clears the mind is better than a host of horse sacrifices and grants liberation; but it is hard to reach for those who crave the objects of sense."
+  },
+  {
+   "n": 35,
+   "sa": "विजितेन्द्रियवर्गस्य यमेन नियमेन च ।\nपूर्वपापहरो योगो विरक्तस्यैव कथ्यते ॥",
+   "hi": "यम और नियम से इंद्रियों के समूह को जीतने वाले, विरक्त के लिए ही योग पहले के पापों को हरने वाला कहा जाता है।",
+   "en": "Yoga is said to remove past sins only for one who is detached and has mastered the senses through restraints and observances."
+  },
+  {
+   "n": 36,
+   "sa": "वैराग्याज्जायते ज्ञानं ज्ञानाद्योगः प्रवर्तते ॥",
+   "hi": "वैराग्य से ज्ञान उत्पन्न होता है, (और) ज्ञान से योग प्रवृत्त होता है।",
+   "en": "From detachment knowledge is born, and from knowledge yoga arises."
+  },
+  {
+   "n": 37,
+   "sa": "योगज्ञः पतितो वापि मुच्यते नात्र संशयः ।\nदया कार्याथ सततमहिंसा ज्ञानसङ्ग्रहः ॥",
+   "hi": "योग जानने वाला पतित भी हो तो मुक्त होता है, इसमें संदेह नहीं। सदा दया, अहिंसा, ज्ञान का संग्रह,",
+   "en": "One who knows yoga is freed even if he has fallen; there is no doubt. Compassion should always be practised, and non-violence, the gathering of knowledge,"
+  },
+  {
+   "n": 38,
+   "sa": "सत्यमस्तेयमास्तिक्यं श्रद्धा चेन्द्रियनिग्रहः ।\nअध्यापनं चाध्ययनं यजनं याजनं तथा ॥",
+   "hi": "सत्य, अस्तेय, आस्तिकता, श्रद्धा, इंद्रिय-निग्रह, पढ़ाना, पढ़ना, यज्ञ करना और कराना,",
+   "en": "truth, not stealing, faith in the unseen, trust, restraint of the senses, teaching and study, sacrificing and officiating at sacrifice,"
+  },
+  {
+   "n": 39,
+   "sa": "ध्यानमीश्वरभावश्च सततं ज्ञानशीलता ।\nय एवं वर्तते विप्रो ज्ञानयोगस्य सिद्धये ॥",
+   "hi": "ध्यान, ईश्वर-भाव और सदा ज्ञान में लगे रहना, जो ब्राह्मण ज्ञान-योग की सिद्धि के लिए ऐसे रहता है,",
+   "en": "meditation, the sense of the Lord, and constant devotion to knowledge: a Brahmin who lives so for the success of the yoga of knowledge"
+  },
+  {
+   "n": 40,
+   "sa": "अचिरादेव विज्ञानं लब्ध्वा योगं च विन्दति ।\nदग्ध्वा देहमिमं ज्ञानी क्षणात् ज्ञानाग्निना प्रिये ।\nप्रसादान्मम योगज्ञः कर्मबन्धं प्रहास्यति ॥",
+   "hi": "वह शीघ्र ही विज्ञान पाकर योग पा लेता है; हे प्रिये, ज्ञानी क्षण भर में ज्ञान-अग्नि से इस शरीर को जलाकर, मेरी कृपा से योग जानने वाला कर्म-बंधन छोड़ देगा।",
+   "en": "soon gains understanding and finds yoga; beloved, the knower, burning this body in a moment in the fire of knowledge, will by my grace cast off the bondage of karma."
+  },
+  {
+   "n": 41,
+   "sa": "पुण्यःपुण्यात्मकं कर्म मुक्तेस्तत्प्रतिबन्धकम् ।\nतस्मान्नियोगतो योगी पुण्यापुण्यं विवर्जयेत् ॥",
+   "hi": "पुण्य और अपुण्य रूप कर्म मुक्ति में बाधक है; इसलिए योगी नियम से पुण्य और अपुण्य (दोनों) छोड़े।",
+   "en": "Action, whether meritorious or not, is an obstacle to liberation; so the yogi should, as a rule, give up both merit and its opposite."
+  },
+  {
+   "n": 42,
+   "sa": "फलकामनया कर्मकरणात्प्रतिबध्यते ।\nन कर्ममात्रकरणात्तस्मात्कर्मफलं त्यजेत् ॥",
+   "hi": "फल की कामना से कर्म करने से (मनुष्य) बँधता है, केवल कर्म करने से नहीं; इसलिए कर्म का फल छोड़े।",
+   "en": "One is bound by doing deeds with desire for their fruit, not by merely doing them; so one should give up the fruit of action."
+  },
+  {
+   "n": 43,
+   "sa": "प्रथमं कर्मयज्ञेन बहिः सम्पूज्य मां प्रिये ।\nज्ञानयोगरतो भूत्वा पश्चाद्योगं समभ्यसेत् ॥",
+   "hi": "हे प्रिये, पहले कर्म-यज्ञ से बाहर मेरी पूजा करके, ज्ञान-योग में लगकर बाद में योग का अभ्यास करे।",
+   "en": "Beloved, first worship me outwardly through the sacrifice of ritual, then, devoted to the yoga of knowledge, practise yoga."
+  },
+  {
+   "n": 44,
+   "sa": "विदिते मम याथात्म्ये कर्मयज्ञेन देहिनः ।\nन यजन्ति हि मां युक्ताः समलोष्टाश्मकाञ्चनाः ॥",
+   "hi": "मेरा यथार्थ स्वरूप जान लेने पर, मिट्टी, पत्थर और सोने को समान देखने वाले युक्त देहधारी मुझे कर्म-यज्ञ से नहीं पूजते।",
+   "en": "Once my true nature is known, disciplined embodied beings, to whom clay, stone and gold are alike, no longer worship me by the sacrifice of ritual."
+  },
+  {
+   "n": 45,
+   "sa": "नित्ययुक्तो मुनिः श्रेष्ठो मद्भक्तश्च समाहितः ।\nज्ञानयोगरतो योगी मम सायुज्यमाप्नुयात् ॥",
+   "hi": "नित्य युक्त, श्रेष्ठ, एकाग्र, ज्ञान-योग में लगा मेरा भक्त मुनि योगी मेरा सायुज्य पाता है।",
+   "en": "A sage who is ever disciplined, excellent, focused, devoted to me and given to the yoga of knowledge, a yogi, attains union with me."
+  },
+  {
+   "n": 46,
+   "sa": "अथाविरक्तचित्ता ये वर्णिनो मदुपाश्रिताः ।\nज्ञानचर्या क्रियास्वेव तेऽधिकुर्युस्तदर्हकाः ॥",
+   "hi": "और जो वर्ण वाले मेरे आश्रित हैं पर जिनका चित्त विरक्त नहीं, वे उसके योग्य होकर ज्ञान, चर्या और क्रिया में ही अधिकार रखें।",
+   "en": "And those within the classes who rely on me but whose minds are not yet detached should, as befits them, engage in knowledge, conduct and ritual."
+  },
+  {
+   "n": 47,
+   "sa": "द्विधा मत्पूजनं ज्ञेयं बाह्यमाभ्यन्तरं तथा ।\nवाङ्मनःकायभेदाच्च त्रिधा मद्भजनं विदुः ॥",
+   "hi": "मेरा पूजन दो प्रकार का जानना चाहिए, बाहरी और भीतरी; और वाणी, मन और शरीर के भेद से मेरा भजन तीन प्रकार का जानते हैं।",
+   "en": "My worship should be known as twofold, outer and inner; and my adoration is known as threefold, by speech, mind and body."
+  },
+  {
+   "n": 48,
+   "sa": "तपः कर्म जपो ध्यानं ज्ञानं वेत्यनुपूर्वशः ।\nपञ्चधा कथ्यते सद्भिस्तदेव भजनं पुनः ॥",
+   "hi": "तप, कर्म, जप, ध्यान और ज्ञान, इस क्रम से सज्जन वही भजन फिर पाँच प्रकार का कहते हैं।",
+   "en": "Austerity, ritual, recitation, meditation and knowledge: in this order the good speak of the same adoration again as fivefold."
+  },
+  {
+   "n": 49,
+   "sa": "अन्यात्मविदितं बाह्यमस्मदभ्यर्चनादिकम् ।\nतदेव तु स्वसंवेद्यमाभ्यन्तरमुदाहृतम् ॥",
+   "hi": "दूसरों को ज्ञात होने वाली मेरी अर्चना आदि बाहरी है; वही जो (केवल) अपने को ज्ञात हो, भीतरी कही गई है।",
+   "en": "My worship and the like, known to others, is outer; the same, known only to oneself, is called inner."
+  },
+  {
+   "n": 50,
+   "sa": "मनोमत्प्रवणं चित्तं न मनोमात्रमुच्यते ।\nमन्नामनिरता वाणी वाङ्मता खलु नेतरा ॥",
+   "hi": "मुझमें झुका हुआ चित्त ही मन कहलाता है, केवल मन नहीं; मेरे नाम में लगी वाणी ही वाणी मानी गई है, दूसरी नहीं।",
+   "en": "The mind bent toward me is what is truly called mind, not mere mind; the voice devoted to my name is truly voice, and no other."
+  },
+  {
+   "n": 51,
+   "sa": "लिङ्गैर्मच्छासनादिष्टैस्त्रिपुण्ड्रादिभिरङ्कितः ।\nममोपचारनिरतः कायः कायो न चेतरः ॥",
+   "hi": "मेरे शासन से बताए गए त्रिपुंड्र आदि चिह्नों से अंकित, मेरी सेवा में लगा शरीर ही शरीर है, दूसरा नहीं।",
+   "en": "The body marked with the signs my teaching prescribes, the triple line and the rest, and devoted to serving me, is truly body, and no other."
+  },
+  {
+   "n": 52,
+   "sa": "मदर्चा कर्म विज्ञेयं बाह्ये यागादिनोच्यते ।\nमदर्थे देहसंशोषस्तपः कृच्छ्रादि नो मतम् ॥",
+   "hi": "मेरी अर्चा को कर्म जानना चाहिए, बाहर यज्ञ आदि को (कर्म) नहीं कहा जाता; मेरे लिए शरीर सुखाना तप है, कृच्छ्र आदि (तप) नहीं माने गए।",
+   "en": "My worship is to be known as ritual; outward sacrifices and the like are not called so; wasting the body for my sake is austerity, not the Krichchhra penance and the like."
+  },
+  {
+   "n": 53,
+   "sa": "जपः पञ्चाक्षराभ्यासः प्रणवाभ्यास एव च ।\nरुद्राध्यायादिकाभ्यासो न वेदाध्ययनादिकम् ॥",
+   "hi": "पंचाक्षर का अभ्यास, प्रणव का अभ्यास और रुद्राध्याय आदि का अभ्यास जप है, वेद-अध्ययन आदि नहीं।",
+   "en": "Recitation is the practice of the five syllables, of Om and of the Rudra hymn and the like, not the study of the Veda and the rest."
+  },
+  {
+   "n": 54,
+   "sa": "ध्यानं मद्रूपचिन्ताद्यं नात्माद्यर्थसमाधयः ।\nममागमार्थविज्ञानं ज्ञानं नान्यार्थवेदनम् ॥",
+   "hi": "मेरे रूप का चिंतन आदि ध्यान है, आत्मा आदि विषयों की समाधियाँ नहीं; मेरे आगमों के अर्थ का विज्ञान ज्ञान है, दूसरे विषयों का ज्ञान नहीं।",
+   "en": "Meditation is thinking on my form and the like, not absorptions on the self and other topics; knowledge is understanding the meaning of my Agamas, not the knowing of other things."
+  },
+  {
+   "n": 55,
+   "sa": "बाह्ये वाभ्यन्तरे वाथ यत्र स्यान्मनसो रतिः ।\nप्राग्वासनावशाद्देवि तत्त्वनिष्ठां समाचरेत् ॥",
+   "hi": "हे देवी, पिछली वासना के वश से बाहरी या भीतरी, जहाँ भी मन की रुचि हो, (वहाँ) तत्त्व में निष्ठा का आचरण करे।",
+   "en": "Goddess, wherever the mind is drawn by past tendencies, to the outer or the inner, there one should practise steadfastness in the truth."
+  },
+  {
+   "n": 56,
+   "sa": "बाह्यादाभ्यन्तरं श्रेष्ठं भवेच्छतगुणाधिकम् ।\nअसङ्करत्वाद्दोषाणां दृष्टानामप्यसम्भवात् ॥",
+   "hi": "बाहरी से भीतरी (पूजा) सौ गुना श्रेष्ठ है, क्योंकि (उसमें) दोषों का मिश्रण नहीं, और देखे गए (दोषों) की भी संभावना नहीं।",
+   "en": "Inner worship is a hundred times better than outer, since faults do not mingle with it and even visible faults cannot arise."
+  },
+  {
+   "n": 57,
+   "sa": "शौचमाभ्यन्तरं विद्यान्न बाह्यं शौचमुच्यते ।\nअन्तः शौचविमुक्तात्मा शुचिरप्यशुचिर्यतः ॥",
+   "hi": "भीतरी पवित्रता को (पवित्रता) जानना चाहिए, बाहरी पवित्रता को नहीं कहा जाता; क्योंकि भीतरी पवित्रता से रहित पवित्र भी अपवित्र है।",
+   "en": "Inner purity should be known as purity; outer purity is not called so, for one without inner purity is impure even when clean."
+  },
+  {
+   "n": 58,
+   "sa": "बाह्यमाभ्यंर्तरं चैव भजनं भवपूर्वकम् ।\nन भावरहितं देवि विप्रलम्भैककारणम् ॥",
+   "hi": "हे देवी, बाहरी और भीतरी भजन भाव-पूर्वक (हो); भाव से रहित (भजन) केवल धोखे का कारण है।",
+   "en": "Goddess, worship outer and inner should be full of feeling; worship without feeling is nothing but deception."
+  },
+  {
+   "n": 59,
+   "sa": "कृतकृत्यस्य पूतस्य मम किं क्रियते नरैः ।\nबहिर्वाभ्यन्तरं वाथ मया भावो हि गृह्यते ॥",
+   "hi": "कृतकृत्य और पवित्र मेरा मनुष्य क्या कर सकते हैं? बाहर या भीतर, मैं तो भाव ही ग्रहण करता हूँ।",
+   "en": "What can people do for me, who am complete and pure? Outer or inner, it is the feeling that I accept."
+  },
+  {
+   "n": 60,
+   "sa": "भावैकात्मा क्रिया देवि मम धर्मः सनातनः ।\nमनसा कर्मणा वाचा ह्यनपेक्ष्य फलं क्वचित् ॥",
+   "hi": "हे देवी, भाव ही जिसकी आत्मा है, ऐसी क्रिया, मन, कर्म और वाणी से कहीं भी फल की अपेक्षा न करके, मेरा सनातन धर्म है।",
+   "en": "Goddess, action whose very soul is feeling, in mind, deed and word, without ever looking for a fruit, is my eternal dharma."
+  },
+  {
+   "n": 61,
+   "sa": "फलोद्देशेन देवेशि लघुर्मम समाश्रयः ।\nफलार्थी तदभावे मां परित्यक्तुं क्षमो यतः ॥",
+   "hi": "हे देवेशी, फल के उद्देश्य से मेरा आश्रय हल्का है, क्योंकि फल चाहने वाला उसके न मिलने पर मुझे छोड़ सकता है।",
+   "en": "Queen of the gods, refuge in me for the sake of a fruit is slight, for one who seeks a fruit may abandon me when it does not come."
+  },
+  {
+   "n": 62,
+   "sa": "फलार्थिनोऽपि यस्यैव मयि चित्तं प्रतिष्ठितम् ।\nभावानुरूपफलदस्तस्याप्यहमनिन्दिते ॥",
+   "hi": "हे अनिंदिते, फल चाहने वाले का भी यदि चित्त मुझमें स्थित है, तो उसके लिए भी मैं भाव के अनुरूप फल देने वाला हूँ।",
+   "en": "Blameless one, if even a seeker of fruits has his mind set on me, I give him fruit to match his feeling."
+  },
+  {
+   "n": 63,
+   "sa": "फलानपेक्षया येषां मनो मत्प्रवणं भवेत् ।\nप्रार्थयेयुः फलं पश्चाद्भक्तास्तेऽपि मम प्रियाः ॥",
+   "hi": "फल की अपेक्षा के बिना जिनका मन मुझमें झुका है, (वे) बाद में फल माँगें, तो भी वे भक्त मुझे प्रिय हैं।",
+   "en": "Those whose minds turn to me without looking for a fruit are dear to me as devotees, even if they ask for a fruit later."
+  },
+  {
+   "n": 64,
+   "sa": "प्राक् संस्कारवशादेव ये विचिन्त्य फलाफले ।\nविवशा मां प्रपद्यन्ते मम प्रियतमा मताः ॥",
+   "hi": "जो पिछले संस्कारों के वश से ही फल और अफल का विचार करके विवश होकर मेरी शरण आते हैं, वे मुझे सबसे प्रिय माने गए हैं।",
+   "en": "Those who, driven by past impressions, having weighed gain and loss, come to me helplessly for refuge are held to be dearest to me."
+  },
+  {
+   "n": 65,
+   "sa": "मल्लाभान्न परो लाभस्तेषामस्ति यथातथम् ।\nममापि लाभस्तल्लाभान्नापरः परमेश्वरि ॥",
+   "hi": "सच में, उनके लिए मुझे पाने से बड़ा कोई लाभ नहीं; हे परमेश्वरी, मेरे लिए भी उन्हें पाने से बड़ा कोई लाभ नहीं।",
+   "en": "Truly there is no greater gain for them than gaining me; and for me too, Supreme Lady, there is no greater gain than gaining them."
+  },
+  {
+   "n": 66,
+   "sa": "मदनुग्रहतस्तेषां भावो मयि समर्पितः ।\nफलं परमनिर्वाणं प्रयच्छति बलादिव ॥",
+   "hi": "मेरे अनुग्रह से उनका मुझमें समर्पित भाव मानो बलपूर्वक परम निर्वाण रूपी फल देता है।",
+   "en": "By my grace their feeling, given over to me, yields as if by force the fruit of supreme release."
+  },
+  {
+   "n": 67,
+   "sa": "महात्मनामनन्यानां मयि संन्यस्तचेतसाम् ।\nअष्टधा लक्षणं प्राहुर्मम धर्माधिकारिणाम् ॥",
+   "hi": "मुझमें अनन्य, मुझमें चित्त अर्पित करने वाले, मेरे धर्म के अधिकारी महात्माओं के आठ प्रकार के लक्षण कहे गए हैं:",
+   "en": "Eight signs are named for the great-souled ones, wholly devoted, their hearts given to me, who are fit for my dharma:"
+  },
+  {
+   "n": 68,
+   "sa": "मद्भक्तजनवात्सल्यं पूजायां चानुमोदनम् ।\nस्वयमभ्यर्चनं चैव मदर्थे चाङ्गचेष्टितम् ॥",
+   "hi": "मेरे भक्तों से स्नेह, पूजा में अनुमोदन, स्वयं अर्चना, और मेरे लिए अंगों की चेष्टा,",
+   "en": "love for my devotees, delight in my worship, worshipping me oneself, and bodily effort for my sake,"
+  },
+  {
+   "n": 69,
+   "sa": "मत्कथाश्रवणे भक्तिः स्वरनेत्राङ्गविक्रियाः ।\nममानुस्मरणं नित्यं यश्च मामुपजीवति ॥",
+   "hi": "मेरी कथा सुनने में भक्ति, स्वर, नेत्र और अंगों में विकार, मेरा नित्य स्मरण, और जो मुझ पर ही जीता है।",
+   "en": "devotion to hearing my stories, changes of voice, eyes and limbs, constant remembrance of me, and living for me alone."
+  },
+  {
+   "n": 70,
+   "sa": "एवमष्टविधं चिह्नं यस्मिन् म्लेच्छेऽपि वर्तते ।\nस विप्रेन्द्रो मुनिः श्रीमान् स यतिः स च पण्डितः ॥",
+   "hi": "इस प्रकार के आठ चिह्न जिस म्लेच्छ में भी हों, वह श्रेष्ठ ब्राह्मण, मुनि, श्रीमान, यति और पंडित है।",
+   "en": "One in whom these eight signs are found, even a foreigner, is a great Brahmin, a sage, a glorious one, an ascetic and a scholar."
+  },
+  {
+   "n": 71,
+   "sa": "न मे प्रियश्चतुर्वेदी मद्भक्तो श्वपचोऽपि यः ।\nतस्मै देयं ततो ग्राह्यं स च पूज्यो यथा ह्यहम् ॥",
+   "hi": "चारों वेद जानने वाला (भी) मुझे प्रिय नहीं, (यदि भक्त नहीं); और जो श्वपच भी मेरा भक्त है, उसे देना चाहिए, उससे लेना चाहिए, और वह मेरी तरह पूज्य है।",
+   "en": "A knower of the four Vedas is not dear to me without devotion; and a devotee of mine, even one born among outcastes, is one to give to and receive from, and to honour as I am honoured."
+  },
+  {
+   "n": 72,
+   "sa": "पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति ।\nतस्याहं न प्रणश्यामि स च मे न प्रणश्यति ॥",
+   "hi": "जो मुझे भक्ति से पत्ता, फूल, फल या जल देता है, उससे मैं दूर नहीं होता, और वह मुझसे दूर नहीं होता।",
+   "en": "One who offers me with devotion a leaf, a flower, a fruit or water: I am never lost to him, nor is he ever lost to me."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
