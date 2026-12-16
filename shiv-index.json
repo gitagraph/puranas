@@ -3175,30 +3175,30 @@
     {
      "n": 17,
      "sa": "शिवदीक्षाविधानवर्णनम्",
-     "title_hi": "शिवदीक्षाविधानवर्णनम्",
-     "title_en": "शिवदीक्षाविधानवर्णनम्",
-     "ready": false
+     "title_hi": "शिव-दीक्षा की विधि",
+     "title_en": "The Rite of Shiva Initiation",
+     "ready": true
     },
     {
      "n": 18,
      "sa": "षडध्वशुद्ध्यादिकथनम्",
-     "title_hi": "षडध्वशुद्ध्यादिकथनम्",
-     "title_en": "षडध्वशुद्ध्यादिकथनम्",
-     "ready": false
+     "title_hi": "छह अध्वों की शुद्धि",
+     "title_en": "Purifying the Six Paths",
+     "ready": true
     },
     {
      "n": 19,
      "sa": "साधकसंस्कारमन्त्रमाहात्म्यम्",
-     "title_hi": "साधकसंस्कारमन्त्रमाहात्म्यम्",
-     "title_en": "साधकसंस्कारमन्त्रमाहात्म्यम्",
-     "ready": false
+     "title_hi": "साधक-संस्कार और मंत्र-साधना",
+     "title_en": "The Practitioner's Sacrament and Mantra Practice",
+     "ready": true
     },
     {
      "n": 20,
      "sa": "विशेषादिसंस्कृतिः",
-     "title_hi": "विशेषादिसंस्कृतिः",
-     "title_en": "विशेषादिसंस्कृतिः",
-     "ready": false
+     "title_hi": "आचार्य-अभिषेक और दूसरे संस्कार",
+     "title_en": "Consecration as Preceptor and Other Sacraments",
+     "ready": true
     },
     {
      "n": 21,
