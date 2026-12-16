@@ -1,0 +1,393 @@
+{
+ "chapter": 18,
+ "title_sa": "सतीदेहत्यागः",
+ "title_hi": "सती का देह-त्याग",
+ "title_en": "Sati Gives Up Her Body",
+ "summary_hi": "ऋषि पूछते हैं कि दक्ष-पुत्री सती ने देह क्यों छोड़ी, दक्ष ने रुद्र की निंदा क्यों की, और दक्ष फिर कैसे जन्मे। वायु बताते हैं कि एक बार हिमालय के शिखर पर देवता शिव के दर्शन को गए, और शिव और देवी ने अपनी गरिमा के कारण आए हुए दक्ष का विशेष सम्मान नहीं किया; उनका परम भाव न जानते हुए दक्ष के मन में बैर उत्पन्न हुआ। यज्ञ में उन्होंने शिव को नहीं बुलाया और दूसरे सब दामादों का सम्मान किया। नारद से सुनकर सती शिव से अनुमति लेकर दिव्य विमान में सखियों और गणों के साथ पिता के घर गईं, जहाँ दक्ष ने उनका अपमान किया। सती ने कहा कि ब्रह्मा से पिशाच तक जिनकी आज्ञा में हैं, उनकी पूजा नहीं हुई; दक्ष ने शिव को तामसी और जड़ कहा। सती ने दक्ष को दंड और कुल-नाश की चेतावनी दी, और वह शरीर छोड़कर हिमालय के पास चली गईं, जिन्होंने उनके लिए तप किया था, और उन्हें अपना पिता बनाया। मंत्र लुप्त हो गए और यज्ञ नष्ट हुआ; शिव ने दक्ष को शाप दिया कि वह चाक्षुष मन्वंतर में मनुष्य राजा, प्रचेताओं के पुत्र के रूप में जन्मेगा, और वहाँ भी उसके यज्ञ में विघ्न होगा।",
+ "summary_en": "The seers ask why Sati, Daksha's daughter, gave up her body, why Daksha reviled Rudra, and how Daksha was born again. Vayu tells how once the gods went to see Shiva on a peak of the Himalaya, and Shiva and the Goddess, in their greatness, paid Daksha no special honour when he arrived; not knowing their supreme nature, Daksha conceived enmity. He did not invite Shiva to his sacrifice and honoured all his other sons-in-law. Hearing of it from Narada, Sati took Shiva's leave and went to her father's house in a divine chariot with her companions and Shiva's hosts, where Daksha slighted her. Sati said the god whom all from Brahma to the pishachas obey had not been honoured; Daksha called Shiva dull and dark. Sati warned Daksha of punishment and the ruin of his line, gave up that body and went to Himavat, who had performed austerities for her sake, and made him her father. The mantras vanished and the sacrifice was ruined; Shiva cursed Daksha to be born a human king, son of the Prachetases, in the age of the Manu Chakshusha, where too his sacrifice would be obstructed.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "देवी दक्षस्य तनया त्यक्त्वा दाक्षायणीं तनुम् ।\nकथं हिमवतः पुत्री मेनायामभवत्पुरा ॥",
+   "hi": "दक्ष की पुत्री देवी दाक्षायणी शरीर छोड़कर पहले मेना में हिमवान की पुत्री कैसे हुईं?",
+   "en": "How did the Goddess, Daksha's daughter, give up her body as Daksha's child and long ago become the daughter of Himavat by Mena?",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The seers said"
+  },
+  {
+   "n": 2,
+   "sa": "कथं च निन्दितो रुद्रो दक्षेण च महात्मना ।\nनिमित्तमपि किं तत्र येन स्यान्निन्दितो भवः ॥",
+   "hi": "और महात्मा दक्ष ने रुद्र की निंदा कैसे की, और उसमें क्या कारण था जिससे भव की निंदा हुई?",
+   "en": "And how did the great Daksha revile Rudra, and what was the cause for which Bhava was reviled?"
+  },
+  {
+   "n": 3,
+   "sa": "उत्पन्नश्च कथं दक्षो ह्यभिशापाद्भवस्य तु ।\nचाक्षुषस्यान्तरे पूर्वं मनोः प्रब्रूहि मारुत ॥",
+   "hi": "और भव के शाप से दक्ष पहले चाक्षुष मनु के मन्वंतर में कैसे उत्पन्न हुए? हे मारुत, बताइए।",
+   "en": "And how was Daksha born, through Bhava's curse, in the earlier age of the Manu Chakshusha? Tell us, Maruta."
+  },
+  {
+   "n": 4,
+   "sa": "श‍ृण्वन्तु कथयिष्यामि दक्षस्य लघुचेतसः ।\nवृत्तं पापात् प्रमादाच्च विश्वामरविदूषणम् ॥",
+   "hi": "सुनिए, मैं छोटे मन वाले दक्ष का वृत्तांत कहूँगा, जो पाप और प्रमाद से विश्व के देवताओं की निंदा करने वाला था।",
+   "en": "Listen; I shall tell the story of small-minded Daksha, who through sin and heedlessness reviled the god of all the gods.",
+   "speaker_sa": "वायुरुवाच",
+   "speaker_hi": "वायु ने कहा",
+   "speaker_en": "Vayu said"
+  },
+  {
+   "n": 5,
+   "sa": "पुरा सुरासुराः सर्वे सिद्धाश्च परमर्षयः ।\nकदाचिद् द्रष्टुमीशानं हिमवच्छिखरं ययुः ॥",
+   "hi": "पहले एक बार सब देवता, असुर, सिद्ध और परम ऋषि ईशान के दर्शन के लिए हिमालय के शिखर पर गए।",
+   "en": "Long ago all the gods, asuras, perfected ones and great seers once went to a peak of the Himalaya to see the Lord."
+  },
+  {
+   "n": 6,
+   "sa": "तदा देवश्च देवी च दिव्यासनगतावुभौ ।\nदर्शनं ददतुस्तेषां देवादीनां द्विजोत्तमाः ॥",
+   "hi": "हे श्रेष्ठ द्विजो, तब दिव्य आसनों पर बैठे देव और देवी दोनों ने उन देवताओं आदि को दर्शन दिया।",
+   "en": "Then, best of the twice-born, the God and the Goddess, both seated on divine thrones, gave audience to the gods and the rest."
+  },
+  {
+   "n": 7,
+   "sa": "तदानीमेव दक्षोऽपि गतस्तत्र सहामरैः ।\nजामातरं हरं द्रष्टुं देवीं चात्मसुतां सतीम् ॥",
+   "hi": "उसी समय दक्ष भी देवताओं के साथ अपने दामाद हर और अपनी पुत्री देवी सती को देखने वहाँ गए।",
+   "en": "At that very time Daksha too went there with the gods to see his son-in-law Hara and his own daughter, the Goddess Sati."
+  },
+  {
+   "n": 8,
+   "sa": "तदात्मगौरवाद्देवो देव्या दक्षे समागते ।\nदेवादिभ्यो विशेषेण न कदाचिदभूत्स्मृतिः ॥",
+   "hi": "तब दक्ष के आने पर अपनी गरिमा के कारण देव और देवी को देवताओं आदि से अधिक (उनका) कोई विशेष ध्यान नहीं हुआ।",
+   "en": "When Daksha arrived, the God and the Goddess, in their own greatness, gave him no more special notice than the gods and the others."
+  },
+  {
+   "n": 9,
+   "sa": "तस्य तस्याः परं भावमज्ञातुश्चापि केवलम् ।\nपुत्रीत्येवं विमूढस्य तस्यां वैरमजायत ॥",
+   "hi": "उनके परम भाव को न जानने वाले, केवल \"(यह मेरी) पुत्री है\" ऐसे मोहित उस (दक्ष) के मन में उनके प्रति बैर उत्पन्न हुआ।",
+   "en": "Not knowing her supreme nature and deluded by the thought \"she is merely my daughter\", he conceived enmity toward her."
+  },
+  {
+   "n": 10,
+   "sa": "ततस्तेनैव वैरेण विधिना च प्रचोदितः ।\nनाजुहाव भवं दक्षो दीक्षितस्तामपि द्विषन् ॥",
+   "hi": "फिर उसी बैर से और विधि (भाग्य) से प्रेरित दक्ष ने दीक्षित होकर भव को नहीं बुलाया, और उन (सती) से भी द्वेष किया।",
+   "en": "Then, driven by that enmity and by fate, Daksha, when consecrated for his sacrifice, did not invite Bhava, and hated her too."
+  },
+  {
+   "n": 11,
+   "sa": "अन्याञ्जामातरः सर्वानाहूय स यथाक्रमम् ।\nशतशः पुष्कलामर्चाञ्चकार च पृथक् पृथक् ॥",
+   "hi": "दूसरे सब दामादों को क्रम से बुलाकर उसने अलग-अलग सैकड़ों प्रकार से भरपूर पूजा की।",
+   "en": "He invited all his other sons-in-law in order and honoured each of them lavishly in a hundred ways."
+  },
+  {
+   "n": 12,
+   "sa": "तथा तान्सङ्गतान् श्रुत्वा नारदस्य मुखात्तदा ।\nययौ रुद्राय रुद्राणी विज्ञाप्य भवनं पितुः ॥",
+   "hi": "तब नारद के मुख से उन्हें इकट्ठा हुआ सुनकर रुद्राणी रुद्र को बताकर पिता के घर गईं।",
+   "en": "Then, hearing from Narada that they had gathered there, Rudrani told Rudra and went to her father's house."
+  },
+  {
+   "n": 13,
+   "sa": "अथ सन्निहितं दिव्यं विमानं विश्वतोमुखम् ।\nलक्षणाढ्यं सुखारोहमतिमात्रं मनोहरम् ॥",
+   "hi": "फिर पास में स्थित दिव्य, सब ओर मुख वाले, लक्षणों से भरे, सुख से चढ़ने योग्य, अत्यंत मनोहर विमान,",
+   "en": "Then a divine chariot drew near, facing every way, rich in auspicious marks, easy to mount and lovely beyond measure,"
+  },
+  {
+   "n": 14,
+   "sa": "तप्तजाम्बूनदप्रख्यं चित्ररत्नपरिष्कृतम् ।\nमुक्तामयवितानाग्न्यं स्रग्दामसमलङ्कृतम् ॥",
+   "hi": "तपे सोने जैसे, विचित्र रत्नों से सजे, मोतियों के उत्तम चँदोवे वाले, मालाओं से अलंकृत,",
+   "en": "bright as refined gold, set with many-coloured gems, with a fine canopy of pearls, adorned with garlands,"
+  },
+  {
+   "n": 15,
+   "sa": "तप्तकञ्चननिर्व्यूहं रत्नस्तम्भशतावृतम् ।\nवज्रकल्पितसोपानं विद्रुमस्तम्भतोरणम् ॥",
+   "hi": "तपे सोने के छज्जों वाले, सैकड़ों रत्न-स्तंभों से घिरे, हीरे की सीढ़ियों वाले, मूँगे के स्तंभों के तोरणों वाले,",
+   "en": "with turrets of refined gold, surrounded by a hundred jewelled pillars, with steps of diamond and archways on coral pillars,"
+  },
+  {
+   "n": 16,
+   "sa": "पुष्पपट्टपरिस्तीर्णं चित्ररत्नमहासनम् ।\nवज्रजालकिरच्छिद्रमच्छिद्रमणिकुट्टिमम् ॥",
+   "hi": "फूलों के वस्त्र बिछे, विचित्र रत्नों के बड़े आसन वाले, हीरे की जालियों से किरणें बिखेरते छेदों वाले, बिना छेद के मणियों के फ़र्श वाले,",
+   "en": "spread with cloths of flowers, with a great seat of many-coloured gems, latticed windows of diamond scattering light, and floors of seamless gems,"
+  },
+  {
+   "n": 17,
+   "sa": "मणिदण्डमनोज्ञेन महावृषभलक्ष्मणा ।\nअलङ्कृतपुरोभागमभ्रशुभ्रेण केतुना ॥",
+   "hi": "मणि के डंडे से मनोहर, बड़े बैल के चिह्न वाली, बादल जैसी श्वेत ध्वजा से अलंकृत अगले भाग वाले,",
+   "en": "its front adorned with a banner white as a cloud, bearing the emblem of a great bull, lovely on its jewelled staff,"
+  },
+  {
+   "n": 18,
+   "sa": "रत्नकञ्चुकगुप्ताङ्गैश्चित्रवेत्रैकपाणिभिः ।\nअधिष्ठितमहाद्वारमप्रधृष्यैर्गणेश्वरैः ॥",
+   "hi": "रत्नों के कवच से ढके अंगों वाले, हाथ में विचित्र छड़ी लिए, अजेय गणेश्वरों से अधिष्ठित महाद्वार वाले,",
+   "en": "its great door guarded by invincible lords of Shiva's hosts, their bodies clad in jewelled armour, each holding a painted staff,"
+  },
+  {
+   "n": 19,
+   "sa": "मृदङ्गतालगीतादिवेणुवीणाविशारदैः ।\nविदग्धवेषभूषैश्च बहुभिः स्त्रीजनैर्वृतम् ॥",
+   "hi": "मृदंग, ताल, गीत, बाँसुरी और वीणा में निपुण, सुरुचिपूर्ण वेश-भूषा वाली बहुत-सी स्त्रियों से घिरे (विमान) पर,",
+   "en": "and surrounded by many women of elegant dress and ornament, skilled with drum, cymbal, song, flute and vina:"
+  },
+  {
+   "n": 20,
+   "sa": "आरुरोह महादेवी सह प्रियसखीजनैः ।\nचामारव्यजने तस्या वज्रदण्डमनोहरे ॥",
+   "hi": "महादेवी अपनी प्रिय सखियों के साथ चढ़ीं; उनके हीरे के डंडों से मनोहर चँवर और पंखे",
+   "en": "that chariot the great Goddess mounted with her dear companions; two fly-whisks and fans lovely with diamond handles"
+  },
+  {
+   "n": 21,
+   "sa": "गृहीत्वा रुद्रकन्ये द्वे विवीजतुरुभे शुभे ।\nतदा चामरयोर्मध्ये देव्या वदनमाबभौ ॥",
+   "hi": "लेकर दो शुभ रुद्र-कन्याएँ हवा करने लगीं; तब चँवरों के बीच देवी का मुख ऐसे चमका,",
+   "en": "were held by two fair maidens of Rudra, who fanned her; then between the whisks the Goddess's face shone"
+  },
+  {
+   "n": 22,
+   "sa": "अन्योऽन्यं युध्यतोर्मध्ये हंसयोरिव पङ्कजम् ।\nछत्रं शशिनिभं तस्याश्चूडोपरि सुमालिनी ॥",
+   "hi": "जैसे एक-दूसरे से लड़ते दो हंसों के बीच कमल। प्रेम से भरी सुमालिनी ने उनके सिर के ऊपर चंद्रमा जैसा,",
+   "en": "like a lotus between two swans fighting each other. Sumalini, full of love, held over her head an umbrella like the moon,"
+  },
+  {
+   "n": 23,
+   "sa": "धृतमुक्तापरिक्षिप्तं बभार प्रेमनिर्भरा ।\nतच्छत्रमुज्ज्वलं देव्या रुरुचे वदनोपरि ॥",
+   "hi": "मोतियों से घिरा छत्र धारण किया; देवी के मुख के ऊपर वह उज्ज्वल छत्र ऐसे शोभित हुआ,",
+   "en": "fringed with pearls; that shining umbrella above the Goddess's face was lovely"
+  },
+  {
+   "n": 24,
+   "sa": "उपर्यमृतभाण्डस्य मण्डलं शशिनो यथा ।\nअथ चाग्रे समासीना सुस्मितास्या शुभावती ॥",
+   "hi": "जैसे अमृत के पात्र के ऊपर चंद्रमा का मंडल। और आगे बैठी, सुंदर मुस्कान वाली शुभावती ने",
+   "en": "like the moon's disc above a vessel of nectar. And Shubhavati, seated in front with a lovely smile,"
+  },
+  {
+   "n": 25,
+   "sa": "अक्षद्यूतविनोदेन रमयामास वै सतीम् ।\nसुयशाः पादुके देव्याः शुभे रत्नपरिष्कृते ॥",
+   "hi": "पासों के खेल के विनोद से सती को प्रसन्न किया। सुयशा ने देवी की रत्नों से सजी शुभ पादुकाएँ",
+   "en": "delighted Sati with a game of dice. Suyasha held the Goddess's fine jewelled sandals"
+  },
+  {
+   "n": 26,
+   "sa": "स्तनयोरन्तरे कृत्वा तदा देवीमसेवत ।\nअन्या काञ्चनचार्वङ्गी दीप्तं जग्राह दर्पणम् ॥",
+   "hi": "स्तनों के बीच रखकर तब देवी की सेवा की; सोने जैसे सुंदर अंगों वाली दूसरी ने चमकता दर्पण लिया,",
+   "en": "against her breast and so served the Goddess; another, with lovely golden limbs, held a shining mirror,"
+  },
+  {
+   "n": 27,
+   "sa": "अपरा तालवृन्तं च परा ताम्बूलपेटिकाम् ।\nकाचित्क्रीडाशुकं चारु करेऽकुरुत भामिनी ॥",
+   "hi": "दूसरी ने ताड़ का पंखा, और दूसरी ने ताम्बूल की पेटी; किसी सुंदरी ने हाथ में सुंदर क्रीड़ा-तोता लिया,",
+   "en": "another a palm-leaf fan, and another a betel box; one lovely woman held a pretty pet parrot in her hand,"
+  },
+  {
+   "n": 28,
+   "sa": "काचित्तु सुमनोज्ञानि पुष्पाणि सुरभीणि च ।\nकाचिदाभरणाधारं बभार कमलेक्षणा ॥",
+   "hi": "किसी ने अत्यंत मनोहर और सुगंधित फूल, किसी कमल-नयनी ने आभूषणों का पात्र धारण किया,",
+   "en": "one carried charming fragrant flowers, and one lotus-eyed woman held a tray of ornaments,"
+  },
+  {
+   "n": 29,
+   "sa": "काचिच्च पुनरालेपं सुप्रसूनं शुभाञ्जनम् ।\nअन्याश्च सदृशास्तास्ता यथास्वमुचितक्रियाः ॥",
+   "hi": "और किसी ने फिर लेप, सुंदर फूल और शुभ अंजन; और दूसरी समान (सखियाँ) अपने-अपने उचित कार्यों से",
+   "en": "and another again unguent, fine flowers and auspicious collyrium; and others like them, each at her proper task,"
+  },
+  {
+   "n": 30,
+   "sa": "आवृत्य तां महादेवीमसेवन्त समन्ततः ।\nअतीव शुशुभे तासामन्तरे परमेश्वरी ॥",
+   "hi": "उन महादेवी को चारों ओर से घेरकर सेवा करने लगीं; उनके बीच परमेश्वरी अत्यंत शोभित हुईं,",
+   "en": "surrounded the great Goddess on every side and served her; and in their midst the supreme Goddess shone"
+  },
+  {
+   "n": 31,
+   "sa": "तारापरिषदो मध्ये चन्द्रलेखेव शारदी ।\nततः शङ्खसमुत्थस्य नादस्य समनन्तरम् ॥",
+   "hi": "जैसे तारों की सभा के बीच शरद की चंद्रलेखा। फिर शंख से उठे नाद के तुरंत बाद",
+   "en": "like the autumn crescent in an assembly of stars. Then, just after the sound rising from a conch,"
+  },
+  {
+   "n": 32,
+   "sa": "प्रास्थानिको महानादः पटहः समताड्यत ।\nततो मधुरवाद्यानि सह तालोद्यतैः स्वनैः ॥",
+   "hi": "प्रस्थान का महानाद करने वाला नगाड़ा बजाया गया; फिर ताल पर उठे स्वरों के साथ मधुर वाद्य",
+   "en": "the great kettledrum of departure was beaten; then sweet instruments with sounds set to rhythm"
+  },
+  {
+   "n": 33,
+   "sa": "अनाहतानि सन्नेदुः काहलानां शतानि च ।\nसायुधानां गणेशानां महेशसमतेजसाम् ॥",
+   "hi": "और सैकड़ों काहल (तुरहियाँ) बिना बजाए बजने लगे। आयुध लिए, महेश के समान तेज वाले गणेश्वरों के",
+   "en": "and hundreds of trumpets sounded without being struck. Of the lords of the hosts, armed and as radiant as Mahesha,"
+  },
+  {
+   "n": 34,
+   "sa": "सहस्राणि शतान्यष्टौ तदानीं पुरतो ययुः ।\nतेषां मध्ये वृषारूढो गजारूढो यथा गुरुः ॥",
+   "hi": "आठ लाख तब आगे चले; उनके बीच बैल पर सवार, जैसे हाथी पर सवार गुरु (बृहस्पति),",
+   "en": "eight hundred thousand then went ahead; among them, riding a bull, like Brihaspati riding an elephant,"
+  },
+  {
+   "n": 35,
+   "sa": "जगाम गणपः श्रीमान् सोमनन्दीश्वरार्चितः ।\nदेवदुन्दुभयो नेदुर्दिवि दिव्यसुखा घनाः ॥",
+   "hi": "सोम और नंदीश्वर से पूजित श्रीमान गणपति चले; आकाश में दिव्य सुख देने वाली देव-दुंदुभियाँ घनघोर बजीं,",
+   "en": "went the glorious leader of the hosts, honoured by Soma and Nandishvara; in the sky the divine drums of the gods thundered, giving heavenly joy,"
+  },
+  {
+   "n": 36,
+   "sa": "ननृतुर्मुनयः सर्वे मुमुदुः सिद्धयोगिनः ।\nससृजुः पुष्पवृष्टिं च वितानोपरि वारिदाः ॥",
+   "hi": "सब मुनि नाचे, सिद्ध योगी प्रसन्न हुए, और बादलों ने चँदोवे के ऊपर फूलों की वर्षा की।",
+   "en": "all the sages danced, the perfected yogis rejoiced, and the clouds rained flowers on the canopy."
+  },
+  {
+   "n": 37,
+   "sa": "तदा देवगणैश्चान्यैः पथि सर्वत्र सङ्गताः ।\nक्षणादिव पितुर्गेहं प्रविवेश महेश्वरी ॥",
+   "hi": "तब मार्ग में सब जगह देवगणों और दूसरों से मिलती हुई महेश्वरी मानो क्षण भर में पिता के घर में प्रवेश कर गईं।",
+   "en": "Then, met everywhere along the way by the hosts of gods and others, the great Goddess entered her father's house as if in an instant."
+  },
+  {
+   "n": 38,
+   "sa": "तां दृष्ट्वा कुपितो दक्षश्चात्मनः क्षयकारणात् ।\nतस्या यवीयसीभ्योऽपि चक्रे पूजामसत्कृताम् ॥",
+   "hi": "उन्हें देखकर अपने ही विनाश के कारण क्रोधित दक्ष ने उनकी छोटी (बहनों) से भी कम, अपमानजनक पूजा की।",
+   "en": "Seeing her, Daksha, angry, though it would bring his own ruin, honoured her even less than her younger sisters, with disrespect."
+  },
+  {
+   "n": 39,
+   "sa": "तदा शशिमुखी देवी पितरं सदसि स्थितम् ।\nअम्बिका युक्तमव्यग्रमुवाचाकृपणं वचः ॥",
+   "hi": "तब चंद्रमुखी देवी अंबिका ने सभा में बैठे पिता से उचित, शांत, दीनता-रहित वचन कहे।",
+   "en": "Then the moon-faced Goddess Ambika spoke to her father, seated in the assembly, in fitting, calm and unbowed words."
+  },
+  {
+   "n": 40,
+   "sa": "ब्रह्मादयः पिशाचान्ता यस्याज्ञावशवर्तिनः ।\nस देवः साम्प्रतं तात विधिना नार्चितः किल ॥",
+   "hi": "हे तात, ब्रह्मा से पिशाचों तक जिनकी आज्ञा के वश में हैं, उन देव की अभी विधिपूर्वक पूजा नहीं की गई।",
+   "en": "Father, the god whose command all obey, from Brahma down to the pishachas, has not been duly honoured now.",
+   "speaker_sa": "देव्युवाच",
+   "speaker_hi": "देवी ने कहा",
+   "speaker_en": "The Goddess said"
+  },
+  {
+   "n": 41,
+   "sa": "तदास्तां मम ज्यायस्याः पुत्र्याः पूजां किमीदृशीम् ।\nअसत्कृतामवज्ञाय कृतवानसि गर्हितम् ॥",
+   "hi": "वह रहने दो; अपनी बड़ी पुत्री (मेरी) ऐसी अपमानजनक पूजा उपेक्षा करके तुमने क्यों की? (यह) निंदनीय किया है।",
+   "en": "Let that be; why have you, in contempt, given me, your eldest daughter, such disrespectful honour? You have done a shameful thing."
+  },
+  {
+   "n": 42,
+   "sa": "एवमुक्तोऽब्रवीदेनां दक्षः क्रोधादमर्षितः ।\nत्वत्तः श्रेष्ठा विशिष्टाश्च पूज्या बालाः सुता मम ॥",
+   "hi": "ऐसा कहे जाने पर क्रोध से असहिष्णु दक्ष ने उनसे कहा: \"मेरी छोटी पुत्रियाँ तुमसे श्रेष्ठ, विशिष्ट और पूजनीय हैं।",
+   "en": "So addressed, Daksha, unable to bear it in his anger, said to her: \"My younger daughters are better than you, more distinguished and more worthy of honour."
+  },
+  {
+   "n": 43,
+   "sa": "तासां तु ये च भर्त्तारस्ते मे बहुमता मुदा ।\nगुणैश्चाप्यधिकाः सर्वे भर्तुस्ते त्र्यम्बकादपि ॥",
+   "hi": "और उनके जो पति हैं, वे मुझे प्रसन्नता से बहुत मान्य हैं, और सब गुणों में भी तुम्हारे पति त्र्यंबक से अधिक हैं।",
+   "en": "And their husbands I hold in high regard with joy, and all of them surpass your husband, the three-eyed one, in their qualities."
+  },
+  {
+   "n": 44,
+   "sa": "स्तब्धात्मा तामसः शर्वः त्वमिमं समुपाश्रिता ।\nतेन त्वामवमन्येऽहं प्रतिकूलो हि मे भवः ॥",
+   "hi": "शर्व जड़ आत्मा वाला, तामसी है; तुमने इसका आश्रय लिया है; इसलिए मैं तुम्हारा अपमान करता हूँ, क्योंकि भव मेरे प्रतिकूल है।\"",
+   "en": "Sharva is dull of soul and dark; you have taken refuge in him; so I slight you, for Bhava is against me.\""
+  },
+  {
+   "n": 45,
+   "sa": "तथोक्ता पितरं दक्षं क्रुद्धा देवी तमब्रवीत् ।\nश‍ृण्वतामेव सर्वेषां ये यज्ञसदसि स्थिताः ॥",
+   "hi": "ऐसा कहे जाने पर क्रुद्ध देवी ने यज्ञ-सभा में बैठे सबके सुनते हुए पिता दक्ष से कहा:",
+   "en": "So addressed, the angry Goddess spoke to her father Daksha while all who sat in the sacrificial assembly listened:"
+  },
+  {
+   "n": 46,
+   "sa": "अकस्मान्मम भर्तारमजाताशेषदूषणम् ।\nवाचा दूषयसे दक्ष साक्षाल्लोकमहेश्वरम् ॥",
+   "hi": "\"हे दक्ष, बिना कारण तुम मेरे पति, साक्षात लोकों के महेश्वर की, जिनमें कोई दोष उत्पन्न नहीं हुआ, वाणी से निंदा करते हो।",
+   "en": "\"Daksha, without cause you revile in words my husband, the great Lord of the worlds himself, in whom no fault has ever arisen."
+  },
+  {
+   "n": 47,
+   "sa": "विद्याचौरो गुरुद्रोही वेदेश्वरविदूषकः ।\nत एते बहुपाप्मानः सर्वे दण्ड्या इति श्रुतिः ॥",
+   "hi": "विद्या का चोर, गुरु से द्रोह करने वाला, वेद और ईश्वर की निंदा करने वाला, ये सब बहुत पापी और दंड के योग्य हैं, ऐसी श्रुति है।",
+   "en": "The thief of knowledge, the betrayer of the teacher, the reviler of the Veda and the Lord: all these are great sinners and deserve punishment, says the Veda."
+  },
+  {
+   "n": 48,
+   "sa": "तस्मादत्युत्कटस्यास्य पापस्य सदृशो भृशम् ।\nसहसा दारुणो दण्डस्तव दैवाद्भविष्यति ॥",
+   "hi": "इसलिए इस अत्यंत उग्र पाप के अनुरूप तुम्हें भाग्य से अचानक बहुत भयानक दंड मिलेगा।",
+   "en": "Therefore a punishment terrible and sudden, fully matching this most grievous sin, will come upon you by fate."
+  },
+  {
+   "n": 49,
+   "sa": "त्वया न पूजितो यस्माद्देवदेवस्त्रियम्बकः ।\nतस्मात्तव कुलं दुष्टं नष्टमित्यवधारय ॥",
+   "hi": "क्योंकि तुमने देवों के देव त्र्यंबक की पूजा नहीं की, इसलिए समझ लो कि तुम्हारा दुष्ट कुल नष्ट हो गया।\"",
+   "en": "Since you have not honoured the God of gods, the three-eyed one, know that your wicked line is destroyed.\""
+  },
+  {
+   "n": 50,
+   "sa": "इत्युक्त्वा पितरं रुष्टा सती सन्त्यक्तसाध्वसा ।\nतदीयां च तनुं त्यक्त्वा हिमवन्तं ययौ गिरिम् ॥",
+   "hi": "पिता से ऐसा कहकर क्रुद्ध, भय-रहित सती उनका (दिया) शरीर छोड़कर हिमवान पर्वत के पास चली गईं।",
+   "en": "Having said this to her father, Sati, angry and without fear, gave up the body he had given her and went to the mountain Himavat."
+  },
+  {
+   "n": 51,
+   "sa": "स पर्वतवरः श्रीमाँल्लब्धपुण्यफलोदयः ।\nतदर्थमेव कृतवान् सुचिरं दुश्चरं तपः ॥",
+   "hi": "पुण्य के फल का उदय पाने वाले उन श्रीमान श्रेष्ठ पर्वत ने उन्हीं के लिए बहुत समय तक कठिन तप किया था।",
+   "en": "That glorious best of mountains, whose merit had come to fruit, had long performed hard austerities for her very sake."
+  },
+  {
+   "n": 52,
+   "sa": "तस्मात्तमनुगृह्णाति भूधरेश्वरमीश्वरी ।\nस्वेच्छया पितरं चक्रे स्वात्मनो योगमायया ॥",
+   "hi": "इसलिए ईश्वरी ने उन पर्वतराज पर अनुग्रह किया, और अपनी इच्छा से, अपनी योगमाया से (उन्हें) अपना पिता बनाया।",
+   "en": "So the Goddess showed grace to that king of mountains and, by her own will and her yogic Maya, made him her father."
+  },
+  {
+   "n": 53,
+   "sa": "यदा गता सती दक्षं विनिन्द्य भयविह्वलम् ।\nतदा तिरोहिता मन्त्रा विहतश्च ततोऽध्वरः ॥",
+   "hi": "जब भय से व्याकुल दक्ष की निंदा करके सती चली गईं, तब मंत्र लुप्त हो गए और फिर यज्ञ नष्ट हो गया।",
+   "en": "When Sati had gone, after condemning Daksha, who was shaken with fear, the mantras vanished and the sacrifice was ruined."
+  },
+  {
+   "n": 54,
+   "sa": "तदुपश्रुत्य गमनं देव्यास्त्रिपुरुमर्दनः ।\nदक्षाय च ऋषिभ्यश्च चुकोप च शशाप तान् ॥",
+   "hi": "देवी के जाने की बात सुनकर त्रिपुर का मर्दन करने वाले (शिव) दक्ष और ऋषियों पर क्रुद्ध हुए और उन्हें शाप दिया:",
+   "en": "Hearing that the Goddess had gone, the destroyer of the three cities grew angry with Daksha and the seers and cursed them:"
+  },
+  {
+   "n": 55,
+   "sa": "यस्मादवमता दक्षमत्कृतेऽनागसा सती ।\nपूजिताश्चेतराः सर्वाः स्वसुता भर्तृभिः सह ॥",
+   "hi": "\"हे दक्ष, क्योंकि मेरे कारण निर्दोष सती का अपमान किया गया, और दूसरी सब पुत्रियों की पतियों सहित पूजा की गई,",
+   "en": "\"Daksha, since the blameless Sati was slighted on my account, while all your other daughters were honoured with their husbands,"
+  },
+  {
+   "n": 56,
+   "sa": "वैवस्वतेऽन्तरे तस्मात्तव जामातरस्त्वमी ।\nउत्पत्स्यन्ते समं सर्वे ब्रह्मयज्ञेष्वयोनिजाः ॥",
+   "hi": "इसलिए वैवस्वत मन्वंतर में तुम्हारे ये सब दामाद ब्रह्मा के यज्ञों में एक साथ, योनि से नहीं, उत्पन्न होंगे।",
+   "en": "in the age of Vaivasvata these sons-in-law of yours will all be born together in Brahma's sacrifices, not from a womb."
+  },
+  {
+   "n": 57,
+   "sa": "भविता मानुषो राजा चाक्षुषस्य त्वमन्वये ।\nप्राचीनबर्हिषः पौत्रः पुत्रश्चापि प्रचेतसः ॥",
+   "hi": "और तुम चाक्षुष (मनु) के वंश में मनुष्य राजा होगे, प्राचीनबर्हि के पौत्र और प्रचेता के पुत्र।",
+   "en": "And you will be a human king in the line of Chakshusha, grandson of Prachinabarhis and son of the Prachetases."
+  },
+  {
+   "n": 58,
+   "sa": "अहं तत्रापि ते विघ्नमाचरिष्यामि दुर्मते ।\nधर्मार्थकामयुक्तेषु कर्मस्वपि पुनः पुनः ॥",
+   "hi": "हे दुर्बुद्धि, वहाँ भी मैं धर्म, अर्थ और काम से युक्त तुम्हारे कर्मों में बार-बार विघ्न डालूँगा।\"",
+   "en": "There too, you of wicked mind, I shall obstruct again and again your rites of dharma, wealth and desire.\""
+  },
+  {
+   "n": 59,
+   "sa": "तेनैवं व्याहृतो दक्षो रुद्रेणामिततेजसा ।\nस्वायम्भुवीं तनुं त्यक्त्वा पपात भुवि दुःखितः ॥",
+   "hi": "अपार तेज वाले रुद्र द्वारा ऐसा कहे जाने पर दक्ष स्वायंभुव शरीर छोड़कर दुखी होकर भूमि पर गिर पड़े।",
+   "en": "So addressed by Rudra of boundless radiance, Daksha gave up his body of the age of Svayambhuva and fell to the earth in sorrow."
+  },
+  {
+   "n": 60,
+   "sa": "ततः प्राचेतसो दक्षो जज्ञे वै चाक्षुषेऽन्तरे ।\nप्राचीनबर्हिषः पौत्रः पुत्रश्चैव प्रचेतसाम् ॥",
+   "hi": "फिर चाक्षुष मन्वंतर में दक्ष प्राचेतस के रूप में जन्मे, प्राचीनबर्हि के पौत्र और प्रचेताओं के पुत्र।",
+   "en": "Then, in the age of Chakshusha, Daksha was born as the son of the Prachetases, grandson of Prachinabarhis."
+  },
+  {
+   "n": 61,
+   "sa": "भृग्वादयोऽपि जाता वै मनोर्वैवस्वतस्य तु ।\nअन्तरे ब्रह्मणो यज्ञे वारुणीं बिभ्रतस्तनुम् ॥",
+   "hi": "भृगु आदि भी वैवस्वत मनु के मन्वंतर में वरुण का शरीर धारण किए ब्रह्मा के यज्ञ में उत्पन्न हुए।",
+   "en": "Bhrigu and the others too were born in the age of the Manu Vaivasvata, in the sacrifice of Brahma when he bore the form of Varuna."
+  },
+  {
+   "n": 62,
+   "sa": "तदा दक्षस्य धर्मार्थं प्रवृत्तस्य दुरात्मनः ।\nमहेशः कृतवान् विघ्नं मनौ वैवस्वते सति ॥",
+   "hi": "तब वैवस्वत मनु (के समय) में धर्म के लिए प्रवृत्त हुए दुष्ट दक्ष (के यज्ञ) में महेश ने विघ्न डाला।",
+   "en": "Then, in the time of the Manu Vaivasvata, when wicked Daksha set out on a rite of dharma, Mahesha obstructed it."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

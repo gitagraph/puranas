@@ -1,0 +1,450 @@
+{
+ "chapter": 19,
+ "title_sa": "वीरभद्रोत्पत्तिवर्णनम्",
+ "title_hi": "वीरभद्र की उत्पत्ति",
+ "title_en": "The Birth of Virabhadra",
+ "summary_hi": "वैवस्वत मन्वंतर में प्राचेतस दक्ष ने हिमालय के पास गंगाद्वार (कनखल) में अश्वमेध यज्ञ किया, जिसमें विष्णु सहित इंद्र आदि सब देवता आए, पर शिव को नहीं बुलाया गया। दधीचि ने दक्ष को चेताया कि अपूज्य की पूजा और पूज्य का अपमान पाप है, और ब्रह्मा, विष्णु और महेश के स्रष्टा शिव के बिना यज्ञ व्यर्थ है; दक्ष ने कहा कि वह ग्यारह रुद्रों के अतिरिक्त किसी महेश्वर को नहीं जानता और यज्ञ का भाग विष्णु को देगा। दधीचि ने कहा कि यह यज्ञ पूरा नहीं होगा, और चले गए। देवी की प्रेरणा से शिव ने हज़ार मुखों, नेत्रों और भुजाओं वाले भयंकर वीरभद्र को रचा, और अपने क्रोध से भद्रकाली को। शिव और देवी ने उन्हें दक्ष का यज्ञ नष्ट करने का आदेश दिया। वीरभद्र ने अपने रोम-कूपों और अंगों से करोड़ों गण रचे, जिनसे आकाश भर गया, और बैल पर सवार होकर, शंख, दुंदुभि और फूलों की वर्षा के बीच, गणों के साथ दक्ष की स्वर्णमय यज्ञशाला में प्रवेश किया।",
+ "summary_en": "In the age of Vaivasvata, Daksha son of the Prachetases performed a horse sacrifice at Gangadvara, Kankhal, near the Himalaya; Indra and all the gods came, with Vishnu, but Shiva was not invited. Dadhichi warned Daksha that honouring the unworthy and dishonouring the worthy is sin, and that a sacrifice without Shiva, the maker of Brahma, Vishnu and Mahesha, is in vain; Daksha replied that he knew no Maheshvara beyond the eleven Rudras and would give the sacrificial portion to Vishnu. Dadhichi declared the sacrifice would not be completed and left. At the Goddess's urging Shiva brought forth the terrible Virabhadra, with a thousand faces, eyes and arms, and from his anger Bhadrakali. Shiva and the Goddess commanded them to destroy Daksha's sacrifice. Virabhadra created countless attendants from the pores and limbs of his body, filling the sky, and, riding a bull amid conches, drums and showers of flowers, entered Daksha's golden sacrificial ground with his hosts.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "कथं दक्षस्य धर्मार्थं प्रवृत्तस्य दुरात्मनः ।\nमहेशः कृतवान् विघ्नमेतदिच्छाम वेदितुम् ॥",
+   "hi": "धर्म के लिए प्रवृत्त दुष्ट दक्ष (के यज्ञ) में महेश ने विघ्न कैसे डाला, यह हम जानना चाहते हैं।",
+   "en": "We wish to know how Mahesha obstructed wicked Daksha when he set out on a rite of dharma.",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The seers said"
+  },
+  {
+   "n": 2,
+   "sa": "विश्वस्य जगतो मातुरपि देव्यास्तपोबलात् ।\nपितृभावमुपागम्य मुदिते हिमवद्गिरौ ॥",
+   "hi": "विश्व-जगत की माता देवी के भी तप के बल से पिता-भाव पाकर हिमवान पर्वत के प्रसन्न होने पर,",
+   "en": "When the mountain Himavat, through the power of austerity, had become father even to the Goddess, mother of the whole world, and rejoiced,",
+   "speaker_sa": "वायुरुवाच",
+   "speaker_hi": "वायु ने कहा",
+   "speaker_en": "Vayu said"
+  },
+  {
+   "n": 3,
+   "sa": "देवेऽपि तत्कृतोद्वाहे हिमवच्छिखरालये ।\nसङ्क्रीडति तया सार्द्धं काले बहुतरे गते ॥",
+   "hi": "और देव (शिव) के भी उनसे विवाह करके हिमालय के शिखर के निवास में उनके साथ क्रीड़ा करते हुए बहुत समय बीत जाने पर,",
+   "en": "and the God, having married her, had long sported with her in his dwelling on the Himalayan peak,"
+  },
+  {
+   "n": 4,
+   "sa": "वैवस्वतेऽन्तरे प्राप्ते दक्षः प्राचेतसः स्वयम् ।\nअश्वमेधेन यज्ञेन यक्ष्यमाणोऽन्वपद्यत ॥",
+   "hi": "वैवस्वत मन्वंतर आने पर प्राचेतस दक्ष स्वयं अश्वमेध यज्ञ से यज्ञ करने को उद्यत हुए।",
+   "en": "when the age of Vaivasvata came, Daksha, son of the Prachetases, himself set about performing a horse sacrifice."
+  },
+  {
+   "n": 5,
+   "sa": "ततो हिमवतः पृष्ठे दक्षो वै यज्ञमाहरत् ।\nगङ्गाद्वारे शुभे देशे ऋषिसिद्धनिषेविते ॥",
+   "hi": "फिर दक्ष ने हिमवान के पृष्ठ पर, गंगाद्वार के शुभ स्थान पर, जो ऋषियों और सिद्धों से सेवित है, यज्ञ किया।",
+   "en": "Then Daksha held the sacrifice on the slopes of Himavat, at the holy place of Gangadvara, frequented by seers and perfected ones."
+  },
+  {
+   "n": 6,
+   "sa": "तस्य तस्मिन्मखे देवाः सर्वे शक्रपुरोगमाः ।\nगमनाय समागम्य बुद्धिमापेदिरे तदा ॥",
+   "hi": "उनके उस यज्ञ में इंद्र आदि सब देवताओं ने इकट्ठे होकर तब जाने का निश्चय किया।",
+   "en": "The gods, with Indra at their head, gathered and resolved to go to that sacrifice of his."
+  },
+  {
+   "n": 7,
+   "sa": "आदित्या वसवो रुद्राः साध्याः सह मरुद्गणैः ।\nऊष्मपाः सोमपाश्चैव आज्यपा धूमपास्तथा ॥",
+   "hi": "आदित्य, वसु, रुद्र, साध्य, मरुद्गणों सहित, ऊष्मपा, सोमपा, आज्यपा और धूमपा,",
+   "en": "The Adityas, Vasus, Rudras and Sadhyas with the hosts of Maruts, the drinkers of heat, of soma, of ghee and of smoke,"
+  },
+  {
+   "n": 8,
+   "sa": "अश्विनौ पितरश्चैव तथा चान्ये महर्षयः ।\nविष्णुना सहिताः सर्वे स्वागता यज्ञभागिनः ॥",
+   "hi": "अश्विनीकुमार, पितर, और दूसरे महर्षि, विष्णु सहित सब यज्ञ के भाग पाने वाले स्वागत-पूर्वक (आए)।",
+   "en": "the Ashvins, the ancestors and other great seers, all sharers in the sacrifice, came with Vishnu and were welcomed."
+  },
+  {
+   "n": 9,
+   "sa": "दृष्ट्वा देवकुलं सर्वमीश्वरेण विना गतम् ।\nदधीचो मन्युनाविष्टो दक्षमेवमभाषत ॥",
+   "hi": "सारे देव-कुल को ईश्वर के बिना आया देखकर क्रोध से भरे दधीचि ने दक्ष से ऐसा कहा।",
+   "en": "Seeing the whole host of gods come without the Lord, Dadhichi, filled with anger, spoke thus to Daksha."
+  },
+  {
+   "n": 10,
+   "sa": "अप्यपूज्ये चैव पूजा पूज्यानां चाप्यपूजने ।\nनरः पापमवाप्नोति महद्वै नात्र संशयः ॥",
+   "hi": "अपूज्य की पूजा करने से और पूज्यों की पूजा न करने से मनुष्य बड़ा पाप पाता है, इसमें संदेह नहीं।",
+   "en": "By honouring the unworthy and failing to honour the worthy, a person incurs great sin; there is no doubt.",
+   "speaker_sa": "दधीच उवाच",
+   "speaker_hi": "दधीचि ने कहा",
+   "speaker_en": "Dadhichi said"
+  },
+  {
+   "n": 11,
+   "sa": "असतां सम्मतिर्यत्र सतामवमतिस्तथा ।\nदण्डो देवकृतस्तत्र सद्यः पतति दारुणः ॥",
+   "hi": "जहाँ दुर्जनों का सम्मान और सज्जनों का अपमान होता है, वहाँ देवताओं द्वारा किया गया भयानक दंड तुरंत गिरता है।",
+   "en": "Where the wicked are esteemed and the good despised, a terrible punishment from the gods falls at once."
+  },
+  {
+   "n": 12,
+   "sa": "एवमुक्त्वा तु विप्रर्षिः पुनर्दक्षमभाषत ।\nपूज्यं तु पशुभर्तारं कस्मान्नार्चयसे प्रभुम् ॥",
+   "hi": "ऐसा कहकर विप्रर्षि ने फिर दक्ष से कहा: \"पूज्य, पशुओं के स्वामी प्रभु की तुम पूजा क्यों नहीं करते?\"",
+   "en": "Having said this, the Brahmin seer said again to Daksha: \"Why do you not honour the worshipful Lord, master of all creatures?\""
+  },
+  {
+   "n": 13,
+   "sa": "सन्ति मे बहवो रुद्राः शूलहस्ताः कपर्दिनः ।\nएकादशावस्थिता ये नान्यं वेद्मि महेश्वरम् ॥",
+   "hi": "मेरे पास शूल हाथ में लिए, जटाधारी बहुत-से रुद्र हैं, जो ग्यारह स्थित हैं; मैं किसी दूसरे महेश्वर को नहीं जानता।",
+   "en": "I have many Rudras, trident in hand, with matted hair, eleven of them in their places; I know no other Maheshvara.",
+   "speaker_sa": "दक्ष उवाच",
+   "speaker_hi": "दक्ष ने कहा",
+   "speaker_en": "Daksha said"
+  },
+  {
+   "n": 14,
+   "sa": "किमेभिरमरैरन्यैः पूजितैरध्वरे फलम् ।\nराजा चेदध्वरस्यास्य न रुद्रः पूज्यते त्वया ॥",
+   "hi": "यदि तुम इस यज्ञ के राजा रुद्र की पूजा नहीं करते, तो यज्ञ में पूजे गए इन दूसरे देवताओं से क्या फल?",
+   "en": "If you do not honour Rudra, the king of this sacrifice, what fruit is there in honouring these other gods at it?",
+   "speaker_sa": "दधीच उवाच",
+   "speaker_hi": "दधीचि ने कहा",
+   "speaker_en": "Dadhichi said"
+  },
+  {
+   "n": 15,
+   "sa": "ब्रह्मविष्णुमहेशानां स्रष्टा यः प्रभुरव्ययः ।\nब्रह्मादयः पिशाचान्ता यस्य कैङ्कर्यवादिनः ॥",
+   "hi": "जो ब्रह्मा, विष्णु और महेश के स्रष्टा, अविनाशी प्रभु हैं, ब्रह्मा से पिशाचों तक जिनके सेवक होने का दावा करते हैं,",
+   "en": "He who is the imperishable Lord, the maker of Brahma, Vishnu and Mahesha, whose servants all declare themselves to be, from Brahma to the pishachas,"
+  },
+  {
+   "n": 16,
+   "sa": "प्रकृतीनां परश्चैव पुरुषस्य च यः परः ।\nचिन्त्यते योगविद्वद्भिरृषिभिस्तत्त्वदर्शिभिः ॥",
+   "hi": "जो प्रकृतियों से परे और पुरुष से भी परे हैं, जिनका योग जानने वाले, तत्त्वदर्शी ऋषि चिंतन करते हैं,",
+   "en": "who is beyond the forms of nature and beyond spirit, on whom seers versed in yoga and seeing the truth meditate,"
+  },
+  {
+   "n": 17,
+   "sa": "अक्षरं परमं ब्रह्म ह्यसच्च सदसच्च यत् ।\nअनादिमध्यनिधनमप्रतर्क्यं सनातनम् ॥",
+   "hi": "अक्षर, परम ब्रह्म, असत् और सत्-असत् जो है, आदि, मध्य और अंत से रहित, अतर्क्य, सनातन,",
+   "en": "the imperishable, the supreme Brahman, who is non-being and both being and non-being, without beginning, middle or end, beyond reasoning, eternal;"
+  },
+  {
+   "n": 18,
+   "sa": "यः स्रष्टा चैव संहर्ता भर्ता चैव महेश्वरः ।\nतस्मादन्यं न पश्यामि शङ्करात्मानमध्वरे ॥",
+   "hi": "जो स्रष्टा, संहर्ता और भर्ता महेश्वर हैं, उन शंकर से अलग (किसी को) मैं यज्ञ में (पूज्य) नहीं देखता।",
+   "en": "Maheshvara, who creates, withdraws and sustains: I see no one at a sacrifice to be honoured apart from Shankara."
+  },
+  {
+   "n": 19,
+   "sa": "एतन्मखेशस्य सुवर्णपात्रे\nहविः समस्तं विधिमन्त्रपूतम् ।\nविष्णोर्नयाम्यप्रतिमस्य भागं\nप्रभोर्विभज्याहवनीयमद्य ॥",
+   "hi": "विधि और मंत्रों से पवित्र, सोने के पात्र में (रखी) यह सारी हवि, आहवनीय (अग्नि) का भाग बाँटकर, मैं आज यज्ञ के स्वामी, अनुपम प्रभु विष्णु के पास ले जाता हूँ।",
+   "en": "This whole oblation in the golden vessel, purified by rite and mantra, I shall divide today at the offering fire and carry the share to Vishnu, the matchless Lord of sacrifice.",
+   "speaker_sa": "दक्ष उवाच",
+   "speaker_hi": "दक्ष ने कहा",
+   "speaker_en": "Daksha said"
+  },
+  {
+   "n": 20,
+   "sa": "यस्मान्नाराधितो रुद्रः सर्वदेवेश्वरेश्वरः ।\nतस्माद्दक्ष तवाशेषो यज्ञोऽयं न भविष्यति ॥",
+   "hi": "हे दक्ष, क्योंकि सब देवेश्वरों के ईश्वर रुद्र की आराधना नहीं की गई, इसलिए तुम्हारा यह यज्ञ पूरा नहीं होगा।",
+   "en": "Daksha, because Rudra, Lord of all the lords of the gods, has not been worshipped, this sacrifice of yours will not be completed.",
+   "speaker_sa": "दधीच उवाच",
+   "speaker_hi": "दधीचि ने कहा",
+   "speaker_en": "Dadhichi said"
+  },
+  {
+   "n": 21,
+   "sa": "इत्युक्त्वा वचनं क्रुद्धो दधीचो मुनिसत्तमः ।\nनिर्गम्य च ततो देशाज्जगाम स्वकमाश्रमम् ॥",
+   "hi": "ऐसा वचन कहकर क्रुद्ध, श्रेष्ठ मुनि दधीचि उस स्थान से निकलकर अपने आश्रम चले गए।",
+   "en": "Having said these words, Dadhichi, best of sages, left that place in anger and went to his own hermitage."
+  },
+  {
+   "n": 22,
+   "sa": "निर्गतेऽपि मुनौ तस्मिन्देवा दक्षं न तत्यजुः ।\nअवश्यमनुभावित्वादनर्थस्य तु भाविनः ॥",
+   "hi": "मुनि के चले जाने पर भी देवताओं ने दक्ष को नहीं छोड़ा, क्योंकि होने वाला अनर्थ अवश्य होना था।",
+   "en": "Even after the sage had gone, the gods did not abandon Daksha, for the coming disaster was bound to happen."
+  },
+  {
+   "n": 23,
+   "sa": "एतस्मिन्नेव काले तु ज्ञात्वैतत्सर्वमीश्वरात् ।\nदग्धुं दक्षाध्वरं विप्रा देवी देवमचोदयत् ॥",
+   "hi": "हे विप्रो, उसी समय ईश्वर से यह सब जानकर देवी ने देव को दक्ष का यज्ञ जलाने के लिए प्रेरित किया।",
+   "en": "At that very time, Brahmins, the Goddess, learning all this from the Lord, urged the God to burn Daksha's sacrifice."
+  },
+  {
+   "n": 24,
+   "sa": "देव्या सञ्चोदितो देवो दक्षाध्वरजिघांसया ।\nससर्ज सहसा वीरं वीरभद्रं गणेश्वरम् ॥",
+   "hi": "देवी से प्रेरित देव ने दक्ष के यज्ञ को नष्ट करने की इच्छा से अचानक वीर, गणेश्वर वीरभद्र को रचा,",
+   "en": "Urged by the Goddess and wishing to destroy Daksha's sacrifice, the God suddenly brought forth the hero Virabhadra, lord of his hosts:"
+  },
+  {
+   "n": 25,
+   "sa": "सहस्रवदनं देवं सहस्रकमलेक्षणम् ।\nसहस्रमुद्गरधरं सहस्रशरपाणिकम् ॥",
+   "hi": "हज़ार मुखों वाले, हज़ार कमल-नेत्रों वाले, हज़ार मुद्गर धारण किए, हज़ार बाण हाथ में लिए देव,",
+   "en": "a god with a thousand faces and a thousand lotus eyes, bearing a thousand maces and a thousand arrows in his hands,"
+  },
+  {
+   "n": 26,
+   "sa": "शूलटङ्कगदाहस्तं दीप्तकार्मुकधारिणम् ।\nचक्रवज्रधरं घोरं चन्द्रार्द्धकृतशेखरम् ॥",
+   "hi": "शूल, टंक और गदा हाथ में लिए, चमकता धनुष धारण किए, चक्र और वज्र धारण किए, घोर, अर्धचंद्र का मुकुट धारण किए,",
+   "en": "holding a trident, a chisel and a club, bearing a blazing bow, holding a discus and a thunderbolt, terrible, crowned with the half-moon,"
+  },
+  {
+   "n": 27,
+   "sa": "कुलिशोद्योतितकरं तडिज्ज्वलितमूर्द्धजम् ।\nदंष्ट्राकरालं बिभ्राणं महावक्त्रं महोदरम् ॥",
+   "hi": "वज्र से चमकते हाथों वाले, बिजली जैसी जलती जटाओं वाले, दाढ़ों से विकराल, बड़े मुख और बड़े पेट वाले,",
+   "en": "his hands lit by the thunderbolt, his hair blazing like lightning, fearsome with fangs, with a huge mouth and a huge belly,"
+  },
+  {
+   "n": 28,
+   "sa": "विद्युज्जिह्वं प्रलम्बोष्ठं मेघसागरनिःस्वनम् ।\nवसानं चर्म वैयाघ्रं महद्रुधिरनिस्रवम् ॥",
+   "hi": "बिजली जैसी जीभ वाले, लटकते होंठों वाले, बादल और सागर जैसी गर्जना वाले, बहुत रक्त टपकते बाघंबर को पहने,",
+   "en": "with a tongue like lightning and drooping lips, roaring like clouds and the sea, clad in a tiger skin dripping much blood,"
+  },
+  {
+   "n": 29,
+   "sa": "गण्डद्वितयसंसृष्टमण्डलीकृतकुण्डलम् ।\nवरामरशिरोमालावलीकलितशेखरम् ॥",
+   "hi": "दोनों गालों से छूते गोल कुंडलों वाले, श्रेष्ठ देवताओं के सिरों की मालाओं से सजे मुकुट वाले,",
+   "en": "with round earrings touching both cheeks, his crown adorned with garlands of the heads of excellent gods,"
+  },
+  {
+   "n": 30,
+   "sa": "रणन्नूपुरकेयूरमहाकनकभूषितम् ।\nरत्नसञ्चयसन्दीप्तं तारहारावृतोरसम् ॥",
+   "hi": "बजते नूपुरों और बाजूबंदों वाले, बड़े सोने के आभूषणों से भूषित, रत्नों के समूह से चमकते, मोतियों के हार से ढके वक्ष वाले,",
+   "en": "with jingling anklets and armlets, adorned with great golden ornaments, blazing with heaps of jewels, his chest covered with pearl necklaces,"
+  },
+  {
+   "n": 31,
+   "sa": "महाशरभशार्दूलसिंहैः सदृशविक्रमम् ।\nप्रशस्तमत्तमातङ्गसमानगमनालसम् ॥",
+   "hi": "बड़े शरभ, बाघ और सिंह के समान पराक्रम वाले, उत्तम मतवाले हाथी के समान धीमी चाल वाले,",
+   "en": "with the might of a great sharabha, tiger and lion, moving with the slow gait of a fine elephant in rut,"
+  },
+  {
+   "n": 32,
+   "sa": "शङ्खचामरकुन्देन्दुमृणालसदृशप्रभम् ।\nसतुषारमिवाद्रीन्द्रं साक्षाज्जङ्गमतां गतम् ॥",
+   "hi": "शंख, चँवर, कुंद, चंद्रमा और कमल-नाल जैसी प्रभा वाले, मानो बर्फ सहित पर्वतराज साक्षात चलने वाला हो गया हो,",
+   "en": "shining like a conch, a fly-whisk, jasmine, the moon and lotus fibre, as if the snowy king of mountains himself had begun to walk,"
+  },
+  {
+   "n": 33,
+   "sa": "ज्वालामालापरिक्षिप्तं दीप्तमौक्तिकभूषणम् ।\nतेजसा चैव दीव्यन्तं युगान्त इव पावकम् ॥",
+   "hi": "ज्वालाओं की मालाओं से घिरे, चमकते मोतियों के आभूषण वाले, तेज से ऐसे चमकते जैसे युगांत में अग्नि।",
+   "en": "wreathed in garlands of flame, adorned with gleaming pearls, blazing with radiance like the fire at the end of an age."
+  },
+  {
+   "n": 34,
+   "sa": "स जानुभ्यां महीं गत्वा प्रणतः प्राञ्जलिस्ततः ।\nपार्श्वतो देवदेवस्य पर्यतिष्ठद् गणेश्वरः ॥",
+   "hi": "वह गणेश्वर घुटनों के बल भूमि पर झुककर, हाथ जोड़कर, फिर देवों के देव के पास खड़ा हो गया।",
+   "en": "That lord of the hosts knelt on the ground, bowed with folded hands, and then stood beside the God of gods."
+  },
+  {
+   "n": 35,
+   "sa": "मन्युना चासृजद्भद्रां भद्रकालीं महेश्वरीम् ।\nआत्मनः कर्मसाक्षित्वे तेन गन्तुं सहैव तु ॥",
+   "hi": "और (देवी ने) क्रोध से भद्रा, महेश्वरी भद्रकाली को रचा, अपने कर्म की साक्षी होने के लिए उसके साथ ही जाने को।",
+   "en": "And from anger the Goddess brought forth Bhadra, the great goddess Bhadrakali, to go with him as witness to her work."
+  },
+  {
+   "n": 36,
+   "sa": "तं दृष्ट्वावस्थितं वीरभद्रं कालाग्निसन्निभम् ।\nभद्रया सहितं प्राह भद्रमस्त्विति शङ्करः ॥",
+   "hi": "कालाग्नि जैसे वीरभद्र को भद्रा सहित खड़ा देखकर शंकर ने कहा, \"कल्याण हो।\"",
+   "en": "Seeing Virabhadra standing there with Bhadra, like the fire of doom, Shankara said, \"May it go well.\""
+  },
+  {
+   "n": 37,
+   "sa": "स च विज्ञापयामास सह देव्या महेश्वरम् ।\nआज्ञापय महादेव किं कार्यं करवाण्यहम् ॥",
+   "hi": "और उसने देवी सहित महेश्वर से निवेदन किया: \"हे महादेव, आज्ञा दीजिए, मैं क्या कार्य करूँ?\"",
+   "en": "And he said to Maheshvara and the Goddess: \"Command me, Mahadeva; what task shall I do?\""
+  },
+  {
+   "n": 38,
+   "sa": "ततस्त्रिपुरहा प्राह हैमवत्याः प्रियेच्छया ।\nवीरभद्रं महाबाहुं वाचा विपुलनादया ॥",
+   "hi": "तब त्रिपुर को मारने वाले (शिव) ने हिमवान की पुत्री का प्रिय करने की इच्छा से महाबाहु वीरभद्र से गूँजती वाणी में कहा।",
+   "en": "Then the slayer of the three cities, wishing to please the daughter of Himavat, spoke to mighty-armed Virabhadra in a resounding voice."
+  },
+  {
+   "n": 39,
+   "sa": "प्राचेतसस्य दक्षस्य यज्ञं सद्यो विनाशय ।\nभद्रकाल्या सहासि त्वमेतत्कृत्यं गणेश्वर ॥",
+   "hi": "हे गणेश्वर, प्राचेतस दक्ष के यज्ञ को तुरंत नष्ट करो; भद्रकाली के साथ तुम यह कार्य (करो)।",
+   "en": "Lord of the hosts, destroy at once the sacrifice of Daksha, son of the Prachetases; do this task together with Bhadrakali.",
+   "speaker_sa": "महादेव उवाच",
+   "speaker_hi": "महादेव ने कहा",
+   "speaker_en": "Mahadeva said"
+  },
+  {
+   "n": 40,
+   "sa": "अहमप्यनया सार्द्धं रैभ्याश्रमसमीपतः ।\nस्थित्वा वीक्षे गणेशान विक्रमं तव दुःसहम् ॥",
+   "hi": "हे गणेशान, मैं भी इनके साथ रैभ्य के आश्रम के पास बैठकर तुम्हारा दुःसह पराक्रम देखूँगा।",
+   "en": "Lord of the hosts, I too, with her, shall stay near the hermitage of Raibhya and watch your irresistible valour."
+  },
+  {
+   "n": 41,
+   "sa": "वृक्षाः कनखले ये तु गङ्गाद्वारसमीपगाः ।\nसुवर्णश‍ृङ्गस्य गिरेर्मेरुमन्दरसन्निभाः ॥",
+   "hi": "कनखल में गंगाद्वार के पास, सुवर्णशृंग पर्वत के जो मेरु और मंदर जैसे वृक्ष हैं,",
+   "en": "At Kankhal, near Gangadvara, where the trees of the mountain Suvarnashringa stand like Meru and Mandara,"
+  },
+  {
+   "n": 42,
+   "sa": "तस्मिन्प्रदेशे दक्षस्य युज्ञः सम्प्रति वर्तते ।\nसहसा तस्य यज्ञस्य विघातं कुरु मा चिरम् ॥",
+   "hi": "उस स्थान पर अभी दक्ष का यज्ञ हो रहा है; अचानक उस यज्ञ का विनाश करो, देर मत करो।",
+   "en": "in that place Daksha's sacrifice is now going on; destroy that sacrifice suddenly, without delay."
+  },
+  {
+   "n": 43,
+   "sa": "इत्युक्ते सति देवेन देवी हिमगिरीन्द्रजा ।\nभद्रं भद्रां च सम्प्रेक्ष्य वत्सं धेनुरिवौरसम् ॥",
+   "hi": "देव द्वारा ऐसा कहे जाने पर हिमालय की पुत्री देवी ने भद्र और भद्रा को देखकर, जैसे गाय अपने बछड़े को,",
+   "en": "When the God had said this, the Goddess, daughter of the king of snowy mountains, looked on Bhadra and Bhadrakali as a cow on her own calf,"
+  },
+  {
+   "n": 44,
+   "sa": "आलिङ्ग्य च समाघ्राय मूर्ध्नि षड्वदनं यथा ।\nसस्मिता वचनं प्राह मधुरं मधुरं स्वयम् ॥",
+   "hi": "आलिंगन करके, सिर सूँघकर, जैसे षडानन को, मुस्कराते हुए स्वयं बहुत मधुर वचन कहे।",
+   "en": "embraced them and kissed their heads as she would the six-faced one, and, smiling, spoke most sweetly."
+  },
+  {
+   "n": 45,
+   "sa": "वत्स भद्र महाभाग महाबलपराक्रम ।\nमत्प्रियार्थं त्वमुत्पन्नो मम मन्युं प्रमार्जय ॥",
+   "hi": "हे वत्स भद्र, महाभाग, महान बल और पराक्रम वाले, तुम मेरा प्रिय करने के लिए उत्पन्न हुए हो; मेरा क्रोध मिटाओ।",
+   "en": "Child Bhadra, fortunate one of great strength and valour, you were born to do what is dear to me; wipe away my anger.",
+   "speaker_sa": "देव्युवाच",
+   "speaker_hi": "देवी ने कहा",
+   "speaker_en": "The Goddess said"
+  },
+  {
+   "n": 46,
+   "sa": "यज्ञेश्वरमनाहूय यज्ञकर्मरतोऽभवत् ।\nदक्षं वैरेण तं तस्माद्भिन्धि यज्ञं गणेश्वर ॥",
+   "hi": "यज्ञ के ईश्वर को बुलाए बिना दक्ष बैर से यज्ञ-कर्म में लगा है; इसलिए, हे गणेश्वर, उसके यज्ञ को तोड़ दो।",
+   "en": "Without inviting the Lord of sacrifice, Daksha in his enmity is busy with his sacrifice; so, lord of the hosts, shatter it."
+  },
+  {
+   "n": 47,
+   "sa": "यज्ञलक्ष्मीमलक्ष्मीं त्वं भद्र कृत्वा ममाज्ञया ।\nयजमानं च तं हत्वा वत्स हिंसय भद्रया ॥",
+   "hi": "हे भद्र, मेरी आज्ञा से यज्ञ की लक्ष्मी को अलक्ष्मी बनाकर, और उस यजमान को मारकर, हे वत्स, भद्रा के साथ (उसका) विनाश करो।",
+   "en": "Bhadra, at my command turn the fortune of that sacrifice into misfortune, strike down that sacrificer, and, child, lay it waste with Bhadrakali."
+  },
+  {
+   "n": 48,
+   "sa": "अशेषामिव तामाज्ञां शिवयोश्चित्रकृत्ययोः ।\nमूर्ध्नि कृत्वा नमस्कृत्य भद्रो गन्तुं प्रचक्रमे ॥",
+   "hi": "अद्भुत कर्म करने वाले शिव और शिवा की उस आज्ञा को पूरी तरह सिर पर रखकर, नमस्कार करके भद्र जाने लगे।",
+   "en": "Placing on his head the whole command of Shiva and his consort, whose deeds are wondrous, and bowing, Bhadra set out."
+  },
+  {
+   "n": 49,
+   "sa": "अथैष भगवान्क्रुद्धः प्रेतावासकृतालयः ।\nवीरभद्रो महादेवो देव्या मन्युप्रमार्जकः ॥",
+   "hi": "फिर प्रेतों के निवास में घर बनाने वाले, देवी के क्रोध को मिटाने वाले, क्रुद्ध भगवान वीरभद्र महादेव ने",
+   "en": "Then the angry lord Virabhadra, the great god who makes his home where the dead dwell and who wipes away the Goddess's anger,"
+  },
+  {
+   "n": 50,
+   "sa": "ससर्ज रोमकूपेभ्यो रोमजाख्यान् गणेश्वरान् ।\nदक्षिणाद्भुजदेशात्तु शतकोटिगणेश्वरान् ॥",
+   "hi": "रोम-कूपों से रोमज नाम के गणेश्वर रचे, और दाहिनी भुजा से सौ करोड़ गणेश्वर,",
+   "en": "created from the pores of his skin lords of hosts called Romajas, and from his right arm a thousand million lords of hosts,"
+  },
+  {
+   "n": 51,
+   "sa": "पादात्तथोरुदेशाच्च पृष्ठात्पार्श्वान्मुखाद्गलात् ।\nगुह्याद् गुल्फाच्छिरोमध्यात्कण्ठादास्यात्तथोदरात् ॥",
+   "hi": "और वैसे ही पैर, जाँघ, पीठ, बगल, मुख, गले, गुह्य, टखने, सिर के बीच, कंठ, मुँह और पेट से (भी)।",
+   "en": "and likewise from his feet, thighs, back, sides, face, neck, private parts, ankles, the middle of his head, throat, mouth and belly."
+  },
+  {
+   "n": 52,
+   "sa": "तदा गणेश्वरैर्भद्रैर्भद्रतुल्यपराक्रमैः ।\nसञ्छादितमभूत्सर्वं साकाशविवरं जगत् ॥",
+   "hi": "तब भद्र के समान पराक्रम वाले कल्याणकारी गणेश्वरों से आकाश के छिद्रों सहित सारा जगत ढक गया।",
+   "en": "Then the whole world, with every gap in the sky, was covered by those fierce lords of hosts, as mighty as Bhadra."
+  },
+  {
+   "n": 53,
+   "sa": "सर्वे सहस्रहस्तास्ते सहस्रायुधपाणयः ।\nरुद्रस्यानुचराः सर्वे सर्वे रुद्रसमप्रभाः ॥",
+   "hi": "वे सब हज़ार हाथों वाले, हाथों में हज़ार आयुध लिए, सब रुद्र के अनुचर, सब रुद्र के समान प्रभा वाले थे।",
+   "en": "All of them had a thousand hands and held a thousand weapons; all were Rudra's attendants, all as radiant as Rudra."
+  },
+  {
+   "n": 54,
+   "sa": "शूलशक्तिगदाहस्ताष्टङ्कोपलशिलाधराः ।\nकालाग्निरुद्रसदृशास्त्रिनेत्राश्च जटाधराः ॥",
+   "hi": "शूल, शक्ति और गदा हाथ में लिए, टंक, पत्थर और शिलाएँ धारण किए, कालाग्नि रुद्र जैसे, तीन नेत्रों वाले और जटाधारी।",
+   "en": "Holding tridents, spears and clubs, carrying chisels, stones and rocks, like Rudra as the fire of doom, three-eyed and with matted hair."
+  },
+  {
+   "n": 55,
+   "sa": "निपेतुर्भृशमाकाशे शतशः सिंहवाहनाः ।\nविनेदुश्च महानादाञ्जलदा इव भद्रजाः ॥",
+   "hi": "सिंहों पर सवार सैकड़ों (गण) आकाश में ज़ोर से उतरे, और भद्र से जन्मे वे बादलों की तरह बड़ी गर्जनाएँ करने लगे।",
+   "en": "Hundreds riding lions swooped down through the sky, and those born of Bhadra roared mightily like thunderclouds."
+  },
+  {
+   "n": 56,
+   "sa": "तैर्भद्रैर्भगवान् भद्रस्तथा परिवृतो बभौ ।\nकालानलशतैर्युक्तो यथान्ते कालभैरवः ॥",
+   "hi": "उन भद्रों से घिरे भगवान भद्र ऐसे शोभित हुए, जैसे अंत में सैकड़ों कालाग्नियों से युक्त कालभैरव।",
+   "en": "Surrounded by them, the lord Bhadra shone like Kalabhairava at the end of time, joined with a hundred fires of doom."
+  },
+  {
+   "n": 57,
+   "sa": "तेषां मध्ये समारुह्य वृषेन्द्रं वृषभध्वजः ।\nजगाम भगवान् भद्रः शुभ्रमभ्रं यथा भवः ॥",
+   "hi": "उनके बीच वृषभ-ध्वज भगवान भद्र श्रेष्ठ बैल पर चढ़कर ऐसे चले, जैसे श्वेत बादल पर भव।",
+   "en": "In their midst the lord Bhadra, whose banner bears the bull, mounted the king of bulls and went forth like Bhava upon a white cloud."
+  },
+  {
+   "n": 58,
+   "sa": "तस्मिन्वृषभमारूढे भद्रे तु भसितप्रभः ।\nबभार मौक्तिकं छत्रं गृहीतसितचामरः ॥",
+   "hi": "भद्र के बैल पर सवार होने पर भस्म जैसी प्रभा वाले (एक गण) ने श्वेत चँवर लेकर मोतियों का छत्र धारण किया।",
+   "en": "When Bhadra had mounted the bull, one radiant as ash took a white fly-whisk and held over him a pearl-studded umbrella."
+  },
+  {
+   "n": 59,
+   "sa": "स तदा शुशुभे पार्श्वे भद्रस्य भसितप्रभः ।\nभगवानिव शैलेन्द्रः पार्श्वे विश्वजगद्गुरोः ॥",
+   "hi": "तब भद्र के पास वह भस्म जैसी प्रभा वाला ऐसे शोभित हुआ, जैसे विश्व-जगत के गुरु के पास भगवान पर्वतराज।",
+   "en": "Beside Bhadra that ash-bright one shone like the revered king of mountains beside the teacher of the whole world."
+  },
+  {
+   "n": 60,
+   "sa": "सोऽपि तेन बभौ भद्रः श्वेतचामरपाणिना ।\nबालसोमेन सौम्येन यथा शूलवरायुधः ॥",
+   "hi": "और हाथ में श्वेत चँवर लिए उससे भद्र भी ऐसे शोभित हुए, जैसे सौम्य बाल-चंद्र से श्रेष्ठ शूलधारी (शिव)।",
+   "en": "And Bhadra, with that bearer of the white whisk, shone like the god of the trident with the gentle young moon."
+  },
+  {
+   "n": 61,
+   "sa": "दध्मौ शङ्खं सितं भद्रं भद्रस्य पुरतः शुभम् ।\nभानुकम्पो महातेजा हेमरत्नैरलङ्कृतः ॥",
+   "hi": "सोने और रत्नों से अलंकृत, महातेजस्वी भानुकंप ने भद्र के सामने श्वेत, शुभ शंख बजाया।",
+   "en": "Bhanukampa, of great radiance, adorned with gold and gems, blew a white and auspicious conch before Bhadra."
+  },
+  {
+   "n": 62,
+   "sa": "देवदुन्दुभयो नेदुर्दिव्यसङ्कुलनिःस्वनाः ।\nववृषुः शतशो मूर्ध्नि पुष्पवर्षं बलाहकाः ॥",
+   "hi": "दिव्य, घनी ध्वनि वाली देव-दुंदुभियाँ बजीं, और बादलों ने सिर पर सैकड़ों फूलों की वर्षा की।",
+   "en": "The drums of the gods sounded with a dense divine roar, and the clouds rained hundreds of flowers on his head."
+  },
+  {
+   "n": 63,
+   "sa": "फुल्लानां मधुगर्भाणां पुष्पाणां गन्धबन्धवः ।\nमार्गानुकूलसंवाहा ववुश्च पथि मारुताः ॥",
+   "hi": "खिले, मधु से भरे फूलों की गंध के बंधु, मार्ग के अनुकूल बहने वाली वायुएँ मार्ग में चलने लगीं।",
+   "en": "Winds friendly to the scent of full-blown, honey-laden flowers blew along the way, bearing them onward."
+  },
+  {
+   "n": 64,
+   "sa": "ततो गणेश्वराः सर्वे मत्ता युद्धबलोद्धताः ।\nननृतुर्मुमुदुर्नेदुर्जहसुर्जगदुर्जगुः ॥",
+   "hi": "फिर युद्ध के बल से उन्मत्त सब गणेश्वर नाचे, प्रसन्न हुए, गरजे, हँसे, बोले और गाए।",
+   "en": "Then all the lords of the hosts, drunk with the strength of battle, danced, rejoiced, roared, laughed, shouted and sang."
+  },
+  {
+   "n": 65,
+   "sa": "तदा भद्रगणान्तःस्थो बभौ भद्रः सभद्रया ।\nयथा रुद्रगणान्तः स्थस्त्र्यम्बकोऽम्बिकया सह ॥",
+   "hi": "तब भद्र-गणों के बीच भद्रा सहित भद्र ऐसे शोभित हुए, जैसे रुद्र-गणों के बीच अंबिका सहित त्र्यंबक।",
+   "en": "Then Bhadra with Bhadrakali in the midst of his hosts shone like the three-eyed Lord with Ambika in the midst of the hosts of Rudras."
+  },
+  {
+   "n": 66,
+   "sa": "तत्क्षणादेव दक्षस्य यज्ञवाटं हिरण्मयम् ।\nप्रविवेश महाबाहुर्वीरभद्रो महानुगः ॥",
+   "hi": "उसी क्षण महाबाहु वीरभद्र बड़े अनुचरों के साथ दक्ष की सोने की यज्ञशाला में प्रविष्ट हुए।",
+   "en": "That very moment mighty-armed Virabhadra, with his great following, entered Daksha's golden sacrificial enclosure."
+  },
+  {
+   "n": 67,
+   "sa": "ततस्तु दक्षप्रतिपादितस्य\nक्रतुप्रधानस्य गणप्रधानः ।\nप्रयोगभूमिं प्रविवेश भद्रो\nरुद्रो यथान्ते भुवनं दिधक्षुः ॥",
+   "hi": "फिर गणों में प्रधान भद्र ने दक्ष द्वारा आयोजित उस प्रधान यज्ञ की अनुष्ठान-भूमि में ऐसे प्रवेश किया, जैसे अंत में भुवन को जलाना चाहते हुए रुद्र।",
+   "en": "Then Bhadra, chief of the hosts, entered the ritual ground of that foremost sacrifice arranged by Daksha, as Rudra enters the world at the end of time, eager to burn it."
+  }
+ ],
+ "notes": [
+  {
+   "after": 5,
+   "tag": "place",
+   "title_hi": "कनखल और दक्षेश्वर",
+   "title_en": "Kankhal and Daksheshwar",
+   "text_hi": "कनखल हरिद्वार (प्राचीन गंगाद्वार) के दक्षिण में गंगा के किनारे है। परंपरा इसे दक्ष के यज्ञ का स्थान मानती है, और यहाँ का दक्षेश्वर महादेव मंदिर उसी कथा से जुड़ा है।",
+   "text_en": "Kankhal lies on the Ganga just south of Haridwar, the ancient Gangadvara. Tradition holds it to be the site of Daksha's sacrifice, and its Daksheshwar Mahadev temple is tied to that story."
+  }
+ ],
+ "folds": []
+}
