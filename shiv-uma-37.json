@@ -1,0 +1,372 @@
+{
+ "chapter": 37,
+ "title_sa": "मनुवंशवर्णनम्",
+ "title_hi": "मनु का वंश: इक्ष्वाकु से सत्यव्रत तक",
+ "title_en": "The Line of Manu: From Ikshvaku to Satyavrata",
+ "summary_hi": "सूत इक्ष्वाकु के वंश का वर्णन करते हैं। इक्ष्वाकु के पुत्र विकुक्षि ने श्राद्ध के लिए लाया खरगोश खा लिया, इसलिए शशाद कहलाए और वन भेजे गए। आगे के वंश में कुवलाश्व हुए, जिनसे ऋषि उत्तंक ने प्रार्थना की कि वे बालू के समुद्र में छिपे दैत्य धुंधु को मारें, जिसकी साँस से पृथ्वी काँपती थी। विष्णु के तेज से भरकर कुवलाश्व ने धुंधु को मारा और धुंधुमार कहलाए, यद्यपि उनके सौ में से केवल तीन पुत्र बचे। उनके वंश में मांधाता हुए, फिर त्रय्यारुणि, जिनके पुत्र सत्यव्रत ने किसी के विवाह के समय कन्या का हरण किया और पिता ने उन्हें निकाल दिया। अकाल के समय सत्यव्रत ने विश्वामित्र के परिवार का पालन किया, और विश्वामित्र का गले में बँधा पुत्र गालव कहलाया।",
+ "summary_en": "Suta describes the line of Ikshvaku. Ikshvaku's son Vikukshi ate a hare meant for an ancestral rite, so he was called Shashada and banished to the forest. Later in the line came Kuvalashva, whom the sage Uttanka begged to slay the demon Dhundhu, hidden beneath a sea of sand, whose breathing made the earth shake. Filled with Vishnu's power, Kuvalashva killed Dhundhu and was called Dhundhumara, though only three of his hundred sons survived. In his line came Mandhatri, and later Trayyaruni, whose son Satyavrata carried off a bride during her wedding and was driven out by his father. During a famine Satyavrata supported Vishvamitra's family, and Vishvamitra's son, who had been tied by the neck to be sold, became known as Galava.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "पूर्वतस्तु मनोर्जज्ञे इक्ष्वाकुर्घ्राणतः सुतः ।\nतस्य पुत्रशतं त्वासीदिक्ष्वाकोर्भूरिदक्षिणम् ॥",
+   "hi": "मनु की नाक से पहले पुत्र इक्ष्वाकु जन्मे; उन बहुत दक्षिणा देने वाले इक्ष्वाकु के सौ पुत्र थे।",
+   "en": "First Ikshvaku was born as a son from Manu's nose; Ikshvaku, a lavish giver of sacrificial gifts, had a hundred sons.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 2,
+   "sa": "तेषां पुरस्तादभवन्नार्यावर्ते नृपा द्विजाः ।\nतेषां विकुक्षिर्ज्येष्ठस्तु सोऽयोध्यायां नृपोऽभवत् ॥",
+   "hi": "उनमें आगे (चलकर) आर्यावर्त में राजा और द्विज हुए; उनमें सबसे बड़े विकुक्षि अयोध्या के राजा हुए।",
+   "en": "From them came kings and twice-born men in Aryavarta; the eldest of them, Vikukshi, became king in Ayodhya."
+  },
+  {
+   "n": 3,
+   "sa": "तत्कर्म श‍ृणु तत्प्रीत्या यज्जातं वंशतो विधेः ।\nश्राद्धकर्मणि चोद्दिष्टो ह्यकृते श्राद्धकर्मणि ॥",
+   "hi": "विधाता के वंश में उत्पन्न उसका वह कर्म प्रेम से सुनो: श्राद्ध-कर्म के लिए (खरगोश लाने का) आदेश पाकर, श्राद्ध-कर्म होने से पहले ही,",
+   "en": "Hear gladly what he did, born as he was in the line of the Creator: sent to fetch game for an ancestral rite, before the rite was performed"
+  },
+  {
+   "n": 4,
+   "sa": "भक्षयित्वा शशं शीघ्रं शशादत्वमतो गतः ।\nइक्ष्वाकुणा परित्यक्तः शशादो वनमाविशत् ॥",
+   "hi": "खरगोश को शीघ्र खाकर इसलिए (वह) शशाद (कहलाया); इक्ष्वाकु द्वारा त्यागा गया शशाद वन में चला गया।",
+   "en": "he quickly ate a hare, and so he was called Shashada, hare-eater; disowned by Ikshvaku, Shashada went into the forest."
+  },
+  {
+   "n": 5,
+   "sa": "इक्ष्वाकौ संस्थिते राजा वसिष्ठवचनादभूत् ।\nशकुनिप्रमुखास्तस्य पुत्राः पञ्चदश स्मृताः ॥",
+   "hi": "इक्ष्वाकु के मरने पर वसिष्ठ के कहने से वह राजा हुआ; उसके शकुनि आदि पंद्रह पुत्र माने गए हैं,",
+   "en": "When Ikshvaku died he became king at Vasishtha's word; he is said to have had fifteen sons, Shakuni and the rest,"
+  },
+  {
+   "n": 6,
+   "sa": "उत्तरापथदेशस्य रक्षितारो महीक्षितः ।\nअयोधस्य तु दायादः ककुत्स्थो नाम वीर्यवान् ॥",
+   "hi": "उत्तरापथ देश के रक्षक राजा। अयोध (शशाद) के उत्तराधिकारी ककुत्स्थ नाम के पराक्रमी (राजा हुए)।",
+   "en": "kings who protected the lands of the northern road. Ayodha's heir was the mighty Kakutstha."
+  },
+  {
+   "n": 7,
+   "sa": "अरिनाभः ककुत्स्थस्य पृथुरेतस्य वै सुतः ।\nविष्टराश्वः पृथोः पुत्रस्तस्मादिन्द्रः प्रजापतिः ॥",
+   "hi": "ककुत्स्थ के (पुत्र) अरिनाभ, उसके पुत्र पृथु, पृथु के पुत्र विष्टराश्व, उनसे प्रजापति इंद्र,",
+   "en": "Kakutstha's son was Arinabha, his son Prithu, Prithu's son Vishtarashva, and from him Indra, lord of creatures;"
+  },
+  {
+   "n": 8,
+   "sa": "इन्द्रस्य युवनाश्वस्तु श्रावस्तस्य प्रजापतिः ।\nजज्ञे श्रावस्तकः प्राज्ञः श्रावस्ती येन निर्मिता ।\nश्रावस्तस्य तु दायादो बृहदश्वो महायशाः ॥",
+   "hi": "इंद्र के युवनाश्व, उनके प्रजापति श्रावस्त; बुद्धिमान श्रावस्तक जन्मे, जिन्होंने श्रावस्ती बनाई; श्रावस्त के उत्तराधिकारी महायशस्वी बृहदश्व (हुए)।",
+   "en": "Indra's son was Yuvanashva, his son the ruler Shravasta; the wise Shravastaka was born, who built Shravasti; Shravasta's heir was the renowned Brihadashva."
+  },
+  {
+   "n": 9,
+   "sa": "युवनाश्वः सुतस्तस्य कुवलाश्वश्च तत्सुतः ।\nस हि धुन्धुवधाद्भूतो धुन्धुमारो नृपोत्तमः ॥",
+   "hi": "उनके पुत्र युवनाश्व और उनके पुत्र कुवलाश्व; वह धुंधु के वध से श्रेष्ठ राजा धुंधुमार हुए।",
+   "en": "His son was Yuvanashva and his son Kuvalashva; by slaying Dhundhu he became the great king Dhundhumara."
+  },
+  {
+   "n": 10,
+   "sa": "कुवलाश्वस्य पुत्राणां शतमुत्तमधन्विनाम् ।\nबभूवाथ पिता राज्ये कुवलाश्वं न्ययोजयत् ॥",
+   "hi": "कुवलाश्व के उत्तम धनुर्धर सौ पुत्र हुए; फिर पिता ने कुवलाश्व को राज्य पर नियुक्त किया।",
+   "en": "Kuvalashva had a hundred sons, excellent archers; then his father placed Kuvalashva on the throne."
+  },
+  {
+   "n": 11,
+   "sa": "पुत्रसङ्क्रामितश्रीको वनं राजा समाविशत् ।\nतमुत्तङ्कोऽथ राजर्षिः प्रयान्तं प्रत्यवारयत् ॥",
+   "hi": "पुत्र को राज्य-लक्ष्मी सौंपकर राजा वन में जाने लगे; तब जाते हुए उन्हें राजर्षि उत्तंक ने रोका।",
+   "en": "Having handed his royal fortune to his son, the king set out for the forest; then, as he was leaving, the royal sage Uttanka stopped him."
+  },
+  {
+   "n": 12,
+   "sa": "भवता रक्षणं कार्यं पृथिव्या धर्मतः श‍ृणु ।\nत्वया हि पृथिवी राजन् रक्ष्यमाणा महात्मना ॥",
+   "hi": "\"सुनिए, आपको धर्मपूर्वक पृथ्वी की रक्षा करनी चाहिए; हे राजन्, आप महात्मा द्वारा रक्षित पृथ्वी",
+   "en": "\"Listen: you should protect the earth according to dharma; king, with a great soul like you protecting it, the earth",
+   "speaker_sa": "उत्तङ्क उवाच",
+   "speaker_hi": "उत्तंक ने कहा",
+   "speaker_en": "Uttanka said"
+  },
+  {
+   "n": 13,
+   "sa": "भविष्यति निरुद्विग्ना नारण्यं गन्तुमर्हसि ।\nममाश्रमसमीपे तु समेषु मरुधन्वसु ॥",
+   "hi": "निर्भय होगी; आपको वन नहीं जाना चाहिए। मेरे आश्रम के पास, समतल मरुभूमि में,",
+   "en": "will be free from fear; you ought not go to the forest. Near my hermitage, in the level desert,"
+  },
+  {
+   "n": 14,
+   "sa": "समुद्रवालुकापूर्णे दानवो बलदर्पितः ।\nदेवतानामवध्यो हि महाकायो महाबलः ॥",
+   "hi": "समुद्र की बालू से भरे (स्थान में), बल के घमंड वाला एक दानव है, देवताओं से अवध्य, विशाल शरीर वाला और महाबली,",
+   "en": "in a place filled with sea sand, lives a danava, proud of his strength, whom the gods cannot slay, huge of body and mighty,"
+  },
+  {
+   "n": 15,
+   "sa": "अन्तर्भूमिगतस्तत्र वालुकान्तर्हितः स्थितः ।\nराक्षसस्य मधोः पुत्रो धुन्धुनामा सुदारुणः ॥",
+   "hi": "वहाँ भूमि के भीतर, बालू में छिपा हुआ; (वह) मधु राक्षस का पुत्र, अत्यंत भयानक, धुंधु नाम का है।",
+   "en": "there beneath the ground, hidden in the sand: he is Dhundhu, son of the rakshasa Madhu, most terrible."
+  },
+  {
+   "n": 16,
+   "sa": "शेते लोकविनाशाय तप आस्थाय दारुणम् ।\nसंवत्सरस्य पर्यन्ते स निश्वासं विमुञ्चति ॥",
+   "hi": "लोकों के विनाश के लिए घोर तप करके वह सोता है; वर्ष के अंत में वह साँस छोड़ता है।",
+   "en": "He lies there performing fierce austerity to destroy the worlds; at the end of each year he breathes out."
+  },
+  {
+   "n": 17,
+   "sa": "यदा तदा भूश्चलति सशैलवनकानना ।\nसविस्फुलिङ्गं साङ्गारं सधूममतिदारुणम् ॥",
+   "hi": "जब (वह साँस छोड़ता है), तब पर्वत, वन और उपवनों सहित पृथ्वी काँपती है, चिनगारियों, अंगारों और धुएँ के साथ, अत्यंत भयानक (रूप में)।",
+   "en": "When he does, the earth shakes with its mountains, forests and groves, with sparks, live coals and smoke, most terrifying."
+  },
+  {
+   "n": 18,
+   "sa": "तेन राजन्न शक्नोमि तस्मिन्न् स्थातुं स्व आश्रमे ।\nतं मारय महाबाहो लोकानां हितकाम्यया ॥",
+   "hi": "हे राजन्, इसलिए मैं अपने उस आश्रम में नहीं रह सकता; हे महाबाहु, लोकों के हित की इच्छा से उसे मारिए।",
+   "en": "King, because of him I cannot stay in my hermitage; mighty-armed one, kill him for the good of the worlds."
+  },
+  {
+   "n": 19,
+   "sa": "लोकाः स्वस्था भवन्त्वद्य तस्मिन् विनिहते त्वया ।\nत्वं हि तस्य वधायैव समर्थः पृथिवीपते ॥",
+   "hi": "आपके द्वारा उसके मारे जाने पर आज लोग स्वस्थ (निश्चिंत) हों; हे पृथ्वीपति, आप ही उसके वध में समर्थ हैं।",
+   "en": "Let the people be at ease today once you have slain him; lord of the earth, you alone are able to kill him."
+  },
+  {
+   "n": 20,
+   "sa": "विष्णुना च वरो दत्तो मह्य पूर्वयुगेऽनघ ।\nतेजसा स्वेन ते विष्णुस्तेज आप्याययिष्यति ॥",
+   "hi": "हे निष्पाप, पिछले युग में विष्णु ने मुझे वर दिया था; विष्णु अपने तेज से आपके तेज को बढ़ाएँगे।",
+   "en": "Sinless one, in a former age Vishnu granted me a boon; Vishnu will strengthen your power with his own."
+  },
+  {
+   "n": 21,
+   "sa": "पालने हि महान् धर्मः प्रजानामिह दृश्यते ।\nन तथा दृश्यतेऽरण्ये मा तेऽभूद् बुद्धिरीदृशी ॥",
+   "hi": "प्रजा के पालन में यहाँ महान धर्म दिखता है, वैसा वन में नहीं दिखता; आपकी ऐसी बुद्धि न हो।",
+   "en": "Great dharma is seen in protecting one's people here; it is not seen in the forest in the same way; do not set your mind on that."
+  },
+  {
+   "n": 22,
+   "sa": "ईदृशो न हि राजेन्द्र क्वचिद्धर्मः प्रविद्यते ।\nप्रजानां पालने यादृक् पुरा राजर्षिभिः कृतः ॥",
+   "hi": "हे राजेंद्र, प्रजा के पालन में जैसा धर्म पहले राजर्षियों ने किया, वैसा धर्म कहीं भी नहीं है।\"",
+   "en": "Lord of kings, there is no dharma anywhere like that of protecting one's people, as the royal sages of old practised it.\""
+  },
+  {
+   "n": 23,
+   "sa": "स एवमुक्तो राजर्षिरुत्तङ्केन महात्मना ।\nकुवलाश्वं सुतं प्रादात्तस्मै धुन्धुनिवारणे ॥",
+   "hi": "महात्मा उत्तंक के ऐसा कहने पर राजर्षि ने धुंधु को रोकने के लिए (अपना) पुत्र कुवलाश्व उन्हें दे दिया:",
+   "en": "When the great-souled Uttanka said this, the royal sage gave him his son Kuvalashva to stop Dhundhu:"
+  },
+  {
+   "n": 24,
+   "sa": "भगवन्न्यस्तशस्त्रोऽहमयं तु तनयो मम ।\nभविष्यति द्विजश्रेष्ठ धुन्धुमारो न संशयः ॥",
+   "hi": "\"हे भगवन्, मैंने शस्त्र रख दिए हैं, पर यह मेरा पुत्र है; हे द्विजश्रेष्ठ, (यह) धुंधुमार होगा, इसमें संशय नहीं।\"",
+   "en": "\"Holy one, I have laid down my weapons, but here is my son; best of Brahmins, he will be the slayer of Dhundhu, without doubt.\""
+  },
+  {
+   "n": 25,
+   "sa": "इत्युक्त्वा पुत्रमादिश्य ययौ स तपसे नृपः ।\nकुवलाश्वश्च सोत्तङ्को ययौ धुन्धुविनिग्रहे ॥",
+   "hi": "ऐसा कहकर, पुत्र को आदेश देकर वह राजा तप के लिए चले गए, और कुवलाश्व उत्तंक के साथ धुंधु के दमन के लिए गए।",
+   "en": "Saying this and instructing his son, the king left to practise austerity, and Kuvalashva went with Uttanka to subdue Dhundhu."
+  },
+  {
+   "n": 26,
+   "sa": "तमाविशत्तदा विष्णुर्भगवांस्तेजसा प्रभुः ।\nउत्तङ्कस्य नियोगाद्वै लोकानां हितकाम्यया ॥",
+   "hi": "तब उत्तंक की प्रार्थना से, लोकों के हित की इच्छा से, भगवान प्रभु विष्णु ने अपने तेज से उनमें प्रवेश किया।",
+   "en": "Then, at Uttanka's request and for the good of the worlds, the Lord Vishnu entered him with his power."
+  },
+  {
+   "n": 27,
+   "sa": "तस्मिन्प्रयाते दुर्धर्षे दिवि शब्दो महानभूत् ।\nएष श्रीमान्नृपसुतो धुन्धुमारो भविष्यति ॥",
+   "hi": "उस अजेय (वीर) के जाने पर आकाश में बड़ा शब्द हुआ: \"यह श्रीमान राजकुमार धुंधुमार होगा।\"",
+   "en": "As that invincible hero set out, a great voice rang through the sky: \"This glorious prince will be the slayer of Dhundhu.\""
+  },
+  {
+   "n": 28,
+   "sa": "दिव्यैर्माल्यैश्च तं देवाः समन्तात्समवारयन् ।\nप्रशंसां चक्रिरे तस्य जय जीवेति वादिनः ॥",
+   "hi": "देवताओं ने सब ओर से दिव्य मालाओं से उन्हें ढक दिया, और \"जय हो, जियो\" कहते हुए उनकी प्रशंसा की।",
+   "en": "The gods covered him on all sides with heavenly garlands and praised him, crying, \"Victory! Long life!\""
+  },
+  {
+   "n": 29,
+   "sa": "स गत्वा जयतां श्रेष्ठस्तनयैः सह पार्थिवः ।\nसमुद्रं खनयामास वालुकार्णवमध्यतः ॥",
+   "hi": "विजेताओं में श्रेष्ठ उस राजा ने जाकर पुत्रों के साथ बालू के समुद्र के बीच (खुदाई करके) समुद्र खुदवाया।",
+   "en": "That king, best of victors, went with his sons and dug into the middle of the sea of sand."
+  },
+  {
+   "n": 30,
+   "sa": "नारायणस्य विप्रर्षेस्तेजसाप्यायितस्तु सः ।\nबभूव सुमहातेजा भूयो बलसमन्वितः ॥",
+   "hi": "विप्रर्षि नारायण के तेज से भरकर वह अत्यंत तेजस्वी और फिर (और अधिक) बल से युक्त हुआ।",
+   "en": "Filled with the power of Narayana, he became exceedingly radiant and stronger still."
+  },
+  {
+   "n": 31,
+   "sa": "तस्य पुत्रैः खनद्भिस्तु वालुकान्तर्गतस्तु सः ।\nधुन्धुरासादितो ब्रह्मन् दिशमाश्रित्य पश्चि माम् ॥",
+   "hi": "हे ब्रह्मन्, उसके पुत्रों के खोदते हुए बालू के भीतर स्थित धुंधु पश्चिम दिशा का आश्रय लिए (हुए) मिला।",
+   "en": "Brahmin, as his sons dug, they found Dhundhu hidden in the sand, lying towards the west."
+  },
+  {
+   "n": 32,
+   "sa": "मुखजेनाग्निना क्रोधाल्लोकान् संवर्तयन्निव ।\nवारि सुस्राव वेगेन विधोः कधिरिवोदये ॥",
+   "hi": "क्रोध से मुख की अग्नि से मानो लोकों को प्रलय करते हुए, (उसने) वेग से जल बहाया, जैसे चंद्रोदय पर समुद्र।",
+   "en": "In his fury, as if bringing on the end of the worlds with the fire from his mouth, he poured out water in a rush, like the ocean when the moon rises."
+  },
+  {
+   "n": 33,
+   "sa": "ततोऽनलैरभिहतं दग्धं पुत्रशतं हि तत् ।\nत्रय एवावशिष्टाश्च तेषु मध्ये मुनीश्वर ॥",
+   "hi": "हे मुनीश्वर, तब अग्नियों से मारे गए वे सौ पुत्र जल गए; उनमें केवल तीन ही बचे।",
+   "en": "Then, lord of sages, those hundred sons, struck by the flames, were burned; only three of them survived."
+  },
+  {
+   "n": 34,
+   "sa": "ततः स राजा विप्रेन्द्र राक्षसं तं महाबलम् ।\nआससाद महातेजा धुन्धुं विप्रविनाशनम् ॥",
+   "hi": "हे विप्रेंद्र, तब वह महातेजस्वी राजा ब्राह्मणों के विनाशक उस महाबली राक्षस धुंधु के पास पहुँचा।",
+   "en": "Then, best of Brahmins, that radiant king came upon the mighty rakshasa Dhundhu, destroyer of Brahmins."
+  },
+  {
+   "n": 35,
+   "sa": "तस्य वारिमयं वेगमापीय स नराधिपः ।\nवह्निबाणेन वह्निं तु शमयामास वारिणा ॥",
+   "hi": "उस राजा ने उसके जल के वेग को पीकर, अग्नि-बाण से (उसकी) अग्नि को जल से शांत किया।",
+   "en": "The king drank up the torrent of his water, and with his fire-arrow he quenched the demon's fire with water."
+  },
+  {
+   "n": 36,
+   "sa": "तं निहत्य महाकायं बलेनोदकराक्षसम् ।\nउत्तङ्कस्येक्षयामास कृतं कर्म नराधिपः ॥",
+   "hi": "उस विशाल शरीर वाले जल-राक्षस को बल से मारकर राजा ने उत्तंक को किया हुआ कार्य दिखाया।",
+   "en": "Having killed that huge water-demon by his might, the king showed Uttanka the deed accomplished."
+  },
+  {
+   "n": 37,
+   "sa": "उत्तङ्कस्तु वरं प्रादात्तस्मै राज्ञे महामुने ।\nअददच्चाक्षयं वित्तं शत्रुभिश्चापराजयम् ॥",
+   "hi": "हे महामुनि, उत्तंक ने उस राजा को वर दिया: अक्षय धन और शत्रुओं से अपराजय,",
+   "en": "Great sage, Uttanka gave that king boons: inexhaustible wealth and never to be defeated by enemies,"
+  },
+  {
+   "n": 38,
+   "sa": "धर्मे मतिं च सततं स्वर्गे वासं तथाक्षयम् ।\nपुत्राणां चाक्षयं लोकं रक्षसा ये तु संहताः ॥",
+   "hi": "सदा धर्म में बुद्धि, स्वर्ग में अक्षय वास, और राक्षस द्वारा मारे गए पुत्रों के लिए अक्षय लोक।",
+   "en": "a mind ever set on dharma, an everlasting dwelling in heaven, and imperishable worlds for his sons whom the demon had killed."
+  },
+  {
+   "n": 39,
+   "sa": "तस्य पुत्रास्त्रयः शिष्टाः दृढाश्वः श्रेष्ठ उच्यते ।\nहंसाश्वकपिलाश्वौ च कुमारौ तत्कनीयसौ ॥",
+   "hi": "उसके तीन बचे हुए पुत्रों में दृढ़ाश्व श्रेष्ठ कहे जाते हैं; हंसाश्व और कपिलाश्व उनसे छोटे राजकुमार हैं।",
+   "en": "Of his three surviving sons, Dridhashva is called the eldest; Hamsashva and Kapilashva were the younger princes."
+  },
+  {
+   "n": 40,
+   "sa": "धौन्धुमारिर्दृढाश्वो यो हर्यश्वस्तस्य चात्मजः ।\nहर्यश्वस्य निकुम्भोऽभूत्पुत्रो धर्मरतः सदा ॥",
+   "hi": "धुंधुमार के पुत्र जो दृढ़ाश्व थे, उनके पुत्र हर्यश्व; हर्यश्व के पुत्र सदा धर्म में रत निकुंभ हुए।",
+   "en": "Dridhashva, son of Dhundhumara, had a son Haryashva; Haryashva's son was Nikumbha, ever devoted to dharma."
+  },
+  {
+   "n": 41,
+   "sa": "संहताश्वो निकुम्भस्य पुत्रो रणविशारदः ।\nअक्षाश्वश्च कृताश्वश्च संहताश्वसुतौ द्विजाः ॥",
+   "hi": "निकुंभ के पुत्र युद्ध में निपुण संहताश्व; हे द्विजो, संहताश्व के पुत्र अक्षाश्व और कृताश्व हुए।",
+   "en": "Nikumbha's son was Samhatashva, skilled in battle; Brahmins, Samhatashva's sons were Akshashva and Kritashva."
+  },
+  {
+   "n": 42,
+   "sa": "तस्य हैमवती भार्या सतां मान्या दृषद्वती ।\nविख्याता त्रिषु लोकेषु पुत्रस्तस्याः प्रसेनजित् ॥",
+   "hi": "उसकी पत्नी हिमालय की पुत्री दृषद्वती, सज्जनों द्वारा मान्य, तीनों लोकों में प्रसिद्ध थी; उसके पुत्र प्रसेनजित थे।",
+   "en": "His wife was Drishadvati, daughter of Himavan, honoured by the good and famous in the three worlds; her son was Prasenajit."
+  },
+  {
+   "n": 43,
+   "sa": "लेभे प्रसेनजिद्भार्यां गौरीं नाम पतिव्रताम् ।\nअभिशप्ता तु सा भर्त्रा नदी सा बाहुदा कृता ॥",
+   "hi": "प्रसेनजित ने गौरी नाम की पतिव्रता पत्नी पाई; पति के शाप से वह बाहुदा नदी बना दी गई।",
+   "en": "Prasenajit took as his wife the devoted Gauri; cursed by her husband, she was turned into the river Bahuda."
+  },
+  {
+   "n": 44,
+   "sa": "तस्य पुत्रो महानासीद्युवनाश्वो महीपतिः ।\nमान्धाता युवनाश्वस्य त्रिषु लोकेषु विश्रुतः ॥",
+   "hi": "उसके पुत्र महान राजा युवनाश्व हुए; युवनाश्व के (पुत्र) मांधाता तीनों लोकों में प्रसिद्ध हैं।",
+   "en": "His son was the great King Yuvanashva; Yuvanashva's son Mandhatri is famous in the three worlds."
+  },
+  {
+   "n": 45,
+   "sa": "तस्य चैत्ररथी भार्या शशबिन्दुसुताऽभवत् ।\nपतिव्रता च ज्येष्ठा च भ्रातॄणामयुतस्य सा ॥",
+   "hi": "उनकी पत्नी चैत्ररथी, शशबिंदु की पुत्री, पतिव्रता और दस हज़ार भाइयों में सबसे बड़ी थी।",
+   "en": "His wife was Chaitrarathi, daughter of Shashabindu, devoted to her husband and eldest of ten thousand siblings."
+  },
+  {
+   "n": 46,
+   "sa": "तस्यामुत्पादयामास मान्धाता द्वौ सुतौ तदा ।\nपुरुकुत्सं च धर्मज्ञं मुचुकुन्दं च धार्मिकम् ॥",
+   "hi": "मांधाता ने तब उससे दो पुत्र उत्पन्न किए: धर्मज्ञ पुरुकुत्स और धार्मिक मुचुकुंद।",
+   "en": "By her Mandhatri then fathered two sons: Purukutsa, who knew dharma, and the righteous Muchukunda."
+  },
+  {
+   "n": 47,
+   "sa": "पुरुकुत्ससुतस्त्वासीद्विद्वांस्त्रय्यारुणिः कविः ।\nतस्य सत्यव्रतो नाम कुमारोऽभून्महाबली ॥",
+   "hi": "पुरुकुत्स के पुत्र विद्वान कवि त्रय्यारुणि थे; उनके सत्यव्रत नाम के महाबली कुमार हुए।",
+   "en": "Purukutsa's son was the learned poet Trayyaruni; he had a very strong son named Satyavrata."
+  },
+  {
+   "n": 48,
+   "sa": "पाणिग्रहणमन्त्राणां विघ्नं चक्रे महात्मभिः ।\nयेन भार्या हृता पूर्वं कृतोद्वाहः परस्य वै ॥",
+   "hi": "जिसने विवाह-मंत्रों में महात्माओं के (सामने) विघ्न डाला, और पहले ही दूसरे से विवाह की हुई पत्नी का हरण कर लिया।",
+   "en": "He disrupted the wedding mantras before the great-souled priests and carried off a bride being married to another man."
+  },
+  {
+   "n": 49,
+   "sa": "बलात्कामाच्च मोहाच्च संहर्षाच्च यदोत्कटात् ।\nजहार कन्यां कामाच्च कस्यचित्पुरवासिनः ॥",
+   "hi": "बल, काम, मोह और उत्कट उन्माद से, उसने काम से किसी नगरवासी की कन्या का हरण किया।",
+   "en": "Out of force, desire, delusion and wild excitement, he carried off in his lust the daughter of a citizen."
+  },
+  {
+   "n": 50,
+   "sa": "अधर्मसङ्गिनं तं तु राजा त्रय्यारुणिस्त्यजन् ।\nअपध्वंसेति बहुशोऽवदत्क्रोधसमन्वितः ॥",
+   "hi": "अधर्म में लगे उसे त्यागते हुए राजा त्रय्यारुणि ने क्रोध से भरकर बार-बार कहा: \"निकल जाओ।\"",
+   "en": "Casting off his son, who had embraced wrongdoing, King Trayyaruni said again and again in fury, \"Get out.\""
+  },
+  {
+   "n": 51,
+   "sa": "पितरं सोऽब्रवीन्द् दुष्टः क्व गच्छामीति वै तदा ।\nवस श्वपाकनिकटे राजा प्राहेति तं तदा ॥",
+   "hi": "तब उस दुष्ट ने पिता से कहा: \"मैं कहाँ जाऊँ?\" तब राजा ने उससे कहा: \"चांडालों के पास रहो।\"",
+   "en": "Then the wayward son asked his father, \"Where shall I go?\" The king told him, \"Live among the outcastes.\""
+  },
+  {
+   "n": 52,
+   "sa": "स हि सत्यव्रतस्तेन श्वपाकवसथान्तिके ।\nपित्रा त्यक्तोऽवसद्वीरो धर्मपालेन भूभुजा ॥",
+   "hi": "पिता द्वारा त्यागे गए वे वीर सत्यव्रत, धर्म के पालक राजा (की आज्ञा) से, चांडालों के निवास के पास रहने लगे।",
+   "en": "Cast off by his father, the righteous king, the hero Satyavrata lived near the dwellings of the outcastes."
+  },
+  {
+   "n": 53,
+   "sa": "ततस्त्रय्यारुणी राजा विरक्तः पुत्रकर्मणा ।\nस शङ्करतपः कर्तुं सर्वं त्यक्त्वा वनं ययौ ॥",
+   "hi": "फिर पुत्र के कर्म से विरक्त होकर राजा त्रय्यारुणि सब छोड़कर शंकर का तप करने वन गए।",
+   "en": "Then, disheartened by his son's conduct, King Trayyaruni gave up everything and went to the forest to practise austerity to Shankara."
+  },
+  {
+   "n": 54,
+   "sa": "ततस्तस्य स्वविषये नावर्षत्पाकशासनः ।\nसमा द्वादश विप्रर्षे तेनाधर्मेण वै तदा ॥",
+   "hi": "हे विप्रर्षि, तब उस अधर्म के कारण इंद्र ने उसके राज्य में बारह वर्ष वर्षा नहीं की।",
+   "en": "Then, Brahmin seer, because of that wrongdoing, Indra sent no rain on his kingdom for twelve years."
+  },
+  {
+   "n": 55,
+   "sa": "दारांस्तस्य तु विषये विश्वामित्रो महातपाः ।\nसन्त्यज्य सागरानूपे चचार विपुलं तपः ॥",
+   "hi": "महातपस्वी विश्वामित्र उसके राज्य में (अपनी) पत्नी को छोड़कर समुद्र-तट के निकट विपुल तप कर रहे थे।",
+   "en": "The great ascetic Vishvamitra, leaving his wife in that kingdom, was practising vast austerity near the seashore."
+  },
+  {
+   "n": 56,
+   "sa": "तस्य पत्नी गले बद्ध्वा मध्यमं पुत्रमौरसम् ।\nशेषस्य भरणार्थाय व्यक्रीणाद्गोशतेन च ॥",
+   "hi": "उनकी पत्नी ने शेष (परिवार) के भरण-पोषण के लिए अपने मँझले औरस पुत्र के गले में (रस्सी) बाँधकर सौ गायों में बेचना चाहा।",
+   "en": "His wife, to feed the rest of the family, tied a rope around the neck of her middle son and offered to sell him for a hundred cows."
+  },
+  {
+   "n": 57,
+   "sa": "तां तु दृष्ट्वा गले बद्धं विक्रीणन्तीं स्वमात्मजम् ।\nमहर्षिपुत्रं धर्मात्मा मोचयामास तं तदा ॥",
+   "hi": "गले में बँधे अपने पुत्र को बेचती हुई उसे देखकर धर्मात्मा (सत्यव्रत) ने तब उस महर्षि-पुत्र को छुड़ाया।",
+   "en": "Seeing her selling her own son with a rope around his neck, the righteous Satyavrata freed the great sage's son."
+  },
+  {
+   "n": 58,
+   "sa": "सत्यव्रतो महाबाहुर्भरणं तस्य चाकरोत् ।\nविश्वामित्रस्य तुष्ट्यर्थमनुक्रोशार्थमेव च ॥",
+   "hi": "महाबाहु सत्यव्रत ने विश्वामित्र की प्रसन्नता और करुणा के लिए उस (परिवार) का भरण-पोषण किया।",
+   "en": "Mighty-armed Satyavrata supported that family, to please Vishvamitra and out of compassion."
+  },
+  {
+   "n": 59,
+   "sa": "तदारभ्य स पुत्रस्तु विश्वामित्रस्य वै मुनेः ।\nअभवद्गालवो नाम गलबन्धान्महातपाः ॥",
+   "hi": "तभी से मुनि विश्वामित्र का वह पुत्र गले में बँधने के कारण गालव नाम का महातपस्वी हुआ।",
+   "en": "From then on that son of the sage Vishvamitra, because he had been bound by the neck, became the great ascetic known as Galava."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

@@ -1,0 +1,408 @@
+{
+ "chapter": 40,
+ "title_sa": "पितृप्रभाववर्णनम्",
+ "title_hi": "पितरों का प्रभाव",
+ "title_en": "The Power of the Ancestors",
+ "summary_hi": "शौनक पूछते हैं कि सूर्य श्राद्धदेव क्यों कहलाते हैं, और श्राद्ध की महिमा और पितरों की सृष्टि के बारे में पूछते हैं। सूत वह परंपरा सुनाते हैं जो सनत्कुमार से मार्कंडेय, मार्कंडेय से शांतनु और शांतनु से भीष्म तक आई, और जो भीष्म ने शरशय्या पर युधिष्ठिर को सुनाई। श्राद्ध करने वालों को पितर धर्म, संतान और पुष्टि देते हैं। भीष्म बताते हैं कि जब उन्होंने पिंड को पिता के हाथ में न देकर कुशों पर रखा, तो प्रसन्न शांतनु ने उन्हें इच्छा-मृत्यु का वर दिया। फिर मार्कंडेय को अंगुष्ठ-मात्र रूप में दर्शन देने वाले सनत्कुमार पितरों की सृष्टि बताते हैं: ब्रह्मा के शाप से ज्ञान खो चुके देवताओं ने अपने पुत्रों से ज्ञान पाया, इसलिए वे पुत्र पितर कहलाए और देवता और पितर एक-दूसरे का यजन करते हैं।",
+ "summary_en": "Shaunaka asks why the Sun is called Shraddhadeva, god of the ancestral rite, and asks about the glory of the rite and the creation of the ancestors. Suta recounts the tradition passed from Sanatkumara to Markandeya, from Markandeya to Shantanu and from Shantanu to Bhishma, which Bhishma told Yudhishthira from his bed of arrows. To those who perform the ancestral rite the ancestors grant merit, children and prosperity. Bhishma relates that when he placed the rice ball on kusha grass rather than in his father's hand, the delighted Shantanu granted him the boon of dying only when he chose. Then Sanatkumara, who appeared to Markandeya in a form the size of a thumb, describes the creation of the ancestors: the gods, who had lost their understanding through Brahma's curse, regained knowledge from their own sons, so those sons came to be called fathers, pitris, and gods and ancestors honour one another.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "इत्याकर्ण्य श्राद्धदेवसूर्यान्वयमनुत्तमम् ।\nपर्यपृच्छन्मुनिश्रेष्ठः शौनकः सूतमादरात् ॥",
+   "hi": "श्राद्धदेव सूर्य का यह उत्तम वंश सुनकर मुनिश्रेष्ठ शौनक ने आदर से सूत से पूछा।",
+   "en": "Having heard of this excellent line of the Sun, Shraddhadeva, Shaunaka, best of sages, respectfully questioned Suta.",
+   "speaker_sa": "व्यास उवाच",
+   "speaker_hi": "व्यास ने कहा",
+   "speaker_en": "Vyasa said"
+  },
+  {
+   "n": 2,
+   "sa": "सूत सूत चिरञ्जीव व्यासशिष्य नमोऽस्तु ते ।\nश्राविता परमा दिव्या कथा परमपावनी ॥",
+   "hi": "हे सूत, हे सूत, चिरंजीवी हो; हे व्यास के शिष्य, तुम्हें नमस्कार; (तुमने) परम दिव्य, परम पवित्र कथा सुनाई।",
+   "en": "Suta, Suta, may you live long; disciple of Vyasa, salutations to you; you have told a supremely divine and purifying story.",
+   "speaker_sa": "शौनक उवाच",
+   "speaker_hi": "शौनक ने कहा",
+   "speaker_en": "Shaunaka said"
+  },
+  {
+   "n": 3,
+   "sa": "त्वया प्रोक्तः श्राद्धदेवः सूर्यः सद्वंशवर्धनः ।\nसंशयस्तत्र मे जातस्तं ब्रवीमि त्वदग्रतः ॥",
+   "hi": "तुमने उत्तम वंश को बढ़ाने वाले सूर्य को श्राद्धदेव कहा; उसमें मुझे संशय हुआ है, वह तुम्हारे सामने कहता हूँ।",
+   "en": "You called the Sun, who extends the noble line, Shraddhadeva; a doubt has arisen in me about that, which I put before you."
+  },
+  {
+   "n": 4,
+   "sa": "कुतो वै श्राद्धदेवत्वमादित्यस्य विवस्वतः ।\nश्रोतुमिच्छामि तत्प्रीत्या छिन्धि मे संशयं त्विमम् ॥",
+   "hi": "विवस्वान आदित्य का श्राद्धदेवत्व कहाँ से (आया)? यह मैं प्रेम से सुनना चाहता हूँ; मेरा यह संशय दूर करो।",
+   "en": "How did Vivasvan the Aditya come to be the god of the ancestral rite? I would gladly hear it; resolve this doubt for me."
+  },
+  {
+   "n": 5,
+   "sa": "श्राद्धस्यापि च माहात्म्यं तत्फलं च वद प्रभो ।\nप्रीताश्च पितरो येन श्रेयसा योजयन्ति तम् ॥",
+   "hi": "हे प्रभु, श्राद्ध की महिमा और उसका फल भी बताओ, जिससे प्रसन्न पितर उस (करने वाले) को कल्याण से युक्त करते हैं।",
+   "en": "Lord, tell me also the glory of the ancestral rite and its fruit, by which the ancestors, pleased, bestow blessings on the one who performs it."
+  },
+  {
+   "n": 6,
+   "sa": "एतच्च श्रोतुमिच्छामि पितृणां सर्गमुत्तमम् ।\nकथय त्वं विशेषेण कृपां कुरु महामते ॥",
+   "hi": "और यह भी सुनना चाहता हूँ: पितरों की उत्तम सृष्टि; हे महामति, कृपा करके विशेष रूप से कहो।",
+   "en": "And I would hear this too: the excellent creation of the ancestors; wise one, be kind and tell it in detail."
+  },
+  {
+   "n": 7,
+   "sa": "वच्मि तत्तेऽखिलं प्रीत्या पितृसर्गं तु शौनक ।\nमार्कण्डेयेन कथितं भीष्माय परिपृच्छते ॥",
+   "hi": "हे शौनक, मैं प्रेम से तुम्हें पितरों की वह सारी सृष्टि कहता हूँ, जो मार्कंडेय ने पूछने वाले भीष्म को (बताई थी)।",
+   "en": "Shaunaka, I will gladly tell you all about the creation of the ancestors, as Markandeya told it to Bhishma when he asked;",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 8,
+   "sa": "गीतं सनत्कुमारेण मार्कण्डेयाय धीमते ।\nतत्तेऽहं सम्प्रवक्ष्यामि सर्वकामफलप्रदम् ॥",
+   "hi": "(जो) सनत्कुमार ने बुद्धिमान मार्कंडेय को सुनाई; सब कामनाओं का फल देने वाली वह (कथा) मैं तुमसे कहूँगा।",
+   "en": "it was told by Sanatkumara to the wise Markandeya; I will tell you that story, which grants the fruit of every wish."
+  },
+  {
+   "n": 9,
+   "sa": "युधिष्ठिरेण सम्पृष्टो भीष्मो धर्मभृतां वरः ।\nशरशय्यास्थितः प्रोचे तच्छृणुष्व वदामि ते ॥",
+   "hi": "युधिष्ठिर के पूछने पर धर्म धारण करने वालों में श्रेष्ठ, शरशय्या पर लेटे भीष्म ने (जो) कहा, वह सुनो; मैं तुमसे कहता हूँ।",
+   "en": "Listen to what Bhishma, foremost of the upholders of dharma, said as he lay on his bed of arrows when Yudhishthira asked him; I will tell you."
+  },
+  {
+   "n": 10,
+   "sa": "पुष्टिकामेन पुंसां वै कथं पुष्टिरवाप्यते ।\nएतच्छ्रोतुं समिच्छामि किं कुर्वाणो न सीदति ॥",
+   "hi": "पुष्टि चाहने वाले पुरुषों को पुष्टि कैसे मिलती है? क्या करता हुआ (मनुष्य) कष्ट नहीं पाता? यह सुनना चाहता हूँ।",
+   "en": "How do men who seek prosperity attain it? What should one do so as not to suffer? This I wish to hear.",
+   "speaker_sa": "युधिष्ठिर उवाच",
+   "speaker_hi": "युधिष्ठिर ने कहा",
+   "speaker_en": "Yudhishthira said"
+  },
+  {
+   "n": 11,
+   "sa": "युधिष्ठिरेण सम्पृष्टं प्रश्नं श्रुत्वा स धर्मवित् ।\nभीष्मः प्रोवाच सुप्रीत्या सर्वेषां श‍ृण्वतां वचः ॥",
+   "hi": "युधिष्ठिर द्वारा पूछा गया प्रश्न सुनकर धर्म के ज्ञाता भीष्म ने सबके सुनते हुए प्रेम से यह वचन कहा:",
+   "en": "Hearing the question Yudhishthira had asked, Bhishma, who knew dharma, gladly spoke these words as all listened:",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 12,
+   "sa": "ये कुर्वन्ति नराः श्राद्धान्यपि प्रीत्या युधिष्ठिर ।\nश्राद्धैः प्रीणाति तत्सर्वं पितॄणां हि प्रसादतः ॥",
+   "hi": "\"हे युधिष्ठिर, जो मनुष्य प्रेम से श्राद्ध करते हैं, (वे) श्राद्धों से (पितरों को) प्रसन्न करते हैं; और पितरों की कृपा से वह सब (प्राप्त होता है)।",
+   "en": "\"Yudhishthira, those who perform the ancestral rites with love please the ancestors through them, and by the ancestors' grace they gain all things.",
+   "speaker_sa": "भीष्म उवाच",
+   "speaker_hi": "भीष्म ने कहा",
+   "speaker_en": "Bhishma said"
+  },
+  {
+   "n": 13,
+   "sa": "श्राद्धानि चैव कुर्वन्ति फलकामाः सदा नराः ।\nअभिसन्धाय पितरं पितुश्च पितरं तथा ॥",
+   "hi": "फल चाहने वाले मनुष्य सदा पिता, पिता के पिता",
+   "en": "People who desire rewards always perform the rites with their father, their father's father"
+  },
+  {
+   "n": 14,
+   "sa": "पितुः पितामहञ्चैव त्रिषु पिण्डेषु नित्यदा ।\nपितरो धर्मकामस्य प्रजाकामस्य च प्रजाम् ॥",
+   "hi": "और पिता के पितामह को लक्ष्य करके तीन पिंडों में श्राद्ध करते हैं; पितर धर्म चाहने वाले को (धर्म), संतान चाहने वाले को संतान,",
+   "en": "and their father's grandfather in mind, offering three rice balls; the ancestors grant merit to one who seeks merit, children to one who seeks children,"
+  },
+  {
+   "n": 15,
+   "sa": "पुष्टिकामस्य पुष्टिं च प्रयच्छन्ति युधिष्ठिर ॥",
+   "hi": "और हे युधिष्ठिर, पुष्टि चाहने वाले को पुष्टि देते हैं।\"",
+   "en": "and, Yudhishthira, prosperity to one who seeks prosperity.\""
+  },
+  {
+   "n": 16,
+   "sa": "वर्तन्ते पितरः स्वर्गे केषाञ्चिन्नरके पुनः ।\nप्राणिनां नियतं चापि कर्मजं फलमुच्यते ॥",
+   "hi": "\"कुछ के पितर स्वर्ग में रहते हैं, कुछ के फिर नरक में; और प्राणियों का कर्म से उत्पन्न फल निश्चित कहा जाता है।",
+   "en": "\"Some people's ancestors dwell in heaven, others' in hell; and the fruit of creatures' deeds is said to be fixed.",
+   "speaker_sa": "युधिष्ठिर उवाच",
+   "speaker_hi": "युधिष्ठिर ने कहा",
+   "speaker_en": "Yudhishthira said"
+  },
+  {
+   "n": 17,
+   "sa": "तानि श्राद्धानि दत्तानि कथं गच्छन्ति वै पितॄन् ।\nकथं शक्तास्तमाहर्त्तुं नरकस्थाः फलं पुनः ॥",
+   "hi": "तो दिए गए वे श्राद्ध पितरों तक कैसे पहुँचते हैं? और नरक में स्थित (पितर) फिर उस फल को कैसे ले सकते हैं?",
+   "en": "How then do the rites that are offered reach the ancestors? And how can those in hell receive their fruit?"
+  },
+  {
+   "n": 18,
+   "sa": "देवा अपि पितृन्स्वर्गे यजन्त इति मे श्रुतम् ।\nएतदिच्छाम्यहं श्रोतुं विस्तरेण ब्रवीहि मे ॥",
+   "hi": "मैंने सुना है कि देवता भी स्वर्ग में पितरों का यजन करते हैं; यह मैं विस्तार से सुनना चाहता हूँ, मुझसे कहिए।\"",
+   "en": "I have heard that even the gods worship the ancestors in heaven; I wish to hear about this in detail; tell me.\""
+  },
+  {
+   "n": 19,
+   "sa": "अत्र ते कीर्तयिष्यामि यथा श्रुतमरिन्दम ।\nपित्रा मम पुरा गीतं लोकान्तरगतेन वै ॥",
+   "hi": "\"हे शत्रुदमन, इस विषय में मैं जैसा सुना है, वैसा कहूँगा, जो पहले परलोक गए मेरे पिता ने (मुझसे) कहा था।",
+   "en": "\"Tamer of foes, I will tell you on this matter what I have heard, as my father once told me after he had gone to the other world.",
+   "speaker_sa": "भीष्म उवाच",
+   "speaker_hi": "भीष्म ने कहा",
+   "speaker_en": "Bhishma said"
+  },
+  {
+   "n": 20,
+   "sa": "श्राद्धकाले मम पितुर्मया पिण्डः समुद्यतः ।\nमत्पिता मम हस्तेन भित्त्वा भूमिमयाचत ॥",
+   "hi": "मेरे पिता के श्राद्ध के समय मैंने पिंड उठाया; मेरे पिता ने भूमि को भेदकर (निकलकर) मेरे हाथ से (पिंड) माँगा।",
+   "en": "At my father's ancestral rite I raised the rice ball; my father broke through the earth and asked to take it from my hand."
+  },
+  {
+   "n": 21,
+   "sa": "नैष कल्पविधिर्दृष्ट इति निश्चित्य चाप्यहम् ।\nकुशेष्वेव ततः पिण्डं दत्तवानविचारयन् ॥",
+   "hi": "यह शास्त्र-विधि में नहीं देखा गया, यह निश्चय करके मैंने बिना (और) विचारे पिंड कुशों पर ही दे दिया।",
+   "en": "Deciding that this was not the way laid down in the rules, I placed the rice ball on the kusha grass without hesitation."
+  },
+  {
+   "n": 22,
+   "sa": "ततः पिता मे सन्तुष्टो वाचा मधुरया तदा ।\nउवाच भरतश्रेष्ठ प्रीयमाणो मयानघ ॥",
+   "hi": "हे भरतश्रेष्ठ, हे निष्पाप, तब मुझसे प्रसन्न हुए मेरे पिता संतुष्ट होकर मधुर वाणी से बोले:",
+   "en": "Then, best of the Bharatas, sinless one, my father, pleased with me, spoke in a sweet voice:"
+  },
+  {
+   "n": 23,
+   "sa": "त्वया दायादवानस्मि धर्मज्ञेन विपश्चिता ।\nतारितोऽहं तु जिज्ञासा कृता मे पुरुषोत्तम ॥",
+   "hi": "'तुम धर्मज्ञ और विद्वान (पुत्र) से मैं (योग्य) उत्तराधिकारी वाला हूँ; मैं तारा गया; हे पुरुषोत्तम, मैंने (तुम्हारी) परीक्षा ली थी।",
+   "en": "'In you, wise and knowing dharma, I have a worthy heir; I am saved; best of men, I was testing you."
+  },
+  {
+   "n": 24,
+   "sa": "प्रमाणं यद्धि कुरुते धर्माचारेण पार्थिवः ।\nप्रजास्तदनुवर्तन्ते प्रमाणाचरितं सदा ॥",
+   "hi": "राजा धर्माचरण से जो प्रमाण (उदाहरण) स्थापित करता है, प्रजा सदा उसी प्रमाण के आचरण का अनुसरण करती है।",
+   "en": "Whatever standard a king sets by his righteous conduct, his people always follow that example."
+  },
+  {
+   "n": 25,
+   "sa": "श‍ृणु त्वं भरतश्रेष्ठ वेदधर्मांश्च शाश्वतान् ।\nप्रमाणं वेदधर्मस्य पुत्र निर्वर्त्तितं त्वया ॥",
+   "hi": "हे भरतश्रेष्ठ, सनातन वेद-धर्मों को सुनो; हे पुत्र, तुमने वेद-धर्म के प्रमाण का पालन किया है।",
+   "en": "Best of the Bharatas, listen to the eternal laws of the Veda; my son, you have upheld the authority of Vedic law."
+  },
+  {
+   "n": 26,
+   "sa": "तस्मात्तवाहं सुप्रीतः प्रीत्या वरमनुत्तमम् ।\nददामि त्वं प्रतीच्छस्व त्रिषु लोकेषु दुर्लभम् ॥",
+   "hi": "इसलिए मैं तुमसे अत्यंत प्रसन्न होकर प्रेम से तीनों लोकों में दुर्लभ उत्तम वर देता हूँ; उसे स्वीकार करो:",
+   "en": "So, delighted with you, I lovingly give you a supreme boon, rare in the three worlds; accept it:"
+  },
+  {
+   "n": 27,
+   "sa": "न ते प्रभविता मृत्युर्यावज्जीवितुमिच्छसि ।\nत्वत्तोऽभ्यनुज्ञां सम्प्राप्य मृत्युः प्रभविता पुनः ॥",
+   "hi": "जब तक तुम जीना चाहो, मृत्यु तुम पर प्रभाव नहीं करेगी; तुमसे अनुमति पाकर ही मृत्यु (तुम पर) प्रभाव करेगी।",
+   "en": "death will have no power over you for as long as you wish to live; only with your permission will death prevail over you."
+  },
+  {
+   "n": 28,
+   "sa": "किं वा ते प्रार्थितं भूयो ददामि वरमुत्तमम् ।\nतद् ब्रूहि भरतश्रेष्ठ यत्ते मनसि वर्तते ॥",
+   "hi": "या फिर तुम्हारा और क्या प्रार्थित (वर) है? मैं उत्तम वर देता हूँ; हे भरतश्रेष्ठ, जो तुम्हारे मन में हो, वह कहो।'",
+   "en": "Or what else do you desire? I will give you an excellent boon; best of the Bharatas, tell me what is in your heart.'"
+  },
+  {
+   "n": 29,
+   "sa": "इत्युक्तवति तस्मिंस्तु अभिवाद्य कृताञ्जलिः ।\nअवोचं कृतकृत्योऽहं प्रसन्ने त्वयि मानद ।\nप्रश्नं पृच्छामि वै कञ्चिद्वाच्यः स भवता स्वयम् ॥",
+   "hi": "उनके ऐसा कहने पर मैंने प्रणाम करके हाथ जोड़कर कहा: 'हे मान देने वाले, आपके प्रसन्न होने पर मैं कृतकृत्य हूँ; मैं कोई प्रश्न पूछता हूँ, आप स्वयं उसका उत्तर दें।'",
+   "en": "When he had said this, I bowed with folded hands and said: 'Giver of honour, with you pleased I have all I could want; I ask you a question; answer it yourself.'"
+  },
+  {
+   "n": 30,
+   "sa": "स मामुवाच तद् ब्रूहि यदीच्छसि वदामि ते ।\nइत्युक्तेन मया तत्र पृष्टः प्रोवाच तं नृपः ॥",
+   "hi": "उन्होंने मुझसे कहा: 'यदि चाहते हो तो कहो, मैं तुम्हें बताऊँगा।' ऐसा कहे जाने पर मेरे पूछने पर उस राजा ने कहा:",
+   "en": "He said to me, 'Ask, if you wish, and I will tell you.' So bidden, I asked, and the king replied:"
+  },
+  {
+   "n": 31,
+   "sa": "श‍ृणु तात प्रवक्ष्यामि प्रश्नं तेऽहं यथार्थतः ।\nपितृकल्पं च निखिलं मार्कण्डेयेन मे श्रुतम् ॥",
+   "hi": "'हे तात, सुनो; मैं तुम्हारे प्रश्न का यथार्थ उत्तर दूँगा, और पूरा पितृकल्प, जो मैंने मार्कंडेय से सुना है।",
+   "en": "'Listen, my son; I will answer your question truly, and tell you the whole rite of the ancestors as I heard it from Markandeya.",
+   "speaker_sa": "शन्तनुरुवाच",
+   "speaker_hi": "शांतनु ने कहा",
+   "speaker_en": "Shantanu said"
+  },
+  {
+   "n": 32,
+   "sa": "यत्त्वं पृच्छसि मां तात तदेवाहं महामुनिम् ।\nमार्कण्डेयमपृच्छं हि स मां प्रोवाच धर्मवित् ॥",
+   "hi": "हे तात, तुम मुझसे जो पूछ रहे हो, वही मैंने महामुनि मार्कंडेय से पूछा था, और उन धर्मज्ञ ने मुझसे कहा:'",
+   "en": "My son, what you ask me is just what I asked the great sage Markandeya, and he, knowing dharma, told me:'"
+  },
+  {
+   "n": 33,
+   "sa": "श‍ृणु राजन्मया दृष्टं कदाचित्पश्यता दिवम् ।\nविमानं महदायान्तमन्तरेण गिरेस्तदा ॥",
+   "hi": "'हे राजन्, सुनो; एक बार आकाश की ओर देखते हुए मैंने पर्वत के बीच से एक बड़ा विमान आता देखा।",
+   "en": "'Listen, king; once, as I was looking up at the sky, I saw a great celestial chariot coming between the mountains.",
+   "speaker_sa": "मार्कण्डेय उवाच",
+   "speaker_hi": "मार्कंडेय ने कहा",
+   "speaker_en": "Markandeya said"
+  },
+  {
+   "n": 34,
+   "sa": "तस्मिन्विमाने पर्यक्षं ज्वलिताङ्गारवर्चसम् ।\nमहातेजः प्रज्वलन्तं निर्विशेषं मनोहरम् ॥",
+   "hi": "उस विमान में मैंने जलते अंगारों जैसी कांति वाला, महातेजस्वी, प्रज्वलित, अद्वितीय, मनोहर पलंग देखा।",
+   "en": "In that chariot I saw a couch, glowing like burning coals, of great brilliance, blazing, incomparable and lovely."
+  },
+  {
+   "n": 35,
+   "sa": "अपश्यं चैव तत्राहं शयानं दीप्ततेजसम् ।\nअङ्गुष्ठमात्रं पुरुषमग्नावग्निमिवाहितम् ॥",
+   "hi": "और वहाँ मैंने प्रज्वलित तेज वाले, अग्नि में रखी अग्नि जैसे, अंगूठे जितने (आकार के) एक पुरुष को लेटे देखा।",
+   "en": "And there I saw lying a Person the size of a thumb, of blazing radiance, like fire set within fire."
+  },
+  {
+   "n": 36,
+   "sa": "सोऽहं तस्मै नमः कृत्वा प्रणम्य शिरसा प्रभुम् ।\nअपृच्छं चैव तमहं विद्याम त्वां कथं विभो ॥",
+   "hi": "मैंने उन प्रभु को नमस्कार करके, सिर से प्रणाम करके उनसे पूछा: हे विभु, हम आपको कैसे जानें?",
+   "en": "I bowed to that lord, prostrating my head, and asked him: Lord, how may we know you?"
+  },
+  {
+   "n": 37,
+   "sa": "स मामुवाच धर्मात्मा ते न तद्विद्यते तपः ।\nयेन त्वं बुध्यसे मां हि मुने वै ब्रह्मणः सुतम् ॥",
+   "hi": "उन धर्मात्मा ने मुझसे कहा: 'हे मुनि, तुम्हारा वह तप नहीं है जिससे तुम मुझे ब्रह्मा का पुत्र जान सको।",
+   "en": "That righteous one said to me: \"Sage, you do not have the austerity by which you could know me as the son of Brahma."
+  },
+  {
+   "n": 38,
+   "sa": "सनत्कुमारमिति मां विद्धि किं करवाणि ते ।\nये त्वन्ये ब्रह्मणः पुत्राः कनीयांसस्तु ते मम ॥",
+   "hi": "मुझे सनत्कुमार जानो; तुम्हारा क्या (कार्य) करूँ? ब्रह्मा के जो दूसरे पुत्र हैं, वे मेरे छोटे भाई हैं,",
+   "en": "Know me as Sanatkumara; what can I do for you? Brahma's other sons are my younger brothers,"
+  },
+  {
+   "n": 39,
+   "sa": "भ्रातरः सप्त दुर्धर्षा येषां वंशाः प्रतिष्ठिताः ।\nवयं तु यतिधर्माणः संयम्यात्मानमात्मनि ॥",
+   "hi": "सात दुर्जेय भाई, जिनके वंश स्थापित हैं; परंतु हम (भाई) यति-धर्म वाले हैं, जो आत्मा को आत्मा में संयत करके (रहते हैं)।",
+   "en": "seven invincible brothers, whose lines are established; but we follow the way of the ascetic, restraining the self within the Self."
+  },
+  {
+   "n": 40,
+   "sa": "यथोत्पन्नस्तथैवाहं कुमार इति विश्रुतः ।\nतस्मात्सनत्कुमारं मे नामैतत्कथितं मुने ॥",
+   "hi": "मैं जैसा उत्पन्न हुआ था, वैसा ही (रहा), (इसलिए) कुमार नाम से प्रसिद्ध हूँ; इसलिए, हे मुनि, मेरा नाम सनत्कुमार कहा गया है।",
+   "en": "As I was born, so I have remained, and so I am known as Kumara, the youth; that, sage, is why my name is Sanatkumara, the eternal youth."
+  },
+  {
+   "n": 41,
+   "sa": "यद्भक्त्या ते तपश्चीर्णं मम दर्शनकाङ्क्षया ।\nएष दृष्टोऽस्मि भद्रं ते कं कामं करवाणि ते ॥",
+   "hi": "मेरे दर्शन की इच्छा से तुमने भक्ति से जो तप किया, (उससे) मैं यह दिख गया हूँ; तुम्हारा कल्याण हो; तुम्हारी कौन-सी कामना पूरी करूँ?'",
+   "en": "Because of the austerity you practised in devotion, longing to see me, here I am before you; bless you; what wish shall I fulfil for you?\""
+  },
+  {
+   "n": 42,
+   "sa": "इत्युक्तवन्तं तं चाहं प्रावोचं त्वं श‍ृणु प्रभो ।\nपितॄणामादिसर्गं च कथयस्व यथातथम् ॥",
+   "hi": "ऐसा कहने वाले उनसे मैंने कहा: 'हे प्रभु, सुनिए; पितरों की आदि-सृष्टि को यथार्थ रूप से कहिए।'",
+   "en": "To him who spoke thus I said: \"Lord, listen; tell me truly about the first creation of the ancestors.\""
+  },
+  {
+   "n": 43,
+   "sa": "इत्युक्तः स तु मां प्राह श‍ृणु सर्वं यथातथम् ।\nवच्मि ते तत्त्वतस्तात पितृसर्गं शुभावहम् ॥",
+   "hi": "ऐसा कहे जाने पर उन्होंने मुझसे कहा: 'हे तात, सब यथार्थ सुनो; मैं तुमसे कल्याणकारी पितृ-सृष्टि को तत्त्व से कहता हूँ।'",
+   "en": "So asked, he said to me: \"My child, hear it all as it is; I will tell you truly of the auspicious creation of the ancestors.\""
+  },
+  {
+   "n": 44,
+   "sa": "देवान्पुरासृजद्ब्रह्मा मां यक्षध्वं स चाह तान् ।\nतमुत्सृज्य तमात्मानमयजंस्ते फलार्थिनः ॥",
+   "hi": "\"पहले ब्रह्मा ने देवताओं को रचा और उनसे कहा: 'मेरा यजन करो'; (पर) फल चाहने वाले उन्होंने उन्हें छोड़कर अपना ही यजन किया।",
+   "en": "\"In the beginning Brahma created the gods and told them, 'Worship me'; but they, seeking rewards, ignored him and worshipped themselves.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 45,
+   "sa": "ते शप्ता ब्रह्मणा मूढा नष्टसंज्ञा भविष्यथ ।\nतस्मात्किञ्चिदजानन्तो नष्टसंज्ञाः पितामहम् ॥",
+   "hi": "ब्रह्मा ने उन मूढ़ों को शाप दिया: 'तुम ज्ञान-शून्य हो जाओगे।' इसलिए कुछ भी न जानते हुए, ज्ञान खोए हुए (देवताओं ने) पितामह से",
+   "en": "Brahma cursed those fools: 'You will lose your understanding.' So, knowing nothing, bereft of understanding, they"
+  },
+  {
+   "n": 46,
+   "sa": "प्रोचुस्तं प्रणताः सर्वे कुरुष्वानुग्रहं हि नः ।\nइत्युक्तस्तानुवाचेदं प्रायश्चित्तार्थमेव हि ॥",
+   "hi": "प्रणाम करके कहा: 'हम पर कृपा कीजिए।' ऐसा कहे जाने पर (उन्होंने) प्रायश्चित्त के लिए उनसे यह कहा:",
+   "en": "bowed to the Grandsire and said, 'Have mercy on us.' Thus entreated, he told them, by way of atonement:"
+  },
+  {
+   "n": 47,
+   "sa": "पुत्रान्स्वान्परिपृच्छध्वं ततो ज्ञानमवाप्स्यथ ।\nइत्युक्ता नष्टसंज्ञास्ते पुत्रान्पप्रच्छुरोजसा ॥",
+   "hi": "'अपने पुत्रों से पूछो, तब तुम्हें ज्ञान मिलेगा।' ऐसा कहे जाने पर ज्ञान खोए हुए उन्होंने उत्साह से अपने पुत्रों से पूछा।",
+   "en": "'Ask your own sons; then you will gain knowledge.' So told, the gods who had lost their understanding eagerly questioned their sons."
+  },
+  {
+   "n": 48,
+   "sa": "प्रायश्चित्तार्थमेवाधिलब्धसंज्ञा दिवौकसः ।\nगम्यतां पुत्रका एवं पुत्रैरुक्ताश्च तेऽनघ ॥",
+   "hi": "प्रायश्चित्त के लिए ही (पूछकर) स्वर्गवासियों ने ज्ञान पाया; हे निष्पाप, पुत्रों ने उनसे कहा: 'हे पुत्रको, जाओ।'",
+   "en": "Only through this atonement did the dwellers of heaven regain understanding; sinless one, their sons said to them, 'Go, little sons.'"
+  },
+  {
+   "n": 49,
+   "sa": "अभिशप्तास्तु ते देवाः पुत्रकामेन वेधसम् ।\nपप्रच्छुरुक्ताः पुत्रैस्ते गतास्ते पुत्रका इति ॥",
+   "hi": "शाप पाए हुए वे देवता पुत्र (के संबोधन) के कारण ब्रह्मा के पास गए और पूछा: 'पुत्रों ने हमें पुत्रक कहा, (यह कैसे?)'",
+   "en": "Those cursed gods, troubled at being called sons, went to the Creator and asked: 'Our sons called us little sons; how can this be?'"
+  },
+  {
+   "n": 50,
+   "sa": "ततस्तानब्रवीद्देवो देवान्ब्रह्मा ससंशयान् ।\nश‍ृणुध्वं निर्जराः सर्वे यूयं न ब्रह्मवादिनः ॥",
+   "hi": "तब ब्रह्मा देव ने संशय वाले उन देवताओं से कहा: 'हे सब अमरो, सुनो; तुम ब्रह्मवादी नहीं हो।",
+   "en": "Then Brahma said to the doubting gods: 'Listen, all you immortals; you are not knowers of Brahman."
+  },
+  {
+   "n": 51,
+   "sa": "तस्माद्यदुक्तं युष्माकं पुत्रैस्तैर्ज्ञानिसत्तमैः ।\nमन्तव्यं संशयं त्यक्त्वा तथा न च तदन्यथा ॥",
+   "hi": "इसलिए ज्ञानियों में श्रेष्ठ उन पुत्रों ने तुमसे जो कहा, उसे संशय छोड़कर (सत्य) मानना चाहिए, वैसा ही, अन्यथा नहीं।",
+   "en": "So what your sons, the best of the wise, have said to you must be accepted without doubt, just as it is and not otherwise."
+  },
+  {
+   "n": 52,
+   "sa": "देवाश्च पितरश्चैव यजध्वं त्रिदिवौकसः ।\nपरस्परं महाप्रीत्या सर्वकामफलप्रदाः ॥",
+   "hi": "हे स्वर्गवासियो, देवता और पितर, (तुम) परस्पर बड़े प्रेम से एक-दूसरे का यजन करो और सब कामनाओं का फल देने वाले बनो।'\"",
+   "en": "Dwellers in heaven, gods and ancestors, worship one another with great love and become givers of the fruit of every wish.'\""
+  },
+  {
+   "n": 53,
+   "sa": "ततस्ते छिन्नसन्देहाः प्रीतिमन्तः परस्परम् ।\nबभूवुर्मुनिशार्दूल ब्रह्मवाक्यात्सुखप्रदाः ॥",
+   "hi": "\"हे मुनिशार्दूल, तब ब्रह्मा के वचन से संदेह-रहित होकर वे परस्पर प्रेम वाले और सुख देने वाले हुए।",
+   "en": "\"Then, tiger among sages, their doubts dispelled by Brahma's word, they became loving towards one another and givers of happiness.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 54,
+   "sa": "ततो देवा हि प्रोचुस्तान्यदुक्ताः पुत्रका वयम् ।\nतस्माद्भवन्तः पितरो भविष्यथ न संशयः ॥",
+   "hi": "तब देवताओं ने उनसे कहा: 'क्योंकि (तुमने) हमें पुत्रक कहा, इसलिए आप पितर होंगे, इसमें संशय नहीं।",
+   "en": "Then the gods said to them: 'Since you called us little sons, you will be the fathers, the pitris; of this there is no doubt."
+  },
+  {
+   "n": 55,
+   "sa": "पितृश्राद्धे क्रियां कश्चित्करिष्यति न संशयः ।\nश्राद्धैराप्यायितः सोमो लोकानाप्याययिष्यति ॥",
+   "hi": "कोई (मनुष्य) पितृ-श्राद्ध में कर्म करेगा, इसमें संशय नहीं; श्राद्धों से तृप्त सोम लोकों को तृप्त करेगा,",
+   "en": "People will certainly perform rites for the fathers; the moon, nourished by these rites, will nourish the worlds,"
+  },
+  {
+   "n": 56,
+   "sa": "समुद्रं पर्वतवनं जङ्गमाजङ्गमैर्वृतम् ।\nश्राद्धानि पुष्टिकामाश्च ये करिष्यन्ति मानवाः ॥",
+   "hi": "पर्वतों, वनों और चर-अचर से भरे समुद्र (और पृथ्वी) को; जो पुष्टि चाहने वाले मनुष्य श्राद्ध करेंगे,",
+   "en": "the ocean and the earth with its mountains and forests, filled with moving and unmoving beings; to people who perform the rites seeking prosperity,"
+  },
+  {
+   "n": 57,
+   "sa": "तेभ्यः पुष्टिप्रदाश्चैव पितरः प्रीणिताः सदा ।\nश्राद्धे ये च प्रदास्यन्ति त्रीन्पिण्डान्नामगोत्रतः ॥",
+   "hi": "उन्हें प्रसन्न पितर सदा पुष्टि देने वाले (होंगे); और जो श्राद्ध में नाम और गोत्र से तीन पिंड देंगे,",
+   "en": "the ancestors, pleased, will always grant prosperity; and those who in the rite offer three rice balls with name and lineage,"
+  },
+  {
+   "n": 58,
+   "sa": "सर्वत्र वर्तमानास्ते पितरः प्रपितामहाः ।\nभावयिष्यन्ति सततं श्राद्धदानेन तर्पिताः ॥",
+   "hi": "उन्हें, सर्वत्र रहने वाले वे पितर और प्रपितामह, श्राद्ध-दान से तृप्त होकर सदा (समृद्ध) करेंगे।",
+   "en": "them the fathers and great-grandfathers, present everywhere, satisfied by the offering, will always make prosper."
+  },
+  {
+   "n": 59,
+   "sa": "इति तद्वचनं सत्यं भवत्वथ दिवौकसः ।\nपुत्राश्च पितरश्चैव वयं सर्वे परस्परम् ॥",
+   "hi": "हे स्वर्गवासियो, यह वचन सत्य हो; पुत्र और पितर, हम सब परस्पर (एक-दूसरे के हैं)।'",
+   "en": "Dwellers in heaven, let this word be true: sons and fathers, we are all one another's.'"
+  },
+  {
+   "n": 60,
+   "sa": "एवं ते पितरो देवा धर्मतः पुत्रतां गताः ।\nअन्योऽन्यं पितरो वै ते प्रथिताः क्षितिमण्डले ॥",
+   "hi": "इस प्रकार वे पितर देवता धर्म से पुत्र-भाव को प्राप्त हुए; वे परस्पर पितर (के रूप में) पृथ्वी-मंडल में प्रसिद्ध हुए।\"",
+   "en": "Thus those ancestors and gods, by dharma, became sons to one another; and they became famed throughout the earth as one another's fathers.\""
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

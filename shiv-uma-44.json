@@ -1,0 +1,897 @@
+{
+ "chapter": 44,
+ "title_sa": "व्यासोत्पत्तिवर्णनम्",
+ "title_hi": "व्यास की उत्पत्ति",
+ "title_en": "The Birth of Vyasa",
+ "summary_hi": "मुनि पूछते हैं कि शांतनु की पत्नी सत्यवती से पराशर द्वारा व्यास कैसे जन्मे। सूत बताते हैं कि तीर्थयात्रा करते पराशर यमुना पार करने के लिए निषाद की पुत्री मत्स्यगंधा की नाव में बैठे और उस पर मोहित हुए। उसके संकोच करने पर उन्होंने उसे योजनगंधा बनाया, कोहरा रचा और वर दिया कि उसका कन्यात्व बना रहेगा और वह सत्यवती कहलाएगी। उसी द्वीप पर जन्मे पुत्र द्वैपायन तुरंत तप करने चले गए, और वेदों का विभाग करने से वेदव्यास कहलाए। अनेक तीर्थों की यात्रा करके व्यास काशी पहुँचे, व्यासेश्वर लिंग स्थापित किया, और पुराण रचने की शक्ति के लिए मध्यमेश्वर की आराधना की। शिव ने बालक रूप में दर्शन देकर वर दिया कि वे उनके कंठ में स्थित होकर इतिहास और पुराण रचेंगे; व्यास के अभिलाषाष्टक स्तोत्र की महिमा कही गई। फिर अठारह पुराणों के नाम और उनके नामों के कारण दिए गए हैं।",
+ "summary_en": "The sages ask how Vyasa was born to Satyavati, wife of Shantanu, by Parashara. Suta relates that Parashara, travelling on pilgrimage, boarded the boat of Matsyagandha, a fisherman's daughter, to cross the Yamuna, and was overcome with desire for her. When she hesitated, he made her fragrant for a yojana around, created a mist and granted that her maidenhood would remain and that she would be called Satyavati. The son born to her on that island, Dvaipayana, left at once to practise austerity, and because he divided the Vedas he was called Vedavyasa. After visiting many holy places Vyasa came to Kashi, established the Vyasesvara linga and worshipped Madhyameshvara for the power to compose the Puranas. Shiva appeared to him as a child and promised to dwell in his throat and compose the epics and Puranas through him; the glory of Vyasa's hymn of eight wishes is told. Then the eighteen Puranas are named, with the reasons for their names.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "व्यासोत्पत्तिं महाबुद्धे ब्रूहि सूत दयानिधे ।\nकृपया परया स्वामिन् कृतार्थान्नः कुरु प्रभो ॥",
+   "hi": "हे महाबुद्धि, हे दया के भंडार सूत, व्यास की उत्पत्ति बताइए; हे स्वामी, हे प्रभु, परम कृपा करके हमें कृतार्थ कीजिए।",
+   "en": "Wise Suta, ocean of compassion, tell us of the birth of Vyasa; master and lord, in your great kindness fulfil our wish.",
+   "speaker_sa": "मुनय ऊचुः",
+   "speaker_hi": "मुनियों ने कहा",
+   "speaker_en": "The sages said"
+  },
+  {
+   "n": 2,
+   "sa": "व्यासस्य जननी प्रोक्ता नाम्ना सत्यवती शुभा ।\nविवाहिता तु सा देवी राज्ञा शन्तनुना किल ॥",
+   "hi": "व्यास की माता का नाम शुभ सत्यवती कहा गया है; वह देवी राजा शांतनु से विवाहित थीं।",
+   "en": "Vyasa's mother is said to be the good Satyavati; that lady was married to King Shantanu."
+  },
+  {
+   "n": 3,
+   "sa": "तस्यां जातो महायोगी कथं व्यासः पराशरात् ।\nसन्देहोऽत्र महाञ्जातस्तं भवाञ्छेत्तुमर्हति ॥",
+   "hi": "उनमें पराशर से महायोगी व्यास कैसे जन्मे? इसमें बड़ा संदेह उत्पन्न हुआ है; आप उसे दूर करें।",
+   "en": "How then was the great yogi Vyasa born to her of Parashara? A great doubt has arisen here; please remove it."
+  },
+  {
+   "n": 4,
+   "sa": "एकदा तीर्थयात्रायां व्रजन्योगी पराशरः ।\nयदृच्छयागतो रम्यं यमुनायास्तटं शुभम् ॥",
+   "hi": "एक बार तीर्थयात्रा पर जाते हुए योगी पराशर संयोग से यमुना के सुंदर, शुभ तट पर आए।",
+   "en": "Once the yogi Parashara, going on pilgrimage, happened to come to the lovely, holy bank of the Yamuna.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 5,
+   "sa": "निषादमाह धर्मात्मा कुर्वन्तं भोजनं तदा ।\nनयस्व यमुनापारं जलयानेन मामरम् ॥",
+   "hi": "उन धर्मात्मा ने तब भोजन करते हुए निषाद से कहा: \"मुझे नाव से शीघ्र यमुना के पार ले चलो।\"",
+   "en": "That righteous man said to a fisherman who was eating his meal: \"Take me quickly across the Yamuna by boat.\""
+  },
+  {
+   "n": 6,
+   "sa": "इत्युक्तो मुनिना तेन निषादः स्वसुतां जगौ ।\nमत्स्यगन्धाममुं बाले पारं नावा नय द्रुतम् ॥",
+   "hi": "मुनि के ऐसा कहने पर निषाद ने अपनी पुत्री से कहा: \"हे बाले, मत्स्यगंधे, इन्हें नाव से शीघ्र पार ले जाओ।",
+   "en": "At the sage's words the fisherman said to his daughter: \"Girl, Matsyagandha, take him across quickly by boat."
+  },
+  {
+   "n": 7,
+   "sa": "तापसोऽयं महाभागे दृश्यन्तीगर्भसम्भवः ।\nतितीर्षुरस्ति धर्माब्धिश्चतुराम्नायपारगः ॥",
+   "hi": "हे महाभाग्यशाली, ये तपस्वी दृश्यंती के गर्भ से उत्पन्न, धर्म के सागर और चारों वेदों में पारंगत हैं, (और) पार जाना चाहते हैं।\"",
+   "en": "Fortunate one, this ascetic, born of Drishyanti's womb, an ocean of dharma and master of the four Vedas, wishes to cross.\""
+  },
+  {
+   "n": 8,
+   "sa": "इति विज्ञापिता पित्रा मत्स्यगन्धा महामुनिम् ।\nसंवाहयति नौकायामासीनं सूर्यरोचिषम् ॥",
+   "hi": "पिता के ऐसा कहने पर मत्स्यगंधा नाव में बैठे सूर्य जैसे तेजस्वी महामुनि को (नाव) खेकर ले जाने लगी।",
+   "en": "So told by her father, Matsyagandha began to row the great sage, radiant as the sun, seated in the boat."
+  },
+  {
+   "n": 9,
+   "sa": "कालयोगान्महायोगी तस्यां कामातुरोऽभवत् ।\nदृष्ट्वा योऽप्सरसां रूपं न कदापि विमोहितः ॥",
+   "hi": "समय के योग से वह महायोगी, जो अप्सराओं का रूप देखकर भी कभी मोहित नहीं हुए थे, उस पर काम से व्याकुल हो गए।",
+   "en": "By the turn of fate that great yogi, who had never been moved even by the beauty of apsaras, was overcome with desire for her."
+  },
+  {
+   "n": 10,
+   "sa": "ग्रहीतुकामः स मुनिर्दाशकन्यां मनोहराम् ।\nदक्षिणेन करेणैतामस्पृशद्दक्षिणे करे ॥",
+   "hi": "उस मनोहर धीवर-कन्या को ग्रहण करने के इच्छुक मुनि ने अपने दाहिने हाथ से उसका दाहिना हाथ छुआ।",
+   "en": "Wishing to take that lovely fisher-girl, the sage touched her right hand with his own right hand."
+  },
+  {
+   "n": 11,
+   "sa": "तमुवाच विशालाक्षी वचनं स्मितपूर्वकम् ।\nकिमिदं क्रियते कर्म वाचंयमविगर्हितम् ॥",
+   "hi": "बड़ी आँखों वाली उसने मुस्कराकर उनसे कहा: \"यह क्या कर्म किया जा रहा है, जो वाणी-संयमी (मुनि) के लिए निंदनीय है?",
+   "en": "The wide-eyed girl smiled and said to him: \"What is this you are doing, which a sage vowed to restraint should be ashamed of?"
+  },
+  {
+   "n": 12,
+   "sa": "वसिष्ठस्य कुले रम्ये त्वं जातोऽसि महामते ।\nनिषादजा त्वहं ब्रह्मन् कथं सङ्गो घटेत नौ ॥",
+   "hi": "हे महामति, आप वसिष्ठ के सुंदर कुल में जन्मे हैं, और हे ब्रह्मन्, मैं निषाद की पुत्री हूँ; हमारा संग कैसे हो सकता है?",
+   "en": "Wise one, you were born in the noble line of Vasishtha, and I, Brahmin, am a fisherman's daughter; how could we come together?"
+  },
+  {
+   "n": 13,
+   "sa": "दुर्लभं मानुषं जन्म ब्राह्मणत्वं विशेषतः ।\nतत्रापि तापसत्वं च दुर्लभं मुनिसत्तम ॥",
+   "hi": "हे मुनिश्रेष्ठ, मनुष्य-जन्म दुर्लभ है, विशेषकर ब्राह्मणत्व, और उसमें भी तपस्वी होना दुर्लभ है।",
+   "en": "Best of sages, a human birth is hard to win, Brahminhood harder still, and among Brahmins, the life of an ascetic is rarest of all."
+  },
+  {
+   "n": 14,
+   "sa": "विद्यया वपुषा वाचा कुलशीलेन चान्वितः ।\nकामबाणवशं यातो महदाश्चर्यमत्र हि ॥",
+   "hi": "विद्या, शरीर, वाणी, कुल और शील से युक्त (होकर भी आप) काम के बाण के वश में आ गए, यह बड़ा आश्चर्य है।\"",
+   "en": "Endowed with learning, body, speech, family and character, you have fallen to the arrows of desire; this is a great wonder.\""
+  },
+  {
+   "n": 15,
+   "sa": "प्रवृत्तमप्यसत्कर्म कर्तुमेनं न कोऽपि ह ।\nभुवि वारयितुं शक्तः शापभीत्यास्य योगिनः ॥",
+   "hi": "(उसने मन में सोचा:) \"इस योगी के शाप के भय से, बुरे कर्म में प्रवृत्त इसे भी पृथ्वी पर कोई रोक नहीं सकता।\"",
+   "en": "She thought to herself: \"For fear of this yogi's curse, no one on earth can stop him, even when he sets out to do wrong.\""
+  },
+  {
+   "n": 16,
+   "sa": "इति सञ्चिन्त्य हृदये निजगाद महामुनिम् ।\nतावद्धैर्यं कुरु स्वामिन्यावत्त्वां पारयामि न ॥",
+   "hi": "हृदय में ऐसा सोचकर उसने महामुनि से कहा: \"हे स्वामी, तब तक धैर्य रखिए जब तक मैं आपको पार नहीं ले जाती।\"",
+   "en": "Thinking this in her heart, she said to the great sage: \"Master, be patient until I have taken you across.\""
+  },
+  {
+   "n": 17,
+   "sa": "इति श्रुत्वा वचस्तस्या योगिराजः पराशरः ।\nतत्याज पाणिं तरसा सिन्धोः पारं गतः पुनः ॥",
+   "hi": "उसका यह वचन सुनकर योगिराज पराशर ने शीघ्र हाथ छोड़ दिया और नदी के पार पहुँचे।",
+   "en": "Hearing her words, Parashara, king of yogis, at once let go of her hand and reached the far bank.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 18,
+   "sa": "पुनर्जग्राह तां बालां मुनिंः कामप्रपीडितः ।\nकम्पमाना तु सा बाला तमुवाच दयानिधिम् ॥",
+   "hi": "काम से पीड़ित मुनि ने फिर उस बाला को पकड़ा; काँपती हुई उस बाला ने उन दया के भंडार से कहा:",
+   "en": "Tormented by desire, the sage took hold of the girl again; trembling, she said to him, that ocean of compassion:"
+  },
+  {
+   "n": 19,
+   "sa": "दुर्गन्धाहं मुनिश्रेष्ठ कृष्णवर्णा निषादजा ।\nभवांस्तु परमोदारविचारो योगिसत्तमः ॥",
+   "hi": "\"हे मुनिश्रेष्ठ, मैं दुर्गंध वाली, काले रंग की निषाद-पुत्री हूँ; आप तो परम उदार विचार वाले, योगियों में श्रेष्ठ हैं।",
+   "en": "\"Best of sages, I am a fisherman's daughter, dark and foul-smelling; you are a man of the noblest mind, best of yogis."
+  },
+  {
+   "n": 20,
+   "sa": "नावयोर्घटते सङ्गो काचकाञ्चनयोरिव ।\nतुल्यजात्याकृतिकयोः सङ्गः सौख्यप्रदो भवेत् ॥",
+   "hi": "काँच और सोने की तरह हमारा संग नहीं बनता; समान जाति और आकृति वालों का संग सुख देने वाला होता है।\"",
+   "en": "Like glass and gold we do not go together; union brings happiness when two are alike in birth and form.\""
+  },
+  {
+   "n": 21,
+   "sa": "इत्युक्तेन तया तेन क्षणमात्रेण कामिनी ।\nकृता योजनगन्धा तु रम्यरूपा मनोरमा ॥",
+   "hi": "उसके ऐसा कहने पर उन्होंने क्षण भर में उस कामिनी को योजन भर (सुगंध फैलाने वाली) योजनगंधा, सुंदर रूप वाली और मनोहर बना दिया।",
+   "en": "When she said this, in an instant he made her Yojanagandha, fragrant for a yojana around, beautiful and charming."
+  },
+  {
+   "n": 22,
+   "sa": "पुनर्जग्राह तां बालां स मुनिः कामपीडितः ।\nग्रहीतुकामं तं दृष्ट्वा पुनः प्रोवाच वासवी ॥",
+   "hi": "काम से पीड़ित उन मुनि ने फिर उस बाला को पकड़ा; उन्हें ग्रहण करने के इच्छुक देखकर वासवी (सत्यवती) ने फिर कहा:",
+   "en": "Tormented by desire, the sage again took hold of her; seeing him intent on taking her, Vasavi spoke again:"
+  },
+  {
+   "n": 23,
+   "sa": "रात्रौ व्यवायः कर्तव्यो न दिवेति श्रुतिर्जगौ ।\nदिवासङ्गे महान्दोषो निन्दा चापि दुरासदा ॥",
+   "hi": "\"श्रुति कहती है कि संभोग रात में करना चाहिए, दिन में नहीं; दिन में संग करने में बड़ा दोष और कठिन निंदा भी है।",
+   "en": "\"Scripture says that union should be at night and not by day; union by day is a great fault and brings heavy censure."
+  },
+  {
+   "n": 24,
+   "sa": "तस्मात्तावत्प्रतीक्षस्व यावद्भवति यामिनी ।\nपश्यन्ति मानवाश्चात्र पिता मे च तटे स्थितः ॥",
+   "hi": "इसलिए तब तक प्रतीक्षा कीजिए जब तक रात हो; यहाँ लोग देख रहे हैं, और मेरे पिता तट पर खड़े हैं।\"",
+   "en": "So wait until night falls; people can see us here, and my father is standing on the bank.\""
+  },
+  {
+   "n": 25,
+   "sa": "तयोक्तमिदमाकर्ण्य वचनं मुनिपुङ्गवः ।\nनीहारं कल्पयामास सद्यः पुण्यबलेन वै ॥",
+   "hi": "उसका यह वचन सुनकर मुनिश्रेष्ठ ने पुण्य के बल से तुरंत कोहरा रच दिया।",
+   "en": "Hearing these words, the great sage at once created a mist by the power of his merit."
+  },
+  {
+   "n": 26,
+   "sa": "नीहारे च समुत्पन्ने तमसा रात्रिसन्निभे ।\nव्यवायचकिता बाला पुनः प्रोवाच तं मुनिम् ॥",
+   "hi": "रात जैसे अंधकार वाले कोहरे के उत्पन्न होने पर संभोग से डरी हुई बाला ने फिर उन मुनि से कहा:",
+   "en": "When the mist had risen, dark as night, the girl, fearful of union, spoke again to the sage:"
+  },
+  {
+   "n": 27,
+   "sa": "योगिन्नमोघवीर्यस्त्वं भुक्त्वा गन्तासि मां यदि ।\nसगर्भा स्यां तदा स्वामिन्का गतिर्मे भवेदिति ॥",
+   "hi": "\"हे योगी, आपका वीर्य अमोघ है; यदि आप मुझे भोगकर चले जाएँगे, तब, हे स्वामी, गर्भवती होने पर मेरी क्या गति होगी?",
+   "en": "\"Yogi, your seed never fails; if you take me and then go away, and I am left with child, master, what will become of me?"
+  },
+  {
+   "n": 28,
+   "sa": "कन्याव्रतं महाबुद्धे मम नष्टं भविष्यति ।\nहसिष्यन्ति तदा लोकाः पितरं किं ब्रवीम्यहम् ॥",
+   "hi": "हे महाबुद्धि, मेरा कन्या-व्रत नष्ट हो जाएगा; तब लोग हँसेंगे; मैं पिता से क्या कहूँगी?\"",
+   "en": "Wise one, my maidenhood will be lost; people will laugh; what shall I say to my father?\""
+  },
+  {
+   "n": 29,
+   "sa": "रम बाले मया सार्धं स्वच्छन्दं कामजै रसैः ।\nस्वीयाभिलाषमाख्याहि पूरयाम्यधुना प्रिये ॥",
+   "hi": "\"हे बाले, मेरे साथ स्वच्छंद होकर काम के रसों में रमो; हे प्रिये, अपनी इच्छा बताओ, मैं अभी पूरी करता हूँ।",
+   "en": "\"Girl, be free and take your joy with me; dear one, tell me what you wish, and I will grant it now.",
+   "speaker_sa": "पराशर उवाच",
+   "speaker_hi": "पराशर ने कहा",
+   "speaker_en": "Parashara said"
+  },
+  {
+   "n": 30,
+   "sa": "मदाज्ञासत्यकरणान्नाम्ना सत्यवती भव ।\nवन्दनीया तथाशेषैर्योगिभिस्त्रिदशैरपि ॥",
+   "hi": "मेरी आज्ञा को सत्य करने से तुम सत्यवती नाम वाली होगी, और सब योगियों और देवताओं से भी वंदनीय होगी।\"",
+   "en": "Because you make my command come true, you will be named Satyavati, and you will be honoured by all yogis and even by the gods.\""
+  },
+  {
+   "n": 31,
+   "sa": "जानते न पिता माता न वान्ये भुवि मानवाः ।\nकन्याधर्मो न मे हन्याद्यदि स्वीकुरु मां तदा ॥",
+   "hi": "\"यदि न पिता, न माता, न पृथ्वी पर दूसरे मनुष्य जानें, और मेरा कन्या-धर्म नष्ट न हो, तो मुझे स्वीकार कीजिए।",
+   "en": "\"If neither my father nor my mother nor anyone else on earth will know, and my maidenhood will not be lost, then take me.",
+   "speaker_sa": "सत्यवत्युवाच",
+   "speaker_hi": "सत्यवती ने कहा",
+   "speaker_en": "Satyavati said"
+  },
+  {
+   "n": 32,
+   "sa": "पुत्रश्च त्वत्समो नाथ भवेदद्भुतशक्तिमान् ।\nसौगन्ध्यं सर्वदाङ्गे मे तारुण्यं च नवं नवम् ॥",
+   "hi": "और हे नाथ, आपके समान अद्भुत शक्ति वाला पुत्र हो, मेरे अंगों में सदा सुगंध हो, और नया-नया यौवन (रहे)।\"",
+   "en": "And, my lord, let me have a son like you, of wondrous power; let my body always be fragrant, and my youth ever fresh.\""
+  },
+  {
+   "n": 33,
+   "sa": "श‍ृणु प्रिये तवाभीष्टं सर्वं पूर्णं भविष्यति ।\nविष्ण्वंशसम्भवः पुत्रो भविता ते महायशाः ॥",
+   "hi": "\"हे प्रिये, सुनो, तुम्हारी सब इच्छा पूरी होगी; तुम्हारा पुत्र विष्णु के अंश से उत्पन्न, महायशस्वी होगा।",
+   "en": "\"Listen, dear one; all you desire will be fulfilled; your son will be born of a portion of Vishnu and will be greatly renowned.",
+   "speaker_sa": "पराशर उवाच",
+   "speaker_hi": "पराशर ने कहा",
+   "speaker_en": "Parashara said"
+  },
+  {
+   "n": 34,
+   "sa": "किञ्चिद्वै कारणं विद्धि यतोऽहं कामपीडितः ।\nदृष्ट्वा चाप्सरसां रूपं नामुह्यन्मे मनः क्वचित् ॥",
+   "hi": "इसका कुछ कारण जानो, जिससे मैं काम से पीड़ित हुआ; अप्सराओं का रूप देखकर भी मेरा मन कभी मोहित नहीं हुआ।",
+   "en": "Know that there is a reason why I am tormented by desire; even seeing the beauty of apsaras my mind was never moved."
+  },
+  {
+   "n": 35,
+   "sa": "मीनगन्धां समालक्ष्य त्वां मोहवशगोऽभवम् ।\nन बाले भालपट्टस्थो ब्रह्मलेखोऽन्यथा भवेत् ॥",
+   "hi": "(पर) तुम मत्स्यगंधा को देखकर मैं मोह के वश में हो गया; हे बाले, माथे पर लिखा ब्रह्मा का लेख अन्यथा नहीं हो सकता।",
+   "en": "Yet seeing you, Matsyagandha, I fell under the sway of passion; girl, what Brahma has written on the brow cannot be otherwise."
+  },
+  {
+   "n": 36,
+   "sa": "पुराणकर्ता पुत्रस्ते वेदशाखाविभागकृत् ।\nभविष्यति वरारोहे ख्यातकीर्तिर्जगत्त्रये ॥",
+   "hi": "हे सुंदरी, तुम्हारा पुत्र पुराणों का रचयिता, वेद की शाखाओं का विभाग करने वाला और तीनों लोकों में प्रसिद्ध यश वाला होगा।\"",
+   "en": "Lovely one, your son will compose the Puranas, divide the branches of the Veda and be famous throughout the three worlds.\""
+  },
+  {
+   "n": 37,
+   "sa": "इत्युक्त्वा तां सुरम्याङ्गीं भुक्त्वा योगविशारदः ।\nवव्राज शीघ्रं यमुनाजले स्नात्वा महामुने ॥",
+   "hi": "हे महामुनि, ऐसा कहकर, उस सुंदर अंगों वाली को भोगकर, योग में निपुण (पराशर) यमुना के जल में स्नान करके शीघ्र चले गए।",
+   "en": "Great sage, having said this and lain with that lovely maiden, Parashara, master of yoga, bathed in the waters of the Yamuna and quickly went on his way."
+  },
+  {
+   "n": 38,
+   "sa": "सापि गर्भं दधाराशु द्वादशात्मसमप्रभम् ।\nअसूत सूर्यजाद्वीपे कामदेवमिवात्मजम् ॥",
+   "hi": "उसने भी शीघ्र बारह सूर्यों जैसी प्रभा वाला गर्भ धारण किया, और यमुना के द्वीप पर कामदेव जैसे पुत्र को जन्म दिया,",
+   "en": "She too quickly conceived a child radiant as the twelve suns, and on an island in the Yamuna she bore a son as handsome as Kama,"
+  },
+  {
+   "n": 39,
+   "sa": "वामे कमण्डलुं बिभ्रद्दक्षिणे दण्डमुत्तमम् ।\nपिशङ्गीभिर्जटाभिश्च राजितो महसां चयः ॥",
+   "hi": "बाएँ (हाथ) में कमंडलु और दाहिने में उत्तम दंड धारण किए, पीली जटाओं से शोभित, तेज का पुंज।",
+   "en": "holding a water pot in his left hand and a fine staff in his right, adorned with tawny matted locks, a mass of radiance."
+  },
+  {
+   "n": 40,
+   "sa": "जातमात्रस्तु तेजस्वी मातरं प्रत्यभाषत ।\nगच्छ मातर्यथाकामं गच्छाम्यहमतः परम् ॥",
+   "hi": "जन्म लेते ही उस तेजस्वी (बालक) ने माता से कहा: \"हे माता, इच्छानुसार जाओ; अब मैं यहाँ से जाता हूँ।",
+   "en": "As soon as he was born, the radiant child said to his mother: \"Mother, go where you will; now I am leaving."
+  },
+  {
+   "n": 41,
+   "sa": "मातर्यदा भवेत्कार्यं तव किञ्चिद् हृदीप्सितम् ।\nसंस्मृतश्चागमिष्यामि त्वदिच्छापूर्तिहेतवे ॥",
+   "hi": "हे माता, जब तुम्हारे हृदय में कोई इच्छित कार्य होगा, तब स्मरण करने पर तुम्हारी इच्छा पूरी करने के लिए मैं आऊँगा।\"",
+   "en": "Mother, whenever there is something your heart desires, remember me and I will come to fulfil your wish.\""
+  },
+  {
+   "n": 42,
+   "sa": "इत्युक्त्वा मातृचरणावभिवाद्य तपोनिधिः ।\nजगाम च तपः कर्तुं तीर्थं पापविशोधनम् ॥",
+   "hi": "ऐसा कहकर, माता के चरणों में प्रणाम करके वे तप के भंडार पापों को धोने वाले तीर्थ में तप करने गए।",
+   "en": "Saying this and bowing at his mother's feet, that treasury of austerity went to a holy place that washes away sin, to practise austerity."
+  },
+  {
+   "n": 43,
+   "sa": "सापि पित्रन्तिकं याता पुत्रस्नेहाकुला सती ।\nस्मरन्ती चरितं सूनोर्वर्णयन्ती स्वभाग्यकम् ॥",
+   "hi": "पुत्र के स्नेह से व्याकुल वह सती भी पुत्र के चरित्र का स्मरण करती और अपने भाग्य का वर्णन करती हुई पिता के पास गई।",
+   "en": "She too, the good woman, overcome with love for her son, went back to her father, remembering what her son had done and marvelling at her fortune."
+  },
+  {
+   "n": 44,
+   "sa": "द्वीपे जातो यतो बालस्तेन द्वैपायनोऽभवत् ।\nवेदशाखाविभजनाद्वेदव्यासः प्रकीर्तितः ॥",
+   "hi": "क्योंकि बालक द्वीप में जन्मा, इसलिए द्वैपायन हुआ; वेद की शाखाओं का विभाग करने से वेदव्यास कहलाया।",
+   "en": "Because the child was born on an island, he was called Dvaipayana; because he divided the branches of the Veda, he is called Vedavyasa."
+  },
+  {
+   "n": 45,
+   "sa": "तीर्थराजं प्रथमतो धर्मकामार्थमोक्षदम् ।\nनैमिषं च कुरुक्षेत्रं गङ्गाद्वारमवन्तिकाम् ॥",
+   "hi": "पहले धर्म, काम, अर्थ और मोक्ष देने वाले तीर्थराज (प्रयाग), नैमिष, कुरुक्षेत्र, गंगाद्वार, अवंती,",
+   "en": "First the king of holy places, Prayaga, which grants dharma, desire, wealth and liberation; then Naimisha, Kurukshetra, Gangadvara, Avanti,"
+  },
+  {
+   "n": 46,
+   "sa": "अयोध्यां मथुरां चैव द्वारकाममरावतीम् ।\nसरस्वतीं सिन्धुसङ्गं गङ्गासागरसङ्गमम् ॥",
+   "hi": "अयोध्या, मथुरा, द्वारका, अमरावती, सरस्वती, सिंधु-संगम, गंगासागर-संगम,",
+   "en": "Ayodhya, Mathura, Dvaraka, Amaravati, the Sarasvati, the meeting of the Sindhu with the sea, the meeting of the Ganga with the ocean,"
+  },
+  {
+   "n": 47,
+   "sa": "काञ्चीं च त्र्यम्बकं चापि सप्तगोदावरीतटम् ।\nकालञ्जरं प्रभासं च तथा बदरिकाश्रमम् ॥",
+   "hi": "कांची, त्र्यंबक, सप्तगोदावरी का तट, कालंजर, प्रभास, बदरिकाश्रम,",
+   "en": "Kanchi, Tryambaka, the bank of the Seven Godavaris, Kalanjara, Prabhasa, the hermitage of Badari,"
+  },
+  {
+   "n": 48,
+   "sa": "महालयं तथोङ्कारक्षेत्रं वै पुरुषोत्तमम् ।\nगोकर्णं भृगुकच्छं च भृगुतुङ्गं च पुष्करम् ॥",
+   "hi": "महालय, ओंकार क्षेत्र, पुरुषोत्तम (पुरी), गोकर्ण, भृगुकच्छ, भृगुतुंग, पुष्कर,",
+   "en": "Mahalaya, the sacred field of Omkara, Purushottama, Gokarna, Bhrigukaccha, Bhrigutunga, Pushkara,"
+  },
+  {
+   "n": 49,
+   "sa": "श्रीपर्वतादितीर्थानि धारातीर्थं तथैव च ।\nगत्वावगाह्य विधिना चचार परमं तपः ॥",
+   "hi": "श्रीपर्वत आदि तीर्थ और धारातीर्थ, (इनमें) जाकर, विधिपूर्वक स्नान करके (उन्होंने) परम तप किया।",
+   "en": "Shriparvata and other holy places, and Dharatirtha: going to these and bathing in them according to the rite, he practised supreme austerity."
+  },
+  {
+   "n": 50,
+   "sa": "एवं तीर्थान्यनेकानि नानादेशस्थितानि ह ।\nपर्यटन्कालिकासूनुः प्रापद्वाराणसीं पुरीम् ॥",
+   "hi": "इस प्रकार नाना देशों में स्थित अनेक तीर्थों की यात्रा करते हुए काली (सत्यवती) के पुत्र वाराणसी पुरी पहुँचे,",
+   "en": "Thus, visiting many holy places in many lands, the son of Kali, Satyavati, reached the city of Varanasi,"
+  },
+  {
+   "n": 51,
+   "sa": "यत्र विश्वेश्वरः साक्षादन्नपूर्णा महेश्वरी ।\nभक्तानाममृतं दातुं विराजेते कृपानिधी ॥",
+   "hi": "जहाँ कृपा के भंडार साक्षात विश्वेश्वर और महेश्वरी अन्नपूर्णा भक्तों को अमृत देने के लिए विराजते हैं।",
+   "en": "where Vishveshvara himself and the great goddess Annapurna, oceans of compassion, preside to give nectar to their devotees."
+  },
+  {
+   "n": 52,
+   "sa": "प्राप्य वाराणसीतीर्थं दृष्ट्वाथ मणिकर्णिकाम् ।\nकोटिजन्मार्जितं पापं तत्याज स मुनीश्वरः ॥",
+   "hi": "वाराणसी तीर्थ पहुँचकर और मणिकर्णिका को देखकर उन मुनीश्वर ने करोड़ों जन्मों में अर्जित पाप त्याग दिया।",
+   "en": "Reaching the holy city of Varanasi and seeing Manikarnika, that lord of sages shed the sin gathered over ten million births."
+  },
+  {
+   "n": 53,
+   "sa": "दृष्ट्वा लिङ्गानि सर्वाणि विश्वेशप्रमुखानि च ।\nस्नात्वा सर्वेषु कुण्डेषु वापीकूपसरःसु च ॥",
+   "hi": "विश्वेश आदि सब लिंगों को देखकर, सब कुंडों, बावड़ियों, कुओं और सरोवरों में स्नान करके,",
+   "en": "Seeing all the lingas, Vishvesha first among them, bathing in all the pools, step-wells, wells and lakes,"
+  },
+  {
+   "n": 54,
+   "sa": "नत्वा विनायकान्सर्वान्गौरीः सर्वाः प्रणम्य च ।\nसम्पूज्य कालराजं च भैरवं पापभक्षणम् ॥",
+   "hi": "सब विनायकों को नमस्कार करके, सब गौरियों को प्रणाम करके, पाप खाने वाले कालराज भैरव की पूजा करके,",
+   "en": "bowing to all the Vinayakas and to all the Gauris, worshipping Kalaraja Bhairava, devourer of sin,"
+  },
+  {
+   "n": 55,
+   "sa": "दण्डनायकमुख्यांश्च गणान्स्तुत्वा प्रयत्नतः ।\nआदिकेशवमुख्यांश्च केशवान्परितोष्य च ॥",
+   "hi": "दंडनायक आदि गणों की यत्न से स्तुति करके, आदिकेशव आदि केशवों को संतुष्ट करके,",
+   "en": "carefully praising Dandanayaka and the other attendants, and pleasing Adikeshava and the other forms of Keshava,"
+  },
+  {
+   "n": 56,
+   "sa": "लोलार्कमुख्यसूर्यांश्च प्रणम्य च पुनःपुनः ।\nकृत्वा पिण्डप्रदानानि सर्वतीर्थेष्वतन्द्रितः ॥",
+   "hi": "लोलार्क आदि सूर्यों को बार-बार प्रणाम करके, आलस्य-रहित होकर सब तीर्थों में पिंडदान करके,",
+   "en": "bowing again and again to Lolarka and the other suns, and tirelessly making offerings of rice balls at every sacred place,"
+  },
+  {
+   "n": 57,
+   "sa": "स्थापयामास पुण्यात्मा लिङ्गं व्यासेश्वराभिधम् ।\nयद्दर्शनाद्भवेद्विप्रा नरो विद्यासु वाक्पतिः ॥",
+   "hi": "उन पुण्यात्मा ने व्यासेश्वर नाम का लिंग स्थापित किया, हे विप्रो, जिसके दर्शन से मनुष्य विद्याओं में बृहस्पति (के समान) होता है।",
+   "en": "that pure soul established a linga named Vyaseshvara, by the sight of which, Brahmins, a person becomes a master of learning like Brihaspati."
+  },
+  {
+   "n": 58,
+   "sa": "लिङ्गान्यभ्यर्च्य विश्वेशप्रमुखानि सुभक्तितः ।\nअसकृच्चिन्तयामास किं लिङ्गं क्षिप्रसिद्धिदम् ॥",
+   "hi": "विश्वेश आदि लिंगों की भक्ति से पूजा करके (उन्होंने) बार-बार सोचा: \"कौन-सा लिंग शीघ्र सिद्धि देने वाला है,",
+   "en": "Having worshipped Vishvesha and the other lingas with devotion, he wondered again and again: \"Which linga grants success quickly,"
+  },
+  {
+   "n": 59,
+   "sa": "यमाराध्य महादेवं विद्याः सर्वा लभेमहि ।\nपुराणकर्तृताशक्तिर्ममास्तु यदनुग्रहात् ॥",
+   "hi": "जिस महादेव की आराधना करके हम सब विद्याएँ पाएँ, (और) जिनकी कृपा से मुझे पुराण रचने की शक्ति मिले?",
+   "en": "worshipping which form of Mahadeva we may gain all learning, and by whose grace I may gain the power to compose the Puranas?"
+  },
+  {
+   "n": 60,
+   "sa": "श्रीमदोङ्कारनाथं वा कृत्तिवासेश्वरं किमु ।\nकेदारेशं तु कामेशं चन्द्रेशं वा त्रिलोचनम् ॥",
+   "hi": "श्रीमान ओंकारनाथ, या कृत्तिवासेश्वर? केदारेश, कामेश, चंद्रेश या त्रिलोचन?",
+   "en": "The glorious Omkaranatha, or Krittivaseshvara? Kedaresha, Kamesha, Chandresha or Trilochana?"
+  },
+  {
+   "n": 61,
+   "sa": "कालेशं वृद्धकालेशं कलशेश्वरमेव वा ।\nज्येष्ठेशं जम्बुकेशं वा जैगीषव्येश्वरं तु वा ॥",
+   "hi": "कालेश, वृद्धकालेश या कलशेश्वर? ज्येष्ठेश, जंबुकेश या जैगीषव्येश्वर?",
+   "en": "Kalesha, Vriddhakalesha or Kalasheshvara? Jyeshthesha, Jambukesha or Jaigishavyeshvara?"
+  },
+  {
+   "n": 62,
+   "sa": "दशाश्वमेधमीशानं द्रुमचण्डेशमेव वा ।\nदृक्केशं गरुडेशं वा गोकर्णेशं गणेश्वरम् ॥",
+   "hi": "दशाश्वमेध के ईशान, या द्रुमचंडेश? दृक्केश, गरुडेश, गोकर्णेश या गणेश्वर?",
+   "en": "Ishana of Dashashvamedha, or Drumachandesha? Drikkesha, Garudesha, Gokarnesha or Ganeshvara?"
+  },
+  {
+   "n": 63,
+   "sa": "प्रसन्नवदनेशं वा धर्मेशं तारकेश्वरम् ।\nनन्दिकेशं निवासेशं पत्रीशं प्रीतिकेश्वरम् ॥",
+   "hi": "प्रसन्नवदनेश, धर्मेश या तारकेश्वर? नंदिकेश, निवासेश, पत्रीश या प्रीतिकेश्वर?",
+   "en": "Prasannavadanesha, Dharmesha or Tarakeshvara? Nandikesha, Nivasesha, Patrisha or Pritikeshvara?"
+  },
+  {
+   "n": 64,
+   "sa": "पर्वतेशं पशुपतिं हाटकेश्वरमेव वा ।\nबृहस्पतीश्वरं वाथ तिलभाण्डेशमेव वा ॥",
+   "hi": "पर्वतेश, पशुपति या हाटकेश्वर? बृहस्पतीश्वर या तिलभांडेश?",
+   "en": "Parvatesha, Pashupati or Hatakeshvara? Brihaspatishvara or Tilabhandesha?"
+  },
+  {
+   "n": 65,
+   "sa": "भारभूतेश्वरं किं वा महालक्ष्मीश्वरं तु वा ।\nमरुतेशं तु मोक्षेशं गङ्गेशं नर्मदेश्वरम् ॥",
+   "hi": "भारभूतेश्वर या महालक्ष्मीश्वर? मरुतेश, मोक्षेश, गंगेश या नर्मदेश्वर?",
+   "en": "Bharabhuteshvara or Mahalakshmishvara? Marutesha, Mokshesha, Gangesha or Narmadeshvara?"
+  },
+  {
+   "n": 66,
+   "sa": "कृष्णेशं परमेशानं रत्नेश्वरमथापि वा ।\nयामुनेशं लाङ्गलीशं श्रीमद्विश्वेश्वरं विभुम् ॥",
+   "hi": "कृष्णेश, परमेशान या रत्नेश्वर? यामुनेश, लांगलीश या विभु श्रीमान विश्वेश्वर?",
+   "en": "Krishnesha, Parameshana or Ratneshvara? Yamunesha, Langalisha or the all-pervading, glorious Vishveshvara?"
+  },
+  {
+   "n": 67,
+   "sa": "अविमुक्तेश्वरं वाथ विशालाक्षीशमेव वा ।\nव्याघ्रेश्वरं वराहेशं विद्येश्वरमथापि वा ॥",
+   "hi": "अविमुक्तेश्वर या विशालाक्षीश? व्याघ्रेश्वर, वराहेश या विद्येश्वर?",
+   "en": "Avimukteshvara or Vishalakshisha? Vyaghreshvara, Varahesha or Vidyeshvara?"
+  },
+  {
+   "n": 68,
+   "sa": "वरुणेशं विधीशं वा हरिकेशेश्वरं तु वा ।\nभवानीशं कपर्दीशं कन्दुकेशमजेश्वरम् ॥",
+   "hi": "वरुणेश, विधीश या हरिकेशेश्वर? भवानीश, कपर्दीश, कंदुकेश या अजेश्वर?",
+   "en": "Varunesha, Vidhisha or Harikesheshvara? Bhavanisha, Kapardisha, Kandukesha or Ajeshvara?"
+  },
+  {
+   "n": 69,
+   "sa": "विश्वकर्मेश्वरं वाथ वीरेश्वरमथापि वा ।\nनादेशं कपिलेशं च भुवनेश्वरमेव वा ॥",
+   "hi": "विश्वकर्मेश्वर या वीरेश्वर? नादेश, कपिलेश या भुवनेश्वर?",
+   "en": "Vishvakarmeshvara or Vireshvara? Nadesha, Kapilesha or Bhuvaneshvara?"
+  },
+  {
+   "n": 70,
+   "sa": "वाष्कुलीशं महादेवं सिद्धीश्वरमथापि वा ।\nविश्वेदेवेश्वरं वीरभद्रेशं भैरवेश्वरम् ॥",
+   "hi": "वाष्कुलीश महादेव या सिद्धीश्वर? विश्वेदेवेश्वर, वीरभद्रेश या भैरवेश्वर?",
+   "en": "Vashkulisha Mahadeva or Siddhishvara? Vishvedeveshvara, Virabhadresha or Bhairaveshvara?"
+  },
+  {
+   "n": 71,
+   "sa": "अमृतेशं सतीशं वा पार्वतीश्वरमेव वा ।\nसिद्धेश्वरं मतङ्गेशं भूतीश्वरमथापि वा ॥",
+   "hi": "अमृतेश, सतीश या पार्वतीश्वर? सिद्धेश्वर, मतंगेश या भूतीश्वर?",
+   "en": "Amritesha, Satisha or Parvatishvara? Siddheshvara, Matangesha or Bhutishvara?"
+  },
+  {
+   "n": 72,
+   "sa": "आषाढीशं प्रकाशेशं कोटिरुद्रेश्वरं तथा ।\nमदालसेश्वरं चैव तिलपर्णेश्वरं किमु ॥",
+   "hi": "आषाढीश, प्रकाशेश और कोटिरुद्रेश्वर? मदालसेश्वर या तिलपर्णेश्वर?",
+   "en": "Ashadhisha, Prakashesha and Kotirudreshvara? Madalaseshvara or Tilaparneshvara?"
+  },
+  {
+   "n": 73,
+   "sa": "किं वा हिरण्यगर्भेशं किं वा श्रीमध्यमेश्वरम् ।\nइत्यादि कोटिलिङ्गानां मध्येऽहं किमुपाश्रये ॥",
+   "hi": "या हिरण्यगर्भेश, या श्रीमध्यमेश्वर? इत्यादि करोड़ों लिंगों में मैं किसका आश्रय लूँ?\"",
+   "en": "Or Hiranyagarbhesha, or the glorious Madhyameshvara? Among these and ten million other lingas, in which shall I take refuge?\""
+  },
+  {
+   "n": 74,
+   "sa": "इति चिन्तातुरो व्यासः शिवभक्तिरतात्मवान् ।\nक्षणं विचारयामास ध्यानसुस्थिरचेतसा ॥",
+   "hi": "इस प्रकार चिंता से व्याकुल, शिवभक्ति में रत आत्मा वाले व्यास ने ध्यान से स्थिर चित्त होकर क्षण भर विचार किया:",
+   "en": "So troubled in thought, Vyasa, whose heart was given to devotion to Shiva, reflected for a moment with a mind steadied in meditation:"
+  },
+  {
+   "n": 75,
+   "sa": "आं ज्ञातं विस्मृतं तावन्निष्पन्नो मे मनोरथः ।\nसिद्धैः सम्पूजितं लिङ्गं धर्मकामार्थमोक्षदम् ॥",
+   "hi": "\"अहा, जान लिया; (अब तक) भूला हुआ था; मेरा मनोरथ पूरा हो गया: सिद्धों से पूजित, धर्म, काम, अर्थ और मोक्ष देने वाला लिंग,",
+   "en": "\"Ah, I know; I had forgotten; my wish is fulfilled: the linga worshipped by the perfected ones, which grants dharma, desire, wealth and liberation,"
+  },
+  {
+   "n": 76,
+   "sa": "दर्शनात्स्पर्शनाद्यस्य चेतो निर्मलतामियात् ।\nउद्घाटितं सदैवास्ति द्वारं स्वर्गस्य यत्र हि ॥",
+   "hi": "जिसके दर्शन और स्पर्श से चित्त निर्मल हो जाता है, और जहाँ स्वर्ग का द्वार सदा खुला रहता है,",
+   "en": "by whose sight and touch the mind becomes pure, and where the door of heaven always stands open;"
+  },
+  {
+   "n": 77,
+   "sa": "अविमुक्ते महाक्षेत्रे सिद्धक्षेत्रे हि तत्परम् ।\nयत्रास्ते परमं लिङ्गं मध्यमेश्वरसंज्ञकम् ॥",
+   "hi": "अविमुक्त महाक्षेत्र में, सिद्ध-क्षेत्र में, (वह स्थान) परम है, जहाँ मध्यमेश्वर नाम का परम लिंग है।",
+   "en": "in Avimukta, the great sacred field, the field of the perfected, the supreme spot where stands the supreme linga called Madhyameshvara."
+  },
+  {
+   "n": 78,
+   "sa": "न मध्यमेश्वरादन्याल्लिङ्गं काश्यां हि विद्यते ।\nयद्दर्शनार्थमायान्ति देवाः पर्वणि पर्वणि ॥",
+   "hi": "काशी में मध्यमेश्वर से बढ़कर (कोई) दूसरा लिंग नहीं है, जिसके दर्शन के लिए देवता पर्व-पर्व पर आते हैं।",
+   "en": "In Kashi there is no linga greater than Madhyameshvara, which the gods come to see on every holy day."
+  },
+  {
+   "n": 79,
+   "sa": "अतः सेव्यो महादेवो मध्यमेश्वरसंज्ञकः ।\nअस्याराधनतो विप्रा बहवः सिद्धिमागताः ॥",
+   "hi": "इसलिए मध्यमेश्वर नाम के महादेव की सेवा करनी चाहिए; हे विप्रो, इनकी आराधना से बहुतों ने सिद्धि पाई है।",
+   "en": "So the Mahadeva called Madhyameshvara is the one to serve; Brahmins, many have gained perfection by worshipping him."
+  },
+  {
+   "n": 80,
+   "sa": "यः प्रधानतया काश्यां मध्ये तिष्ठति शङ्करः ।\nस्वपुरीजन सौख्यार्थमतोऽसौ मध्यमेश्वरः ॥",
+   "hi": "जो शंकर अपनी पुरी के लोगों के सुख के लिए प्रधान रूप से काशी के मध्य में स्थित हैं, इसलिए वे मध्यमेश्वर हैं।",
+   "en": "Shankara, who stands first and foremost in the middle of Kashi for the happiness of the people of his city, is therefore Madhyameshvara, the Lord of the Middle."
+  },
+  {
+   "n": 81,
+   "sa": "तुम्बुरुर्नाम गन्धर्वो देवर्षिर्नारदस्तथा ।\nअमुमाराध्य सम्पन्नो गानविद्याविशारदौ ॥",
+   "hi": "तुंबुरु नाम के गंधर्व और देवर्षि नारद इनकी आराधना करके गान-विद्या में निपुण हुए।",
+   "en": "The gandharva named Tumburu and the divine sage Narada became masters of the art of song by worshipping him."
+  },
+  {
+   "n": 82,
+   "sa": "अमुमेव समाराध्य विष्णुर्मोक्षप्रदोऽभवत् ।\nब्रह्मा विष्णुश्च रुद्रश्च सृष्टिपालकहारकाः ॥",
+   "hi": "इन्हीं की आराधना करके विष्णु मोक्ष देने वाले हुए; ब्रह्मा, विष्णु और रुद्र सृष्टि, पालन और संहार करने वाले (हुए)।",
+   "en": "By worshipping him Vishnu became the giver of liberation; Brahma, Vishnu and Rudra became the creator, preserver and destroyer."
+  },
+  {
+   "n": 83,
+   "sa": "धनाधीशः कुबेरोऽपि वामदेवो हि शैवराट् ।\nखट्वाङ्गो नाम भूपालोऽनपत्योऽपत्यवानभूत् ॥",
+   "hi": "धन के स्वामी कुबेर भी, शैवों के राजा वामदेव भी; खट्वांग नाम के निःसंतान राजा संतानवान हुए।",
+   "en": "So too Kubera, lord of wealth, and Vamadeva, king of Shiva's devotees; the childless King Khatvanga was blessed with children."
+  },
+  {
+   "n": 84,
+   "sa": "अप्सराश्चन्द्रभामाख्या नृत्यन्ती निजभावतः ।\nसदेहा कोकिलालापा लिङ्गमध्ये लयं गता ॥",
+   "hi": "कोयल जैसी वाणी वाली चंद्रभामा नाम की अप्सरा अपने भाव से नृत्य करती हुई सशरीर लिंग में लीन हो गई।",
+   "en": "The apsara named Chandrabhama, with a voice like a cuckoo, dancing in rapture, merged bodily into the linga."
+  },
+  {
+   "n": 85,
+   "sa": "श्रीकरो गोपिकासूनुः सेवित्वा मध्यमेश्वरम् ।\nगाणपत्यं समालेभे शिवस्य करुणात्मनः ॥",
+   "hi": "ग्वालिन के पुत्र श्रीकर ने मध्यमेश्वर की सेवा करके करुणामय शिव का गणपति-पद पाया।",
+   "en": "Shrikara, son of a cowherd woman, served Madhyameshvara and gained the rank of a leader of the hosts of compassionate Shiva."
+  },
+  {
+   "n": 86,
+   "sa": "भार्गवो गीष्पतिश्चोभौ देवौ दैत्यसुरार्चितौ ।\nविद्यापारङ्गतौ जातौ प्रसादान्मध्यमेशितुः ॥",
+   "hi": "भार्गव (शुक्र) और गीष्पति (बृहस्पति), दैत्यों और देवताओं से पूजित दोनों देवता मध्यमेश की कृपा से विद्या में पारंगत हुए।",
+   "en": "Shukra, son of Bhrigu, and Brihaspati, lord of speech, revered by the daityas and the gods, both became masters of learning by Madhyamesha's grace."
+  },
+  {
+   "n": 87,
+   "sa": "अहमप्यत्र सम्पूज्य मध्यमेश्वरमीश्वरम् ।\nपुराणकर्तृताशक्तिं प्राप्स्यामि तरसा ध्रुवम् ॥",
+   "hi": "मैं भी यहाँ ईश्वर मध्यमेश्वर की पूजा करके निश्चय ही शीघ्र पुराण रचने की शक्ति पाऊँगा।\"",
+   "en": "I too, worshipping the Lord Madhyameshvara here, will surely and swiftly gain the power to compose the Puranas.\""
+  },
+  {
+   "n": 88,
+   "sa": "इति कृत्वा मतिं धीरो व्यासः सत्यवतीसुतः ।\nभागीरथ्यम्भसि स्नात्वा जग्राह नियमं व्रती ॥",
+   "hi": "ऐसा निश्चय करके धीर, सत्यवती के पुत्र व्रती व्यास ने भागीरथी के जल में स्नान करके नियम ग्रहण किया।",
+   "en": "Having resolved this, the steadfast Vyasa, son of Satyavati, bathed in the waters of the Bhagirathi and took a vow."
+  },
+  {
+   "n": 89,
+   "sa": "क्वचित्पर्णाशनो भूत्वा फलशाकाशनः क्वचित् ।\nवातभुग्जलभुक् क्वापि क्वचिन्निरशनव्रती ॥",
+   "hi": "कभी पत्ते खाकर, कभी फल और शाक खाकर, कहीं वायु पर, कहीं जल पर, और कभी निराहार व्रत रखकर,",
+   "en": "At times living on leaves, at times on fruit and greens, now on air, now on water, and at times keeping a vow of fasting,"
+  },
+  {
+   "n": 90,
+   "sa": "इत्यादिनियमैर्योगी त्रिकालं मध्यमेश्वरम् ।\nपूजयामास धर्मात्मा नानावृक्षोद्भवैः फलैः ॥",
+   "hi": "ऐसे नियमों से उस धर्मात्मा योगी ने तीनों कालों में नाना वृक्षों के फलों से मध्यमेश्वर की पूजा की।",
+   "en": "with such disciplines that righteous yogi worshipped Madhyameshvara at the three times of day with fruits from many trees."
+  },
+  {
+   "n": 91,
+   "sa": "इत्थं बहुतिथे काले व्यतीते कालिकासुतः ।\nस्नात्वा त्रिपथगातोये यावदायाति स प्रगे ॥",
+   "hi": "इस प्रकार बहुत समय बीतने पर, (एक दिन) काली के पुत्र सवेरे गंगा के जल में स्नान करके ज्यों ही आए,",
+   "en": "After much time had passed in this way, one morning, just as the son of Kali came from bathing in the Ganga,"
+  },
+  {
+   "n": 92,
+   "sa": "मध्यमेश्वरमीशानं भक्ताभीष्टवरप्रदम् ।\nतावद्ददर्श पुण्यात्मा मध्ये लिङ्गं महेश्वरम् ॥",
+   "hi": "त्यों ही उस पुण्यात्मा ने भक्तों को मनचाहा वर देने वाले ईशान मध्यमेश्वर के लिंग के बीच महेश्वर को देखा,",
+   "en": "that pure soul saw within the linga of Madhyameshvara, the Lord who grants devotees their wishes, Maheshvara himself:"
+  },
+  {
+   "n": 93,
+   "sa": "उमाभूषितवामाङ्गं व्याघ्रचर्मोत्तरीयकम् ।\nजटाजूटचलद्गङ्गातरङ्गैश्चारुविग्रहम् ॥",
+   "hi": "जिनका बायाँ अंग उमा से सुशोभित था, बाघ की खाल का उत्तरीय, जटाजूट में चलती गंगा की लहरों से सुंदर शरीर,",
+   "en": "his left side adorned by Uma, a tiger skin as his upper cloth, his form made lovely by the waves of the Ganga moving in his matted hair,"
+  },
+  {
+   "n": 94,
+   "sa": "लसच्छारदबालेन्दुचन्द्रिकाचन्द्रितालकम् ।\nभस्मोद्धूलितसर्वाङ्गं कर्पूरार्जुनविग्रहम् ॥",
+   "hi": "शरद के बाल-चंद्रमा की चाँदनी से प्रकाशित अलकें, सब अंगों में भस्म लगी, कपूर और अर्जुन जैसा (श्वेत) शरीर,",
+   "en": "his locks lit by the glow of the young autumn moon, every limb smeared with ash, his body white as camphor and the arjuna tree,"
+  },
+  {
+   "n": 95,
+   "sa": "कर्णान्तायतनेत्रं च विद्रुमारुणदच्छदम् ।\nपञ्चवर्षाकृतिं बालं बालकोचितभूषणम् ॥",
+   "hi": "कानों तक फैली आँखें, मूँगे जैसे लाल होंठ, पाँच वर्ष के बालक की आकृति, बालकों के योग्य आभूषण,",
+   "en": "eyes stretching to his ears, lips red as coral, in the form of a child of five, wearing ornaments fit for a child,"
+  },
+  {
+   "n": 96,
+   "sa": "दधानं कोटिकन्दर्पदर्पहानिं तनुद्युतिम् ।\nनग्नं प्रहसितास्याब्जं गायन्तं साम लीलया ॥",
+   "hi": "शरीर की कांति करोड़ों कामदेवों के घमंड को हरने वाली, नग्न, हँसते कमल-मुख वाले, लीला से साम गाते हुए,",
+   "en": "the radiance of his body humbling the pride of ten million Kamas, naked, his lotus face laughing, playfully singing the Sama chants,"
+  },
+  {
+   "n": 97,
+   "sa": "करुणापारपाथोधिं भक्तवत्सलनामकम् ।\nआशुतोषमुमाकान्तं प्रसादसुमुखं हरम् ॥",
+   "hi": "करुणा के अपार सागर, भक्तवत्सल नाम वाले, शीघ्र प्रसन्न होने वाले, उमा के प्रिय, प्रसन्न सुंदर मुख वाले हर को",
+   "en": "an endless ocean of compassion, called the lover of his devotees, quickly pleased, beloved of Uma, Hara, his face bright with grace."
+  },
+  {
+   "n": 98,
+   "sa": "समालोक्य स्तुतिं चक्रे प्रेमगद्गदया गिरा ।\nयोगिनामप्यगम्यं तं दीनबन्धुं चिदात्मकम् ॥",
+   "hi": "देखकर, (व्यास ने) प्रेम से गद्गद वाणी से योगियों के लिए भी अगम्य, दीनबंधु, चैतन्य-स्वरूप उनकी स्तुति की।",
+   "en": "Seeing him, Vyasa, his voice choked with love, praised him, the friend of the helpless, whose nature is pure consciousness, beyond the reach even of yogis."
+  },
+  {
+   "n": 99,
+   "sa": "देवदेव महाभाग शरणागतवत्सल ।\nवाङ्मनःकर्मदुष्प्राप योगिनामप्यगोचर ॥",
+   "hi": "\"हे देवों के देव, हे महाभाग, हे शरणागतों पर स्नेह करने वाले, वाणी, मन और कर्म से कठिनता से प्राप्त होने वाले, योगियों के लिए भी अगोचर,",
+   "en": "\"God of gods, most fortunate one, tender to those who seek refuge, hard to reach by word, thought or deed, beyond the grasp even of yogis,",
+   "speaker_sa": "वेदव्यास उवाच",
+   "speaker_hi": "वेदव्यास ने कहा",
+   "speaker_en": "Vedavyasa said"
+  },
+  {
+   "n": 100,
+   "sa": "महिमानं न ते वेदा विदामासुरुमापते ।\nत्वमेव जगतः कर्ता धर्ता हर्ता तथैव च ॥",
+   "hi": "हे उमापति, वेद भी आपकी महिमा नहीं जानते; आप ही जगत के कर्ता, धर्ता और हर्ता हैं।",
+   "en": "lord of Uma, even the Vedas do not know your greatness; you alone are the maker, sustainer and destroyer of the world."
+  },
+  {
+   "n": 101,
+   "sa": "त्वमाद्यः सर्वदेवानां सच्चिदानन्द ईश्वरः ।\nनामगोत्रे न वा ते स्तः सर्वज्ञोऽसि सदाशिव ॥",
+   "hi": "आप सब देवताओं के आदि, सच्चिदानंद ईश्वर हैं; आपका नाम और गोत्र नहीं है; हे सदाशिव, आप सर्वज्ञ हैं।",
+   "en": "You are the first of all gods, the Lord who is being, consciousness and bliss; you have no name or lineage; Sadashiva, you know all."
+  },
+  {
+   "n": 102,
+   "sa": "त्वमेव परमं ब्रह्म मायापाशनिवर्तकः ।\nगुणत्रयैर्न लिप्तस्त्वं पद्मपत्रमिवाम्भसा ॥",
+   "hi": "आप ही परम ब्रह्म हैं, माया के पाश को काटने वाले; आप तीनों गुणों से वैसे ही लिप्त नहीं हैं जैसे कमल का पत्ता जल से।",
+   "en": "You alone are the supreme Brahman, who cuts the noose of illusion; you are untouched by the three qualities, as a lotus leaf by water."
+  },
+  {
+   "n": 103,
+   "sa": "न ते जन्म न वा शीलं न देशो न कुलं च ते ।\nइत्थम्भूतोऽपीश्वरस्त्वं त्रिलोक्याः काममावहेः ॥",
+   "hi": "आपका न जन्म है, न शील, न देश, न कुल; ऐसे होते हुए भी आप ईश्वर तीनों लोकों की कामना पूरी करते हैं।",
+   "en": "You have no birth, no character, no country and no family; and yet, being such, you, the Lord, fulfil the desires of the three worlds."
+  },
+  {
+   "n": 104,
+   "sa": "न ब्रह्मा न च लक्ष्मीशो न च सेन्द्रा दिवौकसः ।\nन योगीन्द्रा विदुस्तत्त्वं यस्य तं त्वामुपास्महे ॥",
+   "hi": "जिनका तत्त्व न ब्रह्मा, न लक्ष्मीपति, न इंद्र सहित देवता, न योगींद्र जानते हैं, उन आपकी हम उपासना करते हैं।",
+   "en": "You whose true nature is known neither to Brahma nor to the lord of Lakshmi, nor to the gods with Indra, nor to the greatest yogis: you we worship."
+  },
+  {
+   "n": 105,
+   "sa": "त्वत्तः सर्वं त्वं हि सर्वं गौरीशस्त्वं पुरान्तकः ।\nत्वं बालस्त्वं युवा वृद्धस्तं त्वां हृदि युनज्म्यहम् ॥",
+   "hi": "आपसे सब है, आप ही सब हैं; आप गौरी के स्वामी, त्रिपुर के अंतक हैं; आप बालक, युवा और वृद्ध हैं; उन आपको मैं हृदय में धारण करता हूँ।",
+   "en": "From you is everything, you are everything; you are Gauri's lord, the destroyer of the Three Cities; you are child, youth and old man; you I join to my heart."
+  },
+  {
+   "n": 106,
+   "sa": "नमस्तस्मै महेशाय भक्तध्येयाय शम्भवे ।\nपुराणपुरुषायाद्धा शङ्कराय परात्मने ॥",
+   "hi": "उन महेश, भक्तों के ध्येय, शंभु, पुराण-पुरुष, शंकर, परमात्मा को निश्चय ही नमस्कार।\"",
+   "en": "Salutations indeed to that great Lord, on whom devotees meditate, Shambhu, the ancient Person, Shankara, the supreme Self.\""
+  },
+  {
+   "n": 107,
+   "sa": "इति स्तुत्वा क्षितौ यावद्दण्डवन्निपपात सः ।\nतावत्स बालो हृष्टात्मा वेदव्यासमभाषत ॥",
+   "hi": "इस प्रकार स्तुति करके ज्यों ही वे पृथ्वी पर दंड की तरह गिरे, त्यों ही प्रसन्न आत्मा वाले उस बालक ने वेदव्यास से कहा:",
+   "en": "Having praised him thus, he fell flat upon the ground like a staff, and at once that child, delighted, spoke to Vedavyasa:"
+  },
+  {
+   "n": 108,
+   "sa": "वरं वृणीष्व भो योगिन्यस्ते मनसि वर्तते ।\nनादेयं विद्यते किञ्चिद्भक्ताधीनो यतोऽस्म्यहम् ॥",
+   "hi": "\"हे योगी, तुम्हारे मन में जो है, वह वर माँगो; (मेरे लिए) कुछ भी अदेय नहीं है, क्योंकि मैं भक्तों के अधीन हूँ।\"",
+   "en": "\"Yogi, ask for whatever boon is in your heart; there is nothing I cannot give, for I am subject to my devotees.\""
+  },
+  {
+   "n": 109,
+   "sa": "तत उत्थाय हृष्टात्मा मुनिर्व्यासो महातपाः ।\nप्रत्यब्रवीत्किमज्ञातं सर्वज्ञस्य तव प्रभो ॥",
+   "hi": "तब उठकर प्रसन्न आत्मा वाले महातपस्वी मुनि व्यास ने उत्तर दिया: \"हे प्रभु, आप सर्वज्ञ से क्या अज्ञात है?",
+   "en": "Then the great ascetic, the sage Vyasa, rose joyfully and replied: \"Lord, what is unknown to you, who know all?"
+  },
+  {
+   "n": 110,
+   "sa": "सर्वान्तरात्मा भगवान् शर्वः सर्वप्रदो भवान् ।\nयाच्ञां प्रतिनियुङ्क्ते मां किमीशो दैन्यकारिणीम् ॥",
+   "hi": "आप भगवान शर्व सबके अंतरात्मा और सब कुछ देने वाले हैं; (तो) ईश्वर मुझे दीनता उत्पन्न करने वाली याचना में क्यों लगाते हैं?\"",
+   "en": "You, the Lord Sharva, are the inner Self of all and the giver of all; why does the Lord set me to begging, which only makes one small?\""
+  },
+  {
+   "n": 111,
+   "sa": "इति श्रुत्वा वचस्तस्य व्यासस्यामलचेतसः ।\nशुचि स्मित्वा महादेवो बालरूपधरोऽब्रवीत् ॥",
+   "hi": "निर्मल चित्त वाले व्यास का यह वचन सुनकर बालक का रूप धारण किए महादेव पवित्र मुस्कान के साथ बोले:",
+   "en": "Hearing these words of Vyasa, whose mind was pure, Mahadeva in the form of a child smiled brightly and said:"
+  },
+  {
+   "n": 112,
+   "sa": "त्वया ब्रह्मविदां श्रेष्ठ योऽभिलाषः कृतो हृदि ।\nअचिरेणैव कालेन स भविष्यत्यसंशयः ॥",
+   "hi": "\"हे ब्रह्मज्ञानियों में श्रेष्ठ, तुमने हृदय में जो अभिलाषा की है, वह थोड़े ही समय में (पूरी) होगी, इसमें संशय नहीं।",
+   "en": "\"Best of the knowers of Brahman, the wish you hold in your heart will be fulfilled in a very short time, without doubt.",
+   "speaker_sa": "बाल उवाच",
+   "speaker_hi": "बालक ने कहा",
+   "speaker_en": "The child said"
+  },
+  {
+   "n": 113,
+   "sa": "कण्ठे स्थित्वा तव ब्रह्मन्नन्तर्याम्यहमीश्वरः ।\nसेतिहासपुराणानि सम्यङ्निर्मापयाम्यहम् ॥",
+   "hi": "हे ब्रह्मन्, मैं अंतर्यामी ईश्वर तुम्हारे कंठ में स्थित होकर इतिहास सहित पुराणों की भली प्रकार रचना करूँगा।",
+   "en": "Brahmin, I, the Lord who dwells within, will reside in your throat and compose through you the Puranas together with the epics."
+  },
+  {
+   "n": 114,
+   "sa": "अभिलाषाष्टकं पुण्यं स्तोत्रमेतत्त्वयेरितम् ।\nवर्षं त्रिकालं पठनात्कामदं शम्भुसद्मनि ॥",
+   "hi": "तुम्हारे द्वारा कहा गया यह पुण्य अभिलाषाष्टक स्तोत्र शंभु के मंदिर में एक वर्ष तीनों कालों में पढ़ने से कामनाएँ पूरी करता है।",
+   "en": "This holy hymn you have spoken, the Eight Wishes, recited at the three times of day for a year in a temple of Shambhu, fulfils one's desires."
+  },
+  {
+   "n": 115,
+   "sa": "एतत्स्तोत्रस्य पठनं विद्याबुद्धिविवर्धनम् ।\nसर्वसम्पत्करं प्रोक्तं धर्मदं मोक्षदं नृणाम् ॥",
+   "hi": "इस स्तोत्र का पाठ विद्या और बुद्धि को बढ़ाने वाला, सब संपत्ति देने वाला, और मनुष्यों को धर्म और मोक्ष देने वाला कहा गया है।",
+   "en": "Reciting this hymn is said to increase learning and intelligence, to bring every kind of wealth, and to grant people dharma and liberation."
+  },
+  {
+   "n": 116,
+   "sa": "प्रातरुत्थाय सुस्नातो लिङ्गमभ्यर्च्य शाङ्करम् ।\nवर्षं पठन्निदं स्तोत्रं मूर्खोऽपि स्याद् बृहस्पतिः ॥",
+   "hi": "सवेरे उठकर, भली प्रकार नहाकर, शंकर के लिंग की पूजा करके एक वर्ष इस स्तोत्र को पढ़ने से मूर्ख भी बृहस्पति (के समान) हो जाता है।",
+   "en": "Rising at dawn, bathing well and worshipping Shankara's linga, one who recites this hymn for a year becomes a Brihaspati, even if he was a dullard."
+  },
+  {
+   "n": 117,
+   "sa": "स्त्रिया वा पुरुषेणापि नियमाल्लिङ्गसन्निधौ ।\nवर्षं जप्तमिदं स्तोत्रं बुद्धिं विद्यां च वर्धयेत् ॥",
+   "hi": "स्त्री या पुरुष द्वारा नियम से लिंग के निकट एक वर्ष जपा गया यह स्तोत्र बुद्धि और विद्या को बढ़ाता है।\"",
+   "en": "Recited with discipline for a year near the linga, by a woman or a man, this hymn increases intelligence and learning.\""
+  },
+  {
+   "n": 118,
+   "sa": "इत्युक्त्वा स महादेवो बालो लिङ्गे न्यलीयत ।\nव्यासोऽपि मुञ्चन्नश्रूणि शिवप्रेमाकुलोऽभवत् ॥",
+   "hi": "ऐसा कहकर वे बालक महादेव लिंग में लीन हो गए; व्यास भी आँसू बहाते हुए शिव-प्रेम से व्याकुल हो गए।",
+   "en": "Having said this, Mahadeva in the form of the child merged into the linga; and Vyasa, shedding tears, was overcome with love for Shiva."
+  },
+  {
+   "n": 119,
+   "sa": "एवं लब्धवरो व्यासो महेशान्मध्यमेश्वरात् ।\nअष्टादश पुराणानि प्रणिनाय स्वलीलया ॥",
+   "hi": "इस प्रकार महेश मध्यमेश्वर से वर पाकर व्यास ने लीला से अठारह पुराण रचे:",
+   "en": "Having thus received the boon from the great Lord Madhyameshvara, Vyasa composed the eighteen Puranas with ease:"
+  },
+  {
+   "n": 120,
+   "sa": "ब्राह्मं पाद्मं वैष्णवं च शैवं भागवतं तथा ।\nभविष्यं नारदीयं च मार्कण्डेयमतः परम् ॥",
+   "hi": "ब्राह्म, पाद्म, वैष्णव, शैव, भागवत, भविष्य, नारदीय, फिर मार्कंडेय,",
+   "en": "the Brahma, the Padma, the Vishnu, the Shiva, the Bhagavata, the Bhavishya, the Narada, and then the Markandeya,"
+  },
+  {
+   "n": 121,
+   "sa": "आग्नेयं ब्रह्मवैवर्तं लैङ्गं वाराहमेव च ।\nवामनाख्यं ततः कौर्मं मात्स्यं गारुडमेव च ॥",
+   "hi": "आग्नेय, ब्रह्मवैवर्त, लैंग, वाराह, वामन, फिर कौर्म, मात्स्य और गारुड,",
+   "en": "the Agni, the Brahmavaivarta, the Linga, the Varaha, the Vamana, then the Kurma, the Matsya and the Garuda,"
+  },
+  {
+   "n": 122,
+   "sa": "स्कान्दं तथैव ब्रह्माण्डाख्यं पुराणं च कीर्तितम् ।\nयशस्यं पुण्यदं नॄणां श्रोतॄणां शाङ्करं यशः ॥",
+   "hi": "और स्कांद, और ब्रह्मांड नाम का पुराण कहा गया है; (ये) सुनने वाले मनुष्यों को यश और पुण्य देने वाले, शंकर के यश (से भरे हैं)।",
+   "en": "and the Skanda, and the Purana called the Brahmanda; they bring renown and merit to those who hear them, and are full of Shankara's glory."
+  },
+  {
+   "n": 123,
+   "sa": "अष्टादशपुराणानां पूर्वं नामोदितं त्वया ।\nकुरु निर्वचनं तेषामिदानीं वेदवित्तम ॥",
+   "hi": "\"हे वेदज्ञों में श्रेष्ठ, आपने पहले अठारह पुराणों के नाम कहे; अब उनकी व्युत्पत्ति (नाम का कारण) बताइए।\"",
+   "en": "\"Best of those who know the Veda, you named the eighteen Puranas before; now explain the meaning of their names.\"",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 124,
+   "sa": "अयमेव कृतः प्रश्नस्तण्डिना ब्रह्मयोनिना ।\nनन्दिकेश्वरमुद्दिश्य स यदाह ब्रवीमि तत् ॥",
+   "hi": "\"यही प्रश्न ब्रह्मा से उत्पन्न तंडी ने नंदिकेश्वर से किया था; उन्होंने जो कहा, वह कहता हूँ।\"",
+   "en": "\"This very question was asked by Tandi, born of Brahma, of Nandikeshvara; I will tell you what he said.\"",
+   "speaker_sa": "व्यास उवाच",
+   "speaker_hi": "व्यास ने कहा",
+   "speaker_en": "Vyasa said"
+  },
+  {
+   "n": 125,
+   "sa": "यत्र वक्ता स्वयं तण्डिन् ब्रह्मा साक्षाच्चतुर्मुखः ॥\nतस्माद् ब्राह्मं समाख्यातं पुराणं प्रथमं मुने ॥",
+   "hi": "\"हे तंडी, जिसमें स्वयं साक्षात चतुर्मुख ब्रह्मा वक्ता हैं, इसलिए, हे मुनि, पहला पुराण ब्राह्म कहलाता है।",
+   "en": "\"Tandi, the one in which four-faced Brahma himself is the speaker is therefore called the Brahma, the first Purana, sage.",
+   "speaker_sa": "नन्दिकेश्वर उवाच",
+   "speaker_hi": "नंदिकेश्वर ने कहा",
+   "speaker_en": "Nandikeshvara said"
+  },
+  {
+   "n": 126,
+   "sa": "पद्मकल्पस्य माहात्म्यं तत्र यस्यामुदाहृतम् ।\nतस्मात्पाद्मं समाख्यातं पुराणं च द्वितीयकम् ॥",
+   "hi": "जिसमें पद्म-कल्प का माहात्म्य कहा गया है, इसलिए दूसरा पुराण पाद्म कहलाता है।",
+   "en": "The one in which the glory of the Lotus aeon is told is therefore called the Padma, the second Purana."
+  },
+  {
+   "n": 127,
+   "sa": "पराशरकृतं यत्तु पुराणं विष्णुबोधकम् ।\nतदेव व्यासकथितं पुत्रपित्रोरभेदतः ॥",
+   "hi": "पराशर द्वारा रचा गया जो पुराण विष्णु का बोध कराने वाला है, वही पिता-पुत्र के अभेद से व्यास द्वारा कहा गया (माना जाता है)।",
+   "en": "The Purana composed by Parashara, which makes Vishnu known, is counted as told by Vyasa, since father and son are not separate."
+  },
+  {
+   "n": 128,
+   "sa": "यत्र पूर्वोत्तरे खण्डे शिवस्य चरितं बहु ।\nशैवमेतत्पुराणं हि पुराणज्ञा वदन्ति च ॥",
+   "hi": "जिसके पूर्व और उत्तर खंड में शिव का बहुत चरित्र है, पुराणों के ज्ञाता इसे शैव पुराण कहते हैं।",
+   "en": "The one in whose earlier and later sections there is much about Shiva's deeds, those who know the Puranas call the Shiva Purana."
+  },
+  {
+   "n": 129,
+   "sa": "भगवत्याश्च दुर्गायाश्चरितं यत्र विद्यते ।\nतत्तु भागवतं प्रोक्तं ननु देवीपुराणकम् ॥",
+   "hi": "जिसमें भगवती दुर्गा का चरित्र है, वह भागवत कहा गया है, (जो) वस्तुतः देवी-पुराण है।",
+   "en": "The one that tells the deeds of the goddess Durga is called the Bhagavata, which is in truth the Purana of the Goddess."
+  },
+  {
+   "n": 130,
+   "sa": "नारदोक्तं पुराणं तु नारदीयं प्रचक्षते ।\nयत्र वक्ताभवत्तण्डिन् मार्कण्डेयो महामुनिः ॥",
+   "hi": "नारद द्वारा कहे गए पुराण को नारदीय कहते हैं। हे तंडी, जिसमें महामुनि मार्कंडेय वक्ता हुए,",
+   "en": "The Purana told by Narada is called the Narada. Tandi, the one in which the great sage Markandeya was the speaker"
+  },
+  {
+   "n": 131,
+   "sa": "मार्कण्डेयपुराणं हि तदाख्यातं च सप्तमम् ।\nअग्नियोगात्तदाग्नेयं भविष्योक्तेर्भविष्यकम् ॥",
+   "hi": "वह सातवाँ मार्कंडेय पुराण कहलाता है; अग्नि के संबंध से वह आग्नेय, और भविष्य के कथन से भविष्य (कहलाता है)।",
+   "en": "is called the Markandeya Purana, the seventh; through its link with Agni it is the Agni, and because it tells the future, the Bhavishya."
+  },
+  {
+   "n": 132,
+   "sa": "विवर्तनाद् ब्रह्मणस्तु ब्रह्मवैवर्तमुच्यते ।\nलिङ्गस्य चरितोक्तत्वात्पुराणं लिङ्गमुच्यते ॥",
+   "hi": "ब्रह्म के विवर्तन (रूपांतर) से ब्रह्मवैवर्त कहलाता है; लिंग का चरित्र कहने से (वह) पुराण लिंग कहलाता है।",
+   "en": "From the transformation of Brahman it is called the Brahmavaivarta; because it tells the story of the linga, that Purana is called the Linga."
+  },
+  {
+   "n": 133,
+   "sa": "वराहस्य च वाराहं पुराणं द्वादशं मुने ।\nयत्र स्कन्दः स्वयं श्रोता वक्ता साक्षान्महेश्वरः ॥",
+   "hi": "हे मुनि, वराह का (चरित्र होने से) वाराह बारहवाँ पुराण है। जिसमें स्वयं स्कंद श्रोता और साक्षात महेश्वर वक्ता हैं,",
+   "en": "Sage, telling of the Boar, the Varaha is the twelfth Purana. The one in which Skanda himself is the listener and Maheshvara himself the speaker"
+  },
+  {
+   "n": 134,
+   "sa": "तत्तु स्कान्दं समाख्यातं वामनस्य तु वामनम् ।\nकौर्मं कूर्मस्य चरितं मात्स्यं मत्स्येन कीर्तितम् ॥",
+   "hi": "वह स्कांद कहलाता है; वामन का (चरित्र) वामन, कूर्म का चरित्र कौर्म, और मत्स्य द्वारा कहा गया मात्स्य।",
+   "en": "is called the Skanda; that of the Dwarf, the Vamana; the story of the Tortoise, the Kurma; and the one told by the Fish, the Matsya."
+  },
+  {
+   "n": 135,
+   "sa": "गरुडस्तु स्वयं वक्ता यत्तद् गारुडसंज्ञकम् ।\nब्रह्माण्डचरितोक्तत्वाद् ब्रह्माण्डं परिकीर्तितम् ॥",
+   "hi": "जिसमें स्वयं गरुड़ वक्ता हैं, वह गारुड नाम का है; ब्रह्मांड का चरित्र कहने से ब्रह्मांड कहलाता है।\"",
+   "en": "The one in which Garuda himself is the speaker is called the Garuda; because it tells of the cosmic egg, it is called the Brahmanda.\""
+  },
+  {
+   "n": 136,
+   "sa": "अयमेव मयाऽकारि प्रश्नो व्यासाय धीमते ।\nततः सर्वपुराणानां मया निर्वचनं श्रुतम् ॥",
+   "hi": "यही प्रश्न मैंने बुद्धिमान व्यास से किया था, और तब मैंने सब पुराणों की व्युत्पत्ति सुनी।",
+   "en": "I asked this same question of the wise Vyasa, and then I heard the meaning of the names of all the Puranas.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 137,
+   "sa": "एवं व्यासः समुत्पन्नः सत्यवत्यां पराशरात् ।\nपुराणसंहिताश्चक्रे महाभारतमुत्तमम् ॥",
+   "hi": "इस प्रकार व्यास सत्यवती में पराशर से उत्पन्न हुए, और (उन्होंने) पुराण-संहिताएँ और उत्तम महाभारत रचा।",
+   "en": "Thus Vyasa was born to Satyavati of Parashara, and he composed the collections of the Puranas and the great Mahabharata."
+  },
+  {
+   "n": 138,
+   "sa": "पराशरेण संयोगः पुनः शन्तनुना यथा ।\nसत्यवत्या इह ब्रह्मन्नः संशयितुमर्हसि ॥",
+   "hi": "हे ब्रह्मन्, सत्यवती का (पहले) पराशर से संयोग और फिर शांतनु से (विवाह) जैसे हुआ, इसमें तुम्हें संशय नहीं करना चाहिए।",
+   "en": "Brahmin, you need have no doubt about how Satyavati was first joined with Parashara and later wed to Shantanu."
+  },
+  {
+   "n": 139,
+   "sa": "सकारणेयमुत्पत्तिः कथिताश्चर्यकारिणी ।\nमहतां चरिते चैव गुणा ग्राह्या विचक्षणैः ॥",
+   "hi": "कारण सहित यह आश्चर्यजनक उत्पत्ति कही गई; और महापुरुषों के चरित्र में बुद्धिमानों को गुण (ही) ग्रहण करने चाहिए।",
+   "en": "This wondrous birth has been told with its cause; and in the lives of the great, the discerning should take up what is good."
+  },
+  {
+   "n": 140,
+   "sa": "इदं रहस्यं परमं यः श‍ृणोति पठत्यपि ।\nस सर्वपापनिर्मुक्त ऋषिलोके महीयते ॥",
+   "hi": "जो इस परम रहस्य को सुनता या पढ़ता है, वह सब पापों से मुक्त होकर ऋषि-लोक में पूजित होता है।",
+   "en": "Whoever hears or reads this supreme secret is freed of all sins and honoured in the world of the sages."
+  }
+ ],
+ "notes": [
+  {
+   "after": 80,
+   "tag": "place",
+   "title_hi": "मध्यमेश्वर, वाराणसी",
+   "title_en": "Madhyameshvara, Varanasi",
+   "text_hi": "मध्यमेश्वर का मंदिर आज भी वाराणसी के उत्तरी भाग में, दारानगर/मैदागिन क्षेत्र के पास स्थित है। काशी-खंड की परंपरा में इसे काशी के मध्य का लिंग माना जाता है। व्यासेश्वर लिंग भी काशी में (और गंगा पार रामनगर के व्यास मंदिर की परंपरा में) पूजा जाता है।",
+   "text_en": "A Madhyameshvara temple still stands in northern Varanasi, near the Daranagar–Maidagin area. In the Kashi Khanda tradition it is regarded as the linga at the centre of Kashi. A Vyaseshvara linga is also worshipped in Kashi, and the tradition of Vyasa's temple continues across the Ganga at Ramnagar."
+  }
+ ],
+ "folds": []
+}

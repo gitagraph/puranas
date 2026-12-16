@@ -1,0 +1,342 @@
+{
+ "chapter": 41,
+ "title_sa": "सप्तव्याधगतिवर्णनम्",
+ "title_hi": "सात व्याधों की गति",
+ "title_en": "The Fate of the Seven Hunters",
+ "summary_hi": "सनत्कुमार बताते हैं कि स्वर्ग में पितरों के सात गण हैं, चार साकार और तीन निराकार, और श्राद्ध (विशेषकर योगियों को चाँदी के पात्र में) देने से पितर प्रसन्न होकर पुष्टि, संतान और स्वर्ग देते हैं; पितृ-कार्य देव-कार्य से भी बढ़कर है। फिर मार्कंडेय भीष्म को कौशिक के सात पुत्रों की कथा सुनाते हैं, जो गर्ग के शिष्य थे: भूख से उन्होंने गुरु की गाय को मार डाला, पर पितृवर्ती के कहने पर पहले उसे पितरों को अर्पित किया, और गुरु से झूठ कहा कि बाघ ने मारी। इस कारण वे दशार्ण में व्याध बने, पर पूर्व-जन्म की स्मृति के साथ; फिर पितृ-श्राद्ध के प्रभाव से क्रम से मृग, चक्रवाक और हंस होकर उत्तम योनियाँ और ज्ञान पाते गए। एक चक्रवाक ने राजा का वैभव देखकर राजा होने की इच्छा की।",
+ "summary_en": "Sanatkumara explains that there are seven groups of ancestors in heaven, four with form and three without, and that by offering the ancestral rite, especially to yogis in a silver vessel, one pleases the ancestors, who grant prosperity, children and heaven; the rite for the ancestors outweighs even the rite for the gods. Markandeya then tells Bhishma of the seven sons of Kaushika, disciples of Garga: driven by hunger they killed their teacher's cow, but at Pitrivarti's urging first offered it to the ancestors, then lied to their teacher that a tiger had killed it. For this they were reborn as hunters in Dasharna, yet remembering their past lives; and through the power of that offering to the ancestors they rose step by step, as deer, as chakravaka birds and as swans, gaining higher births and knowledge. One chakravaka, seeing a king's splendour, longed to be a king.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "सप्त ते तपतां श्रेष्ठ स्वर्गे पितृगणाः स्मृताः ।\nचत्वारो मूर्त्तिमन्तो वै त्रयश्चैव ह्यमूर्तयः ॥",
+   "hi": "हे तपस्वियों में श्रेष्ठ, स्वर्ग में पितरों के वे सात गण माने गए हैं; चार साकार और तीन निराकार हैं।",
+   "en": "Best of ascetics, there are held to be seven groups of ancestors in heaven; four have form and three are formless.",
+   "speaker_sa": "सनत्कुमार उवाच",
+   "speaker_hi": "सनत्कुमार ने कहा",
+   "speaker_en": "Sanatkumara said"
+  },
+  {
+   "n": 2,
+   "sa": "तान्यजन्ते देवगणा आद्या विप्रादयस्तथा ।\nआप्याययन्ति ते पूर्वं सोमं योगबलेन वै ॥",
+   "hi": "उनका यजन पहले देवगण और ब्राह्मण आदि करते हैं; वे (पितर) पहले योग-बल से सोम को तृप्त करते हैं।",
+   "en": "The gods first worship them, and Brahmins and the rest; the ancestors in turn first nourish the moon by the power of yoga."
+  },
+  {
+   "n": 3,
+   "sa": "तस्माच्छ्राद्धानि देयानि योगिनां तु विशेषतः ।\nसर्वेषां राजतं पात्रमथवा रजतान्वितम् ॥",
+   "hi": "इसलिए श्राद्ध (भोजन) देना चाहिए, विशेषकर योगियों को; सबके लिए चाँदी का पात्र, या चाँदी से युक्त (पात्र हो)।",
+   "en": "So the ancestral rite should be offered, especially to yogis; for everyone the vessel should be of silver, or set with silver."
+  },
+  {
+   "n": 4,
+   "sa": "दत्तं स्वधां पुरोधाय श्राद्धं प्रीणाति वै पितृन् ।\nवह्नेराप्यायनं कृत्वा सोमस्य तु यमस्य वै ॥",
+   "hi": "स्वधा को आगे रखकर दिया गया श्राद्ध पितरों को प्रसन्न करता है; अग्नि, सोम और यम को तृप्त करके,",
+   "en": "An offering made with the call of \"svadha\" pleases the ancestors; having first nourished Agni, Soma and Yama,"
+  },
+  {
+   "n": 5,
+   "sa": "उदगायनमप्यग्नावग्न्यभावेऽप्सु वा पुनः ।\nपितॄन्प्रीणाति यो भक्त्या पितरः प्रीणयन्ति तम् ॥",
+   "hi": "(सूर्य के) उत्तरायण में भी, अग्नि में, या अग्नि न हो तो जल में (अर्पण करके) जो भक्ति से पितरों को प्रसन्न करता है, पितर उसे प्रसन्न करते हैं।",
+   "en": "whether during the sun's northern course, in fire, or in water if there is no fire, the one who pleases the ancestors with devotion is pleased by them in return."
+  },
+  {
+   "n": 6,
+   "sa": "यच्छन्ति पितरः पुष्टिं प्रजाश्च विपुलास्तथा ।\nस्वर्गमारोग्यवृद्धिं च यदन्यदपि चेप्सितम् ॥",
+   "hi": "पितर पुष्टि, विपुल संतान, स्वर्ग, आरोग्य की वृद्धि और जो कुछ और चाहा गया हो, (वह) देते हैं।",
+   "en": "The ancestors grant prosperity, many children, heaven, increase of health and whatever else is desired."
+  },
+  {
+   "n": 7,
+   "sa": "देवकार्यादपि मुने पितृकार्यं विशिष्यते ।\nपितृभक्तोऽसि विप्रर्षे तेन त्वमजरामरः ॥",
+   "hi": "हे मुनि, देव-कार्य से भी पितृ-कार्य बढ़कर है; हे विप्रर्षि, तुम पितृभक्त हो, इसलिए तुम अजर-अमर हो।",
+   "en": "Sage, the rite for the ancestors is greater even than the rite for the gods; Brahmin seer, you are devoted to your ancestors, and that is why you are free of age and death."
+  },
+  {
+   "n": 8,
+   "sa": "न योगेन गतिः सा तु पितृभक्तस्य या मुने ।\nपितृभक्तिर्विशेषेण तस्मात्कार्या महामुने ॥",
+   "hi": "हे मुनि, पितृभक्त की जो गति है, वह योग से (भी) नहीं (मिलती); इसलिए, हे महामुनि, विशेष रूप से पितृभक्ति करनी चाहिए।",
+   "en": "Sage, the destiny of one devoted to his ancestors is not reached even through yoga; so, great sage, one should be especially devoted to the ancestors."
+  },
+  {
+   "n": 9,
+   "sa": "एवमुक्त्वाशु देवेशो देवानामपि दुर्लभम् ।\nचक्षुर्दत्त्वा सविज्ञानं जगाम यौगिकीं गतिम् ॥",
+   "hi": "ऐसा कहकर देवेश (सनत्कुमार) देवताओं के लिए भी दुर्लभ, ज्ञान सहित दृष्टि (मुझे) देकर शीघ्र योग की गति से चले गए।",
+   "en": "Having said this, the lord of the gods gave me vision together with understanding, rare even for the gods, and quickly departed by the path of yoga.",
+   "speaker_sa": "मार्कण्डेय उवाच",
+   "speaker_hi": "मार्कंडेय ने कहा",
+   "speaker_en": "Markandeya said"
+  },
+  {
+   "n": 10,
+   "sa": "श‍ृणु भीष्म पुरा भूयो भारद्वाजात्मजा द्विजाः ।\nयोगधर्ममनुप्राप्य भ्रष्टा दुश्चरितेन वै ॥",
+   "hi": "हे भीष्म, सुनो; पहले भरद्वाज (कुल) के पुत्र (सात) द्विज योग-धर्म पाकर भी दुराचार से भ्रष्ट हो गए।",
+   "en": "Listen, Bhishma; long ago seven Brahmins of Bharadvaja's line, though they had taken up the path of yoga, fell through misconduct."
+  },
+  {
+   "n": 11,
+   "sa": "वाग्दुष्टः क्रोधनो हिंस्रः पिशुनः कविरेव च ।\nखसृषः पितृवर्ती च नामभिः कर्मभिस्तथा ॥",
+   "hi": "वाग्दुष्ट, क्रोधन, हिंस्र, पिशुन, कवि, खसृष और पितृवर्ती, (वे) नाम से और कर्म से (ऐसे ही थे)।",
+   "en": "Vagdushta, Krodhana, Himsra, Pishuna, Kavi, Khasrisha and Pitrivarti: they were by deed as by name."
+  },
+  {
+   "n": 12,
+   "sa": "कौशिकस्य सुतास्तात शिष्या गर्गस्य चाभवन् ।\nपितर्युपरते सर्वे प्रवसन्तस्तदाभवन् ॥",
+   "hi": "हे तात, वे कौशिक के पुत्र और गर्ग के शिष्य थे; पिता के मरने पर वे सब (घर से) दूर रहते थे।",
+   "en": "My son, they were sons of Kaushika and disciples of Garga; when their father died, they all lived away from home."
+  },
+  {
+   "n": 13,
+   "sa": "विनियोगाद् गुरोस्तस्य गां दोग्ध्रीं समकालयन् ।\nसमानवत्सां कपिलां सर्वेऽन्यायागतास्तदा ॥",
+   "hi": "उस गुरु की आज्ञा से वे बछड़े वाली कपिला दुधारू गाय चराते थे, (तब) सब अन्याय की ओर मुड़ गए।",
+   "en": "At their teacher's bidding they were herding a tawny milch cow with her calf, and then they all turned to wrongdoing."
+  },
+  {
+   "n": 14,
+   "sa": "तेषां पथि क्षुधार्तानां बाल्यान्मोहाच्च भारत ।\nक्रूरा बुद्धिः समुत्पन्ना तां गां वै हिंसितुं तदा ॥",
+   "hi": "हे भारत, मार्ग में भूख से पीड़ित उनमें बचपन और मोह के कारण उस गाय को मारने की क्रूर बुद्धि उत्पन्न हुई।",
+   "en": "Bharata, hungry on the road, out of immaturity and delusion they conceived the cruel idea of killing that cow."
+  },
+  {
+   "n": 15,
+   "sa": "तां कविः खसृपश्चैव याचेते नैति वै तदा ।\nन चाशक्यास्तु ताभ्यां वा तदा वारयितुं निजाः ॥",
+   "hi": "कवि और खसृप ने (ऐसा न करने को) कहा, पर (उन्होंने) नहीं माना; वे दोनों अपने (भाइयों) को रोक नहीं सके।",
+   "en": "Kavi and Khasripa begged them not to, but they would not listen; the two could not restrain their brothers."
+  },
+  {
+   "n": 16,
+   "sa": "पितृवर्ती तु यस्तेषां नित्यं श्राद्धाह्निको द्विजः ।\nस सर्वानब्रवीत्कोपात् पितृभक्तिसमन्वितः ॥",
+   "hi": "उनमें जो पितृवर्ती नाम का द्विज सदा श्राद्ध और दैनिक कर्म करता था, पितृभक्ति से युक्त उसने क्रोध से सबसे कहा:",
+   "en": "Among them Pitrivarti, the Brahmin who always performed the ancestral and daily rites, full of devotion to the ancestors, said to them all in anger:"
+  },
+  {
+   "n": 17,
+   "sa": "यद्यशक्यं प्रकर्तव्यं पितृनुद्दिश्य साध्यताम् ।\nप्रकुर्वन्तो हि श्राद्धं तु सर्व एव समाहिताः ॥",
+   "hi": "\"यदि (यह) करना ही है, जो न करने योग्य है, तो पितरों के उद्देश्य से (इसे) करो; सब एकाग्र होकर श्राद्ध करते हुए (करो)।",
+   "en": "\"If you must do this thing that should not be done, then do it for the ancestors; all of you, perform the ancestral rite with focused minds."
+  },
+  {
+   "n": 18,
+   "sa": "एवमेषा च गौर्धर्मं प्राप्स्यते नात्र संशयः ।\nपितॄनभ्यर्च्य धर्मेण नाधर्मो नो भविष्यति ॥",
+   "hi": "इस प्रकार यह गाय धर्म को प्राप्त होगी, इसमें संशय नहीं; धर्म से पितरों की पूजा करके हमें अधर्म नहीं होगा।\"",
+   "en": "In this way the cow will attain merit, without doubt; worshipping the ancestors by dharma, we will not incur wrongdoing.\""
+  },
+  {
+   "n": 19,
+   "sa": "एवमुक्ताश्च ते सर्वे प्रोक्षयित्वा च गां तदा ।\nपितृभ्यः कल्पयित्वा तु ह्युपायुञ्जत भारत ॥",
+   "hi": "ऐसा कहे जाने पर उन सबने तब गाय का प्रोक्षण करके, उसे पितरों के लिए कल्पित करके, हे भारत, उसका उपयोग किया।",
+   "en": "At these words they all sprinkled the cow with water, dedicated her to the ancestors, and then, Bharata, consumed her."
+  },
+  {
+   "n": 20,
+   "sa": "उपयुज्य च गां सर्वे गुरोस्तस्य न्यवेदयन् ।\nशार्दूलेन हता धेनुर्वत्सा वै गृह्यतामिति ॥",
+   "hi": "गाय को खाकर उन सबने उस गुरु से कहा: \"बाघ ने गाय को मार डाला; बछड़ा ले लीजिए।\"",
+   "en": "Having eaten the cow, they all told their teacher: \"A tiger killed the cow; please take the calf.\""
+  },
+  {
+   "n": 21,
+   "sa": "आर्जवात्स तु तं वत्सं प्रतिजग्राह वै द्विजः ।\nमिथ्योपचारतः पापमभूत्तेषां च गोघ्नताम् ॥",
+   "hi": "सरलता से उस द्विज (गुरु) ने उस बछड़े को ले लिया; झूठे व्यवहार से उन्हें गो-हत्या का पाप लगा।",
+   "en": "In his innocence the teacher accepted the calf; through their deceit they incurred the sin of killing a cow."
+  },
+  {
+   "n": 22,
+   "sa": "ततः कालेन कियता कालधर्ममुपागताः ।\nते सप्त भ्रातरस्तात बभूवुः स्वायुषः क्षये ॥",
+   "hi": "हे तात, फिर कुछ समय बाद अपनी आयु के क्षय पर वे सात भाई काल-धर्म (मृत्यु) को प्राप्त हुए।",
+   "en": "My son, some time later, when their lives ran out, those seven brothers met their death."
+  },
+  {
+   "n": 23,
+   "sa": "ते वै क्रूरतया हैंस्त्र्यात्स्वानार्यत्वाद् गुरोस्तथा ।\nउग्रहिंसाविहाराश्च जाताः सप्त सहोदराः ॥",
+   "hi": "क्रूरता, हिंसा, अपनी अनार्यता और गुरु के प्रति (अपराध) के कारण वे सात सगे भाई उग्र हिंसा में रमने वाले (बनकर) जन्मे।",
+   "en": "Because of their cruelty, their violence, their ignoble nature and their wrong to their teacher, those seven brothers were born as men who delighted in fierce killing."
+  },
+  {
+   "n": 24,
+   "sa": "लुब्धकस्य सुतास्तावद् बलवन्तो मनस्विनः ।\nजाता व्याधा दशार्णेषु सप्त धर्मविचक्षणाः ॥",
+   "hi": "दशार्ण (देश) में वे एक शिकारी के बलवान, मनस्वी पुत्र, धर्म को समझने वाले सात व्याध होकर जन्मे।",
+   "en": "In the land of Dasharna they were born as the strong and high-minded sons of a hunter, seven hunters who yet understood dharma."
+  },
+  {
+   "n": 25,
+   "sa": "स्वधर्मनिरताः सर्वे मृगा मोहविवर्जिताः ।\nआसन्नुद्वेगसंविग्ना रम्ये कालञ्जरे गिरौ ॥",
+   "hi": "(फिर) सुंदर कालंजर पर्वत पर वे सब अपने धर्म में लगे, मोह से रहित, (पर) उद्वेग से भरे मृग हुए।",
+   "en": "Then on the lovely mountain Kalanjara they were all born as deer, true to their nature, free of delusion, yet full of unease."
+  },
+  {
+   "n": 26,
+   "sa": "तमेवार्थमनुध्याय ज्ञातिस्मरणसम्भवम् ।\nआसन्वनचराः क्षान्ता निर्द्वन्द्वा निष्परिग्रहाः ॥",
+   "hi": "पूर्व-जन्म की स्मृति से उत्पन्न उसी बात का ध्यान करते हुए वे वन में विचरने वाले, शांत, द्वंद्व-रहित और परिग्रह-रहित रहे।",
+   "en": "Brooding on that same deed, which they remembered from their past lives, they roamed the forest, calm, beyond opposites and owning nothing."
+  },
+  {
+   "n": 27,
+   "sa": "ते सर्वे शुभकर्माणः सद्धर्माणो वनेचराः ।\nविधर्माचरणैर्हीना जातिस्मरणसिद्धयः ॥",
+   "hi": "वे सब शुभ कर्म वाले, अच्छे धर्म वाले वनवासी थे, अधर्म के आचरण से रहित, पूर्व-जन्म की स्मृति से सिद्ध।",
+   "en": "All of them were forest dwellers of good deeds and good conduct, free of wrongdoing, perfected in the memory of their former births."
+  },
+  {
+   "n": 28,
+   "sa": "पूर्वजातिषु यो धर्मः श्रुतो गुरुकुलेषु वै ।\nतथैव चास्थिता बुद्धिः संसारेऽपि निवर्तने ॥",
+   "hi": "पूर्व जन्मों में गुरुकुलों में जो धर्म सुना था, (उसी) के अनुसार संसार से निवृत्ति में भी (उनकी) बुद्धि स्थित रही।",
+   "en": "The dharma they had heard in their teachers' homes in past lives kept their minds set on turning away from the world."
+  },
+  {
+   "n": 29,
+   "sa": "गिरिमध्ये जहुः प्राणाँल्लब्धाहारास्तपस्विनः ।\nतेषां तु पतितानां च यानि स्थानानि भारत ॥",
+   "hi": "भोजन त्यागने वाले उन तपस्वियों ने पर्वत के बीच प्राण त्यागे; हे भारत, उनके गिरने के जो स्थान थे,",
+   "en": "Those ascetics, giving up food, gave up their lives in the midst of the mountain; Bharata, the places where they fell"
+  },
+  {
+   "n": 30,
+   "sa": "तथैवाद्यापि दृश्यन्ते गिरौ कालञ्जरे नृप ।\nकर्मणा तेन ते जाताः शुभाशुभविवर्जकाः ॥",
+   "hi": "हे राजन्, वे आज भी कालंजर पर्वत पर दिखते हैं; उस कर्म से वे शुभ-अशुभ से रहित होकर जन्मे।",
+   "en": "can still be seen today on Mount Kalanjara, king; through that deed they were reborn beyond good and evil."
+  },
+  {
+   "n": 31,
+   "sa": "शुभाच्छुभतरां योनिं चक्रवाकत्वमागताः ।\nशुभे देशे शरद्वीपे सप्तैवासञ्जलौकसः ॥",
+   "hi": "शुभ से अधिक शुभ योनि में वे चक्रवाक हुए; शुभ देश शरद्वीप में वे सात ही जल में रहने वाले (पक्षी) थे।",
+   "en": "From a good birth they rose to a better one and became chakravaka birds; in the fair land of Sharadvipa they lived as seven water birds."
+  },
+  {
+   "n": 32,
+   "sa": "त्यक्त्वा सहचरीधर्मं मुनयो धर्मधारिणः ।\nनिःसङ्गो निर्ममश्शान्तो निर्द्वन्द्वो निष्परिग्रहः ॥",
+   "hi": "साथी (मादा) के धर्म को त्यागकर, धर्म धारण करने वाले मुनि (जैसे वे पक्षी) निःसंग, निर्मम, शांत, निर्द्वंद्व, निष्परिग्रह,",
+   "en": "Renouncing mates, those birds, like sages upholding dharma, were Nihsanga, Nirmama, Shanta, Nirdvandva, Nishparigraha,"
+  },
+  {
+   "n": 33,
+   "sa": "निवृत्तिनिर्वृतश्चैव शकुना नामतः स्मृताः ।\nते ब्रह्मचारिणः सर्वे शकुना धर्मचारिणः ॥",
+   "hi": "निवृत्ति और निर्वृत नाम से माने गए हैं; वे सब ब्रह्मचारी, धर्म का आचरण करने वाले पक्षी थे।",
+   "en": "Nivritti and Nirvrita by name; all of them were celibate birds who lived by dharma."
+  },
+  {
+   "n": 34,
+   "sa": "जातिस्मराः सुसंवृद्धाः सप्तैव ब्रह्मचारिणः ।\nस्थिता एकत्र सद्धर्मा विकाररहिताः सदा ॥",
+   "hi": "पूर्व-जन्म की स्मृति वाले, भली प्रकार बढ़े हुए, सात ब्रह्मचारी, अच्छे धर्म वाले, सदा विकार से रहित, एक स्थान पर रहते थे।",
+   "en": "Remembering their past lives, well grown, seven celibates of good conduct, always free of passion, they lived in one place together."
+  },
+  {
+   "n": 35,
+   "sa": "विप्रयोनौ तु यन्मोहान्मिथ्यापचरितं गुरौ ।\nतिर्यग्योनौ तथा जन्म श्राद्धाज्ज्ञानं च लेभिरे ॥",
+   "hi": "ब्राह्मण योनि में मोह से गुरु के प्रति जो झूठा व्यवहार किया, उससे पशु योनि में जन्म, और श्राद्ध से ज्ञान पाया।",
+   "en": "For the deceit they practised towards their teacher in delusion when born as Brahmins, they were born as animals; and through the ancestral rite they gained knowledge."
+  },
+  {
+   "n": 36,
+   "sa": "तथा तु पितृकार्यार्थं कृतं श्राद्धं व्यवस्थितैः ।\nतदा ज्ञानं च जातिं च क्रमात्प्राप्तं गुणोत्तरम् ॥",
+   "hi": "स्थिर (बुद्धि वाले) उन्होंने पितृ-कार्य के लिए जो श्राद्ध किया, उससे क्रम से गुणों में बढ़कर ज्ञान और जन्म प्राप्त हुए।",
+   "en": "Because they, steady in mind, had made that offering for the ancestors, they gained in turn knowledge and births ever higher in virtue."
+  },
+  {
+   "n": 37,
+   "sa": "पूर्वजातिषु यद्ब्रह्म श्रुतं गुरुकुलेषु वै ।\nतथैव संस्थित ज्ञानं तस्माज्ज्ञानं समभ्यसेत् ॥",
+   "hi": "पूर्व जन्मों में गुरुकुलों में जो ब्रह्म (ज्ञान) सुना, वह ज्ञान वैसे ही स्थित रहा; इसलिए ज्ञान का अभ्यास करना चाहिए।",
+   "en": "The sacred knowledge they had heard in their teachers' homes in former lives stayed with them; so one should practise knowledge."
+  },
+  {
+   "n": 38,
+   "sa": "सुमनाश्च सुवाक्छुद्धः पञ्चमश्छिद्रदर्शकः ।\nस्वतन्त्रश्च सुयज्ञश्च कुलीङ्गा नामतः स्मृताः ॥",
+   "hi": "सुमना, सुवाक्, शुद्ध, पाँचवाँ छिद्रदर्शक, स्वतंत्र और सुयज्ञ, (ये) कुलिंग (पक्षी) नाम से माने गए हैं।",
+   "en": "Sumana, Suvak, Shuddha, the fifth Chidradarshaka, Svatantra and Suyajna were known as the kulinga birds."
+  },
+  {
+   "n": 39,
+   "sa": "तेषां तत्र विहङ्गानां चरतां धर्मचारिणाम् ।\nसुवृत्तमभवत्तत्र तच्छृणुष्व महामुने ॥",
+   "hi": "हे महामुनि, धर्म का आचरण करते हुए विचरने वाले उन पक्षियों के साथ वहाँ जो घटना हुई, वह सुनो।",
+   "en": "Great sage, hear what happened there to those birds as they went about living by dharma."
+  },
+  {
+   "n": 40,
+   "sa": "नीपानामीश्वरो राजा प्रभावेण समन्वितः ।\nश्रीमानन्तःपुरवृतो वनं तत्राविवेश ह ॥",
+   "hi": "नीप देश के स्वामी, प्रभाव से युक्त, श्रीमान राजा अंतःपुर (की रानियों) से घिरे हुए वहाँ वन में प्रविष्ट हुए।",
+   "en": "The glorious and mighty king of the Nipas, surrounded by the ladies of his palace, entered that forest."
+  },
+  {
+   "n": 41,
+   "sa": "स्वतन्त्रश्चक्रवाकः स स्पृहयामास तं नृपम् ।\nदृष्ट्वा यान्तं सुखोपेतं राज्यशोभासमन्वितम् ॥",
+   "hi": "उस स्वतंत्र नाम के चक्रवाक ने सुख से युक्त, राज्य की शोभा से संपन्न उस राजा को जाते देखकर उसकी इच्छा की:",
+   "en": "The chakravaka named Svatantra, seeing that king pass by, happy and adorned with royal splendour, envied him:"
+  },
+  {
+   "n": 42,
+   "sa": "यद्यस्ति सुकृतं किञ्चित्तपो वा नियमोऽपि वा ।\nखिन्नोऽहमुपवासेन तपसा निश्चलेन च ॥",
+   "hi": "\"यदि (मेरा) कोई पुण्य, तप या नियम है, (और) उपवास और निश्चल तप से मैं थका हूँ,",
+   "en": "\"If I have any merit, austerity or discipline, worn out as I am by fasting and unwavering austerity,"
+  },
+  {
+   "n": 43,
+   "sa": "तस्य सर्वस्य पूर्णेन फलेनापि कृतेन हि ।\nसर्वसौभाग्यपात्रश्च भवेयमहमीदृशः ॥",
+   "hi": "तो उस सबके पूरे फल से मैं भी ऐसा, सब सौभाग्य का पात्र बनूँ।\"",
+   "en": "then by the full fruit of all of it, may I too become like him, a vessel of every good fortune.\""
+  },
+  {
+   "n": 44,
+   "sa": "ततस्तु चक्रवाकौ द्वावासतुः सहचारिणौ ।\nआवां वै सचिवौ स्याव तव प्रियहितैषिणौ ॥",
+   "hi": "तब (उसके) साथ विचरने वाले दो चक्रवाक (बोले): \"हम दोनों तुम्हारे प्रिय और हित चाहने वाले मंत्री हों।\"",
+   "en": "Then two chakravakas who flew with him said: \"Let the two of us be your ministers, seeking your welfare and pleasure.\"",
+   "speaker_sa": "मार्कण्डेय उवाच",
+   "speaker_hi": "मार्कंडेय ने कहा",
+   "speaker_en": "Markandeya said"
+  },
+  {
+   "n": 45,
+   "sa": "तथेत्युक्त्वा तु तस्यासीत्तदा योगात्मनो गतिः ।\nएवं तौ चक्रवाकौ च स्ववाक्यं प्रत्यभाषताम् ॥",
+   "hi": "\"ऐसा ही हो\" कहकर (वह योगी स्वतंत्र मौन रहा), तब योग में स्थित उस (पक्षी) की गति (ऐसी) हुई; और उन (बाकी) चक्रवाकों ने अपना वचन कहा:",
+   "en": "He said, \"So be it,\" and then the course of that bird, steeped in yoga, was set; and the other chakravakas spoke their word:"
+  },
+  {
+   "n": 46,
+   "sa": "यस्मात्कर्म ब्रुवाणस्त्वं योगधर्ममवाप्य तम् ।\nएवं वरं प्रार्थयसे तस्माद्वाक्यं निबोध मे ॥",
+   "hi": "\"क्योंकि योग-धर्म पाकर भी तुम कर्म की बात करते हुए ऐसा वर माँगते हो, इसलिए मेरा वचन सुनो:",
+   "en": "\"Since, having gained the path of yoga, you talk of deeds and ask for such a boon, hear what I say:"
+  },
+  {
+   "n": 47,
+   "sa": "राजा त्वं भविता तात काम्पिल्ये नगरोत्तमे ।\nएतौ ते सचिवौ स्यातां व्यभिचारप्रधर्षितौ ॥",
+   "hi": "हे तात, तुम श्रेष्ठ नगर कांपिल्य में राजा होगे, और ये दोनों तुम्हारे मंत्री होंगे, (जो) व्यभिचार से दूषित (होंगे)।\"",
+   "en": "My friend, you will be king in Kampilya, the finest of cities, and these two will be your ministers, corrupted by wayward conduct.\""
+  },
+  {
+   "n": 48,
+   "sa": "न तानूचुस्त्रयो राज्यं चतुरः सहचारिणः ।\nस प्रसादं पुनश्चक्रे तन्मध्ये सुमनाब्रवीत् ॥",
+   "hi": "तीन (पक्षियों) ने साथ विचरने वाले (उन) चार से राज्य (के बारे में कुछ) नहीं कहा; फिर (उन्होंने) कृपा की, और उनके बीच सुमना बोला:",
+   "en": "The other three said nothing to their four companions about the kingdom; then they showed mercy, and among them Sumana spoke:"
+  },
+  {
+   "n": 49,
+   "sa": "अन्तवान् भविता शापः पुनर्योगमवाप्स्यथ ।\nसर्वसत्त्वरुतज्ञश्च स्वतन्त्रोऽयं भविष्यति ॥",
+   "hi": "\"शाप का अंत होगा; तुम फिर योग पाओगे; और यह स्वतंत्र सब प्राणियों की बोली जानने वाला होगा।",
+   "en": "\"The curse will have an end; you will regain yoga; and this Svatantra will understand the speech of every creature."
+  },
+  {
+   "n": 50,
+   "sa": "पितृप्रसादाद्युष्माभिः सम्प्राप्तं सुकृतं भवेत् ।\nगां प्रोक्षयित्वा धर्मेण पितृभ्यश्चोपकल्पिताः ॥",
+   "hi": "पितरों की कृपा से तुमने जो पुण्य पाया है, (वह बना रहेगा), क्योंकि (तुमने) धर्म से गाय का प्रोक्षण करके (उसे) पितरों के लिए कल्पित किया था।",
+   "en": "The merit you gained by the grace of the ancestors will stay with you, for you sprinkled the cow according to dharma and offered her to the ancestors."
+  },
+  {
+   "n": 51,
+   "sa": "अस्माकं ज्ञानसंयोगः सर्वेषां योगसाधनम् ।\nइदं च वाक्यं संरब्धं श्लोकमेकमुदाहृतम् ॥",
+   "hi": "हम सबका ज्ञान से संयोग ही योग का साधन है; और यह क्रोध (उत्तेजना) में कहा गया वचन एक श्लोक के रूप में कहा गया है।",
+   "en": "Our joining with knowledge is the means to yoga for us all; and these words spoken in passion are given as a single verse."
+  },
+  {
+   "n": 52,
+   "sa": "पुरुषान्तरितं श्रुत्वा ततो योगमवाप्स्यथ ।\nइत्युक्त्वा स तु मौनोऽभूद्विहङ्गः सुमना बुधः ॥",
+   "hi": "किसी दूसरे पुरुष (के मुख) से (वह श्लोक) सुनकर तब (तुम) योग पाओगे।\" ऐसा कहकर वह बुद्धिमान पक्षी सुमना मौन हो गया।",
+   "en": "When you hear that verse from the lips of another, you will regain yoga.\" Having said this, the wise bird Sumana fell silent."
+  },
+  {
+   "n": 53,
+   "sa": "लोकानां स्वस्तये तात शन्तनुप्रवरात्मज ।\nइत्युक्तं तच्चरित्रं मे किं भूयः श्रोतुमिच्छसि ॥",
+   "hi": "हे तात, हे शांतनु के श्रेष्ठ पुत्र, लोकों के कल्याण के लिए मैंने उनका यह चरित्र कहा; और क्या सुनना चाहते हो?",
+   "en": "My son, noble son of Shantanu, for the welfare of the worlds I have told you their story; what more would you hear?",
+   "speaker_sa": "मार्कण्डेय उवाच",
+   "speaker_hi": "मार्कंडेय ने कहा",
+   "speaker_en": "Markandeya said"
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
