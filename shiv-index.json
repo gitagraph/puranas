@@ -3280,16 +3280,16 @@
     {
      "n": 32,
      "sa": "ऐहिकसिद्धिकर्मवर्णनम्",
-     "title_hi": "ऐहिकसिद्धिकर्मवर्णनम्",
-     "title_en": "ऐहिकसिद्धिकर्मवर्णनम्",
-     "ready": false
+     "title_hi": "इस लोक की सिद्धियों का कर्म",
+     "title_en": "The Rite for Gains in This World",
+     "ready": true
     },
     {
      "n": 33,
      "sa": "आमुष्मिककर्मविधिवर्णनम्",
-     "title_hi": "आमुष्मिककर्मविधिवर्णनम्",
-     "title_en": "आमुष्मिककर्मविधिवर्णनम्",
-     "ready": false
+     "title_hi": "परलोक के कर्म की विधि",
+     "title_en": "The Rite for the World Beyond",
+     "ready": true
     },
     {
      "n": 34,
