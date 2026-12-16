@@ -1,0 +1,822 @@
+{
+ "chapter": 35,
+ "title_sa": "शिवसहस्रनामवर्णनम्",
+ "title_hi": "शिव सहस्रनाम",
+ "title_en": "The Thousand Names of Shiva",
+ "summary_hi": "सूत वह शिव-सहस्रनाम सुनाते हैं, जिससे विष्णु ने हज़ार कमलों से पूजा करते हुए शिव को प्रसन्न किया था। एक-एक श्लोक में शिव के अनेक नाम हैं, जो उनके रूप, गुण, कर्म, लीलाओं और सर्वव्यापकता को बताते हैं। नामों के साथ संक्षिप्त अर्थ दिया गया है।",
+ "summary_en": "Suta recites the thousand names of Shiva with which Vishnu pleased him while worshipping with a thousand lotuses. Each verse holds many of Shiva's names, telling of his forms, qualities, deeds, divine play and all-pervading nature. The names are given with brief meanings.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "श्रूयतां भो ऋषिश्रेष्ठा येन तुष्टो महेश्वरः ।\nतदहं कथयाम्यद्य शैवं नामसहस्रकम् ॥",
+   "hi": "हे श्रेष्ठ ऋषियो, सुनिए; जिससे महेश्वर संतुष्ट हुए, वह शिव का सहस्रनाम आज मैं कहता हूँ।",
+   "en": "Listen, best of seers; today I will recite the thousand names of Shiva by which Maheshvara was pleased.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 2,
+   "sa": "शिवो हरो मृडो रुद्रः पुष्करः पुष्पलोचनः ।\nअर्थिगम्यः सदाचारः शर्वः शम्भुर्महेश्वरः ॥",
+   "hi": "शिव (मंगलमय), हर (हरने वाले), मृड (सुख देने वाले), रुद्र, पुष्कर, पुष्पलोचन (फूल-से नेत्र वाले), अर्थिगम्य (याचकों को सुलभ), सदाचार, शर्व, शम्भु, महेश्वर;",
+   "en": "Shiva the auspicious, Hara who takes away, Mrida the gracious, Rudra, Pushkara the nourisher, Pushpalochana of flower-like eyes, Arthigamya whom seekers can reach, Sadachara of perfect conduct, Sharva, Shambhu the source of joy, Maheshvara the great Lord;",
+   "speaker_sa": "श्रीविष्णुरुवाच",
+   "speaker_hi": "श्री विष्णु ने कहा",
+   "speaker_en": "Shri Vishnu said"
+  },
+  {
+   "n": 3,
+   "sa": "चन्द्रापीडश्चन्द्रमौलिर्विश्वं विश्वम्भरेश्वरः ।\nवेदान्तसारसन्दोहः कपाली नीललोहितः ॥",
+   "hi": "चंद्रापीड (चंद्र-मुकुटधारी), चंद्रमौलि, विश्व, विश्वंभरेश्वर, वेदांत-सार का संग्रह, कपाली, नीललोहित (नीले-लाल);",
+   "en": "Chandrapida crowned with the moon, Chandramauli of the moon-crest, Vishva the universe, Vishvambhareshvara lord of the sustainer of all, the gathered essence of Vedanta, Kapali the skull-bearer, Nilalohita the blue and red;"
+  },
+  {
+   "n": 4,
+   "sa": "ध्यानाधारोऽपरिच्छेद्यो गौरीभर्ता गणेश्वरः ।\nअष्टमूर्तिर्विश्वमूर्तिस्त्रिवर्गस्वर्गसाधनः ॥",
+   "hi": "ध्यानाधार (ध्यान के आधार), अपरिच्छेद्य (अनंत), गौरीभर्ता, गणेश्वर, अष्टमूर्ति, विश्वमूर्ति, त्रिवर्ग और स्वर्ग के साधन;",
+   "en": "Dhyanadhara the support of meditation, Aparichchhedya the boundless, Gauribharta husband of Gauri, Ganeshvara lord of the ganas, Ashtamurti of eight forms, Vishvamurti whose form is the universe, the means to the three aims of life and to heaven;"
+  },
+  {
+   "n": 5,
+   "sa": "ज्ञानगम्यो दृढप्रज्ञो देवदेवस्त्रिलोचनः ।\nवामदेवो महादेवः पटुः परिवृढो दृढः ॥",
+   "hi": "ज्ञानगम्य, दृढप्रज्ञ, देवदेव, त्रिलोचन, वामदेव, महादेव, पटु (कुशल), परिवृढ (स्वामी), दृढ;",
+   "en": "Jnanagamya known through wisdom, Dridhaprajna of firm insight, Devadeva God of gods, Trilochana the three-eyed, Vamadeva, Mahadeva the great God, Patu the skilful, Parivridha the master, Dridha the steadfast;"
+  },
+  {
+   "n": 6,
+   "sa": "विश्वरूपो विरूपाक्षो वागीशः शुचिसत्तमः ।\nसर्वप्रमाणसंवादी वृषाङ्को वृषवाहनः ॥",
+   "hi": "विश्वरूप, विरूपाक्ष, वागीश, शुचिसत्तम (परम पवित्र), सब प्रमाणों से संगत, वृषांक (वृष-चिह्न वाले), वृषवाहन;",
+   "en": "Vishvarupa of universal form, Virupaksha of the unusual eyes, Vagisha lord of speech, Shuchisattama purest of the pure, the one in whom all proofs agree, Vrishanka marked by the bull, Vrishavahana who rides the bull;"
+  },
+  {
+   "n": 7,
+   "sa": "ईशः पिनाकी खट्वाङ्गी चित्रवेषश्चिरन्तनः ।\nतमोहरो महायोगी गोप्ता ब्रह्मा च धूर्जटिः ॥",
+   "hi": "ईश, पिनाकी, खट्वांगी, चित्रवेश (विचित्र वेश वाले), चिरंतन, तमोहर, महायोगी, गोप्ता (रक्षक), ब्रह्मा, धूर्जटि;",
+   "en": "Isha the ruler, Pinaki bearer of the Pinaka bow, Khatvangi bearer of the skull-staff, Chitravesha of wondrous dress, Chirantana the ancient, Tamohara dispeller of darkness, Mahayogi the great yogi, Gopta the protector, Brahma, Dhurjati of the heavy matted locks;"
+  },
+  {
+   "n": 8,
+   "sa": "कालकालः कृत्तिवासाः सुभगः प्रणवात्मकः ।\nउन्नध्रः पुरुषो जुष्यो दुर्वासाः पुरशासनः ॥",
+   "hi": "कालकाल (काल के भी काल), कृत्तिवासा, सुभग, प्रणवात्मक (ॐ-स्वरूप), उन्नध्र, पुरुष, जुष्य (सेव्य), दुर्वासा, पुरशासन (त्रिपुर के शासक);",
+   "en": "Kalakala death of Death, Krittivasa clad in hide, Subhaga the blessed, Pranavatmaka whose nature is Om, Unnadhra the lofty, Purusha the Person, Jushya worthy of service, Durvasa, Purashasana subduer of the triple city;"
+  },
+  {
+   "n": 9,
+   "sa": "दिव्यायुधः स्कन्दगुरुः परमेष्ठी परात्परः ।\nअनादिमध्यनिधनो गिरीशो गिरिजाधवः ॥",
+   "hi": "दिव्यायुध, स्कंदगुरु, परमेष्ठी, परात्पर, आदि-मध्य-अंत रहित, गिरीश, गिरिजाधव (गिरिजा-पति);",
+   "en": "Divyayudha of divine weapons, Skandaguru father of Skanda, Parameshthi the supreme, Paratpara higher than the highest, without beginning, middle or end, Girisha lord of the mountain, Girijadhava husband of Girija;"
+  },
+  {
+   "n": 10,
+   "sa": "कुबेरबन्धुः श्रीकण्ठो लोकवर्णोत्तमो मृदुः ।\nसमाधिवेद्यः कोदण्डी नीलकण्ठः परश्वधी ॥",
+   "hi": "कुबेरबंधु, श्रीकंठ, लोक के वर्णों में उत्तम, मृदु, समाधि से जानने योग्य, कोदंडी (धनुर्धर), नीलकंठ, परश्वधी (फरसाधारी);",
+   "en": "Kuberabandhu friend of Kubera, Shrikantha of the beautiful throat, best of all in the world, Mridu the gentle, known in samadhi, Kodandi the bowman, Nilakantha the blue-throated, Parashvadhi bearer of the axe;"
+  },
+  {
+   "n": 11,
+   "sa": "विशालाक्षो मृगव्याधः सुरेशः सूर्यतापनः ।\nधर्मधाम क्षमाक्षेत्रं भगवान् भगनेत्रभित् ॥",
+   "hi": "विशालाक्ष, मृगव्याध (मृग-रूपी यज्ञ के शिकारी), सुरेश, सूर्य को भी तपाने वाले, धर्मधाम, क्षमा का क्षेत्र, भगवान, भग के नेत्र भेदने वाले;",
+   "en": "Vishalaksha the wide-eyed, Mrigavyadha hunter of the sacrifice in deer form, Suresha lord of the gods, who scorches even the sun, Dharmadhama abode of dharma, field of forbearance, the Blessed One, who struck out Bhaga's eyes;"
+  },
+  {
+   "n": 12,
+   "sa": "उग्रः पशुपतिस्तार्क्ष्यः प्रियभक्तः परन्तपः ।\nदाता दयाकरो दक्षः कपर्दी कामशासनः ॥",
+   "hi": "उग्र, पशुपति, तार्क्ष्य, प्रियभक्त, परंतप, दाता, दयाकर, दक्ष, कपर्दी (जटाधारी), कामशासन (काम को दंड देने वाले);",
+   "en": "Ugra the fierce, Pashupati lord of creatures, Tarkshya, Priyabhakta who loves his devotees, Parantapa scorcher of foes, Data the giver, Dayakara the merciful, Daksha the able, Kapardi of the matted locks, Kamashasana who chastised Kama;"
+  },
+  {
+   "n": 13,
+   "sa": "श्मशाननिलयः सूक्ष्मः श्मशानस्थो महेश्वरः ।\nलोककर्ता मृगपतिर्महाकर्ता महौषधिः ॥",
+   "hi": "श्मशान-निलय, सूक्ष्म, श्मशान में स्थित, महेश्वर, लोककर्ता, मृगपति, महाकर्ता, महौषधि (महान औषधि);",
+   "en": "Shmashananilaya dwelling in the cremation ground, Sukshma the subtle, abiding in the burning ground, Maheshvara, Lokakarta maker of the worlds, Mrigapati lord of beasts, Mahakarta the great doer, Mahaushadhi the great healing herb;"
+  },
+  {
+   "n": 14,
+   "sa": "उत्तरो गोपतिर्गोप्ता ज्ञानगम्यः पुरातनः ।\nनीतिः सुनीतिः शुद्धात्मा सोमः सोमरतः सुखी ॥",
+   "hi": "उत्तर, गोपति, गोप्ता, ज्ञानगम्य, पुरातन, नीति, सुनीति, शुद्धात्मा, सोम, सोमरत, सुखी;",
+   "en": "Uttara the transcendent, Gopati lord of cows, Gopta the guardian, Jnanagamya reached through knowledge, Puratana the ancient, Niti right conduct, Suniti good policy, Shuddhatma pure of soul, Soma, Somarata who delights in Soma, Sukhi the blissful;"
+  },
+  {
+   "n": 15,
+   "sa": "सोमपोऽमृतपः सौम्यो महातेजा महाद्युतिः ।\nतेजोमयोऽमृतमयोऽन्नमयश्च सुधापतिः ॥",
+   "hi": "सोमप, अमृतप, सौम्य, महातेजा, महाद्युति, तेजोमय, अमृतमय, अन्नमय, सुधापति;",
+   "en": "Somapa drinker of Soma, Amritapa drinker of nectar, Saumya the gentle, Mahateja of great radiance, Mahadyuti of great brilliance, made of radiance, made of nectar, made of food, Sudhapati lord of nectar;"
+  },
+  {
+   "n": 16,
+   "sa": "अजातशत्रुरालोकः सम्भाव्यो हव्यवाहनः ।\nलोककरो वेदकरः सूत्रकारः सनातनः ॥",
+   "hi": "अजातशत्रु, आलोक (प्रकाश), संभाव्य (सम्माननीय), हव्यवाहन (अग्नि), लोककर, वेदकर, सूत्रकार, सनातन;",
+   "en": "Ajatashatru who has no enemy, Aloka the light, Sambhavya the honoured, Havyavahana bearer of offerings, Lokakara maker of the worlds, Vedakara maker of the Vedas, Sutrakara author of the sutras, Sanatana the eternal;"
+  },
+  {
+   "n": 17,
+   "sa": "महर्षिकपिलाचार्यो विश्वदीप्तिस्त्रिलोचनः ।\nपिनाकपाणिर्भूदेवः स्वस्तिदः स्वस्तिकृत्सुधीः ॥",
+   "hi": "महर्षि कपिलाचार्य, विश्वदीप्ति, त्रिलोचन, पिनाकपाणि, भूदेव, स्वस्तिद (कल्याण देने वाले), स्वस्तिकृत, सुधी;",
+   "en": "the great seer Kapila the teacher, Vishvadipti light of the universe, Trilochana the three-eyed, Pinakapani with the Pinaka in hand, Bhudeva god on earth, Svastida giver of welfare, Svastikrit maker of welfare, Sudhi the wise;"
+  },
+  {
+   "n": 18,
+   "sa": "धातृधामा धामकरः सर्वगः सर्वगोचरः ।\nब्रह्मसृग्विश्वसृक्सर्गः कर्णिकारप्रियः कविः ॥",
+   "hi": "धातृधामा, धामकर, सर्वग, सर्वगोचर, ब्रह्मसृक, विश्वसृक, सर्ग (सृष्टि), कर्णिकारप्रिय, कवि;",
+   "en": "Dhatridhama abode of the creator, Dhamakara maker of abodes, Sarvaga all-pervading, Sarvagochara present to all, Brahmasrik creator of Brahma, Vishvasrik creator of the universe, Sarga creation itself, Karnikarapriya fond of karnikara flowers, Kavi the seer-poet;"
+  },
+  {
+   "n": 19,
+   "sa": "शाखो विशाखो गोशाखः शिवो भिषगनुत्तमः ।\nगङ्गाप्लवोदको भव्यः पुष्कलः स्थपतिः स्थिरः ॥",
+   "hi": "शाख, विशाख, गोशाख, शिव, अनुपम वैद्य, गंगा-जल से भीगे, भव्य, पुष्कल, स्थपति, स्थिर;",
+   "en": "Shakha, Vishakha, Goshakha, Shiva, Bhishak the matchless physician, washed by the waters of the Ganga, Bhavya the splendid, Pushkala the abundant, Sthapati the builder, Sthira the steady;"
+  },
+  {
+   "n": 20,
+   "sa": "विजितात्मा विधेयात्मा भूतवाहनसारथिः ।\nसगणो गणकायश्च सुकीर्तिशिछन्नसंशयः ॥",
+   "hi": "विजितात्मा, विधेयात्मा, भूतवाहन के सारथी, सगण (गणों सहित), गणकाय, सुकीर्ति, संशय मिटाने वाले;",
+   "en": "Vijitatma who has mastered himself, Vidheyatma yielding to his devotees, charioteer of the vehicle of beings, Sagana attended by his ganas, Ganakaya whose body is his hosts, Sukirti of fair fame, Chhinnasamshaya who cuts away doubt;"
+  },
+  {
+   "n": 21,
+   "sa": "कामदेवः कामपालो भस्मोद्धूलितविग्रहः ।\nभस्मप्रियो भस्मशायी कामी कान्तः कृतागमः ॥",
+   "hi": "कामदेव, कामपाल, भस्म से लिपे शरीर वाले, भस्मप्रिय, भस्मशायी, कामी, कांत, कृतागम (शास्त्रों के रचयिता);",
+   "en": "Kamadeva the god of desire, Kamapala guardian of desires, whose body is dusted with ash, Bhasmapriya who loves ash, Bhasmashayi who lies on ash, Kami the loving, Kanta the beloved, Kritagama author of the scriptures;"
+  },
+  {
+   "n": 22,
+   "sa": "समावर्तोऽनिवृत्तात्मा धर्मपुञ्जः सदाशिवः ।\nअकल्मषश्चतुर्बाहुर्दुरावासो दुरासदः ॥",
+   "hi": "समावर्त, अनिवृत्तात्मा, धर्मपुंज, सदाशिव, अकल्मष (निष्पाप), चतुर्बाहु, दुरावास, दुरासद;",
+   "en": "Samavarta who turns the cycle, Anivrittatma whose self never turns back, Dharmapunja a mass of dharma, Sadashiva ever auspicious, Akalmasha the stainless, Chaturbahu the four-armed, Duravasa hard to dwell with, Durasada hard to approach;"
+  },
+  {
+   "n": 23,
+   "sa": "दुर्लभो दुर्गमो दुर्गः सर्वायुधविशारदः ।\nअध्यात्मयोगनिलयः सुतन्तुस्तन्तुवर्धनः ॥",
+   "hi": "दुर्लभ, दुर्गम, दुर्ग, सब आयुधों में कुशल, अध्यात्म-योग के धाम, सुतंतु, तंतुवर्धन (वंश बढ़ाने वाले);",
+   "en": "Durlabha hard to attain, Durgama hard to reach, Durga the fortress, skilled in every weapon, abode of the yoga of the self, Sutantu of the fine thread, Tantuvardhana who extends the line;"
+  },
+  {
+   "n": 24,
+   "sa": "शुभाङ्गो लोकसारङ्गो जगदीशो जनार्दनः ।\nभस्मशुद्धिकरो मेरुरोजस्वी शुद्धविग्रहः ॥",
+   "hi": "शुभांग, लोकसारंग, जगदीश, जनार्दन, भस्म से शुद्ध करने वाले, मेरु, ओजस्वी, शुद्धविग्रह;",
+   "en": "Shubhanga of auspicious limbs, Lokasaranga essence of the worlds, Jagadisha lord of the world, Janardana who stirs men, who purifies with ash, Meru, Ojasvi the vigorous, Shuddhavigraha of pure form;"
+  },
+  {
+   "n": 25,
+   "sa": "असाध्यः साधुसाध्यश्च भृत्यमर्कटरूपधृक् ।\nहिरण्यरेताः पौराणो रिपुजीवहरो बली ॥",
+   "hi": "असाध्य, साधुओं को सुलभ, सेवक-वानर (हनुमान) का रूप धारण करने वाले, हिरण्यरेता, पौराण, शत्रुओं के प्राण हरने वाले, बली;",
+   "en": "Asadhya beyond reach, attainable by the good, who took the form of the monkey servant, Hiranyareta of golden seed, Paurana the ancient, who takes the lives of enemies, Bali the strong;"
+  },
+  {
+   "n": 26,
+   "sa": "महाह्रदो महागर्तस्सिद्धवृन्दारवन्दितः ।\nव्याघ्रचर्माम्बरो व्याली महाभूतो महानिधिः ॥",
+   "hi": "महाह्रद (विशाल सरोवर), महागर्त, सिद्ध-वृंद और देवताओं से वंदित, व्याघ्रचर्मांबर, व्याली (सर्पधारी), महाभूत, महानिधि;",
+   "en": "Mahahrada the great lake, Mahagarta the great abyss, worshipped by hosts of siddhas and gods, clad in tiger skin, Vyali wearer of serpents, Mahabhuta the great being, Mahanidhi the great treasure;"
+  },
+  {
+   "n": 27,
+   "sa": "अमृताशोऽमृतवपुः पाञ्चजन्यः प्रभञ्जनः ।\nपञ्चविंशतितत्त्वस्थः पारिजातः परावरः ॥",
+   "hi": "अमृताश, अमृतवपु, पांचजन्य, प्रभंजन (आँधी), पच्चीस तत्त्वों में स्थित, पारिजात, परावर;",
+   "en": "Amritasha who feeds on nectar, Amritavapu whose body is nectar, Panchajanya, Prabhanjana the gale, dwelling in the twenty-five principles, Parijata the wish-granting tree, Paravara the higher and the lower;"
+  },
+  {
+   "n": 28,
+   "sa": "सुलभः सुव्रतः शूरो ब्रह्मवेदनिधिर्निधिः ।\nवर्णाश्रमगुरुर्वर्णी शत्रुजिच्छत्रुतापनः ॥",
+   "hi": "सुलभ, सुव्रत, शूर, ब्रह्म और वेद की निधि, निधि, वर्णाश्रम के गुरु, वर्णी, शत्रुजित, शत्रुतापन;",
+   "en": "Sulabha easy to reach, Suvrata of good vows, Shura the hero, treasury of Brahman and the Veda, Nidhi the treasure, teacher of the classes and stages of life, Varni the celibate student, Shatrujit conqueror of foes, Shatrutapana scorcher of foes;"
+  },
+  {
+   "n": 29,
+   "sa": "आश्रमः क्षपणः क्षामो ज्ञानवानचलेश्वरः ।\nप्रमाणभूतो दुर्ज्ञेयः सुपर्णो वायुवाहनः ॥",
+   "hi": "आश्रम, क्षपण, क्षाम, ज्ञानवान, अचलेश्वर, प्रमाणभूत, दुर्ज्ञेय, सुपर्ण, वायुवाहन;",
+   "en": "Ashrama the refuge, Kshapana the destroyer, Kshama the lean ascetic, Jnanavan the wise, Achaleshvara lord of the mountain, Pramanabhuta the standard of truth, Durjneya hard to know, Suparna the fair-winged, Vayuvahana borne by the wind;"
+  },
+  {
+   "n": 30,
+   "sa": "धनुर्धरो धनुर्वेदो गुणराशिर्गुणाकरः ।\nसत्यः सत्यपरोऽदीनो धर्माङ्गो धर्मसाधनः ॥",
+   "hi": "धनुर्धर, धनुर्वेद, गुणराशि, गुणाकर, सत्य, सत्यपर, अदीन, धर्मांग, धर्मसाधन;",
+   "en": "Dhanurdhara the archer, Dhanurveda the science of archery, Gunarashi a heap of virtues, Gunakara mine of virtues, Satya the true, Satyapara devoted to truth, Adina never downcast, Dharmanga whose limbs are dharma, Dharmasadhana the means of dharma;"
+  },
+  {
+   "n": 31,
+   "sa": "अनन्तदृष्टिरानन्दो दण्डो दमयिता दमः ।\nअभिवाद्यो महामायो विश्वकर्मविशारदः ॥",
+   "hi": "अनंतदृष्टि, आनंद, दंड, दमयिता, दम, अभिवाद्य, महामाय, विश्वकर्म में कुशल;",
+   "en": "Anantadrishti of endless sight, Ananda bliss, Danda the rod, Damayita the tamer, Dama self-restraint, Abhivadya worthy of salutation, Mahamaya master of great illusion, skilled in the making of the universe;"
+  },
+  {
+   "n": 32,
+   "sa": "वीतरागो विनीतात्मा तपस्वी भूतभावनः ।\nउन्मत्तवेषः प्रच्छन्नो जितकामोऽजितप्रियः ॥",
+   "hi": "वीतराग, विनीतात्मा, तपस्वी, भूतभावन, उन्मत्त-वेशधारी, प्रच्छन्न, जितकाम, अजितप्रिय (विष्णु के प्रिय);",
+   "en": "Vitaraga free of passion, Vinitatma of humble spirit, Tapasvi the ascetic, Bhutabhavana who sustains beings, who dresses like a madman, Prachchhanna the hidden, Jitakama conqueror of desire, Ajitapriya dear to Vishnu;"
+  },
+  {
+   "n": 33,
+   "sa": "कल्याणप्रकृतिः कल्पः सर्वलोकप्रजापतिः ।\nतरस्वी तारको धीमान् प्रधानः प्रभुरव्ययः ॥",
+   "hi": "कल्याणप्रकृति, कल्प, सब लोकों के प्रजापति, तरस्वी, तारक, धीमान, प्रधान, प्रभु, अव्यय;",
+   "en": "Kalyanaprakriti of auspicious nature, Kalpa the ordainer, Prajapati of all the worlds, Tarasvi the swift, Taraka the deliverer, Dhiman the wise, Pradhana the primal source, Prabhu the master, Avyaya the imperishable;"
+  },
+  {
+   "n": 34,
+   "sa": "लोकपालोऽन्तर्हितात्मा कल्पादिः कमलेक्षणः ।\nवेदशास्त्रार्थतत्त्वज्ञोऽनियमो नियताश्रयः ॥",
+   "hi": "लोकपाल, अंतर्हितात्मा, कल्पादि, कमलेक्षण, वेद-शास्त्रों के अर्थ और तत्त्व के ज्ञाता, अनियम, नियताश्रय;",
+   "en": "Lokapala guardian of the worlds, Antarhitatma whose self is hidden, Kalpadi beginning of the aeons, Kamalekshana the lotus-eyed, who knows the meaning and truth of the Vedas and shastras, Aniyama bound by no rule, Niyatashraya the sure refuge;"
+  },
+  {
+   "n": 35,
+   "sa": "चन्द्रः सूर्यः शनिः केतुर्वराङ्गो विद्रुमच्छविः ।\nभक्तिवश्यः परब्रह्म मृगबाणार्पणोऽनघः ॥",
+   "hi": "चंद्र, सूर्य, शनि, केतु, वरांग, विद्रुमछवि (मूँगे-सी आभा), भक्ति के वश, परब्रह्म, मृग पर बाण चलाने वाले, अनघ;",
+   "en": "Chandra the moon, Surya the sun, Shani Saturn, Ketu, Varanga of fine limbs, Vidrumachhavi with the glow of coral, Bhaktivashya won by devotion, Parabrahma the supreme Brahman, who loosed his arrow at the deer, Anagha the sinless;"
+  },
+  {
+   "n": 36,
+   "sa": "अद्रिरद्र्यालयः कान्तः परमात्मा जगद्गुरुः ।\nसर्वकर्मालयस्तुष्टो मङ्गल्यो मङ्गलावृतः ॥",
+   "hi": "अद्रि (पर्वत), पर्वत पर निवास वाले, कांत, परमात्मा, जगद्गुरु, सब कर्मों के आलय, तुष्ट, मंगल्य, मंगल से घिरे;",
+   "en": "Adri the mountain, dwelling on the mountain, Kanta the lovely, Paramatma the Supreme Self, Jagadguru teacher of the world, abode of all action, Tushta the content, Mangalya the auspicious, surrounded by blessings;"
+  },
+  {
+   "n": 37,
+   "sa": "महातपा दीर्घतपाः स्थविष्ठः स्थविरो ध्रुवः ।\nअहः संवत्सरो व्याप्तिः प्रमाणं परमं तपः ॥",
+   "hi": "महातपा, दीर्घतपा, स्थविष्ठ, स्थविर, ध्रुव, अहः (दिन), संवत्सर, व्याप्ति, प्रमाण, परम तप;",
+   "en": "Mahatapa of great penance, Dirghatapa of long penance, Sthavishtha the vast, Sthavira the ancient, Dhruva the fixed, Ahah the day, Samvatsara the year, Vyapti all-pervasion, Pramana the measure, the supreme austerity;"
+  },
+  {
+   "n": 38,
+   "sa": "संवत्सरकरो मन्त्रप्रत्ययः सर्वदर्शनः ।\nअजः सर्वेश्वरः सिद्धो महारेता महाबलः ॥",
+   "hi": "संवत्सरकर, मंत्रप्रत्यय, सर्वदर्शन, अज, सर्वेश्वर, सिद्ध, महारेता, महाबल;",
+   "en": "Samvatsarakara maker of the year, Mantrapratyaya known through mantras, Sarvadarshana all-seeing, Aja the unborn, Sarveshvara lord of all, Siddha the perfected, Mahareta of mighty seed, Mahabala of great strength;"
+  },
+  {
+   "n": 39,
+   "sa": "योगी योग्यो महातेजाः सिद्धिः सर्वादिरग्रहः ।\nवसुर्वसुमनाः सत्यः सर्वपापहरो हरः ॥",
+   "hi": "योगी, योग्य, महातेजा, सिद्धि, सर्वादि, अग्रह (अग्राह्य), वसु, वसुमना, सत्य, सब पापों को हरने वाले हर;",
+   "en": "Yogi, Yogya the worthy, Mahateja of great radiance, Siddhi accomplishment, Sarvadi beginning of all, Agraha beyond grasp, Vasu the good, Vasumana of noble mind, Satya the true, Hara who takes away all sins;"
+  },
+  {
+   "n": 40,
+   "sa": "सुकीर्तिशोभनः श्रीमान् वेदाङ्गो वेदविन्मुनिः ।\nभ्राजिष्णुर्भोजनं भोक्ता लोकनाथो दुराधरः ॥",
+   "hi": "सुकीर्ति से शोभित, श्रीमान, वेदांग, वेदवित, मुनि, भ्राजिष्णु, भोजन, भोक्ता, लोकनाथ, दुराधर;",
+   "en": "adorned with fair fame, Shriman the glorious, Vedanga limb of the Veda, Vedavit knower of the Veda, Muni the sage, Bhrajishnu the shining, Bhojana the food, Bhokta the enjoyer, Lokanatha lord of the worlds, Duradhara hard to hold;"
+  },
+  {
+   "n": 41,
+   "sa": "अमृतः शाश्वतः शान्तो बाणहस्तः प्रतापवान् ।\nकमण्डलुधरो धन्वी अवाङ्मनसगोचरः ॥",
+   "hi": "अमृत, शाश्वत, शांत, बाणहस्त, प्रतापवान, कमंडलुधर, धन्वी, वाणी और मन से परे;",
+   "en": "Amrita the immortal, Shashvata the everlasting, Shanta the peaceful, Banahasta arrow in hand, Pratapavan the mighty, Kamandaludhara bearer of the water pot, Dhanvi the bowman, beyond the reach of speech and mind;"
+  },
+  {
+   "n": 42,
+   "sa": "अतीन्द्रियो महामायः सर्वावासश्चतुष्पथः ।\nकालयोगी महानादो महोत्साहो महाबलः ॥",
+   "hi": "अतींद्रिय, महामाय, सर्वावास, चतुष्पथ (चौराहा), कालयोगी, महानाद, महोत्साह, महाबल;",
+   "en": "Atindriya beyond the senses, Mahamaya of great illusion, Sarvavasa dwelling in all, Chatushpatha the crossroads, Kalayogi master of time, Mahanada of the great sound, Mahotsaha of great zeal, Mahabala of great strength;"
+  },
+  {
+   "n": 43,
+   "sa": "महाबुद्धिर्महावीर्यो भूतचारी पुरन्दरः ।\nनिशाचरः प्रेतचारी महाशक्तिर्महाद्युतिः ॥",
+   "hi": "महाबुद्धि, महावीर्य, भूतचारी, पुरंदर, निशाचर, प्रेतचारी, महाशक्ति, महाद्युति;",
+   "en": "Mahabuddhi of great intellect, Mahavirya of great valour, Bhutachari who roams with spirits, Purandara breaker of cities, Nishachara who walks by night, Pretachari who moves among ghosts, Mahashakti of great power, Mahadyuti of great splendour;"
+  },
+  {
+   "n": 44,
+   "sa": "अनिर्देश्यवपुः श्रीमान् सर्वाचार्यो मनोगतिः ।\nबहुश्रुतोऽमहामायो नियतात्मा ध्रुवोऽध्रुवः ॥",
+   "hi": "अनिर्देश्यवपु, श्रीमान, सर्वाचार्य, मनोगति, बहुश्रुत, अमहामाय, नियतात्मा, ध्रुव, अध्रुव;",
+   "en": "Anirdeshyavapu whose form cannot be described, Shriman the glorious, Sarvacharya teacher of all, Manogati swift as the mind, Bahushruta deeply learned, free of illusion, Niyatatma of controlled self, Dhruva the fixed, Adhruva the moving;"
+  },
+  {
+   "n": 45,
+   "sa": "ओजस्तेजोद्युतिधरो जनकः सर्वशासनः ।\nनृत्यप्रियो नित्यनृत्यः प्रकाशात्मा प्रकाशकः ॥",
+   "hi": "ओज, तेज और द्युति धारण करने वाले, जनक, सर्वशासन, नृत्यप्रिय, नित्यनृत्य, प्रकाशात्मा, प्रकाशक;",
+   "en": "bearer of vigour, radiance and brilliance, Janaka the father, Sarvashasana ruler of all, Nrityapriya who loves the dance, Nityanritya the ever-dancing, Prakashatma whose self is light, Prakashaka the illuminator;"
+  },
+  {
+   "n": 46,
+   "sa": "स्पष्टाक्षरो बुधो मन्त्रः समानः सारसम्प्लवः ।\nयुगादिकृद्युगावर्तो गम्भीरो वृषवाहनः ॥",
+   "hi": "स्पष्टाक्षर, बुध, मंत्र, समान, सारसंप्लव, युगादिकृत, युगावर्त, गंभीर, वृषवाहन;",
+   "en": "Spashtakshara of clear syllables, Budha the wise, Mantra, Samana the even, Sarasamplava flood of essence, Yugadikrit who begins the ages, Yugavarta who turns the ages, Gambhira the profound, Vrishavahana who rides the bull;"
+  },
+  {
+   "n": 47,
+   "sa": "इष्टोऽविशिष्टः शिष्टेष्टः सुलभः सारशोधनः ।\nतीर्थरूपस्तीर्थनामा तीर्थदृश्यस्तु तीर्थदः ॥",
+   "hi": "इष्ट, अविशिष्ट, शिष्टों के प्रिय, सुलभ, सारशोधन, तीर्थरूप, तीर्थनामा, तीर्थों में दिखने वाले, तीर्थद;",
+   "en": "Ishta the beloved, Avishishta without distinction, dear to the cultured, Sulabha easy to reach, Sarashodhana refiner of essence, Tirtharupa whose form is the holy ford, Tirthanama whose name is a tirtha, seen at the tirthas, Tirthada giver of tirthas;"
+  },
+  {
+   "n": 48,
+   "sa": "अपान्निधिरधिष्ठानं दुर्जयो जयकालवित् ।\nप्रतिष्ठितः प्रमाणज्ञो हिरण्यकवचो हरिः ॥",
+   "hi": "अपांनिधि (जलनिधि), अधिष्ठान, दुर्जय, जय के समय को जानने वाले, प्रतिष्ठित, प्रमाणज्ञ, हिरण्यकवच, हरि;",
+   "en": "Apannidhi treasury of waters, Adhishthana the foundation, Durjaya hard to conquer, who knows the time of victory, Pratishthita the established, Pramanajna knower of proofs, Hiranyakavacha of golden armour, Hari;"
+  },
+  {
+   "n": 49,
+   "sa": "विमोचनः सुरगणो विद्येशो बिन्दुसंश्रयः ।\nबालरूपोऽबलोन्मत्तोऽविकर्ता गहनो गुहः ॥",
+   "hi": "विमोचन, सुरगण, विद्येश, बिंदुसंश्रय, बालरूप, बल से उन्मत्त न होने वाले, अविकर्ता, गहन, गुह;",
+   "en": "Vimochana the liberator, Suragana the host of gods, Vidyesha lord of knowledge, Bindusamshraya resting in the point, Balarupa in the form of a child, not maddened by power, Avikarta unchanging, Gahana the deep, Guha the hidden;"
+  },
+  {
+   "n": 50,
+   "sa": "करणं कारणं कर्ता सर्वबन्धविमोचनः ।\nव्यवसायो व्यवस्थानः स्थानदो जगदादिजः ॥",
+   "hi": "करण, कारण, कर्ता, सब बंधनों से छुड़ाने वाले, व्यवसाय, व्यवस्थान, स्थानद, जगत के आदि से उत्पन्न;",
+   "en": "Karana the instrument, Karana the cause, Karta the doer, who frees from every bond, Vyavasaya resolve, Vyavasthana the order of things, Sthanada giver of places, born at the beginning of the world;"
+  },
+  {
+   "n": 51,
+   "sa": "गुरुदो ललितोऽभेदो भावात्मात्मनि संस्थितः ।\nवीरेश्वरो वीरभद्रो वीरासनविधिर्विराट् ॥",
+   "hi": "गुरुद, ललित, अभेद, भावात्मा, आत्मा में स्थित, वीरेश्वर, वीरभद्र, वीरासन की विधि, विराट;",
+   "en": "Guruda giver of teachers, Lalita the charming, Abheda the undivided, Bhavatma whose self is feeling, abiding in the self, Vireshvara lord of heroes, Virabhadra, the rite of the hero's posture, Virat the cosmic;"
+  },
+  {
+   "n": 52,
+   "sa": "वीरचूडामणिर्वेत्ता चिदानन्दो नदीधरः ।\nआज्ञाधारस्त्रिशूली च शिपिविष्टः शिवालयः ॥",
+   "hi": "वीरचूड़ामणि, वेत्ता, चिदानंद, नदीधर (गंगाधर), आज्ञाधार, त्रिशूली, शिपिविष्ट, शिवालय;",
+   "en": "Virachudamani crest-jewel of heroes, Vetta the knower, Chidananda consciousness and bliss, Nadidhara bearer of the river, Ajnadhara upholder of command, Trishuli bearer of the trident, Shipivishta pervaded by rays, Shivalaya abode of auspiciousness;"
+  },
+  {
+   "n": 53,
+   "sa": "बालखिल्यो महाचापस्तिग्मांशुर्बधिरः खगः ।\nअभिरामः सुशरणः सुब्रह्मण्यः सुधापतिः ॥",
+   "hi": "बालखिल्य, महाचाप, तिग्मांशु (सूर्य), बधिर, खग, अभिराम, सुशरण, सुब्रह्मण्य, सुधापति;",
+   "en": "Balakhilya, Mahachapa of the great bow, Tigmamshu the sun of fierce rays, Badhira deaf to the world, Khaga who moves in the sky, Abhirama the delightful, Susharana the good refuge, Subrahmanya, Sudhapati lord of nectar;"
+  },
+  {
+   "n": 54,
+   "sa": "मघवान्कौशिको गोमान्विरामः सर्वसाधनः ।\nललाटाक्षो विश्वदेहः सारः संसारचक्रभृत् ॥",
+   "hi": "मघवान (इंद्र), कौशिक, गोमान, विराम, सर्वसाधन, ललाटाक्ष, विश्वदेह, सार, संसार-चक्र धारण करने वाले;",
+   "en": "Maghavan, Indra, Kaushika, Goman rich in cattle, Virama the resting place, Sarvasadhana means of all things, Lalataksha with an eye on the brow, Vishvadeha whose body is the universe, Sara the essence, bearer of the wheel of worldly life;"
+  },
+  {
+   "n": 55,
+   "sa": "अमोघदण्डो मध्यस्थो हिरण्यो ब्रह्मवर्चसी ।\nपरमार्थः परो मायी शम्बरो व्याघ्रलोचनः ॥",
+   "hi": "अमोघदंड, मध्यस्थ, हिरण्य, ब्रह्मवर्चसी, परमार्थ, पर, मायी, शंबर, व्याघ्रलोचन;",
+   "en": "Amoghadanda whose rod never fails, Madhyastha the impartial, Hiranya the golden, Brahmavarchasi of spiritual lustre, Paramartha the highest truth, Para the supreme, Mayi master of maya, Shambara, Vyaghralochana with tiger's eyes;"
+  },
+  {
+   "n": 56,
+   "sa": "रुचिर्विरञ्चिः स्वर्बन्धुर्वाचस्पतिरहर्पतिः ।\nरविर्विरोचनः स्कन्दः शास्ता वैवस्वतो यमः ॥",
+   "hi": "रुचि, विरंचि, स्वर्बंधु, वाचस्पति, अहर्पति, रवि, विरोचन, स्कंद, शास्ता, वैवस्वत, यम;",
+   "en": "Ruchi radiance, Viranchi the creator, Svarbandhu friend of heaven, Vachaspati lord of speech, Aharpati lord of the day, Ravi the sun, Virochana the brilliant, Skanda, Shasta the ruler, Vaivasvata, Yama;"
+  },
+  {
+   "n": 57,
+   "sa": "युक्तिरुन्नतकीर्तिश्च सानुरागः परञ्जयः ।\nकैलासाधिपतिः कान्तः सविता रविलोचनः ॥",
+   "hi": "युक्ति, उन्नतकीर्ति, सानुराग, परंजय, कैलासाधिपति, कांत, सविता, रविलोचन;",
+   "en": "Yukti reason, Unnatakirti of exalted fame, Sanuraga full of love, Paranjaya conqueror of others, Kailasadhipati lord of Kailasa, Kanta the beloved, Savita the vivifier, Ravilochana whose eye is the sun;"
+  },
+  {
+   "n": 58,
+   "sa": "विद्वत्तमो वीतभयो विश्वभर्त्तानिवारितः ।\nनित्यो नियतकल्याणः पुण्यश्रवणकीर्तनः ॥",
+   "hi": "विद्वत्तम, वीतभय, विश्वभर्ता, अनिवारित, नित्य, नियतकल्याण, जिनका श्रवण और कीर्तन पुण्य है;",
+   "en": "Vidvattama wisest of the wise, Vitabhaya free of fear, Vishvabharta sustainer of the universe, Anivarita the unhindered, Nitya the eternal, Niyatakalyana ever auspicious, hearing and singing of whom is holy;"
+  },
+  {
+   "n": 59,
+   "sa": "दूरश्रवा विश्वसहो ध्येयो दुःस्वप्ननाशनः ।\nउत्तारणो दुष्कृतिहा विज्ञेयो दुःसहोऽभवः ॥",
+   "hi": "दूरश्रवा, विश्वसह, ध्येय, दुःस्वप्न-नाशन, उत्तारण, दुष्कृतिहा, विज्ञेय, दुःसह, अभव (अजन्मा);",
+   "en": "Durashrava who hears from afar, Vishvasaha who bears the universe, Dhyeya worthy of meditation, Duhsvapnanashana destroyer of bad dreams, Uttarana who carries across, Dushkritiha slayer of evil deeds, Vijneya the knowable, Duhsaha the irresistible, Abhava the unborn;"
+  },
+  {
+   "n": 60,
+   "sa": "अनादिर्भूर्भुवो लक्ष्मीः किरीटी त्रिदशाधिपः ।\nविश्वगोप्ता विश्वकर्ता सुवीरो रुचिराङ्गदः ॥",
+   "hi": "अनादि, भूः, भुवः, लक्ष्मी, किरीटी, त्रिदशाधिप, विश्वगोप्ता, विश्वकर्ता, सुवीर, रुचिरांगद;",
+   "en": "Anadi without beginning, Bhuh the earth, Bhuvah the middle air, Lakshmi fortune, Kiriti the crowned, Tridashadhipa lord of the gods, Vishvagopta protector of the universe, Vishvakarta maker of the universe, Suvira the great hero, Ruchirangada of bright armlets;"
+  },
+  {
+   "n": 61,
+   "sa": "जननो जनजन्मादिः प्रीतिमान्नीतिमान्धवः ।\nवसिष्ठः कश्यपो भानुर्भीमो भीमपराक्रमः ॥",
+   "hi": "जनन, जन-जन्म के आदि, प्रीतिमान, नीतिमान, धव, वसिष्ठ, कश्यप, भानु, भीम, भीमपराक्रम;",
+   "en": "Janana the begetter, origin of the births of beings, Pritiman the loving, Nitiman the just, Dhava the lord, Vasishtha, Kashyapa, Bhanu the sun, Bhima the fearsome, Bhimaparakrama of fearsome valour;"
+  },
+  {
+   "n": 62,
+   "sa": "प्रणवः सत्पथाचारो महाकोशो महाधनः ।\nजन्माधिपो महादेवः सकलागमपारगः ॥",
+   "hi": "प्रणव, सत्पथाचार, महाकोश, महाधन, जन्माधिप, महादेव, सब आगमों के पारंगत;",
+   "en": "Pranava the syllable Om, Satpathachara who walks the good path, Mahakosha the great treasury, Mahadhana of great wealth, Janmadhipa lord of birth, Mahadeva, master of all the scriptures;"
+  },
+  {
+   "n": 63,
+   "sa": "तत्त्वं तत्त्वविदेकात्मा विभुर्विश्वविभूषणः ।\nऋषिर्ब्राह्मण ऐश्वर्यजन्ममृत्युजरातिगः ॥",
+   "hi": "तत्त्व, तत्त्ववित, एकात्मा, विभु, विश्वभूषण, ऋषि, ब्राह्मण, ऐश्वर्य, जन्म, मृत्यु और जरा से परे;",
+   "en": "Tattva the truth, Tattvavit knower of truth, Ekatma the one Self, Vibhu the all-pervading, Vishvabhushana ornament of the universe, Rishi the seer, Brahmana, beyond lordship, birth, death and old age;"
+  },
+  {
+   "n": 64,
+   "sa": "पञ्चयज्ञसमुत्पत्तिर्विश्वेशो विमलोदयः ।\nआत्मयोनिरनाद्यन्तो वत्सलो भक्तलोकधृक् ॥",
+   "hi": "पंचयज्ञों के उद्गम, विश्वेश, विमलोदय, आत्मयोनि, अनाद्यंत, वत्सल, भक्तलोकधृक;",
+   "en": "source of the five daily offerings, Vishvesha lord of all, Vimalodaya of pure rising, Atmayoni self-born, Anadyanta without beginning or end, Vatsala the tender, Bhaktalokadhrik who upholds the world of devotees;"
+  },
+  {
+   "n": 65,
+   "sa": "गायत्रीवल्लभः प्रांशुर्विश्वावासः प्रभाकरः ।\nशिशुर्गिरिरतः सम्राट् सुषेणः सुरशत्रुहा ॥",
+   "hi": "गायत्रीवल्लभ, प्रांशु, विश्वावास, प्रभाकर, शिशु, गिरिरत, सम्राट, सुषेण, सुरशत्रुहा;",
+   "en": "Gayatrivallabha beloved of the Gayatri, Pramshu the tall, Vishvavasa dwelling of the universe, Prabhakara maker of light, Shishu the child, Girirata who delights in mountains, Samrat the emperor, Sushena of the fine army, Surashatruha slayer of the gods' foes;"
+  },
+  {
+   "n": 66,
+   "sa": "अमोघोऽरिष्टनेमिश्च कुमुदो विगतज्वरः ।\nस्वयञ्ज्योतिस्तनुज्योतिरात्मज्योतिरचञ्चलः ॥",
+   "hi": "अमोघ, अरिष्टनेमि, कुमुद, विगतज्वर, स्वयंज्योति, तनुज्योति, आत्मज्योति, अचंचल;",
+   "en": "Amogha the unfailing, Arishtanemi, Kumuda, Vigatajvara free of fever, Svayamjyoti self-luminous, Tanujyoti light of the body, Atmajyoti light of the self, Achanchala the unwavering;"
+  },
+  {
+   "n": 67,
+   "sa": "पिङ्गलः कपिलश्मश्रुर्भालनेत्रस्त्रयीतनुः ।\nज्ञानस्कन्दो महानीतिर्विश्वोत्पत्तिरुपप्लवः ॥",
+   "hi": "पिंगल, कपिलश्मश्रु, भालनेत्र, त्रयीतनु (तीनों वेदों का शरीर), ज्ञानस्कंद, महानीति, विश्व की उत्पत्ति, उपप्लव (प्रलय);",
+   "en": "Pingala the tawny, Kapilashmashru of tawny beard, Bhalanetra with an eye on the brow, Trayitanu whose body is the three Vedas, Jnanaskanda mass of wisdom, Mahaniti great guide, origin of the universe, Upaplava its dissolution;"
+  },
+  {
+   "n": 68,
+   "sa": "भगो विवस्वानादित्यो योगपारो दिवस्पतिः ।\nकल्याणगुणनामा च पापहा पुण्यदर्शनः ॥",
+   "hi": "भग, विवस्वान, आदित्य, योगपार, दिवस्पति, कल्याणगुणनामा, पापहा, पुण्यदर्शन;",
+   "en": "Bhaga, Vivasvan, Aditya the sun, Yogapara beyond yoga, Divaspati lord of heaven, whose qualities and names are auspicious, Papaha destroyer of sin, Punyadarshana holy to behold;"
+  },
+  {
+   "n": 69,
+   "sa": "उदारकीर्तिरुद्योगी सद्योगी सदसन्मयः ।\nनक्षत्रमाली नाकेशः स्वाधिष्ठानपदाश्रयः ॥",
+   "hi": "उदारकीर्ति, उद्योगी, सद्योगी, सत-असत-मय, नक्षत्रमाली, नाकेश, स्वाधिष्ठान-पद के आश्रय;",
+   "en": "Udarakirti of noble fame, Udyogi the energetic, Sadyogi the true yogi, made of being and non-being, Nakshatramali garlanded with stars, Nakesha lord of heaven, resting in the Svadhishthana centre;"
+  },
+  {
+   "n": 70,
+   "sa": "पवित्रः पापहारी च मणिपूरो नभोगतिः ।\nहृत्पुण्डरीकमासीनः शक्रः शान्तो वृषाकपिः ॥",
+   "hi": "पवित्र, पापहारी, मणिपूर, नभोगति, हृदय-कमल में बैठे, शक्र, शांत, वृषाकपि;",
+   "en": "Pavitra the pure, Papahari who takes away sin, Manipura, Nabhogati who moves through the sky, seated in the lotus of the heart, Shakra, Shanta the calm, Vrishakapi;"
+  },
+  {
+   "n": 71,
+   "sa": "उष्णो गृहपतिः कृष्णः समर्थोऽनर्थनाशनः ।\nअधर्मशत्रुरज्ञेयः पुरुहूतः पुरुश्रुतः ॥",
+   "hi": "उष्ण, गृहपति, कृष्ण, समर्थ, अनर्थनाशन, अधर्मशत्रु, अज्ञेय, पुरुहूत, पुरुश्रुत;",
+   "en": "Ushna the hot, Grihapati lord of the house, Krishna the dark, Samartha the able, Anarthanashana destroyer of misfortune, Adharmashatru enemy of unrighteousness, Ajneya the unknowable, Puruhuta invoked by many, Purushruta renowned far and wide;"
+  },
+  {
+   "n": 72,
+   "sa": "ब्रह्मगर्भो बृहद्गर्भो धर्मधेनुर्धनागमः ।\nजगद्धितैषी सुगतः कुमारः कुशलागमः ॥",
+   "hi": "ब्रह्मगर्भ, बृहद्गर्भ, धर्मधेनु, धनागम, जगद्धितैषी, सुगत, कुमार, कुशलागम;",
+   "en": "Brahmagarbha womb of Brahman, Brihadgarbha of the vast womb, Dharmadhenu the cow that yields dharma, Dhanagama source of wealth, Jagaddhitaishi who seeks the world's good, Sugata the well-gone, Kumara the youth, Kushalagama source of welfare;"
+  },
+  {
+   "n": 73,
+   "sa": "हिरण्यवर्णो ज्योतिष्मान्नानाभूतरतो ध्वनिः ।\nअरागो नयनाध्यक्षो विश्वामित्रो धनेश्वरः ॥",
+   "hi": "हिरण्यवर्ण, ज्योतिष्मान, नाना भूतों में रमने वाले, ध्वनि, अराग, नयनाध्यक्ष, विश्वामित्र, धनेश्वर;",
+   "en": "Hiranyavarna of golden hue, Jyotishman the luminous, delighting in many beings, Dhvani sound, Araga free of passion, Nayanadhyaksha lord of sight, Vishvamitra friend of all, Dhaneshvara lord of wealth;"
+  },
+  {
+   "n": 74,
+   "sa": "ब्रह्मज्योतिर्वसुधामा महाज्योतिरनुत्तमः ।\nमातामहो मातरिश्वा नभस्वान्नागहारधृक् ॥",
+   "hi": "ब्रह्मज्योति, वसुधामा, महाज्योति, अनुत्तम, मातामह, मातरिश्वा, नभस्वान, नागहारधृक;",
+   "en": "Brahmajyoti light of Brahman, Vasudhama abode of wealth, Mahajyoti the great light, Anuttama the unsurpassed, Matamaha the grandsire, Matarishva the wind, Nabhasvan the breeze, wearer of a serpent necklace;"
+  },
+  {
+   "n": 75,
+   "sa": "पुलस्त्यः पुलहोऽगस्त्यो जातूकर्ण्यः पराशरः ।\nनिरावरणनिर्वारो वैरञ्च्यो विष्टरश्रवाः ॥",
+   "hi": "पुलस्त्य, पुलह, अगस्त्य, जातूकर्ण्य, पराशर, निरावरण, निर्वार, वैरंच्य, विष्टरश्रवा;",
+   "en": "Pulastya, Pulaha, Agastya, Jatukarnya, Parashara, Niravarana the unveiled, Nirvara the unchecked, Vairanchya, Vishtarashrava of wide fame;"
+  },
+  {
+   "n": 76,
+   "sa": "आत्मभूरनिरुद्धोऽत्रिर्ज्ञानमूर्तिर्महायशाः ।\nलोकवीराग्रणीर्वीरश्चण्डः सत्यपराक्रमः ॥",
+   "hi": "आत्मभू, अनिरुद्ध, अत्रि, ज्ञानमूर्ति, महायशा, लोकवीराग्रणी, वीर, चंड, सत्यपराक्रम;",
+   "en": "Atmabhu the self-born, Aniruddha the unobstructed, Atri, Jnanamurti embodiment of wisdom, Mahayasha of great fame, foremost of the world's heroes, Vira the hero, Chanda the fierce, Satyaparakrama of true valour;"
+  },
+  {
+   "n": 77,
+   "sa": "व्यालकल्पो महाकल्पः कल्पवृक्षः कलाधरः ।\nअलङ्करिष्णुरचलो रोचिष्णुर्विक्रमोन्नतः ॥",
+   "hi": "व्यालकल्प, महाकल्प, कल्पवृक्ष, कलाधर, अलंकरिष्णु, अचल, रोचिष्णु, विक्रमोन्नत;",
+   "en": "Vyalakalpa adorned with serpents, Mahakalpa the great aeon, Kalpavriksha the wish-granting tree, Kaladhara bearer of the crescent, Alamkarishnu the adorner, Achala the immovable, Rochishnu the radiant, Vikramonnata exalted in valour;"
+  },
+  {
+   "n": 78,
+   "sa": "आयुःशब्दपतिर्वेगी प्लवनः शिखिसारथिः ।\nअसंसृष्टोऽतिथिः शक्रप्रमाथी पादपासनः ॥",
+   "hi": "आयु, शब्दपति, वेगी, प्लवन, शिखिसारथि, असंसृष्ट, अतिथि, शक्रप्रमाथी, पादपासन;",
+   "en": "Ayu life, Shabdapati lord of sound, Vegi the swift, Plavana the leaper, Shikhisarathi whose charioteer is fire, Asamsrishta the unmixed, Atithi the guest, Shakrapramathi who humbled Indra, Padapasana seated beneath trees;"
+  },
+  {
+   "n": 79,
+   "sa": "वसुश्रवा हव्यवाहः प्रतप्तो विश्वभोजनः ।\nजप्यो जरादिशमनो लोहितात्मा तनूनपात् ॥",
+   "hi": "वसुश्रवा, हव्यवाह, प्रतप्त, विश्वभोजन, जप्य, जरा आदि को शांत करने वाले, लोहितात्मा, तनूनपात (अग्नि);",
+   "en": "Vasushrava of rich fame, Havyavaha bearer of offerings, Pratapta the blazing, Vishvabhojana who feeds the world, Japya to be chanted, who calms old age and its ills, Lohitatma of ruddy self, Tanunapat the fire;"
+  },
+  {
+   "n": 80,
+   "sa": "बृहदश्वो नभोयोनिः सुप्रतीकस्तमिस्रहा ।\nनिदाघस्तपनो मेघः स्वक्षः परपुरञ्जयः ॥",
+   "hi": "बृहदश्व, नभोयोनि, सुप्रतीक, तमिस्रहा, निदाघ, तपन, मेघ, स्वक्ष, परपुरंजय;",
+   "en": "Brihadashva of great steeds, Nabhoyoni source of the sky, Supratika of fine form, Tamisraha dispeller of darkness, Nidagha the summer heat, Tapana the scorcher, Megha the cloud, Svaksha of fine eyes, Parapuranjaya conqueror of enemy cities;"
+  },
+  {
+   "n": 81,
+   "sa": "सुखानिलः सुनिष्पन्नः सुरभिः शिशिरात्मकः ।\nवसन्तो माधवो ग्रीष्मो नभस्यो बीजवाहनः ॥",
+   "hi": "सुखानिल, सुनिष्पन्न, सुरभि, शिशिरात्मक, वसंत, माधव, ग्रीष्म, नभस्य, बीजवाहन;",
+   "en": "Sukhanila the pleasant breeze, Sunishpanna the perfected, Surabhi the fragrant, whose nature is the cool season, Vasanta the spring, Madhava, Grishma the summer, Nabhasya the rainy month, Bijavahana bearer of seed;"
+  },
+  {
+   "n": 82,
+   "sa": "अङ्गिरा गुरुरात्रेयो विमलो विश्ववाहनः ।\nपावनः सुमतिर्विद्वांस्त्रैविद्यो वरवाहनः ॥",
+   "hi": "अंगिरा, गुरु, आत्रेय, विमल, विश्ववाहन, पावन, सुमति, विद्वान, त्रैविद्य, वरवाहन;",
+   "en": "Angira, Guru the teacher, Atreya, Vimala the spotless, Vishvavahana who carries the universe, Pavana the purifier, Sumati of good mind, Vidvan the learned, Traividya master of the three Vedas, Varavahana of the excellent mount;"
+  },
+  {
+   "n": 83,
+   "sa": "मनोबुद्धिरहङ्कारः क्षेत्रज्ञः क्षेत्रपालकः ।\nजमदग्निर्बलनिधिर्विगालो विश्वगालवः ॥",
+   "hi": "मन, बुद्धि, अहंकार, क्षेत्रज्ञ, क्षेत्रपालक, जमदग्नि, बलनिधि, विगाल, विश्वगालव;",
+   "en": "Manas the mind, Buddhi the intellect, Ahamkara the ego, Kshetrajna knower of the field, Kshetrapalaka guardian of the field, Jamadagni, Balanidhi treasury of strength, Vigala, Vishvagalava;"
+  },
+  {
+   "n": 84,
+   "sa": "अघोरोऽनुत्तरो यज्ञः श्रेष्ठो निःश्रेयसप्रदः ।\nशैलो गगनकुन्दाभो दानवारिररिन्दमः ॥",
+   "hi": "अघोर, अनुत्तर, यज्ञ, श्रेष्ठ, निःश्रेयस देने वाले, शैल, आकाश और कुंद-से श्वेत, दानवारि, अरिंदम;",
+   "en": "Aghora the benign, Anuttara the unsurpassed, Yajna the sacrifice, Shreshtha the best, who grants the highest good, Shaila the mountain, white as the sky and the jasmine, Danavari enemy of demons, Arindama tamer of foes;"
+  },
+  {
+   "n": 85,
+   "sa": "रजनीजनकश्चारुर्निःशल्यो लोकशल्यधृक् ।\nचतुर्वेदश्चतुर्भावश्चतुरश्चतुरप्रियः ॥",
+   "hi": "रजनीजनक, चारु, निःशल्य, लोकशल्यधृक, चतुर्वेद, चतुर्भाव, चतुर, चतुरप्रिय;",
+   "en": "Rajanijanaka maker of night, Charu the lovely, Nihshalya free of thorns, who bears the thorn of the world, Chaturveda of the four Vedas, Chaturbhava of four states, Chatura the clever, Chaturapriya dear to the clever;"
+  },
+  {
+   "n": 86,
+   "sa": "आम्नायोऽथ समाम्नायस्तीर्थदेवशिवालयः ।\nबहुरूपो महारूपः सर्वरूपश्चराचरः ॥",
+   "hi": "आम्नाय, समाम्नाय, तीर्थदेव, शिवालय, बहुरूप, महारूप, सर्वरूप, चराचर;",
+   "en": "Amnaya sacred tradition, Samamnaya the collected scripture, Tirthadeva god of the tirthas, Shivalaya, Bahurupa of many forms, Maharupa of great form, Sarvarupa of every form, all that moves and does not move;"
+  },
+  {
+   "n": 87,
+   "sa": "न्यायनिर्मायको न्यायी न्यायगम्यो निरञ्जनः ।\nसहस्रमूर्धा देवेन्द्रः सर्वशस्त्रप्रभञ्जनः ॥",
+   "hi": "न्यायनिर्मायक, न्यायी, न्यायगम्य, निरंजन, सहस्रमूर्धा, देवेंद्र, सब शस्त्रों को तोड़ने वाले;",
+   "en": "Nyayanirmayaka maker of justice, Nyayi the just, Nyayagamya known through reason, Niranjana the stainless, Sahasramurdha the thousand-headed, Devendra lord of the gods, breaker of all weapons;"
+  },
+  {
+   "n": 88,
+   "sa": "मुण्डो विरूपो विक्रान्तो दण्डी दान्तो गुणोत्तमः ।\nपिङ्गलाक्षो जनाध्यक्षो नीलग्रीवो निरामयः ॥",
+   "hi": "मुंड, विरूप, विक्रांत, दंडी, दांत, गुणोत्तम, पिंगलाक्ष, जनाध्यक्ष, नीलग्रीव, निरामय;",
+   "en": "Munda the shaven, Virupa of strange form, Vikranta the valiant, Dandi the staff-bearer, Danta the self-controlled, Gunottama best in virtue, Pingalaksha of tawny eyes, Janadhyaksha overseer of people, Nilagriva the blue-necked, Niramaya free of illness;"
+  },
+  {
+   "n": 89,
+   "sa": "सहस्रबाहुः सर्वेशः शरण्यः सर्वलोकधृक् ।\nपद्मासनः परं ज्योतिः पारम्पर्यफलप्रदः ॥",
+   "hi": "सहस्रबाहु, सर्वेश, शरण्य, सब लोकों को धारण करने वाले, पद्मासन, परम ज्योति, परंपरा का फल देने वाले;",
+   "en": "Sahasrabahu the thousand-armed, Sarvesha lord of all, Sharanya the refuge, upholder of all worlds, Padmasana seated on the lotus, Param Jyoti the supreme light, who grants the fruit of lineage;"
+  },
+  {
+   "n": 90,
+   "sa": "पद्मगर्भो महागर्भो विश्वगर्भो विचक्षणः ।\nपरावरज्ञो वरदो वरेण्यश्च महास्वनः ॥",
+   "hi": "पद्मगर्भ, महागर्भ, विश्वगर्भ, विचक्षण, परावरज्ञ, वरद, वरेण्य, महास्वन;",
+   "en": "Padmagarbha of the lotus womb, Mahagarbha of the great womb, Vishvagarbha womb of the universe, Vichakshana the discerning, Paravarajna knower of high and low, Varada giver of boons, Varenya the most worthy, Mahasvana of the mighty voice;"
+  },
+  {
+   "n": 91,
+   "sa": "देवासुरगुरुर्देवो देवासुरनमस्कृतः ।\nदेवासुरमहामित्रो देवासुरमहेश्वरः ॥",
+   "hi": "देवों और असुरों के गुरु, देव, देवों और असुरों से नमस्कृत, देवों और असुरों के महामित्र, देवों और असुरों के महेश्वर;",
+   "en": "teacher of gods and demons, Deva the god, honoured by gods and demons alike, great friend of gods and demons, great lord of gods and demons;"
+  },
+  {
+   "n": 92,
+   "sa": "देवासुरेश्वरो दिव्यो देवासुरमहाश्रयः ।\nदेवदेवमयोऽचिन्त्यो देवदेवात्मसम्भवः ॥",
+   "hi": "देवासुरेश्वर, दिव्य, देवों और असुरों के महान आश्रय, देवदेवमय, अचिंत्य, देवदेव की आत्मा से उत्पन्न;",
+   "en": "lord of gods and demons, Divya the divine, great refuge of gods and demons, filled with the God of gods, Achintya beyond thought, born of the very self of the God of gods;"
+  },
+  {
+   "n": 93,
+   "sa": "सद्योनिरसुरव्याघ्रो देवसिंहो दिवाकरः ।\nविबुधाग्रचरश्रेष्ठः सर्वदेवोत्तमोत्तमः ॥",
+   "hi": "सद्योनि, असुरव्याघ्र, देवसिंह, दिवाकर, देवताओं के अग्रगामियों में श्रेष्ठ, सब देवताओं में उत्तमोत्तम;",
+   "en": "Sadyoni source of the real, Asuravyaghra tiger to the demons, Devasimha lion among gods, Divakara the sun, best of those who lead the gods, highest of all the gods;"
+  },
+  {
+   "n": 94,
+   "sa": "शिवज्ञानरतः श्रीमान् शिखिश्रीपर्वतप्रियः ।\nवज्रहस्तः सिद्धखड्गो नरसिंहनिपातनः ॥",
+   "hi": "शिवज्ञान में रत, श्रीमान, शिखी, श्रीपर्वत-प्रिय, वज्रहस्त, सिद्धखड्ग, नृसिंह को गिराने वाले;",
+   "en": "devoted to the knowledge of Shiva, Shriman the glorious, Shikhi the crested, lover of Shriparvata, Vajrahasta thunderbolt in hand, Siddhakhadga of the perfect sword, who brought down Narasimha;"
+  },
+  {
+   "n": 95,
+   "sa": "ब्रह्मचारी लोकचारी धर्मचारी धनाधिपः ।\nनन्दी नन्दीश्वरोऽनन्तो नग्नव्रतधरः शुचिः ॥",
+   "hi": "ब्रह्मचारी, लोकचारी, धर्मचारी, धनाधिप, नंदी, नंदीश्वर, अनंत, नग्नव्रतधारी, शुचि;",
+   "en": "Brahmachari the celibate, Lokachari who wanders the worlds, Dharmachari who walks in dharma, Dhanadhipa lord of wealth, Nandi, Nandishvara, Ananta the endless, keeper of the vow of nakedness, Shuchi the pure;"
+  },
+  {
+   "n": 96,
+   "sa": "लिङ्गाध्यक्षः सुराध्यक्षो योगाध्यक्षो युगावहः ।\nस्वधर्मा स्वर्गतः स्वर्गस्वरः स्वरमयस्वनः ॥",
+   "hi": "लिंगाध्यक्ष, सुराध्यक्ष, योगाध्यक्ष, युगावह, स्वधर्मा, स्वर्गत, स्वर्गस्वर, स्वरमय स्वन;",
+   "en": "Lingadhyaksha lord of the linga, Suradhyaksha lord of the gods, Yogadhyaksha lord of yoga, Yugavaha who bears the ages, Svadharma true to his own law, Svargata gone to heaven, Svargasvara voice of heaven, the sound made of musical notes;"
+  },
+  {
+   "n": 97,
+   "sa": "बाणाध्यक्षो बीजकर्ता धर्मकृद्धर्मसम्भवः ।\nदम्भो लोभोऽर्थविच्छम्भुः सर्वभूतमहेश्वरः ॥",
+   "hi": "बाणाध्यक्ष, बीजकर्ता, धर्मकृत, धर्मसंभव, दंभ, लोभ, अर्थवित, शम्भु, सब भूतों के महेश्वर;",
+   "en": "Banadhyaksha lord of Bana, Bijakarta maker of seed, Dharmakrit maker of dharma, Dharmasambhava born of dharma, Dambha pride, Lobha greed, Arthavit knower of wealth, Shambhu, great lord of all beings;"
+  },
+  {
+   "n": 98,
+   "sa": "श्मशाननिलयस्त्र्यक्षः सेतुरप्रतिमाकृतिः ।\nलोकोत्तरस्फुटालोकस्त्र्यम्बको नागभूषणः ॥",
+   "hi": "श्मशाननिलय, त्र्यक्ष, सेतु, अप्रतिम आकृति वाले, लोकोत्तर, स्फुटालोक, त्र्यंबक, नागभूषण;",
+   "en": "Shmashananilaya dwelling in the burning ground, Tryaksha the three-eyed, Setu the bridge, of matchless form, Lokottara beyond the world, Sphutaloka of clear light, Tryambaka, Nagabhushana adorned with serpents;"
+  },
+  {
+   "n": 99,
+   "sa": "अन्धकारिर्मखद्वेषी विष्णुकन्धरपातनः ।\nहीनदोषोऽक्षयगुणो दक्षारिः पूषदन्तभित् ॥",
+   "hi": "अंधकारि, मखद्वेषी (दक्ष-यज्ञ के विरोधी), विष्णु-कंधर-पातन, हीनदोष, अक्षयगुण, दक्षारि, पूषा के दाँत तोड़ने वाले;",
+   "en": "Andhakari enemy of Andhaka, Makhadveshi foe of Daksha's sacrifice, who struck down Vishnu's shoulder, Hinadosha free of faults, Akshayaguna of imperishable virtues, Dakshari enemy of Daksha, who broke Pushan's teeth;"
+  },
+  {
+   "n": 100,
+   "sa": "धूर्जटिः खण्डपरशुः सकलो निष्कलोऽनघः ।\nअकालः सकलाधारः पाण्डुराभो मृडो नटः ॥",
+   "hi": "धूर्जटि, खंडपरशु, सकल, निष्कल, अनघ, अकाल, सकलाधार, पांडुराभ, मृड, नट;",
+   "en": "Dhurjati of heavy locks, Khandaparashu bearer of the broken axe, Sakala with parts, Nishkala without parts, Anagha the sinless, Akala beyond time, Sakaladhara support of all, Panduraabha of pale lustre, Mrida the gracious, Nata the dancer;"
+  },
+  {
+   "n": 101,
+   "sa": "पूर्णः पूरयिता पुण्यः सुकुमारः सुलोचनः ।\nसामगेयप्रियोऽक्रूरः पुण्यकीर्तिरनामयः ॥",
+   "hi": "पूर्ण, पूरयिता, पुण्य, सुकुमार, सुलोचन, सामगान-प्रिय, अक्रूर, पुण्यकीर्ति, अनामय;",
+   "en": "Purna the full, Purayita who fulfils, Punya the holy, Sukumara the tender, Sulochana of fair eyes, Samageyapriya who loves the chanting of the Sama Veda, Akrura the kind, Punyakirti of holy fame, Anamaya free of sickness;"
+  },
+  {
+   "n": 102,
+   "sa": "मनोजवस्तीर्थकरो जटिलो जीवितेश्वरः ।\nजीवितान्तकरो नित्यो वसुरेता वसुप्रदः ॥",
+   "hi": "मनोजव, तीर्थकर, जटिल, जीवितेश्वर, जीवितांतकर, नित्य, वसुरेता, वसुप्रद;",
+   "en": "Manojava swift as thought, Tirthakara maker of tirthas, Jatila of matted hair, Jiviteshvara lord of life, Jivitantakara who ends life, Nitya the eternal, Vasureta of golden seed, Vasuprada giver of wealth;"
+  },
+  {
+   "n": 103,
+   "sa": "सद्गतिः सत्कृतिः सिद्धिः सज्जातिः खलकण्टकः ।\nकलाधरो महाकालभूतः सत्यपरायणः ॥",
+   "hi": "सद्गति, सत्कृति, सिद्धि, सज्जाति, खलकंटक, कलाधर, महाकालभूत, सत्यपरायण;",
+   "en": "Sadgati the good goal, Satkriti the good deed, Siddhi success, Sajjati of noble birth, Khalakantaka thorn to the wicked, Kaladhara bearer of the crescent, who has become Great Time, Satyaparayana devoted to truth;"
+  },
+  {
+   "n": 104,
+   "sa": "लोककल्याणकर्ता च लोकोत्तरसुखालयः ।\nचन्द्रसञ्जीवनः शास्ता लोकगूढो महाधिपः ॥",
+   "hi": "लोककल्याणकर्ता, लोकोत्तर सुख के आलय, चंद्र को जीवन देने वाले, शास्ता, लोकगूढ़, महाधिप;",
+   "en": "Lokakalyanakarta who brings good to the world, abode of bliss beyond the world, Chandrasanjivana who revived the moon, Shasta the ruler, Lokagudha hidden from the world, Mahadhipa the great sovereign;"
+  },
+  {
+   "n": 105,
+   "sa": "लोकबन्धुर्लोकनाथः कृतज्ञः कीर्तिभूषणः ।\nअनपायोऽक्षरः कान्तः सर्वशस्त्रभृतां वरः ॥",
+   "hi": "लोकबंधु, लोकनाथ, कृतज्ञ, कीर्तिभूषण, अनपाय, अक्षर, कांत, सब शस्त्रधारियों में श्रेष्ठ;",
+   "en": "Lokabandhu friend of the world, Lokanatha lord of the world, Kritajna the grateful, Kirtibhushana adorned with fame, Anapaya the undecaying, Akshara the imperishable, Kanta the beloved, best of all who bear weapons;"
+  },
+  {
+   "n": 106,
+   "sa": "तेजोमयो द्युतिधरो लोकानामग्रणीरणुः ।\nशुचिस्मितः प्रसन्नात्मा दुर्जेयो दुरतिक्रमः ॥",
+   "hi": "तेजोमय, द्युतिधर, लोकों के अग्रणी, अणु, शुचिस्मित, प्रसन्नात्मा, दुर्जेय, दुरतिक्रम;",
+   "en": "Tejomaya full of radiance, Dyutidhara bearer of brilliance, foremost of the worlds, Anu the atom, Shuchismita of pure smile, Prasannatma of serene spirit, Durjeya hard to conquer, Duratikrama impossible to overstep;"
+  },
+  {
+   "n": 107,
+   "sa": "ज्योतिर्मयो जगन्नाथो निराकारो जलेश्वरः ।\nतुम्बवीणो महाकोपो विशोकः शोकनाशनः ॥",
+   "hi": "ज्योतिर्मय, जगन्नाथ, निराकार, जलेश्वर, तुंबवीण, महाकोप, विशोक, शोकनाशन;",
+   "en": "Jyotirmaya made of light, Jagannatha lord of the world, Nirakara the formless, Jaleshvara lord of the waters, Tumbavina player of the gourd lute, Mahakopa of great wrath, Vishoka free of sorrow, Shokanashana destroyer of grief;"
+  },
+  {
+   "n": 108,
+   "sa": "त्रिलोकपस्त्रिलोकेशः सर्वशुद्धिरधोक्षजः ।\nअव्यक्तलक्षणो देवो व्यक्ताव्यक्तो विशाम्पतिः ॥",
+   "hi": "त्रिलोकप, त्रिलोकेश, सर्वशुद्धि, अधोक्षज, अव्यक्त लक्षणों वाले, देव, व्यक्त-अव्यक्त, विशांपति;",
+   "en": "Trilokapa protector of the three worlds, Trilokesha lord of the three worlds, Sarvashuddhi purity itself, Adhokshaja beyond the senses, of unmanifest marks, Deva, the manifest and the unmanifest, Vishampati lord of the people;"
+  },
+  {
+   "n": 109,
+   "sa": "वरशीलो वरगुणः सारो मानधनो मयः ।\nब्रह्मा विष्णुः प्रजापालो हंसो हंसगतिर्वयः ॥",
+   "hi": "वरशील, वरगुण, सार, मानधन, मय, ब्रह्मा, विष्णु, प्रजापाल, हंस, हंसगति, वय (पक्षी);",
+   "en": "Varashila of noble character, Varaguna of fine virtues, Sara the essence, Manadhana rich in honour, Maya, Brahma, Vishnu, Prajapala protector of creatures, Hamsa the swan, Hamsagati with the swan's gait, Vaya the bird;"
+  },
+  {
+   "n": 110,
+   "sa": "वेधा विधाता धाता च स्रष्टा हर्ता चतुर्मुखः ।\nकैलासशिखरावासी सर्वावासी सदागतिः ॥",
+   "hi": "वेधा, विधाता, धाता, स्रष्टा, हर्ता, चतुर्मुख, कैलास-शिखर-वासी, सर्वावासी, सदागति;",
+   "en": "Vedha the ordainer, Vidhata the disposer, Dhata the sustainer, Srashta the creator, Harta the destroyer, Chaturmukha the four-faced, dwelling on the peak of Kailasa, dwelling in all, Sadagati the ever-moving;"
+  },
+  {
+   "n": 111,
+   "sa": "हिरण्यगर्भो द्रुहिणो भूतपालोऽथ भूपतिः ।\nसद्योगी योगविद्योगी वरदो ब्राह्मणप्रियः ॥",
+   "hi": "हिरण्यगर्भ, द्रुहिण, भूतपाल, भूपति, सद्योगी, योगविद, योगी, वरद, ब्राह्मणप्रिय;",
+   "en": "Hiranyagarbha the golden womb, Druhina, Bhutapala protector of beings, Bhupati lord of the earth, Sadyogi the true yogi, Yogavid knower of yoga, Yogi, Varada giver of boons, Brahmanapriya dear to Brahmins;"
+  },
+  {
+   "n": 112,
+   "sa": "देवप्रियो देवनाथो देवज्ञो देवचिन्तकः ।\nविषमाक्षो विशालाक्षो वृषदो वृषवर्धनः ॥",
+   "hi": "देवप्रिय, देवनाथ, देवज्ञ, देवचिंतक, विषमाक्ष, विशालाक्ष, वृषद (धर्मदाता), वृषवर्धन;",
+   "en": "Devapriya dear to the gods, Devanatha lord of the gods, Devajna knower of the gods, Devachintaka who cares for the gods, Vishamaksha of odd-numbered eyes, Vishalaksha the wide-eyed, Vrishada giver of dharma, Vrishavardhana who increases dharma;"
+  },
+  {
+   "n": 113,
+   "sa": "निर्ममो निरहङ्कारो निर्मोहो निरुपद्रवः ।\nदर्पहा दर्पदो दृप्तः सर्वर्तुपरिवर्तकः ॥",
+   "hi": "निर्मम, निरहंकार, निर्मोह, निरुपद्रव, दर्पहा, दर्पद, दृप्त, सब ऋतुओं को बदलने वाले;",
+   "en": "Nirmama free of possessiveness, Nirahamkara free of ego, Nirmoha free of delusion, Nirupadrava free of affliction, Darpaha breaker of pride, Darpada giver of pride, Dripta the proud, who turns all the seasons;"
+  },
+  {
+   "n": 114,
+   "sa": "सहस्रजित् सहस्रार्चिः स्निग्धप्रकृतिदक्षिणः ।\nभूतभव्यभवन्नाथः प्रभवो भूतिनाशनः ॥",
+   "hi": "सहस्रजित, सहस्रार्चि, स्निग्धप्रकृति, दक्षिण, भूत-भव्य-भवत् के नाथ, प्रभव, भूतिनाशन;",
+   "en": "Sahasrajit conqueror of thousands, Sahasrarchi of a thousand rays, Snigdhaprakriti of gentle nature, Dakshina the gracious, lord of past, future and present, Prabhava the origin, Bhutinashana destroyer of worldly power;"
+  },
+  {
+   "n": 115,
+   "sa": "अर्थोऽनर्थो महाकोशः परकार्यैकपण्डितः ।\nनिष्कण्टकः कृतानन्दो निर्व्याजो व्याजमर्दनः ॥",
+   "hi": "अर्थ, अनर्थ, महाकोश, दूसरों के कार्य के एकमात्र पंडित, निष्कंटक, कृतानंद, निर्व्याज, व्याजमर्दन;",
+   "en": "Artha meaning, Anartha beyond meaning, Mahakosha the great treasury, uniquely wise in others' affairs, Nishkantaka free of thorns, Kritananda who has made bliss, Nirvyaja without guile, Vyajamardana crusher of deceit;"
+  },
+  {
+   "n": 116,
+   "sa": "सत्त्ववान्सात्त्विकः सत्यकीर्तिः स्नेहकृतागमः ।\nअकम्पितो गुणग्राही नैकात्मा नैककर्मकृत् ॥",
+   "hi": "सत्त्ववान, सात्त्विक, सत्यकीर्ति, स्नेहकृतागम, अकंपित, गुणग्राही, नैकात्मा, अनेक कर्म करने वाले;",
+   "en": "Sattvavan full of goodness, Sattvika the pure, Satyakirti of true fame, Snehakritagama who made the scriptures out of love, Akampita the unshaken, Gunagrahi who appreciates virtue, Naikatma of many selves, doer of many deeds;"
+  },
+  {
+   "n": 117,
+   "sa": "सुप्रीतः सुमुखः सूक्ष्मः सुकरो दक्षिणानिलः ।\nनन्दिस्कन्धधरो धुर्यः प्रकटः प्रीतिवर्धनः ॥",
+   "hi": "सुप्रीत, सुमुख, सूक्ष्म, सुकर, दक्षिणानिल, नंदी के कंधे पर (सवार), धुर्य, प्रकट, प्रीतिवर्धन;",
+   "en": "Suprita the well pleased, Sumukha of fair face, Sukshma the subtle, Sukara easy to please, Dakshinanila the southern breeze, riding on Nandi's shoulder, Dhurya the bearer of burdens, Prakata the manifest, Pritivardhana who increases love;"
+  },
+  {
+   "n": 118,
+   "sa": "अपराजितः सर्वसत्त्वो गोविन्दः सत्त्ववाहनः ।\nअधृतः स्वधृतः सिद्धः पूतमूर्तिर्यशोधनः ॥",
+   "hi": "अपराजित, सर्वसत्त्व, गोविंद, सत्त्ववाहन, अधृत, स्वधृत, सिद्ध, पूतमूर्ति, यशोधन;",
+   "en": "Aparajita the unconquered, Sarvasattva the being of all, Govinda, Sattvavahana borne by goodness, Adhrita upheld by none, Svadhrita self-supported, Siddha the perfected, Putamurti of pure form, Yashodhana rich in fame;"
+  },
+  {
+   "n": 119,
+   "sa": "वाराहश‍ृङ्गधृक्छृङ्गी बलवानेकनायकः ।\nश्रुतिप्रकाशः श्रुतिमानेकबन्धुरनेककृत् ॥",
+   "hi": "वराह का सींग धारण करने वाले, शृंगी, बलवान, एकनायक, श्रुतिप्रकाश, श्रुतिमान, एकबंधु, अनेककृत;",
+   "en": "who wore the boar's tusk, Shringi the horned, Balavan the mighty, Ekanayaka the sole leader, Shrutiprakasha revealer of scripture, Shrutiman learned in scripture, Ekabandhu the one friend, Anekakrit maker of the many;"
+  },
+  {
+   "n": 120,
+   "sa": "श्रीवत्सलशिवारम्भः शान्तभद्रः समो यशः ।\nभूशयो भूषणो भूतिर्भूतकृद् भूतभावनः ॥",
+   "hi": "श्रीवत्सल, शिवारंभ, शांतभद्र, सम, यश, भूशय, भूषण, भूति, भूतकृत, भूतभावन;",
+   "en": "Shrivatsala, Shivarambha whose beginning is good, Shantabhadra calm and kind, Sama the even, Yasha fame, Bhushaya who lies on the ground, Bhushana the ornament, Bhuti prosperity, Bhutakrit maker of beings, Bhutabhavana sustainer of beings;"
+  },
+  {
+   "n": 121,
+   "sa": "अकम्पो भक्तिकायस्तु कालहा नीललोहितः ।\nसत्यव्रतमहात्यागी नित्यशान्तिपरायणः ॥",
+   "hi": "अकंप, भक्तिकाय, कालहा, नीललोहित, सत्यव्रत, महात्यागी, नित्य शांति में लगे;",
+   "en": "Akampa the unshakeable, Bhaktikaya whose body is devotion, Kalaha slayer of Time, Nilalohita the blue and red, Satyavrata true to his vow, Mahatyagi of great renunciation, ever devoted to peace;"
+  },
+  {
+   "n": 122,
+   "sa": "परार्थवृत्तिर्वरदो विरक्तस्तु विशारदः ।\nशुभदः शुभकर्ता च शुभनामा शुभः स्वयम् ॥",
+   "hi": "परार्थवृत्ति, वरद, विरक्त, विशारद, शुभद, शुभकर्ता, शुभनामा, स्वयं शुभ;",
+   "en": "Pararthavritti who lives for others, Varada giver of boons, Virakta the dispassionate, Visharada the expert, Shubhada giver of good, Shubhakarta doer of good, Shubhanama of auspicious name, goodness itself;"
+  },
+  {
+   "n": 123,
+   "sa": "अनर्थितोऽगुणः साक्षी ह्यकर्ता कनकप्रभः ।\nस्वभावभद्रो मध्यस्थः शत्रुघ्नो विघ्ननाशनः ॥",
+   "hi": "अनर्थित, अगुण, साक्षी, अकर्ता, कनकप्रभ, स्वभाव से भद्र, मध्यस्थ, शत्रुघ्न, विघ्ननाशन;",
+   "en": "Anarthita who asks for nothing, Aguna beyond qualities, Sakshi the witness, Akarta the non-doer, Kanakaprabha of golden lustre, kind by nature, Madhyastha the impartial, Shatrughna slayer of foes, Vighnanashana destroyer of obstacles;"
+  },
+  {
+   "n": 124,
+   "sa": "शिखण्डी कवची शूली जटी मुण्डी च कुण्डली ।\nअमृत्युः सर्वदृक्सिंहस्तेजोराशिर्महामणिः ॥",
+   "hi": "शिखंडी, कवची, शूली, जटी, मुंडी, कुंडली, अमृत्यु, सर्वदृक, सिंह, तेजोराशि, महामणि;",
+   "en": "Shikhandi the crested, Kavachi the armoured, Shuli bearer of the spear, Jati of matted hair, Mundi the shaven, Kundali wearer of earrings, Amrityu the deathless, Sarvadrik the all-seeing, Simha the lion, Tejorashi mass of radiance, Mahamani the great jewel;"
+  },
+  {
+   "n": 125,
+   "sa": "असङ्ख्येयोऽप्रमेयात्मा वीर्यवान् वीर्यकोविदः ।\nवेद्यश्चैव वियोगात्मा परावरमुनीश्वरः ॥",
+   "hi": "असंख्येय, अप्रमेयात्मा, वीर्यवान, वीर्यकोविद, वेद्य, वियोगात्मा, परावर मुनियों के ईश्वर;",
+   "en": "Asankhyeya beyond number, Aprameyatma of immeasurable self, Viryavan the valiant, Viryakovida master of valour, Vedya the knowable, Viyogatma whose self is detachment, lord of sages high and low;"
+  },
+  {
+   "n": 126,
+   "sa": "अनुत्तमो दुराधर्षो मधुरप्रियदर्शनः ।\nसुरेशः शरणं सर्वः शब्दब्रह्म सतां गतिः ॥",
+   "hi": "अनुत्तम, दुराधर्ष, मधुर प्रियदर्शन, सुरेश, शरण, सर्व, शब्दब्रह्म, सज्जनों की गति;",
+   "en": "Anuttama the unsurpassed, Duradharsha the unassailable, sweet and lovely to behold, Suresha lord of gods, Sharana the refuge, Sarva the all, Shabdabrahma Brahman as sound, the goal of the good;"
+  },
+  {
+   "n": 127,
+   "sa": "कालपक्षः कालकालः कङ्कणीकृतवासुकिः ।\nमहेष्वासो महीभर्ता निष्कलङ्को विश‍ृङ्खलः ॥",
+   "hi": "कालपक्ष, कालकाल, वासुकि को कंगन बनाने वाले, महेष्वास, महीभर्ता, निष्कलंक, विशृंखल;",
+   "en": "Kalapaksha on the side of Time, Kalakala death of Death, who wears Vasuki as a bracelet, Maheshvasa the great archer, Mahibharta sustainer of the earth, Nishkalanka the spotless, Vishrinkhala the unfettered;"
+  },
+  {
+   "n": 128,
+   "sa": "द्युमणिस्तरणिर्धन्यः सिद्धिदः सिद्धिसाधनः ।\nविश्वतः संवृतः स्तुत्यो व्यूढोरस्को महाभुजः ॥",
+   "hi": "द्युमणि, तरणि, धन्य, सिद्धिद, सिद्धिसाधन, विश्व से घिरे, स्तुत्य, चौड़ी छाती वाले, महाभुज;",
+   "en": "Dyumani jewel of the sky, Tarani the sun, Dhanya the blessed, Siddhida giver of success, Siddhisadhana means of success, enclosed by the universe, Stutya worthy of praise, broad-chested, Mahabhuja of mighty arms;"
+  },
+  {
+   "n": 129,
+   "sa": "सर्वयोनिर्निरातङ्को नरनारायणप्रियः ।\nनिर्लेपो निष्प्रपञ्चात्मा निर्व्यङ्गो व्यङ्गनाशनः ॥",
+   "hi": "सर्वयोनि, निरातंक, नर-नारायण के प्रिय, निर्लेप, निष्प्रपंचात्मा, निर्व्यंग, व्यंगनाशन;",
+   "en": "Sarvayoni source of all, Niratanka free of fear, dear to Nara and Narayana, Nirlepa untouched, Nishprapanchatma beyond the world's display, Nirvyanga without defect, Vyanganashana remover of defects;"
+  },
+  {
+   "n": 130,
+   "sa": "स्तव्यः स्तवप्रियः स्तोता व्यासमूर्तिर्निरङ्कुशः ।\nनिरवद्यमयोपायो विद्याराशी रसप्रियः ॥",
+   "hi": "स्तव्य, स्तवप्रिय, स्तोता, व्यासमूर्ति, निरंकुश, निर्दोष उपाय, विद्याराशि, रसप्रिय;",
+   "en": "Stavya worthy of praise, Stavapriya who loves praise, Stota the praiser, Vyasamurti in the form of Vyasa, Nirankusha the unrestrained, the faultless means, Vidyarashi mass of knowledge, Rasapriya lover of rasa;"
+  },
+  {
+   "n": 131,
+   "sa": "प्रशान्तबुद्धिरक्षुण्णः सङ्ग्रही नित्यसुन्दरः ।\nवैयाघ्रधुर्यो धात्रीशः शाकल्यः शर्वरीपतिः ॥",
+   "hi": "प्रशांतबुद्धि, अक्षुण्ण, संग्रही, नित्यसुंदर, वैयाघ्रधुर्य, धात्रीश, शाकल्य, शर्वरीपति;",
+   "en": "Prashantabuddhi of tranquil mind, Akshunna the unbroken, Sangrahi who gathers all, Nityasundara ever beautiful, foremost wearer of tiger skin, Dhatrisha lord of the earth, Shakalya, Sharvaripati lord of the night;"
+  },
+  {
+   "n": 132,
+   "sa": "परमार्थगुरुर्दत्तः सूरिराश्रितवत्सलः ।\nसोमो रसज्ञो रसदः सर्वसत्त्वावलम्बनः ॥",
+   "hi": "परमार्थगुरु, दत्त, सूरि, आश्रितवत्सल, सोम, रसज्ञ, रसद, सब प्राणियों के अवलंबन।",
+   "en": "Paramarthaguru teacher of the highest truth, Datta the given, Suri the wise, Ashritavatsala tender to those who depend on him, Soma, Rasajna knower of rasa, Rasada giver of rasa, support of all beings."
+  },
+  {
+   "n": 133,
+   "sa": "एवं नाम्नां सहस्रेण तुष्टाव हि हरं हरिः ।\nप्रार्थयामास शम्भुं वै पूजयामास पङ्कजैः ॥",
+   "hi": "इस प्रकार हरि ने हज़ार नामों से हर की स्तुति की, शम्भु से प्रार्थना की और कमलों से पूजा की।",
+   "en": "Thus with a thousand names Hari praised Hara, prayed to Shambhu and worshipped him with lotuses."
+  },
+  {
+   "n": 134,
+   "sa": "ततः स कौतुकी शम्भुश्चकार चरितं द्विजाः ।\nमहद्भुतं सुखकरं तदेव श‍ृणुतादरात् ॥",
+   "hi": "हे द्विजो, तब कौतुकी शम्भु ने एक अत्यंत अद्भुत और सुखदायी लीला की; उसे आदर से सुनिए।",
+   "en": "Brahmins, then playful Shambhu performed a most wondrous and delightful act; hear it with care."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

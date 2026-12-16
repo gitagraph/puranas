@@ -1,0 +1,531 @@
+{
+ "chapter": 28,
+ "title_sa": "वैद्यनाथेश्वरज्योतिर्लिङ्गमाहात्म्यवर्णम्",
+ "title_hi": "वैद्यनाथेश्वर ज्योतिर्लिंग की महिमा",
+ "title_en": "The Glory of the Vaidyanatheshvara Jyotirlinga",
+ "summary_hi": "रावण कैलास पर और फिर हिमालय के दक्षिण के वृक्ष-खंड में कठोर तप करता है; शिव के प्रसन्न न होने पर वह अपने सिर एक-एक कर काटकर अर्पित करता है। नौ सिर कट जाने पर शिव प्रकट होकर उन्हें वैद्य की भाँति जोड़ देते हैं और अतुल बल देते हैं। रावण शिव को लंका ले जाना चाहता है; शिव लिंग देकर कहते हैं कि जहाँ भूमि पर रखा, वहीं रह जाएगा। मार्ग में लघुशंका के लिए वह लिंग एक गोप को देता है, जो भार से थककर उसे भूमि पर रख देता है; वहीं वह वैद्यनाथेश्वर बनता है। देवता चिंतित होकर नारद को भेजते हैं; नारद रावण को कैलास उठाने को उकसाते हैं, और शिव उसे शाप देते हैं कि उसकी भुजाओं का घमंड तोड़ने वाला जल्द आएगा।",
+ "summary_en": "Ravana does fierce penance on Kailasa and then in a grove south of the Himalaya; when Shiva is not pleased, he cuts off his heads one by one and offers them. When nine have been cut off, Shiva appears, joins them back on like a physician and grants him matchless strength. Ravana wants to take Shiva to Lanka; Shiva gives him a linga, saying it will stay wherever it is set on the ground. On the way Ravana needs to relieve himself and hands the linga to a cowherd, who, worn out by its weight, sets it down; there it becomes Vaidyanatheshvara. The anxious gods send Narada; Narada eggs Ravana on to lift Kailasa, and Shiva curses him that one who will break the pride of his arms will soon come.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "रावणो राक्षसश्रेष्ठो मानी मानपरायणः ।\nआरराध हरं भक्त्या कैलासे पर्वतोत्तमे ॥",
+   "hi": "राक्षसों में श्रेष्ठ, मानी और मान में लगे रावण ने श्रेष्ठ पर्वत कैलास पर भक्ति से हर की आराधना की।",
+   "en": "Ravana, foremost of demons, proud and set on honour, worshipped Hara with devotion on Kailasa, the finest of mountains.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 2,
+   "sa": "आराधितः कियत्कालं न प्रसन्नो हरो यदा ।\nतदा चान्यत्तपश्चक्रे प्रसादार्थं शिवस्य सः ॥",
+   "hi": "कुछ समय आराधना करने पर भी जब हर प्रसन्न नहीं हुए, तब उसने शिव की प्रसन्नता के लिए दूसरा तप किया।",
+   "en": "When Hara, worshipped for some time, was still not pleased, he undertook another penance to win Shiva's favour."
+  },
+  {
+   "n": 3,
+   "sa": "ततश्चायं हिमवतः सिद्धिस्थानस्य वै गिरेः ।\nपौलस्त्यो रावणः श्रीमान् दक्षिणे वृक्षखण्डके ॥",
+   "hi": "फिर पुलस्त्य-वंशी श्रीमान रावण ने सिद्धि-स्थान हिमालय पर्वत के दक्षिण में एक वृक्ष-खंड में,",
+   "en": "Then the glorious Ravana of Pulastya's line, in a grove of trees south of the Himalaya, the place of spiritual success,"
+  },
+  {
+   "n": 4,
+   "sa": "भूमौ गर्तं वरं कृत्वा तत्राग्निं स्थाप्य स द्विजाः ।\nतत्सन्निधौ शिवं स्थाप्य हवनं स चकार ह ॥",
+   "hi": "हे द्विजो, भूमि में एक उत्तम गड्ढा बनाकर, उसमें अग्नि स्थापित करके, उसके पास शिव को स्थापित करके हवन किया।",
+   "en": "Brahmins, dug a fine pit in the ground, kindled a fire in it, set up Shiva beside it and made offerings into the fire."
+  },
+  {
+   "n": 5,
+   "sa": "ग्रीष्मे पञ्चाग्निमध्यस्थो वर्षासु स्थण्डिलेशयः ।\nशीते जलान्तरस्थो हि त्रिधा चक्रे तपश्च सः ॥",
+   "hi": "गर्मी में पंचाग्नि के बीच, वर्षा में खुली भूमि पर सोकर, और जाड़े में जल के भीतर रहकर उसने तीन प्रकार का तप किया।",
+   "en": "In summer he sat amid five fires, in the rains he slept on the bare ground, and in winter he stood in water: thus he did penance in three ways."
+  },
+  {
+   "n": 6,
+   "sa": "चकारैवं बहु तपो न प्रसन्नस्तदापि हि ।\nपरमात्मा महेशानो दुराराध्यो दुरात्मभिः ॥",
+   "hi": "उसने ऐसा बहुत तप किया, फिर भी परमात्मा महेशान प्रसन्न नहीं हुए; दुष्टात्माओं के लिए वे कठिनाई से आराध्य हैं।",
+   "en": "He did much penance in this way, yet the Supreme Self, the great Lord, was not pleased; he is hard to win for the wicked."
+  },
+  {
+   "n": 7,
+   "sa": "ततः शिरांसि छित्त्वा च पूजनं शङ्करस्य वै ।\nप्रारब्धं दैत्यपतिना रावणेन महात्मना ॥",
+   "hi": "तब दैत्यपति महात्मा रावण ने सिर काटकर शंकर की पूजा आरंभ की।",
+   "en": "Then Ravana, the mighty lord of demons, began to worship Shankara by cutting off his heads."
+  },
+  {
+   "n": 8,
+   "sa": "एकैकं च शिरश्छिन्नं विधिना शिवपूजने ।\nएवं सत्क्रमतस्तेन छिन्नानि नव वै यदा ॥",
+   "hi": "शिव-पूजा में विधिपूर्वक एक-एक सिर काटा गया; इस क्रम से जब उसके नौ सिर कट गए,",
+   "en": "One by one he cut off his heads according to the rite in worship of Shiva; when, in this way, nine had been cut off,"
+  },
+  {
+   "n": 9,
+   "sa": "एकस्मिन्नवशिष्टे तु प्रसन्नः शङ्करस्तदा ।\nआविर्बभूव तत्रैव सन्तुष्टो भक्तवत्सलः ॥",
+   "hi": "एक शेष रहने पर तब शंकर प्रसन्न हुए, और संतुष्ट भक्तवत्सल वहीं प्रकट हो गए।",
+   "en": "with one remaining, Shankara was pleased, and, satisfied, the one tender to devotees appeared right there."
+  },
+  {
+   "n": 10,
+   "sa": "शिरांसि पूर्ववत्कृत्वा नीरुजानि तथा प्रभुः ।\nमनोरथं ददौ तस्मै चातुलं बलमुत्तमम् ॥",
+   "hi": "प्रभु ने सिरों को पहले जैसा और पीड़ा-रहित करके उसे मनचाहा, अतुल और उत्तम बल दिया।",
+   "en": "The Lord restored the heads as before, free of pain, and gave him what he desired: matchless, supreme strength."
+  },
+  {
+   "n": 11,
+   "sa": "प्रसादं तस्य सम्प्राप्य रावणः स च राक्षसः ।\nप्रत्युवाच शिवं शम्भुं नतस्कन्धः कृताञ्जलिः ॥",
+   "hi": "उनकी कृपा पाकर वह राक्षस रावण कंधे झुकाकर, हाथ जोड़कर शिव शम्भु से बोला:",
+   "en": "Having won his grace, the demon Ravana, with bowed shoulders and joined hands, said to Shiva, Shambhu:"
+  },
+  {
+   "n": 12,
+   "sa": "प्रसन्नो भव देवेश लङ्कां च त्वां नयाम्यहम् ।\nसफलं कुरु मे कामं त्वामहं शरणं गतः ॥",
+   "hi": "हे देवेश, प्रसन्न होइए; मैं आपको लंका ले जाता हूँ; मेरी कामना सफल कीजिए, मैं आपकी शरण में हूँ।",
+   "en": "Lord of the gods, be gracious; I will take you to Lanka; fulfil my wish, for I have taken refuge in you.",
+   "speaker_sa": "रावण उवाच",
+   "speaker_hi": "रावण ने कहा",
+   "speaker_en": "Ravana said"
+  },
+  {
+   "n": 13,
+   "sa": "इत्युक्तश्च तदा तेन शम्भुर्वै रावणेन सः ।\nप्रत्युवाच विचेतस्कः सङ्कटं परमं गतः ॥",
+   "hi": "रावण के ऐसा कहने पर शम्भु बड़े संकट में पड़कर, अनमने होकर बोले:",
+   "en": "When Ravana said this, Shambhu, finding himself in a great dilemma, answered reluctantly:",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 14,
+   "sa": "श्रूयतां राक्षसश्रेष्ठ वचो मे सारवत्तया ।\nनीयतां स्वगृहे मे हि सद्भक्त्या लिङ्गमुत्तमम् ॥",
+   "hi": "हे राक्षसश्रेष्ठ, मेरी सार की बात सुनो: मेरा उत्तम लिंग सच्ची भक्ति से अपने घर ले जाओ।",
+   "en": "Best of demons, hear my words, which go to the heart of it: take my excellent linga to your home with true devotion.",
+   "speaker_sa": "शिव उवाच",
+   "speaker_hi": "शिव ने कहा",
+   "speaker_en": "Shiva said"
+  },
+  {
+   "n": 15,
+   "sa": "भूमौ लिङ्गं यदा त्वं च स्थापयिष्यसि यत्र वै ।\nस्थास्यत्यत्र न सन्देहो यथेच्छसि तथा कुरु ॥",
+   "hi": "जब तुम इस लिंग को कहीं भूमि पर रखोगे, तो यह निःसंदेह वहीं रह जाएगा; जैसा चाहो वैसा करो।",
+   "en": "But wherever you set this linga down on the ground, there it will surely stay; do as you wish."
+  },
+  {
+   "n": 16,
+   "sa": "इत्युक्तः शम्भुना तेन रावणो राक्षसेश्वरः ।\nतथेति तत्समादाय जगाम भवनं निजम् ॥",
+   "hi": "शम्भु के ऐसा कहने पर राक्षसराज रावण \"ठीक है\" कहकर उसे लेकर अपने भवन की ओर चला।",
+   "en": "Told this by Shambhu, Ravana, king of demons, said \"So be it\", took the linga and set off for his palace.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 17,
+   "sa": "आसीन्मूत्रोत्सर्गकामो मार्गे हि शिवमायया ।\nतत्स्तम्भितुं न शक्तोऽभूत्पौलस्त्यो रावणः प्रभुः ॥",
+   "hi": "शिव की माया से मार्ग में उसे लघुशंका की इच्छा हुई; पुलस्त्य-वंशी प्रभु रावण उसे रोक नहीं सका।",
+   "en": "On the way, through Shiva's maya, he felt the need to pass water; the mighty Ravana of Pulastya's line could not hold it back."
+  },
+  {
+   "n": 18,
+   "sa": "दृष्ट्वैकं तत्र वै गोपं प्रार्थ्य लिङ्गं ददौ च तत् ।\nमुहूर्तके ह्यतिक्रान्ते गोपोऽभूद्विकलस्तदा ॥",
+   "hi": "वहाँ एक गोप को देखकर, उससे प्रार्थना करके उसे वह लिंग दे दिया; एक मुहूर्त बीतने पर गोप व्याकुल हो गया।",
+   "en": "Seeing a cowherd there, he asked him to help and gave him the linga; after a muhurta had passed, the cowherd grew distressed."
+  },
+  {
+   "n": 19,
+   "sa": "भूमौ संस्थापयामास तद्भारेणातिपीडितः ।\nतत्रैव तत्स्थितं लिङ्गं वज्रसारसमुद्भवम् ।\nसर्वकामप्रदं चैव दर्शनात्पापहारकम् ॥",
+   "hi": "भार से अत्यंत पीड़ित होकर उसने उसे भूमि पर रख दिया; हीरे के सार से बना वह लिंग वहीं स्थित हो गया, जो सब कामनाएँ देने वाला और दर्शन से पाप हरने वाला है।",
+   "en": "Crushed by its weight, he set it down on the ground; and that linga, made of the essence of diamond, stayed there, granting every desire and taking away sin at sight."
+  },
+  {
+   "n": 20,
+   "sa": "वैद्यनाथेश्वरं नाम्ना तल्लिङ्गमभवन्मुने ।\nप्रसिद्धं त्रिषु लोकेषु भुक्तिमुक्तिप्रदं सताम् ॥",
+   "hi": "हे मुनि, वह लिंग वैद्यनाथेश्वर नाम से तीनों लोकों में प्रसिद्ध हुआ, जो सज्जनों को भोग और मोक्ष देता है।",
+   "en": "Sage, that linga became famous in the three worlds as Vaidyanatheshvara, granting the good enjoyment and liberation."
+  },
+  {
+   "n": 21,
+   "sa": "ज्योतिर्लिङ्गमिदं श्रेष्ठं दर्शनात्पूजनादपि ।\nसर्वपापहरं दिव्यं मुक्तिवर्धनमुत्तमम् ॥",
+   "hi": "यह श्रेष्ठ, दिव्य ज्योतिर्लिंग दर्शन और पूजा से सब पापों को हरने वाला और मुक्ति बढ़ाने वाला है।",
+   "en": "This excellent, divine jyotirlinga, seen and worshipped, takes away all sins and furthers liberation."
+  },
+  {
+   "n": 22,
+   "sa": "तस्मिँलिङ्गे स्थिते तत्र सर्वलोकहिताय वै ।\nरावणः स्वगृहं गत्वा वरं प्राप्य महोत्तमम् ।\nप्रियायै सर्वमाचख्यौ सुखेनाति महासुरः ॥",
+   "hi": "सब लोकों के हित के लिए उस लिंग के वहाँ स्थित हो जाने पर, उत्तम वर पाकर महान असुर रावण ने अपने घर जाकर प्रसन्नता से प्रिया को सब बताया।",
+   "en": "With that linga set there for the good of all the worlds, Ravana, the great demon, having won the excellent boon, went home and happily told his beloved everything."
+  },
+  {
+   "n": 23,
+   "sa": "तच्छ्रुत्वा सकला देवाः शक्राद्या मुनयस्तथा ।\nपरस्परं समामन्त्र्य शिवासक्तधियोऽमलाः ॥",
+   "hi": "यह सुनकर इंद्र आदि सब देवता और मुनि, शिव में लगे निर्मल मन वाले, आपस में सलाह करने लगे।",
+   "en": "Hearing of it, Indra and all the gods and the sages, pure in mind and devoted to Shiva, took counsel together."
+  },
+  {
+   "n": 24,
+   "sa": "तस्मिन्काले सुराः सर्वे हरिब्रह्मादयो मुने ।\nआजग्मुस्तत्र सुप्रीत्या पूजां चक्रुर्विशेषतः ॥",
+   "hi": "हे मुनि, उस समय विष्णु, ब्रह्मा आदि सब देवता बड़े प्रेम से वहाँ आए और विशेष पूजा की।",
+   "en": "Sage, at that time Vishnu, Brahma and all the gods came there with great love and offered special worship."
+  },
+  {
+   "n": 25,
+   "sa": "प्रत्यक्षं तं तदा दृष्ट्वा प्रतिष्ठाप्य च ते सुराः ।\nवैद्यनाथेति सम्प्रोच्य नत्वा नुत्वा दिवं ययुः ॥",
+   "hi": "तब उन्हें प्रत्यक्ष देखकर, प्रतिष्ठित करके, \"वैद्यनाथ\" कहकर प्रणाम और स्तुति करके देवता स्वर्ग गए।",
+   "en": "Then, seeing him manifest, they consecrated him, called him \"Vaidyanatha\", bowed, praised him and went back to heaven."
+  },
+  {
+   "n": 26,
+   "sa": "तस्मिँल्लिङ्गे स्थिते तत्र रावणे च गृहं गते ।\nकिं चरित्रमभूत्तात ततस्तद्वद विस्तरात् ॥",
+   "hi": "हे तात, उस लिंग के वहाँ स्थित होने और रावण के घर जाने पर फिर क्या हुआ? वह विस्तार से बताइए।",
+   "en": "Dear Suta, once that linga was set there and Ravana had gone home, what happened next? Tell us in full.",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The seers said"
+  },
+  {
+   "n": 27,
+   "sa": "रावणोऽपि गृहं गत्वा वरं प्राप्य महोत्तमम् ।\nप्रियायै सर्वमाचख्यौ मुमोदाति महासुरः ॥",
+   "hi": "रावण भी घर जाकर, उत्तम वर पाकर, प्रिया को सब बताकर, महान असुर बहुत प्रसन्न हुआ।",
+   "en": "Ravana too went home with his excellent boon, told his beloved everything, and the great demon was overjoyed.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 28,
+   "sa": "तच्छ्रुत्वा सकलं देवाः शक्राद्या मुनयस्तथा ।\nपरस्परं समूचुस्ते समुद्विग्ना मुनीश्वराः ॥",
+   "hi": "हे मुनीश्वरो, यह सब सुनकर इंद्र आदि देवता और मुनि अत्यंत उद्विग्न होकर आपस में बोले:",
+   "en": "Lords of sages, hearing all this, Indra and the gods and the sages, deeply alarmed, said to one another:"
+  },
+  {
+   "n": 29,
+   "sa": "देवादय ऊचुः ॥\nरावणोऽयं दुरात्मा हि देवद्रोही खलः कुधीः ।\nशिवाद् वरं च सम्प्राप्य दुःखं दास्यति नोऽति सः ॥",
+   "hi": "यह रावण दुष्टात्मा, देवद्रोही, नीच और कुबुद्धि है; शिव से वर पाकर यह हमें बहुत दुःख देगा।",
+   "en": "This Ravana is wicked, an enemy of the gods, base and evil-minded; having won a boon from Shiva, he will cause us great suffering."
+  },
+  {
+   "n": 30,
+   "sa": "किं कुर्मः क्व च गच्छामः किं भविष्यति वा पुनः ।\nदुष्टश्च दक्षतां प्राप्तः किं किं नो साधयिष्यति ॥",
+   "hi": "क्या करें, कहाँ जाएँ, फिर क्या होगा? दुष्ट ने सामर्थ्य पा ली है; वह हमारा क्या-क्या नहीं करेगा!",
+   "en": "What shall we do, where shall we go, what will happen now? The wicked one has gained power; what will he not do to us!"
+  },
+  {
+   "n": 31,
+   "sa": "इति दुःखं समापन्नाः शक्राद्या मुनयः सुराः ।\nनारदं च समाहूय पप्रच्छुर्विकलास्तदा ॥",
+   "hi": "ऐसे दुःख में पड़े इंद्र आदि देवताओं और मुनियों ने तब व्याकुल होकर नारद को बुलाकर पूछा:",
+   "en": "Plunged in such distress, Indra, the gods and the sages, deeply troubled, called Narada and asked him:"
+  },
+  {
+   "n": 32,
+   "sa": "सर्वं कार्यं समर्थोऽसि कर्तुं त्वं मुनिसत्तम ।\nउपायं कुरु देवर्षे देवानां दुःखनाशने ॥",
+   "hi": "हे मुनिश्रेष्ठ, आप सब कार्य करने में समर्थ हैं; हे देवर्षि, देवताओं का दुःख मिटाने का उपाय कीजिए।",
+   "en": "Best of sages, you can accomplish anything; divine seer, find a way to end the gods' distress.",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 33,
+   "sa": "रावणोऽयं महादुष्टः किं किं नैव करिष्यति ।\nक्व यास्यामो वयं चात्र दुष्टेनापीडिता वयम् ॥",
+   "hi": "यह रावण महादुष्ट है, यह क्या-क्या नहीं करेगा? इस दुष्ट से पीड़ित होकर हम कहाँ जाएँ?",
+   "en": "This Ravana is utterly wicked; what will he not do? Tormented by this villain, where are we to go?"
+  },
+  {
+   "n": 34,
+   "sa": "दुःखं त्यजत भो देवा युक्तिं कृत्वा च याम्यहम् ।\nदेवकार्यं करिष्यामि कृपया शङ्करस्य वै ॥",
+   "hi": "हे देवताओ, दुःख छोड़ो; मैं युक्ति करके जाता हूँ; शंकर की कृपा से मैं देवताओं का कार्य करूँगा।",
+   "en": "Gods, set aside your sorrow; I will go and devise a plan; by Shankara's grace I will do the gods' work.",
+   "speaker_sa": "नारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 35,
+   "sa": "इत्युक्त्वा स तु देवर्षिरगमद्रावणालयम् ।\nसत्कारं समनुप्राप्य प्रीत्योवाचाखिलं च तत् ॥",
+   "hi": "ऐसा कहकर वे देवर्षि रावण के घर गए, और सत्कार पाकर प्रेम से वह सब कहने लगे:",
+   "en": "Having said this, the divine seer went to Ravana's house and, received with honour, spoke to him warmly:",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 36,
+   "sa": "राक्षसोत्तम धन्यस्त्वं शैववर्यस्तपोधन ।\nत्वां दृष्ट्वा च मनो मेऽद्य प्रसन्नमति रावण ॥",
+   "hi": "हे राक्षसश्रेष्ठ, हे तपोधन, तुम धन्य हो, शैवों में श्रेष्ठ हो; हे रावण, तुम्हें देखकर आज मेरा मन अत्यंत प्रसन्न है।",
+   "en": "Best of demons, rich in penance, you are blessed, foremost among Shiva's devotees; Ravana, seeing you today my heart is overjoyed.",
+   "speaker_sa": "नारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 37,
+   "sa": "स्ववृत्तं ब्रूह्यशेषेण शिवाराधनसम्भवम् ।\nइति पृष्टस्तदा तेन रावणो वाक्यमब्रवीत् ॥",
+   "hi": "शिव की आराधना से हुआ अपना सारा वृत्तांत कहो। उनके ऐसा पूछने पर रावण ने कहा:",
+   "en": "Tell me the whole story of what came of your worship of Shiva. Asked thus, Ravana said:"
+  },
+  {
+   "n": 38,
+   "sa": "गत्वा मया तु कैलासे तपोऽर्थं च महामुने ।\nतत्रैव बहुकालं वै तपस्तप्तं सुदारुणम् ॥",
+   "hi": "हे महामुनि, मैं तप के लिए कैलास गया और वहीं बहुत समय तक अत्यंत कठोर तप किया।",
+   "en": "Great sage, I went to Kailasa to do penance, and there I did a most severe penance for a long time.",
+   "speaker_sa": "रावण उवाच",
+   "speaker_hi": "रावण ने कहा",
+   "speaker_en": "Ravana said"
+  },
+  {
+   "n": 39,
+   "sa": "यदा न शङ्करस्तुष्टस्ततश्च परिवर्तितम् ।\nआगत्य वृक्षखण्डे वै पुनस्तप्तं मया मुने ॥",
+   "hi": "हे मुनि, जब शंकर प्रसन्न नहीं हुए, तब मैं वहाँ से लौटकर वृक्ष-खंड में आया और फिर तप किया।",
+   "en": "Sage, when Shankara was not pleased, I turned back from there, came to the grove of trees and did penance again."
+  },
+  {
+   "n": 40,
+   "sa": "ग्रीष्मे पञ्चाग्निमध्ये तु वर्षासु स्थण्डिलेशयः ।\nशीते जलान्तरस्थो हि कृतं चैव त्रिधा तपः ॥",
+   "hi": "गर्मी में पंचाग्नि के बीच, वर्षा में खुली भूमि पर सोकर, जाड़े में जल के भीतर रहकर मैंने तीन प्रकार का तप किया।",
+   "en": "In summer amid five fires, in the rains sleeping on the bare ground, in winter standing in water, I did penance in three ways."
+  },
+  {
+   "n": 41,
+   "sa": "एवं मया कृतं तत्र तपोऽत्युग्रं मुनीश्वर ।\nतथापि शङ्करो मह्यं न प्रसन्नोऽभवन्मनाक् ॥",
+   "hi": "हे मुनीश्वर, मैंने वहाँ ऐसा अत्यंत उग्र तप किया, फिर भी शंकर मुझ पर थोड़ा भी प्रसन्न नहीं हुए।",
+   "en": "Lord of sages, I did such a fierce penance there, yet Shankara was not pleased with me in the least."
+  },
+  {
+   "n": 42,
+   "sa": "तदा मया तु क्रुद्धेन भूमौ गर्तं विधाय च ।\nतत्राग्निं च समाधाय पार्थिवं च प्रकल्प्य च ॥",
+   "hi": "तब क्रोध में मैंने भूमि में गड्ढा बनाकर, उसमें अग्नि रखकर, पार्थिव (लिंग) बनाकर,",
+   "en": "Then in anger I dug a pit in the ground, kindled a fire in it and made an earthen linga,"
+  },
+  {
+   "n": 43,
+   "sa": "गन्धैश्च चन्दनैश्चैव धूपैश्च विविधैस्तदा ।\nनैवेद्यैः पूजितः शम्भुरारार्तिकविधानतः ॥",
+   "hi": "गंध, चंदन, नाना धूप और नैवेद्य से आरती की विधि सहित शम्भु की पूजा की।",
+   "en": "and worshipped Shambhu with scents, sandal, incense of many kinds and food offerings, with the rite of waving lamps."
+  },
+  {
+   "n": 44,
+   "sa": "प्रणिपातैः स्तवैः पुण्यैस्तोषितः शङ्करो मया ।\nगीतैर्नृत्यैश्च वाद्यैश्च मुखाङ्गुलिसमर्पणैः ॥",
+   "hi": "प्रणाम, पवित्र स्तोत्र, गीत, नृत्य, वाद्य और मुख-अंगुलियों के अर्पण से मैंने शंकर को प्रसन्न करना चाहा।",
+   "en": "With prostrations, holy hymns, song, dance, music and offerings of gestures of face and fingers, I tried to please Shankara."
+  },
+  {
+   "n": 45,
+   "sa": "एतैश्च विविधैश्चान्यैरुपायैर्भूरिभिर्मुने ।\nशास्त्रोक्तेन विधानेन पूजितो भगवान् हरः ॥",
+   "hi": "हे मुनि, इन और दूसरे बहुत-से नाना उपायों से शास्त्रोक्त विधि से मैंने भगवान हर की पूजा की।",
+   "en": "Sage, by these and many other means, by the rites laid down in scripture, I worshipped the blessed Hara."
+  },
+  {
+   "n": 46,
+   "sa": "न तुष्टः सम्मुखो जातो यदा च भगवान् हरः ।\nतदाहं दुःखितोऽभूवं तपसोऽप्राप्य सत्फलम् ॥",
+   "hi": "जब भगवान हर संतुष्ट होकर सामने नहीं आए, तब तप का अच्छा फल न पाकर मैं दुःखी हुआ।",
+   "en": "When the blessed Hara still did not appear before me, pleased, I grieved at not gaining the good fruit of my penance."
+  },
+  {
+   "n": 47,
+   "sa": "धिक् शरीरं बलं चैव धिक् तपःकरणं मम ।\nइत्युक्त्वा तु मया तत्र स्थापितेऽग्नौ हुतं बहु ॥",
+   "hi": "\"मेरे शरीर और बल को धिक्कार है, मेरे तप को धिक्कार है\", ऐसा कहकर मैंने वहाँ स्थापित अग्नि में बहुत आहुति दी।",
+   "en": "\"Shame on my body and my strength, shame on my penance!\" Saying this, I poured many offerings into the fire I had set there."
+  },
+  {
+   "n": 48,
+   "sa": "पुनश्चेति विचार्यैव त्यक्षाम्यग्नौ निजां तनुम् ।\nसञ्छिन्नानि शिरांस्येव तस्मिन् प्रज्वलिते शुचौ ॥",
+   "hi": "फिर यह सोचकर कि अपना शरीर अग्नि में छोड़ दूँगा, मैंने उस जलती पवित्र अग्नि में अपने सिर काटे।",
+   "en": "Then, resolving to give up my body to the fire, I cut off my heads into that blazing sacred fire."
+  },
+  {
+   "n": 49,
+   "sa": "सुच्छित्वैकैकशस्तानि कृत्वा शुद्धानि सर्वशः ।\nशङ्करायार्पितान्येव नवसङ्ख्यानि वै मया ॥",
+   "hi": "एक-एक करके उन्हें अच्छी तरह काटकर, सब प्रकार शुद्ध करके, मैंने नौ सिर शंकर को अर्पित किए।",
+   "en": "Cutting them off one by one, cleansing them completely, I offered nine heads to Shankara."
+  },
+  {
+   "n": 50,
+   "sa": "यावच्च दशमं छेत्तुं प्रारब्धमृषिसत्तम ।\nतावदाविरभूत्तत्र ज्योतीरूपो हरः स्वयम् ॥",
+   "hi": "हे ऋषिश्रेष्ठ, जैसे ही मैंने दसवाँ काटना आरंभ किया, वैसे ही ज्योति-रूप हर स्वयं वहाँ प्रकट हो गए।",
+   "en": "Best of seers, just as I began to cut off the tenth, Hara himself appeared there in the form of light."
+  },
+  {
+   "n": 51,
+   "sa": "मा मेति व्याहरत् प्रीत्या द्रुतं वै भक्तवत्सलः ।\nप्रसन्नश्च वरं ब्रूहि ददामि मनसेप्सितम् ॥",
+   "hi": "भक्तवत्सल ने प्रेम से शीघ्र \"नहीं, नहीं\" कहा; प्रसन्न होकर बोले: वर माँगो, मैं मनचाहा दूँगा।",
+   "en": "The one tender to devotees quickly cried \"No, no!\" lovingly; pleased, he said: Ask for a boon; I will give whatever you desire."
+  },
+  {
+   "n": 52,
+   "sa": "इत्युक्ते च तदा तेन मया दृष्टो महेश्वरः ।\nप्रणतः संस्तुतश्चैव करौ बध्वा सुभक्तितः ॥",
+   "hi": "उनके ऐसा कहने पर मैंने महेश्वर के दर्शन किए, और हाथ जोड़कर अच्छी भक्ति से प्रणाम और स्तुति की।",
+   "en": "When he said this, I beheld Maheshvara, bowed to him and praised him with joined hands and true devotion."
+  },
+  {
+   "n": 53,
+   "sa": "तदा वृतं मयैतच्च देहि मे ह्यतुलं बलम् ।\nयदि प्रसन्नो देवेश दुर्लभं किं भवेन्मम ॥",
+   "hi": "तब मैंने यह माँगा: मुझे अतुल बल दीजिए; हे देवेश, यदि आप प्रसन्न हैं तो मेरे लिए क्या दुर्लभ होगा?",
+   "en": "Then I asked: Give me matchless strength; Lord of the gods, if you are pleased, what could be beyond my reach?"
+  },
+  {
+   "n": 54,
+   "sa": "शिवेन परितुष्टेन सर्वं दत्तं कृपालुना ।\nमह्यं मनोऽभिलषितं गिरा प्रोच्य तथास्त्विति ॥",
+   "hi": "अत्यंत संतुष्ट कृपालु शिव ने \"ऐसा ही हो\" कहकर मुझे मन चाहा सब दे दिया।",
+   "en": "Shiva, compassionate and well pleased, said \"So be it\" and gave me all my heart desired."
+  },
+  {
+   "n": 55,
+   "sa": "अमोघया सुदृष्ट्या वै वैद्यवद्योजितानि मे ।\nशिरांसि सन्धयित्वा तु दृष्टानि परमात्मना ॥",
+   "hi": "अमोघ, कृपामयी दृष्टि से परमात्मा ने वैद्य की भाँति मेरे सिर जोड़कर (उन पर) दृष्टि डाली।",
+   "en": "With his unfailing, gracious gaze the Supreme Self joined my heads back on like a physician and looked upon them."
+  },
+  {
+   "n": 56,
+   "sa": "एवं कृते तदा तत्र शरीरं पूर्ववन्मम ।\nजातं तस्य प्रसादाच्च सर्वं प्राप्तं फलं मया ॥",
+   "hi": "ऐसा करने पर तब मेरा शरीर पहले जैसा हो गया, और उनकी कृपा से मुझे सब फल मिल गया।",
+   "en": "When he had done this, my body became as it was before, and by his grace I gained every fruit."
+  },
+  {
+   "n": 57,
+   "sa": "तदा च प्रार्थितो मे संस्थितोऽसौ वृषभध्वजः ।\nवैद्यनाथेश्वरो नाम्ना प्रसिद्धोऽभूज्जगत्त्रये ॥",
+   "hi": "तब मेरी प्रार्थना पर वे वृषभध्वज (वहाँ) स्थित हुए, और तीनों लोकों में वैद्यनाथेश्वर नाम से प्रसिद्ध हुए।",
+   "en": "Then, at my prayer, the bull-bannered Lord stayed there and became famed in the three worlds as Vaidyanatheshvara."
+  },
+  {
+   "n": 58,
+   "sa": "दर्शनात्पूजनाज्ज्योतिर्लिङ्गरूपो महेश्वरः ।\nभुक्तिमुक्तिप्रदो लोके सर्वेषां हितकारकः ॥",
+   "hi": "ज्योतिर्लिंग-रूप महेश्वर दर्शन और पूजा से लोक में भोग-मोक्ष देने वाले और सबका हित करने वाले हैं।",
+   "en": "Maheshvara in the form of the jyotirlinga, seen and worshipped, grants enjoyment and liberation in the world and does good to all."
+  },
+  {
+   "n": 59,
+   "sa": "ज्योतिर्लिङ्गमहं तद्वै पूजयित्वा विशेषतः ।\nप्रणिपत्यागतश्चात्र विजेतुं भुवनत्रयम् ॥",
+   "hi": "मैं उस ज्योतिर्लिंग की विशेष पूजा करके, प्रणाम करके, तीनों लोकों को जीतने यहाँ आया हूँ।",
+   "en": "Having worshipped that jyotirlinga in a special way and bowed to it, I have come here to conquer the three worlds."
+  },
+  {
+   "n": 60,
+   "sa": "तदीयं तद्वचः श्रुत्वा देवर्षिर्जातसम्भ्रमः ।\nविहस्य च मनस्येव रावणं नारदोऽब्रवीत् ॥",
+   "hi": "उसका यह वचन सुनकर देवर्षि नारद ने चौंककर, मन ही मन हँसकर रावण से कहा:",
+   "en": "Hearing his words, the divine seer Narada, startled, laughed inwardly and said to Ravana:",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 61,
+   "sa": "श्रूयतां राक्षसश्रेष्ठ कथयामि हितं तव ।\nत्वया तदेव कर्त्तव्यं मदुक्तं नान्यथा क्वचित् ॥",
+   "hi": "हे राक्षसश्रेष्ठ, सुनो, मैं तुम्हारे हित की बात कहता हूँ; तुम्हें वही करना चाहिए जो मैं कहता हूँ, और कुछ नहीं।",
+   "en": "Best of demons, listen, I will tell you what is good for you; you must do what I say and nothing else.",
+   "speaker_sa": "नारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 62,
+   "sa": "त्वयोक्तं यच्छिवेनैव हितं दत्तं ममाधुना ।\nतत्सर्वं च त्वया सत्यं न मन्तव्यं कदाचन ॥",
+   "hi": "तुमने जो कहा कि शिव ने हित (वर) दिया, वह सब तुम्हें कभी सच नहीं मानना चाहिए।",
+   "en": "What you say about Shiva having granted you a boon, you must never take all that as true."
+  },
+  {
+   "n": 63,
+   "sa": "अयं वै विकृतिं प्राप्तः किं किं नैव ब्रवीति च ।\nसत्यं नैव भवेत्तद्वै कथं ज्ञेयं प्रियोऽसि मे ॥",
+   "hi": "यह (शिव) तो विकार को प्राप्त है, क्या-क्या नहीं बोलता; वह सच नहीं होगा; (तुम) कैसे जानोगे? तुम मेरे प्रिय हो।",
+   "en": "He has lost his wits; what won't he say? It will not come true; how will you know? You are dear to me."
+  },
+  {
+   "n": 64,
+   "sa": "इति गत्वा पुनः कार्यं कुरु त्वं ह्यहिताय वै ।\nकैलासोद्धरणे यत्नः कर्तव्यश्च त्वया पुनः ॥",
+   "hi": "ऐसा (सोचकर) जाकर फिर (अपने) अहित के लिए (यह) कार्य करो: तुम्हें फिर कैलास को उठाने का प्रयत्न करना चाहिए।",
+   "en": "With that in mind, go back and do this, which will in fact be your undoing: try again to lift up Kailasa."
+  },
+  {
+   "n": 65,
+   "sa": "यदि चैवोद्धृतश्चायं कैलासो हि भविष्यति ।\nतदैव सफलं सर्वं भविष्यति न संशयः ॥",
+   "hi": "यदि यह कैलास उठ गया, तो सब सफल होगा, इसमें संशय नहीं।",
+   "en": "If you can lift this Kailasa, then everything will prove fruitful, without doubt."
+  },
+  {
+   "n": 66,
+   "sa": "पूर्ववत्स्थापयित्वा त्वं पुनरागच्छ वै सुखम् ।\nनिश्चयं परमं गत्वा यथेच्छसि तथा कुरु ॥",
+   "hi": "उसे पहले जैसा रखकर तुम फिर सुख से लौट आओ; परम निश्चय पाकर जैसा चाहो वैसा करो।",
+   "en": "Set it back as it was and come home happy; once you have made sure, do as you please."
+  },
+  {
+   "n": 67,
+   "sa": "इत्युक्तः स हितं मेने रावणो विधिमोहितः ।\nसत्यं मत्वा मुनेर्वाक्यं कैलासमगमत्तदा ॥",
+   "hi": "ऐसा कहे जाने पर विधाता से मोहित रावण ने उसे हितकर माना, और मुनि का वचन सच मानकर तब कैलास गया।",
+   "en": "Told this, Ravana, deluded by fate, thought it good advice and, taking the sage's word as true, went to Kailasa.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 68,
+   "sa": "गत्वा तत्र समुद्धारं चक्रे तस्य गिरेः स च ।\nतत्रस्थं चैव तत्सर्वं विपर्यस्तं परस्परम् ॥",
+   "hi": "वहाँ जाकर उसने उस पर्वत को उठाया, और वहाँ स्थित सब कुछ आपस में उलट-पुलट हो गया।",
+   "en": "Going there, he lifted that mountain, and everything on it was thrown into confusion."
+  },
+  {
+   "n": 69,
+   "sa": "गिरीशोऽपि तदा दृष्ट्वा किं जातमिति सोऽब्रवीत् ।\nगिरिजा च तदा शम्भुं प्रत्युवाच विहस्य तम् ॥",
+   "hi": "तब गिरीश ने भी देखकर कहा: क्या हुआ? तब गिरिजा ने हँसकर शम्भु से कहा:",
+   "en": "Then Girisha too saw it and said: What has happened? Then Girija laughed and said to Shambhu:"
+  },
+  {
+   "n": 70,
+   "sa": "सच्छिष्यस्य फलं जातं सम्यग्जातं तु शिष्यतः ।\nशान्तात्मने सुवीराय दत्तं यदतुलं बलम् ॥",
+   "hi": "अच्छे शिष्य का फल मिल गया; शिष्य से अच्छा ही हुआ, (जिस) शांतात्मा, सुवीर को अतुल बल दिया गया।",
+   "en": "You have reaped the fruit of a good disciple; the disciple has done well indeed, that calm-souled hero to whom matchless strength was given.",
+   "speaker_sa": "गिरिजोवाच",
+   "speaker_hi": "गिरिजा ने कहा",
+   "speaker_en": "Girija said"
+  },
+  {
+   "n": 71,
+   "sa": "गिरिजायाश्च साकूतं वचः श्रुत्वा महेश्वरः ।\nकृतघ्नं रावणं मत्वा शशाप बलदर्पितम् ॥",
+   "hi": "गिरिजा का यह व्यंग्य भरा वचन सुनकर महेश्वर ने बल के घमंड में चूर रावण को कृतघ्न मानकर शाप दिया:",
+   "en": "Hearing Girija's pointed words, Maheshvara, judging Ravana ungrateful and drunk with pride in his strength, cursed him:",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 72,
+   "sa": "रे रे रावण दुर्भक्त मा गर्वं वह दुर्मते ।\nशीघ्रं च तव हस्तानां दर्पघ्नश्च भवेदिह ॥",
+   "hi": "अरे दुर्भक्त, दुर्बुद्धि रावण, घमंड मत कर; यहाँ शीघ्र ही तेरी भुजाओं का घमंड तोड़ने वाला होगा।",
+   "en": "You false devotee, you fool Ravana, do not be so proud; soon there will be one here to break the pride of your arms.",
+   "speaker_sa": "महादेव उवाच",
+   "speaker_hi": "महादेव ने कहा",
+   "speaker_en": "Mahadeva said"
+  },
+  {
+   "n": 73,
+   "sa": "सूत उवाव ।\nइति तत्र च यज्जातं नारदः श्रुतवांस्तदा ।\nरावणोऽपि प्रसन्नात्मागात्स्वधाम यथागतम् ॥",
+   "hi": "वहाँ जो हुआ, वह तब नारद ने सुना; रावण भी प्रसन्न मन से जैसे आया था वैसे अपने धाम गया।",
+   "en": "Narada heard what had happened there; and Ravana too went back to his own abode as he had come, pleased with himself."
+  },
+  {
+   "n": 74,
+   "sa": "निश्चयं परमं कृत्वा बली बलविमोहितः ।\nजगद्वशं हि कृतवान् रावणः परदर्पहा ॥",
+   "hi": "परम निश्चय करके, बल से मोहित, दूसरों का घमंड तोड़ने वाले बलवान रावण ने जगत को वश में कर लिया।",
+   "en": "Fully resolved, deluded by his strength, the mighty Ravana, crusher of others' pride, brought the world under his sway."
+  },
+  {
+   "n": 75,
+   "sa": "शिवाज्ञया च प्राप्तेन दिव्यास्त्रेण महौजसा ।\nरावणस्य प्रतिभटो नालं कश्चिदभूत्तदा ॥",
+   "hi": "शिव की आज्ञा से मिले महातेजस्वी दिव्यास्त्र के कारण तब रावण का कोई प्रतिद्वंद्वी नहीं रहा।",
+   "en": "Because of the mighty divine weapon he had received by Shiva's leave, there was then no one who could stand against Ravana."
+  },
+  {
+   "n": 76,
+   "sa": "इत्येतच्च समाख्यातं वैद्यनाथेश्वरस्य च ।\nमाहात्म्यं श‍ृणवतां पापं नृणां भवति भस्मसात् ॥",
+   "hi": "इस प्रकार वैद्यनाथेश्वर की महिमा कही गई; इसे सुनने वाले मनुष्यों का पाप भस्म हो जाता है।",
+   "en": "Thus the glory of Vaidyanatheshvara has been told; the sins of those who hear it turn to ashes."
+  }
+ ],
+ "notes": [
+  {
+   "after": 20,
+   "tag": "place",
+   "title_hi": "बाबा बैद्यनाथ धाम, देवघर",
+   "title_en": "Baba Baidyanath Dham, Deoghar",
+   "text_hi": "झारखंड के देवघर में बाबा बैद्यनाथ मंदिर इस कथा से जुड़ा प्रमुख स्थान है; इसे एक शक्तिपीठ भी माना जाता है। श्रावण मास में लाखों काँवड़िये सुल्तानगंज (बिहार) में गंगा से जल भरकर लगभग 105 किलोमीटर पैदल चलकर यहाँ जल चढ़ाते हैं। कुछ परंपराएँ महाराष्ट्र के परली वैजनाथ को यह ज्योतिर्लिंग मानती हैं।",
+   "text_en": "The Baba Baidyanath temple at Deoghar, Jharkhand, is the main shrine linked to this story, and is also counted as a Shakti Pitha. In the month of Shravan, hundreds of thousands of kanwariyas fill water from the Ganga at Sultanganj, Bihar, and walk about 105 kilometres to pour it on the linga here. Some traditions identify this jyotirlinga with Parli Vaijnath in Maharashtra instead."
+  }
+ ],
+ "folds": []
+}
