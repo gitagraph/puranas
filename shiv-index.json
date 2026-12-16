@@ -3238,16 +3238,16 @@
     {
      "n": 26,
      "sa": "साङ्गोपाङ्गपूजाविधानवर्णनम्",
-     "title_hi": "साङ्गोपाङ्गपूजाविधानवर्णनम्",
-     "title_en": "साङ्गोपाङ्गपूजाविधानवर्णनम्",
-     "ready": false
+     "title_hi": "अंगों-उपांगों सहित पूजा",
+     "title_en": "Worship with All Its Parts",
+     "ready": true
     },
     {
      "n": 27,
      "sa": "अग्निकार्यवर्णनम्",
-     "title_hi": "अग्निकार्यवर्णनम्",
-     "title_en": "अग्निकार्यवर्णनम्",
-     "ready": false
+     "title_hi": "अग्निकार्य",
+     "title_en": "The Fire Rite",
+     "ready": true
     },
     {
      "n": 28,
