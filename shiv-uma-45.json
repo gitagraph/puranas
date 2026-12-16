@@ -1,0 +1,516 @@
+{
+ "chapter": 45,
+ "title_sa": "महाकालिकावतारवर्णनम्",
+ "title_hi": "महाकाली का अवतार",
+ "title_en": "The Appearance of Mahakali",
+ "summary_hi": "मुनि जगदंबा उमा के अवतारों की कथा पूछते हैं। सूत वह कथा सुनाते हैं जो ऋषि मेधा ने राजा सुरथ को सुनाई थी: स्वारोचिष मन्वंतर में राजा सुरथ शत्रुओं और अपने ही मंत्रियों से राज्य खोकर वन में मेधा के आश्रम पहुँचे, जहाँ उन्हें परिवार द्वारा निकाला गया वैश्य समाधि मिला। दोनों को अपनों के प्रति मोह क्यों नहीं छूटता, यह पूछने पर मेधा ने बताया कि यह जगद्धात्री महामाया का प्रभाव है। फिर उन्होंने उसकी उत्पत्ति बताई: प्रलय के जल पर योगनिद्रा में सोए विष्णु के कान के मैल से मधु और कैटभ दैत्य उत्पन्न हुए और ब्रह्मा को मारने दौड़े; ब्रह्मा की स्तुति से महामाया फाल्गुन शुक्ल द्वादशी को महाकाली रूप में प्रकट हुईं, विष्णु को जगाया, और दैत्यों को मोहित किया; विष्णु ने अपनी जाँघ पर रखकर उनके सिर काट दिए।",
+ "summary_en": "The sages ask about the incarnations of Uma, mother of the world. Suta tells the story the sage Medhas told King Suratha: in the Svarochisha age of Manu, King Suratha, robbed of his kingdom by enemies and his own ministers, came to Medhas's hermitage in the forest, where he met Samadhi, a merchant driven out by his own family. When they asked why they could not let go of attachment to their own people, Medhas explained that this was the power of Mahamaya, sustainer of the world. He then told of her appearance: as Vishnu slept in yogic sleep on the waters of dissolution, the demons Madhu and Kaitabha arose from the wax of his ears and rushed to kill Brahma; at Brahma's hymn, Mahamaya appeared as Mahakali on the twelfth day of the bright half of Phalguna, woke Vishnu and bewildered the demons, and Vishnu, placing them on his thigh, cut off their heads.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "श्रुता शम्भोः कथा रम्या नानाख्यानसमन्विता ।\nनानावतारसंयुक्ता भुक्तिमुक्तिप्रदा नृणाम् ॥",
+   "hi": "अनेक आख्यानों और अनेक अवतारों से युक्त, मनुष्यों को भोग और मोक्ष देने वाली शंभु की सुंदर कथा हमने सुनी।",
+   "en": "We have heard Shambhu's lovely story, rich in many tales and many incarnations, which grants people both enjoyment and liberation.",
+   "speaker_sa": "मुनय ऊचुः",
+   "speaker_hi": "मुनियों ने कहा",
+   "speaker_en": "The sages said"
+  },
+  {
+   "n": 2,
+   "sa": "इदानीं श्रोतुमिच्छामस्त्वत्तो ब्रह्मविदांवर ।\nचरित्रं जगदम्बाया भगवत्या मनोहरम् ॥",
+   "hi": "हे ब्रह्मज्ञानियों में श्रेष्ठ, अब हम आपसे जगदंबा भगवती का मनोहर चरित्र सुनना चाहते हैं,",
+   "en": "Best of the knowers of Brahman, now we wish to hear from you the enchanting story of the Goddess, the Mother of the world,"
+  },
+  {
+   "n": 3,
+   "sa": "परब्रह्ममहेशस्य शक्तिराद्या सनातनी ।\nउमा या समभिख्याता त्रैलोक्यजननी परा ॥",
+   "hi": "जो परब्रह्म महेश की आदि, सनातनी शक्ति हैं, उमा नाम से प्रसिद्ध, तीनों लोकों की परम जननी।",
+   "en": "who is the first, eternal Shakti of the supreme Brahman, Mahesha, famed as Uma, the supreme mother of the three worlds."
+  },
+  {
+   "n": 4,
+   "sa": "सती हैमवती तस्या अवतारद्वयं श्रुतम् ।\nअपरानवतारांस्त्वं ब्रूहि सूत महामते ॥",
+   "hi": "उनके दो अवतार, सती और हैमवती (पार्वती), सुने गए हैं; हे महामति सूत, (उनके) दूसरे अवतार बताइए।",
+   "en": "We have heard of two of her incarnations, Sati and Haimavati; wise Suta, tell us of her other incarnations."
+  },
+  {
+   "n": 5,
+   "sa": "को विरज्येत मतिमान् गुणश्रवणकर्मणि ।\nश्रीमातुर्ज्ञानिनो यानि न त्यजन्ति कदाचन ॥",
+   "hi": "माता के गुणों के श्रवण-कर्म से कौन बुद्धिमान विरक्त होगा, जिन्हें ज्ञानी कभी नहीं छोड़ते?",
+   "en": "What wise person would grow weary of hearing the virtues of the Mother, which the wise never set aside?"
+  },
+  {
+   "n": 6,
+   "sa": "धन्या यूयं महात्मानः कृतकृत्याः स्थ सर्वदा ।\nयत्पृच्छथ पराम्बाया उमायाश्चरितं महत् ॥",
+   "hi": "हे महात्माओ, तुम धन्य हो, सदा कृतकृत्य हो, क्योंकि तुम पराम्बा उमा का महान चरित्र पूछते हो।",
+   "en": "Great souls, you are blessed and always fulfilled, for you ask about the great story of Uma, the supreme Mother.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 7,
+   "sa": "श‍ृण्वतां पृच्छतां चैव तथा वाचयतां च तत् ।\nपादाम्बुजरजांस्येव तीर्थानि मुनयो विदुः ॥",
+   "hi": "उसे सुनने वालों, पूछने वालों और पढ़ने वालों के चरण-कमलों की धूल को ही मुनि तीर्थ मानते हैं।",
+   "en": "The sages regard the dust of the lotus feet of those who hear it, ask about it and recite it as a place of pilgrimage."
+  },
+  {
+   "n": 8,
+   "sa": "ते धन्या कृतकृत्याः स्युर्धन्या तेषां प्रसूः कुलम् ।\nयेषां चित्तं भवेल्लीनं श्रीदेव्यां परसंविदि ॥",
+   "hi": "वे धन्य और कृतकृत्य हैं, उनकी माता और कुल धन्य हैं, जिनका चित्त परम चैतन्य श्रीदेवी में लीन हो।",
+   "en": "Blessed and fulfilled are they, and blessed their mothers and families, whose minds are absorbed in the Goddess, the supreme consciousness."
+  },
+  {
+   "n": 9,
+   "sa": "ये न स्तुवन्ति देवेशीं सर्वकारणकारणाम् ।\nमायागुणैर्मोहिताः स्युर्हतभाग्या न संशयः ॥",
+   "hi": "जो सब कारणों की कारण देवेशी की स्तुति नहीं करते, वे माया के गुणों से मोहित और भाग्यहीन हैं, इसमें संशय नहीं।",
+   "en": "Those who do not praise the queen of the gods, cause of all causes, are deluded by the qualities of illusion and unfortunate, without doubt."
+  },
+  {
+   "n": 10,
+   "sa": "न भजन्ति महादेवीं करुणारससागराम् ।\nअन्धकूपे पतन्त्येते घोरे संसाररूपिणि ॥",
+   "hi": "जो करुणा-रस के सागर महादेवी को नहीं भजते, वे संसार रूपी घोर अंधे कुएँ में गिरते हैं।",
+   "en": "Those who do not worship the Great Goddess, an ocean of compassion, fall into the terrible blind well of worldly existence."
+  },
+  {
+   "n": 11,
+   "sa": "गङ्गां विहाय तृप्त्यर्थं मरुवारि यथा व्रजेत् ।\nविहाय देवीं तद्भिन्नं तथा देवान्तरं व्रजेत् ॥",
+   "hi": "जैसे (कोई) गंगा को छोड़कर तृप्ति के लिए मरुस्थल के जल (मृगजल) की ओर जाए, वैसे ही (जो) देवी को छोड़कर उनसे भिन्न किसी दूसरे देवता की ओर जाए।",
+   "en": "As one might leave the Ganga and go to a desert mirage to quench one's thirst, so is one who leaves the Goddess and goes to some other god apart from her."
+  },
+  {
+   "n": 12,
+   "sa": "यस्याः स्मरणमात्रेण पुरुषार्थचतुष्टयम् ।\nअनायासेन लभते कस्त्यजेत्तां नरोत्तमः ॥",
+   "hi": "जिनके स्मरण मात्र से चारों पुरुषार्थ बिना परिश्रम के मिल जाते हैं, उन्हें कौन श्रेष्ठ मनुष्य छोड़ेगा?",
+   "en": "What noble person would abandon her by whose mere remembrance all four aims of life are gained without effort?"
+  },
+  {
+   "n": 13,
+   "sa": "एतत्पृष्टः पुरा मेधाः सुरथेन महात्मना ।\nयदुक्तं मेधसा पूर्वं तच्छृणुष्व वदामि ते ॥",
+   "hi": "यही (प्रश्न) पहले महात्मा सुरथ ने मेधा से पूछा था; पहले मेधा ने जो कहा, वह सुनो, मैं तुमसे कहता हूँ।",
+   "en": "This very question was once asked of Medhas by the great-souled Suratha; hear what Medhas said, as I tell it to you."
+  },
+  {
+   "n": 14,
+   "sa": "स्वारोचिषेऽन्तरे पूर्वं विरथो नाम पार्थिवः ।\nसुरथस्तस्य पुत्रोऽभून्महाबलपराक्रमः ॥",
+   "hi": "पहले स्वारोचिष मन्वंतर में विरथ नाम के राजा थे; उनके पुत्र सुरथ महाबली और पराक्रमी हुए,",
+   "en": "Long ago, in the age of Svarochisha Manu, there was a king named Viratha; his son was Suratha, of great strength and valour,"
+  },
+  {
+   "n": 15,
+   "sa": "दानशौण्डः सत्यवादी स्वधर्मकुशलः कृती ।\nदेवीभक्तो दयासिन्धुः प्रजानां परिपालकः ॥",
+   "hi": "दानशील, सत्यवादी, अपने धर्म में कुशल, कुशल कर्मी, देवी-भक्त, दया के सागर और प्रजा के पालक।",
+   "en": "generous, truthful, skilled in his duty, accomplished, devoted to the Goddess, an ocean of compassion and protector of his people."
+  },
+  {
+   "n": 16,
+   "sa": "पृथिवीं शासतस्तस्य पाकशासनतेजसः ।\nबभूवुर्नव ये भूपाः पृथ्वीग्रहणतत्पराः ॥",
+   "hi": "इंद्र जैसे तेज वाले उनके पृथ्वी पर शासन करते समय नौ राजा पृथ्वी छीनने में तत्पर हुए।",
+   "en": "While he, radiant as Indra, ruled the earth, nine kings set out to seize it."
+  },
+  {
+   "n": 17,
+   "sa": "कोलानाम्नीं राजधानीं रुरुधुस्तस्य भूपतेः ।\nतैः समं तुमुलं युद्धं समपद्यत दारुणम् ॥",
+   "hi": "उन्होंने उस राजा की कोला नाम की राजधानी घेर ली; उनके साथ घोर, भयंकर युद्ध हुआ।",
+   "en": "They besieged that king's capital, called Kola; a fierce and terrible battle broke out with them."
+  },
+  {
+   "n": 18,
+   "sa": "युद्धे स निर्जितो भूपः प्रबलैस्तैर्द्विषद्गणैः ।\nउज्जासितश्च कोलाया हृत्वा राज्यमशेषतः ॥",
+   "hi": "युद्ध में वह राजा उन प्रबल शत्रु-समूहों से हार गया, और सारा राज्य छीनकर कोला से निकाल दिया गया।",
+   "en": "In battle the king was defeated by those powerful enemies, stripped of his whole kingdom and driven out of Kola."
+  },
+  {
+   "n": 19,
+   "sa": "स राजा स्वपुरीमेत्याकरोद्राज्यं स्वमन्त्रिभिः ।\nतत्रापि च महापक्षैर्विपक्षैः स पराजितः ॥",
+   "hi": "वह राजा अपनी (मूल) नगरी आकर अपने मंत्रियों के साथ राज्य करने लगा; वहाँ भी बड़े पक्ष वाले विरोधियों से हार गया।",
+   "en": "The king came back to his own city and ruled with his ministers; there too he was defeated by powerful rivals."
+  },
+  {
+   "n": 20,
+   "sa": "दैवाच्छत्रुत्वमापन्नैरमात्यप्रमुखैर्गणैः ।\nकोशस्थितं च यद्वित्तं तत्सर्वं चात्मसात्कृतम् ॥",
+   "hi": "दुर्भाग्य से शत्रु बन गए मंत्री आदि लोगों ने खजाने में जो धन था, वह सब अपने अधिकार में कर लिया।",
+   "en": "By ill fate his ministers and their followers turned against him and seized for themselves all the wealth in his treasury."
+  },
+  {
+   "n": 21,
+   "sa": "ततः स निर्गतो राजा नगरान्मृगयाछलात् ।\nअसहायोऽश्वमारुह्य जगाम गहनं वनम् ॥",
+   "hi": "तब वह राजा शिकार के बहाने नगर से निकलकर, अकेले घोड़े पर चढ़कर घने वन में चला गया।",
+   "en": "Then the king left the city on the pretext of hunting and, alone on horseback, rode into a dense forest."
+  },
+  {
+   "n": 22,
+   "sa": "इतस्ततस्तत्र गच्छन्राजा मुनिवराश्रमम् ।\nददर्श कुसुमारामभ्राजितं सर्वतोदिशम् ॥",
+   "hi": "वहाँ इधर-उधर जाते हुए राजा ने एक श्रेष्ठ मुनि का आश्रम देखा, जो सब ओर फूलों के बगीचों से शोभित था,",
+   "en": "Wandering there, the king came upon the hermitage of an excellent sage, bright on every side with flower gardens,"
+  },
+  {
+   "n": 23,
+   "sa": "वेदध्वनिसमाकीर्णं शान्तजन्तुसमाश्रितम् ।\nशिष्यैः प्रशिष्यैस्तच्छिष्यैः समन्तात्परिवेष्टितम् ॥",
+   "hi": "वेद-ध्वनि से भरा, शांत प्राणियों का आश्रय, सब ओर शिष्यों, प्रशिष्यों और उनके शिष्यों से घिरा।",
+   "en": "filled with the sound of Vedic chant, a refuge for peaceful creatures, surrounded by disciples, their disciples and theirs in turn."
+  },
+  {
+   "n": 24,
+   "sa": "व्याघ्रादयो महावीर्या अल्पवीर्यान्महामते ।\nतदाश्रमे न बाधन्ते द्विजवर्यप्रभावतः ॥",
+   "hi": "हे महामति, उस आश्रम में श्रेष्ठ ब्राह्मण के प्रभाव से बाघ आदि महाबलवान (पशु) कम बलवानों को नहीं सताते थे।",
+   "en": "Wise one, in that hermitage, through the power of the great Brahmin, tigers and other mighty beasts did not harm the weak."
+  },
+  {
+   "n": 25,
+   "sa": "उवास तत्र नृपतिर्महाकारुणिको बुधः ।\nसत्कृतो मुनिनाथेन सुवचो भोजनासनैः ॥",
+   "hi": "मुनिनाथ द्वारा मीठे वचनों, भोजन और आसन से सत्कृत होकर वह परम दयालु, बुद्धिमान राजा वहाँ रहने लगा।",
+   "en": "Honoured by the lord of sages with kind words, food and a seat, that wise and compassionate king stayed there."
+  },
+  {
+   "n": 26,
+   "sa": "एकदा स महाराजश्चिन्तामाप दुरत्ययाम् ।\nअहो मे हीनभाग्यस्य दुर्बुद्धेर्हीनतेजसः ॥",
+   "hi": "एक दिन वह महाराज कठिन चिंता में पड़ गए: \"अहो, मुझ भाग्यहीन, दुर्बुद्धि और तेजहीन का,",
+   "en": "One day the great king fell into deep and painful thought: \"Alas for me, unlucky, foolish and stripped of power,"
+  },
+  {
+   "n": 27,
+   "sa": "हृतं राज्यमशेषेण शत्रुवर्गैर्मदोद्धतैः ।\nमत्पूर्वै रक्षितं राज्यं शत्रुभिर्भुज्यतेऽधुना ॥",
+   "hi": "सारा राज्य मद से उद्धत शत्रुओं ने छीन लिया; मेरे पूर्वजों द्वारा रक्षित राज्य अब शत्रु भोग रहे हैं।",
+   "en": "my whole kingdom has been seized by arrogant enemies; the kingdom my forefathers protected is now enjoyed by my foes."
+  },
+  {
+   "n": 28,
+   "sa": "मादृशश्चैत्रवंशेऽस्मिन्न कोऽप्यासीन्महीपतिः ।\nकिं करोमि क्व गच्छामि कथं राज्यं लभेय हि ॥",
+   "hi": "इस चैत्र-वंश में मुझ जैसा कोई राजा नहीं हुआ; क्या करूँ, कहाँ जाऊँ, राज्य कैसे पाऊँ?",
+   "en": "There has been no king like me in this line of Chaitra; what shall I do, where shall I go, how shall I regain my kingdom?"
+  },
+  {
+   "n": 29,
+   "sa": "अमात्या मन्त्रिणश्चैव मामका ये सनातनाः ।\nन जाने कं च नृपतिं समासाद्याधुनासते ॥",
+   "hi": "मेरे जो पुराने अमात्य और मंत्री थे, न जाने अब किस राजा के पास पहुँचकर रहते हैं।",
+   "en": "My old counsellors and ministers, I do not know which king they have gone to serve now."
+  },
+  {
+   "n": 30,
+   "sa": "विनाश्य राज्यमधुना न जाने कां गतिं गताः ।\nरणभूमिमहोत्साहा अरिवर्गनिकर्तनाः ॥",
+   "hi": "राज्य का नाश करके न जाने अब वे किस गति को गए; युद्धभूमि में बड़े उत्साही, शत्रुओं को काटने वाले,",
+   "en": "Having ruined the kingdom, I do not know what has become of them; eager in battle, cutters-down of enemies,"
+  },
+  {
+   "n": 31,
+   "sa": "मामका ये महाशूरा नृपमन्यं भजन्ति ते ।\nपर्वताभा गजा अश्वा वातवद्वेगगामिनः ॥",
+   "hi": "मेरे जो महावीर थे, वे दूसरे राजा की सेवा करते हैं; पर्वत जैसे हाथी, वायु जैसे वेग से चलने वाले घोड़े,",
+   "en": "my great heroes now serve another king; the elephants like mountains, the horses swift as the wind,"
+  },
+  {
+   "n": 32,
+   "sa": "पूर्वपूर्वार्जितः कोशः पाल्यते तैर्न वाधुना ।\nएवं मोहवशं यातो राजा परमधार्मिकः ॥",
+   "hi": "और पूर्वजों द्वारा कमाया हुआ खजाना, उनके द्वारा अब पाला जाता है या नहीं?\" इस प्रकार परम धार्मिक राजा मोह के वश में हो गए।",
+   "en": "and the treasury built up by my ancestors, are they now cared for by them or not?\" So that most righteous king fell into the grip of attachment."
+  },
+  {
+   "n": 33,
+   "sa": "एतस्मिन्नन्तरे तत्र वैश्यः कश्चित्समागतः ।\nराजा पप्रच्छ कस्त्वं भोः किमर्थमिह चागतः ॥",
+   "hi": "इसी बीच वहाँ कोई वैश्य आया; राजा ने पूछा: \"अरे, तुम कौन हो, और यहाँ किसलिए आए हो?",
+   "en": "Meanwhile a merchant arrived there; the king asked him: \"Who are you, and why have you come here?"
+  },
+  {
+   "n": 34,
+   "sa": "दुर्मना लक्ष्यसे कस्मादेतन्मे ब्रूहि साम्प्रतम् ।\nइत्याकर्ण्य वचो रम्यं नरपालेन भाषितम् ॥",
+   "hi": "क्यों उदास दिखते हो? यह मुझे अभी बताओ।\" राजा द्वारा कहे गए ये सुंदर वचन सुनकर,",
+   "en": "Why do you look so downcast? Tell me now.\" Hearing these kind words spoken by the king,"
+  },
+  {
+   "n": 35,
+   "sa": "दृग्भ्यां विमुञ्चन्नश्रूणि समाधिर्वैश्यपुङ्गवः ।\nप्रत्युवाच महीपालं प्रणयावनतां गिरम् ॥",
+   "hi": "आँखों से आँसू बहाते हुए वैश्यों में श्रेष्ठ समाधि ने प्रेम से विनम्र वाणी में राजा को उत्तर दिया:",
+   "en": "Samadhi, the best of merchants, shedding tears, answered the king in a voice humbled by affection:"
+  },
+  {
+   "n": 36,
+   "sa": "समाधिर्नाम वैश्योऽहं धनिवंशसमुद्भवः ।\nपुत्रदारादिभिस्त्यक्तो धनलोभान्महीपते ॥",
+   "hi": "\"हे राजन्, मैं धनी वंश में उत्पन्न समाधि नाम का वैश्य हूँ; धन के लोभ से पुत्र, पत्नी आदि ने मुझे त्याग दिया।",
+   "en": "\"King, I am a merchant named Samadhi, born of a wealthy family; out of greed for my money, my sons, wife and others have cast me out.",
+   "speaker_sa": "वैश्य उवाच",
+   "speaker_hi": "वैश्य ने कहा",
+   "speaker_en": "The merchant said"
+  },
+  {
+   "n": 37,
+   "sa": "वनमभ्यागतो राजन्दुःखितः स्वेन कर्मणा ।\nसोऽहं पुत्रप्रपौत्राणां कलत्राणां तथैव च ॥",
+   "hi": "हे राजन्, अपने कर्म से दुःखी होकर मैं वन आया हूँ; (फिर भी) मैं पुत्रों, पौत्रों, पत्नियों,",
+   "en": "King, grieving because of my own fate, I have come to the forest; and yet, of my sons and grandsons, my wives,"
+  },
+  {
+   "n": 38,
+   "sa": "भ्रातृणां भ्रातृपुत्राणां परेषां सुहृदां तथा ।\nन वेद्मि कुशलं सम्यक् करुणासागर प्रभो ॥",
+   "hi": "भाइयों, भतीजों और दूसरे मित्रों का कुशल भली प्रकार नहीं जानता, हे करुणा-सागर प्रभु।\"",
+   "en": "my brothers, their sons and my other friends, I do not know whether they are well, lord, ocean of compassion.\""
+  },
+  {
+   "n": 39,
+   "sa": "निष्कासितो यैः पुत्राद्यैर्दुर्वृत्तैर्धनगर्धिभिः ।\nतेषु किं भवता प्रीतिः क्रियते मूर्खजन्तुवत् ॥",
+   "hi": "\"जिन दुराचारी, धन के लोभी पुत्र आदि ने तुम्हें निकाल दिया, उनसे तुम मूर्ख प्राणी की तरह प्रेम क्यों करते हो?\"",
+   "en": "\"Why do you, like a foolish creature, love those wicked, greedy sons and others who drove you out?\"",
+   "speaker_sa": "राजोवाच",
+   "speaker_hi": "राजा ने कहा",
+   "speaker_en": "The king said"
+  },
+  {
+   "n": 40,
+   "sa": "सम्यगुक्तं त्वया राजन्वचः सारार्थबृंहितम् ।\nतथापि स्नेहपाशेन मोह्यतेऽतीव मे मनः ॥",
+   "hi": "\"हे राजन्, आपने सार से भरा ठीक वचन कहा; फिर भी स्नेह के पाश से मेरा मन अत्यंत मोहित होता है।\"",
+   "en": "\"King, what you say is right and full of sense; and yet my mind is bound fast by the noose of affection.\"",
+   "speaker_sa": "वैश्य उवाच",
+   "speaker_hi": "वैश्य ने कहा",
+   "speaker_en": "The merchant said"
+  },
+  {
+   "n": 41,
+   "sa": "एवं मोहाकुलौ वैश्यपार्थिवौ मुनिसत्तम ।\nजग्मतुर्मुनिवर्यस्य मेधसः सन्निधिं तदा ॥",
+   "hi": "हे मुनिश्रेष्ठ, इस प्रकार मोह से व्याकुल वैश्य और राजा तब श्रेष्ठ मुनि मेधा के पास गए।",
+   "en": "So, best of sages, the merchant and the king, both troubled by attachment, went to Medhas, the excellent sage."
+  },
+  {
+   "n": 42,
+   "sa": "स वैश्यराजसहितो नरराजः प्रतापवान् ।\nप्रणनाम महाधीरः शिरसा योगिनां वरम् ॥",
+   "hi": "वैश्य के साथ उस प्रतापी, अत्यंत धीर राजा ने योगियों में श्रेष्ठ (मेधा) को सिर से प्रणाम किया।",
+   "en": "That mighty and steadfast king, together with the merchant, bowed his head before Medhas, best of yogis."
+  },
+  {
+   "n": 43,
+   "sa": "बद्ध्वाञ्जलिमिमां वाचमुवाच नृपतिर्मुनिम् ।\nभगवन्नावयोर्मोहं छेत्तुमर्हसि साम्प्रतम् ॥",
+   "hi": "हाथ जोड़कर राजा ने मुनि से यह वचन कहा: \"हे भगवन्, अब हम दोनों का मोह आप काटें।",
+   "en": "With folded hands the king said to the sage: \"Holy one, please cut away the delusion of us both."
+  },
+  {
+   "n": 44,
+   "sa": "अहं राजश्रिया त्यक्तो गहनं वनमाश्रितः ।\nतथापि हृतराज्यस्य तोषो नैवाभिजायते ॥",
+   "hi": "राज्य-लक्ष्मी द्वारा त्यागा गया मैं घने वन में आया हूँ; फिर भी राज्य छिन जाने वाले मुझे संतोष नहीं होता।",
+   "en": "Abandoned by royal fortune I have come to the dense forest; yet, robbed of my kingdom, I find no peace."
+  },
+  {
+   "n": 45,
+   "sa": "अयं च वैश्यः स्वजनैर्दाराद्यैर्निष्कृतो गृहात् ।\nतथाप्येतस्य ममता न निवृत्तिं समश्नुते ॥",
+   "hi": "और यह वैश्य पत्नी आदि अपनों द्वारा घर से निकाला गया है, फिर भी इसकी ममता नहीं छूटती।",
+   "en": "And this merchant was driven from his house by his wife and his own people, yet his attachment does not fade."
+  },
+  {
+   "n": 46,
+   "sa": "किमत्र कारणं ब्रूहि ज्ञानिनोरपि नो मनः ।\nमोहेन व्याकुलं जातं महत्येषा हि मूर्खता ॥",
+   "hi": "इसमें क्या कारण है, बताइए; ज्ञानी होते हुए भी हमारा मन मोह से व्याकुल हो गया है; यह बड़ी मूर्खता है।\"",
+   "en": "What is the reason? Tell us; though we know better, our minds are troubled by attachment; this is great folly.\""
+  },
+  {
+   "n": 47,
+   "sa": "महामाया जगद्धात्री शक्तिरूपा सनातनी ।\nसा मोहयति सर्वेषां समाकृष्य मनांसि वै ॥",
+   "hi": "\"जगत को धारण करने वाली, शक्ति-रूपा, सनातनी महामाया, वह सबके मन को खींचकर मोहित करती है।",
+   "en": "\"Mahamaya, sustainer of the world, eternal, whose form is power, draws away the minds of all and bewilders them.",
+   "speaker_sa": "ऋषिरुवाच",
+   "speaker_hi": "ऋषि ने कहा",
+   "speaker_en": "The sage said"
+  },
+  {
+   "n": 48,
+   "sa": "ब्रह्मादयः सुराः सर्वे यन्मायामोहिताः प्रभो ।\nन जानन्ति परं तत्त्वं मनुष्याणां च का कथा ॥",
+   "hi": "हे प्रभु, जिनकी माया से मोहित ब्रह्मा आदि सब देवता परम तत्त्व को नहीं जानते, तो मनुष्यों की क्या बात?",
+   "en": "Lord, Brahma and all the gods, bewildered by her illusion, do not know the highest truth; what then of humans?"
+  },
+  {
+   "n": 49,
+   "sa": "सा सृजत्यखिलं विश्वं सैव पालयतीति च ।\nसैव संहरते काले त्रिगुणा परमेश्वरी ॥",
+   "hi": "वही सारे विश्व की सृष्टि करती है, वही पालन करती है, और वही त्रिगुणमयी परमेश्वरी समय पर संहार करती है।",
+   "en": "She creates the whole universe, she sustains it, and she, the supreme Goddess made of the three qualities, destroys it in time."
+  },
+  {
+   "n": 50,
+   "sa": "यस्योपरि प्रसन्ना सा वरदा कामरूपिणी ।\nस एव मोहमत्येति नान्यथा नृपसत्तम ॥",
+   "hi": "हे राजश्रेष्ठ, वर देने वाली, इच्छानुसार रूप धारण करने वाली वह जिस पर प्रसन्न होती है, वही मोह को पार करता है, अन्यथा नहीं।\"",
+   "en": "Best of kings, only one with whom she, the giver of boons who takes any form she wishes, is pleased can pass beyond delusion, and no other.\""
+  },
+  {
+   "n": 51,
+   "sa": "का सा देवी महामाया या च मोहयतेऽखिलान् ।\nकथं जाता च सा देवी कृपया वद मे मुने ॥",
+   "hi": "\"हे मुनि, सबको मोहित करने वाली वह महामाया देवी कौन है, और वह देवी कैसे उत्पन्न हुई? कृपा करके मुझे बताइए।\"",
+   "en": "\"Sage, who is this goddess Mahamaya who bewilders all, and how did she come to be? Please tell me.\"",
+   "speaker_sa": "राजोवाच",
+   "speaker_hi": "राजा ने कहा",
+   "speaker_en": "The king said"
+  },
+  {
+   "n": 52,
+   "sa": "जगत्येकार्णवे जाते शेषमास्तीर्य योगराट् ।\nयोगनिद्रामुपाश्रित्य यदा सुष्वाप केशवः ॥",
+   "hi": "\"जब जगत एक समुद्र हो गया था, और योगेश्वर केशव शेष को बिछाकर योगनिद्रा का आश्रय लेकर सोए थे,",
+   "en": "\"When the world had become a single ocean, and Keshava, lord of yoga, lay asleep on Shesha, sunk in yogic sleep,",
+   "speaker_sa": "ऋषिरुवाच",
+   "speaker_hi": "ऋषि ने कहा",
+   "speaker_en": "The sage said"
+  },
+  {
+   "n": 53,
+   "sa": "तदा द्वावसुरौ जातौ विष्णोः कर्णमलेन वै ।\nमधुकैटभनामानौ विख्यातौ पृथिवीतले ॥",
+   "hi": "तब विष्णु के कान के मैल से दो असुर उत्पन्न हुए, जो पृथ्वी पर मधु और कैटभ नाम से प्रसिद्ध हैं,",
+   "en": "then from the wax of Vishnu's ears two demons were born, famed on earth as Madhu and Kaitabha,"
+  },
+  {
+   "n": 54,
+   "sa": "प्रलयार्कप्रभौ घोरौ महाकायौ महाहनू ।\nदंष्ट्राकरालवदनौ भक्षयन्तौ जगन्ति वा ॥",
+   "hi": "प्रलय के सूर्य जैसी प्रभा वाले, घोर, विशाल शरीर और बड़े जबड़े वाले, दाढ़ों से विकराल मुख वाले, मानो जगत को खा जाने वाले।",
+   "en": "blazing like the sun at the end of time, terrible, huge-bodied and great-jawed, their faces hideous with fangs, as if to devour the worlds."
+  },
+  {
+   "n": 55,
+   "sa": "तौ दृष्ट्वा भगवन्नाभिपङ्कजे कमलासनम् ।\nहननायोद्यतावास्तां कस्त्वं भोरिति वादिनौ ॥",
+   "hi": "भगवान की नाभि-कमल में कमलासन (ब्रह्मा) को देखकर वे \"तुम कौन हो?\" कहते हुए (उन्हें) मारने को तैयार हुए।",
+   "en": "Seeing Brahma, seated on the lotus that grew from the Lord's navel, they made ready to kill him, crying, \"Who are you?\""
+  },
+  {
+   "n": 56,
+   "sa": "समालोक्य तु तौ दैत्यौ सुरज्येष्ठो जनार्दनम् ।\nशयानं च पयोम्भोधौ तुष्टाव परमेश्वरीम् ॥",
+   "hi": "उन दैत्यों को देखकर और जनार्दन को क्षीर-सागर में सोते देखकर देवताओं में ज्येष्ठ (ब्रह्मा) ने परमेश्वरी की स्तुति की।",
+   "en": "Seeing those demons, and Janardana asleep on the ocean of milk, Brahma, eldest of the gods, praised the supreme Goddess."
+  },
+  {
+   "n": 57,
+   "sa": "रक्ष रक्ष महामाये शरणागतवत्सले ।\nएताभ्यां घोररूपाभ्यां दैत्याभ्यां जगदम्बिके ॥",
+   "hi": "\"हे महामाये, हे शरणागतों पर स्नेह करने वाली, हे जगदंबिके, इन घोर रूप वाले दैत्यों से रक्षा करो, रक्षा करो।",
+   "en": "\"Mahamaya, tender to those who seek refuge, Mother of the world, protect me, protect me from these terrible demons.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 58,
+   "sa": "प्रणमामि महामायां योगनिद्रामुमां सतीम् ।\nकालरात्रिं महारात्रिं मोहरात्रिं परात्पराम् ॥",
+   "hi": "मैं महामाया, योगनिद्रा, उमा, सती, कालरात्रि, महारात्रि, मोहरात्रि, परात्परा को प्रणाम करता हूँ,",
+   "en": "I bow to Mahamaya, to Yoganidra, to Uma, to Sati, to the Night of Time, the Great Night, the Night of Delusion, higher than the highest,"
+  },
+  {
+   "n": 59,
+   "sa": "त्रिदेवजननीं नित्यां भक्ताभीष्टफलप्रदाम् ।\nपालिनीं सर्वदेवानां करुणावरुणालयाम् ॥",
+   "hi": "तीनों देवों की जननी, नित्या, भक्तों को मनचाहा फल देने वाली, सब देवताओं का पालन करने वाली, करुणा की सागर (को)।",
+   "en": "mother of the three gods, eternal, granting devotees their wishes, protector of all the gods, an ocean of compassion."
+  },
+  {
+   "n": 60,
+   "sa": "त्वत्प्रभावादहं ब्रह्मा माधवो गिरिजापतिः ।\nसृजत्यवति संसारं काले संहरतीति च ॥",
+   "hi": "आपके प्रभाव से मैं ब्रह्मा, माधव और गिरिजापति संसार की सृष्टि, रक्षा और समय पर संहार करते हैं।",
+   "en": "By your power I, Brahma, and Madhava and the lord of Girija create the world, protect it and in time destroy it."
+  },
+  {
+   "n": 61,
+   "sa": "त्वं स्वाहा त्वं स्वधा त्वं ह्रीस्त्वं बुद्धिर्विमला मता ।\nतुष्टिः पुष्टिस्त्वमेवाम्ब शान्तिः क्षान्तिः क्षुधा दया ॥",
+   "hi": "आप स्वाहा, आप स्वधा, आप ह्री (लज्जा), आप निर्मल बुद्धि मानी गई हैं; हे अंबे, आप ही तुष्टि, पुष्टि, शांति, क्षमा, क्षुधा और दया हैं।",
+   "en": "You are svaha, you are svadha, you are modesty, you are held to be pure understanding; Mother, you are contentment, nourishment, peace, forbearance, hunger and compassion."
+  },
+  {
+   "n": 62,
+   "sa": "विष्णुमाया त्वमेवाम्ब त्वमेव चेतना मता ।\nत्वं शक्तिः परमा प्रोक्ता लज्जा तृष्णा त्वमेव च ॥",
+   "hi": "हे अंबे, आप ही विष्णुमाया हैं, आप ही चेतना मानी गई हैं; आप परम शक्ति कही गई हैं, आप ही लज्जा और तृष्णा हैं।",
+   "en": "Mother, you are Vishnu's power of illusion, you are held to be consciousness; you are called the supreme power, you are shame and you are thirst."
+  },
+  {
+   "n": 63,
+   "sa": "भ्रान्तिस्त्वं स्मृतिरूपा त्वं मातृरूपेण संस्थिता ।\nत्वं लक्ष्मीर्भवने पुंसां पुण्याचारप्रवर्तिनाम् ॥",
+   "hi": "आप भ्रांति हैं, आप स्मृति-रूपा हैं, आप माता के रूप में स्थित हैं; आप पुण्य-आचरण करने वाले पुरुषों के घर में लक्ष्मी हैं।",
+   "en": "You are delusion, you are memory, you dwell in the form of the mother; you are Lakshmi in the homes of those who do good."
+  },
+  {
+   "n": 64,
+   "sa": "त्वं जातिस्त्वं मता वृत्तिर्व्याप्तिरूपा त्वमेव हि ।\nत्वमेव चित्तिरूपेण व्याप्य कृत्स्नं प्रतिष्ठिता ॥",
+   "hi": "आप जाति हैं, आप वृत्ति मानी गई हैं, आप ही व्याप्ति-रूपा हैं; आप ही चेतना के रूप में सबको व्याप्त करके स्थित हैं।",
+   "en": "You are birth, you are held to be livelihood, you are all-pervasiveness; you pervade everything in the form of consciousness and abide in it."
+  },
+  {
+   "n": 65,
+   "sa": "सा त्वमेतौ दुराधर्षावसुरौ मोहयाम्बिके ।\nप्रबोधय जगद्योने नारायणमजं विभुम् ॥",
+   "hi": "हे अंबिके, वह आप इन दुर्जेय असुरों को मोहित करें; हे जगत की योनि, अजन्मा, व्यापक नारायण को जगाएँ।\"",
+   "en": "Mother, bewilder these invincible demons; womb of the world, awaken Narayana, the unborn, the all-pervading.\""
+  },
+  {
+   "n": 66,
+   "sa": "ब्रह्मणा प्रार्थिता सेयं मधुकैटभनाशने ।\nमहाविद्या जगद्धात्री सर्वविद्याधिदेवता ॥",
+   "hi": "\"हे राजन्, मधु-कैटभ के नाश के लिए ब्रह्मा द्वारा प्रार्थना की गई यह महाविद्या, जगद्धात्री, सब विद्याओं की अधिदेवता,",
+   "en": "\"King, entreated by Brahma to destroy Madhu and Kaitabha, she who is the great knowledge, sustainer of the world, presiding goddess of all learning,",
+   "speaker_sa": "ऋषिरुवाच",
+   "speaker_hi": "ऋषि ने कहा",
+   "speaker_en": "The sage said"
+  },
+  {
+   "n": 67,
+   "sa": "द्वादश्यां फाल्गुनस्यैव शुक्लायां समभून्नृप ।\nमहाकालीति विख्याता शक्तिस्त्रैलोक्यमोहिनी ॥",
+   "hi": "फाल्गुन शुक्ल द्वादशी को तीनों लोकों को मोहित करने वाली शक्ति महाकाली नाम से प्रसिद्ध होकर प्रकट हुईं।",
+   "en": "appeared on the twelfth day of the bright half of Phalguna, the power that bewilders the three worlds, famed as Mahakali."
+  },
+  {
+   "n": 68,
+   "sa": "ततोऽभवद्वियद्वाणी मा भैषीः कमलासन ।\nकण्टकं नाशयाम्यद्य हत्वाजौ मधुकैटभौ ॥",
+   "hi": "तब आकाशवाणी हुई: 'हे कमलासन, मत डरो; आज युद्ध में मधु-कैटभ को मारकर (यह) काँटा नष्ट करती हूँ।'",
+   "en": "Then a voice spoke from the sky: 'Lotus-seated one, do not fear; today I will remove this thorn by slaying Madhu and Kaitabha in battle.'"
+  },
+  {
+   "n": 69,
+   "sa": "इत्युक्त्वा सा महामाया नेत्रवक्त्रादितो हरेः ।\nनिर्गम्य दर्शने तस्थौ ब्रह्मणोऽव्यक्तजन्मनः ॥",
+   "hi": "ऐसा कहकर वह महामाया हरि के नेत्र, मुख आदि से निकलकर अव्यक्त से जन्मे ब्रह्मा के सामने खड़ी हुईं।",
+   "en": "Saying this, Mahamaya came forth from Hari's eyes, mouth and other parts and stood before Brahma, born of the unmanifest."
+  },
+  {
+   "n": 70,
+   "sa": "उत्तस्थौ च हृषीकेशो देवदेवो जनार्दनः ।\nस ददर्श पुरो दैत्यौ मधुकैटभसंज्ञकौ ॥",
+   "hi": "और देवों के देव हृषीकेश जनार्दन उठे; उन्होंने सामने मधु और कैटभ नाम के दैत्यों को देखा।",
+   "en": "And Hrishikesha, Janardana, God of gods, arose; he saw before him the demons named Madhu and Kaitabha."
+  },
+  {
+   "n": 71,
+   "sa": "ताभ्यां प्रववृत्ते युद्धं विष्णोरतुलतेजसः ।\nपञ्चवर्षसहस्राणि बाहुयुद्धमभूत्तदा ॥",
+   "hi": "उनके साथ अतुल तेज वाले विष्णु का युद्ध हुआ; तब पाँच हज़ार वर्ष बाहु-युद्ध हुआ।",
+   "en": "Vishnu of matchless power fought with them; their hand-to-hand combat lasted five thousand years."
+  },
+  {
+   "n": 72,
+   "sa": "महामायाप्रभावेण मोहितौ दानवोत्तमौ ।\nजजल्पतू रमाकान्तं गृहाण वरमीप्सितम् ॥",
+   "hi": "महामाया के प्रभाव से मोहित उन श्रेष्ठ दानवों ने लक्ष्मीपति से कहा: 'मनचाहा वर माँगो।'",
+   "en": "Bewildered by the power of Mahamaya, those great demons said to the husband of Lakshmi: 'Ask for any boon you wish.'"
+  },
+  {
+   "n": 73,
+   "sa": "मयि प्रसन्नौ यदि वां दीयतामेष मे वरः ।\nमम वध्यावुभौ नान्यं युवाभ्यां प्रार्थये वरम् ॥",
+   "hi": "'यदि तुम मुझ पर प्रसन्न हो, तो मुझे यह वर दो: तुम दोनों मेरे द्वारा वध्य हो; मैं तुमसे दूसरा वर नहीं माँगता।'",
+   "en": "'If you are pleased with me, grant me this boon: that you both be slain by me; I ask no other boon of you.'",
+   "speaker_sa": "नारायण उवाच",
+   "speaker_hi": "नारायण ने कहा",
+   "speaker_en": "Narayana said"
+  },
+  {
+   "n": 74,
+   "sa": "एकार्णवां महीं दृष्ट्वा प्रोचतुः केशवं वचः ।\nआवां जहि न यत्रासौ धरणी पयसाप्लुता ॥",
+   "hi": "\"पृथ्वी को एक समुद्र (बनी) देखकर उन्होंने केशव से कहा: 'हमें (वहाँ) मारो जहाँ यह पृथ्वी जल से डूबी न हो।'",
+   "en": "\"Seeing the earth covered by a single ocean, they said to Keshava: 'Kill us where the earth is not flooded by water.'",
+   "speaker_sa": "ऋषिरुवाच",
+   "speaker_hi": "ऋषि ने कहा",
+   "speaker_en": "The sage said"
+  },
+  {
+   "n": 75,
+   "sa": "तथास्तु प्रोच्य भगवांश्चक्रमुत्थाप्य सूज्ज्वलम् ।\nचिच्छेद शिरसी कृत्वा स्वकीयजघने तयोः ॥",
+   "hi": "'ऐसा ही हो' कहकर भगवान ने अत्यंत उज्ज्वल चक्र उठाकर, उनके सिरों को अपनी जाँघ पर रखकर काट डाला।",
+   "en": "Saying 'So be it', the Lord raised his blazing discus and, placing their heads upon his own thigh, cut them off."
+  },
+  {
+   "n": 76,
+   "sa": "एवं ते कथितो राजन् कालिकायाः समुद्भवः ।\nमहालक्ष्म्यास्तथोत्पत्तिं निशामय महामते ॥",
+   "hi": "हे राजन्, इस प्रकार तुमसे कालिका की उत्पत्ति कही; हे महामति, अब महालक्ष्मी की उत्पत्ति सुनो।",
+   "en": "King, thus I have told you of the appearance of Kalika; now, wise one, hear of the appearance of Mahalakshmi."
+  },
+  {
+   "n": 77,
+   "sa": "निर्विकारापि साकारा निराकारापि देव्युमा ।\nदेवानां तापनाशार्थं प्रादुरासीद्युगे युगे ॥",
+   "hi": "विकार-रहित होते हुए भी साकार, और निराकार होते हुए भी देवी उमा देवताओं के कष्ट के नाश के लिए युग-युग में प्रकट होती हैं।",
+   "en": "Though changeless, yet with form, and though formless, the goddess Uma appears age after age to end the sufferings of the gods."
+  },
+  {
+   "n": 78,
+   "sa": "यदिच्छावैभवं सर्वं तस्या देहग्रहः स्मृतः ।\nलीलया सापि भक्तानां गुणवर्णनहेतवे ॥",
+   "hi": "उनकी इच्छा का वैभव ही उनका देह-धारण माना गया है; वह भी (वे) भक्तों द्वारा गुणों के वर्णन के लिए लीला से (करती हैं)।\"",
+   "en": "Her taking a body is held to be nothing but the splendour of her will; and she does it in play, so that her devotees may sing her qualities.\""
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

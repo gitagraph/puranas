@@ -1,0 +1,426 @@
+{
+ "chapter": 47,
+ "title_sa": "धूम्रलोचनचण्डमुण्डरक्तबीजवधः",
+ "title_hi": "धूम्रलोचन, चंड-मुंड और रक्तबीज का वध",
+ "title_en": "The Slaying of Dhumralochana, Chanda, Munda and Raktabija",
+ "summary_hi": "शुंभ और निशुंभ से पीड़ित देवताओं ने हिमालय पर जाकर देवी की स्तुति की, जिसमें काली, तारा, छिन्नमस्ता, श्रीविद्या, भुवनेश्वरी, भैरवी, बगलामुखी, धूमावती, त्रिपुरसुंदरी और मातंगी को नमस्कार है। तब गौरी के शरीर-कोश से कौशिकी (मातंगी) प्रकट हुईं। उनके रूप पर मोहित चंड और मुंड ने शुंभ से उनका वर्णन किया; शुंभ ने दूत सुग्रीव से विवाह का प्रस्ताव भेजा, और देवी ने कहा कि वे उसी से विवाह करेंगी जो उन्हें युद्ध में जीते। धूम्रलोचन को देवी ने हुंकार से जला दिया, इसलिए वे धूमावती कहलाईं। फिर उन्होंने चंड, मुंड और रक्तबीज को भी मारा; शत्रु होकर भी वे असुर अंत में परम लोक को गए।",
+ "summary_en": "Tormented by Shumbha and Nishumbha, the gods went to the Himalaya and praised the Goddess, saluting her as Kali, Tara, Chinnamasta, Shrividya, Bhuvaneshvari, Bhairavi, Bagalamukhi, Dhumavati, Tripurasundari and Matangi. Then from the sheath of Gauri's body came forth Kaushiki, also called Matangi. Chanda and Munda, entranced by her beauty, described her to Shumbha; Shumbha sent the messenger Sugriva with an offer of marriage, and the Goddess replied that she would marry only one who defeated her in battle. She burned Dhumralochana with a single \"hum\", and so she is called Dhumavati. Then she slew Chanda, Munda and Raktabija as well; though they were her enemies, those demons in the end reached the highest world.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "आसीच्छुम्भासुरो दैत्यो निशुम्भश्च प्रतापवान् ।\nत्रैलोक्यमोजसाक्रान्तं भ्रातृभ्यां सचराचरम् ॥",
+   "hi": "शुंभासुर नाम का दैत्य और प्रतापी निशुंभ थे; उन दोनों भाइयों ने बल से चर-अचर सहित तीनों लोकों को दबा लिया।",
+   "en": "There was a demon named Shumbha and the mighty Nishumbha; those two brothers overpowered the three worlds with all that moves and does not move.",
+   "speaker_sa": "ऋषिरुवाच",
+   "speaker_hi": "ऋषि ने कहा",
+   "speaker_en": "The sage said"
+  },
+  {
+   "n": 2,
+   "sa": "ताभ्यां प्रपीडिता देवा हिमवन्तं समाययुः ।\nजननीं सर्वभूतानां कामदात्रीं ववन्दिरे ॥",
+   "hi": "उनसे पीड़ित देवता हिमवान पर आए, और सब प्राणियों की जननी, कामनाएँ पूरी करने वाली (देवी) को प्रणाम किया।",
+   "en": "Tormented by them, the gods came to the Himalaya and bowed to the mother of all beings, the fulfiller of desires."
+  },
+  {
+   "n": 3,
+   "sa": "जय दुर्गे महेशानि जयात्मीयजनप्रिये ।\nत्रैलोक्यत्राणकारिण्यै शिवायै ते नमो नमः ॥",
+   "hi": "\"हे दुर्गे, हे महेशानि, जय हो; हे अपने जनों से प्रेम करने वाली, जय हो; तीनों लोकों की रक्षा करने वाली तुम शिवा को बार-बार नमस्कार।",
+   "en": "\"Victory to you, Durga, great queen; victory to you who love your own; to you, Shiva, protector of the three worlds, salutations again and again.",
+   "speaker_sa": "देवा ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 4,
+   "sa": "नमो मुक्तिप्रदायिन्यै पराम्बायै नमो नमः ।\nनमः समस्तसंसारोत्पत्तिस्थित्यन्तकारिके ॥",
+   "hi": "मुक्ति देने वाली को नमस्कार, पराम्बा को बार-बार नमस्कार; हे समस्त संसार की उत्पत्ति, स्थिति और अंत करने वाली, नमस्कार।",
+   "en": "Salutations to the giver of liberation, salutations again and again to the supreme Mother; salutations to you who bring about the creation, sustenance and end of the whole world."
+  },
+  {
+   "n": 5,
+   "sa": "कालिकारूपसम्पन्ने नमस्ताराकृते नमः ।\nछिन्नमस्तास्वरूपायै श्रीविद्यायै नमोऽस्तु ते ॥",
+   "hi": "हे कालिका-रूप वाली, नमस्कार; हे तारा-रूप वाली, नमस्कार; छिन्नमस्ता-स्वरूप वाली, श्रीविद्या, तुम्हें नमस्कार।",
+   "en": "Salutations to you in the form of Kalika; salutations to you in the form of Tara; salutations to you, Chinnamasta in form, Shrividya."
+  },
+  {
+   "n": 6,
+   "sa": "भुवनेशि नमस्तुभ्यं नमस्ते भैरवाकृते ।\nनमोऽस्तु बगलामुख्यै धूमावत्यै नमो नमः ॥",
+   "hi": "हे भुवनेशी, तुम्हें नमस्कार; हे भैरव-आकृति वाली, नमस्कार; बगलामुखी को नमस्कार, धूमावती को बार-बार नमस्कार।",
+   "en": "Bhuvaneshi, salutations to you; salutations to you in Bhairavi's form; salutations to Bagalamukhi, and to Dhumavati again and again."
+  },
+  {
+   "n": 7,
+   "sa": "नमस्त्रिपुरसुन्दर्य्यै मातङ्गयै ते नमो नमः ।\nअजितायै नमस्तुभ्यं विजयायै नमो नमः ॥",
+   "hi": "त्रिपुरसुंदरी को नमस्कार, मातंगी तुम्हें बार-बार नमस्कार; अजिता तुम्हें नमस्कार, विजया को बार-बार नमस्कार।",
+   "en": "Salutations to Tripurasundari, to you, Matangi, again and again; salutations to you, Ajita, and to Vijaya again and again."
+  },
+  {
+   "n": 8,
+   "sa": "जयायै मङ्गलायै ते विलासिन्यै नमो नमः ।\nदोग्ध्रीरूपे नमस्तुभ्यं नमो घोराकृतेऽस्तु ते ॥",
+   "hi": "जया, मंगला, विलासिनी तुम्हें बार-बार नमस्कार; हे दोग्ध्री-रूपा, तुम्हें नमस्कार; हे घोर आकृति वाली, तुम्हें नमस्कार।",
+   "en": "Salutations again and again to you, Jaya, Mangala, Vilasini; salutations to you in the form of the bountiful cow; salutations to you of terrible form."
+  },
+  {
+   "n": 9,
+   "sa": "नमोऽपराजिताकारे नित्याकारे नमो नमः ।\nशरणागतपालिन्यै रुद्राण्यै ते नमो नमः ॥",
+   "hi": "हे अपराजिता-आकार वाली, नमस्कार; हे नित्य आकार वाली, बार-बार नमस्कार; शरणागतों की रक्षा करने वाली रुद्राणी तुम्हें बार-बार नमस्कार।",
+   "en": "Salutations to you, unconquered in form, salutations again and again to you of eternal form; salutations again and again to you, Rudrani, protector of those who seek refuge."
+  },
+  {
+   "n": 10,
+   "sa": "नमो वेदान्तवेद्यायै नमस्ते परमात्मने ।\nअनन्तकोटिब्रह्माण्डनायिकायै नमो नमः ॥",
+   "hi": "वेदांत से जानी जाने वाली को नमस्कार, तुम परमात्मा को नमस्कार; अनंत करोड़ ब्रह्मांडों की नायिका को बार-बार नमस्कार।\"",
+   "en": "Salutations to her who is known through the Vedanta, salutations to you, the supreme Self; salutations again and again to the sovereign of countless millions of cosmic eggs.\""
+  },
+  {
+   "n": 11,
+   "sa": "इति देवैः स्तुता गौरी प्रसन्ना वरदा शिवा ।\nप्रोवाच त्रिदशान्सर्वान्युष्माभिः स्तूयतेऽत्र का ॥",
+   "hi": "देवताओं द्वारा ऐसी स्तुति पाकर प्रसन्न, वर देने वाली शिवा गौरी ने सब देवताओं से कहा: \"तुम यहाँ किसकी स्तुति कर रहे हो?\"",
+   "en": "Praised thus by the gods, Gauri, the auspicious giver of boons, was pleased and said to all the gods: \"Whom are you praising here?\""
+  },
+  {
+   "n": 12,
+   "sa": "ततो गौरीतनोरेका प्रादुरासीत्कुमारिका ।\nसोवाच मिषतां तेषां शिवशक्तिं परादरात् ॥",
+   "hi": "तब गौरी के शरीर से एक कुमारी प्रकट हुई; उनके देखते-देखते उसने शिव की शक्ति (गौरी) से बड़े आदर से कहा:",
+   "en": "Then a maiden emerged from Gauri's body; as they watched, she said to Shiva's power, Gauri, with great reverence:"
+  },
+  {
+   "n": 13,
+   "sa": "स्तोत्रं मे क्रियते मातः समस्तैः स्वर्गवासिभिः ।\nनिशुम्भशुम्भदैत्याभ्यां प्रबलाभ्यां प्रपीडितैः ॥",
+   "hi": "\"हे माता, निशुंभ और शुंभ, इन प्रबल दैत्यों से पीड़ित सब स्वर्गवासी मेरी स्तुति कर रहे हैं।\"",
+   "en": "\"Mother, all the dwellers of heaven, tormented by the mighty demons Nishumbha and Shumbha, are praising me.\""
+  },
+  {
+   "n": 14,
+   "sa": "शरीरकोशाद्यत्तस्या निर्गता तेन कौशिकी ।\nनाम्ना सा गीयते साक्षाच्छुम्भासुरनिबर्हिणी ॥",
+   "hi": "क्योंकि वह उसके शरीर-कोश से निकली, इसलिए वह कौशिकी नाम से गाई जाती है, जो साक्षात शुंभासुर का नाश करने वाली है।",
+   "en": "Because she emerged from the sheath, kosha, of Gauri's body, she is sung of as Kaushiki, the very destroyer of the demon Shumbha."
+  },
+  {
+   "n": 15,
+   "sa": "चैवोग्रतारिका प्रोक्ता महोग्रतारिकापि च ।\nप्रादुर्भूता यतः सा वै मातङ्गीत्युच्यते भुवि ॥",
+   "hi": "वह उग्रतारिका और महोग्रतारिका भी कही गई है; क्योंकि वह (मातंग-भाव से) प्रकट हुई, इसलिए पृथ्वी पर मातंगी कहलाती है।",
+   "en": "She is also called Ugratarika and Mahograratarika; and because of the way she appeared, she is called Matangi on earth."
+  },
+  {
+   "n": 16,
+   "sa": "बभाषे निखिलान्देवान्यूयं तिष्ठत निर्भयाः ।\nकार्यं वः साधयिष्यामि स्वतन्त्राहं विनाश्रयम् ॥",
+   "hi": "(उसने) सब देवताओं से कहा: \"तुम निर्भय रहो; मैं स्वतंत्र, बिना (किसी) आश्रय के, तुम्हारा कार्य सिद्ध करूँगी।\"",
+   "en": "She said to all the gods: \"Stay free of fear; I, depending on no one, will accomplish your task by myself.\""
+  },
+  {
+   "n": 17,
+   "sa": "इत्युक्त्वा सा तदा देवी तरसान्तर्हिताभवत् ।\nचण्डमुण्डौ तु तां देवीमद्राष्टां सेवकौ तयोः ॥",
+   "hi": "ऐसा कहकर वह देवी तब शीघ्र अंतर्धान हो गई; उन दोनों (शुंभ-निशुंभ) के सेवक चंड और मुंड ने उस देवी को देखा।",
+   "en": "Saying this, the Goddess quickly vanished; but Chanda and Munda, servants of the two demons, saw her."
+  },
+  {
+   "n": 18,
+   "sa": "दृष्ट्वा मनोहरं तस्या रूपं नेत्रसुखावहम् ।\nपेततुस्तौ धरामध्ये नष्टसंज्ञौ विमोहितौ ॥",
+   "hi": "उसका आँखों को सुख देने वाला मनोहर रूप देखकर वे दोनों मोहित और बेहोश होकर पृथ्वी पर गिर पड़े।",
+   "en": "Seeing her lovely form, a delight to the eyes, the two were entranced and fell senseless to the ground."
+  },
+  {
+   "n": 19,
+   "sa": "गत्वा व्याजह्रतुः सर्वं राज्ञे वृत्तान्तमादितः ।\nदृष्टा काचिन्मयापूर्वा नारी राजन्मनोहरा ॥",
+   "hi": "जाकर (उन्होंने) राजा से आरंभ से सारा वृत्तांत कहा: \"हे राजन्, मैंने एक अपूर्व, मनोहर नारी देखी है,",
+   "en": "Going to their king, they told him the whole story from the beginning: \"King, we have seen a woman of unheard-of loveliness,"
+  },
+  {
+   "n": 20,
+   "sa": "हिमवच्छिखरे रम्ये संस्थिता सिंहवाहिनी ।\nसमन्ताद्देवकन्याभिः सेविता बद्धपाणिभिः ॥",
+   "hi": "सुंदर हिमालय के शिखर पर बैठी, सिंह पर सवार, सब ओर हाथ जोड़े देव-कन्याओं से सेवित।",
+   "en": "seated on the lovely summit of the Himalaya, riding a lion, attended on every side by divine maidens with folded hands."
+  },
+  {
+   "n": 21,
+   "sa": "कुरुते पादसंवाहं काचित्संस्कुरुते कचान् ।\nपाणिसंवाहनं काचित्काचिन्नेत्राञ्जनं न्यधात् ॥",
+   "hi": "कोई (उसके) पैर दबाती है, कोई बाल सँवारती है, कोई हाथ दबाती है, किसी ने आँखों में अंजन लगाया,",
+   "en": "One presses her feet, one arranges her hair, one rubs her hands, one has applied collyrium to her eyes,"
+  },
+  {
+   "n": 22,
+   "sa": "काचिद् गृहीत्वा हस्तेनादर्शं दर्शयते मुखम् ।\nनागवल्लीं ददात्येका लवङ्गैलादिसंयुताम् ॥",
+   "hi": "कोई हाथ में दर्पण लेकर (उसे) मुख दिखाती है, एक लौंग, इलायची आदि से युक्त पान देती है,",
+   "en": "one holds up a mirror to show her her face, one offers her betel with cloves, cardamom and the like,"
+  },
+  {
+   "n": 23,
+   "sa": "पतद्ग्रहं करे कृत्वा स्थिता काचित्सखी पुरः ।\nभूषयत्यखिलाङ्गानि काचिद्भूषाम्बरादिभिः ॥",
+   "hi": "कोई सखी हाथ में पीकदान लेकर सामने खड़ी है, कोई आभूषण और वस्त्र आदि से सब अंगों को सजाती है।",
+   "en": "one companion stands before her holding a spittoon, another adorns her whole body with ornaments and garments."
+  },
+  {
+   "n": 24,
+   "sa": "कदलीस्तम्भजङ्घोरुः कीरनासाहिदोर्लता ।\nरणन्मञ्जीरचरणा रम्यमेखलया युता ॥",
+   "hi": "केले के तने जैसी जंघाएँ और जाँघें, तोते जैसी नाक, साँप जैसी भुजाएँ, बजते नूपुरों वाले चरण, सुंदर करधनी से युक्त,",
+   "en": "Her legs are like plantain stems, her nose like a parrot's beak, her arms supple as serpents, her feet ringing with anklets, and she wears a lovely girdle;"
+  },
+  {
+   "n": 25,
+   "sa": "लसत्कस्तूरिकामोदमुक्ताहारचलस्तनी ।\nग्रैवेयकलसद्ग्रीवा ललन्ती दाममण्डिता ॥",
+   "hi": "कस्तूरी की सुगंध से महकते मोतियों के हार से हिलते वक्ष, गले के हार से शोभित गर्दन, मालाओं से सजी,",
+   "en": "her breast, fragrant with musk, sways with a pearl necklace, her neck shines with a collar, and she is decked with garlands;"
+  },
+  {
+   "n": 26,
+   "sa": "अर्धचन्द्रधरा देवी मणिकुण्डलधारिणी ।\nरम्यवेणिर्विशालाक्षी लोचनत्रयभूषिता ॥",
+   "hi": "अर्धचंद्र धारण किए, मणियों के कुंडल पहने, सुंदर वेणी, बड़ी आँखों वाली, तीन नेत्रों से सुशोभित,",
+   "en": "she bears a crescent moon and wears jewelled earrings; her braid is lovely, her eyes wide, and she is graced with a third eye;"
+  },
+  {
+   "n": 27,
+   "sa": "साक्षरा मालिकोपेता पाणिराजितकङ्कणा ।\nस्वर्णोर्मिकाङ्गुलिर्भ्राजत्पारिहार्यलसत्करा ॥",
+   "hi": "अक्षमाला से युक्त, हाथों में कंगन से शोभित, उँगलियों में सोने की अँगूठियाँ, चमकते बाजूबंदों से सुशोभित हाथ,",
+   "en": "she holds a rosary, her wrists shine with bracelets, gold rings adorn her fingers and gleaming bangles her arms;"
+  },
+  {
+   "n": 28,
+   "sa": "शुभ्रवस्त्रावृता गौरी पद्मासनविराजिता ।\nकाश्मीरबिन्दुतिलका चन्द्रालङ्कृतमस्तका ॥",
+   "hi": "श्वेत वस्त्र से ढकी, गोरी, पद्मासन में विराजमान, केसर की बिंदी का तिलक, चंद्रमा से अलंकृत मस्तक,",
+   "en": "clad in white, fair, seated in the lotus posture, a dot of saffron on her brow and the moon adorning her head;"
+  },
+  {
+   "n": 29,
+   "sa": "तडिद्द्युतिर्महामूल्याम्बरचोलोन्नमत्कुचा ।\nभुजैरष्टाभिरुत्तुङ्गैर्धारयन्ती वरायुधान् ॥",
+   "hi": "बिजली जैसी कांति वाली, बहुमूल्य वस्त्र की चोली से उन्नत वक्ष, आठ ऊँची भुजाओं में श्रेष्ठ आयुध धारण किए।",
+   "en": "bright as lightning, her breast raised beneath a bodice of costly cloth, she holds fine weapons in her eight lofty arms."
+  },
+  {
+   "n": 30,
+   "sa": "तादृशी नासुरी नागी न गन्धर्वी न दानवी ।\nविद्यते त्रिषु लोकेषु यादृशी सा मनोरमा ॥",
+   "hi": "तीनों लोकों में न कोई असुरी, न नागिनी, न गंधर्वी, न दानवी वैसी है, जैसी वह मनोरमा है।",
+   "en": "In all three worlds there is no asura woman, no serpent maiden, no gandharvi, no danavi as lovely as she."
+  },
+  {
+   "n": 31,
+   "sa": "तस्मात्सम्भोगयोग्यत्वं तस्यास्त्वय्येव शोभते ।\nनारीरत्नं यतः सा वै पुंरत्नं च भवान्प्रभो ॥",
+   "hi": "इसलिए उसके संग की योग्यता आप में ही शोभती है, क्योंकि हे प्रभु, वह नारियों में रत्न है और आप पुरुषों में रत्न हैं।\"",
+   "en": "So only you are worthy to be her consort, lord, for she is a jewel among women and you are a jewel among men.\""
+  },
+  {
+   "n": 32,
+   "sa": "इत्युक्तं चण्डमुण्डाभ्यां निशम्य स महासुरः ।\nदूतं सुग्रीवनामानं प्रेषयामास तां प्रति ॥",
+   "hi": "चंड और मुंड का यह कथन सुनकर उस महा-असुर ने सुग्रीव नाम के दूत को उसके पास भेजा:",
+   "en": "Hearing what Chanda and Munda said, the great asura sent a messenger named Sugriva to her:"
+  },
+  {
+   "n": 33,
+   "sa": "गच्छ दूत तुषाराद्रौ तत्रास्ते कापि सुन्दरी ।\nसा नेतव्या प्रयत्नेन कथयित्वा वचो मम ॥",
+   "hi": "\"हे दूत, हिमालय पर जाओ, वहाँ कोई सुंदरी है; मेरा वचन कहकर उसे यत्न से (यहाँ) ले आओ।\"",
+   "en": "\"Messenger, go to the snowy mountain; there is a beautiful woman there; give her my message and bring her here with care.\""
+  },
+  {
+   "n": 34,
+   "sa": "इति विज्ञापितस्तेन सुग्रीवो दानवोत्तमः ।\nगत्वा हिमाचलं प्राह जगदम्बां महेश्वरीम् ॥",
+   "hi": "उसके ऐसा कहने पर दानवों में श्रेष्ठ सुग्रीव ने हिमाचल जाकर जगदंबा महेश्वरी से कहा:",
+   "en": "So instructed, Sugriva, best of the danavas, went to the Himalaya and said to Maheshvari, Mother of the world:"
+  },
+  {
+   "n": 35,
+   "sa": "देवि शुम्भासुरो दैत्यो निशुम्भस्तस्य चानुजः ।\nविख्यातस्त्रिषु लोकेषु महाबलपराक्रमः ॥",
+   "hi": "\"हे देवि, शुंभासुर दैत्य और उसका छोटा भाई निशुंभ, तीनों लोकों में प्रसिद्ध, महाबली और पराक्रमी हैं।",
+   "en": "\"Goddess, the demon Shumbha and his younger brother Nishumbha are famed in the three worlds for their great strength and valour.",
+   "speaker_sa": "दूत उवाच",
+   "speaker_hi": "दूत ने कहा",
+   "speaker_en": "The messenger said"
+  },
+  {
+   "n": 36,
+   "sa": "चारोऽहं प्रेषितस्तेन सन्निधिं ते समागमम् ।\nस यज्जगौ सुरेशानि तत्समाकर्णयाधुना ॥",
+   "hi": "उन्होंने मुझ दूत को तुम्हारे पास भेजा है; हे सुरेशानि, उन्होंने जो कहा, वह अब सुनो:",
+   "en": "He has sent me as his envoy to you; queen of the gods, hear now what he has said:"
+  },
+  {
+   "n": 37,
+   "sa": "इन्द्रादीन्समरे जित्वा तेषां रत्नान्यपाहरम् ।\nदेवभागं स्वयं भुञ्जे यागे दत्तं सुरादिभिः ॥",
+   "hi": "'इंद्र आदि को युद्ध में जीतकर मैंने उनके रत्न छीन लिए; यज्ञ में देवताओं आदि द्वारा दिया गया देवताओं का भाग मैं स्वयं भोगता हूँ।",
+   "en": "\"Having defeated Indra and the others in battle, I have taken their treasures; the share of the sacrifice that gods and others offer to the gods, I enjoy myself."
+  },
+  {
+   "n": 38,
+   "sa": "स्त्रीरत्नं त्वामहं मन्ये सर्वरत्नोपरिस्थितम् ।\nसा त्वं ममानुजं मां वा भजतात्कामजै रसैः ॥",
+   "hi": "तुम्हें मैं सब रत्नों के ऊपर स्थित स्त्री-रत्न मानता हूँ; वह तुम मेरे छोटे भाई या मुझे काम-रस से भजो।'\"",
+   "en": "I regard you as the jewel among women, above all other jewels; so come to me or to my younger brother as a lover.\""
+  },
+  {
+   "n": 39,
+   "sa": "इति दूतोक्तमाकर्ण्य वचनं शुम्भभाषितम् ।\nजगाद सा महामाया भूतेशप्राणवल्लभा ॥",
+   "hi": "दूत द्वारा कहे गए शुंभ के ये वचन सुनकर भूतेश की प्राणप्रिया महामाया ने कहा:",
+   "en": "Hearing Shumbha's words as the messenger spoke them, Mahamaya, the beloved of the lord of beings, replied:"
+  },
+  {
+   "n": 40,
+   "sa": "सत्यं वदसि भो दूत नानृतं किञ्चिदुच्यते ।\nपरं त्वेका कृता पूर्वं प्रतिज्ञा तां निबोध मे ॥",
+   "hi": "\"हे दूत, तुम सत्य कहते हो, कुछ भी असत्य नहीं कहा; परंतु मैंने पहले एक प्रतिज्ञा की है, उसे मुझसे समझो:",
+   "en": "\"Messenger, you speak the truth; you have said nothing false; but I once made a vow; hear it from me:",
+   "speaker_sa": "देव्युवाच",
+   "speaker_hi": "देवी ने कहा",
+   "speaker_en": "The Goddess said"
+  },
+  {
+   "n": 41,
+   "sa": "यो मे दर्पं विधुनुते यो मां जयति सङ्गरे ।\nउत्सहे तमहं कर्तुं पतिं नान्यमिति ध्रुवम् ॥",
+   "hi": "जो मेरे घमंड को मिटाए, जो युद्ध में मुझे जीते, उसी को मैं पति बनाना चाहती हूँ, दूसरे को नहीं, यह निश्चित है।",
+   "en": "whoever humbles my pride, whoever defeats me in battle, him alone will I take as husband and no other; this is certain."
+  },
+  {
+   "n": 42,
+   "sa": "स त्वं कथय शुम्भाय निशुम्भाय वचो मम ।\nयथा युक्तं भवेदेवं विदधातु तथात्र सः ॥",
+   "hi": "इसलिए तुम शुंभ और निशुंभ से मेरा वचन कहो; जो उचित हो, वह वहाँ वैसा ही करे।\"",
+   "en": "So tell Shumbha and Nishumbha what I have said; let him do whatever is fitting.\""
+  },
+  {
+   "n": 43,
+   "sa": "इत्थं देवीवचः श्रुत्वा सुग्रीवो नाम दानवः ।\nराज्ञे विज्ञापयामास गत्वा तत्र सविस्तरम् ॥",
+   "hi": "देवी का यह वचन सुनकर सुग्रीव नाम के दानव ने वहाँ जाकर राजा को विस्तार से बताया।",
+   "en": "Hearing the Goddess's words, the danava named Sugriva went back and told the king everything in detail."
+  },
+  {
+   "n": 44,
+   "sa": "अथ दूतोक्तमाकर्ण्य शुम्भो भैरवशासनः ।\nधूम्राक्षं प्राह सक्रोधः सेनान्यं बलिनां वरम् ॥",
+   "hi": "फिर दूत का कथन सुनकर भयानक आज्ञा वाले शुंभ ने क्रोध से बलवानों में श्रेष्ठ सेनापति धूम्राक्ष से कहा:",
+   "en": "Then, hearing the messenger's report, Shumbha, whose commands were dreadful, said in anger to Dhumraksha, his commander, strongest of the strong:"
+  },
+  {
+   "n": 45,
+   "sa": "हे धूम्राक्ष तुषाराद्रौ वर्तते कापि सुन्दरी ।\nतामानय द्रुतं गत्वा यथा यास्यति सात्र वै ॥",
+   "hi": "\"हे धूम्राक्ष, हिमालय पर कोई सुंदरी है; शीघ्र जाकर उसे ले आओ, जिस प्रकार भी वह यहाँ आए।",
+   "en": "\"Dhumraksha, there is a beautiful woman on the snowy mountain; go quickly and bring her here by whatever means it takes."
+  },
+  {
+   "n": 46,
+   "sa": "तस्या आनयने भीतिर्न कार्यासुरसत्तम ।\nयुद्धं कार्यं प्रयत्नेन यदि सा योद्धुमिच्छति ॥",
+   "hi": "हे असुरश्रेष्ठ, उसे लाने में डरना नहीं; यदि वह लड़ना चाहे, तो यत्न से युद्ध करना।\"",
+   "en": "Best of asuras, have no fear in bringing her; if she wishes to fight, fight her with all your might.\""
+  },
+  {
+   "n": 47,
+   "sa": "एवं विज्ञापितो दैत्यो धूम्रलोचनसंज्ञकः ।\nगत्वा हिमाचलं प्राह भुवनेशीमुमांशजाम् ॥",
+   "hi": "ऐसा कहे जाने पर धूम्रलोचन नाम के दैत्य ने हिमाचल जाकर उमा के अंश से जन्मी भुवनेशी से कहा:",
+   "en": "So instructed, the demon called Dhumralochana went to the Himalaya and said to the queen of the worlds, born of a portion of Uma:"
+  },
+  {
+   "n": 48,
+   "sa": "भर्तुर्ममान्तिकं गच्छ नो चेत्त्वां घातयाम्यहम् ।\nपुष्ट्यासुराणां सहितः सहस्राणां नितम्बिनि ॥",
+   "hi": "\"हे सुंदरी, मेरे स्वामी के पास चलो, नहीं तो हज़ारों असुरों की सेना के साथ मैं तुम्हें मार डालूँगा।\"",
+   "en": "\"Lovely one, come to my master, or else I will kill you, with an army of thousands of asuras behind me.\""
+  },
+  {
+   "n": 49,
+   "sa": "दैत्यराट् प्रेषितो वीर हंसि चेत्किं करोमि ते ।\nपरन्त्वसाध्यं गमनं मन्ये सङ्ग्राममन्तरा ॥",
+   "hi": "\"हे वीर, तुम्हें दैत्यराज ने भेजा है; यदि तुम मुझे मारते हो तो मैं तुम्हारा क्या करूँ? परंतु मैं युद्ध के बिना जाना असंभव मानती हूँ।\"",
+   "en": "\"Hero, you were sent by the king of the demons; if you would kill me, what can I do to you? But I hold that I cannot go without a battle.\"",
+   "speaker_sa": "देव्युवाच",
+   "speaker_hi": "देवी ने कहा",
+   "speaker_en": "The Goddess said"
+  },
+  {
+   "n": 50,
+   "sa": "इत्युक्तस्तामन्वधावद्दानवो धूम्रलोचनः ।\nहुङ्कारोच्चारणेनैव तं ददाह महेश्वरी ॥",
+   "hi": "ऐसा कहे जाने पर दानव धूम्रलोचन उसकी ओर दौड़ा; महेश्वरी ने केवल हुंकार के उच्चारण से उसे जला दिया।",
+   "en": "At this, the danava Dhumralochana rushed at her; Maheshvari burned him up with nothing but a cry of \"hum\"."
+  },
+  {
+   "n": 51,
+   "sa": "ततः प्रभृति सा देवी धूमावत्युच्यते भुवि ।\nआराधिता स्वभक्तानां शत्रुवर्गनिकर्तिनी ॥",
+   "hi": "तभी से वह देवी पृथ्वी पर धूमावती कहलाती है, जो आराधना किए जाने पर अपने भक्तों के शत्रु-समूह को काट डालती है।",
+   "en": "From then on the Goddess has been called Dhumavati on earth; when worshipped, she cuts down the enemies of her devotees."
+  },
+  {
+   "n": 52,
+   "sa": "धूम्राक्षे निहते देव्या वाहनेनातिकोपिना ।\nचर्वितास्तद्गणाः सर्वेऽपलायन्तावशेषिताः ॥",
+   "hi": "देवी द्वारा धूम्राक्ष के मारे जाने पर अत्यंत क्रुद्ध (देवी के) वाहन ने उसके गणों को चबा डाला; बचे हुए सब भाग गए।",
+   "en": "When the Goddess had killed Dhumraksha, her mount, enraged, devoured his followers; those who survived all fled."
+  },
+  {
+   "n": 53,
+   "sa": "इत्थं देव्या हतं दैत्यं श्रुत्वा शुम्भः प्रतापवान् ।\nचकार बहुलं कोपं सन्दष्टौष्ठपुटद्वयः ॥",
+   "hi": "देवी द्वारा दैत्य को इस प्रकार मारा गया सुनकर प्रतापी शुंभ ने दोनों होंठ चबाते हुए बहुत क्रोध किया।",
+   "en": "Hearing that the Goddess had killed the demon this way, the mighty Shumbha was furious, biting both his lips."
+  },
+  {
+   "n": 54,
+   "sa": "चण्डं मुण्डं रक्तबीजं प्रैषयत्क्रमतोऽसुरान् ।\nतेऽपि चाज्ञापिता दैत्या ययुर्यत्राम्बिका स्थिता ॥",
+   "hi": "उसने क्रम से चंड, मुंड और रक्तबीज असुरों को भेजा; आज्ञा पाकर वे दैत्य भी वहाँ गए जहाँ अंबिका स्थित थीं।",
+   "en": "He sent the asuras Chanda, Munda and Raktabija one after another; under orders, those demons went to where Ambika was."
+  },
+  {
+   "n": 55,
+   "sa": "सिंहारूढा भगवतीमणिमादिभिराश्रिताम् ।\nभासयन्तीं दिशो भासा दृष्ट्वोचुर्दानवर्षभाः ॥",
+   "hi": "सिंह पर सवार, अणिमा आदि (सिद्धियों) से सेवित, अपनी प्रभा से दिशाओं को प्रकाशित करती भगवती को देखकर (उन) श्रेष्ठ दानवों ने कहा:",
+   "en": "Seeing the Goddess riding her lion, attended by the powers of minuteness and the rest, lighting up the directions with her radiance, those chief danavas said:"
+  },
+  {
+   "n": 56,
+   "sa": "हे देवि तरसा मूलं याहि शुम्भनिशुम्भयोः ।\nअन्यथा घातयिष्यामः सगणां त्वां सवाहनाम् ॥",
+   "hi": "\"हे देवि, शीघ्र शुंभ और निशुंभ के पास चलो; अन्यथा हम तुम्हें गणों और वाहन सहित मार डालेंगे।",
+   "en": "\"Goddess, come at once to Shumbha and Nishumbha; otherwise we will kill you, along with your attendants and your mount."
+  },
+  {
+   "n": 57,
+   "sa": "वृणीष्व तं पतिं वामे लोकपालादिभिः स्तुतम् ।\nप्रपत्स्यसे महानन्दं देवानामपि दुर्लभम् ॥",
+   "hi": "हे सुंदरी, लोकपालों आदि से स्तुत उस (शुंभ) को पति रूप में वरो; (तो तुम) देवताओं के लिए भी दुर्लभ महान आनंद पाओगी।\"",
+   "en": "Fair lady, choose as your husband the one praised by the guardians of the world and others; you will find great joy, rare even for the gods.\""
+  },
+  {
+   "n": 58,
+   "sa": "इत्युक्तमाकलय्याम्बा स्मयित्वा परमेश्वरी ।\nउदाजहार सा देवी सूनृतं रसवद्वचः ॥",
+   "hi": "यह कथन सुनकर परमेश्वरी अंबा ने मुस्कराकर सत्य और रस से भरा वचन कहा:",
+   "en": "Hearing this, the supreme Goddess, the Mother, smiled and spoke words both true and full of savour:"
+  },
+  {
+   "n": 59,
+   "sa": "अद्वितीयो महेशानः परब्रह्म सदाशिवः ।\nयत्तत्त्वं न विदुर्वेदा विष्ण्वादीनां च का कथा ॥",
+   "hi": "\"अद्वितीय महेशान, परब्रह्म सदाशिव, जिनका तत्त्व वेद भी नहीं जानते, तो विष्णु आदि की क्या बात,",
+   "en": "\"Mahesha, the one without a second, the supreme Brahman, Sadashiva, whose truth even the Vedas do not know, let alone Vishnu and the rest:",
+   "speaker_sa": "देव्युवाच",
+   "speaker_hi": "देवी ने कहा",
+   "speaker_en": "The Goddess said"
+  },
+  {
+   "n": 60,
+   "sa": "तस्याहं प्रकृतिः सूक्ष्मा कथमन्यं पतिं वृणे ।\nसिंही कामातुरा नैव जम्बुकं वृणुते क्वचित् ॥",
+   "hi": "मैं उनकी सूक्ष्म प्रकृति हूँ; मैं दूसरे को पति कैसे वरूँ? काम से व्याकुल सिंहनी कभी सियार को नहीं वरती।",
+   "en": "I am his subtle nature; how could I choose another as husband? A lioness in heat never chooses a jackal."
+  },
+  {
+   "n": 61,
+   "sa": "करेणुर्गर्दभं नैव द्वीपिनी शशकं न वा ।\nमृषा वदत भो दैत्यो मृत्युव्यालनियन्त्रिताः ॥",
+   "hi": "हथिनी गधे को नहीं (वरती), न बाघिन खरगोश को; हे दैत्यो, मृत्यु रूपी सर्प से बँधे तुम झूठ बोलते हो।",
+   "en": "A she-elephant does not choose a donkey, nor a tigress a hare; demons, bound by the serpent of death, you speak lies."
+  },
+  {
+   "n": 62,
+   "sa": "यूयं प्रयात पातालं युध्यध्वं शक्तिरस्ति चेत् ।\nइति क्रोधकरं वाक्यं श्रुत्वोचुस्ते परस्परम् ॥",
+   "hi": "तुम पाताल चले जाओ, या यदि शक्ति है तो युद्ध करो।\" यह क्रोध दिलाने वाला वचन सुनकर उन्होंने आपस में कहा:",
+   "en": "Go down to the nether world, or fight if you have the strength.\" Hearing these provoking words, they said to one another,"
+  },
+  {
+   "n": 63,
+   "sa": "अबलां मनसि ज्ञात्वा न हन्मो भवतीं वयम् ।\nअथो स्थिरैहि पञ्चास्ये युद्धेच्छा मानसेऽस्ति चेत् ॥",
+   "hi": "\"(तुम्हें) मन में अबला जानकर हम तुम्हें नहीं मारते; पर यदि मन में युद्ध की इच्छा है, तो सिंह पर स्थिर होकर आओ।\"",
+   "en": "and then to her: \"Thinking you a helpless woman, we would not kill you; but if you have a mind to fight, sit firm on your lion and come on.\""
+  },
+  {
+   "n": 64,
+   "sa": "तेषामेवं विवदतां कलहः समवर्धत ।\nववृषुः समरे बाणा उभयोर्दलयोः शिताः ॥",
+   "hi": "इस प्रकार विवाद करते हुए उनका कलह बढ़ा; युद्ध में दोनों दलों के तीखे बाण बरसने लगे।",
+   "en": "As they argued thus, the quarrel grew; sharp arrows began to rain from both sides in battle."
+  },
+  {
+   "n": 65,
+   "sa": "एवं तैः समरं कृत्वा लीलया परमेश्वरी ।\nजघान चण्डमुण्डाभ्यां रक्तबीजं महासुरम् ॥",
+   "hi": "इस प्रकार उनके साथ युद्ध करके परमेश्वरी ने लीला से चंड-मुंड के साथ महा-असुर रक्तबीज को (भी) मार डाला।",
+   "en": "So, fighting with them, the supreme Goddess playfully slew the great asura Raktabija together with Chanda and Munda."
+  },
+  {
+   "n": 66,
+   "sa": "द्वेषबुद्धिं विधायापि त्रिदशारातयोऽप्यमी ।\nअन्ते प्रापन्परं लोकं यँल्लोकं यान्ति तज्जनाः ॥",
+   "hi": "द्वेष-बुद्धि रखकर भी देवताओं के ये शत्रु अंत में उस परम लोक को प्राप्त हुए, जिस लोक को उनके (देवी के) जन जाते हैं।",
+   "en": "Though they bore her hatred, these enemies of the gods in the end reached the highest world, the very world to which her own devotees go."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
