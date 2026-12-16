@@ -2697,30 +2697,30 @@
     {
      "n": 8,
      "sa": "आवरणपूजावर्णनम्",
-     "title_hi": "आवरणपूजावर्णनम्",
-     "title_en": "आवरणपूजावर्णनम्",
-     "ready": false
+     "title_hi": "आवरण-पूजा",
+     "title_en": "The Worship of the Surrounding Circles",
+     "ready": true
     },
     {
      "n": 9,
      "sa": "प्रणवार्थपद्धतिवर्णनम्",
-     "title_hi": "प्रणवार्थपद्धतिवर्णनम्",
-     "title_en": "प्रणवार्थपद्धतिवर्णनम्",
-     "ready": false
+     "title_hi": "आठ नामों का अर्थ और लिंग-पूजा",
+     "title_en": "The Meaning of the Eight Names and the Worship of the Linga",
+     "ready": true
     },
     {
      "n": 10,
      "sa": "सूतोपदेशः",
-     "title_hi": "सूतोपदेशः",
-     "title_en": "सूतोपदेशः",
-     "ready": false
+     "title_hi": "सूत का लौटना",
+     "title_en": "Suta Returns",
+     "ready": true
     },
     {
      "n": 11,
      "sa": "संन्यासविधिवर्णनम्",
-     "title_hi": "संन्यासविधिवर्णनम्",
-     "title_en": "संन्यासविधिवर्णनम्",
-     "ready": false
+     "title_hi": "संन्यास की विधि",
+     "title_en": "The Rite of Renunciation",
+     "ready": true
     },
     {
      "n": 12,

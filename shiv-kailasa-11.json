@@ -1,0 +1,603 @@
+{
+ "chapter": 11,
+ "title_sa": "संन्यासविधिवर्णनम्",
+ "title_hi": "संन्यास की विधि",
+ "title_en": "The Rite of Renunciation",
+ "summary_hi": "स्कंद वामदेव से कहते हैं कि अनेक शास्त्रों से मोहित जीव प्रणव के अर्थ, महेश्वर को नहीं जानते, और शपथ लेकर घोषित करते हैं कि प्रणव का अर्थ साक्षात शिव हैं, जिनसे वाणी लौट आती है और जिनसे जगत उत्पन्न होता है। वे सदाशिव के पाँच मुखों, दस भुजाओं और पंद्रह नेत्रों वाले रूप का वर्णन करते हैं। फिर संन्यास का क्रम: वर्ण और आश्रम का धर्म (यह अंश अपने समय की वर्ण-व्यवस्था की दृष्टि को दर्शाता है), तीन ऋणों से मुक्ति, वानप्रस्थ, और फिर गुरु के पास जाकर अनुमति लेना। बारह दिन दूध का व्रत, शुक्ल चतुर्थी या दशमी को नांदी-श्राद्ध की आठ प्रकार की विधि, ब्राह्मणों का वरण, पाद-प्रक्षालन, भोजन, पिंड-दान, फिर अगले दिन मुंडन, स्नान, धन का दान, और नदी, सागर या शिवालय के पास वेदों और शास्त्रों के आरंभिक वाक्यों का जप, सत्तू, दूध, दही और घी का प्राशन, और प्राणायाम।",
+ "summary_en": "Skanda tells Vamadeva that beings bewildered by many scriptures do not know Maheshvara, the meaning of Om, and declares on oath that the meaning of Om is Shiva himself, from whom words turn back and from whom the world arises. He describes Sadashiva's form with five faces, ten arms and fifteen eyes. Then the sequence of renunciation: the duties of class and stage of life (this passage reflects the class order of its time), release from the three debts, the forest stage, and then approaching a teacher for permission. A twelve-day vow of milk, the eightfold Nandi shraddha on the fourth or tenth of the bright fortnight, the choosing of Brahmins, the washing of feet, the feeding, the offering of rice balls; then on the next day the shaving, bathing, giving away of wealth, and, by a river, the sea or a Shiva temple, the recitation of the opening words of the Vedas and sciences, the eating of barley flour, milk, curd and ghee, and breath control.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "साधुसाधु महाभाग वामदेव मुनीश्वर ।\nत्वमतीव शिवे भक्तः शिवज्ञानवतां वरः ॥",
+   "hi": "बहुत अच्छा, बहुत अच्छा, हे महाभाग मुनीश्वर वामदेव! तुम शिव के अत्यंत भक्त और शिव-ज्ञानियों में श्रेष्ठ हो।",
+   "en": "Well said, well said, fortunate Vamadeva, lord of sages! You are deeply devoted to Shiva and the best of those who know him.",
+   "speaker_sa": "श्रीब्रह्मण्य उवाच",
+   "speaker_hi": "श्री ब्रह्मण्य (स्कंद) ने कहा",
+   "speaker_en": "Skanda said"
+  },
+  {
+   "n": 2,
+   "sa": "त्वया त्वविदितं किञ्चिन्नास्ति लोकेषु कुत्रचित् ।\nतथापि तव वक्ष्यामि लोकानुग्रहकारिणः ॥",
+   "hi": "लोकों में कहीं भी ऐसा कुछ नहीं है जो तुम्हें ज्ञात न हो; फिर भी लोकों पर कृपा करने वाले तुमसे कहूँगा।",
+   "en": "There is nothing anywhere in the worlds unknown to you; still, I shall tell you, since you work for the good of the worlds."
+  },
+  {
+   "n": 3,
+   "sa": "लोकेऽस्मिन्पशवः सर्वे नानाशास्त्रविमोहिताः ।\nवञ्चिताः परमेशस्य माययातिविचित्रया ॥",
+   "hi": "इस लोक में सब पशु (जीव) अनेक शास्त्रों से मोहित हैं, परमेश्वर की अत्यंत विचित्र माया से ठगे गए हैं।",
+   "en": "In this world all bound souls are bewildered by many scriptures, deceived by the Supreme Lord's most wondrous Maya."
+  },
+  {
+   "n": 4,
+   "sa": "न जानति परं साक्षात्प्रणवार्थं महेश्वरम् ।\nसगुणं निर्गुणं ब्रह्म त्रिदेवजनकं परम् ॥",
+   "hi": "वे प्रणव के अर्थ, साक्षात परम महेश्वर को नहीं जानते, (जो) सगुण और निर्गुण ब्रह्म, तीनों देवों के जनक, परम हैं।",
+   "en": "They do not know Maheshvara himself, the supreme meaning of Om, Brahman with and without qualities, the supreme father of the three gods."
+  },
+  {
+   "n": 5,
+   "sa": "दक्षिणं बाहुमुद्धृत्य शपथं प्रब्रवीमि ते ।\nसत्यं सत्यं पुनः सत्यं सत्यं सत्यं पुनः पुनः ॥",
+   "hi": "दाहिनी भुजा उठाकर मैं तुमसे शपथ के साथ कहता हूँ: सत्य, सत्य, फिर सत्य, सत्य, सत्य, बार-बार (सत्य)।",
+   "en": "Raising my right arm, I declare to you on oath: true, true, again true, true, true, again and again."
+  },
+  {
+   "n": 6,
+   "sa": "प्रणवार्थः शिवः साक्षात्प्राधान्येन प्रकीर्तितः ।\nश्रुतिषु स्मृतिशास्त्रेषु पुराणेष्वागमेषु च ॥",
+   "hi": "श्रुतियों, स्मृति-शास्त्रों, पुराणों और आगमों में प्रणव का अर्थ प्रधान रूप से साक्षात शिव ही कहे गए हैं,",
+   "en": "In the scriptures, the law books, the Puranas and the Agamas, the meaning of Om is proclaimed above all to be Shiva himself,"
+  },
+  {
+   "n": 7,
+   "sa": "यतो वाचो निवर्तन्ते अप्राप्य मनसा सह ।\nआनन्दं यस्य वै विद्वान्न बिभेति कुतश्चन ॥",
+   "hi": "जहाँ से वाणी मन के साथ न पाकर लौट आती है, जिनके आनंद को जानने वाला किसी से नहीं डरता,",
+   "en": "from whom words turn back along with the mind, unable to reach him, and whose bliss, once known, leaves the wise afraid of nothing;"
+  },
+  {
+   "n": 8,
+   "sa": "यस्माज्जगदिदं सर्वं विधिविष्ण्विन्द्रपूर्वकम् ।\nसह भूतेन्द्रियग्रामैः प्रथमं सम्प्रसूयते ॥",
+   "hi": "जिनसे ब्रह्मा, विष्णु, इंद्र आदि सहित यह सारा जगत भूतों और इंद्रियों के समूहों के साथ पहले उत्पन्न होता है,",
+   "en": "from whom this whole world, Brahma, Vishnu, Indra and the rest, together with the elements and the senses, first comes forth;"
+  },
+  {
+   "n": 9,
+   "sa": "न सम्प्रसूयते यो वै कुतश्चन कदाचन ।\nयस्मिन्न भासते विद्युन्न च सूर्यो न चन्द्रमाः ॥",
+   "hi": "जो कभी किसी से उत्पन्न नहीं होते, जिनमें न बिजली चमकती है, न सूर्य, न चंद्रमा,",
+   "en": "who is never born from anything at any time; in whom neither lightning shines, nor the sun, nor the moon;"
+  },
+  {
+   "n": 10,
+   "sa": "यस्य भासा विभातीदं जगत्सर्वं समन्ततः ।\nसर्वैश्वर्येण सम्पन्नो नाम्ना सर्वेश्वरः स्वयम् ॥",
+   "hi": "जिनकी प्रभा से यह सारा जगत चारों ओर प्रकाशित होता है, जो सब ऐश्वर्य से संपन्न, स्वयं सर्वेश्वर नाम वाले हैं,",
+   "en": "by whose light this whole world shines on every side; who is endowed with every sovereignty and is himself named the Lord of all;"
+  },
+  {
+   "n": 11,
+   "sa": "यो वै मुमुक्षुभिर्ध्येयः शम्भुराकाशमध्यगः ।\nसर्वव्यापी प्रकाशात्मा भासरूपो हि चिन्मयः ॥",
+   "hi": "जो मोक्ष चाहने वालों के ध्येय, आकाश के मध्य में स्थित शंभु, सर्वव्यापी, प्रकाश-स्वरूप, दीप्ति-रूप, चिन्मय हैं,",
+   "en": "Shambhu, the object of meditation for seekers of liberation, dwelling in the midst of space, all-pervading, of the nature of light, radiant, made of consciousness;"
+  },
+  {
+   "n": 12,
+   "sa": "यस्य पुंसः परा शक्तिर्भावगम्या मनोहरा ।\nनिर्गुणा स्वगुणैरेव निगूढा निष्कला शिवा ॥",
+   "hi": "जिन पुरुष की परा शक्ति भाव से जानी जाने वाली, मनोहर, निर्गुण, अपने गुणों से ही छिपी, निष्कल शिवा है।",
+   "en": "whose supreme power, Shiva, is known through devotion, lovely, beyond qualities, hidden by her own qualities, without parts."
+  },
+  {
+   "n": 13,
+   "sa": "तदीयं त्रिविधं रूपं स्थूलं सूक्ष्मं परं ततः ।\nध्येयं मुमुक्षुभिर्नित्यं क्रमतो योगिभिर्मुने ॥",
+   "hi": "हे मुनि, उनका तीन प्रकार का रूप है, स्थूल, सूक्ष्म और फिर परम; मोक्ष चाहने वाले योगियों को क्रम से सदा (उसका) ध्यान करना चाहिए।",
+   "en": "Sage, his form is threefold, gross, subtle and then supreme; yogis seeking liberation should always meditate on it in that order."
+  },
+  {
+   "n": 14,
+   "sa": "निष्कलः सर्वदेवानामादिदेवः सनातनः ।\nज्ञानक्रियास्वभावो यः परमात्मेति गीयते ॥",
+   "hi": "जो निष्कल, सब देवों के आदि देव, सनातन, ज्ञान और क्रिया स्वभाव वाले हैं, वे परमात्मा कहे जाते हैं।",
+   "en": "He who is without parts, the first god of all gods, eternal, whose nature is knowledge and action, is called the Supreme Self."
+  },
+  {
+   "n": 15,
+   "sa": "तस्य देवाधिदेवस्य मूर्त्तिः साक्षात्सदाशिवः ।\nपञ्चमन्त्रतनुर्देवः कलापञ्चकविग्रहः ॥",
+   "hi": "उन देवाधिदेव की मूर्ति साक्षात सदाशिव हैं, पाँच मंत्रों के शरीर वाले, पाँच कलाओं के विग्रह वाले देव,",
+   "en": "The form of that God of gods is Sadashiva himself, whose body is the five mantras and whose frame is the five parts;"
+  },
+  {
+   "n": 16,
+   "sa": "शुद्धस्फटिकसङ्काशः प्रसन्नः शीतलद्युतिः ।\nपञ्चवक्त्रो दशभुजस्त्रिपञ्चनयनः प्रभुः ॥",
+   "hi": "शुद्ध स्फटिक जैसे, प्रसन्न, शीतल कांति वाले, पाँच मुखों, दस भुजाओं और पंद्रह नेत्रों वाले प्रभु,",
+   "en": "clear as pure crystal, serene, of cool radiance, the Lord with five faces, ten arms and fifteen eyes,"
+  },
+  {
+   "n": 17,
+   "sa": "ईशानमुकुटोपेतः पुरुषास्यः पुरातनः ।\nअघोरहृदयो वामदेवगुह्यप्रदेशवान् ॥",
+   "hi": "ईशान के मुकुट से युक्त, तत्पुरुष मुख वाले, पुरातन, अघोर हृदय वाले, वामदेव गुह्य-प्रदेश वाले,",
+   "en": "wearing Ishana as his crown, with Tatpurusha as his face, the ancient one, with Aghora as his heart and Vamadeva as his private parts,"
+  },
+  {
+   "n": 18,
+   "sa": "सद्यपादश्च तन्मूर्त्तिः साक्षात्सकलनिष्कलः ।\nसर्व्वज्ञत्वादिषट्शक्तिषडङ्गीकृतविग्रहः ॥",
+   "hi": "और सद्योजात पैरों वाले; वह मूर्ति साक्षात सकल-निष्कल है, सर्वज्ञता आदि छह शक्तियों को छह अंग बनाए शरीर वाली,",
+   "en": "and Sadyojata as his feet; that form is both with and without parts, its body made of the six powers beginning with omniscience as its six limbs,"
+  },
+  {
+   "n": 19,
+   "sa": "शब्दादिशक्तिस्फुरितहृत्पङ्कजविराजितः ।\nस्वशक्त्या वामभागे तु मनोन्मन्या विभूषितः ॥",
+   "hi": "शब्द आदि शक्तियों से स्फुरित हृदय-कमल से शोभित, बाएँ भाग में अपनी शक्ति मनोन्मनी से भूषित।",
+   "en": "its heart-lotus glowing with the powers beginning with sound, adorned on the left by his own power, Manonmani."
+  },
+  {
+   "n": 20,
+   "sa": "मन्त्रादिषड्विधार्थानामर्थोपन्यासमार्गतः ।\nसा - मा\nसमष्टिव्यष्टिभावार्थं वक्ष्यामि प्रणवात्मकम् ॥",
+   "hi": "मंत्र आदि छह प्रकार के अर्थों के अर्थ-निरूपण के मार्ग से, समष्टि और व्यष्टि भाव वाले प्रणव-स्वरूप अर्थ को कहूँगा।",
+   "en": "By way of explaining the six kinds of meaning beginning with the mantra, I shall tell the meaning of Om in its collective and individual aspects."
+  },
+  {
+   "n": 21,
+   "sa": "उपदेशक्रमो ह्यादौ वक्तव्यः श्रूयतामयम् ।\nचातुर्व्वर्ण्यं हि लोकेस्मिन्प्रसिद्धम्मानुषे मुने ॥",
+   "hi": "पहले उपदेश का क्रम कहना चाहिए; यह सुनो। हे मुनि, इस मनुष्य-लोक में चार वर्ण प्रसिद्ध हैं।",
+   "en": "First the sequence of instruction must be told; hear it. Sage, in this human world the four classes are well known."
+  },
+  {
+   "n": 22,
+   "sa": "त्रैवर्णिकानामेवात्र श्रुत्याचारसमन्वयः ।\nशुश्रूषामात्रसारा हि शूद्राः श्रुतिबहिष्कृताः ॥",
+   "hi": "यहाँ तीन वर्णों का ही श्रुति के आचार से संबंध है; केवल सेवा जिनका सार है, वे शूद्र श्रुति से बाहर रखे गए हैं।",
+   "en": "Here only the three classes are joined to the conduct of the Veda; the Shudras, whose role is held to be service alone, are kept outside the Veda."
+  },
+  {
+   "n": 23,
+   "sa": "त्रैवर्णिकानां सर्वेषां स्वस्वाश्रमरतात्मनाम् ।\nश्रुतिस्मृत्युदितो धर्मोऽनुष्ठेयो नापरः क्वचित् ॥",
+   "hi": "अपने-अपने आश्रम में लगे सब तीनों वर्णों को श्रुति और स्मृति में कहा गया धर्म ही करना चाहिए, कहीं दूसरा नहीं।",
+   "en": "All of the three classes, each devoted to his own stage of life, should follow the dharma declared in the Veda and the law books, and none other."
+  },
+  {
+   "n": 24,
+   "sa": "श्रुतिस्मृत्युदितं कर्म कुर्वन्सिद्धिमवाप्स्यति ।\nइत्युक्तं परमेशेन वेदमार्गप्रदर्शिना ॥",
+   "hi": "श्रुति और स्मृति में कहा गया कर्म करने वाला सिद्धि पाएगा, ऐसा वेद-मार्ग दिखाने वाले परमेश्वर ने कहा है।",
+   "en": "One who performs the duties declared in the Veda and the law books will attain fulfilment: so said the Supreme Lord, who shows the Vedic path."
+  },
+  {
+   "n": 25,
+   "sa": "वर्णाश्रमाचारपुण्यैरभ्यर्च्य परमेश्वरम् ।\nतत्सायुज्यं गताः सर्वे बहवो मुनिसत्तमाः ॥",
+   "hi": "वर्ण और आश्रम के आचार के पुण्यों से परमेश्वर की पूजा करके बहुत-से श्रेष्ठ मुनि उनके सायुज्य को प्राप्त हुए।",
+   "en": "By worshipping the Supreme Lord with the merit of the conduct of their class and stage of life, many excellent sages attained union with him."
+  },
+  {
+   "n": 26,
+   "sa": "ब्रह्मचर्येण मुनयो देवा यज्ञक्रियाध्वना ।\nपितरः प्रजया तृप्ता इति हि श्रुतिरब्रवीत् ॥",
+   "hi": "ब्रह्मचर्य से ऋषि, यज्ञ-क्रिया के मार्ग से देवता और संतान से पितर तृप्त होते हैं, ऐसा श्रुति ने कहा है।",
+   "en": "The seers are satisfied through studentship and celibacy, the gods through the path of sacrifice, and the ancestors through offspring: so the Veda says."
+  },
+  {
+   "n": 27,
+   "sa": "एवं ऋणत्रयान्मुक्तो वानप्रस्थाश्रमं गतः ।\nशीतोष्णसुखदुःखादिसहिष्णुर्विजितेन्द्रियः ॥",
+   "hi": "इस प्रकार तीन ऋणों से मुक्त होकर वानप्रस्थ आश्रम में गया हुआ, सर्दी-गर्मी, सुख-दुःख आदि सहने वाला, इंद्रियों को जीते हुए,",
+   "en": "Thus released from the three debts and entering the forest stage, enduring cold and heat, pleasure and pain and the rest, with senses mastered,"
+  },
+  {
+   "n": 28,
+   "sa": "तपस्वी विजिताहारो यमाद्यं योगमभ्यसेत् ।\nयथा दृढतरा बुद्धिरविचाल्या भवेत्तथा ॥",
+   "hi": "तपस्वी, आहार को जीते हुए, यम आदि योग का अभ्यास करे, जिससे बुद्धि अत्यंत दृढ़ और अविचल हो जाए।",
+   "en": "an ascetic master of his food, one should practise the yoga that begins with restraint, so that the mind becomes very firm and unshakable."
+  },
+  {
+   "n": 29,
+   "sa": "एवं क्रमेण शुद्धात्मा सर्वकर्म्माणि विन्यसेत् ।\nसंन्यस्य सर्वकर्म्माणि ज्ञानपूजापरो भवेत् ॥",
+   "hi": "इस प्रकार क्रम से शुद्ध आत्मा वाला सब कर्मों का त्याग करे; सब कर्मों का संन्यास करके ज्ञान-पूजा में लगे।",
+   "en": "So, purified step by step, one should lay down all actions; having renounced all actions, one should devote oneself to the worship that is knowledge."
+  },
+  {
+   "n": 30,
+   "sa": "सा हि साक्षाच्छिवैक्येन जीवन्मुक्तिफलप्रदा ।\nसर्वोत्तमा हि विज्ञेया निर्विकारा यतात्मनाम् ॥",
+   "hi": "वह (ज्ञान-पूजा) साक्षात शिव से एकता द्वारा जीवन्मुक्ति का फल देती है; संयमी आत्माओं के लिए वह सबसे उत्तम, विकार-रहित जाननी चाहिए।",
+   "en": "Through oneness with Shiva himself it grants the fruit of liberation while living; for the self-controlled it should be known as the highest, free of change."
+  },
+  {
+   "n": 31,
+   "sa": "तत्प्रकारमहं वक्ष्ये लोकानुग्रहकाम्यया ।\nतव स्नेहान्महाप्राज्ञ सावधानतया श‍ृणु ॥",
+   "hi": "लोगों पर कृपा की इच्छा से, और तुम्हारे स्नेह से, हे महाबुद्धिमान, उसका प्रकार कहूँगा; सावधान होकर सुनो।",
+   "en": "Wishing to help the world, and out of affection for you, most wise one, I shall tell its method; listen attentively."
+  },
+  {
+   "n": 32,
+   "sa": "सर्वशास्त्रार्थतत्त्वज्ञं वेदान्तज्ञानपारगम् ।\nआचार्यमुपगच्छेत्स यतिर्मतिमतां वरम् ॥",
+   "hi": "वह यति सब शास्त्रों के अर्थ का तत्त्व जानने वाले, वेदांत-ज्ञान में पारंगत, बुद्धिमानों में श्रेष्ठ आचार्य के पास जाए।",
+   "en": "The renunciant should go to a teacher who knows the essence of all scriptures, has mastered the knowledge of the Vedanta and is the best of the wise."
+  },
+  {
+   "n": 33,
+   "sa": "तत्समीपमुपव्रज्य यथाविधि विचक्षणः ।\nदीर्घदण्डप्रणामाद्यैस्तोषयेद्यत्नतः सुधीः ॥",
+   "hi": "विधिपूर्वक उनके पास जाकर, विवेकी, बुद्धिमान (साधक) लंबे दंडवत प्रणाम आदि से यत्नपूर्वक उन्हें प्रसन्न करे।",
+   "en": "Approaching him duly, the discerning and wise one should carefully please him with full prostrations and the like."
+  },
+  {
+   "n": 34,
+   "sa": "यो गुरुः स शिवः प्रोक्तो यः शिवः स गुरुः स्मृतः ।\nइति निश्चित्य मनसा स्वविचारं निवेदयेत् ॥",
+   "hi": "\"जो गुरु हैं वे शिव कहे गए हैं, जो शिव हैं वे गुरु माने गए हैं\", मन में ऐसा निश्चय करके अपना विचार निवेदन करे।",
+   "en": "\"The teacher is Shiva, and Shiva is the teacher\": resolving this in his mind, he should make known his intention."
+  },
+  {
+   "n": 35,
+   "sa": "लब्धानुज्ञस्तु गुरुणा द्वादशाहं पयोव्रती ।\nशुक्लपक्षे चतुर्थ्यां वा दशम्यां वा विधानतः ॥",
+   "hi": "गुरु से अनुमति पाकर बारह दिन दूध का व्रत रखने वाला, शुक्ल पक्ष की चतुर्थी या दशमी को विधिपूर्वक,",
+   "en": "Having received permission from the teacher, keeping a vow of milk for twelve days, on the fourth or tenth day of the bright fortnight, according to the rite,"
+  },
+  {
+   "n": 36,
+   "sa": "प्रातः स्नात्वा विशुद्धात्मा कृतनित्यक्रियः सुधीः ।\nगुरुमाहूय विधिना नान्दीश्राद्धं समारभेत् ॥",
+   "hi": "प्रातः स्नान करके, शुद्ध आत्मा वाला, नित्य क्रिया करके, बुद्धिमान (साधक) विधिपूर्वक गुरु को बुलाकर नांदी-श्राद्ध आरंभ करे।",
+   "en": "bathing at dawn, pure, having done his daily rites, the wise one should duly invite the teacher and begin the Nandi shraddha."
+  },
+  {
+   "n": 37,
+   "sa": "विश्वेदेवाः सत्यवसुसंज्ञावन्तः प्रकीर्तिताः ।\nदेवश्राद्धे ब्रह्मविष्णुमहेशाः कथितास्त्रयः ॥",
+   "hi": "विश्वेदेव सत्य और वसु नाम वाले कहे गए हैं; देव-श्राद्ध में ब्रह्मा, विष्णु और महेश, (ये) तीन कहे गए हैं।",
+   "en": "The Vishvedevas are said to be named Satya and Vasu; in the shraddha for the gods three are named, Brahma, Vishnu and Mahesha."
+  },
+  {
+   "n": 38,
+   "sa": "ऋषिश्राद्धे तु सम्प्रोक्ता देवक्षेत्रमनुष्यजाः ।\nदेवश्राद्धे तु वसुरुद्रादित्याः सम्प्रकीर्तिताः ॥",
+   "hi": "ऋषि-श्राद्ध में देव, क्षेत्र और मनुष्यों से उत्पन्न (ऋषि) कहे गए हैं; (दिव्य) श्राद्ध में वसु, रुद्र और आदित्य कहे गए हैं।",
+   "en": "In the shraddha for the seers, the seers born of gods, of holy places and of men are named; in the divine shraddha, the Vasus, Rudras and Adityas."
+  },
+  {
+   "n": 39,
+   "sa": "चत्वारो मानुषश्राद्धे सनकाद्या मुनीश्वराः ।\nभूतश्राद्धे पञ्च महाभूतानि च ततः परम् ॥",
+   "hi": "मनुष्य-श्राद्ध में सनक आदि चार मुनीश्वर; भूत-श्राद्ध में पाँच महाभूत, और उसके बाद",
+   "en": "In the shraddha for men, the four lords of sages beginning with Sanaka; in the shraddha for beings, the five great elements, and after them"
+  },
+  {
+   "n": 40,
+   "sa": "चक्षुरादीन्द्रियग्रामो भूतग्रामश्चतुर्विधः ।\nपितृश्राद्धे पिता तस्य पिता तस्य पिता त्रयः ॥",
+   "hi": "नेत्र आदि इंद्रियों का समूह और चार प्रकार के प्राणियों का समूह; पितृ-श्राद्ध में पिता, उनके पिता और उनके पिता, तीन;",
+   "en": "the group of senses beginning with the eye and the four kinds of living beings; in the shraddha for fathers, the father, his father and his father, three;"
+  },
+  {
+   "n": 41,
+   "sa": "मातृश्राद्धे मातृपितामह्यौ च प्रपितामही ।\nआत्मश्राद्धे तु चत्वार आत्मा पितृपितामहौ ॥",
+   "hi": "मातृ-श्राद्ध में माता, पितामही और प्रपितामही; आत्म-श्राद्ध में चार, स्वयं, पिता और पितामह,",
+   "en": "in the shraddha for mothers, the mother, the grandmother and the great-grandmother; in the shraddha for oneself, four, oneself, the father, the grandfather"
+  },
+  {
+   "n": 42,
+   "sa": "प्रपितामहनामा च सपत्नीकाः प्रकीर्तिताः ।\nमातामहात्मकश्राद्धे त्रयो मातामहादयः ॥",
+   "hi": "और प्रपितामह नाम वाले, पत्नियों सहित कहे गए हैं; मातामह के श्राद्ध में मातामह आदि तीन।",
+   "en": "and the one called great-grandfather, each with his wife; in the shraddha for the maternal grandfathers, three, beginning with the mother's father."
+  },
+  {
+   "n": 43,
+   "sa": "प्रतिश्राद्धं ब्राह्मणानां युग्मं कृत्वोपकल्पितान् ।\nआहूय पादौ प्रक्षाल्य स्वयमाचम्य यत्नतः ॥",
+   "hi": "प्रत्येक श्राद्ध के लिए ब्राह्मणों के जोड़े नियत करके, बुलाकर, (उनके) पैर धोकर, स्वयं यत्न से आचमन करके (कहे):",
+   "en": "Appointing a pair of Brahmins for each shraddha, inviting them, washing their feet and carefully sipping water himself, one should say:"
+  },
+  {
+   "n": 44,
+   "sa": "समस्तसम्पत्समवाप्तिहेतवः, समुत्थितापत्कुलधूमकेतवः ।\nअपारसंसारसमुद्रसेतवः, पुनन्तु मां ब्राह्मणपादरेणवः ॥",
+   "hi": "\"जो सारी संपत्ति पाने के कारण हैं, उठी हुई विपत्तियों के समूह के लिए धूमकेतु हैं, अपार संसार-सागर के सेतु हैं, ब्राह्मणों के चरणों की वे धूलियाँ मुझे पवित्र करें।",
+   "en": "\"May the dust of the Brahmins' feet purify me, the cause of attaining all prosperity, a comet to the host of rising misfortunes, a bridge over the boundless ocean of existence."
+  },
+  {
+   "n": 45,
+   "sa": "आपद्धनध्वान्तसहस्रभानवः, समीहितार्थार्पणकामधेनवः ।\nसमस्ततीर्थाम्बुपवित्रमूर्त्तयो, रक्षन्तु मां ब्राह्मणपादपांसवः ॥",
+   "hi": "जो विपत्ति के घने अंधकार के लिए हज़ार सूर्य हैं, मनचाही वस्तुएँ देने वाली कामधेनु हैं, सब तीर्थों के जल से पवित्र रूप वाली हैं, ब्राह्मणों के चरणों की वे धूलियाँ मेरी रक्षा करें।\"",
+   "en": "May the dust of the Brahmins' feet protect me, a thousand suns to the deep darkness of misfortune, a wish-granting cow that yields what is desired, holy as the waters of every sacred ford.\""
+  },
+  {
+   "n": 46,
+   "sa": "इति जप्त्वा नमस्कृत्य साष्टाङ्गं भुवि दण्डवत् ।\nस्थित्वा तु प्राङ्मुखः शम्भोः पादाब्जयुगलं स्मरन् ॥",
+   "hi": "ऐसा जपकर भूमि पर दंडवत साष्टांग नमस्कार करके, पूर्व की ओर मुख करके, शंभु के दोनों चरण-कमलों का स्मरण करते हुए,",
+   "en": "Having recited this and prostrated full length on the ground, standing facing east and remembering Shambhu's two lotus feet,"
+  },
+  {
+   "n": 47,
+   "sa": "सपवित्रकरः शुद्ध उपवीती दृढासनः ।\nप्राणायामत्रयं कुर्याच्छ्रुत्वा तिथ्यादिकं पुनः ॥",
+   "hi": "पवित्री पहने हाथों वाला, शुद्ध, यज्ञोपवीत धारण किए, दृढ़ आसन वाला (साधक) तीन प्राणायाम करे, और फिर तिथि आदि सुनकर (संकल्प करे):",
+   "en": "wearing the kusha ring, pure, with the sacred thread, firm in his seat, one should perform three rounds of breath control, and then, hearing the date and the rest, resolve:"
+  },
+  {
+   "n": 48,
+   "sa": "मत्संन्यासाङ्गभूतं यद्विश्वेदेवादिकं तथा ।\nश्राद्धमष्टविधं मातामहान्तं पार्वणेन वै ॥",
+   "hi": "\"मेरे संन्यास के अंग रूप विश्वेदेव आदि से लेकर मातामह तक के आठ प्रकार के श्राद्ध को पार्वण (विधि) से",
+   "en": "\"The eightfold shraddha, from the Vishvedevas to the maternal grandfathers, which is part of my renunciation, I shall perform in the parvana manner,"
+  },
+  {
+   "n": 49,
+   "sa": "विधानेन करिष्यामि युष्मदाज्ञापुरःसरम् ।\nएवं विधाय सङ्कल्पं दर्भानुत्तरतस्त्यजेत् ॥",
+   "hi": "आपकी आज्ञा से विधिपूर्वक करूँगा\"; ऐसा संकल्प करके उत्तर की ओर दर्भ छोड़ दे।",
+   "en": "duly, with your permission\"; having made this resolve, one should cast the darbha grass to the north."
+  },
+  {
+   "n": 50,
+   "sa": "उपस्पृश्याप उत्थाय वरणक्रममारभेत् ।\nपवित्रपाणिः संस्पृश्य पाणी ब्राह्मणयोर्वदेत् ॥",
+   "hi": "जल का स्पर्श करके उठकर वरण का क्रम आरंभ करे; पवित्री वाले हाथ से दोनों ब्राह्मणों के हाथ छूकर कहे,",
+   "en": "Touching water and rising, one should begin the choosing; with the kusha-ringed hand touching the hands of the two Brahmins, one should say,"
+  },
+  {
+   "n": 51,
+   "sa": "विश्वेदेवार्थ इत्यादि भवद्भ्यां क्षण इत्यपि ॥",
+   "hi": "\"विश्वेदेवों के लिए\" आदि, और \"आप दोनों का (यह) क्षण (हो)\",",
+   "en": "\"For the Vishvedevas\" and so on, and \"May you grant the occasion\","
+  },
+  {
+   "n": 52,
+   "sa": "प्रसादनीय इत्यन्तं सर्वत्रैवं विधिक्रमः ।\nएवं समाप्य वरणं मण्डलानि प्रकल्पयेत् ॥",
+   "hi": "\"प्रसन्न होइए\" तक; सब जगह विधि का यही क्रम है। इस प्रकार वरण समाप्त करके मंडल बनाए।",
+   "en": "up to \"Be gracious\"; this is the order of the rite everywhere. Having thus completed the choosing, one should draw diagrams,"
+  },
+  {
+   "n": 53,
+   "sa": "उदगारभ्य दश च कृत्वाभ्यर्चनमक्षतैः ।\nतेषु क्रमेण संस्थाप्य ब्राह्मणान् पादयोः पुनः ॥",
+   "hi": "उत्तर से आरंभ करके दस (मंडल) बनाकर अक्षतों से पूजा करके, उनमें क्रम से ब्राह्मणों को बैठाकर, फिर (उनके) पैरों पर",
+   "en": "ten of them, beginning from the north, and worship them with unbroken rice; seating the Brahmins on them in order, then over their feet"
+  },
+  {
+   "n": 54,
+   "sa": "विश्वेदेवादिनामानि ससंवबोधनमुच्चरेत् ।\nइदं वः पाद्यमिति सकुशपुष्पाक्षतोदकैः ॥",
+   "hi": "संबोधन सहित विश्वेदेव आदि के नाम उच्चारित करे, (और) \"यह आपका पाद्य है\" (कहकर) कुश, फूल, अक्षत और जल से",
+   "en": "one should utter the names of the Vishvedevas and the rest in the vocative, and saying \"This is water for your feet\", with kusha, flowers, unbroken rice and water"
+  },
+  {
+   "n": 55,
+   "sa": "पाद्यं दत्त्वा स्वयमपि क्षालिताङ्घ्रिरुदङ्मुखः ।\nआचम्य युग्मक्लृप्तांस्तानासनेषूपवेश्य च ॥",
+   "hi": "पाद्य देकर, स्वयं भी पैर धोकर, उत्तर की ओर मुख करके आचमन करके, जोड़ों में नियत उन (ब्राह्मणों) को आसनों पर बैठाकर,",
+   "en": "give the water for their feet; then, washing his own feet too, facing north and sipping water, seating those Brahmins, appointed in pairs, on their seats,"
+  },
+  {
+   "n": 56,
+   "sa": "विश्वेदेवस्वरूपस्य ब्राह्मणस्येदमासनम् ।\nइति दर्भासनं दत्त्वा दर्भपाणिः स्वयं स्थितः ॥",
+   "hi": "\"विश्वेदेव स्वरूप ब्राह्मण का यह आसन है\", ऐसा (कहकर) दर्भ का आसन देकर, स्वयं हाथ में दर्भ लिए खड़ा होकर,",
+   "en": "saying \"This is the seat of the Brahmin who is the Vishvedeva\", he should give a seat of darbha grass and stand with darbha in his hand,"
+  },
+  {
+   "n": 57,
+   "sa": "अस्मिन्नान्दीमुखश्राद्धे विश्वेदेवार्थ इत्यपि ।\nभवद्भ्यां क्षण इत्युक्त्वा क्रियतामिति संवदेत् ॥",
+   "hi": "\"इस नांदीमुख श्राद्ध में विश्वेदेवों के लिए आप दोनों (यह) क्षण (दें)\", ऐसा कहकर \"किया जाए\" कहे।",
+   "en": "and saying \"In this Nandimukha shraddha, for the Vishvedevas, may you two grant the occasion\", he should say \"Let it be done\"."
+  },
+  {
+   "n": 58,
+   "sa": "प्राप्नुतामिति सम्प्रोच्य भवन्ताविति संवदेत् ।\nवदेतां प्राप्नुयावेति तौ च ब्राह्मणपुङ्गवौ ॥",
+   "hi": "\"प्राप्त करें\" कहकर \"आप दोनों\" कहे; और वे दोनों श्रेष्ठ ब्राह्मण \"हम प्राप्त करें\" कहें।",
+   "en": "Saying \"May you receive\", he should say \"you two\"; and the two excellent Brahmins should reply \"May we receive\"."
+  },
+  {
+   "n": 59,
+   "sa": "सम्पूर्णमस्तु सङ्कल्पसिद्धिरस्त्विति तान् प्रति ।\nभवन्तोऽनुगृह्णन्त्विति प्रार्थयेद् द्विजपुङ्गवान् ॥",
+   "hi": "उनसे (कहे): \"(यह) संपूर्ण हो, संकल्प सिद्ध हो\"; (और) श्रेष्ठ द्विजों से प्रार्थना करे, \"आप अनुग्रह करें\"।",
+   "en": "To them he should say, \"May it be complete, may the resolve be fulfilled\"; and he should entreat the excellent twice-born, \"Be gracious to me.\""
+  },
+  {
+   "n": 60,
+   "sa": "ततः शुद्धकदल्यादिपात्रेषु क्षालितेषु च ।\nअन्नादिभोज्यद्रव्याणि दत्त्वा दर्भैः पृथक् पृथक् ॥",
+   "hi": "फिर शुद्ध, धोए हुए केले आदि के पत्तलों में अन्न आदि भोजन की वस्तुएँ देकर, अलग-अलग दर्भ से",
+   "en": "Then, serving rice and other foods on clean, washed plates of plantain leaf and the like, spreading darbha around each separately,"
+  },
+  {
+   "n": 61,
+   "sa": "परिस्तीर्य स्वयं तत्र परिषिच्योदकेन च ।\nहस्ताभ्यामवलम्ब्याथ पात्रं प्रत्येकमादरात् ॥",
+   "hi": "चारों ओर बिछाकर, स्वयं वहाँ जल से परिषेचन करके, फिर आदर से प्रत्येक पात्र को दोनों हाथों से थामकर,",
+   "en": "sprinkling water around them himself, and then reverently holding each plate with both hands,"
+  },
+  {
+   "n": 62,
+   "sa": "पृथिवी ते पात्रमित्यादि कृत्वा तत्र व्यवस्थितान् ।\nदेवादींश्च चतुर्थ्यन्ताननूद्याक्षतसंयुतान् ॥",
+   "hi": "\"पृथ्वी तुम्हारा पात्र है\" आदि (कहकर), वहाँ स्थित देवता आदि को चतुर्थी-अंत (नामों से) अक्षत सहित कहकर,",
+   "en": "saying \"The earth is your vessel\" and so on, and naming the gods and the rest seated there in the dative, with unbroken rice,"
+  },
+  {
+   "n": 63,
+   "sa": "उदग्गृहीत्वा स्वाहेति देवार्थेऽन्नं यजेत्पुनः ।\nन ममेति वदेदन्ते सर्वत्रायं विधिक्रमः ॥",
+   "hi": "उत्तर की ओर (जल) लेकर \"स्वाहा\" (कहकर) देवता के लिए अन्न अर्पित करे; अंत में \"मेरा नहीं\" कहे; सब जगह यही विधि का क्रम है।",
+   "en": "taking water towards the north, he should offer the food for the god with \"svaha\", and at the end say \"Not mine\"; this is the order of the rite everywhere."
+  },
+  {
+   "n": 64,
+   "sa": "यत्पादपद्मस्मरणाद्यस्य नामजपादपि ।\nन्यूनं कर्म भवेत्पूर्णं तं वन्दे साम्बमीश्वरम् ॥",
+   "hi": "\"जिनके चरण-कमलों के स्मरण से और जिनके नाम के जप से भी अधूरा कर्म पूरा हो जाता है, उन अंबा सहित ईश्वर की मैं वंदना करता हूँ।\"",
+   "en": "\"I bow to the Lord with Amba, by remembering whose lotus feet, and by reciting whose name, an incomplete rite becomes complete.\""
+  },
+  {
+   "n": 65,
+   "sa": "इति जप्त्वा ततो ब्रूयान्मया कृतमिदं पुनः ।\nनान्दीमुखश्राद्धमिति यथोक्तं च वदेत्ततः ॥",
+   "hi": "ऐसा जपकर फिर कहे, \"मैंने यह नांदीमुख श्राद्ध किया\", और फिर जैसा कहा गया है (वैसे) कहे।",
+   "en": "Having recited this, he should say, \"I have performed this Nandimukha shraddha\", and then speak as prescribed."
+  },
+  {
+   "n": 66,
+   "sa": "अस्त्विति ब्रूतेति च तान्प्रसाद्य द्विजपुङ्गवान् ।\nविसृज्य स्वकरस्थोदं प्रणम्य भुवि दण्डवत् ॥",
+   "hi": "\"(ऐसा) हो, कहिए\", (ऐसा कहकर) उन श्रेष्ठ ब्राह्मणों को प्रसन्न करके, अपने हाथ का जल छोड़कर, भूमि पर दंडवत प्रणाम करके,",
+   "en": "Pleasing those excellent Brahmins with \"Say: so be it\", releasing the water in his hand and prostrating full length on the ground,"
+  },
+  {
+   "n": 67,
+   "sa": "उत्थाय च ततो ब्रूयादमृतं भवतु द्विजान् ।\nप्रार्थयेच्च परं प्रीत्या कृताञ्जलिरुदारधीः ॥",
+   "hi": "फिर उठकर ब्राह्मणों से कहे \"अमृत हो\", और उदार बुद्धि वाला हाथ जोड़कर बड़े प्रेम से प्रार्थना करे।",
+   "en": "he should rise and say to the Brahmins, \"May it be nectar\", and, generous of mind, entreat them with folded hands and great affection."
+  },
+  {
+   "n": 68,
+   "sa": "श्रीरुद्रं चमकं सूक्तं पौरुषं च यथाविधि ।\nचित्ते सदाशिवं ध्यात्वा जपेद् ब्रह्माणि पञ्च च ॥",
+   "hi": "श्रीरुद्र, चमक, पुरुष-सूक्त को विधिपूर्वक, और चित्त में सदाशिव का ध्यान करके पाँच ब्रह्म (मंत्रों) का जप करे।",
+   "en": "He should recite the Shri Rudra, the Chamaka and the Purusha hymn duly, and, meditating on Sadashiva in his mind, the five Brahman mantras."
+  },
+  {
+   "n": 69,
+   "sa": "भोजनान्ते रुद्रसूक्तं क्षमापय द्विजान् पुनः ।\nतन्मन्त्रेण ततो दद्यादुत्तरापोशणं पुरः ॥",
+   "hi": "भोजन के अंत में रुद्र-सूक्त (जपे), फिर ब्राह्मणों से क्षमा माँगे; फिर उस मंत्र से सामने उत्तरापोशन (का जल) दे।",
+   "en": "At the end of the meal he should recite the Rudra hymn and ask the Brahmins' forgiveness again; then, with that mantra, offer them the closing sip of water."
+  },
+  {
+   "n": 70,
+   "sa": "प्रक्षालिताङ्घ्रिराचम्य पिण्डस्थानं व्रजेत्ततः ।\nआसीनः प्राङ्मुखो मौनी प्राणायामत्रयं चरेत् ॥",
+   "hi": "फिर पैर धोकर, आचमन करके पिंड के स्थान पर जाए; पूर्व की ओर मुख करके बैठकर मौन रहकर तीन प्राणायाम करे।",
+   "en": "Then, washing his feet and sipping water, he should go to the place for the rice balls; sitting facing east, silent, he should perform three rounds of breath control."
+  },
+  {
+   "n": 71,
+   "sa": "नान्दीमुखोक्तश्राद्धाङ्गं करिष्ये पिण्डदानकम् ।\nइति सङ्कल्प्य दक्षादि समारभ्योदकान्तिकम् ॥",
+   "hi": "\"नांदीमुख श्राद्ध के अंग रूप पिंड-दान करूँगा\", ऐसा संकल्प करके, दक्षिण से आरंभ करके जल तक,",
+   "en": "Resolving, \"I shall offer the rice balls that are part of the Nandimukha shraddha\", beginning from the south and going towards the water,"
+  },
+  {
+   "n": 72,
+   "sa": "नव रेखाः समालिख्य प्रागग्रान्द्वादश क्रमात् ।\nसंस्तीर्य दर्भान्दक्षादिदेवादिस्थानपञ्चकम् ॥",
+   "hi": "नौ रेखाएँ खींचकर, क्रम से बारह पूर्व की ओर नोक वाले दर्भ बिछाकर, दक्षिण आदि से देव आदि के पाँच स्थानों पर",
+   "en": "drawing nine lines and spreading twelve darbha blades in order with their tips to the east, at the five places of the gods and the rest from the south,"
+  },
+  {
+   "n": 73,
+   "sa": "तूष्णीं दद्यात्साक्षतोदं त्रिषु स्थानेषु च क्रमात् ।\nस्थानेष्वन्येषु मातृषु मार्ज्जयन्तास्ततः परम् ॥",
+   "hi": "चुपचाप तीन स्थानों पर क्रम से अक्षत सहित जल दे; दूसरे स्थानों पर माताओं के लिए \"मार्जयंताम्\" (कहकर), उसके बाद",
+   "en": "he should silently pour water with unbroken rice on three places in order; on the other places, for the mothers, with \"May they cleanse themselves\"; after that,"
+  },
+  {
+   "n": 74,
+   "sa": "अत्रेति पितरः पश्चात्साक्षतोदं समर्च्य च ।\nदद्यात्ततः क्रमेणैव देवादिस्थानपञ्चके ॥",
+   "hi": "\"अत्र पितरः\" (कहकर) फिर अक्षत सहित जल से पूजा करके, फिर क्रम से ही देव आदि के पाँच स्थानों पर देकर,",
+   "en": "with \"Here, ancestors\", worshipping again with water and unbroken rice, he should offer in order at the five places of the gods and the rest,"
+  },
+  {
+   "n": 75,
+   "sa": "तत्तद्देवादिनामानि चतुर्थ्यन्तान्युदीर्य च ।\nपिण्डत्रयं ततो दद्यात्प्रत्येकं स्थानपञ्चके ॥",
+   "hi": "उन-उन देव आदि के नाम चतुर्थी-अंत में बोलकर, फिर पाँचों स्थानों में से प्रत्येक पर तीन पिंड दे।",
+   "en": "uttering the names of each god and the rest in the dative; then he should offer three rice balls at each of the five places."
+  },
+  {
+   "n": 76,
+   "sa": "स्वगृह्योक्तेन मार्गेण दद्यात्पिण्डान्पृथक्पृथक् ।\nदद्यादिदं साक्षतं च पितृसाद्गुण्यहेतवे ॥",
+   "hi": "अपने गृह्य-सूत्र में बताए मार्ग से अलग-अलग पिंड दे; और पितरों की संतुष्टि के लिए अक्षत सहित यह (जल) दे।",
+   "en": "He should offer the rice balls separately by the method of his own household manual, and offer this water with unbroken rice for the ancestors' satisfaction."
+  },
+  {
+   "n": 77,
+   "sa": "ध्यायेत्सदाशिवं देवं हृदयाम्भोजमध्यतः ।\nतत्पादपद्मस्मरणादिति श्लोकं पठन् पुनः ॥",
+   "hi": "हृदय-कमल के बीच देव सदाशिव का ध्यान करे, और फिर \"तत्पादपद्मस्मरणात्\" (वाला) श्लोक पढ़े।",
+   "en": "He should meditate on the god Sadashiva within the lotus of the heart and recite again the verse \"By remembering whose lotus feet\"."
+  },
+  {
+   "n": 78,
+   "sa": "नमस्कृत्य ब्राह्मणेभ्यो दक्षिणां च स्वशक्तितः ।\nदत्त्वा क्षमापय च तान् विसृज्य च ततः क्रमात् ॥",
+   "hi": "ब्राह्मणों को नमस्कार करके, अपनी शक्ति के अनुसार दक्षिणा देकर, उनसे क्षमा माँगकर, फिर क्रम से उन्हें विदा करके,",
+   "en": "Bowing to the Brahmins, giving them gifts according to his means, asking their forgiveness and then sending them off in order,"
+  },
+  {
+   "n": 79,
+   "sa": "पिण्डानुत्सृज्य गोग्रासं दद्यान्नो चेज्जले क्षिपेत् ।\nपुण्याहवाचनं कृत्वा भुञ्जीत स्वजनैः सह ॥",
+   "hi": "पिंडों को उठाकर गाय को ग्रास दे, नहीं तो जल में डाल दे; पुण्याहवाचन करके अपने लोगों के साथ भोजन करे।",
+   "en": "he should take up the rice balls and give them to a cow, or else cast them into water; then, having the auspicious day proclaimed, eat with his own people."
+  },
+  {
+   "n": 80,
+   "sa": "अन्येद्युः प्रातरुत्थाय कृतनित्यक्रियः सुधीः ।\nउपोष्य क्षौरकर्मादि कक्षोपस्थविवर्जितम् ॥",
+   "hi": "अगले दिन प्रातः उठकर, नित्य क्रिया करके, बुद्धिमान (साधक) उपवास करके, काँख और गुह्य-स्थान को छोड़कर मुंडन आदि करे,",
+   "en": "The next day, rising at dawn and doing his daily rites, the wise one should fast and have himself shaved and so on, leaving the armpits and private parts,"
+  },
+  {
+   "n": 81,
+   "sa": "केशश्मश्रुनखानेव कर्मावधि विसृज्य च ।\nसमाष्टिकेशान्विधिवत्कारयित्वा विधानतः ॥",
+   "hi": "केश, दाढ़ी-मूँछ और नख को ही कर्म तक छोड़कर, विधिपूर्वक आठ केशों सहित (मुंडन) करवाकर,",
+   "en": "having the hair, beard and nails removed for the rite, and having the shaving done duly, leaving eight hairs,"
+  },
+  {
+   "n": 82,
+   "sa": "स्नात्वा धौतपटः शुद्धो द्विराचम्याथ वाग्यतः ।\nभस्म सन्धार्य विधिना कृत्वा पुण्याहवाचनम् ॥",
+   "hi": "स्नान करके, धुले वस्त्र वाला, शुद्ध, दो बार आचमन करके, वाणी को रोके हुए, विधि से भस्म धारण करके, पुण्याहवाचन करके,",
+   "en": "he should bathe, put on washed clothes, become pure, sip water twice, keep silent, put on ash duly and have the auspicious day proclaimed;"
+  },
+  {
+   "n": 83,
+   "sa": "तेन सम्प्रोक्ष्य सम्प्राप्य शुद्धदेहस्वभावतः ।\nहोमद्रव्यार्थमाचार्यदक्षिणार्थं विहाय च ॥",
+   "hi": "उस (जल) से प्रोक्षण करके, स्वभाव से शुद्ध देह पाकर, होम की सामग्री के लिए और आचार्य की दक्षिणा के लिए (कुछ) छोड़कर,",
+   "en": "sprinkling himself with that water and so becoming pure in body, keeping back only what is needed for the fire offering and for the teacher's fee,"
+  },
+  {
+   "n": 84,
+   "sa": "द्रव्यजातं महेशाय द्विजेभ्यश्च विशेषतः ।\nभक्तेभ्यश्च प्रदायाथ शिवाय गुरुरूपिणे ॥",
+   "hi": "सारी धन-राशि महेश के लिए, विशेषकर ब्राह्मणों और भक्तों को देकर, फिर गुरु-रूपी शिव को",
+   "en": "he should give away all his wealth for Mahesha, especially to Brahmins and devotees; and then, to Shiva in the form of the teacher,"
+  },
+  {
+   "n": 85,
+   "sa": "वस्त्रादि दक्षिणां दत्त्वा प्रणम्य भुवि दण्डवत् ।\nदोरकौपीनवसनं दण्डाद्यं क्षालितं भुवि ॥",
+   "hi": "वस्त्र आदि दक्षिणा देकर, भूमि पर दंडवत प्रणाम करके, डोरी, लंगोटी, वस्त्र, दंड आदि भूमि पर धोकर,",
+   "en": "giving clothes and other gifts and prostrating full length on the ground, washing on the ground the cord, loincloth, garment, staff and the rest,"
+  },
+  {
+   "n": 86,
+   "sa": "आदाय होमद्रव्याणि समिधादीनि च क्रमात् ।\nसमुद्रतीरे नद्यां वा पर्वते वा शिवालये ॥",
+   "hi": "होम की सामग्री और समिधा आदि क्रम से लेकर, सागर के तट पर, नदी पर, पर्वत पर, शिवालय में,",
+   "en": "and taking in order the materials for the fire offering, the kindling and the rest, by the seashore, a river, on a mountain, in a Shiva temple,"
+  },
+  {
+   "n": 87,
+   "sa": "अरण्ये चापी गोष्ठे वा विचार्य स्थानमुत्तमम् ।\nस्थित्वाचम्य ततः पूर्वं कृत्वा मानसमञ्जरीम् ॥",
+   "hi": "वन में या गोशाला में, उत्तम स्थान का विचार करके, (वहाँ) बैठकर आचमन करके, फिर पहले मानस-मंजरी करके,",
+   "en": "in a forest or a cowshed, choosing the best place, he should sit there, sip water and first perform the \"garland of the mind\";"
+  },
+  {
+   "n": 88,
+   "sa": "ब्राह्ममोङ्कारसहितं नमो ब्रह्मण इत्यपि ।\nजपित्वा त्रिस्ततो ब्रूयादग्निमीले पुरोहितम् ॥",
+   "hi": "ॐकार सहित ब्राह्म (मंत्र), और \"नमो ब्रह्मणे\" भी तीन बार जपकर, फिर \"अग्निमीळे पुरोहितम्\" कहे,",
+   "en": "reciting three times the Brahman mantra with Om, and \"Salutation to Brahman\", he should then say \"I praise Agni, the household priest\","
+  },
+  {
+   "n": 89,
+   "sa": "अथ महाव्रतमिति अग्निर्वै देवनामतः ।\nतथैतस्य समाम्नायमिषे त्वोर्ज्जेत्वा वेति तत् ॥",
+   "hi": "फिर \"अथ महाव्रतम्\", \"अग्निर्वै देवानाम्\", और उसी प्रकार इसका समाम्नाय \"इषे त्वोर्जे त्वा\",",
+   "en": "then \"Now the great vow\", \"Agni is the lowest of the gods\", and likewise its recitation \"For food you, for strength you\","
+  },
+  {
+   "n": 90,
+   "sa": "अग्न आयाहि वीतये शन्नो देवीरभिष्टये ।\nपश्चात्प्रोच्य मयरसतजभनलगैः सह ॥",
+   "hi": "\"अग्न आयाहि वीतये\", \"शं नो देवीरभिष्टये\", फिर \"मयरसतजभनलगैः\" के साथ",
+   "en": "\"Come, Agni, to the feast\", \"May the divine waters be a blessing to us\", then the line with \"ma, ya, ra, sa, ta, ja, bha, na, la, ga\""
+  },
+  {
+   "n": 91,
+   "sa": "सम्मितं च ततः पञ्चसंवत्सरमयं ततः ।\nसमाम्नायः समाम्नातः अथ शिक्षां वदेत्पुनः ।\nप्रवक्ष्यामीत्युदीर्याथ वृद्धिरादैच्च संवदेत् ॥",
+   "hi": "\"सम्मितम्\" कहकर, फिर \"पंचसंवत्सरमयम्\", फिर \"समाम्नायः समाम्नातः\", फिर शिक्षा (का वाक्य) \"प्रवक्ष्यामि\" कहकर, फिर \"वृद्धिरादैच्\" कहे,",
+   "en": "ending \"measured\", then \"made of five years\", then \"The traditional list has been recited\", then the line of phonetics ending \"I shall explain\", then \"Vriddhi is a, ai and au\","
+  },
+  {
+   "n": 92,
+   "sa": "अथातो धर्मजिज्ञासेत्युच्चार्य पुनरञ्जसा ।\nअथातो ब्रह्मजिज्ञासा वेदादीनपि सञ्जपेत् ॥",
+   "hi": "\"अथातो धर्मजिज्ञासा\" का उच्चारण करके फिर तुरंत \"अथातो ब्रह्मजिज्ञासा\", और वेद आदि (के आरंभ) भी जपे।",
+   "en": "\"Now therefore the inquiry into dharma\", and then at once \"Now therefore the inquiry into Brahman\"; he should recite the openings of the Vedas and the rest."
+  },
+  {
+   "n": 93,
+   "sa": "ब्रह्माणमिन्द्रं सूर्यं च सोमं चैव प्रजापतिम् ।\nआत्मानमन्तरात्मानं ज्ञानात्मानमतः परम् ॥",
+   "hi": "ब्रह्मा, इंद्र, सूर्य, सोम, प्रजापति, आत्मा, अंतरात्मा, ज्ञानात्मा, उसके बाद",
+   "en": "Brahma, Indra, the Sun, Soma, Prajapati, the self, the inner self, the self of knowledge, and after that"
+  },
+  {
+   "n": 94,
+   "sa": "परमात्मानमपि च प्रणवाद्यं नमोन्तकम् ।\nचतुर्थ्यन्तं जपित्वाऽथ सक्तुमुष्टिं प्रगृह्य च ॥",
+   "hi": "परमात्मा को भी प्रणव से आरंभ, चतुर्थी-अंत और नमः-अंत वाले (मंत्रों) से जपकर, फिर मुट्ठी भर सत्तू लेकर,",
+   "en": "the Supreme Self too, with mantras beginning with Om, in the dative and ending with \"namah\"; then, taking a handful of barley flour,"
+  },
+  {
+   "n": 95,
+   "sa": "प्राश्याथ प्रणवेनैव द्विराचम्याथ संस्पृशेत् ।\nनाभिं मन्त्रान्वक्ष्यमाणं प्रणवाद्यान्नमोऽन्तकान् ॥",
+   "hi": "प्रणव से ही खाकर, दो बार आचमन करके, नाभि का स्पर्श करे, (और) आगे कहे जाने वाले प्रणव से आरंभ और नमः-अंत वाले मंत्र (जपे):",
+   "en": "and eating it with Om alone, sipping water twice, he should touch his navel and recite the mantras to be given next, beginning with Om and ending with \"namah\":"
+  },
+  {
+   "n": 96,
+   "sa": "आत्मानमन्तरात्मानं ज्ञानात्मानं पुरं पुनः ।\nआत्मानं च समुच्चार्य प्रजापतिमतः परम् ॥",
+   "hi": "आत्मा, अंतरात्मा, ज्ञानात्मा, फिर पर (आत्मा), और आत्मा का उच्चारण करके, उसके बाद प्रजापति,",
+   "en": "the self, the inner self, the self of knowledge, then the supreme, and the self, and after that Prajapati,"
+  },
+  {
+   "n": 97,
+   "sa": "स्वाहान्तान्प्रजपेत्पश्चात्पयोदधिघृतं पृथक् ।\nत्रिवारं प्रणवेनैव प्राश्याचम्य द्विधा पुनः ॥",
+   "hi": "(इन्हें) स्वाहा-अंत (करके) जपे; फिर दूध, दही और घी अलग-अलग प्रणव से ही तीन बार खाकर फिर दो बार आचमन करके,",
+   "en": "reciting them ending in \"svaha\"; then, eating milk, curd and ghee separately three times each with Om alone, and sipping water twice again,"
+  },
+  {
+   "n": 98,
+   "sa": "प्रागास्य उपविश्याथ दृढचित्तः स्थिरासनः ।\nयथोक्तविधिना सम्यक्प्राणायामत्रयं चरेत् ॥",
+   "hi": "फिर पूर्व की ओर मुख करके बैठकर, दृढ़ चित्त और स्थिर आसन वाला (साधक) बताई गई विधि से भली प्रकार तीन प्राणायाम करे।",
+   "en": "he should sit facing east, firm of mind and steady in his seat, and perform three rounds of breath control well, by the prescribed method."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
