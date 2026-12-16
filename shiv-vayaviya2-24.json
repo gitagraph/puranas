@@ -1,0 +1,447 @@
+{
+ "chapter": 24,
+ "title_sa": "शास्त्रोक्तशिवपूजनवर्णनम्",
+ "title_hi": "शास्त्र में कही शिव-पूजा",
+ "title_en": "Shiva's Worship as Scripture Lays It Down",
+ "summary_hi": "उपमन्यु बाहरी पूजा का क्रम बताते हैं: मूल मंत्र से पूजा-स्थान का प्रोक्षण, अस्त्र से विघ्न हटाना, कवच से घेरना, दर्भ बिछाना; प्रोक्षणी, अर्घ्य, पाद्य और आचमन के चार पात्रों में जल और रत्न, सोना, चंदन, उशीर, जायफल, कपूर, इलायची, कुश, जौ, तिल आदि पवित्र द्रव्य डालना और धेनु-मुद्रा दिखाना। फिर विनायक की, द्वार के दक्षिण में स्वर्ण-पर्वत जैसे, त्रिनेत्र, चतुर्भुज, शूल, मृगी, टंक और बेंत लिए नंदी की, और उत्तर में उनकी पत्नी मरुत-पुत्री सुयशा की पूजा; भीतर जाकर निर्माल्य हटाना और ईशान में चंड को निर्माल्य देना। आसन की कल्पना: आधार-शक्ति, कुंडली के आकार के पाँच फणों वाले अनंत, सिंह के पैरों वाला आसन जिसके पाए धर्म, ज्ञान, वैराग्य और ऐश्वर्य हैं, अष्टदल श्वेत कमल जिसके दल अणिमा आदि आठ सिद्धियाँ और केसर वामा आदि शक्तियाँ हैं, और ऊपर तीन तत्त्व। फिर आवाहन, स्थापन, सन्निरोध, निरीक्षण और नमस्कार की मुद्राएँ, और लिंग में अंबा सहित शिव का आवाहन। स्नान: पंचगव्य, घी, दूध, दही, मधु, फलों के रस, तिल, सत्तू, उबटन, गर्म जल, बिल्व-पत्र, आँवला, हल्दी, गंध-जल, स्वर्ण-जल, कलश, शंख या हाथ से, पवमान, रुद्र, नील, त्वरित, लिंग-सूक्त, अथर्वशिरस, ऋक्, साम और पाँच ब्रह्म मंत्रों के साथ; देव और देवी में कोई भेद नहीं, पहले देव फिर देवी। फिर वस्त्र, यज्ञोपवीत, पाद्य से मुखवास तक, मुकुट, आभूषण, माला, चँवर, छत्र, दर्पण, और गीत-नृत्य और जय-ध्वनि के साथ नौ दीपकों से नीराजन, अर्घ्य, पुष्पांजलि, नैवेद्य, तांबूल, जप, प्रदक्षिणा, स्तुति, आत्मसमर्पण और क्षमा-प्रार्थना। संकट में केवल भाव से एक फूल चढ़ाना भी परम धर्म है; शिव की पूजा किए बिना भोजन न करे, और भूल से करे तो उसका प्रायश्चित्त करे।",
+ "summary_en": "Upamanyu gives the order of outer worship: sprinkling the place of worship with the root mantra, driving off obstacles with the weapon mantra, enclosing it with the armour mantra and spreading darbha; filling the four vessels, for sprinkling, honour-water, foot-water and sipping-water, with water and holy things such as gems, gold, sandal, vetiver, nutmeg, camphor, cardamom, kusha, barley and sesame, and showing the cow gesture. Then Vinayaka is worshipped; at the right of the door Nandi, like a golden mountain, three-eyed and four-armed, holding a trident, a doe, an axe and a cane; at the left his wife Suyasha, daughter of the Maruts; entering, the old offerings are removed and given to Chanda in the northeast. The seat is imagined: the supporting power, Ananta coiled with five hoods, a throne on lion legs whose legs are dharma, knowledge, detachment and sovereignty, a white eight-petalled lotus whose petals are the eight powers beginning with minuteness and whose filaments are the powers beginning with Vama, and above it the three principles. Then come the gestures of invoking, installing, enclosing, gazing and saluting, and the invoking of Shiva with Amba in the linga. The bath uses the five products of the cow, ghee, milk, curd, honey, fruit juices, sesame, barley meal, paste and warm water, rubbing with bilva leaves, myrobalan and turmeric, perfumed water and water with gold, poured from a pot, conch or the hand, with the Pavamana, Rudra, Nila and Tvarita hymns, the Linga hymn, the Atharvashiras, Rig and Sama verses and the five Brahman mantras; there is no difference between God and Goddess, the god first and then the Goddess. Then come clothes and thread, the offerings from foot-water to mouth-freshener, crown, ornaments, garlands, whisks, parasol and mirror, the waving of nine lamps with song, dance and cries of victory, honour-water, flowers, food, betel, recitation, circling, praise, self-offering and asking forgiveness. In hardship, even a single flower offered with feeling is the highest dharma; one should not eat without worshipping Shiva, and if one does so by mistake one should make amends.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "प्रोक्षयेन्मूलमन्त्रेण पूजास्थानं विशुद्धये ।\nगन्धचन्दनतोयेन पुष्पं तत्र विनिक्षिपेत् ॥",
+   "hi": "शुद्धि के लिए मूल मंत्र से पूजा-स्थान का प्रोक्षण करे, (और) गंध-चंदन के जल से वहाँ फूल डाले।",
+   "en": "To purify the place of worship one should sprinkle it with the root mantra and scatter a flower there with water of perfume and sandal.",
+   "speaker_sa": "उपमन्युरुवाच",
+   "speaker_hi": "उपमन्यु ने कहा",
+   "speaker_en": "Upamanyu said"
+  },
+  {
+   "n": 2,
+   "sa": "अस्त्रेणोत्सार्य वै विघ्नानवगुण्ठ्य च वर्मणा ।\nअस्त्रं दिक्षु प्रविन्यस्य कल्पयेदर्चनाभुवम् ॥",
+   "hi": "अस्त्र से विघ्नों को हटाकर, कवच से घेरकर, दिशाओं में अस्त्र रखकर, अर्चना की भूमि तैयार करे।",
+   "en": "Driving away obstacles with the weapon mantra, enclosing it with the armour mantra and setting the weapon in the directions, one should prepare the ground of worship."
+  },
+  {
+   "n": 3,
+   "sa": "तत्र दर्भान्परिस्तीर्य क्षालयेत्प्रोक्षणादिभिः ।\nसंशोध्य सर्वपात्राणि द्रव्यशुद्धिं समाचरेत् ॥",
+   "hi": "वहाँ दर्भ बिछाकर, प्रोक्षण आदि से धोकर, सब पात्रों को शुद्ध करके, द्रव्यों की शुद्धि करे।",
+   "en": "Spreading darbha there, washing it with sprinkling and the like and cleansing all the vessels, one should purify the offerings."
+  },
+  {
+   "n": 4,
+   "sa": "प्रोक्षणीमर्घ्यपात्रं च पाद्यपात्रमतः परम् ।\nतथैवाचमनीयस्य पात्रं चेति चतुष्टयम् ॥",
+   "hi": "प्रोक्षणी, अर्घ्य-पात्र, उसके बाद पाद्य-पात्र, और वैसे ही आचमन का पात्र, ये चार हैं।",
+   "en": "The sprinkling vessel, the vessel for honour-water, then the vessel for foot-water, and likewise the vessel for sipping-water: these are the four."
+  },
+  {
+   "n": 5,
+   "sa": "प्रक्षाल्य प्रोक्ष्य वीक्ष्याथ क्षिपेत्तेषु जलं शिवम् ।\nपुण्यद्रव्याणि सर्वाणि यथालाभं विनिक्षिपेत् ॥",
+   "hi": "(उन्हें) धोकर, प्रोक्षण करके, देखकर, उनमें शुभ जल डाले, और जो मिलें वे सब पवित्र द्रव्य डाले:",
+   "en": "Washing, sprinkling and looking at them, one should pour auspicious water into them and add whatever holy substances are at hand:"
+  },
+  {
+   "n": 6,
+   "sa": "रत्नानि रजतं हेम गन्धपुष्पाक्षतादयः ।\nफलपल्लवदर्भांश्च पुण्यद्रव्याण्यनेकधा ॥",
+   "hi": "रत्न, चाँदी, सोना, गंध, फूल, अक्षत आदि, फल, पल्लव और दर्भ, अनेक प्रकार के पवित्र द्रव्य।",
+   "en": "gems, silver, gold, perfume, flowers, unbroken rice and the like, fruits, sprouts and darbha, holy things of many kinds."
+  },
+  {
+   "n": 7,
+   "sa": "स्नानोदके सुगन्धादि पानीये च विशेषतः ।\nशीतलानि मनोज्ञानी कुसुमादीनि निक्षिपेत् ॥",
+   "hi": "स्नान के जल में सुगंध आदि, और विशेष रूप से पीने के जल में ठंडे, मनोहर फूल आदि डाले।",
+   "en": "Into the bathing water one should put perfume and the like, and especially into the drinking water cool and pleasing flowers and the like."
+  },
+  {
+   "n": 8,
+   "sa": "उशीरं चन्दनं चैव पाद्ये तु परिकल्पयेत् ।\nजातिकङ्कोलकर्पूरबहुमूलतमालकान् ॥",
+   "hi": "पाद्य में उशीर और चंदन रखे; जायफल, कंकोल, कपूर, बहुमूल और तमालक,",
+   "en": "In the foot-water one should put vetiver and sandal; nutmeg, kankola, camphor, bahumula and tamalaka"
+  },
+  {
+   "n": 9,
+   "sa": "क्षिपेदाचमनीये च चूर्णयित्वा विशेषतः ।\nएलां पात्रेषु सर्वेषु कर्पूरं चन्दनं तथा ॥",
+   "hi": "विशेष रूप से चूर्ण करके आचमनीय में डाले; और सब पात्रों में इलायची, कपूर और चंदन।",
+   "en": "one should grind and put especially into the sipping-water; and cardamom, camphor and sandal into all the vessels."
+  },
+  {
+   "n": 10,
+   "sa": "कुशाग्राण्यक्षतांश्चैव यवव्रीहितिलानपि ।\nआज्यसिद्धार्थपुष्पाणि भसितं चार्घ्यपात्रके ॥",
+   "hi": "अर्घ्य-पात्र में कुश की नोकें, अक्षत, जौ, धान, तिल, घी, सरसों, फूल और भस्म।",
+   "en": "In the vessel for honour-water: tips of kusha, unbroken rice, barley, paddy, sesame, ghee, mustard, flowers and ash."
+  },
+  {
+   "n": 11,
+   "sa": "कुशपुष्पयवव्रीहिबहुमूलतमालकान् ।\nप्रक्षिपेत् प्रोक्षणीपात्रे भसितं च यथाक्रमम् ॥",
+   "hi": "प्रोक्षणी-पात्र में क्रम से कुश, फूल, जौ, धान, बहुमूल, तमालक और भस्म डाले।",
+   "en": "Into the sprinkling vessel one should put in order kusha, flowers, barley, paddy, bahumula, tamalaka and ash."
+  },
+  {
+   "n": 12,
+   "sa": "सर्वत्र मन्त्रं विन्यस्य वर्मणावेष्ट्य बाह्यतः ।\nपश्चादस्त्रेण संरक्ष्य धेनुमुद्रां प्रदर्शयेत् ॥",
+   "hi": "सब जगह मंत्र रखकर, बाहर से कवच से घेरकर, फिर अस्त्र से रक्षा करके धेनु-मुद्रा दिखाए।",
+   "en": "Placing the mantra in each, enclosing them outside with the armour mantra and then guarding them with the weapon mantra, one should show the cow gesture."
+  },
+  {
+   "n": 13,
+   "sa": "पूजाद्रव्याणि सर्वाणि प्रोक्षणीपात्रवारिणा ।\nसम्प्रोक्ष्य मूलमन्त्रेण शोधयेद्विधिवत्ततः ॥",
+   "hi": "फिर सब पूजा-द्रव्यों पर प्रोक्षणी-पात्र के जल से प्रोक्षण करके, मूल मंत्र से विधिवत् शुद्ध करे।",
+   "en": "Then, sprinkling all the offerings with water from the sprinkling vessel, one should purify them duly with the root mantra."
+  },
+  {
+   "n": 14,
+   "sa": "पात्राणां प्रोक्षणीमेकामलाभे सर्वकर्मसु ।\nसाधयेदर्घ्यमद्भिस्तत्सामान्यं साधकोत्तमः ॥",
+   "hi": "पात्र न मिलने पर श्रेष्ठ साधक सब कर्मों में एक प्रोक्षणी (रखे), और जल से वह सामान्य अर्घ्य तैयार करे।",
+   "en": "If vessels are lacking, the excellent practitioner may use a single sprinkling vessel for all the rites and prepare with water that common honour-water."
+  },
+  {
+   "n": 15,
+   "sa": "ततो विनायकं देवं भक्ष्यभोज्यादिभिः क्रमात् ।\nपूजयित्वा विधानेन द्वारपार्श्वेऽथ दक्षिणे ॥",
+   "hi": "फिर भक्ष्य, भोज्य आदि से क्रम से विधिपूर्वक विनायक देव की पूजा करके, फिर द्वार के दाहिनी ओर,",
+   "en": "Then, worshipping the god Vinayaka duly and in order with foods to eat and enjoy, then at the right side of the door"
+  },
+  {
+   "n": 16,
+   "sa": "अन्तःपुराधिपं साक्षान्नन्दिनं सम्यगर्चयेत् ।\nचामीकराचलप्रख्यं सर्वाभरणभूषितम् ॥",
+   "hi": "अंतःपुर के स्वामी साक्षात् नंदी की भली प्रकार अर्चना करे, जो स्वर्ण-पर्वत जैसे, सब आभूषणों से भूषित,",
+   "en": "one should worship well Nandi himself, lord of the inner apartments, like a golden mountain, adorned with every ornament,"
+  },
+  {
+   "n": 17,
+   "sa": "बालेन्दुमुकुटं सौम्यं त्रिनेत्रं च चतुर्भुजम् ।\nदीप्तशूलमृगीटङ्कतिग्मवेत्रधरं प्रभुम् ॥",
+   "hi": "बाल-चंद्र के मुकुट वाले, सौम्य, तीन नेत्रों वाले, चार भुजाओं वाले, चमकते शूल, मृगी, टंक और तीखी बेंत धारण किए प्रभु हैं,",
+   "en": "crowned with the young moon, gentle, three-eyed and four-armed, the lord bearing a blazing trident, a doe, an axe and a sharp cane,"
+  },
+  {
+   "n": 18,
+   "sa": "चन्द्रबिम्बाभवदनं हरिवक्त्रमथापि वा ।\nउत्तरे द्वारपार्श्वस्य भार्यां च मरुतां सुताम् ॥",
+   "hi": "चंद्र-बिंब जैसे मुख वाले, या सिंह के मुख वाले भी; (और) द्वार के उत्तर में (उनकी) पत्नी, मरुतों की पुत्री,",
+   "en": "his face like the moon's disc, or else lion-faced; and on the north side of the door his wife, daughter of the Maruts,"
+  },
+  {
+   "n": 19,
+   "sa": "सुयशां सुव्रतामम्बां पादमण्डनतत्पराम् ।\nपूजयित्वा प्रविश्यान्तर्भवनं परमेष्ठिनः ॥",
+   "hi": "सुयशा, सुव्रता, माता, (देवी के) चरणों को सजाने में लगी, (उनकी) पूजा करके, परमेष्ठी के भीतरी भवन में प्रवेश करके,",
+   "en": "Suyasha, of good vows, the mother, devoted to adorning the Goddess's feet; having worshipped her, entering the inner shrine of the Highest,"
+  },
+  {
+   "n": 20,
+   "sa": "सम्पूज्य लिङ्गं तैर्द्रव्यैर्निर्माल्यमपनोदयेत् ।\nप्रक्षाल्य पुष्पं शिरसि न्यसेत्तस्य विशुद्धये ॥",
+   "hi": "उन द्रव्यों से लिंग की पूजा करके निर्माल्य हटाए; धोकर उसकी शुद्धि के लिए सिर पर फूल रखे।",
+   "en": "worshipping the linga with those offerings, one should remove the old offerings; washing it, one should place a flower on its top to purify it."
+  },
+  {
+   "n": 21,
+   "sa": "पुष्पहस्तो जपेत् शक्त्या मन्त्रं मन्त्रविशुद्धये ।\nऐशान्यां चण्डमाराध्य निर्माल्यं तस्य दापयेत् ॥",
+   "hi": "फूल हाथ में लिए, मंत्र की शुद्धि के लिए शक्ति के अनुसार मंत्र जपे; ईशान में चंड की आराधना करके उसे निर्माल्य दे।",
+   "en": "Holding a flower, one should recite the mantra as one is able to purify the mantra; worshipping Chanda in the northeast, one should give him the old offerings."
+  },
+  {
+   "n": 22,
+   "sa": "कल्पयेदासनं पश्चादाधारादि यथाक्रमम् ।\nआधारशक्तिं कल्याणीं श्यामां ध्यायेदथो भुवि ॥",
+   "hi": "फिर क्रम से आधार आदि (से) आसन की कल्पना करे; भूमि पर कल्याणी, श्यामा आधार-शक्ति का ध्यान करे।",
+   "en": "Then one should imagine the seat in order, beginning with the support; one should meditate on the dark and gracious supporting power upon the ground."
+  },
+  {
+   "n": 23,
+   "sa": "तस्याः पुरस्तादुत्कण्ठमनन्तं कुण्डलाकृतिम् ।\nधवलं पञ्चफणिनं लेलिहानमिवाम्बरम् ॥",
+   "hi": "उसके आगे ऊँची गर्दन वाले, कुंडली के आकार वाले, श्वेत, पाँच फणों वाले, मानो आकाश को चाटते हुए अनंत (का ध्यान करे)।",
+   "en": "Before her, Ananta, with neck raised, coiled, white, five-hooded, as if licking the sky."
+  },
+  {
+   "n": 24,
+   "sa": "तस्योपर्यासनं भद्रं कण्ठीरवचतुष्पदम् ।\nधर्मो ज्ञानं च वैराग्यमैश्वर्यं च पदानि वै ॥",
+   "hi": "उसके ऊपर सिंह के चार पैरों वाला सुंदर आसन; धर्म, ज्ञान, वैराग्य और ऐश्वर्य (उसके) पाए हैं,",
+   "en": "Above him a fine seat on four lion legs; its legs are dharma, knowledge, detachment and sovereignty,"
+  },
+  {
+   "n": 25,
+   "sa": "आग्नेयादिश्वेतरक्तपीतश्यामानि वर्णतः ।\nअधर्मादीनि पूर्वादीन्युत्तरान्तान्यनुक्रमात् ॥",
+   "hi": "आग्नेय आदि (कोणों में), वर्ण से श्वेत, लाल, पीले और श्याम; अधर्म आदि पूर्व से उत्तर तक क्रम से",
+   "en": "in the southeast and the other corners, white, red, yellow and dark in colour; and their opposites, beginning with adharma, from east to north in order,"
+  },
+  {
+   "n": 26,
+   "sa": "राजावर्तमणिप्रख्यान्न्यस्य गात्राणि भावयेत् ।\nअस्योर्ध्वच्छादनं पद्ममासनं विमलं सितम् ॥",
+   "hi": "राजावर्त मणि जैसे (आसन के) अंग रखकर भावना करे; इसके ऊपर ढकने वाला निर्मल श्वेत कमल का आसन।",
+   "en": "one should picture as the frame of the seat, like lapis lazuli; above it, covering it, a spotless white lotus seat."
+  },
+  {
+   "n": 27,
+   "sa": "अष्टपत्राणि तस्याहुरणिमादिगुणाष्टकम् ।\nकेसराणि च वामाद्या रुद्रा वामादिशक्तिभिः ॥",
+   "hi": "उसके आठ दल अणिमा आदि आठ गुण कहे गए हैं, और केसर वामा आदि शक्तियों सहित वाम आदि रुद्र,",
+   "en": "Its eight petals are said to be the eight powers beginning with minuteness, and its filaments the Rudras beginning with Vama, with the powers beginning with Vama,"
+  },
+  {
+   "n": 28,
+   "sa": "बीजान्यपि च ता एव शक्तयोन्तर्मनोन्मनीः ।\nकर्णिकापरवैराग्यं नालं ज्ञानं शिवात्मकम् ॥",
+   "hi": "और बीज भी वे ही शक्तियाँ, भीतर मनोन्मनी; कर्णिका परम वैराग्य, नाल शिव-रूप ज्ञान,",
+   "en": "and its seeds are those same powers, with Manonmani within; the seed-head is supreme detachment and the stalk is knowledge, which is Shiva,"
+  },
+  {
+   "n": 29,
+   "sa": "कन्दश्च शिवधर्मात्मा कर्णिकान्ते त्रिमण्डले ।\nत्रिमण्डलोपर्यात्मादितत्त्वत्रितयमासनम् ॥",
+   "hi": "और कंद शिव-धर्म रूप; कर्णिका के अंत में त्रिमंडल, और त्रिमंडल के ऊपर आत्मा आदि तीन तत्त्वों का आसन।",
+   "en": "and the bulb is Shiva's dharma; at the top of the seed-head, three circles, and above the circles a seat of the three principles beginning with the self."
+  },
+  {
+   "n": 30,
+   "sa": "सर्वासनोपरि सुखं विचित्रास्तरणास्तृतम् ।\nआसनं कल्पयेद्दिव्यं शुद्धविद्यासमुज्ज्वलम् ॥",
+   "hi": "सब आसनों के ऊपर, सुखद, विचित्र बिछौने से बिछा, शुद्ध विद्या से चमकता दिव्य आसन कल्पित करे।",
+   "en": "Above all the seats one should imagine a divine seat, comfortable, spread with a many-coloured cover, shining with pure knowledge."
+  },
+  {
+   "n": 31,
+   "sa": "आवाहनं स्थापनं च सन्निरोधं निरीक्षणम् ।\nनमस्कारं च कुर्वीत बध्वा मुद्राः पृथक्पृथक् ॥",
+   "hi": "अलग-अलग मुद्राएँ बाँधकर आवाहन, स्थापन, सन्निरोध, निरीक्षण और नमस्कार करे।",
+   "en": "Forming each gesture separately, one should perform the invoking, the installing, the enclosing, the gazing and the salutation."
+  },
+  {
+   "n": 32,
+   "sa": "पाद्यमाचमनं चार्घ्यं गन्धं पुष्पं ततः परम् ।\nधूपं दीपं च ताम्बूलं दत्त्वाथ स्नापयेत् शिवौ ॥",
+   "hi": "पाद्य, आचमन, अर्घ्य, गंध, फूल, फिर धूप, दीप और तांबूल देकर, फिर शिव-शिवा को स्नान कराए।",
+   "en": "Giving foot-water, sipping-water, honour-water, perfume, flowers, then incense, lamp and betel, one should then bathe Shiva and the Goddess."
+  },
+  {
+   "n": 33,
+   "sa": "अथवा परिकल्प्यैवमासनं मूर्तिमेव च ।\nसकलीकृत्य मूलेन ब्रह्मभिश्चापरैस्तथा ॥",
+   "hi": "या इसी प्रकार आसन और मूर्ति की कल्पना करके, मूल (मंत्र), ब्रह्म (मंत्रों) और दूसरों से सकलीकरण करके,",
+   "en": "Or, imagining the seat and the form in this way and making it whole with the root mantra, the Brahman mantras and others,"
+  },
+  {
+   "n": 34,
+   "sa": "आवाहयेत्ततो देव्या शिवं परमकारणम् ।\nशुद्धस्फटिकसङ्काशं देवं निश्चलमक्षरम् ॥",
+   "hi": "फिर देवी के साथ परम कारण शिव का आवाहन करे, जो शुद्ध स्फटिक जैसे, निश्चल, अविनाशी देव हैं,",
+   "en": "one should then invoke, with the Goddess, Shiva the supreme cause, the god clear as pure crystal, unmoving and imperishable,"
+  },
+  {
+   "n": 35,
+   "sa": "कारणं सर्वलोकानां सर्वलोकमयं परम् ।\nअन्तर्बहिःस्थितं व्याप्य ह्यणोरणु महत्तरम् ॥",
+   "hi": "सब लोकों के कारण, सब लोकों से बने, परम, भीतर और बाहर व्याप्त होकर स्थित, अणु से भी अणु और महान से भी महान,",
+   "en": "the cause of all worlds, the supreme who is all worlds, abiding within and without and pervading all, smaller than the smallest and greater than the great,"
+  },
+  {
+   "n": 36,
+   "sa": "भक्तानामप्रयत्नेन दृश्यमीश्वरमव्ययम् ।\nब्रह्मेन्द्रविष्णुरुद्राद्यैरपि देवैरगोचरम् ॥",
+   "hi": "भक्तों द्वारा बिना प्रयत्न देखे जाने वाले, अविनाशी ईश्वर, ब्रह्मा, इंद्र, विष्णु, रुद्र आदि देवताओं के लिए भी अगोचर,",
+   "en": "the imperishable Lord seen without effort by devotees, yet beyond the reach even of gods like Brahma, Indra, Vishnu and Rudra,"
+  },
+  {
+   "n": 37,
+   "sa": "वेदसारं च विद्वद्भिरगोचरमिति श्रुतम् ।\nआदिमध्यान्तरहितं भेषजं भवरोगिणाम् ॥",
+   "hi": "वेदों का सार, और विद्वानों के लिए भी अगोचर, ऐसा सुना गया है; आदि, मध्य और अंत से रहित, संसार के रोगियों की औषधि,",
+   "en": "the essence of the Vedas and, it is heard, beyond the reach of the learned; without beginning, middle or end, the medicine of those sick with worldly existence,"
+  },
+  {
+   "n": 38,
+   "sa": "शिवतत्त्वमिति ख्यातं शिवार्थं जगति स्थिरम् ।\nपञ्चोपचारवद्भक्त्या पूजयेल्लिङ्गमुत्तमम् ॥",
+   "hi": "शिव-तत्त्व नाम से प्रसिद्ध, शिव के लिए जगत में स्थिर; पाँच उपचारों सहित भक्ति से उत्तम लिंग की पूजा करे,",
+   "en": "known as the Shiva principle, established in the world for Shiva. One should worship the excellent linga with devotion and the five offerings,"
+  },
+  {
+   "n": 39,
+   "sa": "लिङ्गमूर्त्तिर्महेशस्य शिवस्य परमात्मनः ।\nस्नानकाले प्रकुर्वीत जयशब्दादिमङ्गलम् ॥",
+   "hi": "(जो) परमात्मा महेश शिव की लिंग-मूर्ति है; स्नान के समय जय-शब्द आदि मंगल करे।",
+   "en": "the linga-form of Shiva, the Great Lord, the Supreme Self; at the time of bathing one should raise cries of victory and other blessings."
+  },
+  {
+   "n": 40,
+   "sa": "पञ्चगव्यघृतक्षीरदधिमध्वादिपूर्वकैः ।\nमूलैः फलानां सारैश्च तिलसर्षपसक्तुभिः ॥",
+   "hi": "पंचगव्य, घी, दूध, दही, मधु आदि से, मूलों और फलों के रसों से, तिल, सरसों और सत्तू से,",
+   "en": "With the five products of the cow, ghee, milk, curd, honey and the like, with the juices of roots and fruits, with sesame, mustard and barley meal,"
+  },
+  {
+   "n": 41,
+   "sa": "बीजैर्यवादिभिश्शस्तैश्चूर्णैर्माषादिसम्भवैः ।\nसंस्नाप्यालिप्य पिष्टाद्यैः स्नापयेदुष्णवारिभिः ॥",
+   "hi": "जौ आदि प्रशस्त बीजों से, उड़द आदि से बने चूर्णों से स्नान कराकर, पिसे हुए (उबटन) आदि से लेप करके, गर्म जल से स्नान कराए।",
+   "en": "with fine seeds like barley and powders made from black gram and the like, bathing it and anointing it with pastes, one should bathe it with warm water."
+  },
+  {
+   "n": 42,
+   "sa": "घर्षयेद्बिल्वपत्राद्यैर्लेपगन्धापनुत्तये ।\nपुनः संस्नाप्य सलिलैश्चक्रवर्त्त्युपचारतः ॥",
+   "hi": "लेप की गंध दूर करने के लिए बिल्व-पत्र आदि से रगड़े; चक्रवर्ती के उपचार की तरह फिर जल से स्नान कराकर,",
+   "en": "One should rub it with bilva leaves and the like to remove the smell of the paste; bathing it again with water, with the service fit for an emperor,"
+  },
+  {
+   "n": 43,
+   "sa": "सुगन्धामलकं दद्याद् हरिद्रां च यथाक्रमम् ।\nततः संशोध्य सलिलैर्लिङ्गं बेरमथापि वा ॥",
+   "hi": "क्रम से सुगंधित आँवला और हल्दी दे; फिर जल से लिंग या मूर्ति को शुद्ध करके,",
+   "en": "one should give fragrant myrobalan and turmeric in order; then, cleansing the linga or image with water,"
+  },
+  {
+   "n": 44,
+   "sa": "स्नापयेद्गन्धतोयेन कुशपुष्पोदकेन च ।\nहिरण्यरत्नतोयैश्च मन्त्रसिद्धैर्यथाक्रमम् ॥",
+   "hi": "गंध-जल से, कुश और फूलों के जल से, और मंत्रों से सिद्ध स्वर्ण और रत्नों के जल से क्रम से स्नान कराए।",
+   "en": "one should bathe it in turn with perfumed water, with water of kusha and flowers, and with water containing gold and gems, perfected by mantras."
+  },
+  {
+   "n": 45,
+   "sa": "असम्भवे तु द्रव्याणां यथासम्भवसम्भृतैः ।\nकेवलैर्मन्त्रतोयैर्वा स्नापयेच्छ्रद्धया शिवम् ॥",
+   "hi": "द्रव्यों के न होने पर, जैसे संभव हो वैसे जुटाए (द्रव्यों) से, या केवल मंत्र-जल से श्रद्धापूर्वक शिव को स्नान कराए।",
+   "en": "If these substances are not available, one should bathe Shiva with faith using whatever can be gathered, or with mantra-water alone."
+  },
+  {
+   "n": 46,
+   "sa": "कलशेनाथ शङ्खेन वर्द्धन्या पाणिना तथा ।\nसकुशेन सपुष्पेण स्नापयेन्मन्त्रपूर्वकम् ॥",
+   "hi": "कलश, शंख, वर्धनी या हाथ से, कुश और फूल सहित, मंत्र-पूर्वक स्नान कराए,",
+   "en": "With a pot, a conch, a spouted vessel or the hand, with kusha and flowers, one should bathe him with mantras,"
+  },
+  {
+   "n": 47,
+   "sa": "पवमानेन रुद्रेण नीलेन त्वरितेन च ।\nलिङ्गसूक्तादिसूक्तैश्च शिरसाथर्वणेन च ॥",
+   "hi": "पवमान, रुद्र, नील और त्वरित से, लिंग-सूक्त आदि सूक्तों से, और अथर्वशिरस से,",
+   "en": "with the Pavamana, the Rudra, the Nila and the Tvarita hymns, with the Linga hymn and other hymns, and with the Atharvashiras,"
+  },
+  {
+   "n": 48,
+   "sa": "ऋग्भिश्च सामभिः शैवैर्ब्रह्मभिश्चापि पञ्चभिः ।\nस्नापयेद्देवदेवेशं शिवेन प्रणवेन च ॥",
+   "hi": "ऋचाओं, शैव सामों और पाँच ब्रह्म (मंत्रों) से, शिव (मंत्र) और प्रणव से देवदेवेश को स्नान कराए।",
+   "en": "with Rig verses, Shaiva Sama chants and the five Brahman mantras, with Shiva's mantra and Om, one should bathe the Lord of the gods of gods."
+  },
+  {
+   "n": 49,
+   "sa": "यथा देवस्य देव्याश्च कुर्यात्स्नानादिकं तथा ।\nन तु कश्चिद्विशेषोऽस्ति तत्र तौ सदृशौ यतः ॥",
+   "hi": "जैसे देव का, वैसे ही देवी का स्नान आदि करे; कोई विशेष (भेद) नहीं है, क्योंकि वे दोनों समान हैं।",
+   "en": "As for the god, so for the Goddess one should do the bathing and the rest; there is no difference, for the two are alike."
+  },
+  {
+   "n": 50,
+   "sa": "प्रथमं देवमुद्दिश्य कृत्वा स्नानादिकाः क्रियाः ।\nदेव्यै प्रश्चात्प्रकुर्वीत देवदेवस्य शासनात् ॥",
+   "hi": "देवदेव की आज्ञा से पहले देव के उद्देश्य से स्नान आदि क्रियाएँ करके, बाद में देवी के लिए करे।",
+   "en": "By the command of the god of gods, one should perform the bathing and other rites first for the god and afterward for the Goddess."
+  },
+  {
+   "n": 51,
+   "sa": "अर्द्धनारीश्वरे पूज्ये पौर्वापर्यं न विद्यते ।\nतत्र तत्रोपचाराणां लिङ्गे वान्यत्र वा क्वचित् ॥",
+   "hi": "पूज्य अर्धनारीश्वर में पहले-पीछे (का क्रम) नहीं है, वहाँ-वहाँ उपचारों का, लिंग में या कहीं और।",
+   "en": "In worshipping Ardhanarishvara there is no first or last in the offerings, whether in a linga or anywhere else."
+  },
+  {
+   "n": 52,
+   "sa": "कृत्वाऽभिषेकं लिङ्गस्य शुचिना च सुगन्धिना ।\nसम्मृज्य वाससा दद्यादम्बरं चोपवीतकम् ॥",
+   "hi": "लिंग का अभिषेक करके, शुद्ध और सुगंधित वस्त्र से पोंछकर, वस्त्र और यज्ञोपवीत दे।",
+   "en": "Having bathed the linga and wiped it with a clean and fragrant cloth, one should offer a garment and a sacred thread."
+  },
+  {
+   "n": 53,
+   "sa": "पाद्यमाचमनं चार्घ्यं गन्धं पुष्पं च भूषणम् ।\nधूपं दीपं च नैवेद्यं पानीयं मुखशोधनम् ॥",
+   "hi": "पाद्य, आचमन, अर्घ्य, गंध, फूल, आभूषण, धूप, दीप, नैवेद्य, पीने का जल, मुख-शोधन,",
+   "en": "Foot-water, sipping-water, honour-water, perfume, flowers and ornaments, incense, lamp, food, drinking water, mouth-rinse,"
+  },
+  {
+   "n": 54,
+   "sa": "पुनश्चाचमनीयं च मुखवासं ततः परम् ।\nमुकुटं च शुभं भद्रं सर्वरत्नैरलङ्कृतम् ॥",
+   "hi": "और फिर आचमनीय, उसके बाद मुखवास, और सब रत्नों से सजा शुभ, सुंदर मुकुट,",
+   "en": "and sipping-water again, then a mouth-freshener, and a fine, auspicious crown adorned with every gem,"
+  },
+  {
+   "n": 55,
+   "sa": "भूषणानि पवित्राणि माल्यानि विविधानि च ।\nव्यजने चामरे छत्रं तालवृन्तं च दर्पणम् ॥",
+   "hi": "पवित्र आभूषण, अनेक प्रकार की मालाएँ, पंखे, चँवर, छत्र, ताड़ का पंखा और दर्पण,",
+   "en": "holy ornaments and garlands of many kinds, fans, yak-tail whisks, a parasol, a palm-leaf fan and a mirror:"
+  },
+  {
+   "n": 56,
+   "sa": "दत्त्वा नीराजनं कुर्यात्सर्वमङ्गलनिःस्वनैः ।\nगीतनृत्यादिभिश्चैव जयशब्दसमन्वितः ॥",
+   "hi": "देकर, सब मंगल ध्वनियों से, गीत, नृत्य आदि से, जय-शब्द सहित नीराजन करे,",
+   "en": "having given these, one should wave the lamps with every auspicious sound, with song, dance and the like, and cries of victory,"
+  },
+  {
+   "n": 57,
+   "sa": "हैमे च राजते ताम्रे पात्रे वा मृण्मये शुभे ।\nपद्मकैः शोभितैः पुष्पैर्बीजैर्दध्यक्षतादिभिः ॥",
+   "hi": "सोने, चाँदी, ताँबे या शुभ मिट्टी के पात्र में, कमलों, सुंदर फूलों, बीजों, दही, अक्षत आदि से,",
+   "en": "in a vessel of gold, silver, copper or fine clay, with lotuses, lovely flowers, seeds, curd, unbroken rice and the like,"
+  },
+  {
+   "n": 58,
+   "sa": "त्रिशूलशङ्खयुग्माब्जनन्द्यावर्तैः करीषजैः ।\nश्रीवत्सस्वस्तिकादर्शवज्रैर्वह्न्यादिचिह्नितैः ॥",
+   "hi": "त्रिशूल, शंख-युग्म, कमल, नंद्यावर्त, गोबर से बने, श्रीवत्स, स्वस्तिक, दर्पण, वज्र और अग्नि आदि (के चिह्नों) से अंकित,",
+   "en": "marked with a trident, a pair of conches, a lotus, the nandyavarta, signs made of cow dung, the shrivatsa, the svastika, a mirror, a thunderbolt and fire and the like,"
+  },
+  {
+   "n": 59,
+   "sa": "अष्टौ प्रदीपान्परितो विधायैकं तु मध्यमे ।\nतेषु वामादिकाश्चिन्त्याः पूज्याश्च नव शक्तयः ॥",
+   "hi": "चारों ओर आठ दीपक और बीच में एक रखकर; उनमें वामा आदि नौ शक्तियों का चिंतन और पूजा करनी चाहिए।",
+   "en": "placing eight lamps around and one in the middle; in them one should contemplate and worship the nine powers beginning with Vama."
+  },
+  {
+   "n": 60,
+   "sa": "कवचेन समाच्छाद्य संरक्ष्यास्त्रेण सर्वतः ।\nधेनुमुद्रां च सन्दर्श्य पाणिभ्यां पात्रमुद्धरेत् ॥",
+   "hi": "कवच से ढककर, सब ओर से अस्त्र से रक्षा करके, धेनु-मुद्रा दिखाकर दोनों हाथों से पात्र उठाए।",
+   "en": "Covering it with the armour mantra, guarding it on all sides with the weapon mantra and showing the cow gesture, one should lift the vessel with both hands."
+  },
+  {
+   "n": 61,
+   "sa": "अथवारोपयेत्पात्रे पञ्चदीपान्यथाक्रमम् ।\nविदिक्ष्वपि च मध्ये च दीपमेकमथापि वा ॥",
+   "hi": "या पात्र में क्रम से पाँच दीपक रखे, कोणों में और बीच में, या एक ही दीपक।",
+   "en": "Or one may set five lamps in the vessel in order, in the corners and the middle, or even a single lamp."
+  },
+  {
+   "n": 62,
+   "sa": "ततस्तत्पात्रमुद्धृत्य लिङ्गादेरुपरि क्रमात् ।\nत्रिःप्रदक्षिणयोगेन भ्रामयेन्मूलविद्यया ॥",
+   "hi": "फिर उस पात्र को उठाकर क्रम से लिंग आदि के ऊपर तीन प्रदक्षिणा के ढंग से मूल विद्या के साथ घुमाए।",
+   "en": "Then, lifting the vessel, one should wave it over the linga and the rest in order, circling three times, with the root knowledge."
+  },
+  {
+   "n": 63,
+   "sa": "दद्यादर्घ्यं ततो मूर्ध्नि भसितं च सुगन्धितम् ।\nकृत्वा पुष्पाञ्जलिं पश्चादुपहारान्निवेदयेत् ॥",
+   "hi": "फिर अर्घ्य दे, सिर पर सुगंधित भस्म, फिर पुष्पांजलि देकर उपहार निवेदित करे।",
+   "en": "Then one should offer honour-water and fragrant ash on the top, and after offering a handful of flowers, present the offerings."
+  },
+  {
+   "n": 64,
+   "sa": "पानीयं च ततो दद्याद्दत्त्वा वाचमनं पुनः ।\nपञ्च सौगन्धिकोपेतं ताम्बूलं च निवेदयेत् ॥",
+   "hi": "फिर पीने का जल दे, फिर आचमन देकर, पाँच सुगंधित वस्तुओं से युक्त तांबूल निवेदित करे।",
+   "en": "Then one should give drinking water, give sipping-water again, and offer betel with five fragrant things."
+  },
+  {
+   "n": 65,
+   "sa": "प्रोक्षयेत्प्रोक्षणीयानि गाननाट्यानि कारयेत् ।\nलिङ्गादौ शिवयोश्चिन्तां कृत्वा शक्त्या जपेत् शिवम् ॥",
+   "hi": "प्रोक्षण योग्य (वस्तुओं) का प्रोक्षण करे, गान और नाट्य कराए; लिंग आदि में शिव-शिवा का चिंतन करके शक्ति के अनुसार शिव (मंत्र) जपे।",
+   "en": "One should sprinkle what is to be sprinkled and have song and drama performed; contemplating Shiva and the Goddess in the linga and the rest, one should recite Shiva's mantra as one is able."
+  },
+  {
+   "n": 66,
+   "sa": "प्रदक्षिणं प्रणामं च स्तवं चात्मसमर्पणम् ।\nविज्ञापनं च कार्याणां कुर्याद्विनयपूर्वकम् ॥",
+   "hi": "विनय-पूर्वक प्रदक्षिणा, प्रणाम, स्तुति, आत्म-समर्पण और कार्यों का निवेदन करे।",
+   "en": "With humility one should circle, bow, praise, offer oneself and make known one's needs."
+  },
+  {
+   "n": 67,
+   "sa": "अर्घ्यं पुष्पाञ्जलिं दत्त्वा बद्ध्वा मुद्रां यथाविधि ।\nपश्चात्क्षमापयेद्देवमुद्वास्यात्मनि चिन्तयेत् ॥",
+   "hi": "अर्घ्य और पुष्पांजलि देकर, विधिवत् मुद्रा बाँधकर, फिर देव से क्षमा माँगे, (और) विसर्जन करके अपने में (उनका) चिंतन करे।",
+   "en": "Giving honour-water and a handful of flowers and forming the gesture duly, one should then ask the god's forgiveness, dismiss him and contemplate him within oneself."
+  },
+  {
+   "n": 68,
+   "sa": "पाद्यादिमुखवासान्तमर्घ्याद्यं चातिसङ्कटे ।\nपुष्पविक्षेपमात्रं वा कुर्याद्भावपुरःसरम् ॥",
+   "hi": "अत्यधिक संकट में पाद्य से मुखवास तक, या अर्घ्य आदि, या भाव-पूर्वक केवल फूल डालना ही करे।",
+   "en": "In great hardship one may offer from foot-water to mouth-freshener, or honour-water and the like, or simply scatter a flower with feeling."
+  },
+  {
+   "n": 69,
+   "sa": "तावतैव परो धर्मो भावने सुकृतो भवेत् ।\nअसम्पूज्य न भुञ्जीत शिवमाप्राणसञ्चरात् ॥",
+   "hi": "भावना में इतने से ही परम धर्म भली प्रकार हो जाता है; जब तक प्राण चलें, शिव की पूजा किए बिना भोजन न करे।",
+   "en": "With true feeling, even that much fulfils the highest dharma; as long as breath moves, one should not eat without worshipping Shiva."
+  },
+  {
+   "n": 70,
+   "sa": "यदि पापस्तु भुञ्जीत स्वैरं तस्य न निष्कृतिः ।\nप्रमादेन तु भुङ्क्ते चेत्तदुद्गीर्य प्रयत्नतः ॥",
+   "hi": "यदि पापी (पूजा किए बिना) इच्छा से खाए, तो उसका प्रायश्चित्त नहीं; पर यदि भूल से खाए, तो यत्न से उसे उगलकर,",
+   "en": "If a sinner eats so wilfully, there is no atonement for him; but if he eats by mistake, he should take care to vomit it out,"
+  },
+  {
+   "n": 71,
+   "sa": "स्नात्वा द्विगुणमभ्यर्च्य देवं देवीमुपोष्य च ।\nशिवस्यायुतमभ्यस्येद् ब्रह्मचर्यपुरःसरम् ॥",
+   "hi": "स्नान करके, देव और देवी की दुगनी अर्चना करके, उपवास करके, ब्रह्मचर्य-पूर्वक शिव (मंत्र) का दस हज़ार (जप) करे।",
+   "en": "bathe, worship the God and Goddess twice over, fast, and recite Shiva's mantra ten thousand times, keeping chastity."
+  },
+  {
+   "n": 72,
+   "sa": "परेद्युः शक्तितो दत्त्वा सुवर्णाद्यं शिवाय च ।\nशिवभक्ताय वा कृत्वा महापूजां शुचिर्भवेत् ॥",
+   "hi": "अगले दिन शक्ति के अनुसार शिव को या शिव-भक्त को सोना आदि देकर, महापूजा करके शुद्ध होता है।",
+   "en": "The next day, giving gold and the like to Shiva or to a devotee of Shiva as one is able, and performing a great worship, one becomes pure."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
