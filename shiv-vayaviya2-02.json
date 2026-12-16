@@ -1,0 +1,390 @@
+{
+ "chapter": 2,
+ "title_sa": "शिवमाहात्म्यवर्णनम्",
+ "title_hi": "शिव की महिमा",
+ "title_en": "The Greatness of Shiva",
+ "summary_hi": "ऋषि पूछते हैं कि पाशुपत ज्ञान क्या है और शिव पशुपति कैसे हैं। वायु बताते हैं कि यह ज्ञान श्रीकंठ महेश ने मंदर पर देवी को दिया था, और वही कृष्ण ने उपमन्यु से पूछा। उपमन्यु समझाते हैं कि ब्रह्मा से स्थावर तक संसार के वश में रहने वाले सब प्राणी पशु हैं, शिव उनके पति हैं; मल, माया, चौबीस तत्त्व, कर्म, गुण और विषय पाश हैं, जिनसे शिव बाँधते हैं और भक्ति से उपासित होकर वही छुड़ाते हैं। प्रकृति, बुद्धि, अहंकार, इंद्रियाँ, तन्मात्राएँ और भूत, आकाश, वायु, अग्नि, जल, पृथ्वी, इंद्र, वरुण, कुबेर, ईशान, शेष, ब्रह्मा, विष्णु, रुद्र, काल, सूर्य, चंद्र और सारे भुवन व ब्रह्मांड शिव की आज्ञा के बल से ही अपना काम करते हैं। उदाहरण में वेद (केन उपनिषद) की कथा: असुरों को जीतकर देवता \"मैंने जीता\" कहकर झगड़ रहे थे; शिव यक्ष बनकर आए और एक तिनका रखकर कहा कि जो इसे बदल दे वही दैत्य-विजेता है। इंद्र का वज्र, लोकपालों के अस्त्र, अग्नि और वायु सब विफल हुए; इंद्र के पूछने पर यक्ष अंतर्धान हुआ, और हैमवती देवी ने प्रकट होकर बताया कि वह उनकी पहुँच से परे है, जो संसार-चक्र घुमाता, रचता और संहार करता है।",
+ "summary_en": "The seers ask what Pashupata knowledge is and how Shiva is the Lord of creatures. Vayu says this knowledge was taught by Shrikantha, Mahesha, to the Goddess on Mandara, and Krishna asked Upamanyu about the same. Upamanyu explains that all beings under the sway of worldly existence, from Brahma down to the plants, are the bound creatures and Shiva is their Lord; impurity, Maya, the twenty-four principles, karma, the qualities and the sense objects are the bonds with which Shiva binds them, and he alone, rightly worshipped with devotion, frees them. Nature, intellect, ego, the senses, the subtle and gross elements, space, wind, fire, water, earth, Indra, Varuna, Kubera, Ishana, Shesha, Brahma, Vishnu, Rudra, Time, sun, moon and all worlds and cosmic eggs do their work only by the power of Shiva's command. As an example he tells a story from the Veda's opening portion, the Kena Upanishad: having defeated the demons, the gods quarrelled, each saying \"I won\"; Shiva came as a yaksha, set down a blade of grass and said that whoever could alter it was the true victor. Indra's thunderbolt, the guardians' weapons, fire and wind all failed; when Indra asked who he was, the yaksha vanished, and the Goddess Haimavati appeared and told them he was beyond their reach, the one who turns the wheel of existence, creates it and withdraws it.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "किं तत्पाशुपतं ज्ञानं कथं पशुपतिः शिवः ।\nकथं धौम्याग्रजः पृष्टः कृष्णेनाक्लिष्टकर्मणा ॥",
+   "hi": "वह पाशुपत ज्ञान क्या है? शिव पशुपति कैसे हैं? अक्लिष्ट-कर्मा कृष्ण ने धौम्य के बड़े भाई से कैसे पूछा?",
+   "en": "What is that Pashupata knowledge? How is Shiva the Lord of creatures? How did Krishna, whose deeds cost him no strain, ask Dhaumya's elder brother?",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The seers said"
+  },
+  {
+   "n": 2,
+   "sa": "एतत्सर्वं समाचक्ष्व वायो शङ्करविग्रह ।\nत्वत्समो न हि वक्तास्ति त्रैलोक्येष्वपरः प्रभुः ॥",
+   "hi": "हे शंकर-रूप वायु, यह सब कहिए; तीनों लोकों में आपके समान कोई दूसरा समर्थ वक्ता नहीं है।",
+   "en": "Vayu, you who embody Shankara, tell us all this; in the three worlds there is no other speaker as able as you."
+  },
+  {
+   "n": 3,
+   "sa": "इत्याकर्ण्य वचस्तेषां महर्षीणां प्रभञ्जनः ।\nसंस्मृत्य शिवमीशानं प्रवक्तुमुपचक्रमे ॥",
+   "hi": "उन महर्षियों की यह बात सुनकर प्रभंजन (वायु) ने ईशान शिव का स्मरण करके कहना आरंभ किया।",
+   "en": "Hearing these words of the great seers, Prabhanjana, the wind, remembered Shiva the Lord and began to speak.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 4,
+   "sa": "पुरा साक्षात् महेशेन श्रीकण्ठाख्येन मन्दरे ।\nदेव्यै देवेन कथितं ज्ञानं पाशुपतं परम् ॥",
+   "hi": "पहले मंदर पर श्रीकंठ नाम वाले साक्षात् महेश देव ने देवी से परम पाशुपत ज्ञान कहा था।",
+   "en": "Long ago, on Mandara, the god Mahesha himself, called Shrikantha, told the supreme Pashupata knowledge to the Goddess.",
+   "speaker_sa": "वायुरुवाच",
+   "speaker_hi": "वायु ने कहा",
+   "speaker_en": "Vayu said"
+  },
+  {
+   "n": 5,
+   "sa": "तदेव पृष्टं कृष्णेन विष्णुना विश्वयोनिना ।\nपशुत्वं च सुरादीनां पतित्वं च शिवस्य च ॥",
+   "hi": "वही विश्व के कारण विष्णु कृष्ण ने पूछा था, देवता आदि का पशु होना और शिव का पति होना।",
+   "en": "That same knowledge Krishna, Vishnu, source of the universe, asked about: how gods and others are bound creatures and Shiva is their Lord."
+  },
+  {
+   "n": 6,
+   "sa": "यथोपदिष्टं कृष्णाय मुनिना ह्युपमन्युना ।\nतथा समासतो वक्ष्ये तच्छृणुध्वमतन्द्रिताः ॥",
+   "hi": "जैसा उपमन्यु मुनि ने कृष्ण को उपदेश दिया, वैसा मैं संक्षेप में कहूँगा; उसे सावधान होकर सुनो।",
+   "en": "As the sage Upamanyu taught it to Krishna, so I shall tell it in brief; listen attentively."
+  },
+  {
+   "n": 7,
+   "sa": "पुरोपमन्युमासीनं विष्णुःकृष्णवपुर्धरः ।\nप्रणिपत्य यथान्यायमिदं वचनमब्रवीत् ॥",
+   "hi": "पहले कृष्ण का शरीर धारण किए विष्णु ने बैठे हुए उपमन्यु को यथोचित प्रणाम करके यह वचन कहा।",
+   "en": "Long ago Vishnu, bearing Krishna's body, bowed duly to Upamanyu as he sat, and spoke these words."
+  },
+  {
+   "n": 8,
+   "sa": "भगवञ्छ्रोतुमिच्छामि देव्यै देवेन भाषितम् ।\nदिव्यं पाशुपतं ज्ञानं विभूतिं वास्य कृत्स्नशः ॥",
+   "hi": "भगवन्, देव द्वारा देवी को कहा गया दिव्य पाशुपत ज्ञान, या पूरी तरह उनकी विभूति, मैं सुनना चाहता हूँ।",
+   "en": "Blessed one, I wish to hear the divine Pashupata knowledge the god spoke to the Goddess, or his glory in full.",
+   "speaker_sa": "श्रीकृष्ण उवाच",
+   "speaker_hi": "श्रीकृष्ण ने कहा",
+   "speaker_en": "Shri Krishna said"
+  },
+  {
+   "n": 9,
+   "sa": "कथं पशुपतिर्देवः पशवः के प्रकीर्तिताः ।\nकैः पाशैस्ते निबध्यन्ते विमुच्यन्ते च ते कथम् ॥",
+   "hi": "देव पशुपति कैसे हैं? पशु किन्हें कहा गया है? वे किन पाशों से बँधते हैं और कैसे छूटते हैं?",
+   "en": "How is the god the Lord of creatures? Who are called the creatures? By what bonds are they bound, and how are they freed?"
+  },
+  {
+   "n": 10,
+   "sa": "इति सञ्चोदितः श्रीमानुपमन्युर्महात्मना ।\nप्रणम्य देवं देवीं च प्राह पुष्टो यथा तथा ॥",
+   "hi": "महात्मा द्वारा इस प्रकार प्रेरित श्रीमान उपमन्यु ने देव और देवी को प्रणाम करके, जैसा पूछा गया वैसा कहा।",
+   "en": "Urged on so by the great-souled one, the illustrious Upamanyu bowed to the God and the Goddess and answered as he was asked."
+  },
+  {
+   "n": 11,
+   "sa": "ब्रह्माद्याः स्थावरान्ताश्च देवदेवस्य शूलिनः ।\nपशवः परिकीर्त्यन्ते संसारवशवर्तिनः ॥",
+   "hi": "ब्रह्मा से लेकर स्थावर तक, संसार के वश में रहने वाले (सब) देवदेव शूलधारी के पशु कहे जाते हैं।",
+   "en": "From Brahma down to the plants, all who live under the sway of worldly existence are called the creatures of the trident-bearing god of gods.",
+   "speaker_sa": "उपमन्युरुवाच",
+   "speaker_hi": "उपमन्यु ने कहा",
+   "speaker_en": "Upamanyu said"
+  },
+  {
+   "n": 12,
+   "sa": "तेषां पतित्वाद्देवेशः शिवः पशुपतिः स्मृतः ।\nमलमायादिभिः पाशैः स बध्नाति पशून् पतिः ॥",
+   "hi": "उनके पति होने से देवेश शिव पशुपति माने गए हैं; वे पति मल, माया आदि पाशों से पशुओं को बाँधते हैं।",
+   "en": "Because he is their Lord, Shiva, Lord of the gods, is called Pashupati; that Lord binds the creatures with bonds of impurity, Maya and the like."
+  },
+  {
+   "n": 13,
+   "sa": "स एव मोचकस्तेषां भक्त्या सम्यगुपासितः ।\nचतुर्विंशतितत्त्वानि मायाकर्मगुणा अमी ॥",
+   "hi": "भक्ति से भली प्रकार उपासित होने पर वही उनके छुड़ाने वाले हैं। चौबीस तत्त्व, माया, कर्म और गुण, ये",
+   "en": "He alone, when rightly worshipped with devotion, is their deliverer. The twenty-four principles, Maya, karma and the qualities,"
+  },
+  {
+   "n": 14,
+   "sa": "विषया इति कथ्यन्ते पाशा जीवनिबन्धनाः ।\nब्रह्मादिस्तम्बपर्यन्तान् पशून् बद्ध्वा महेश्वरः ॥",
+   "hi": "विषय कहे जाते हैं, जीवों को बाँधने वाले पाश। ब्रह्मा से तृण-गुच्छ तक के पशुओं को बाँधकर महेश्वर,",
+   "en": "these are called the objects, the bonds that tie the living beings. Binding the creatures from Brahma to a tuft of grass,"
+  },
+  {
+   "n": 15,
+   "sa": "पाशैरेतैः पतिर्देवः कार्यं कारयति स्वकम् ।\nतस्याज्ञया महेशस्य प्रकृतिः पुरुषोचिताम् ॥",
+   "hi": "इन पाशों से पति देव अपना कार्य करवाते हैं। उन महेश की आज्ञा से प्रकृति पुरुष के योग्य",
+   "en": "with these bonds the god who is Lord gets his own work done. At that Great Lord's command nature brings forth"
+  },
+  {
+   "n": 16,
+   "sa": "बुद्धिं प्रसूते सा बुद्धिरहङ्कारमहङ्कृतिः ।\nइन्द्रियाणि दशैकं च तन्मात्रापञ्चकं तथा ॥",
+   "hi": "बुद्धि उत्पन्न करती है, वह बुद्धि अहंकार को, अहंकार ग्यारह इंद्रियों और पाँच तन्मात्राओं को,",
+   "en": "the intellect fit for the spirit; that intellect brings forth ego; and ego the eleven senses and the five subtle elements,"
+  },
+  {
+   "n": 17,
+   "sa": "शासनाद्देवदेवस्य शिवस्य शिवदायिनः ।\nतन्मात्राण्यपि तस्यैव शासनेन महीयसा ॥",
+   "hi": "कल्याण देने वाले देवदेव शिव के शासन से; और तन्मात्राएँ भी उन्हीं के महान शासन से",
+   "en": "by the rule of Shiva, god of gods, giver of good; and the subtle elements too, by his mighty rule,"
+  },
+  {
+   "n": 18,
+   "sa": "महाभूतान्यशेषाणि भावयन्त्यनुपूर्वशः ।\nब्रह्मादीनां तृणान्तानां देहिनां देहसङ्गतिम् ॥",
+   "hi": "क्रम से सब महाभूतों को उत्पन्न करती हैं; ब्रह्मा से तृण तक के देहधारियों का देह-संयोग,",
+   "en": "bring forth all the great elements in order; and the joining of bodies for all embodied beings from Brahma to a blade of grass"
+  },
+  {
+   "n": 19,
+   "sa": "महाभूतान्यशेषाणि जनयन्ति शिवाज्ञया ।\nअध्यवस्यति वै बुद्धिरहङ्कारोभिमन्यते ॥",
+   "hi": "सब महाभूत शिव की आज्ञा से उत्पन्न करते हैं। बुद्धि निश्चय करती है, अहंकार अभिमान करता है,",
+   "en": "is brought about by all the great elements at Shiva's command. The intellect decides, the ego claims,"
+  },
+  {
+   "n": 20,
+   "sa": "चित्तं चेतयते चापि मनः सङ्कल्पयत्यपि ।\nश्रोत्रादीनि च गृह्णन्ति शब्दादीन्विषयान् पृथक् ॥",
+   "hi": "चित्त चेतता है, और मन संकल्प करता है; और कान आदि शब्द आदि विषयों को अलग-अलग ग्रहण करते हैं,",
+   "en": "the heart perceives, and the mind resolves; and the ears and other senses grasp sound and the other objects separately,"
+  },
+  {
+   "n": 21,
+   "sa": "स्वानेव नान्यान् देवस्य दिव्येनाज्ञाबलेन वै ।\nवागादीन्यपि यान्यासंस्तानि कर्मेन्द्रियाणि च ॥",
+   "hi": "देव की दिव्य आज्ञा के बल से केवल अपने ही (विषय), दूसरे नहीं; और जो वाणी आदि कर्मेंद्रियाँ थीं,",
+   "en": "each only its own and no other, by the divine power of the god's command; and the organs of action, speech and the rest,"
+  },
+  {
+   "n": 22,
+   "sa": "यथास्वं कर्म कुर्वन्ति नान्यत्किञ्चिद् शिवाज्ञया ।\nशब्दादयोऽपि गृह्यन्ते क्रियन्ते वचनादयः ॥",
+   "hi": "वे भी शिव की आज्ञा से अपना-अपना कर्म करती हैं, दूसरा कुछ नहीं; शब्द आदि ग्रहण किए जाते हैं, वचन आदि किए जाते हैं।",
+   "en": "likewise each do their own work by Shiva's command and nothing else; sounds and the rest are grasped, speech and the rest are performed."
+  },
+  {
+   "n": 23,
+   "sa": "अविलङ्घ्या हि सर्वेषामाज्ञा शम्भोर्गरीयसी ।\nअवकाशमशेषाणां भूतानां सम्प्रयच्छति ॥",
+   "hi": "शंभु की अत्यंत भारी आज्ञा सबके लिए अलंघ्य है। सब भूतों को अवकाश देता है",
+   "en": "Shambhu's weighty command cannot be overstepped by anyone. It is by the Supreme Lord's rule alone that"
+  },
+  {
+   "n": 24,
+   "sa": "आकाशः परमेशस्य शासनादेव सर्वगः ।\nप्राणाद्यैश्च तथा नामभेदैरन्तर्बहिर्जगत् ॥",
+   "hi": "सर्वव्यापी आकाश परमेश के शासन से ही; और प्राण आदि नाम-भेदों से भीतर और बाहर जगत को,",
+   "en": "all-pervading space gives room to all beings; and by the names prana and the rest, within and without,"
+  },
+  {
+   "n": 25,
+   "sa": "बिभर्ति सर्वं शर्वस्य शासनेन प्रभञ्जनः ।\nहव्यं वहति देवानां कव्यं कव्याशिनामपि ॥",
+   "hi": "शर्व के शासन से प्रभंजन (वायु) सबको धारण करता है। देवताओं के लिए हव्य और कव्य खाने वालों (पितरों) के लिए कव्य",
+   "en": "the wind sustains the whole world at Sharva's command. Fire carries the offerings to the gods and the oblations to the ancestors"
+  },
+  {
+   "n": 26,
+   "sa": "पाकाद्यं च करोत्यग्निः परमेश्वरशासनात् ।\nसञ्जीवनाद्यं सर्वस्य कुर्वत्यापस्तदाज्ञया ॥",
+   "hi": "अग्नि ले जाता है, और परमेश्वर के शासन से पकाना आदि करता है। उनकी आज्ञा से जल सबको जीवन आदि देते हैं।",
+   "en": "and does the cooking and the rest by the Supreme Lord's rule. By his command the waters give life and the rest to all."
+  },
+  {
+   "n": 27,
+   "sa": "विश्वम्भरा जगन्नित्यं धत्ते विश्वेश्वराज्ञया ।\nदेवान् यात्यसुरान् हन्ति त्रिलोकमभिरक्षति ॥",
+   "hi": "विश्वेश्वर की आज्ञा से पृथ्वी जगत को नित्य धारण करती है। देवेंद्र देवताओं की रक्षा करते, असुरों को मारते और तीनों लोकों की रक्षा करते हैं,",
+   "en": "By the command of the Lord of all, the earth ever upholds the world. The king of the gods protects the gods, slays the demons and guards the three worlds,"
+  },
+  {
+   "n": 28,
+   "sa": "आज्ञया तस्य देवेन्द्रः सर्वैर्देवैरलङ्घ्यया ।\nआधिपत्यमपां नित्यं कुरुते वरुणः सदा ॥",
+   "hi": "उनकी उस आज्ञा से जिसे सब देवता लाँघ नहीं सकते। वरुण सदा जल का स्वामित्व करते हैं,",
+   "en": "by his command, which none of the gods can overstep. Varuna ever holds lordship of the waters,"
+  },
+  {
+   "n": 29,
+   "sa": "पाशैर्बध्नाति च यथा दण्ड्यांस्तस्यैव शासनात् ।\nददाति नित्यं यक्षेन्द्रो द्रविणं द्रविणेश्वरः ॥",
+   "hi": "और उन्हीं के शासन से दंडनीयों को पाशों से बाँधते हैं। धन के स्वामी यक्षराज नित्य धन देते हैं",
+   "en": "and by his rule alone binds the punishable with nooses. The lord of wealth, king of the yakshas, ever gives riches"
+  },
+  {
+   "n": 30,
+   "sa": "पुण्यानुरूपं भूतेभ्यः पुरुषस्यानुशासनात् ।\nकरोति सम्पदः शश्वत् ज्ञानं चापि सुमेधसाम् ॥",
+   "hi": "पुरुष के अनुशासन से प्राणियों को पुण्य के अनुसार। सदा संपत्ति और बुद्धिमानों को ज्ञान भी",
+   "en": "to beings according to their merit, by the command of the Person. Ishana, by Shiva's rule,"
+  },
+  {
+   "n": 31,
+   "sa": "निग्रहं चाप्यसाधूनामीशानः शिवशासनात् ।\nधत्ते तु धरणीं मूर्ध्ना शेषः शिवनियोगतः ॥",
+   "hi": "और दुष्टों का निग्रह भी ईशान शिव के शासन से करते हैं। शिव की आज्ञा से शेष पृथ्वी को सिर पर धारण करते हैं।",
+   "en": "ever bestows prosperity, knowledge on the wise and restraint on the wicked. By Shiva's command Shesha holds the earth on his head."
+  },
+  {
+   "n": 32,
+   "sa": "यामाहुस्तामसीं रौद्रीं मूर्तिमन्तकरीं हरेः ।\nसृजत्यशेषमीशस्य शासनाच्चतुराननः ॥",
+   "hi": "जिसे हरि (शिव) की तामसी, रौद्री, अंत करने वाली मूर्ति कहते हैं (वह भी उनकी आज्ञा से है)। ईश के शासन से चतुर्मुख ब्रह्मा सब रचते हैं,",
+   "en": "That which they call Hara's dark, fierce, ending form acts by his command. By the Lord's rule the four-faced Brahma creates everything,"
+  },
+  {
+   "n": 33,
+   "sa": "अन्याभिर्मूर्तिभिः स्वाभिः पाति चान्ते निहन्ति च ।\nविष्णुः पालयते विश्वं कालकालस्य शासनात् ॥",
+   "hi": "और अपनी दूसरी मूर्तियों से पालते हैं और अंत में संहार करते हैं। काल के भी काल के शासन से विष्णु विश्व का पालन करते हैं,",
+   "en": "and with his other forms protects it and at the end destroys it. By the rule of him who is the death of Time, Vishnu protects the universe,"
+  },
+  {
+   "n": 34,
+   "sa": "सृजते त्रसते चापि स्वकाभिस्तनुभिस्त्रिभिः ।\nहरत्यन्ते जगत्सर्वं हरस्तस्यैव शासनात् ॥",
+   "hi": "और अपनी तीन देहों से रचते और नष्ट भी करते हैं। उन्हीं के शासन से हर अंत में सारे जगत को हर लेते हैं,",
+   "en": "and with his three bodies also creates and destroys. By his rule alone Hara takes away the whole world at the end,"
+  },
+  {
+   "n": 35,
+   "sa": "सृजत्यपि च विश्वात्मा त्रिधा भिन्नस्तु रक्षति ।\nकालः करोति सकलं कालस्संहरति प्रजाः ॥",
+   "hi": "और विश्वात्मा (होकर) रचते भी हैं, और तीन प्रकार से विभक्त होकर रक्षा करते हैं। काल सब करता है, काल प्रजाओं का संहार करता है,",
+   "en": "and, as the Self of all, also creates, and divided threefold, protects. Time makes all things; Time withdraws all creatures;"
+  },
+  {
+   "n": 36,
+   "sa": "कालः पालयते विश्वं कालकालस्य शासनात् ।\nत्रिभिरंशैर्जगद्बिभ्रत्तेजोभिर्वृष्टिमादिशन् ॥",
+   "hi": "काल के भी काल के शासन से काल विश्व का पालन करता है। तीन अंशों से जगत को धारण करते हुए, तेज से वर्षा कराते हुए,",
+   "en": "by the rule of him who is the death of Time, Time sustains the universe. Upholding the world with three portions of himself and bringing rain by his heat,"
+  },
+  {
+   "n": 37,
+   "sa": "दिवि वर्षत्यसौ भानुर्देवदेवस्य शासनात् ।\nपुष्णात्योषधिजातानि भूतान्याह्लादयत्यपि ॥",
+   "hi": "देवदेव के शासन से यह सूर्य आकाश से बरसता है, औषधियों को पुष्ट करता और प्राणियों को आनंद देता है।",
+   "en": "this sun rains from the sky by the rule of the god of gods, nourishes the plants and gladdens all beings."
+  },
+  {
+   "n": 38,
+   "sa": "देवैश्च पीयते चन्द्रश्चन्द्रभूषणशासनात् ।\nआदित्या वसवो रुद्रा अश्विनौ मरुतस्तथा ॥",
+   "hi": "और चंद्रभूषण के शासन से देवता चंद्रमा को पीते हैं। आदित्य, वसु, रुद्र, दोनों अश्विन और मरुत,",
+   "en": "And by the rule of him who wears the moon, the gods drink the moon. The Adityas, Vasus, Rudras, the two Ashvins and the Maruts,"
+  },
+  {
+   "n": 39,
+   "sa": "खेचरा ऋषयस्सिद्धा भोगिनो मनुजा मृगाः ।\nपशवः पक्षिणश्चैव कीटाद्याः स्थावराणि च ॥",
+   "hi": "आकाशचारी, ऋषि, सिद्ध, नाग, मनुष्य, मृग, पशु, पक्षी, कीड़े आदि और स्थावर,",
+   "en": "those who move in the sky, seers, siddhas, serpents, humans, wild animals, cattle, birds, insects and the like, and the plants,"
+  },
+  {
+   "n": 40,
+   "sa": "नद्यस्समुद्रा गिरयः काननानि सरांसि च ।\nवेदाः साङ्गाश्च शास्त्राणि मन्त्रस्तोममखादयः ॥",
+   "hi": "नदियाँ, समुद्र, पर्वत, वन और सरोवर, अंगों सहित वेद, शास्त्र, मंत्र, स्तोम, यज्ञ आदि,",
+   "en": "rivers, oceans, mountains, forests and lakes, the Vedas with their limbs, the sciences, mantras, hymns, sacrifices and the rest,"
+  },
+  {
+   "n": 41,
+   "sa": "कालाग्न्यादिशिवान्तानि भुवनानि सहाधिपैः ।\nब्रह्माण्डान्यप्यसङ्ख्यानि तेषामावरणानि च ॥",
+   "hi": "कालाग्नि से शिव तक के भुवन अपने स्वामियों सहित, असंख्य ब्रह्मांड और उनके आवरण भी,",
+   "en": "the worlds from Kalagni up to Shiva with their rulers, the countless cosmic eggs and their coverings,"
+  },
+  {
+   "n": 42,
+   "sa": "वर्तमानान्यतीतानि भविष्यन्त्यपि कृत्स्नशः ।\nदिशश्च विदिशश्चैव कालभेदाः कलादयः ॥",
+   "hi": "वर्तमान, अतीत और भविष्य के भी, पूरी तरह, दिशाएँ और उपदिशाएँ, कला आदि काल के भेद,",
+   "en": "present, past and future, all of them, the directions and the intermediate directions, the divisions of time beginning with the moment,"
+  },
+  {
+   "n": 43,
+   "sa": "यच्च किञ्चिज्जगत्यस्मिन् दृश्यते श्रूयतेऽपि वा ।\nतत्सर्वं शङ्करस्याज्ञाबलेन समधिष्ठितम् ॥",
+   "hi": "और इस जगत में जो कुछ देखा या सुना जाता है, वह सब शंकर की आज्ञा के बल से अधिष्ठित है।",
+   "en": "and whatever in this world is seen or heard: all of it is upheld by the power of Shankara's command."
+  },
+  {
+   "n": 44,
+   "sa": "आज्ञाबलात्तस्य धरा स्थितेह\nधराधरा वारिधराः समुद्राः ।\nज्योतिर्गणाः शक्रमुखाश्च देवाः\nस्थिरं चिरं वा चिदचिद्यदस्ति ॥",
+   "hi": "उनकी आज्ञा के बल से यहाँ पृथ्वी, पर्वत, मेघ, समुद्र, ज्योतियों के समूह, इंद्र आदि देवता, और जो कुछ स्थिर या चिरस्थायी, चेतन या जड़ है, स्थित है।",
+   "en": "By the power of his command the earth stands here, and the mountains, clouds and oceans, the hosts of lights, the gods led by Indra, and whatever exists, lasting or long-lived, conscious or unconscious."
+  },
+  {
+   "n": 45,
+   "sa": "अत्याश्चर्यमिदं कृष्ण शम्भोरमितकर्मणः ।\nआज्ञाकृतं श‍ृणुष्वैतच्छ्रुतं श्रुतिमुखे मया ॥",
+   "hi": "हे कृष्ण, अपार कर्मों वाले शंभु की आज्ञा से किया गया यह अत्यंत आश्चर्यजनक (प्रसंग) सुनो, जो मैंने वेद के मुख (आरंभिक भाग) में सुना है।",
+   "en": "Krishna, hear this great wonder brought about by the command of Shambhu, of boundless deeds, which I heard in the opening portion of the Veda.",
+   "speaker_sa": "उपमन्युरुवाच",
+   "speaker_hi": "उपमन्यु ने कहा",
+   "speaker_en": "Upamanyu said"
+  },
+  {
+   "n": 46,
+   "sa": "पुरा किल सुराः सेन्द्रा विवदन्तः परस्परम् ।\nअसुरान्समरे जित्वा जेताहमहमित्युत ॥",
+   "hi": "पहले, कहते हैं, इंद्र सहित देवता असुरों को युद्ध में जीतकर \"मैंने जीता, मैंने जीता\" कहते हुए आपस में विवाद कर रहे थे।",
+   "en": "Long ago, it is said, the gods with Indra, having defeated the demons in battle, were quarrelling among themselves, each saying, \"I won, I won.\""
+  },
+  {
+   "n": 47,
+   "sa": "तदा महेश्वरस्तेषां मध्यतो वरवेषधृक् ।\nस्वलक्षणैर्विहीनाङ्गः स्वयं यक्ष इवाभवत् ॥",
+   "hi": "तब महेश्वर उनके बीच सुंदर वेश धारण करके, अपने लक्षणों से रहित अंगों वाले, स्वयं यक्ष के समान हो गए।",
+   "en": "Then Maheshvara, in a fine guise among them, his limbs without his own marks, became like a yaksha."
+  },
+  {
+   "n": 48,
+   "sa": "स तानाह सुरानेकं तृणमादाय भूतले ।\nय एतद्विकृतं कर्तुं क्षमते स तु दैत्यजित् ॥",
+   "hi": "उन्होंने भूमि पर एक तिनका रखकर उन देवताओं से कहा, \"जो इसे बदल सके, वही दैत्यों का विजेता है।\"",
+   "en": "He set a blade of grass on the ground and said to the gods, \"Whoever can alter this is the conqueror of the demons.\""
+  },
+  {
+   "n": 49,
+   "sa": "यक्षस्य वचनं श्रुत्वा वज्रपाणिः शचीपतिः ।\nकिञ्चित् क्रुद्धो विहस्यैनं तृणमादातुमुद्यतः ॥",
+   "hi": "यक्ष की बात सुनकर वज्रधारी शचीपति कुछ क्रुद्ध होकर, उस पर हँसकर तिनका उठाने को उद्यत हुए।",
+   "en": "Hearing the yaksha's words, Shachi's lord, thunderbolt in hand, somewhat angry, laughed at him and made to pick up the blade of grass."
+  },
+  {
+   "n": 50,
+   "sa": "न तत्तृणमुपदातुं मनसापि च शक्यते ।\nयथा तथापि तच्छेत्तुं वज्रं वज्रधरोऽसृजत् ॥",
+   "hi": "वह तिनका मन से भी उठाया नहीं जा सका; फिर भी उसे काटने के लिए वज्रधारी ने वज्र छोड़ा।",
+   "en": "That blade of grass could not be lifted even in thought; still, to cut it, the bearer of the thunderbolt hurled his thunderbolt."
+  },
+  {
+   "n": 51,
+   "sa": "तद्वज्रं निजवज्रेण संसृष्टमिव सर्वतः ।\nतृणेनाभिहतं तेन तिर्यगग्रं पपात ह ॥",
+   "hi": "वह वज्र, मानो उसके अपने वज्र से चारों ओर से टकराकर, उस तिनके से आहत होकर तिरछी नोक के साथ गिर पड़ा।",
+   "en": "That thunderbolt, as if struck on every side by another thunderbolt of its own, was beaten back by the blade of grass and fell with its point askew."
+  },
+  {
+   "n": 52,
+   "sa": "ततश्चान्ये सुसंरब्धा लोकपाला महाबलाः ।\nससृजुस्तृणमुद्दिश्य स्वायुधानि सहस्रशः ॥",
+   "hi": "फिर दूसरे अत्यंत क्रुद्ध, महाबली लोकपालों ने तिनके को लक्ष्य करके हज़ारों अपने अस्त्र छोड़े।",
+   "en": "Then the other guardians of the worlds, mighty and enraged, hurled their own weapons at the blade of grass by the thousand."
+  },
+  {
+   "n": 53,
+   "sa": "प्रजज्वाल महावह्निः प्रचण्डः पवनो ववौ ।\nप्रवृद्धोऽपाम्पतिर्यद्वत्प्रलये समुपस्थिते ॥",
+   "hi": "महान अग्नि धधक उठी, प्रचंड वायु बहने लगी, जल का स्वामी ऐसे बढ़ा जैसे प्रलय के आने पर।",
+   "en": "A great fire blazed up, a fierce wind blew, the lord of the waters swelled as when the dissolution is at hand."
+  },
+  {
+   "n": 54,
+   "sa": "एवं देवैः समारब्धं तृणमुद्दिश्य यत्नतः ।\nव्यर्थमासीदहो कृष्ण यक्षस्यात्मबलेन वै ॥",
+   "hi": "हे कृष्ण, इस प्रकार देवताओं द्वारा तिनके को लक्ष्य करके यत्न से किया गया (सब) यक्ष के अपने बल से व्यर्थ हो गया।",
+   "en": "Thus, Krishna, all that the gods so strenuously attempted against the blade of grass came to nothing by the yaksha's own power."
+  },
+  {
+   "n": 55,
+   "sa": "तदाह यक्षं देवेन्द्रः को भवानित्यमर्षितः ।\nततः स पश्यतामेव तेषामन्तरधादथ ॥",
+   "hi": "तब देवेंद्र ने क्रोध से यक्ष से पूछा, \"आप कौन हैं?\" तब वे उनके देखते-देखते अंतर्धान हो गए।",
+   "en": "Then the king of the gods, indignant, asked the yaksha, \"Who are you?\" At that he vanished as they watched."
+  },
+  {
+   "n": 56,
+   "sa": "तदन्तरे हैमवती देवी दिव्यविभूषणा ।\nआविरासीन्नभोरङ्गे शोभमाना शुचिस्मिता ॥",
+   "hi": "इसी बीच दिव्य आभूषणों वाली, पवित्र मुस्कान वाली हैमवती देवी आकाश-रूपी रंगमंच पर शोभित होती हुई प्रकट हुईं।",
+   "en": "Meanwhile the Goddess Haimavati, in divine ornaments, with a pure smile, appeared radiant on the stage of the sky."
+  },
+  {
+   "n": 57,
+   "sa": "तां दृष्ट्वा विस्मयाविष्टा देवाः शक्रपुरोगमाः ।\nप्रणम्य यक्षं पप्रच्छुः कोऽसौ यक्षो विलक्षणः ॥",
+   "hi": "उन्हें देखकर विस्मय से भरे इंद्र आदि देवताओं ने प्रणाम करके यक्ष के विषय में पूछा, \"यह विलक्षण यक्ष कौन है?\"",
+   "en": "Seeing her, the gods led by Indra, struck with wonder, bowed and asked about the yaksha: \"Who is this extraordinary yaksha?\""
+  },
+  {
+   "n": 58,
+   "sa": "साऽब्रवीत्सस्मितं देवी स युष्माकमगोचरः ।\nतेनेदं भ्रम्यते चक्रं संसाराख्यं चराचरम् ॥",
+   "hi": "देवी ने मुस्कराते हुए कहा, \"वह तुम्हारी पहुँच से परे है; उसी से यह संसार नाम का चर-अचर चक्र घुमाया जाता है।",
+   "en": "The Goddess said with a smile, \"He is beyond your reach; by him this wheel called worldly existence, moving and unmoving, is turned."
+  },
+  {
+   "n": 59,
+   "sa": "तेनादौ क्रियते विश्वं तेन संह्रियते पुनः ।\nन तन्नियन्ता कश्चित् स्यात्तेन सर्वं नियम्यते ॥",
+   "hi": "उसी से आरंभ में विश्व रचा जाता है, उसी से फिर समेटा जाता है; उसका कोई नियंता नहीं, उसी से सब नियंत्रित है।\"",
+   "en": "By him the universe is made in the beginning and by him it is withdrawn again; no one rules him; by him all is ruled.\""
+  },
+  {
+   "n": 60,
+   "sa": "इत्युक्त्वा सा महादेवी तत्रैवान्तरधत्त वै ।\nदेवाश्च विस्मिताः सर्वे तां प्रणम्य दिवं ययुः ॥",
+   "hi": "ऐसा कहकर वे महादेवी वहीं अंतर्धान हो गईं, और सब विस्मित देवता उन्हें प्रणाम करके स्वर्ग गए।",
+   "en": "Saying this, the great Goddess vanished right there, and all the astonished gods bowed to her and went to heaven."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

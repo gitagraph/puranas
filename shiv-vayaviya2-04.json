@@ -1,0 +1,546 @@
+{
+ "chapter": 4,
+ "title_sa": "गौरीशङ्करविभूतियोगः",
+ "title_hi": "गौरी-शंकर की विभूति",
+ "title_en": "The Glory of Gauri and Shankara",
+ "summary_hi": "कृष्ण पूछते हैं कि स्त्री-पुरुष रूप यह जगत शिव और शिवा से कैसे अधिष्ठित है। उपमन्यु बताते हैं कि महादेवी साक्षात् शक्ति हैं और महादेव शक्तिमान; यह सारा चर-अचर उनकी विभूति का अंश है। दोनों में चंद्र और चाँदनी, सूर्य और प्रभा जैसा अभेद और परस्पर निर्भरता है। शिव की इच्छा से एक परा चिन्मयी शक्ति विश्व को अनेक रूपों में रचती है; उसी से नाद, बिंदु, सदाशिव, महेश्वर, शुद्ध विद्या, वागीशी (मातृका), फिर माया से काल, नियति, कला, विद्या, राग, पुरुष, अव्यक्त, तीन गुण, त्रिमूर्ति, महत् आदि तत्त्व और असंख्य ब्रह्मांड उत्पन्न होते हैं। शिव इच्छा, ज्ञान और क्रिया शक्तियों से विश्व में व्याप्त हैं। फिर लंबी सूची: परमात्मा-शिवा, पुरुष-प्रकृति, विष्णु-लक्ष्मी, ब्रह्मा-ब्रह्माणी, सूर्य-प्रभा, इंद्र-शची, अग्नि-स्वाहा से लेकर ऋषियों और उनकी पत्नियों तक, सब पुरुष शंकर और सब स्त्रियाँ महेश्वरी हैं; विषयी-विषय, श्रोता-श्राव्य, द्रष्टा-दृश्य, दिन-रात, आकाश-पृथ्वी, समुद्र-तट, वृक्ष-लता, अर्थ-शब्द भी वही दोनों हैं। यह प्राकृत विभूति है; इससे परे वाणी और मन से अगम अप्राकृत परम विभूति है, जो परम धाम और परम गति है। यह रहस्य अशिष्य, अशैव या अभक्त को न कहा जाए; योग्य को देने और कीर्तन करने से पाप नष्ट होते हैं और शिव-सायुज्य मिलता है।",
+ "summary_en": "Krishna asks how this world, made of female and male, is presided over by Shiva and Shiva, the Goddess. Upamanyu explains that the great Goddess is Shakti herself and Mahadeva the one who holds her; all that moves and does not move is a fragment of their glory. They are as inseparable and mutually dependent as the moon and its light, the sun and its radiance. By Shiva's will one supreme conscious Shakti creates the universe in many forms; from her arise sound, the point, Sadashiva, Maheshvara, pure knowledge, the Lady of speech who unfolds as the letters, and then from Maya time, fixity, limited agency, limited knowledge, attachment, the spirit, the unmanifest, the three qualities, the three forms, the principles from Mahat on, and countless cosmic eggs. Shiva pervades the universe through his powers of will, knowledge and action. Then a long list follows: the Supreme Self and Shiva, Purusha and Prakriti, Vishnu and Lakshmi, Brahma and Brahmani, the sun and its radiance, Indra and Shachi, Agni and Svaha, down to the seers and their wives; all males are Shankara and all females Maheshvari; the subject and the object, the hearer and the heard, the seer and the seen, day and night, sky and earth, ocean and shore, tree and creeper, meaning and word are the same two. This is the glory within nature; beyond it lies the supreme glory beyond nature, out of reach of speech and mind, the highest abode and goal. This secret is not to be told to those who are not disciples, not Shaivas or not devoted; giving it to the worthy and reciting it destroys sin and brings union with Shiva.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "भगवन् परमेशस्य शर्वस्यामिततेजसः ।\nमूर्तिभिर्विश्वमेवेदं यथा व्याप्तं तथा श्रुतम् ॥",
+   "hi": "भगवन्, अपार तेज वाले परमेश शर्व की मूर्तियों से यह विश्व जैसे व्याप्त है, वैसा सुना।",
+   "en": "Blessed one, I have heard how this universe is pervaded by the forms of Sharva, the Supreme Lord of boundless splendour.",
+   "speaker_sa": "श्रीकृष्ण उवाच",
+   "speaker_hi": "श्रीकृष्ण ने कहा",
+   "speaker_en": "Shri Krishna said"
+  },
+  {
+   "n": 2,
+   "sa": "अथैतत् ज्ञातुमिच्छामि याथात्म्यं परमेशयोः ।\nस्त्रीपुम्भावात्मकं चेदं ताभ्यां कथमधिष्ठितम् ॥",
+   "hi": "अब मैं परमेश्वर और परमेश्वरी का यथार्थ स्वरूप जानना चाहता हूँ; और स्त्री-पुरुष भाव वाला यह (जगत) उन दोनों से कैसे अधिष्ठित है?",
+   "en": "Now I wish to know the true nature of the Supreme Lord and the Supreme Lady, and how this world, made of female and male, is presided over by them."
+  },
+  {
+   "n": 3,
+   "sa": "श्रीमद्विभूतिं शिवयोर्याथात्म्यं च समासतः ।\nवक्ष्ये तद्विस्तराद्वक्तुं भवेनापि न शक्यते ॥",
+   "hi": "शिव और शिवा की शोभायुक्त विभूति और यथार्थ स्वरूप मैं संक्षेप में कहूँगा; उसे विस्तार से तो भव (शिव) भी नहीं कह सकते।",
+   "en": "I shall tell in brief the splendid glory and true nature of Shiva and Shiva; even Bhava himself cannot tell it in full.",
+   "speaker_sa": "उपमन्युरुवाच",
+   "speaker_hi": "उपमन्यु ने कहा",
+   "speaker_en": "Upamanyu said"
+  },
+  {
+   "n": 4,
+   "sa": "शक्ति साक्षान्महादेवी महादेवश्च शक्तिमान् ।\nतयोर्विभूतिलेशो वै सर्वमेतच्चराचरम् ॥",
+   "hi": "महादेवी साक्षात् शक्ति हैं और महादेव शक्तिमान; यह सारा चर-अचर उनकी विभूति का अंश ही है।",
+   "en": "The great Goddess is Shakti herself and Mahadeva the one who holds Shakti; all this, moving and unmoving, is but a fragment of their glory."
+  },
+  {
+   "n": 5,
+   "sa": "वस्तु किञ्चिदचिद्रूपं किञ्चिद्वस्तु चिदात्मकम् ।\nद्वयं शुद्धमशुद्धं च परं चापरमेव च ॥",
+   "hi": "कुछ वस्तु जड़ रूप है, कुछ वस्तु चेतन रूप; (वे) दोनों शुद्ध और अशुद्ध, पर और अपर हैं।",
+   "en": "Some things are unconscious and some are conscious; both are pure and impure, higher and lower."
+  },
+  {
+   "n": 6,
+   "sa": "यत्संसरति चिच्चक्रमचिच्चक्रसमन्वितम् ।\nतदेवाशुद्धमपरमितरं तु परं शुभम् ॥",
+   "hi": "जो चेतन-चक्र जड़-चक्र से युक्त होकर संसार में घूमता है, वही अशुद्ध और अपर है; दूसरा पर और शुभ है।",
+   "en": "The circle of conscious beings that wanders in worldly existence joined with the circle of unconscious things is the impure and lower; the other is higher and auspicious."
+  },
+  {
+   "n": 7,
+   "sa": "अपरं च परं चैव द्वयं चिदचिदात्मकम् ।\nशिवस्य च शिवायाश्च स्वाम्यं चैतत्स्वभावतः ॥",
+   "hi": "अपर और पर, ये दोनों चेतन और जड़ रूप हैं; और इन पर शिव और शिवा का स्वामित्व स्वभाव से है।",
+   "en": "The lower and the higher, both conscious and unconscious: over these Shiva and Shiva hold lordship by their very nature."
+  },
+  {
+   "n": 8,
+   "sa": "शिवयोर्वै वशे विश्वं न विश्वस्य वशे शिवौ ।\nईशितव्यमिदं यस्मात्तस्माद्विश्वेश्वरौ शिवौ ॥",
+   "hi": "विश्व शिव और शिवा के वश में है, शिव-शिवा विश्व के वश में नहीं; क्योंकि यह शासित होने योग्य है, इसलिए शिव-शिवा विश्वेश्वर हैं।",
+   "en": "The universe is under the sway of Shiva and Shiva, not they under the universe's; since it is what is to be ruled, the two are the rulers of the universe."
+  },
+  {
+   "n": 9,
+   "sa": "यथा शिवस्तथा देवी यथा देवी तथा शिवः ।\nनानयोरन्तरं विद्याच्चन्द्रचन्द्रिकयोरिव ॥",
+   "hi": "जैसे शिव, वैसी देवी; जैसी देवी, वैसे शिव; चंद्रमा और चाँदनी की तरह इन दोनों में अंतर नहीं जानना चाहिए।",
+   "en": "As Shiva is, so is the Goddess; as the Goddess is, so is Shiva; one should see no difference between them, as between the moon and its light."
+  },
+  {
+   "n": 10,
+   "sa": "चन्द्रो न खलु भात्येष यथा चन्द्रिकया विना ।\nन भाति विद्यमानोऽपि तथा शक्त्या विना शिवः ॥",
+   "hi": "जैसे यह चंद्रमा चाँदनी के बिना नहीं चमकता, वैसे ही शिव विद्यमान होते हुए भी शक्ति के बिना नहीं चमकते।",
+   "en": "As the moon does not shine without its light, so Shiva, though present, does not shine without Shakti."
+  },
+  {
+   "n": 11,
+   "sa": "प्रभया हि विना यद्वद्भानुरेष न विद्यते ।\nप्रभा च भानुना तेन सुतरां तदुपाश्रया ॥",
+   "hi": "जैसे प्रभा के बिना यह सूर्य नहीं होता, और प्रभा भी उस सूर्य के ही आश्रित है,",
+   "en": "As this sun does not exist without its radiance, and the radiance wholly depends on the sun,"
+  },
+  {
+   "n": 12,
+   "sa": "एवं परस्परापेक्षा शक्तिशक्तिमतोः स्थिता ।\nन शिवेन विना शक्तिर्न शक्त्या च विना शिवः ॥",
+   "hi": "वैसे ही शक्ति और शक्तिमान में परस्पर अपेक्षा स्थित है; शिव के बिना शक्ति नहीं, और शक्ति के बिना शिव नहीं।",
+   "en": "so mutual dependence holds between Shakti and the holder of Shakti; there is no Shakti without Shiva, and no Shiva without Shakti."
+  },
+  {
+   "n": 13,
+   "sa": "शक्तौ यया शिवो नित्यं भक्तौ मुक्तौ च देहिनाम् ।\nआद्या सैका परा शक्तिश्चिन्मयी शिवसंश्रया ॥",
+   "hi": "जिस शक्ति में शिव देहधारियों के भोग और मोक्ष के लिए नित्य (रहते हैं), वह आदि, एक, परा, चिन्मयी शक्ति शिव के आश्रित है।",
+   "en": "The Shakti in which Shiva ever abides for the enjoyment and liberation of embodied beings is the primal, single, supreme Shakti, made of consciousness, resting in Shiva."
+  },
+  {
+   "n": 14,
+   "sa": "यामाहुरखिलेशस्य तैस्तैरनुगुणैर्गुणैः ।\nसमानधर्मिणीमेव शिवस्य परमात्मनः ॥",
+   "hi": "जिसे उन-उन अनुरूप गुणों से अखिलेश परमात्मा शिव के समान धर्म वाली ही कहते हैं,",
+   "en": "whom, by those fitting qualities, they call of the same nature as Shiva, the Supreme Self, Lord of all;"
+  },
+  {
+   "n": 15,
+   "sa": "सैका परा च चिद्रूपा शक्तिः प्रसवधर्मिणी ।\nविभज्य बहुधा विश्वं विदधाति शिवेच्छया ॥",
+   "hi": "वह एक, परा, चिद्रूप, उत्पन्न करने के स्वभाव वाली शक्ति शिव की इच्छा से विश्व को अनेक प्रकार से विभक्त करके रचती है।",
+   "en": "that one supreme Shakti, conscious, whose nature is to give birth, divides the universe in many ways and creates it by Shiva's will."
+  },
+  {
+   "n": 16,
+   "sa": "सा मूलप्रकृतिर्माया त्रिगुणा च त्रिधा स्मृता ।\nशिवया च विपर्यस्तं यया ततमिदं जगत् ॥",
+   "hi": "वह मूल प्रकृति, माया और त्रिगुणा, तीन प्रकार की मानी गई है; जिस शिवा से यह विस्तृत जगत रचा गया है।",
+   "en": "She is remembered as threefold: root nature, Maya and the one of three qualities; by her, Shiva, this wide world was spread out."
+  },
+  {
+   "n": 17,
+   "sa": "एकधा च द्विधा चैव तथा शतसहस्रधा ।\nशक्तयः खलु भिद्यन्ते बहुधा व्यवहारतः ॥",
+   "hi": "व्यवहार से शक्तियाँ एक, दो, और वैसे ही सैकड़ों-हज़ारों प्रकार से अनेक रूपों में विभक्त होती हैं।",
+   "en": "In practice the powers are divided in many ways: as one, as two, and as hundreds and thousands."
+  },
+  {
+   "n": 18,
+   "sa": "शिवेच्छया पराशक्तिः शिवतत्त्वैकतां गता ।\nततः परिस्फुरत्यादौ सर्गे तैलं तिलादिव ॥",
+   "hi": "शिव की इच्छा से शिव-तत्त्व से एकता को प्राप्त परा शक्ति फिर सृष्टि के आरंभ में ऐसे प्रकट होती है जैसे तिल से तेल।",
+   "en": "By Shiva's will the supreme Shakti, one with the Shiva principle, then shines forth at the start of creation like oil from sesame."
+  },
+  {
+   "n": 19,
+   "sa": "ततः क्रियाख्यया शक्त्या शक्तौ शक्तिमदुत्थया ।\nतस्यां विक्षोभ्यमाणायामादौ नादः समुद्बभौ ॥",
+   "hi": "फिर शक्तिमान से उठी क्रिया नाम की शक्ति से शक्ति के क्षुब्ध किए जाने पर आरंभ में नाद प्रकट हुआ।",
+   "en": "Then, when Shakti was stirred by the power called action that arose from her holder, sound appeared first."
+  },
+  {
+   "n": 20,
+   "sa": "नादाद्विनिःसृतो बिन्दुर्बिन्दोदेवः सदाशिवः ।\nतस्मान् महेश्वरो जातः शुद्धविद्या महेश्वरात् ॥",
+   "hi": "नाद से बिंदु निकला, बिंदु से देव सदाशिव, उनसे महेश्वर उत्पन्न हुए, और महेश्वर से शुद्ध विद्या।",
+   "en": "From sound came forth the point; from the point, the god Sadashiva; from him Maheshvara was born, and from Maheshvara pure knowledge."
+  },
+  {
+   "n": 21,
+   "sa": "सा वाचामीश्वरी शक्तिर्वागीशाख्या हि शूलिनः ।\nया सा वर्णस्वरूपेण मातृकेति विजृम्भते ॥",
+   "hi": "वह शूलधारी की वाणियों की स्वामिनी वागीशा नाम की शक्ति है, जो वर्णों के रूप में मातृका बनकर फैलती है।",
+   "en": "She is the trident-bearer's power called Vagisha, ruler of speech, who unfolds in the form of the letters as the Matrika."
+  },
+  {
+   "n": 22,
+   "sa": "अथानन्तसमावेशान्माया कालमवासृजत् ।\nनियतिं च कलां विद्यां कलातो रागपूरुषौ ॥",
+   "hi": "फिर अनंत के समावेश से माया ने काल, नियति, कला और विद्या को रचा, और कला से राग और पुरुष को।",
+   "en": "Then, through the entry of Ananta, Maya brought forth time, fixity, limited agency and limited knowledge, and from limited agency, attachment and the spirit."
+  },
+  {
+   "n": 23,
+   "sa": "मायातः पुनरेवाभूदव्यक्तं त्रिगुणात्मकम् ।\nत्रिगुणाच्च ततोऽव्यक्ताद्विभक्ताः स्युस्त्रयो गुणाः ॥",
+   "hi": "माया से फिर त्रिगुणात्मक अव्यक्त हुआ; और फिर उस त्रिगुण अव्यक्त से तीन गुण विभक्त हुए,",
+   "en": "From Maya again came the unmanifest of three qualities; and from that unmanifest the three qualities were divided out,"
+  },
+  {
+   "n": 24,
+   "sa": "सत्त्वं रजस्तमश्चेति यैर्व्याप्तमखिलं जगत् ।\nगुणेभ्यः क्षोभ्यमाणेभ्यो गुणेशाख्यास्त्रिमूर्तयः ॥",
+   "hi": "सत्त्व, रज और तम, जिनसे सारा जगत व्याप्त है; क्षुब्ध किए जाते गुणों से गुणेश नाम की तीन मूर्तियाँ,",
+   "en": "goodness, passion and darkness, by which the whole world is pervaded; from the qualities, as they were stirred, came the three forms called the lords of the qualities,"
+  },
+  {
+   "n": 25,
+   "sa": "अभवन् महदादीनि तत्त्वानि च यथाक्रमम् ।\nतेभ्यः स्युरण्डपिण्डानि त्वसङ्ख्यानि शिवाज्ञया ।\nअधिष्ठितान्यनन्ताद्यैर्विद्येशैश्चक्रवर्तिभिः ॥",
+   "hi": "और क्रम से महत् आदि तत्त्व हुए; उनसे शिव की आज्ञा से असंख्य ब्रह्मांड-पिंड हुए, जो अनंत आदि चक्रवर्ती विद्येशों द्वारा अधिष्ठित हैं।",
+   "en": "and in order the principles beginning with Mahat; from them, by Shiva's command, countless cosmic eggs, presided over by the sovereign lords of knowledge beginning with Ananta."
+  },
+  {
+   "n": 26,
+   "sa": "शरीरान्तरभेदेन शक्तेर्भेदाः प्रकीर्तिताः ।\nनानारूपास्तु विज्ञेयाः स्थूलसूक्ष्मविभेदतः ॥",
+   "hi": "दूसरे-दूसरे शरीरों के भेद से शक्ति के भेद कहे गए हैं; स्थूल और सूक्ष्म के भेद से (उन्हें) अनेक रूप वाली जानना चाहिए।",
+   "en": "The divisions of Shakti are spoken of according to the different bodies she takes; she should be known as of many forms, gross and subtle."
+  },
+  {
+   "n": 27,
+   "sa": "रुद्रस्य रौद्री सा शक्तिर्विष्णौर्वै वैष्णवी मता ।\nब्रह्माणी ब्रह्मणः प्रोक्ता चेन्द्रस्यैन्द्रीति कथ्यते ॥",
+   "hi": "रुद्र की वह शक्ति रौद्री, विष्णु की वैष्णवी मानी गई है, ब्रह्मा की ब्रह्माणी कही गई और इंद्र की ऐंद्री कही जाती है।",
+   "en": "Rudra's power is Raudri, Vishnu's is held to be Vaishnavi, Brahma's is called Brahmani and Indra's is called Aindri."
+  },
+  {
+   "n": 28,
+   "sa": "किमत्र बहुनोक्तेन यद्विश्वमिति कीर्तितम् ।\nशक्यात्मनैव तद्व्याप्तं यथा देहेऽन्तरात्मना ॥",
+   "hi": "यहाँ बहुत कहने से क्या? जिसे विश्व कहा गया है, वह शक्ति रूप से ही व्याप्त है, जैसे शरीर अंतरात्मा से।",
+   "en": "What more need be said? What is called the universe is pervaded by Shakti alone, as the body is by the inner self."
+  },
+  {
+   "n": 29,
+   "sa": "तस्माच्छक्तिमयं सर्वं जगत्स्थावरजङ्गमम् ।\nकला या परमा शक्तिः कथिता परमात्मनः ॥",
+   "hi": "इसलिए सारा स्थावर-जंगम जगत शक्तिमय है; परमात्मा की परम शक्ति को कला कहा गया है।",
+   "en": "So the whole world of moving and unmoving things is made of Shakti; the supreme power of the Supreme Self is called Kala."
+  },
+  {
+   "n": 30,
+   "sa": "एवमेषा परा शक्तिरीश्वरेच्छानुयायिनी ।\nस्थिरं चरं च यद्विश्वं सृजतीति विनिश्चयः ॥",
+   "hi": "इस प्रकार यह परा शक्ति ईश्वर की इच्छा का अनुसरण करती हुई जो स्थिर और चर विश्व है, उसे रचती है, यह निश्चय है।",
+   "en": "Thus this supreme Shakti, following the Lord's will, creates the universe of stable and moving things: this is certain."
+  },
+  {
+   "n": 31,
+   "sa": "ज्ञानक्रिया चिकीर्षाभिस्तिसृभिः स्वात्मशक्तिभिः ।\nशक्तिमानीश्वरः शश्वत् विश्वं व्याप्याधितिष्ठति ॥",
+   "hi": "ज्ञान, क्रिया और इच्छा, इन तीन अपनी शक्तियों से शक्तिमान ईश्वर सदा विश्व में व्याप्त होकर अधिष्ठित रहते हैं।",
+   "en": "Through his three powers, knowledge, action and will, the mighty Lord ever pervades the universe and presides over it."
+  },
+  {
+   "n": 32,
+   "sa": "इदमित्थमिदं नेत्थं भवेदित्येवमात्मिका ।\nइच्छाशक्तिर्महेशस्य नित्या कार्यनियामिका ॥",
+   "hi": "\"यह ऐसा हो, यह ऐसा न हो\", इस स्वरूप वाली महेश की इच्छा-शक्ति नित्य है और कार्य को नियंत्रित करती है।",
+   "en": "The Great Lord's power of will, whose nature is \"Let this be so, let this not be so\", is eternal and governs what is done."
+  },
+  {
+   "n": 33,
+   "sa": "ज्ञानशक्तिस्तु तत्कार्यं करणं कारणं तथा ।\nप्रयोजनं च तत्त्वेन बुद्धिरूपाध्यवस्यति ॥",
+   "hi": "ज्ञान-शक्ति बुद्धि-रूप होकर उस कार्य, करण, कारण और प्रयोजन का यथार्थ निश्चय करती है।",
+   "en": "The power of knowledge, in the form of intellect, settles truly what is to be done, the instrument, the cause and the purpose."
+  },
+  {
+   "n": 34,
+   "sa": "यथेप्सितं क्रियाशक्तिर्यथाध्यवसितं जगत् ।\nकल्पयत्यखिलं कार्यं क्षणात्सङ्कल्परूपिणी ॥",
+   "hi": "संकल्प-रूपी क्रिया-शक्ति इच्छा और निश्चय के अनुसार क्षण भर में सारे जगत और सब कार्य की कल्पना कर देती है।",
+   "en": "The power of action, which is resolve, fashions in a moment the whole world and every work, as was willed and decided."
+  },
+  {
+   "n": 35,
+   "sa": "यथाशक्ति त्रयोत्थानं शक्तिप्रसवधर्मिणी ।\nशक्त्या परमया नुन्ना प्रसूते सकलं जगत् ॥",
+   "hi": "उत्पन्न करने के स्वभाव वाली शक्ति, परम शक्ति से प्रेरित होकर, शक्ति के अनुसार तीनों के उदय से सारे जगत को जन्म देती है।",
+   "en": "Shakti, whose nature is to give birth, impelled by the supreme power, brings forth the whole world through the rise of the three, according to her power."
+  },
+  {
+   "n": 36,
+   "sa": "एवं शक्तिसमायोगात् शक्तिमानुच्यते शिवः ।\nशक्तिशक्तिमदुत्थं तु शाक्तं शैवमिदं जगत् ॥",
+   "hi": "इस प्रकार शक्ति के योग से शिव शक्तिमान कहलाते हैं; और शक्ति और शक्तिमान से उत्पन्न यह जगत शाक्त और शैव है।",
+   "en": "Thus through union with Shakti, Shiva is called the holder of Shakti; and this world, born of Shakti and her holder, is both Shakta and Shaiva."
+  },
+  {
+   "n": 37,
+   "sa": "यथा न जायते पुत्रः पितरं मातरं विना ।\nतथा भवं भवानीं च विना नैतच्चराचरम् ॥",
+   "hi": "जैसे पिता और माता के बिना पुत्र उत्पन्न नहीं होता, वैसे ही भव और भवानी के बिना यह चर-अचर (उत्पन्न) नहीं होता।",
+   "en": "As a son is not born without a father and a mother, so this world of moving and unmoving things does not arise without Bhava and Bhavani."
+  },
+  {
+   "n": 38,
+   "sa": "स्त्रीपुंसप्रभवं विश्वं स्त्रीपुंसात्मकमेव च\nस्त्रीपुंसयोर्विभूतिश्च स्त्रीपुंसाभ्यामधिष्ठितम् ॥",
+   "hi": "विश्व स्त्री और पुरुष से उत्पन्न है, स्त्री-पुरुष रूप ही है, स्त्री और पुरुष की विभूति है और स्त्री-पुरुष द्वारा अधिष्ठित है।",
+   "en": "The universe is born of female and male, is made of female and male, is the glory of female and male and is presided over by female and male."
+  },
+  {
+   "n": 39,
+   "sa": "परमात्मा शिवः प्रोक्तः शिवा सा च प्रकीर्तिता\nशिवः सदाशिवः प्रोक्तः शिवा सा च मनोन्मनी ।\nशिवो महेश्वरो ज्ञेयः शिवा मायेति कथ्यते ॥",
+   "hi": "शिव परमात्मा कहे गए, और वे शिवा (परा शक्ति) कही गईं; शिव सदाशिव कहे गए, और शिवा मनोन्मनी; शिव महेश्वर जाने जाएँ, और शिवा माया कही जाती हैं।",
+   "en": "Shiva is called the Supreme Self and she is called Shiva, the supreme power; Shiva is called Sadashiva and she Manonmani; Shiva is to be known as Maheshvara and she is called Maya."
+  },
+  {
+   "n": 40,
+   "sa": "पुरुषः परमेशानः प्रकृतिः परमेश्वरी ।\nरुद्रो महेश्वरः साक्षाद् रुद्राणी रुद्रवल्लभा ॥",
+   "hi": "परमेशान पुरुष हैं, परमेश्वरी प्रकृति; साक्षात् महेश्वर रुद्र हैं, रुद्र की प्रिया रुद्राणी।",
+   "en": "The Supreme Lord is the spirit and the Supreme Lady nature; Maheshvara himself is Rudra, and Rudra's beloved is Rudrani."
+  },
+  {
+   "n": 41,
+   "sa": "विष्णुर्विश्वेश्वरो देवो लक्ष्मीर्विश्वेश्वरप्रिया ।\nब्रह्मा शिवो यदा स्रष्टा ब्रह्माणी ब्रह्मणः प्रिया ॥",
+   "hi": "विश्वेश्वर देव विष्णु हैं, विश्वेश्वर की प्रिया लक्ष्मी; जब शिव स्रष्टा हैं तो ब्रह्मा, (और) ब्रह्मा की प्रिया ब्रह्माणी।",
+   "en": "The god who is Lord of all is Vishnu and the beloved of the Lord of all is Lakshmi; when Shiva creates he is Brahma, and Brahma's beloved is Brahmani."
+  },
+  {
+   "n": 42,
+   "sa": "भास्करो भगवान् शम्भुः प्रभा भगवती शिवा ।\nमहेन्द्रो मन्मथारातिः शची शैलेन्द्रकन्यका ॥",
+   "hi": "भगवान शंभु सूर्य हैं, भगवती शिवा प्रभा; कामदेव के शत्रु महेंद्र हैं, पर्वतराज की कन्या शची।",
+   "en": "The blessed Shambhu is the sun, the blessed Shiva its radiance; the foe of Kama is the great Indra and the daughter of the king of mountains Shachi."
+  },
+  {
+   "n": 43,
+   "sa": "जातवेदा महादेवः स्वाहा शर्वार्धदेहिनी ।\nयमस्त्रियम्बको देवस्तत्प्रिया गिरिकन्यका ॥",
+   "hi": "महादेव अग्नि हैं, शर्व की अर्धांगिनी स्वाहा; त्र्यंबक देव यम हैं, गिरि-कन्या उनकी प्रिया।",
+   "en": "Mahadeva is fire and she who is half of Sharva's body is Svaha; the three-eyed god is Yama, and the mountain's daughter his beloved."
+  },
+  {
+   "n": 44,
+   "sa": "निरृतिर्भगवानीशो नैरृती नगनन्दिनी ।\nवरुणो भगवान् रुद्रो वारुणी भूधरात्मजा ॥",
+   "hi": "भगवान ईश निर्ऋति हैं, नगनंदिनी नैर्ऋती; भगवान रुद्र वरुण हैं, पर्वत-पुत्री वारुणी।",
+   "en": "The blessed Lord is Nirriti and the daughter of the mountain is Nairriti; the blessed Rudra is Varuna and the mountain's daughter Varuni."
+  },
+  {
+   "n": 45,
+   "sa": "बालेन्दुशेखरो वायुः शिवा शिवमनोहरा ।\nयक्षो यज्ञशिरोहर्ता ऋद्धिर्हिमगिरीन्द्रजा ॥",
+   "hi": "बाल-चंद्र को शिखर पर धारण करने वाले वायु हैं, शिव का मन हरने वाली शिवा (वायु की पत्नी); यज्ञ का सिर काटने वाले यक्ष (कुबेर) हैं, हिमगिरि-पुत्री ऋद्धि।",
+   "en": "He who wears the young moon is the wind, and Shiva, who charms Shiva's heart, his consort; he who cut off the sacrifice's head is the lord of yakshas, and the daughter of the Himalaya is Riddhi."
+  },
+  {
+   "n": 46,
+   "sa": "चन्द्रार्धशेखरश्चन्द्रो रोहिणी रुद्रवल्लभा ।\nईशानः परमेशानस्तदार्या परमेश्वरी ॥",
+   "hi": "अर्ध-चंद्र शिखर वाले चंद्रमा हैं, रुद्र की प्रिया रोहिणी; परमेशान ईशान हैं, उनकी आर्या परमेश्वरी।",
+   "en": "He of the half-moon crest is the moon, and Rudra's beloved Rohini; the Supreme Lord is Ishana and his noble consort the Supreme Lady."
+  },
+  {
+   "n": 47,
+   "sa": "अनन्तवलयोऽनन्तो ह्यनन्तानन्तवल्लभा ।\nकालाग्निरुद्रः कालारिः काली कालान्तकप्रिया ॥",
+   "hi": "अनंत (नाग) का कंगन पहनने वाले अनंत हैं, अनंत की प्रिया अनंता; काल के शत्रु कालाग्नि-रुद्र हैं, काल का अंत करने वाले की प्रिया काली।",
+   "en": "He who wears Ananta as a bracelet is Ananta, and the beloved of Ananta is Ananta; the foe of Time is Kalagni-Rudra, and the beloved of the ender of Time is Kali."
+  },
+  {
+   "n": 48,
+   "sa": "पुरुषाख्यो मनुः शम्भुः शतरूपा शिवप्रिया ।\nदक्षः साक्षान्महादेवः प्रसूतिः परमेश्वरी ॥",
+   "hi": "पुरुष नाम वाले मनु शंभु हैं, शिव की प्रिया शतरूपा; साक्षात् महादेव दक्ष हैं, परमेश्वरी प्रसूति।",
+   "en": "Manu, called Purusha, is Shambhu and Shiva's beloved Shatarupa; Mahadeva himself is Daksha and the Supreme Lady Prasuti."
+  },
+  {
+   "n": 49,
+   "sa": "रुचिर्भवो भवानी च बुधैराकूतिरुच्यते ।\nभृगुर्भगाक्षिहा देवः ख्यातिस्त्रिनयनप्रिया ॥",
+   "hi": "रुचि भव हैं, और भवानी को विद्वान आकूति कहते हैं; भग की आँखें नष्ट करने वाले देव भृगु हैं, त्रिनेत्र की प्रिया ख्याति।",
+   "en": "Ruchi is Bhava, and the wise call Bhavani Akuti; the god who destroyed Bhaga's eyes is Bhrigu, and the beloved of the three-eyed one Khyati."
+  },
+  {
+   "n": 50,
+   "sa": "मरीचिर्भगवान् रुद्रः सम्भूतिः शर्ववल्लभा ।\nगङ्गाधरोऽङ्गिरा ज्ञेयः स्मृतिः साक्षादुमा स्मृता ॥",
+   "hi": "भगवान रुद्र मरीचि हैं, शर्व की प्रिया संभूति; गंगाधर को अंगिरा जानना चाहिए, साक्षात् उमा स्मृति मानी गई हैं।",
+   "en": "The blessed Rudra is Marichi and Sharva's beloved Sambhuti; the bearer of the Ganga should be known as Angiras, and Uma herself is held to be Smriti."
+  },
+  {
+   "n": 51,
+   "sa": "पुलस्त्यः शशभृन्मौलिः प्रीतिः कान्ता पिनाकिनः ।\nपुलहस्त्रिपुरध्वंसी तत्प्रिया तु शिवप्रिया ॥",
+   "hi": "चंद्र-मुकुट वाले पुलस्त्य हैं, पिनाकी की प्रिया प्रीति; त्रिपुर-विनाशक पुलह हैं, और शिव की प्रिया उनकी प्रिया।",
+   "en": "He of the moon-crown is Pulastya and the Pinaka-bearer's beloved Priti; the destroyer of the triple city is Pulaha, and Shiva's beloved is his beloved."
+  },
+  {
+   "n": 52,
+   "sa": "क्रतुध्वंसी क्रतुः प्रोक्तः सन्नतिर्दयिता विभोः ।\nत्रिनेत्रोऽत्रिरुमा साक्षादनसूया स्मृता बुधैः ॥",
+   "hi": "यज्ञ-विनाशक क्रतु कहे गए हैं, प्रभु की प्रिया सन्नति; त्रिनेत्र अत्रि हैं, विद्वानों ने साक्षात् उमा को अनसूया माना है।",
+   "en": "The destroyer of the sacrifice is called Kratu and the Lord's beloved Sannati; the three-eyed one is Atri, and the wise hold Uma herself to be Anasuya."
+  },
+  {
+   "n": 53,
+   "sa": "कश्यपः कालहा देवो देवमाता महेश्वरी ।\nवसिष्ठो मन्मथारातिर्देवी साक्षादरुन्धती ॥",
+   "hi": "काल का नाश करने वाले देव कश्यप हैं, महेश्वरी देवमाता; कामदेव के शत्रु वसिष्ठ हैं, साक्षात् देवी अरुंधती।",
+   "en": "The god who destroyed Time is Kashyapa and Maheshvari the mother of the gods; the foe of Kama is Vasishtha and the Goddess herself Arundhati."
+  },
+  {
+   "n": 54,
+   "sa": "शङ्करः पुरुषाः सर्वे स्त्रियः सर्वा महेश्वरी ।\nसर्वे स्त्रीपुरुषास्तस्मात्तयोरेव विभूतयः ॥",
+   "hi": "सब पुरुष शंकर हैं, सब स्त्रियाँ महेश्वरी; इसलिए सब स्त्री-पुरुष उन्हीं दोनों की विभूतियाँ हैं।",
+   "en": "All males are Shankara and all females Maheshvari; so all women and men are the glories of those two alone."
+  },
+  {
+   "n": 55,
+   "sa": "विषयी भगवानीशो विषयः परमेश्वरी ।\nश्राव्यं सर्वमुमारूपं श्रोता शूलवरायुधः ॥",
+   "hi": "भगवान ईश विषयी (जानने वाले) हैं, परमेश्वरी विषय; सब सुनने योग्य उमा का रूप है, श्रोता श्रेष्ठ शूल-आयुध वाले हैं।",
+   "en": "The blessed Lord is the subject and the Supreme Lady the object; all that is heard is Uma's form, and the hearer is he whose fine weapon is the trident."
+  },
+  {
+   "n": 56,
+   "sa": "प्रष्टव्यं वस्तुजातं तु धत्ते शङ्करवल्लभा ।\nप्रष्टा स एव विश्वात्मा बालचन्द्रावतंसकः ॥",
+   "hi": "पूछने योग्य वस्तुओं का समूह शंकर-प्रिया धारण करती हैं; पूछने वाले वही बाल-चंद्र का आभूषण पहनने वाले विश्वात्मा हैं।",
+   "en": "All things to be asked about are borne by Shankara's beloved; the asker is he alone, the Self of all, who wears the young moon as an ornament."
+  },
+  {
+   "n": 57,
+   "sa": "द्रष्टव्यं वस्तुरूपं तु बिभर्ति भववल्लभा ।\nद्रष्टा विश्वेश्वरो देवः शशिखण्डशिखामणिः ॥",
+   "hi": "देखने योग्य वस्तु-रूप भव-प्रिया धारण करती हैं; द्रष्टा चंद्र-खंड को शिखा-मणि बनाए विश्वेश्वर देव हैं।",
+   "en": "The form of things to be seen is borne by Bhava's beloved; the seer is the god, Lord of all, whose crest-jewel is a sliver of the moon."
+  },
+  {
+   "n": 58,
+   "sa": "रसजातं महादेवी देवो रसयिता शिवः ।\nप्रेयजातं च गिरिजा प्रेयांश्चैव गराशनः ॥",
+   "hi": "रसों का समूह महादेवी हैं, रस लेने वाले देव शिव; प्रिय वस्तुओं का समूह गिरिजा हैं, और प्रेमी विष पीने वाले (शिव)।",
+   "en": "All tastes are the great Goddess and the god Shiva is the one who tastes; all that is dear is Girija, and the lover is he who drank the poison."
+  },
+  {
+   "n": 59,
+   "sa": "मन्तव्यवस्तुतां धत्ते सदा देवी महेश्वरी ।\nमन्ता स एव विश्वात्मा महादेवो महेश्वरः ॥",
+   "hi": "मनन करने योग्य वस्तु का भाव देवी महेश्वरी सदा धारण करती हैं; मनन करने वाले वही विश्वात्मा महादेव महेश्वर हैं।",
+   "en": "The Goddess Maheshvari always bears the state of what is to be thought; the thinker is he alone, the Self of all, Mahadeva, Maheshvara."
+  },
+  {
+   "n": 60,
+   "sa": "बोद्धव्यवस्तुरूपं तु बिभर्ति भववल्लभा ।\nदेवः स एव भगवान् बोद्धा मुग्धेन्दुशेखरः ॥",
+   "hi": "जानने योग्य वस्तु-रूप भव-प्रिया धारण करती हैं; जानने वाले वही भगवान, सुंदर चंद्र के मुकुट वाले देव हैं।",
+   "en": "The form of things to be known is borne by Bhava's beloved; the knower is that same blessed god, crowned with the lovely moon."
+  },
+  {
+   "n": 61,
+   "sa": "प्राणः पिनाकी सर्वेषां प्राणिनां भगवान् प्रभुः ।\nप्राणस्थितिस्तु सर्वेषामम्बिका चाम्बुरूपिणी ॥",
+   "hi": "पिनाकी भगवान प्रभु सब प्राणियों के प्राण हैं; और जल-रूपा अंबिका सबके प्राणों की स्थिति हैं।",
+   "en": "The blessed Lord who bears the Pinaka is the life-breath of all living beings; and Ambika, who is water, is what keeps life in them all."
+  },
+  {
+   "n": 62,
+   "sa": "बिभर्ति क्षेत्रतां देवी त्रिपुरान्तकवल्लभा ।\nक्षेत्रज्ञत्वं तदा धत्ते भगवानन्तकान्तकः ॥",
+   "hi": "त्रिपुरांतक की प्रिया देवी क्षेत्र-भाव धारण करती हैं; तब काल के भी काल भगवान क्षेत्रज्ञ-भाव धारण करते हैं।",
+   "en": "The Goddess, beloved of the destroyer of the triple city, takes the part of the field; then the blessed one, death of Death, takes the part of the knower of the field."
+  },
+  {
+   "n": 63,
+   "sa": "अहः शूलायुधो देवः शूलपाणिप्रिया निशा ।\nआकाशः शङ्करो देवः पृथिवी शङ्करप्रिया ॥",
+   "hi": "शूलायुध देव दिन हैं, शूलपाणि की प्रिया रात; शंकर देव आकाश हैं, शंकर की प्रिया पृथ्वी।",
+   "en": "The god who bears the trident is the day and the trident-holder's beloved is the night; the god Shankara is the sky and Shankara's beloved the earth."
+  },
+  {
+   "n": 64,
+   "sa": "समुद्रो भगवानीशो वेला शैलेन्द्रकन्यका ।\nवृक्षो वृषध्वजो देवो लता विश्वेश्वरप्रिया ॥",
+   "hi": "भगवान ईश समुद्र हैं, पर्वतराज की कन्या तट; वृषध्वज देव वृक्ष हैं, विश्वेश्वर की प्रिया लता।",
+   "en": "The blessed Lord is the ocean and the daughter of the king of mountains its shore; the god with the bull banner is the tree and the beloved of the Lord of all the creeper."
+  },
+  {
+   "n": 65,
+   "sa": "पुँल्लिङ्गमखिलं धत्ते भगवान् पुरशासनः ।\nस्त्रिलिङ्गं चाखिलं धत्ते देवी देवमनोरमा ॥",
+   "hi": "पुरों का शासन करने वाले भगवान सब पुल्लिंग को धारण करते हैं, और देव का मन हरने वाली देवी सब स्त्रीलिंग को।",
+   "en": "The blessed one who ruled the cities bears all that is masculine, and the Goddess who delights the god bears all that is feminine."
+  },
+  {
+   "n": 66,
+   "sa": "शब्दजालमशेषं तु धत्ते सर्वस्य वल्लभा ।\nअर्थस्वरूपमखिलं धत्ते मुग्धेन्दुशेखरः ॥",
+   "hi": "सबकी प्रिया शब्दों का सारा जाल धारण करती हैं; सुंदर चंद्र के मुकुट वाले सारे अर्थ-रूप को धारण करते हैं।",
+   "en": "The beloved of all bears the whole web of words; he of the lovely moon-crest bears every meaning."
+  },
+  {
+   "n": 67,
+   "sa": "यस्य यस्य पदार्थस्य या या शक्तिरुदाहृता ।\nसा सा विश्वेश्वरी देवी स स सर्वो महेश्वरः ॥",
+   "hi": "जिस-जिस पदार्थ की जो-जो शक्ति कही गई है, वह-वह विश्वेश्वरी देवी हैं, और वह-वह सब महेश्वर।",
+   "en": "Whatever power is spoken of for whatever thing, that is the Goddess, Lady of all, and that thing in every case is Maheshvara."
+  },
+  {
+   "n": 68,
+   "sa": "यत्परं यत्पवित्रं च यत्पुण्यं यच्च मङ्गलम् ।\nतत्तदाह महाभागास्तयोस्तेजोविजृम्भितम् ॥",
+   "hi": "हे महाभाग, जो परम, जो पवित्र, जो पुण्य और जो मंगल है, वह-वह उन दोनों के तेज का विस्तार कहा गया है।",
+   "en": "Blessed one, whatever is supreme, whatever is pure, whatever is holy and whatever is auspicious is said to be the unfolding of their radiance."
+  },
+  {
+   "n": 69,
+   "sa": "यथा दीपस्य दीप्तस्य शिखा दीपयते गृहम् ।\nतथा तेजस्तयोरेतद् व्याप्य दीपयते जगत् ॥",
+   "hi": "जैसे जलते दीपक की लौ घर को प्रकाशित करती है, वैसे ही उन दोनों का यह तेज व्याप्त होकर जगत को प्रकाशित करता है।",
+   "en": "As the flame of a burning lamp lights up a house, so this radiance of theirs pervades and lights up the world."
+  },
+  {
+   "n": 70,
+   "sa": "तृणादिशिवमूर्त्यन्तं विश्वस्यातिशयक्रमः ।\nसन्निकर्षक्रमवशात्तयोरिति परा श्रुतिः ॥",
+   "hi": "तृण से शिव-मूर्ति तक विश्व की उत्कृष्टता का क्रम उन दोनों की निकटता के क्रम के वश से है, ऐसा परम श्रुति (कहती) है।",
+   "en": "The scale of excellence in the universe, from a blade of grass up to the form of Shiva, follows the degree of nearness to those two: so says the highest scripture."
+  },
+  {
+   "n": 71,
+   "sa": "सर्वाकारात्मकावेतौ सर्वश्रेयोविधायिनौ ।\nपूजनीयौ नमस्कार्यौ चिन्तनीयौ च सर्वदा ॥",
+   "hi": "ये दोनों सब आकारों के रूप वाले, सब कल्याण करने वाले, सदा पूजनीय, नमस्कार के योग्य और चिंतन करने योग्य हैं।",
+   "en": "These two, who take every form and bring about every good, are always to be worshipped, saluted and meditated on."
+  },
+  {
+   "n": 72,
+   "sa": "यथाप्रज्ञमिदं कृष्ण याथात्म्यं परमेशयोः ।\nकथितं हि मया तेऽद्य न तु तावदियत्तया ॥",
+   "hi": "हे कृष्ण, परमेश्वर और परमेश्वरी का यह यथार्थ स्वरूप मैंने आज अपनी बुद्धि के अनुसार तुमसे कहा है, पर उसकी पूरी सीमा तक नहीं।",
+   "en": "Krishna, I have told you today the true nature of the Supreme Lord and Lady as far as my understanding goes, but not in its full measure."
+  },
+  {
+   "n": 73,
+   "sa": "तत्कथं शक्यते वक्तुं याथात्म्यं परमेशयोः ।\nमहतामपि सर्वेषां मनसोऽपि बहिर्गतम् ॥",
+   "hi": "परमेश्वर-परमेश्वरी का वह यथार्थ स्वरूप कैसे कहा जा सकता है, जो सब महान (ज्ञानियों) के भी मन से बाहर है?",
+   "en": "How can the true nature of the Supreme Lord and Lady be told, which lies beyond the minds even of all the great?"
+  },
+  {
+   "n": 74,
+   "sa": "अन्तर्गतमनन्यानामीश्वरार्पितचेतसाम् ।\nअन्येषां बुद्ध्यनारूढमारूढं च यथैव तत् ॥",
+   "hi": "(वह) अनन्य, ईश्वर को चित्त अर्पित करने वालों के भीतर स्थित है; दूसरों की बुद्धि में आरूढ़ नहीं होता, और (उनमें) जैसा है वैसा आरूढ़ होता है।",
+   "en": "It dwells within those who are wholly devoted and have given their hearts to the Lord; it does not rise in the minds of others, and in them it rises just as it is."
+  },
+  {
+   "n": 75,
+   "sa": "येयमुक्ता विभूतिर्वै प्राकृती सा परा मता ।\nअप्राकृतां परामन्यां गुह्यां गुह्यविदो विदुः ॥",
+   "hi": "जो यह विभूति कही गई, वह प्राकृत (विभूति) श्रेष्ठ मानी गई है; रहस्य जानने वाले एक दूसरी, अप्राकृत, परम, गुप्त (विभूति) जानते हैं।",
+   "en": "The glory described here is held to be the highest within nature; those who know secrets know another, beyond nature, supreme and hidden."
+  },
+  {
+   "n": 76,
+   "sa": "यतो वाचो निवर्तन्ते मनसा चेन्द्रियैः सह ।\nअप्राकृती परा चैषा विभूतिः पारमेश्वरी ॥",
+   "hi": "जहाँ से वाणी मन और इंद्रियों के साथ लौट आती है, यह परमेश्वर की अप्राकृत, परम विभूति है।",
+   "en": "That from which speech turns back, along with mind and senses: this is the Supreme Lord's glory beyond nature, the highest."
+  },
+  {
+   "n": 77,
+   "sa": "सैवेह परमं धाम सैवेह परमा गतिः ।\nसैवेह परमा काष्ठा विभूतिः परमेष्ठिनः ॥",
+   "hi": "परमेष्ठी की वही विभूति यहाँ परम धाम है, वही परम गति, वही परम सीमा है।",
+   "en": "That glory of the Highest is here the supreme abode; it is the supreme goal; it is the farthest limit."
+  },
+  {
+   "n": 78,
+   "sa": "तां प्राप्तुं प्रयतन्तेऽत्र जितश्वासा जितेन्द्रियाः ।\nगर्भकारागृहद्वारं निश्छिद्रं घटितं यथा ॥",
+   "hi": "यहाँ प्राण और इंद्रियों को जीतने वाले उसे पाने का प्रयत्न करते हैं, (ताकि) गर्भ रूपी कारागार का द्वार बिना छेद के बंद हो जाए।",
+   "en": "Here those who have mastered breath and senses strive to reach it, so that the door of the prison of the womb is shut fast with no gap."
+  },
+  {
+   "n": 79,
+   "sa": "संसाराशीविषालीढमृतसञ्जीवनौषधम् ।\nविभूतिं शिवयोर्विद्वान्न बिभेति कुतश्चन ॥",
+   "hi": "संसार रूपी विषैले सर्प के डँसे हुए के लिए मृत-संजीवनी औषधि, शिव और शिवा की विभूति को जानने वाला किसी से नहीं डरता।",
+   "en": "One who knows the glory of Shiva and Shiva, the herb that revives those bitten by the venomous snake of worldly existence, fears nothing from anywhere."
+  },
+  {
+   "n": 80,
+   "sa": "यः परामपरां चैव विभूतिं वेत्ति तत्त्वतः ।\nसोऽपरां भूतिमुल्लङ्घ्य परां भूतिं समश्नुते ॥",
+   "hi": "जो परा और अपरा विभूति को तत्त्व से जानता है, वह अपरा विभूति को लाँघकर परा विभूति पाता है।",
+   "en": "One who truly knows both the higher and the lower glory passes beyond the lower glory and attains the higher."
+  },
+  {
+   "n": 81,
+   "sa": "एतत्ते कथितं कृष्ण याथात्म्यं परमात्मनोः ।\nरहस्यमपि योग्योऽसि भर्गभक्तो भवानिति ॥",
+   "hi": "हे कृष्ण, यह मैंने तुमसे परमात्माओं (शिव-शिवा) का यथार्थ स्वरूप कहा; रहस्य होने पर भी (कहा), क्योंकि आप भर्ग (शिव) के भक्त हैं, इसलिए योग्य हैं।",
+   "en": "Krishna, I have told you the true nature of the Supreme Lord and Lady; secret though it is, you are worthy, being a devotee of Bharga."
+  },
+  {
+   "n": 82,
+   "sa": "नाशिष्येभ्योऽप्यशैवेभ्यो नाभक्तेभ्यः कदाचन ।\nव्याहरेदीशयोर्भूतिमिति वेदानुशासनम् ॥",
+   "hi": "जो शिष्य नहीं, शैव नहीं और भक्त नहीं हैं, उनसे ईश और ईशा की विभूति कभी न कहे, यह वेद का अनुशासन है।",
+   "en": "The glory of the Lord and the Lady should never be told to those who are not disciples, not Shaivas and not devoted: this is the rule of the Veda."
+  },
+  {
+   "n": 83,
+   "sa": "तस्मात्त्वमतिकल्याण परेभ्यः कथयेन्न हि ।\nत्वादृशेभ्योऽनुरूपेभ्यः कथयैतन्न चान्यथा ॥",
+   "hi": "इसलिए, हे अत्यंत कल्याणकारी, दूसरों से न कहना; अपने जैसे योग्य लोगों से यह कहना, अन्यथा नहीं।",
+   "en": "So, most worthy one, do not tell it to others; tell it to those fit for it, like yourself, and not otherwise."
+  },
+  {
+   "n": 84,
+   "sa": "विभूतिमेतां शिवयोर्योग्येभ्यो यः प्रदापयेत् ।\nसंसारसागरान् मुक्तः शिवसायुज्यमाप्नुयात् ॥",
+   "hi": "जो शिव और शिवा की इस विभूति को योग्य लोगों को दिलाता है, वह संसार-सागर से मुक्त होकर शिव-सायुज्य पाता है।",
+   "en": "One who passes on this glory of Shiva and Shiva to the worthy is freed from the ocean of worldly existence and attains union with Shiva."
+  },
+  {
+   "n": 85,
+   "sa": "कीर्तनादस्य नश्यन्ति महान्त्यः पापकोटयः ।\nत्रिश्चतुर्धा समभ्यस्तैर्विनश्यन्ति ततोऽधिकाः ॥",
+   "hi": "इसके कीर्तन से करोड़ों बड़े पाप नष्ट होते हैं; तीन-चार बार अभ्यास करने से उनसे भी अधिक नष्ट होते हैं।",
+   "en": "By reciting it, millions of great sins are destroyed; by repeating it three or four times, even more are destroyed."
+  },
+  {
+   "n": 86,
+   "sa": "नश्यन्त्यनिष्टरिपवो वर्धन्ते सुहृदस्तथा ।\nविद्या च वर्धते शैवी मतिः सत्ये प्रवर्तते ॥",
+   "hi": "अनिष्ट शत्रु नष्ट होते हैं, मित्र बढ़ते हैं, शैवी विद्या बढ़ती है, और बुद्धि सत्य में प्रवृत्त होती है।",
+   "en": "Hostile enemies perish and friends increase; Shaiva knowledge grows and the mind turns to truth."
+  },
+  {
+   "n": 87,
+   "sa": "भक्तिः पराः शिवे साम्बे सानुगे सपरिच्छिदे ।\nयद्यदिष्टतमं चान्यत्तत्तदाप्नोत्यसंशयम् ॥",
+   "hi": "अंबा, अनुचरों और परिवार सहित शिव में परम भक्ति (होती है), और जो-जो दूसरा अत्यंत प्रिय हो, वह-वह निःसंदेह पाता है।",
+   "en": "Supreme devotion arises to Shiva with Amba, his followers and his retinue, and whatever else is most dear one surely gains."
+  },
+  {
+   "n": 88,
+   "sa": "अन्तःशुचिः शिवे भक्तो विस्रब्धः कीर्तयेद्यदि ।\nप्रबलैः कर्मभिः पूर्वैः फलं चेत्प्रतिबध्यते ।\nपुनः पुनः समभ्यस्येत्तस्य नास्तीह दुर्लभम् ॥",
+   "hi": "भीतर से पवित्र, शिव का भक्त यदि विश्वास से इसका कीर्तन करे, (और) यदि पहले के प्रबल कर्मों से फल रुक जाए, तो बार-बार अभ्यास करे; उसके लिए यहाँ कुछ दुर्लभ नहीं।",
+   "en": "If a devotee of Shiva, pure within, recites it with trust, and the fruit is held back by strong deeds done before, let him repeat it again and again; for him nothing here is hard to gain."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
