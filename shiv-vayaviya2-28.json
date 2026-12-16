@@ -1,0 +1,225 @@
+{
+ "chapter": 28,
+ "title_sa": "नित्यनैमित्तिकविधिवर्णनम्",
+ "title_hi": "नैमित्तिक कर्मों की विधि",
+ "title_en": "The Rules of Occasional Rites",
+ "summary_hi": "उपमन्यु शिव-आश्रम वालों के नैमित्तिक कर्म बताते हैं: हर महीने दोनों पक्षों की अष्टमी, चतुर्दशी, पर्व, अयन, विषुव और ग्रहण पर शक्ति के अनुसार महापूजा; हर महीने ब्रह्मकूर्च से शिव का स्नान और शेष का उपवास के साथ पान, जो ब्रह्महत्या जैसे बड़े दोषों का भी सबसे बड़ा प्रायश्चित्त है। महीनों के उत्सव: पौष में पुष्य पर नीराजन, माघ में मघा पर घृत-कंबल, फाल्गुन में उत्तरा पर महोत्सव, चैत्र पूर्णिमा पर दोला, वैशाख में विशाखा पर पुष्प-महालय, ज्येष्ठ में मूल पर शीत-कुंभ, आषाढ़ में उत्तराषाढ़ा पर पवित्रारोपण, श्रावण में मंडल, भाद्रपद में जल-क्रीड़ा, आश्विन में शतभिषा पर नए अन्न की खीर और होम, कार्तिक में कृत्तिका पर हज़ार दीपक, मार्गशीर्ष में आर्द्रा पर घी से स्नान। असमर्थ हो तो उत्सव या बड़ी पूजा ही करे; अपशकुन, बुरे स्वप्न, रोग आदि में निमित्त के अनुसार स्नान, पूजा, जप, होम और दान करे, और शिवाग्नि बुझ जाए तो फिर जोड़े। ऐसा करने वाला एक ही जन्म में मुक्त होता है; श्रीकंठ के धाम में सौ करोड़ कल्प भोग करके, उमा, कुमार, विष्णु, ब्रह्मा और रुद्र के लोकों से होकर, ज्ञान पाकर शिवपुर जाता है। आधा आचरण करने वाला दो बार लौटकर, और चौथाई करने वाला विद्येश्वरों के लोक के बाद एक बार लौटकर मुक्त होता है। विषयों में आसक्त चित्त वाला भी यदि शिव का अत्यंत भक्त हो तो मुक्त होता है। हम किसी पर ज़ोर नहीं डालते; जिनके संस्कार पुण्य वाले हैं उन्हें यह रुचता है, इसलिए अपनी प्रकृति के अनुसार विचार करके, अपना कल्याण चाहे तो शिव-धर्म अपनाए।",
+ "summary_en": "Upamanyu describes the occasional rites for those in Shiva's order: in every month, on the eighth and fourteenth of both fortnights, on festival days, solstices, equinoxes and eclipses, a great worship as one can afford; each month bathing Shiva with Brahmakurcha and, fasting, drinking what remains, which is the greatest atonement even for grave faults like killing a Brahmin. The monthly festivals are: waving of lamps under Pushya in Pausha, a ghee blanket under Magha in Magha, a great festival under Uttara in Phalguna, the swing on the full moon of Chaitra, a flower hall under Vishakha in Vaishakha, a cool pot under Mula in Jyeshtha, the offering of sacred threads under Uttarashadha in Ashadha, diagrams in Shravana, water play in Bhadrapada, milk-rice of new grain and a fire offering under Shatabhisha in Ashvina, a thousand lamps under Krittika in Kartika, and bathing in ghee under Ardra in Margashirsha. One unable to do these may hold just a festival or a great worship; for ill omens, bad dreams, illness and the like one should bathe, worship, recite, offer and give as the occasion requires, and if Shiva's fire goes out, rekindle it. One who lives so is freed in a single birth; after enjoying a billion aeons in Shrikantha's abode, passing through the worlds of Uma, Kumara, Vishnu, Brahma and Rudra, he gains knowledge and goes to Shiva's city. One who keeps half the practice is freed after returning twice, and one who keeps a quarter after returning once from the world of the lords of knowledge. Even one whose mind clings to objects, if deeply devoted to Shiva, is freed. We force this on no one; it appeals to those whose impressions are meritorious, so one should weigh it according to one's nature and take up Shiva's dharma if one seeks one's own good.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "अतः परं प्रवक्ष्यामि शिवाश्रमनिषेविणाम् ।\nशिवशास्त्रोक्तमार्गेण नैमित्तिकविधिक्रमम् ॥",
+   "hi": "इसके बाद मैं शिव-आश्रम में रहने वालों के लिए शिव-शास्त्र में कहे मार्ग से नैमित्तिक विधि का क्रम कहूँगा।",
+   "en": "After this I shall tell the order of occasional rites for those in Shiva's order, by the way set out in Shiva's scripture.",
+   "speaker_sa": "उपमन्युरुवाच",
+   "speaker_hi": "उपमन्यु ने कहा",
+   "speaker_en": "Upamanyu said"
+  },
+  {
+   "n": 2,
+   "sa": "सर्वेष्वपि च मासेषु पक्षयोरुभयोरपि ।\nअष्टम्यां च चतुर्दश्यां तथा पर्वणि च क्रमात् ॥",
+   "hi": "सब महीनों में, दोनों पक्षों में, अष्टमी और चतुर्दशी को, और वैसे ही क्रम से पर्व पर,",
+   "en": "In every month, in both fortnights, on the eighth and the fourteenth, and likewise in turn on festival days,"
+  },
+  {
+   "n": 3,
+   "sa": "अयने विषुवे चैव ग्रहणेषु विशेषतः ।\nकर्तव्या महती पूजा ह्यधिका वापि शक्तितः ॥",
+   "hi": "अयन, विषुव और विशेष रूप से ग्रहणों पर शक्ति के अनुसार महापूजा, या (उससे) अधिक, करनी चाहिए।",
+   "en": "at the solstices, the equinoxes and especially at eclipses, a great worship, or more, should be performed as one is able."
+  },
+  {
+   "n": 4,
+   "sa": "मासि मासि यथान्यायं ब्रह्मकूर्चं प्रसाध्य तु ।\nस्नापयित्वा शिवं तेन पिबेच्छेषमुपोषितः ॥",
+   "hi": "हर महीने न्याय के अनुसार ब्रह्मकूर्च तैयार करके, उससे शिव को स्नान कराकर, उपवास करके शेष पिए।",
+   "en": "Each month, preparing the Brahmakurcha properly and bathing Shiva with it, one should fast and drink what remains."
+  },
+  {
+   "n": 5,
+   "sa": "ब्रह्महत्यादिदोषाणामतीव महतामपि ।\nनिष्कृतिर्ब्रह्मकूर्चस्य पानान्नान्या विशिष्यते ॥",
+   "hi": "ब्रह्महत्या आदि अत्यंत बड़े दोषों का भी ब्रह्मकूर्च के पान से बढ़कर कोई दूसरा प्रायश्चित्त नहीं है।",
+   "en": "For faults as grave as killing a Brahmin, there is no atonement better than drinking the Brahmakurcha."
+  },
+  {
+   "n": 6,
+   "sa": "पौषे तु पुष्यनक्षत्रे कुर्यान्नीराजनं विभोः ।\nमाघे मघाख्ये नक्षत्रे प्रदद्याद् घृतकम्बलम् ॥",
+   "hi": "पौष में पुष्य नक्षत्र पर प्रभु का नीराजन करे; माघ में मघा नाम के नक्षत्र पर घृत-कंबल दे।",
+   "en": "In Pausha, under the Pushya star, one should wave lamps before the Lord; in Magha, under the star called Magha, one should offer a blanket of ghee."
+  },
+  {
+   "n": 7,
+   "sa": "फाल्गुने चोत्तरान्ते वै प्रारभेत महोत्सवम् ।\nचैत्रे चित्रापौर्णमास्यां दोलां कुर्याद्यथाविधि ॥",
+   "hi": "फाल्गुन में उत्तरा (फाल्गुनी) के अंत में महोत्सव आरंभ करे; चैत्र में चित्रा वाली पूर्णिमा को विधि से दोला (झूला) करे।",
+   "en": "In Phalguna, at the end of Uttara, one should begin a great festival; in Chaitra, on the full moon of Chitra, one should hold the swing festival by rule."
+  },
+  {
+   "n": 8,
+   "sa": "वैशाख्यां तु विशाखायां कुर्यात्पुष्पमहालयम् ।\nज्येष्ठे मूलाख्यनक्षत्रे शीतकुम्भं प्रदापयेत् ॥",
+   "hi": "वैशाख में विशाखा पर पुष्प-महालय करे; ज्येष्ठ में मूल नाम के नक्षत्र पर शीत-कुंभ दिलाए।",
+   "en": "In Vaishakha, under Vishakha, one should make a great hall of flowers; in Jyeshtha, under the star called Mula, one should offer a cool pot."
+  },
+  {
+   "n": 9,
+   "sa": "आषाढे चोत्तराषाढे पवित्रारोपणं तथा ।\nश्रावणे प्राकृतान्यानि मण्डलानि प्रकल्पयेत् ॥",
+   "hi": "आषाढ़ में उत्तराषाढ़ा पर पवित्रारोपण करे; श्रावण में दूसरे साधारण मंडल बनाए।",
+   "en": "In Ashadha, under Uttarashadha, one should perform the offering of sacred threads; in Shravana one should make other common diagrams."
+  },
+  {
+   "n": 10,
+   "sa": "श्रविष्ठाख्ये तु नक्षत्रे प्रौष्ठपद्यां ततः परम् ।\nप्रोक्षयेच्च जलक्रीडां पूर्वाषाढाश्रये दिने ॥",
+   "hi": "श्रविष्ठा नाम के नक्षत्र पर, और उसके बाद भाद्रपद में, पूर्वाषाढ़ा वाले दिन जल-क्रीड़ा का प्रोक्षण करे।",
+   "en": "Under the star called Shravishtha, and then in Bhadrapada, on the day of Purvashadha, one should hold water play."
+  },
+  {
+   "n": 11,
+   "sa": "आश्वयुज्यां ततो दद्यात्पायसं च नवौदनम् ।\nअग्निकार्यं च तेनैव कुर्यात् शतभिषग्दिने ॥",
+   "hi": "फिर आश्विन में पायस और नया अन्न दे, और शतभिषा के दिन उसी से अग्निकार्य करे।",
+   "en": "Then in Ashvina one should offer milk-rice and the new grain, and on the day of Shatabhisha perform the fire rite with it."
+  },
+  {
+   "n": 12,
+   "sa": "कार्तिक्यां कृतिकायोगे दद्याद्दीपसहस्रकम् ।\nमार्गशीर्षे तथार्द्रायां घृतेन स्नापयेत् शिवम् ॥",
+   "hi": "कार्तिक में कृत्तिका के योग में हज़ार दीपक दे; और मार्गशीर्ष में आर्द्रा पर घी से शिव को स्नान कराए।",
+   "en": "In Kartika, when Krittika is joined, one should offer a thousand lamps; and in Margashirsha, under Ardra, bathe Shiva with ghee."
+  },
+  {
+   "n": 13,
+   "sa": "अशक्तस्तेषु कालेषु कुर्यादुत्सवमेव वा ।\nआस्थानं वा महापूजामधिकं वा समर्चनम् ॥",
+   "hi": "उन समयों में असमर्थ हो तो केवल उत्सव, या सभा, या महापूजा, या अधिक अर्चना करे।",
+   "en": "If one cannot do these at those times, one may simply hold a festival, an assembly, a great worship or a fuller worship."
+  },
+  {
+   "n": 14,
+   "sa": "आवृत्तेऽपि च कल्याणे प्रशस्तेष्वपि कर्मसु ।\nदौर्मनस्ये दुराचारे दुःस्वप्ने दुष्टदर्शने ॥",
+   "hi": "और कल्याण के बार-बार होने पर, प्रशस्त कर्मों में भी, मन के दुःख में, दुराचार में, बुरे स्वप्न में, बुरा दर्शन होने पर,",
+   "en": "And on the return of a happy occasion, at auspicious undertakings too, in dejection, after misconduct, a bad dream or an evil sight,"
+  },
+  {
+   "n": 15,
+   "sa": "उत्पाते वाशुभेऽन्यस्मिन् रोगे वा प्रबलेऽथवा ।\nस्नानपूजाजपध्यानहोमदानादिकाः क्रियः ॥",
+   "hi": "उत्पात में, दूसरे अशुभ में, या प्रबल रोग में, स्नान, पूजा, जप, ध्यान, होम, दान आदि क्रियाएँ",
+   "en": "at a portent, some other ill sign, or a serious illness, rites of bathing, worship, recitation, meditation, fire offering, giving and the like"
+  },
+  {
+   "n": 16,
+   "sa": "निमित्तानुगुणाः कार्याः पुरश्चरणपूर्विकाः ।\nशिवानले च विहते पुनः सन्धानमाचरेत् ॥",
+   "hi": "निमित्त के अनुसार, पुरश्चरण पूर्वक करनी चाहिए; और शिवाग्नि के बुझ जाने पर फिर संधान करे।",
+   "en": "should be done according to the occasion, preceded by the preparatory recitation; and if Shiva's fire goes out, one should rekindle it."
+  },
+  {
+   "n": 17,
+   "sa": "य एवं शर्वधर्मिष्ठो वर्तते नित्यमुद्यतः ।\nतस्यैकजन्मना मुक्तिं प्रयच्छति महेश्वरः ॥",
+   "hi": "जो शर्व के धर्म में निष्ठ होकर, नित्य उद्यत होकर इस प्रकार रहता है, उसे महेश्वर एक ही जन्म में मुक्ति देते हैं।",
+   "en": "To one devoted to Sharva's dharma who lives this way, ever ready, Maheshvara grants liberation in a single birth."
+  },
+  {
+   "n": 18,
+   "sa": "एतद्यथोत्तरं कुर्यात् नित्यनैमित्तिकेषु यः ।\nदिव्यं श्रीकण्ठनाथस्य स्थानमाद्यं स गच्छति ॥",
+   "hi": "जो नित्य और नैमित्तिक (कर्मों) में यह उत्तरोत्तर करता है, वह श्रीकंठनाथ के दिव्य, आदि स्थान को जाता है।",
+   "en": "One who does this more and more fully in the daily and occasional rites goes to the divine first abode of Lord Shrikantha."
+  },
+  {
+   "n": 19,
+   "sa": "तत्र भुक्त्वा महाभोगान् कल्पकोटिशतं नरः ।\nकालान्तरे च्युतस्तस्मादौमं कौमारमेव च ॥",
+   "hi": "वहाँ सौ करोड़ कल्पों तक महान भोग भोगकर, समय बीतने पर वहाँ से गिरकर मनुष्य उमा और कुमार के लोक,",
+   "en": "After enjoying great pleasures there for a billion aeons, falling from there in time, a person reaches the worlds of Uma and Kumara,"
+  },
+  {
+   "n": 20,
+   "sa": "सम्प्राप्य वैष्णवं ब्राह्मं रुद्रलोकं विशेषतः ।\nतत्रोषित्वा चिरं कालं भुक्त्वा भोगान्यथोदितान् ॥",
+   "hi": "विष्णु, ब्रह्मा और विशेष रूप से रुद्र के लोक पाकर, वहाँ बहुत समय रहकर, कहे गए भोग भोगकर,",
+   "en": "of Vishnu and Brahma, and especially of Rudra; dwelling there long and enjoying the pleasures described,"
+  },
+  {
+   "n": 21,
+   "sa": "पुनश्चोर्ध्वं गतस्तस्मादतीत्य स्थानपञ्चकम् ।\nश्रीकण्ठाज्ज्ञानमासाद्य तस्मात् शैवपुरं व्रजेत् ॥",
+   "hi": "और फिर वहाँ से ऊपर जाकर, पाँच स्थानों को पार करके, श्रीकंठ से ज्ञान पाकर, वहाँ से शैव पुर को जाए।",
+   "en": "and rising again from there, passing beyond the five abodes, gaining knowledge from Shrikantha, he goes from there to Shiva's city."
+  },
+  {
+   "n": 22,
+   "sa": "अर्द्धचर्यारतश्चापि द्विरावृत्त्यैवमेव तु ।\nपश्चाज्ज्ञानं समासाद्य शिवसायुज्यमाप्नुयात् ॥",
+   "hi": "आधी चर्या में रत (मनुष्य) भी इसी प्रकार दो बार लौटकर, फिर ज्ञान पाकर शिव-सायुज्य पाता है।",
+   "en": "One devoted to half the practice likewise returns twice, then gains knowledge and attains union with Shiva."
+  },
+  {
+   "n": 23,
+   "sa": "अर्द्धार्द्धचरितो यस्तु देही देहक्षयात्परम् ।\nअण्डान्तं वोर्ध्वमव्यक्तमतीत्य भुवनद्वयम् ॥",
+   "hi": "पर जो देहधारी चौथाई आचरण करता है, वह शरीर के नाश के बाद ब्रह्मांड के अंत तक या उससे ऊपर अव्यक्त और दो भुवनों को पार करके,",
+   "en": "But an embodied being who keeps a quarter of the practice, after the body perishes, passes to the edge of the cosmic egg or beyond the unmanifest and two worlds,"
+  },
+  {
+   "n": 24,
+   "sa": "सम्प्राप्य पौरुषं रौद्रस्थानमद्रीन्द्रजापतेः ।\nअनेकयुगसाहस्रं भुक्त्वा भोगाननेकधा ॥",
+   "hi": "पर्वतराज की पुत्री के पति के पुरुष (तत्त्व) वाले रौद्र स्थान को पाकर, अनेक हज़ार युगों तक अनेक प्रकार के भोग भोगकर,",
+   "en": "reaches the realm of Rudra, of the spirit principle, of the husband of the mountain king's daughter; enjoying many pleasures there for many thousands of ages,"
+  },
+  {
+   "n": 25,
+   "sa": "पुण्यक्षये क्षितिं प्राप्य कुले महति जायते ।\nतत्रापि पूर्वसंस्कारवशेन स महाद्युतिः ॥",
+   "hi": "पुण्य क्षीण होने पर पृथ्वी पर आकर बड़े कुल में जन्म लेता है; वहाँ भी पिछले संस्कारों के बल से वह महातेजस्वी",
+   "en": "when his merit is spent he comes to earth and is born in a great family; there too, by the force of past impressions, that radiant one"
+  },
+  {
+   "n": 26,
+   "sa": "पशुधर्मान् परित्यज्य शिवधर्मरतो भवेत् ।\nतद्धर्मगौरवादेव ध्यात्वा शिवपुरं व्रजेत् ॥",
+   "hi": "पशु-धर्मों को छोड़कर शिव-धर्म में रत होता है; उस धर्म के गौरव से ही ध्यान करके शिवपुर जाता है,",
+   "en": "gives up the ways of the bound creature and delights in Shiva's dharma; by the weight of that dharma, through meditation, he goes to Shiva's city,"
+  },
+  {
+   "n": 27,
+   "sa": "भोगांश्च विविधान् भुक्त्वा विद्येश्वरपदं व्रजेत् ।\nतत्र विद्येश्वरैःसार्द्धं भुक्त्वा भोगान् बहून् क्रमात् ॥",
+   "hi": "और अनेक प्रकार के भोग भोगकर विद्येश्वर-पद को जाता है; वहाँ विद्येश्वरों के साथ क्रम से बहुत भोग भोगकर,",
+   "en": "and after enjoying many pleasures he reaches the station of the lords of knowledge; there, enjoying many pleasures in turn with the lords of knowledge,"
+  },
+  {
+   "n": 28,
+   "sa": "अण्डस्यान्तर्बहिर्वाथ सकृदावर्तते पुनः ।\nततो लब्ध्वा शिवज्ञानं परां भक्तिमवाप्य च ॥",
+   "hi": "ब्रह्मांड के भीतर या बाहर एक बार फिर लौटता है; फिर शिव-ज्ञान पाकर और परम भक्ति पाकर,",
+   "en": "he returns once more, within or beyond the cosmic egg; then, gaining knowledge of Shiva and supreme devotion,"
+  },
+  {
+   "n": 29,
+   "sa": "शिवसाधर्म्यमासाद्य न भूयो विनिवर्तते ।\nयश्चातीव शिवे भक्तो विषयासक्तचित्तवत् ॥",
+   "hi": "शिव का साधर्म्य पाकर फिर नहीं लौटता। और जो शिव में अत्यंत भक्त है, विषयों में आसक्त चित्त वाले की तरह (होकर भी),",
+   "en": "attaining likeness to Shiva, he never returns. And one who is deeply devoted to Shiva, even if his mind seems to cling to objects,"
+  },
+  {
+   "n": 30,
+   "sa": "शिवधर्मानसौ कुर्वन्नकुर्वन् वापि मुच्यते ।\nएकावृत्तो द्विरावृत्तस्त्रिरावृत्तो निवर्तकः ॥",
+   "hi": "शिव-धर्म करते हुए या न करते हुए भी मुक्त होता है; एक बार लौटने वाला, दो बार लौटने वाला, तीन बार लौटने वाला (भी) निवृत्त होता है।",
+   "en": "is freed whether he practises Shiva's dharma or not; one who returns once, twice or three times also comes to rest."
+  },
+  {
+   "n": 31,
+   "sa": "न पुनश्चक्रवर्ती स्यात् शिवधर्माधिकारवान् ।\nतस्मात् शिवाश्रितो भूत्वा येन केनापि हेतुना ॥",
+   "hi": "शिव-धर्म का अधिकारी फिर चक्रवर्ती (संसार के चक्र में घूमने वाला) नहीं होता; इसलिए किसी भी कारण से शिव का आश्रित होकर,",
+   "en": "One qualified for Shiva's dharma no longer turns on the wheel of existence; so, having come to rely on Shiva for whatever reason,"
+  },
+  {
+   "n": 32,
+   "sa": "शिवधर्मे मतिं कुर्यात् श्रेयसे चेत्कृतोद्यमः ।\nनात्र निर्बन्धयिष्यामो वयं कञ्चन केनचित् ॥",
+   "hi": "यदि कल्याण के लिए उद्यम किया है तो शिव-धर्म में बुद्धि लगाए; यहाँ हम किसी को किसी प्रकार बाध्य नहीं करेंगे।",
+   "en": "if one strives for the good, one should set one's mind on Shiva's dharma; here we shall compel no one in any way."
+  },
+  {
+   "n": 33,
+   "sa": "निर्बन्धेभ्योऽतिवादेभ्यः प्रकृत्यैतन्न रोचते ।\nरोचते वा परेभ्यस्तु पुण्यसंस्कारगौरवात् ॥",
+   "hi": "आग्रहों और अतिवादों के कारण स्वभाव से (कुछ को) यह नहीं रुचता; या दूसरों को पुण्य-संस्कारों के गौरव से रुचता है,",
+   "en": "By nature, because of fixed views and extreme opinions, this does not appeal to some; or it appeals to others through the weight of meritorious impressions,"
+  },
+  {
+   "n": 34,
+   "sa": "संसारकारणं येषां न प्ररोढुमलं भवेत् ।\nप्रकृत्यनुगुणं तस्माद्विमृश्यैतदशेषतः ॥",
+   "hi": "जिनमें संसार का कारण उगने में समर्थ नहीं होता; इसलिए अपनी प्रकृति के अनुसार यह सब पूरी तरह विचार करके,",
+   "en": "in whom the cause of worldly existence cannot take root; so, weighing all this fully according to one's own nature,"
+  },
+  {
+   "n": 35,
+   "sa": "शिवधर्मेऽधिकुर्वीत यदीच्छेच्छिवमात्मनः ॥",
+   "hi": "यदि अपना कल्याण चाहे तो शिव-धर्म में अधिकार प्राप्त करे।",
+   "en": "one should take up Shiva's dharma if one seeks one's own good."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}
