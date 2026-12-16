@@ -1,0 +1,513 @@
+{
+ "chapter": 13,
+ "title_sa": "बटुकोत्पत्तिवर्णनम्",
+ "title_hi": "अंधकेश्वर और बटुकों की उत्पत्ति",
+ "title_en": "Andhakeshvara and the Origin of the Batukas",
+ "summary_hi": "समुद्र के गड्ढे में रहने वाला अंधक असुर तीनों लोकों को सताता है; शिव उसे त्रिशूल से बींधते हैं, और उसकी प्रार्थना पर उसे गड्ढे में डालकर स्वयं अंधकेश लिंग के रूप में वहीं रहते हैं। फिर सूत देवलक और बटुकों की कथा कहते हैं: दधीचि का पुत्र सुदर्शन शिवरात्रि पर स्त्री-संग करके बिना स्नान शिव-पूजा करता है; शिव उसे जड़ होने और अस्पृश्य होने का शाप देते हैं। पिता-पुत्र की आराधना से प्रसन्न चंडिका सुदर्शन को पुत्र मानकर शिव को मनाती हैं; शिव उसे और उसके चार पुत्रों को बटुक बनाकर पूजा में प्रमुख स्थान और चढ़ावा लेने का अधिकार देते हैं। राजा भद्र के ध्वज की कथा बटुकों की महिमा दिखाती है।",
+ "summary_en": "The demon Andhaka, living in a chasm in the ocean, torments the three worlds; Shiva pierces him with his trident and, at his prayer, casts him into the chasm and stays there himself as the Andhakesha linga. Then Suta tells of the Devalaka and the Batukas: Sudarshana, son of Dadhichi, lies with a woman on Shivaratri and worships Shiva without bathing; Shiva curses him to become dull and untouchable. Pleased by the worship of father and son, Chandika takes Sudarshana as her son and wins Shiva over; Shiva makes him and his four sons Batukas, giving them the foremost place in worship and the right to receive offerings. The story of King Bhadra's banner shows the Batukas' greatness.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "यथाभवल्लिङ्गरूपः सम्पूज्यस्त्रिभवे शिवः ।\nतथोक्तं वा द्विजाः प्रीत्या किमन्यच्छ्रोतुमिच्छथ ॥",
+   "hi": "हे द्विजो, शिव जैसे तीनों लोकों में लिंग-रूप में पूज्य हुए, वह मैंने प्रेम से कहा; अब और क्या सुनना चाहते हैं?",
+   "en": "Brahmins, I have lovingly told you how Shiva came to be worshipped in the three worlds in the form of the linga; what else would you hear?",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 2,
+   "sa": "अन्धकेश्वरलिङ्गस्य महिमानं वद प्रभो ।\nतथान्यच्छिवलिङ्गानां प्रीत्या वक्तुमिहार्हसि ॥",
+   "hi": "हे प्रभु, अंधकेश्वर लिंग की महिमा कहिए, और प्रेम से दूसरे शिवलिंगों की भी कहिए।",
+   "en": "Lord, tell us the glory of the Andhakeshvara linga, and kindly tell us of other Shiva lingas too.",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The seers said"
+  },
+  {
+   "n": 3,
+   "sa": "पुराब्धिगर्तमाश्रित्य वसन् दैत्योऽन्धकासुरः ।\nस्ववशं कारयामास त्रैलोक्यं सुरसूदनः ॥",
+   "hi": "पहले समुद्र के एक गड्ढे में रहने वाले, देवताओं को मारने वाले अंधकासुर दैत्य ने तीनों लोकों को अपने वश में कर लिया।",
+   "en": "Long ago the demon Andhaka, slayer of gods, who lived in a chasm in the ocean, brought the three worlds under his power.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 4,
+   "sa": "तस्माद्गर्ताच्च निःसृत्य पीडयित्वा पुनः प्रजाः ।\nप्राविशच्च तदा दैत्यस्तं गर्तं सुपराक्रमः ॥",
+   "hi": "उस गड्ढे से निकलकर प्रजा को सताकर वह अत्यंत पराक्रमी दैत्य फिर उसी गड्ढे में घुस जाता था।",
+   "en": "Emerging from that chasm to torment the people, that mighty demon would then go back into it."
+  },
+  {
+   "n": 5,
+   "sa": "देवाश्च दुःखिताः सर्वे शिवं प्रार्थ्य पुनःपुनः ।\nसर्वं निवेदयामासुः स्वदुःखं च मुनीश्वराः ॥",
+   "hi": "हे मुनीश्वरो, सब दुःखी देवताओं ने बार-बार शिव से प्रार्थना करके अपना सारा दुःख निवेदन किया।",
+   "en": "Lords of sages, all the gods, in distress, prayed to Shiva again and again and told him all their suffering."
+  },
+  {
+   "n": 6,
+   "sa": "तदाकर्ण्य वचस्तेषां देवानां परमेश्वरः ।\nप्रत्युवाच प्रसन्नात्मा दुष्टहन्ता सतां गतिः ॥",
+   "hi": "उन देवताओं का वचन सुनकर दुष्टों को मारने वाले, सज्जनों के आश्रय परमेश्वर ने प्रसन्न मन से उत्तर दिया:",
+   "en": "Hearing the gods' words, the Supreme Lord, slayer of the wicked and refuge of the good, answered with a glad heart:",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 7,
+   "sa": "घातयिष्यामि तं दैत्यमन्धकं सुरसूदनम् ।\nसैन्यं च नीयतान्देवा ह्यायामि च गणैः सह ॥",
+   "hi": "मैं देवताओं को मारने वाले उस अंधक दैत्य को मरवाऊँगा; हे देवताओ, सेना ले चलो, मैं गणों के साथ आता हूँ।",
+   "en": "I will have that demon Andhaka, slayer of gods, destroyed; gods, lead out your army, and I will come with my ganas.",
+   "speaker_sa": "शिव उवाच",
+   "speaker_hi": "शिव ने कहा",
+   "speaker_en": "Shiva said"
+  },
+  {
+   "n": 8,
+   "sa": "तस्माद्गर्तादन्धके हि देवर्षिद्रुहि भीकरे ।\nनिःसृते च तदा तस्मिन्देवा गर्तमुपाश्रिताः ॥",
+   "hi": "देवताओं और ऋषियों से द्रोह करने वाले उस भयानक अंधक के उस गड्ढे से निकलने पर देवताओं ने उस गड्ढे को घेर लिया।",
+   "en": "When the fearsome Andhaka, enemy of gods and seers, came out of the chasm, the gods took up position at its mouth."
+  },
+  {
+   "n": 9,
+   "sa": "दैत्याश्च देवताश्चैव युद्धं चक्रुः सुदारुणम् ।\nशिवानुग्रहतो देवाः प्रबलाश्चाभवँस्तदा ॥",
+   "hi": "दैत्यों और देवताओं ने अत्यंत भयंकर युद्ध किया; शिव की कृपा से तब देवता प्रबल हो गए।",
+   "en": "Demons and gods fought a terrible battle; by Shiva's grace the gods gained the upper hand."
+  },
+  {
+   "n": 10,
+   "sa": "देवैश्च पीडितः सोऽपि यावद्गर्तमुपागतः ।\nतावच्छूलेन सम्प्रोतः शिवेन परमात्मना ॥",
+   "hi": "देवताओं से पीड़ित होकर जैसे ही वह गड्ढे के पास पहुँचा, वैसे ही परमात्मा शिव ने उसे त्रिशूल से बींध दिया।",
+   "en": "Hard pressed by the gods, he had barely reached the chasm when Shiva, the Supreme Self, pierced him with his trident."
+  },
+  {
+   "n": 11,
+   "sa": "तत्रत्यश्च तदा शम्भुं ध्यात्वा सम्प्रार्थयत्तदा ।\nअन्तकाले च त्वां दृष्ट्वा तादृशो भवति क्षणात् ॥",
+   "hi": "वहीं (बिंधे हुए) उसने तब शम्भु का ध्यान करके प्रार्थना की: अंत समय में आपको देखकर (प्राणी) क्षण भर में वैसा ही हो जाता है।",
+   "en": "Pinned there, he meditated on Shambhu and prayed: whoever sees you at the moment of death becomes like you in an instant."
+  },
+  {
+   "n": 12,
+   "sa": "इत्येवं संस्तुतः सोऽपि प्रसन्नः शङ्करस्तदा ।\nउवाच वचनं तत्र वरं ब्रूहि ददामि ते ॥",
+   "hi": "इस प्रकार स्तुति किए जाने पर शंकर प्रसन्न हुए और वहाँ बोले: वर माँगो, मैं तुम्हें दूँगा।",
+   "en": "Praised thus, Shankara was pleased and said: Ask for a boon, and I will give it to you."
+  },
+  {
+   "n": 13,
+   "sa": "इत्येवं वचनं श्रुत्वा स दैत्यः पुनरब्रवीत् ।\nसुप्रणम्य शिवं स्तुत्वा सत्त्वभावमुपाश्रितः ॥",
+   "hi": "यह वचन सुनकर वह दैत्य सत्त्व-भाव को प्राप्त होकर शिव को भली-भाँति प्रणाम और स्तुति करके फिर बोला:",
+   "en": "Hearing this, the demon, now pure in spirit, bowed deeply to Shiva, praised him and said:"
+  },
+  {
+   "n": 14,
+   "sa": "यदि प्रसन्नो देवेश स्वभक्तिं देहि मे शुभाम् ।\nकृपां कृत्वा विशेषेण संस्थितो भव चेह वै ॥",
+   "hi": "हे देवेश, यदि प्रसन्न हैं तो मुझे अपनी शुभ भक्ति दीजिए, और विशेष कृपा करके यहीं स्थित हो जाइए।",
+   "en": "Lord of the gods, if you are pleased, grant me auspicious devotion to you, and by your special grace stay here.",
+   "speaker_sa": "अन्धक उवाच",
+   "speaker_hi": "अंधक ने कहा",
+   "speaker_en": "Andhaka said"
+  },
+  {
+   "n": 15,
+   "sa": "इत्युक्तस्तेन दैत्यं तं तद्गर्ते चाक्षिपद्धरः ।\nस्वयं तत्र स्थितो लिङ्गरूपोऽसौ लोककाम्यया ॥",
+   "hi": "उसके ऐसा कहने पर हर ने उस दैत्य को उस गड्ढे में डाल दिया और लोक-हित की इच्छा से स्वयं लिंग-रूप में वहाँ स्थित हो गए।",
+   "en": "At these words Hara cast the demon into the chasm and, wishing for the good of the world, stayed there himself in the form of a linga.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 16,
+   "sa": "अन्धकेशं च तल्लिङ्गं नित्यं यः पूजयेन्नरः ।\nषण्मासाज्जायते तस्य वाञ्छासिद्धिर्न संशयः ॥",
+   "hi": "जो मनुष्य अंधकेश लिंग की नित्य पूजा करता है, छह महीने में उसकी इच्छा पूरी होती है, इसमें संशय नहीं।",
+   "en": "Whoever worships the Andhakesha linga every day has his wish fulfilled within six months, without doubt."
+  },
+  {
+   "n": 17,
+   "sa": "वृत्त्यर्थं पूजयेल्लिङ्गं लोकस्य हितकारकम् ।\nषण्मासं यो द्विजश्चैव स वै देवलकः स्मृतः ॥",
+   "hi": "जो ब्राह्मण जीविका के लिए लोकहितकारी लिंग की छह महीने पूजा करता है, वह देवलक माना गया है।",
+   "en": "A Brahmin who worships this linga, which does good to the world, for six months as a means of livelihood is called a Devalaka, a temple priest for hire."
+  },
+  {
+   "n": 18,
+   "sa": "यथा देवलकश्चैव स भवेदिह वै तदा ।\nदेवलकश्च यः प्रोक्तो नाधिकारो द्विजस्य हि ॥",
+   "hi": "वह यहाँ तब देवलक हो जाता है; और जिसे देवलक कहा गया है, उसका ब्राह्मण (कर्म) में अधिकार नहीं रहता।",
+   "en": "He becomes a Devalaka here; and one called a Devalaka loses his standing for a Brahmin's duties."
+  },
+  {
+   "n": 19,
+   "sa": "॥ ऋषय ऊचुः ॥\nदेवलकश्च कः प्रोक्तः किं कार्यं तस्य विद्यते ।\nतत्त्वं वद महाप्राज्ञ लोकानां हितहेतवे ॥",
+   "hi": "देवलक किसे कहा गया है, और उसका क्या कार्य है? हे महाप्राज्ञ, लोकों के हित के लिए ठीक-ठीक बताइए।",
+   "en": "Who is called a Devalaka, and what is his work? Wise one, tell us truly, for the good of the worlds."
+  },
+  {
+   "n": 20,
+   "sa": "दधीचिर्नाम विप्रो यो धर्मिष्ठो वेदपारगः ।\nशिवभक्तिरतो नित्यं शिवशास्त्रपरायणः ॥",
+   "hi": "दधीचि नाम के एक ब्राह्मण थे, धर्मनिष्ठ, वेदों के पारंगत, नित्य शिव-भक्ति में लगे और शिव-शास्त्रों में तत्पर।",
+   "en": "There was a Brahmin named Dadhichi, righteous and learned in the Vedas, ever devoted to Shiva and intent on the scriptures of Shiva.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 21,
+   "sa": "तस्य पुत्रस्तथा ह्यासीत्स्मृतो नाम्ना सुदर्शनः ।\nतस्य भार्या दुकूला च नाम्ना दुष्टकुलोद्भवा ॥",
+   "hi": "उनका एक पुत्र था, जो सुदर्शन नाम से जाना जाता था; उसकी पत्नी दुकूला थी, जो दुष्ट कुल में जन्मी थी।",
+   "en": "He had a son known by the name Sudarshana; his wife was Dukula, born of a bad family."
+  },
+  {
+   "n": 22,
+   "sa": "तद्वशे स च भर्तासीत्तस्य पुत्रचतुष्टयम् ।\nसोऽपि नित्यं शिवस्यैव पूजां च स्म करोत्यसौ ॥",
+   "hi": "वह पति उसके वश में था; उसके चार पुत्र थे; वह भी नित्य शिव की पूजा करता था।",
+   "en": "That husband was under her sway; he had four sons; he too worshipped Shiva every day."
+  },
+  {
+   "n": 23,
+   "sa": "दधीचेस्तु तदा ह्यासीद् ग्रामान्तरनिवेशनम् ।\nज्ञातिसंयोगतश्चैव ज्ञातिभिर्न स मोचितः ॥",
+   "hi": "एक बार दधीचि का दूसरे गाँव में रुकना हुआ; संबंधियों के संयोग से संबंधियों ने उन्हें (जल्दी) नहीं छोड़ा।",
+   "en": "Once Dadhichi had to stay in another village; it was a family occasion, and his kinsmen would not let him leave."
+  },
+  {
+   "n": 24,
+   "sa": "कथयित्वा च पुत्रं स शिवभक्तिरतो भव ।\nइत्युक्त्वा स गतो मुक्तो दधीचिः शैवसत्तमः ॥",
+   "hi": "\"शिव-भक्ति में लगे रहना\" ऐसा पुत्र से कहकर शैवों में श्रेष्ठ दधीचि चले गए थे।",
+   "en": "Dadhichi, best of Shiva's devotees, had gone off after telling his son, \"Stay devoted to Shiva\"."
+  },
+  {
+   "n": 25,
+   "sa": "सुदर्शनस्तत्पुत्रोऽपि शिवपूजां चकार ह ।\nएवं चिरतरः कालो व्यतीयाय मुनीश्वराः ॥",
+   "hi": "उनका पुत्र सुदर्शन भी शिव-पूजा करता रहा; हे मुनीश्वरो, इस प्रकार बहुत समय बीत गया।",
+   "en": "His son Sudarshana kept up the worship of Shiva; lords of sages, a long time passed in this way."
+  },
+  {
+   "n": 26,
+   "sa": "एवं च शिवरात्रिश्च समायाता कदाचन ।\nतस्यां चोपोषिताः सर्वे स्वयं संयोगतस्तदा ॥",
+   "hi": "फिर एक बार शिवरात्रि आई; उस दिन संयोग से सबने स्वयं उपवास किया।",
+   "en": "Then once Shivaratri came; on that day, as it happened, everyone fasted."
+  },
+  {
+   "n": 27,
+   "sa": "पूजां कृत्वा गतः सोऽपि सुदर्शन इति स्मृतः ।\nस्त्रीसङ्गं शिवरात्रौ तु कृत्वा पुनरिहागतः ॥",
+   "hi": "सुदर्शन नाम वाला वह भी पूजा करके गया, और शिवरात्रि में स्त्री-संग करके फिर यहाँ आ गया।",
+   "en": "Sudarshana too did his worship and left; then, having lain with a woman on Shivaratri, he came back here."
+  },
+  {
+   "n": 28,
+   "sa": "न स्नानं तेन च कृतं तद्रात्र्यां शिवपूजनम् ।\nतेन तत्कर्मपाकेन क्रुद्धः प्रोवाच शङ्करः ॥",
+   "hi": "उसने स्नान नहीं किया और उस रात शिव-पूजा की; उस कर्म के परिणाम से शंकर ने क्रुद्ध होकर कहा:",
+   "en": "He did not bathe and worshipped Shiva that night; because of that deed, Shankara grew angry and said:"
+  },
+  {
+   "n": 29,
+   "sa": "शिवरात्र्यां त्वया दुष्ट सेवनं च स्त्रियाः कृतम् ।\nअस्नातेन मदीया च कृता पूजाविवेकिना ॥",
+   "hi": "हे दुष्ट, शिवरात्रि में तुमने स्त्री-संग किया, और बिना स्नान किए, विवेक के बिना मेरी पूजा की।",
+   "en": "Wicked one, you lay with a woman on Shivaratri, and then, without bathing, without any discernment, you worshipped me.",
+   "speaker_sa": "महेश्वर उवाच",
+   "speaker_hi": "महेश्वर ने कहा",
+   "speaker_en": "Maheshvara said"
+  },
+  {
+   "n": 30,
+   "sa": "ज्ञात्वा चैवं कृतं यस्मात्तस्मात्त्वं जडतां व्रज ।\nममास्पृश्यो भव त्वं च दूरतो दर्शनं कुरु ॥",
+   "hi": "यह जानते हुए भी तुमने ऐसा किया, इसलिए तुम जड़ हो जाओ; तुम मेरे लिए अस्पृश्य हो जाओ और दूर से ही दर्शन करो।",
+   "en": "Since you did this knowingly, become dull-witted; be one who may not touch me, and see me only from afar."
+  },
+  {
+   "n": 31,
+   "sa": "इति शप्तो महेशेन दाधीचिः स सुदर्शनः ।\nजडत्वं प्राप्तवान्सद्यः शिवमायाविमोहितः ॥",
+   "hi": "महेश के ऐसा शाप देने पर शिव की माया से मोहित दधीचि-पुत्र सुदर्शन तुरंत जड़ हो गया।",
+   "en": "Cursed thus by Mahesha, Sudarshana, son of Dadhichi, deluded by Shiva's maya, at once became dull-witted.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 32,
+   "sa": "एतस्मिन्समये विप्रा दधीचिः शैवसत्तमः ।\nग्रामान्तरात्समायातो वृत्तान्तं श्रुतवाँश्च सः ॥",
+   "hi": "हे विप्रो, उसी समय शैवों में श्रेष्ठ दधीचि दूसरे गाँव से आए और उन्होंने वृत्तांत सुना।",
+   "en": "Brahmins, just then Dadhichi, best of Shiva's devotees, returned from the other village and heard what had happened."
+  },
+  {
+   "n": 33,
+   "sa": "शिवेन भर्त्सितः सोऽपि दुःखितोऽभूदतीव हि ।\nरुरोद हा हतोऽस्मीति दुःखेन सुतकर्मणा ॥",
+   "hi": "शिव द्वारा पुत्र के धिक्कारे जाने से वे भी अत्यंत दुःखी हुए और पुत्र के कर्म के दुःख से रोए: हाय, मैं मारा गया।",
+   "en": "Since his son had been rebuked by Shiva, he too was deeply grieved, and wept in sorrow at his son's deed: Alas, I am ruined."
+  },
+  {
+   "n": 34,
+   "sa": "पुनःपुनरुवाचेति स दधीचिः सतां मतः ।\nअनेनेदं कुपुत्रेण हतं मे कुलमुत्तमम् ॥",
+   "hi": "सज्जनों में मान्य दधीचि बार-बार कहते रहे: इस कुपुत्र ने मेरा उत्तम कुल नष्ट कर दिया।",
+   "en": "Dadhichi, honoured among the good, said again and again: This bad son has ruined my noble family."
+  },
+  {
+   "n": 35,
+   "sa": "स पुत्रोऽपि हतो भार्यां पुंश्चलीमुक्तवान्द्रुतम् ।\nपश्चात्तापमनुप्राप्य स्वपित्रा परिभर्त्सितः ॥",
+   "hi": "वह पुत्र भी (शाप से) मारा हुआ था; उसने शीघ्र उस व्यभिचारिणी पत्नी को त्याग दिया; पिता से धिक्कारे जाकर उसे पश्चात्ताप हुआ।",
+   "en": "The son too, struck by the curse, quickly cast off his unchaste wife; rebuked by his father, he was filled with remorse."
+  },
+  {
+   "n": 36,
+   "sa": "तत्पित्रा गिरिजा तत्र पूजिता विधिभिर्वरैः ।\nसुयत्नतो महाभक्त्या स्वपुत्रसुखहेतवे ॥",
+   "hi": "उसके पिता ने अपने पुत्र के सुख के लिए बड़े यत्न और बड़ी भक्ति से उत्तम विधियों द्वारा वहाँ गिरिजा की पूजा की।",
+   "en": "His father, for his son's welfare, worshipped Girija there with great care and devotion by the finest rites."
+  },
+  {
+   "n": 37,
+   "sa": "सुदर्शनोऽपि गिरिजां पूजयामास च स्वयम् ।\nचण्डीपूजनमार्गेण महाभक्त्या शुभैः स्तवैः ॥",
+   "hi": "सुदर्शन ने भी स्वयं चंडी-पूजा के मार्ग से बड़ी भक्ति और शुभ स्तुतियों से गिरिजा की पूजा की।",
+   "en": "Sudarshana too worshipped Girija himself in the manner of Chandi's worship, with great devotion and auspicious hymns."
+  },
+  {
+   "n": 38,
+   "sa": "एवं तौ पितृपुत्रौ हि नानोपायैः सुभक्तितः ।\nप्रसन्नां चक्रतुर्देवीं गिरिजां भक्तवत्सलाम् ॥",
+   "hi": "इस प्रकार उन पिता-पुत्र ने अच्छी भक्ति से नाना उपायों द्वारा भक्तवत्सला देवी गिरिजा को प्रसन्न किया।",
+   "en": "Thus father and son, with true devotion and by many means, pleased the goddess Girija, tender to her devotees."
+  },
+  {
+   "n": 39,
+   "sa": "तयोः सेवाप्रभावेण प्रसन्ना चण्डिका तदा ।\nसुदर्शनं च पुत्रत्वे चकार गिरिजा मुने ॥",
+   "hi": "हे मुनि, उनकी सेवा के प्रभाव से प्रसन्न होकर चंडिका गिरिजा ने सुदर्शन को पुत्र रूप में स्वीकार किया।",
+   "en": "Sage, pleased by the power of their service, Chandika, Girija, took Sudarshana as her son."
+  },
+  {
+   "n": 40,
+   "sa": "शिवं प्रसादयामास पुत्रार्थे चण्डिका स्वयम् ।\nक्रुद्धाक्रुद्धा पुनश्चण्डी तत्पुत्रस्य प्रसन्नधीः ॥",
+   "hi": "चंडिका ने स्वयं पुत्र के लिए शिव को प्रसन्न किया; पहले क्रुद्ध, फिर अक्रुद्ध चंडी उसके पुत्र पर प्रसन्न हुईं।",
+   "en": "Chandika herself won Shiva over for her son's sake; first angry and then calmed, Chandi became gracious to that son."
+  },
+  {
+   "n": 41,
+   "sa": "अथाज्ञाय प्रसन्नं तं महेशं वृषभध्वजम् ॥\nनमस्कृत्य स्वयं तस्य ह्युत्सङ्गे तं न्यवेशयत् ॥",
+   "hi": "फिर वृषभध्वज महेश को प्रसन्न जानकर, नमस्कार करके, उन्होंने स्वयं उसे उनकी गोद में बिठा दिया।",
+   "en": "Then, knowing that Mahesha, the bull-bannered Lord, was pleased, she bowed to him and herself set the boy in his lap."
+  },
+  {
+   "n": 42,
+   "sa": "घृतस्नानं तश्चक्रे पुत्रस्य गिरिजा स्वयम् ।\nत्रिरावृत्तोपवीतं च ग्रन्थिनैकेन संयुतम् ॥",
+   "hi": "गिरिजा ने स्वयं पुत्र को घी से स्नान कराया, और एक गाँठ वाला तीन लड़ का यज्ञोपवीत,",
+   "en": "Girija herself bathed her son in ghee, and a sacred thread of three strands joined by a single knot"
+  },
+  {
+   "n": 43,
+   "sa": "सुदर्शनाय पुत्राय ददौ प्रीत्या तदाम्बिका ।\nउद्दिश्य शिवगायत्रीं षोडशाक्षरसंयुताम् ॥",
+   "hi": "अंबिका ने प्रेम से पुत्र सुदर्शन को दिया, सोलह अक्षरों वाली शिव-गायत्री के उद्देश्य से।",
+   "en": "Ambika lovingly gave to her son Sudarshana, along with Shiva's Gayatri of sixteen syllables."
+  },
+  {
+   "n": 44,
+   "sa": "तदों नमः शिवायेति श्रीशब्दपूर्वकाय च ।\nवारान्षोडश सङ्कल्पपूजां कुर्यादयं बटुः ॥",
+   "hi": "\"श्री\" शब्द से आरंभ करके \"ॐ नमः शिवाय\" (मंत्र से) यह बटु सोलह बार संकल्प करके पूजा करे।",
+   "en": "\"Let this young Batuka, beginning with the word Shri and saying Om Namah Shivaya, make a vowed worship sixteen times.\""
+  },
+  {
+   "n": 45,
+   "sa": "आस्नानादिप्रणामान्तं पूजयन्वृषभध्वजम् ।\nमन्त्रवादित्रपूजाभिः सर्षीणां सन्निधौ तथा ॥",
+   "hi": "स्नान से लेकर प्रणाम तक वृषभध्वज की पूजा करते हुए, ऋषियों की उपस्थिति में मंत्र, वाद्य और पूजाओं से (पूजे)।",
+   "en": "Worshipping the bull-bannered Lord from the bathing to the final bow, with mantras, music and offerings, in the presence of the seers,"
+  },
+  {
+   "n": 46,
+   "sa": "नाममन्त्राननेकांश्च पाठयामास वै तदा ।\nउवाच सुप्रसन्नात्मा चण्डिका च शिवस्तथा ॥",
+   "hi": "तब उन्होंने उसे अनेक नाम-मंत्र पढ़ाए; तब अत्यंत प्रसन्न मन से चंडिका और शिव ने कहा:",
+   "en": "she then taught him many name-mantras; and then Chandika and Shiva, glad at heart, said:"
+  },
+  {
+   "n": 47,
+   "sa": "मदर्पितं च यत्किञ्चिद्धनधान्यादिकं तथा ।\nतत्सर्वं च त्वया ग्राह्यं न दोषाय भविष्यति ॥",
+   "hi": "जो कुछ धन-धान्य आदि मुझे अर्पित हो, वह सब तुम ग्रहण कर सकते हो; यह दोष के लिए नहीं होगा।",
+   "en": "Whatever wealth, grain and the like is offered to me, you may take all of it; it will bring you no fault."
+  },
+  {
+   "n": 48,
+   "sa": "मम कृत्ये भवान्मुख्यो देवीकृत्ये विशेषतः ।\nघृततैलादिकं सर्वं त्वया ग्राह्यं मदर्पितम् ॥",
+   "hi": "मेरे कार्य में, विशेष रूप से देवी के कार्य में, तुम मुख्य हो; मुझे अर्पित घी, तेल आदि सब तुम ग्रहण करो।",
+   "en": "In my rites, and above all in the Goddess's rites, you are the chief; take all the ghee, oil and the like offered to me."
+  },
+  {
+   "n": 49,
+   "sa": "प्राजापत्यं भवेद्यर्हिं तर्ह्येको हि भवान्भवेत् ।\nतदा पूजा च सम्पूर्णान्यथा सर्वा च निष्फला ॥",
+   "hi": "जब प्राजापत्य (भोज) हो, तब तुम एक (बटुक) अवश्य होना; तब पूजा पूर्ण होगी, अन्यथा सब निष्फल होगी।",
+   "en": "When there is a Prajapatya feast, you must be the one Batuka present; then the worship will be complete, otherwise all of it will be fruitless."
+  },
+  {
+   "n": 50,
+   "sa": "तिलकं वर्तुलं कार्यं स्नानं कार्यं सदा त्वया ।\nशिवसन्ध्या च कर्तव्या गायत्री च तदीयका ॥",
+   "hi": "तुम्हें गोल तिलक लगाना और सदा स्नान करना चाहिए; शिव-संध्या और उनकी गायत्री करनी चाहिए।",
+   "en": "You must wear a round mark on your brow and always bathe; you must perform Shiva's twilight prayer and recite his Gayatri."
+  },
+  {
+   "n": 51,
+   "sa": "मत्सेवां प्रथमं कृत्वा कार्यमन्यत्कुलोचितम् ।\nएवं कृतेऽखिले भद्रं दोषाः क्षान्ता मया तव ॥",
+   "hi": "पहले मेरी सेवा करके फिर कुल के योग्य दूसरा कार्य करना; ऐसा करने पर सब मंगल होगा; मैंने तुम्हारे दोष क्षमा किए।",
+   "en": "Serve me first, and then do the other work fitting for your family; if you do so, all will be well; I have forgiven your faults."
+  },
+  {
+   "n": 52,
+   "sa": "इत्युक्त्वा तस्य पुत्राश्च चत्वारो बटुकास्तदा ।\nअभिषिक्ताश्चतुर्दिक्षु शिवेन परमात्मना ॥",
+   "hi": "ऐसा कहकर परमात्मा शिव ने उसके चार पुत्रों को बटुक बनाकर चारों दिशाओं में अभिषिक्त किया।",
+   "en": "Having said this, Shiva, the Supreme Self, consecrated Sudarshana's four sons as Batukas for the four directions.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 53,
+   "sa": "चण्डी चैवात्मनिकटे पुत्रं स्थाप्य सुदर्शनम् ।\nतत्पुत्रान्प्रेरयामास वरान्दत्त्वा ह्यनेकशः ॥",
+   "hi": "चंडी ने भी पुत्र सुदर्शन को अपने पास रखकर उसके पुत्रों को अनेक वर देकर प्रेरित किया।",
+   "en": "Chandi kept her son Sudarshana by her side and, giving his sons many boons, sent them on their way."
+  },
+  {
+   "n": 54,
+   "sa": "उभयोर्व्यूहयोर्मध्ये बटुको यो भवेन्मम ।\nतस्य स्याद्विजयो नित्यं नात्र कार्या विचारणा ॥",
+   "hi": "दोनों सेनाओं के बीच जो मेरा बटुक होगा, उसकी सदा विजय होगी; इसमें विचार की आवश्यकता नहीं।",
+   "en": "Whichever of the two armies has my Batuka in its midst will always win; there is no doubt of it.",
+   "speaker_sa": "देव्युवाच",
+   "speaker_hi": "देवी ने कहा",
+   "speaker_en": "The Goddess said"
+  },
+  {
+   "n": 55,
+   "sa": "भवांश्च पूजितो येन तेनैवाहं प्रपूजिता ।\nकर्तव्यं हि भवद्भिश्च स्वीयं कर्म सदा सुत ॥",
+   "hi": "जिसने तुम्हारी पूजा की, उसने मेरी ही पूजा की; हे पुत्र, तुम सबको सदा अपना कर्म करना चाहिए।",
+   "en": "Whoever has worshipped you has worshipped me; son, all of you must always do your own work."
+  },
+  {
+   "n": 56,
+   "sa": "एवं तस्मै वरा दत्ताः सपुत्राय महात्मने ।\nसुदर्शनाय कृपया शिवाभ्यां जगतां कृते ॥",
+   "hi": "इस प्रकार जगत के लिए शिव और शिवा ने कृपा करके पुत्रों सहित महात्मा सुदर्शन को ये वर दिए।",
+   "en": "Thus Shiva and Shiva, for the sake of the world, graciously gave these boons to the great-souled Sudarshana and his sons.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 57,
+   "sa": "शिवाभ्यां स्थापिता यस्मात्तस्मात्ते बटुकाः स्मृताः ।\nतपोभ्रष्टा यतो जाताः स्मृतास्तस्मात्तपोऽधमाः ॥",
+   "hi": "क्योंकि शिव और शिवा ने उन्हें स्थापित किया, इसलिए वे बटुक कहलाए; क्योंकि वे तप से गिरे थे, इसलिए तप में अधम कहलाए।",
+   "en": "Because Shiva and Shiva established them, they are called Batukas; because they had fallen from austerity, they are counted lowest in austerity."
+  },
+  {
+   "n": 58,
+   "sa": "शिवयोः कृपया सर्वे विस्तारं बहुधा गताः ।\nतेषां च प्रथमा पूजा महापूजा महात्मनः ॥",
+   "hi": "शिव और शिवा की कृपा से वे सब अनेक प्रकार से फैले; उनकी पहली पूजा उस महात्मा की महापूजा है।",
+   "en": "By the grace of Shiva and Shiva they all spread far and wide; their worship comes first, and it is the great worship of the Great Lord."
+  },
+  {
+   "n": 59,
+   "sa": "तेन यावत्कृता नैव पूजा वै शङ्करस्य च ।\nतावत्पूजा न कर्त्तव्या कृता चेन्न शुभापि सा ॥",
+   "hi": "जब तक उसने शंकर की पूजा न की हो, तब तक (दूसरों को) पूजा नहीं करनी चाहिए; यदि की जाए तो वह शुभ भी नहीं होती।",
+   "en": "Until the Batuka has done his worship of Shankara, others should not worship; if they do, it brings no good."
+  },
+  {
+   "n": 60,
+   "sa": "शुभं वाप्यशुभं वापि बटुकं न परित्यजेत् ।\nप्राजापत्ये च भोज्ये वै बटुरेको विशिष्यते ॥",
+   "hi": "शुभ हो या अशुभ, बटुक को नहीं छोड़ना चाहिए; प्राजापत्य भोज में एक बटु विशेष (स्थान रखता) है।",
+   "en": "Whether good or bad, a Batuka should not be passed over; at a Prajapatya feast one Batuka holds a special place."
+  },
+  {
+   "n": 61,
+   "sa": "शिवयोश्च तथा कार्ये विशेषोऽत्र प्रदृश्यते ।\nतदेव श‍ृणु सुप्राज्ञ यथाहं वच्मि तेऽनघ ॥",
+   "hi": "शिव और शिवा के कार्य में यहाँ विशेषता दिखाई देती है; हे बुद्धिमान, हे निष्पाप, जैसा मैं कहता हूँ वैसा सुनो।",
+   "en": "In the rites of Shiva and Shiva this special rule is seen; wise and sinless one, hear it as I tell it to you."
+  },
+  {
+   "n": 62,
+   "sa": "तस्यैव नगरे राज्ञो भद्रस्य नित्यभोजने ।\nप्राजापत्यस्य नियमे ह्यन्धकेशसमीपतः ॥",
+   "hi": "उसी नगर में राजा भद्र के नित्य भोज में, अंधकेश के पास प्राजापत्य के नियम में,",
+   "en": "In that same city, at King Bhadra's daily feast, during the Prajapatya observance near Andhakesha,"
+  },
+  {
+   "n": 63,
+   "sa": "यज्जातमद्भुतं वृत्तं शिवानुग्रहकारणात् ।\nश्रूयतां तच्च सुप्रीत्या कथयामि यथाश्रुतम् ॥",
+   "hi": "शिव की कृपा के कारण जो अद्भुत घटना हुई, उसे प्रेम से सुनिए; मैं जैसा सुना है वैसा कहता हूँ।",
+   "en": "hear lovingly the wondrous thing that happened by Shiva's grace; I will tell it as I heard it."
+  },
+  {
+   "n": 64,
+   "sa": "ध्वज एकश्च तद्राज्ञे दत्तस्तुष्टेन शम्भुना ।\nप्रोक्तश्च कृपया राजा देवदेवेन तेन सः ॥",
+   "hi": "प्रसन्न शम्भु ने उस राजा को एक ध्वज दिया, और उन देवदेव ने कृपा करके राजा से कहा:",
+   "en": "Shambhu, pleased, gave that king a banner, and the God of gods graciously said to him:"
+  },
+  {
+   "n": 65,
+   "sa": "प्रातश्च बध्यतां राजन्ध्वजो रात्रौ पतिष्यति ।\nमम त्वेवं च सम्पूर्णे प्राजापत्ये तथा पुनः ॥",
+   "hi": "हे राजन्, सुबह (यह) ध्वज बाँधना; मेरा प्राजापत्य पूर्ण होने पर रात में यह गिर जाएगा।",
+   "en": "King, raise this banner in the morning; when my Prajapatya is complete, it will fall at night."
+  },
+  {
+   "n": 66,
+   "sa": "अन्यथायं ध्वजो मे हि रात्रावपि स्थिरो भवेत् ।\nइत्युक्त्वान्तर्हितः शम्भू राज्ञे तुष्टः कृपानिधिः ॥",
+   "hi": "अन्यथा मेरा यह ध्वज रात में भी स्थिर रहेगा। ऐसा कहकर कृपानिधि शम्भु राजा पर प्रसन्न होकर अंतर्धान हो गए।",
+   "en": "Otherwise this banner of mine will stay up even through the night. Saying this, Shambhu, treasure of compassion, pleased with the king, vanished."
+  },
+  {
+   "n": 67,
+   "sa": "तथेति नियमश्चासीत्तस्य राज्ञो महामुने ।\nप्राजापत्यं कृतं नित्यं शिवपूजाविधानतः ॥",
+   "hi": "हे महामुनि, उस राजा का यही नियम हो गया; शिव-पूजा के विधान से नित्य प्राजापत्य किया जाता था।",
+   "en": "Great sage, this became that king's rule; every day the Prajapatya was performed according to the rite of Shiva's worship."
+  },
+  {
+   "n": 68,
+   "sa": "स्वयं प्रातर्विवर्धेत ध्वजः सायं पतेदिति ।\nयदि कार्यं च सम्पूर्णं जातं चैव भवेदिह ॥",
+   "hi": "ध्वज सुबह स्वयं ऊपर उठता और शाम को गिरता, यदि यहाँ कार्य पूरा हो गया हो।",
+   "en": "The banner rose of itself in the morning and fell in the evening, whenever the observance there was complete."
+  },
+  {
+   "n": 69,
+   "sa": "एकस्मिन्समये चात्र बटोः कार्यं पुरा ह्यभूत् ।\nध्वजः स पतितो वै हि ब्रह्मभोजं विनापि हि ॥",
+   "hi": "एक बार यहाँ पहले बटु का कार्य हुआ; ब्राह्मण-भोज के बिना भी वह ध्वज गिर गया।",
+   "en": "Once the Batuka's part was done first, and the banner fell even before the Brahmins had been fed."
+  },
+  {
+   "n": 70,
+   "sa": "दृष्ट्वा तच्च तदा तत्र पृष्टा राज्ञा च पण्डिताः ।\nभुञ्जते ब्राह्मणा ह्यत्र नोत्थितो वै ध्वजस्त्विति ॥",
+   "hi": "यह देखकर राजा ने पंडितों से पूछा: ब्राह्मण यहाँ भोजन कर रहे हैं, (अभी) उठे नहीं, (फिर भी) ध्वज (गिर गया)।",
+   "en": "Seeing this, the king asked the learned men: The Brahmins are still eating here and have not risen, yet the banner has fallen."
+  },
+  {
+   "n": 71,
+   "sa": "कथं च पतितः सोऽत्र ब्राह्मणा ब्रूत सत्यतः ।\nते पृष्टाश्च तदा प्रोचुर्ब्राह्मणाः पण्डितोत्तमाः ॥",
+   "hi": "हे ब्राह्मणो, सच बताओ, वह यहाँ कैसे गिरा? पूछे जाने पर तब श्रेष्ठ पंडित ब्राह्मणों ने कहा:",
+   "en": "Brahmins, tell me truly, how did it fall? Asked this, the best of the learned Brahmins said:"
+  },
+  {
+   "n": 72,
+   "sa": "ब्रह्मभोजे महाराज बटुको भोजितः पुरा ।\nचण्डीपुत्रः शिवस्तुष्टस्तस्माच्च पतितो ध्वजः ॥",
+   "hi": "हे महाराज, ब्राह्मण-भोज में पहले बटुक को भोजन कराया गया; चंडी-पुत्र (के भोजन से) शिव प्रसन्न हुए, इसलिए ध्वज गिरा।",
+   "en": "Great king, at the Brahmins' feast the Batuka was fed first; Shiva was pleased by the feeding of Chandi's son, and so the banner fell."
+  },
+  {
+   "n": 73,
+   "sa": "तच्छ्रुत्वा नृपतिः सोऽथ जनाश्चान्येऽपि सर्वशः ।\nअभवन्विस्मितास्तत्र प्रशंसां चक्रिरे ततः ॥",
+   "hi": "यह सुनकर वह राजा और दूसरे सब लोग भी विस्मित हुए और फिर प्रशंसा करने लगे।",
+   "en": "Hearing this, the king and all the other people were amazed and then sang their praises."
+  },
+  {
+   "n": 74,
+   "sa": "एवं च महिमा तेषां वर्धितः शङ्करेण हि ।\nतस्माच्च बटुकाः श्रेष्ठाः पुराविद्भिः प्रकीर्तिताः ॥",
+   "hi": "इस प्रकार शंकर ने उनकी महिमा बढ़ाई; इसलिए प्राचीन ज्ञाताओं ने बटुकों को श्रेष्ठ कहा है।",
+   "en": "Thus Shankara increased their glory; that is why those who know the ancient lore call the Batukas the best."
+  },
+  {
+   "n": 75,
+   "sa": "शिवपूजा तु तैः पूर्वमुत्तार्या नान्यथा पुनः ।\nअन्येषां नाधिकारोऽस्ति शिवस्य वचनादिह ॥",
+   "hi": "शिव-पूजा पहले उन्हीं से उतरवानी चाहिए, अन्यथा नहीं; शिव के वचन से यहाँ दूसरों का (यह) अधिकार नहीं।",
+   "en": "The concluding of Shiva's worship must first be done by them, and not otherwise; by Shiva's word, others have no right to it here."
+  },
+  {
+   "n": 76,
+   "sa": "उत्तारणं च कार्यं वै पूजा पूर्णा भवत्विति ।\nएतावदेव तेषां तु कार्यं नान्यत्तथैव च ॥",
+   "hi": "\"पूजा पूर्ण हो\", इसलिए उतारना (समापन) करना चाहिए; उनका इतना ही कार्य है, और कुछ नहीं।",
+   "en": "The concluding rite must be done so that \"the worship may be complete\"; that much alone is their task, and nothing else."
+  },
+  {
+   "n": 77,
+   "sa": "एतत्सर्वं समाख्यातं यत्पृष्टं च मुनीश्वराः ।\nयच्छ्रुत्वा शिवपूजायाः फलं प्राप्नोति वै नरः ॥",
+   "hi": "हे मुनीश्वरो, आपने जो पूछा, वह सब कहा गया, जिसे सुनकर मनुष्य शिव-पूजा का फल पाता है।",
+   "en": "Lords of sages, all that you asked has been told, hearing which one gains the fruit of worshipping Shiva."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

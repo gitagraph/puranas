@@ -1,0 +1,363 @@
+{
+ "chapter": 12,
+ "title_sa": "लिङ्गस्वरूपकारणवर्णनम्",
+ "title_hi": "लिंग-रूप का कारण: दारुवन की कथा",
+ "title_en": "Why the Linga Takes Its Form: The Story of Daruvana",
+ "summary_hi": "ऋषि पूछते हैं कि लिंग की पूजा क्यों होती है और पार्वती बाण (पीठ) रूप में क्यों हैं। सूत दारुवन की कथा कहते हैं: वहाँ के शिवभक्त ऋषियों की परीक्षा के लिए शिव दिगंबर, भस्म-भूषित अवधूत बनकर हाथ में लिंग लिए आते हैं; ऋषि-पत्नियाँ विह्वल हो जाती हैं। माया से मोहित ऋषि उन्हें न पहचानकर शाप देते हैं कि उनका लिंग पृथ्वी पर गिरे। गिरा हुआ लिंग अग्नि की भाँति सब जलाता हुआ तीनों लोकों में भटकता है। ब्रह्मा के कहने पर देवता और ऋषि गिरिजा की आराधना करते हैं; पार्वती योनि-पीठ के रूप में उसे धारण करती हैं और वह शांत होकर हाटकेश नाम से प्रसिद्ध होता है।",
+ "summary_en": "The seers ask why the linga is worshipped and why Parvati takes the form of its base. Suta tells the story of Daruvana: to test the seers there, devotees of Shiva, Shiva comes as a naked ascetic smeared with ash, holding a linga in his hand; the seers' wives are thrown into confusion. Deluded by his maya, the seers fail to recognise him and curse him, saying his linga should fall to the earth. The fallen linga, burning everything like fire, roams the three worlds. On Brahma's advice the gods and seers worship Girija; Parvati holds the linga as its yoni-base, and it grows calm and becomes famous as Hatakesha.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "सूत जानासि सकलं वस्तु व्यासप्रसादतः ।\nतवाज्ञातं न विद्येत तस्मात्पृच्छामहे वयम् ॥",
+   "hi": "हे सूत, व्यास की कृपा से आप सब कुछ जानते हैं; आपके लिए कुछ अज्ञात नहीं, इसलिए हम पूछते हैं।",
+   "en": "Suta, by Vyasa's grace you know everything; nothing is unknown to you, so we ask you.",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The seers said"
+  },
+  {
+   "n": 2,
+   "sa": "लिङ्गं च पूज्यते लोके तत्त्वया कथितं च यत् ।\nतत्तथैव न चान्यद्वा कारणं विद्यते त्विह ॥",
+   "hi": "आपने जो कहा कि लोक में लिंग की पूजा होती है, क्या वह वैसा ही है, या इसका कोई और कारण है?",
+   "en": "You have said that the linga is worshipped in the world; is it simply so, or is there some other reason for it?"
+  },
+  {
+   "n": 3,
+   "sa": "बाणरूपा श्रुता लोके पार्वती शिववल्लभा ।\nएतत्किं कारणं सूत कथय त्वं यथाश्रुतम् ॥",
+   "hi": "लोक में शिव की प्रिया पार्वती बाण-रूप (पीठ) में सुनी जाती हैं; हे सूत, इसका क्या कारण है? जैसा सुना है वैसा कहिए।",
+   "en": "In the world we hear of Parvati, Shiva's beloved, in the form of the base of the linga; Suta, what is the reason for this? Tell us as you have heard it."
+  },
+  {
+   "n": 4,
+   "sa": "कल्पभेदकथा चैव श्रुता व्यासान्मया द्विजाः ।\nतामेव कथयाम्यद्य श्रूयतामृषिसत्तमाः ॥",
+   "hi": "हे द्विजो, मैंने व्यास से कल्प-भेद की कथा सुनी है; हे ऋषिश्रेष्ठो, आज वही कहता हूँ, सुनिए।",
+   "en": "Brahmins, I have heard from Vyasa a story of a different age of the world; best of seers, I will tell it today; listen.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 5,
+   "sa": "पुरा दारुवने जातं यद् वृत्तं तु द्विजन्मनाम् ।\nतदेव श्रूयतां सम्यक् कथयामि यथाश्रुतम् ॥",
+   "hi": "पहले दारुवन में ब्राह्मणों के साथ जो घटना हुई, उसे मैं जैसा सुना है वैसा ठीक-ठीक कहता हूँ, सुनिए।",
+   "en": "Hear what happened long ago to the Brahmins in Daruvana; I will tell it exactly as I heard it."
+  },
+  {
+   "n": 6,
+   "sa": "दारुनाम वनं श्रेष्ठं तत्रासन् ऋषिसत्तमाः ।\nशिवभक्ताः सदा नित्यं शिवध्यानपरायणाः ॥",
+   "hi": "दारु नाम का एक श्रेष्ठ वन था; वहाँ श्रेष्ठ ऋषि रहते थे, जो सदा शिव के भक्त और शिव के ध्यान में लगे रहते थे।",
+   "en": "There was a fine forest named Daru; eminent seers lived there, always devoted to Shiva and intent on meditating on him."
+  },
+  {
+   "n": 7,
+   "sa": "त्रिकालं शिवपूजां च कुर्वन्ति स्म निरन्तरम् ।\nनानाविधैः स्तवैर्दिव्यैस्तुष्टुवुस्ते मुनीश्वराः ॥",
+   "hi": "वे मुनीश्वर तीनों समय निरंतर शिव की पूजा करते थे और नाना प्रकार की दिव्य स्तुतियों से उनकी स्तुति करते थे।",
+   "en": "Those lords of sages worshipped Shiva without a break three times a day and praised him with divine hymns of many kinds."
+  },
+  {
+   "n": 8,
+   "sa": "ते कदाचिद्वने याताः समिधाहरणाय च ।\nसर्वे द्विजर्षभाः शैवाः शिवध्यानपरायणाः ॥",
+   "hi": "एक बार शिव के ध्यान में लगे वे सब शैव श्रेष्ठ ब्राह्मण समिधा लाने वन में गए।",
+   "en": "Once all those eminent Brahmins, devotees of Shiva intent on meditating on him, went into the forest to gather firewood."
+  },
+  {
+   "n": 9,
+   "sa": "एतस्मिन्नन्तरे साक्षाच्छङ्करो नीललोहितः ।\nविरूपं च समास्थाय परीक्षार्थं समागतः ॥",
+   "hi": "इसी बीच साक्षात् नीललोहित शंकर परीक्षा के लिए विरूप (वेश) धारण करके वहाँ आए।",
+   "en": "Meanwhile Shankara himself, the blue-and-red one, came there in an unseemly guise to test them."
+  },
+  {
+   "n": 10,
+   "sa": "दिगम्बरोऽतितेजस्वी भूतिभूषणभूषितः ।\nस चेष्टामकरोद्दुष्टां हस्ते लिङ्गं विधारयन् ॥",
+   "hi": "दिगंबर, अत्यंत तेजस्वी, भस्म-आभूषणों से सजे, हाथ में लिंग धारण किए हुए उन्होंने अनुचित चेष्टा की।",
+   "en": "Naked, blazing with radiance, adorned with ash, holding a linga in his hand, he behaved in an unseemly way."
+  },
+  {
+   "n": 11,
+   "sa": "मनसा च प्रियं तेषां कर्तुं वै वनवासिनाम् ।\nजगाम तद्वनं प्रीत्या भक्तप्रीतो हरः स्वयम् ॥",
+   "hi": "मन में उन वनवासियों का प्रिय करने के लिए, भक्तों से प्रसन्न हर स्वयं प्रेम से उस वन में गए।",
+   "en": "Meaning in his heart to do good to those forest-dwellers, Hara, who delights in his devotees, went himself, lovingly, into that forest."
+  },
+  {
+   "n": 12,
+   "sa": "तं दृष्ट्वा ऋषिपत्न्यस्ताः परं त्रासमुपागताः ।\nविह्वला विस्मिताश्चान्याः समाजग्मुस्तथा पुनः ॥",
+   "hi": "उन्हें देखकर वे ऋषि-पत्नियाँ अत्यंत भयभीत हुईं; दूसरी विह्वल और विस्मित होकर फिर (उनके पास) आ गईं।",
+   "en": "Seeing him, some of the seers' wives were terrified; others, bewildered and amazed, came closer to him."
+  },
+  {
+   "n": 13,
+   "sa": "आलिलिङ्गुस्तथा चान्याः करं धृत्वा तथापराः ।\nपरस्परं तु सङ्घर्षात्सम्मग्नास्ताः स्त्रियस्तदा ॥",
+   "hi": "कुछ ने उनका आलिंगन किया, कुछ ने हाथ पकड़ लिया; परस्पर धक्का-मुक्की में वे स्त्रियाँ (उनमें) डूब गईं।",
+   "en": "Some embraced him, others took his hand; jostling one another, those women were utterly absorbed in him."
+  },
+  {
+   "n": 14,
+   "sa": "एतस्मिन्नेव समये ऋषिवर्याः समागमन् ।\nविरुद्धं तं च ते दृष्ट्वा दुःखिताः क्रोधमूर्च्छिताः ॥",
+   "hi": "इसी समय श्रेष्ठ ऋषि आ गए; उन्हें (धर्म के) विरुद्ध (आचरण करते) देखकर वे दुःखी और क्रोध से अचेत-से हो गए।",
+   "en": "At that very moment the eminent seers came back; seeing him behaving against all propriety, they were pained and beside themselves with anger."
+  },
+  {
+   "n": 15,
+   "sa": "तदा दुःखमनुप्राप्ताः कोऽयं कोऽयं तथाब्रुवन् ।\nसमस्ता ऋषयस्ते वै शिवमायाविमोहिताः ॥",
+   "hi": "तब शिव की माया से मोहित वे सब ऋषि दुःखी होकर कहने लगे: यह कौन है, यह कौन है?",
+   "en": "Then all those seers, deluded by Shiva's maya, grew distressed and said: Who is this, who is this?"
+  },
+  {
+   "n": 16,
+   "sa": "यदा च नोक्तवान् किञ्चित्सोऽवधूतो दिगम्बरः ।\nऊचुस्तं पुरुषं भीमं तदा ते परमर्षयः ॥",
+   "hi": "जब उस दिगंबर अवधूत ने कुछ नहीं कहा, तब उन परम ऋषियों ने उस भयानक पुरुष से कहा:",
+   "en": "When that naked ascetic said nothing, those great seers said to the fearsome man:"
+  },
+  {
+   "n": 17,
+   "sa": "त्वया विरुद्धं क्रियते वेदमार्गविलोपि यत् ।\nततस्त्वदीयं तल्लिङ्गं पततां पृथिवीतले ॥",
+   "hi": "तुम वेद-मार्ग का लोप करने वाला विरुद्ध आचरण कर रहे हो; इसलिए तुम्हारा वह लिंग पृथ्वी पर गिर पड़े।",
+   "en": "You are acting against what is right, destroying the path of the Vedas; therefore let that linga of yours fall to the ground."
+  },
+  {
+   "n": 18,
+   "sa": "इत्युक्ते तु तदा तैश्च लिङ्गं च पतितं क्षणात् ।\nअवधूतस्य तस्याशु शिवस्याद्भुतरूपिणः ॥",
+   "hi": "उनके ऐसा कहते ही अद्भुत रूप वाले उन अवधूत शिव का लिंग क्षण भर में गिर पड़ा।",
+   "en": "As soon as they said this, the linga of Shiva, that ascetic of wondrous form, fell in an instant.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 19,
+   "sa": "तल्लिङ्गं चाग्निवत्सर्वं यद्ददाह पुरा स्थितम् ।\nयत्र यत्र च तद्याति तत्र तत्र दहेत्पुनः ॥",
+   "hi": "उस लिंग ने अग्नि की तरह पहले वहाँ जो कुछ था सब जला दिया; वह जहाँ-जहाँ जाता, वहाँ-वहाँ फिर जलाता।",
+   "en": "Like fire, that linga burned everything that was there; wherever it went, there it burned again."
+  },
+  {
+   "n": 20,
+   "sa": "पाताले च गतं तच्च स्वर्गे चापि तथैव च ।\nभूमौ सर्वत्र तद्यातं न कुत्रापि स्थिरं हि तत् ॥",
+   "hi": "वह पाताल में गया, वैसे ही स्वर्ग में भी, और पृथ्वी पर सब जगह गया; वह कहीं भी स्थिर नहीं हुआ।",
+   "en": "It went to the netherworlds, to heaven as well, and everywhere on earth; nowhere did it come to rest."
+  },
+  {
+   "n": 21,
+   "sa": "लोकाश्च व्याकुला जाता ऋषयस्तेऽतिदुःखिताः ।\nन शर्म लेभिरे केचिद्देवाश्च ऋषयस्तथा ॥",
+   "hi": "लोक व्याकुल हो गए और वे ऋषि अत्यंत दुःखी हुए; देवताओं और ऋषियों में किसी को शांति नहीं मिली।",
+   "en": "The worlds were thrown into turmoil and the seers were deeply distressed; none of the gods or seers found any peace."
+  },
+  {
+   "n": 22,
+   "sa": "न ज्ञातस्तु शिवो यैस्तु ते सर्वे च सुरर्षयः ।\nदुःखिता मिलिताः शीघ्रं ब्रह्माणं शरणं ययुः ॥",
+   "hi": "जिन्होंने शिव को नहीं पहचाना था, वे सब देवता और ऋषि दुःखी होकर मिलकर शीघ्र ब्रह्मा की शरण गए।",
+   "en": "All the gods and seers who had not recognised Shiva, in distress, quickly went together to Brahma for refuge."
+  },
+  {
+   "n": 23,
+   "sa": "तत्र गत्वा च ते सर्वे नत्वा स्तुत्वा विधिं द्विजाः ।\nतत्सर्वमवदन् वृत्तं ब्रह्मणे सृष्टिकारिणे ॥",
+   "hi": "हे द्विजो, वहाँ जाकर उन सबने विधाता को प्रणाम और स्तुति करके सृष्टिकर्ता ब्रह्मा को सारा वृत्तांत सुनाया।",
+   "en": "Brahmins, going there, they all bowed to the Ordainer, praised him and told Brahma the Creator everything that had happened."
+  },
+  {
+   "n": 24,
+   "sa": "ब्रह्मा तद्वचनं श्रुत्वा शिवमायाविमोहितान् ।\nज्ञात्वा तान् शङ्करं नत्वा प्रोवाच ऋषिसत्तमान् ॥",
+   "hi": "उनकी बात सुनकर, उन्हें शिव की माया से मोहित जानकर, ब्रह्मा ने शंकर को प्रणाम करके उन श्रेष्ठ ऋषियों से कहा:",
+   "en": "Hearing them, and knowing they had been deluded by Shiva's maya, Brahma bowed to Shankara and said to those eminent seers:"
+  },
+  {
+   "n": 25,
+   "sa": "ज्ञातारश्च भवन्तो वै कुर्वते गर्हितं द्विजाः ।\nअज्ञातारो यदा कुर्युः किं पुनः कथ्यते पुनः ॥",
+   "hi": "हे द्विजो, आप ज्ञानी होकर भी निंदनीय कर्म करते हैं; जब ज्ञानी ऐसा करें, तो अज्ञानियों के विषय में फिर क्या कहा जाए?",
+   "en": "Brahmins, you who know better have done something blameworthy; if the wise act so, what is there to say of the ignorant?",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 26,
+   "sa": "विरुद्ध्यैवं शिवं देवं कुशलं कः समीहते ।\nमध्याह्नसमये यो वै नातिथिं च परामृशेत् ॥",
+   "hi": "शिव देव का ऐसा विरोध करके कौन कुशल चाहता है? जो मध्याह्न के समय (आए) अतिथि का सत्कार नहीं करता,",
+   "en": "Who can hope for good after opposing the god Shiva like this? If someone fails to honour a guest who comes at midday,"
+  },
+  {
+   "n": 27,
+   "sa": "तस्यैव सुकृतं नीत्वा स्वीयं च दुष्कृतं पुनः ।\nसंस्थाप्य चातिथिर्याति किं पुनः शिवमेव वा ॥",
+   "hi": "उसका पुण्य लेकर और अपना पाप उसमें छोड़कर अतिथि चला जाता है; फिर शिव के विषय में तो क्या कहना!",
+   "en": "the guest leaves taking that man's merit and leaving him his own sins; how much more so in the case of Shiva!"
+  },
+  {
+   "n": 28,
+   "sa": "यावल्लिङ्गं स्थिरं नैव जगतां त्रितये शुभम् ।\nजायते न तदा क्वापि सत्यमेतद्वदाम्यहम् ॥",
+   "hi": "जब तक वह लिंग स्थिर नहीं होगा, तब तक तीनों लोकों में कहीं भी शुभ नहीं होगा; यह मैं सच कहता हूँ।",
+   "en": "Until that linga comes to rest, nothing good will happen anywhere in the three worlds; I tell you the truth."
+  },
+  {
+   "n": 29,
+   "sa": "भवद्भिश्च तथा कार्यं यथा स्वास्थ्यं भवेदिह ।\nशिवलिङ्गस्य ऋषयो मनसा संविचार्यताम् ॥",
+   "hi": "हे ऋषियो, आपको वैसा करना चाहिए जिससे यहाँ शिवलिंग की स्थिरता हो; मन में विचार कीजिए।",
+   "en": "Seers, you must do whatever will bring the Shiva linga to rest here; think it over carefully."
+  },
+  {
+   "n": 30,
+   "sa": "इत्युक्तास्ते प्रणम्योचुर्ब्रह्माणमृषयश्च वै ।\nकिमस्माभिर्विधे कार्यं तत्कार्यं त्वं समादिश ॥",
+   "hi": "ऐसा कहे जाने पर ऋषियों ने ब्रह्मा को प्रणाम करके कहा: हे विधाता, हमें क्या करना चाहिए? वह कार्य बताइए।",
+   "en": "Told this, the seers bowed to Brahma and said: Ordainer, what must we do? Tell us what to do.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 31,
+   "sa": "इत्युक्तश्च मुनीशैस्तैः सर्वलोकपितामहः ।\nमुनीशांस्तांस्तदा ब्रह्मा स्वयं प्रोवाच वै तदा ॥",
+   "hi": "उन मुनीशों के ऐसा कहने पर सब लोकों के पितामह ब्रह्मा ने तब स्वयं उन मुनीशों से कहा:",
+   "en": "When those lords of sages said this, Brahma, grandfather of all the worlds, himself spoke to them:"
+  },
+  {
+   "n": 32,
+   "sa": "आराध्य गिरिजां देवीं प्रार्थयन्तु सुराः शिवाम् ।\nयोनिरूपा भवेच्चेद्वै तदा तत्स्थिरतां व्रजेत् ॥",
+   "hi": "देवता गिरिजा देवी शिवा की आराधना करके प्रार्थना करें; यदि वे योनि-रूप हो जाएँ तो वह (लिंग) स्थिर हो जाएगा।",
+   "en": "Let the gods worship the goddess Girija, Shiva, and pray to her; if she takes the form of the yoni, the base, the linga will come to rest.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 33,
+   "sa": "तद्विधिं प्रवदाम्यद्य सर्वे श‍ृणुत सत्तमाः ।\nतामेव कुरुत प्रेम्णा प्रसन्ना सा भविष्यति ॥",
+   "hi": "हे सज्जनो, उसकी विधि मैं आज बताता हूँ, सब सुनिए; प्रेम से वही कीजिए, वे प्रसन्न होंगी।",
+   "en": "Good sirs, I will tell you today how it is to be done; all of you listen; do it with love, and she will be pleased."
+  },
+  {
+   "n": 34,
+   "sa": "कुम्भमेकं च संस्थाप्य कृत्वाष्टदलमुत्तमम् ।\nदूर्वायवाङ्कुरैस्तीर्थोदकमापूरयेत्ततः ॥",
+   "hi": "एक कलश स्थापित करके, उत्तम अष्टदल (कमल) बनाकर, दूर्वा और जौ के अंकुरों सहित उसे तीर्थ-जल से भरें।",
+   "en": "Set up a water pot on a fine eight-petalled lotus design and fill it with water from holy places, with durva grass and barley shoots."
+  },
+  {
+   "n": 35,
+   "sa": "वेदमन्त्रैस्ततस्तं वै कुम्भं चैवाभिमन्त्रयेत् ।\nश्रुत्युक्तविधिना तस्य पूजां कृत्वा शिवं स्मरन् ॥",
+   "hi": "फिर वेद-मंत्रों से उस कलश को अभिमंत्रित करें; श्रुति में कहे विधान से शिव का स्मरण करते हुए उसकी पूजा करें।",
+   "en": "Then consecrate that pot with Vedic mantras, and worship it by the rite given in scripture, remembering Shiva."
+  },
+  {
+   "n": 36,
+   "sa": "तल्लिङ्गं तज्जलेनाभिषेचयेत्परमर्षयः ।\nशतरुद्रियमन्त्रैस्तु प्रोक्षितं शान्तिमाप्नुयात् ॥",
+   "hi": "हे परम ऋषियो, उस जल से उस लिंग का अभिषेक करें; शतरुद्रिय मंत्रों से छिड़का गया वह शांत हो जाएगा।",
+   "en": "Great seers, bathe that linga with that water; sprinkled with the Shatarudriya mantras, it will grow calm."
+  },
+  {
+   "n": 37,
+   "sa": "गिरिजायोनिरूपं च बाणं स्थाप्य शुभं पुनः ।\nतत्र लिङ्गं च तत्स्थाप्यं पुनश्चैवाभिमन्त्रयेत् ॥",
+   "hi": "फिर गिरिजा के योनि-रूप शुभ बाण (पीठ) को स्थापित करके उस पर वह लिंग स्थापित करें और फिर अभिमंत्रित करें।",
+   "en": "Then install the auspicious base in the form of Girija's yoni, set the linga upon it, and consecrate it again."
+  },
+  {
+   "n": 38,
+   "sa": "सुगन्धैश्चन्दनैश्चैव पुष्पधूपादिभिस्तथा ।\nनैवेद्यादिकपूजाभिस्तोषयेत्परमेश्वरम् ॥",
+   "hi": "सुगंधित चंदन, पुष्प, धूप आदि और नैवेद्य आदि पूजाओं से परमेश्वर को संतुष्ट करें।",
+   "en": "Please the Supreme Lord with fragrant sandal, flowers, incense and the like, and with food offerings and other worship."
+  },
+  {
+   "n": 39,
+   "sa": "प्रणिपातैः स्तवैः पुण्यैर्वाद्यैर्गानैस्तथा पुनः ।\nततः स्वस्त्ययनं कृत्वा जयेति व्याहरेत्तथा ॥",
+   "hi": "फिर प्रणाम, पवित्र स्तुतियों, वाद्यों और गीतों से (पूजा करें); फिर स्वस्त्ययन करके \"जय\" बोलें:",
+   "en": "Then worship him with prostrations, holy hymns, music and song; then recite the blessing for welfare and call out \"Victory\":"
+  },
+  {
+   "n": 40,
+   "sa": "प्रसन्नो भव देवेश जगदाह्लादकारक ।\nकर्ता पालयिता त्वं च संहर्ता त्वं निरक्षरः ॥",
+   "hi": "हे देवेश, हे जगत को आनंद देने वाले, प्रसन्न होइए; आप कर्ता, पालक और संहर्ता हैं, आप अविनाशी हैं।",
+   "en": "Lord of the gods, giver of joy to the world, be gracious; you are the creator, the preserver and the destroyer, you are imperishable."
+  },
+  {
+   "n": 41,
+   "sa": "जगदादिर्जगद्योनिर्जगदन्तर्गतोऽपि च ।\nशान्तो भव महेशान सर्वांल्लोकांश्च पालय ॥",
+   "hi": "आप जगत के आदि, जगत के कारण और जगत के भीतर भी स्थित हैं; हे महेशान, शांत होइए और सब लोकों का पालन कीजिए।",
+   "en": "You are the beginning of the world, its source, and you dwell within it too; great Lord, be calm and protect all the worlds."
+  },
+  {
+   "n": 42,
+   "sa": "एवं कृते विधौ स्वास्थ्यं भविष्यति न संशयः ।\nविकारो न त्रिलोकेऽस्मिन्भविष्यति सुखं सदा ॥",
+   "hi": "यह विधि करने पर निःसंदेह शांति होगी; इन तीनों लोकों में कोई विकार नहीं होगा और सदा सुख रहेगा।",
+   "en": "When this rite is done, peace will surely come; there will be no disturbance in these three worlds, and there will always be happiness."
+  },
+  {
+   "n": 43,
+   "sa": "इत्युक्तास्ते द्विजा देवाः प्रणिपत्य पितामहम् ।\nशिवं तं शरणं प्राप्ताः सर्वलोकसुखेप्सया ॥",
+   "hi": "ऐसा कहे जाने पर वे ब्राह्मण और देवता पितामह को प्रणाम करके सब लोकों के सुख की इच्छा से उन शिव की शरण गए।",
+   "en": "Told this, the Brahmins and the gods bowed to the Grandfather and, wishing for the happiness of all the worlds, took refuge in Shiva.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 44,
+   "sa": "पूजितः परया भक्त्या प्रार्थितः शङ्करस्तदा ।\nसुप्रसन्नस्ततो भूत्वा तानुवाच महेश्वरः ॥",
+   "hi": "परम भक्ति से पूजित और प्रार्थना किए गए महेश्वर शंकर तब अत्यंत प्रसन्न होकर उनसे बोले:",
+   "en": "Worshipped and entreated with the highest devotion, Shankara, Maheshvara, was greatly pleased and said to them:"
+  },
+  {
+   "n": 45,
+   "sa": "हे देवा ऋषयः सर्वे मद्वचः श‍ृणुतादरात् ।\nयोनिरूपेण मल्लिङ्गं धृतं चेत्स्यात्तदा सुखम् ॥",
+   "hi": "हे देवताओ, हे सब ऋषियो, आदर से मेरा वचन सुनो: यदि योनि-रूप से मेरा लिंग धारण किया जाए तो सुख होगा।",
+   "en": "Gods and all you seers, hear my words with care: if my linga is held by the yoni, all will be well.",
+   "speaker_sa": "महेश्वर उवाच",
+   "speaker_hi": "महेश्वर ने कहा",
+   "speaker_en": "Maheshvara said"
+  },
+  {
+   "n": 46,
+   "sa": "पार्वतीं च विना नान्या लिङ्गं धारयितुं क्षमा ।\nतया धृतं च मल्लिङ्गं द्रुतं शान्तिं गमिष्यति ॥",
+   "hi": "पार्वती के सिवा और कोई लिंग धारण करने में समर्थ नहीं; उनके द्वारा धारण किया गया मेरा लिंग शीघ्र शांत हो जाएगा।",
+   "en": "No one but Parvati can hold the linga; held by her, my linga will quickly grow calm."
+  },
+  {
+   "n": 47,
+   "sa": "तच्छ्रुत्वा ऋषिभिर्देवैः सुप्रसन्नैर्मुनीश्वराः ।\nगृहीत्वा चैव ब्रह्माणं गिरिजा प्रार्थिता तदा ॥",
+   "hi": "हे मुनीश्वरो, यह सुनकर अत्यंत प्रसन्न ऋषियों और देवताओं ने ब्रह्मा को साथ लेकर तब गिरिजा से प्रार्थना की।",
+   "en": "Lords of sages, hearing this, the seers and gods, greatly pleased, took Brahma with them and prayed to Girija.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 48,
+   "sa": "प्रसन्नां गिरिजां कृत्वा वृषभध्वजमेव च ।\nपूर्वोक्तं च विधिं कृत्वा स्थापितं लिङ्गमुत्तमम् ॥",
+   "hi": "गिरिजा और वृषभध्वज (शिव) को प्रसन्न करके, पहले कही विधि करके उन्होंने उत्तम लिंग की स्थापना की।",
+   "en": "Having pleased Girija and the bull-bannered Lord, and performed the rite described before, they installed the excellent linga."
+  },
+  {
+   "n": 49,
+   "sa": "मन्त्रोक्तेन विधानेन देवाश्च ऋषयस्तथा ।\nचक्रुः प्रसन्नां गिरिजां शिवं च धर्महेतवे ॥",
+   "hi": "मंत्रों में कहे विधान से देवताओं और ऋषियों ने धर्म के लिए गिरिजा और शिव को प्रसन्न किया।",
+   "en": "By the rite laid down in the mantras, the gods and seers pleased Girija and Shiva for the sake of dharma."
+  },
+  {
+   "n": 50,
+   "sa": "समानर्चुर्विशेषेण सर्वे देवर्षयः शिवम् ।\nब्रह्मा विष्णुः परे चैव त्रैलोक्यं सचराचरम् ॥",
+   "hi": "सब देवताओं और ऋषियों ने, ब्रह्मा, विष्णु और अन्य ने, और चर-अचर सहित तीनों लोकों ने विशेष रूप से शिव की पूजा की।",
+   "en": "All the gods and seers, Brahma, Vishnu and the rest, and the three worlds with all that moves and does not move, worshipped Shiva in a special way."
+  },
+  {
+   "n": 51,
+   "sa": "सुप्रसन्नः शिवो जातः शिवा च जगदम्बिका ।\nधृतं तया च तल्लिङ्गं तेन रूपेण वै तदा ॥",
+   "hi": "शिव अत्यंत प्रसन्न हुए और जगदंबा शिवा भी; तब उन्होंने उसी रूप से वह लिंग धारण किया।",
+   "en": "Shiva was greatly pleased, and so was Shiva, the Mother of the world; then she held that linga in that very form."
+  },
+  {
+   "n": 52,
+   "sa": "लोकानां स्थापिते लिङ्गे कल्याणं चाभवत्तदा ।\nप्रसिद्धं चैव तल्लिङ्गं त्रिलोक्यामभवद् द्विजाः ॥",
+   "hi": "हे द्विजो, लिंग के स्थापित होने पर तब लोकों का कल्याण हुआ, और वह लिंग तीनों लोकों में प्रसिद्ध हुआ।",
+   "en": "Brahmins, once the linga was installed, the worlds knew welfare again, and that linga became famous in the three worlds."
+  },
+  {
+   "n": 53,
+   "sa": "हाटकेशमिति ख्यातं तच्छिवाशिवमित्यपि ।\nपूजनात्तस्य लोकानां सुखं भवति सर्वथा ॥",
+   "hi": "वह हाटकेश नाम से विख्यात हुआ, और शिवाशिव भी (कहलाया); उसकी पूजा से लोगों को सब प्रकार सुख होता है।",
+   "en": "It became famed as Hatakesha, and was also called Shivashiva; by worshipping it people gain happiness in every way."
+  },
+  {
+   "n": 54,
+   "sa": "इह सर्वसमृद्धिः स्यान्नानासुखवहाधिका ।\nपरत्र परमा मुक्तिर्नात्र कार्या विचारणा ॥",
+   "hi": "यहाँ नाना सुख देने वाली सब समृद्धि होती है और परलोक में परम मुक्ति; इसमें विचार की आवश्यकता नहीं।",
+   "en": "Here comes every kind of prosperity bringing many joys, and hereafter the highest liberation; there is no doubt of it."
+  }
+ ],
+ "notes": [],
+ "folds": []
+}

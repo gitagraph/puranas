@@ -1,0 +1,435 @@
+{
+ "chapter": 14,
+ "title_sa": "सोमनाथज्योतिर्लिङ्गोत्पत्तिवर्णनम्",
+ "title_hi": "सोमनाथ ज्योतिर्लिंग की उत्पत्ति",
+ "title_en": "The Origin of the Somanatha Jyotirlinga",
+ "summary_hi": "दक्ष अपनी अश्विनी आदि सत्ताईस कन्याएँ चंद्रमा को ब्याहते हैं; चंद्रमा केवल रोहिणी से प्रेम करते हैं। दक्ष के समझाने पर भी न मानने से दक्ष उन्हें क्षय-रोग का शाप देते हैं। देवता ब्रह्मा के पास जाते हैं; ब्रह्मा चंद्रमा के पुराने दुराचार (तारा-हरण) की याद दिलाकर उन्हें प्रभास में मृत्युंजय विधि से शिव की आराधना करने को कहते हैं। छह महीने के तप और दस करोड़ मृत्युंजय-जप से प्रसन्न शिव वर देते हैं कि चंद्रमा की कला एक पक्ष में घटेगी और दूसरे में बढ़ेगी। देवताओं की प्रार्थना पर शिव वहाँ सोमेश्वर नाम से स्थित होते हैं; चंद्रकुंड में स्नान रोग और पाप मिटाता है।",
+ "summary_en": "Daksha gives his twenty-seven daughters, Ashvini and the rest, in marriage to the Moon; the Moon loves only Rohini. When he ignores Daksha's pleas, Daksha curses him with a wasting disease. The gods go to Brahma; reminding them of the Moon's past misdeeds, the abduction of Tara, Brahma tells them to have the Moon worship Shiva at Prabhasa by the Mrityunjaya rite. Pleased by six months of penance and a hundred million repetitions of the Mrityunjaya mantra, Shiva grants that the Moon will wane for one fortnight and wax for the next. At the gods' prayer Shiva stays there as Someshvara; bathing in the Chandrakunda removes disease and sin.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "ज्योतिषां चैव लिङ्गानां माहात्म्यं कथयाधुना ।\nउत्पत्तिं च तथा तेषां ब्रूहि सर्वं यथाश्रुतम् ॥",
+   "hi": "अब ज्योतिर्लिंगों की महिमा कहिए, और जैसा सुना है वैसा उनकी उत्पत्ति भी सब बताइए।",
+   "en": "Now tell us the glory of the jyotirlingas, and tell us all about their origin as you have heard it.",
+   "speaker_sa": "ऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The seers said"
+  },
+  {
+   "n": 2,
+   "sa": "श‍ृण्वन्तु विप्रा वक्ष्यामि तन्माहात्म्यं जनिं तथा ।\nसङ्क्षेपतो यथाबुद्धि सद्गुरोश्च मया श्रुतम् ॥",
+   "hi": "हे विप्रो, सुनिए; मैंने अपने सद्गुरु से जैसा सुना है, उनकी वह महिमा और उत्पत्ति अपनी बुद्धि के अनुसार संक्षेप में कहूँगा।",
+   "en": "Listen, Brahmins; as best I can, I will tell briefly their glory and origin as I heard them from my true teacher.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 3,
+   "sa": "एतेषां चैव माहात्म्यं वक्तुं वर्षशतैरपि ।\nशक्यते न मुनिश्रेष्ठास्तथापि कथयामि वः ॥",
+   "hi": "हे मुनिश्रेष्ठो, इनकी महिमा सैकड़ों वर्षों में भी नहीं कही जा सकती; फिर भी आपसे कहता हूँ।",
+   "en": "Best of sages, their glory could not be told even in hundreds of years; still, I will tell you."
+  },
+  {
+   "n": 4,
+   "sa": "सोमनाथश्च तेषां वै प्रथमः परिकीर्तितः ।\nतन्माहात्म्यं श‍ृणु मुने प्रथमं सावधानतः ॥",
+   "hi": "उनमें सोमनाथ पहले कहे गए हैं; हे मुनि, पहले उनकी महिमा सावधानी से सुनो।",
+   "en": "Among them Somanatha is named first; sage, hear his glory first, with care."
+  },
+  {
+   "n": 5,
+   "sa": "सप्तविंशन्मिताः कन्या दक्षेण च महात्मना ।\nतेन चन्द्रमसे दत्ता अश्विन्याद्या मुनीश्वराः ॥",
+   "hi": "हे मुनीश्वरो, महात्मा दक्ष ने अश्विनी आदि सत्ताईस कन्याएँ चंद्रमा को दीं।",
+   "en": "Lords of sages, the great-souled Daksha gave twenty-seven daughters, beginning with Ashvini, to the Moon."
+  },
+  {
+   "n": 6,
+   "sa": "चन्द्रं च स्वामिनं प्राप्य शोभमाना विशेषतः ।\nचन्द्रोऽपि चैव ताः प्राप्य शोभते स्म निरन्तरम् ॥",
+   "hi": "चंद्रमा को स्वामी पाकर वे विशेष रूप से शोभित हुईं, और चंद्रमा भी उन्हें पाकर निरंतर शोभित हुए।",
+   "en": "Having the Moon as their husband, they shone especially bright, and the Moon too, having them, shone ever more."
+  },
+  {
+   "n": 7,
+   "sa": "हेम्ना चैव मणिर्भाति मणिना हेम चैव हि ।\nएवं च समये तस्य यज्जातं श्रूयतामिति ॥",
+   "hi": "सोने से मणि शोभती है और मणि से सोना; इस प्रकार उस समय जो हुआ, उसे सुनिए।",
+   "en": "A gem shines with gold, and gold with a gem; now hear what happened at that time."
+  },
+  {
+   "n": 8,
+   "sa": "सर्वास्वपि च पत्नीषु रोहिणी नाम या स्मृता ।\nयथैका सा प्रिया चासीत्तथान्या न कदाचन ॥",
+   "hi": "सब पत्नियों में जो रोहिणी नाम की थीं, वे जैसी प्रिय थीं, वैसी दूसरी कभी नहीं थीं।",
+   "en": "Among all his wives, the one named Rohini was so dear to him as no other ever was."
+  },
+  {
+   "n": 9,
+   "sa": "अन्याश्च दुःखमापन्नाः पितरं शरणं ययुः ।\nगत्वा तस्मै च यद्दुःखं तथा ताभिर्निवेदितम् ॥",
+   "hi": "दूसरी (पत्नियाँ) दुःखी होकर पिता की शरण में गईं, और जाकर उन्होंने जो दुःख था, वह उनसे निवेदन किया।",
+   "en": "The others, grieving, went to their father for refuge and told him of their sorrow."
+  },
+  {
+   "n": 10,
+   "sa": "दक्षः स च तथा श्रुत्वा दुःखं च प्राप्तावांस्तदा ।\nसमागत्य द्विजाश्चन्द्रं शान्त्यावोचद् वचस्तदा ॥",
+   "hi": "हे द्विजो, यह सुनकर दक्ष दुःखी हुए, और चंद्रमा के पास आकर शांति से बोले:",
+   "en": "Brahmins, hearing this, Daksha was distressed; he came to the Moon and spoke calmly:"
+  },
+  {
+   "n": 11,
+   "sa": "विमले च कुले त्वं हि समुत्पन्नः कलानिधे ।\nआश्रितेषु च सर्वेषु न्यूनाधिक्यं कथं तव ॥",
+   "hi": "हे कलानिधि, तुम निर्मल कुल में उत्पन्न हुए हो; अपने आश्रितों में तुम्हारा यह कम-ज़्यादा (व्यवहार) कैसे?",
+   "en": "Treasury of digits, you were born into a pure family; how can you favour some of those who depend on you more than others?",
+   "speaker_sa": "दक्ष उवाच",
+   "speaker_hi": "दक्ष ने कहा",
+   "speaker_en": "Daksha said"
+  },
+  {
+   "n": 12,
+   "sa": "कृतं चेत्तत्कृतं तच्च न कर्तव्यं त्वया पुनः ।\nवर्तनं विषमत्वेन नरकप्रदमीरितम् ॥",
+   "hi": "जो किया सो किया, फिर तुम्हें ऐसा नहीं करना चाहिए; विषमता से व्यवहार नरक देने वाला कहा गया है।",
+   "en": "What is done is done, but you must not do it again; treating people unequally is said to lead to hell."
+  },
+  {
+   "n": 13,
+   "sa": "दक्षश्चैवं च सम्प्रार्थ्य चन्द्रं जामातरं स्वयम् ।\nजगाम मन्दिरं स्वं वै निश्चयं परमं गतः ॥",
+   "hi": "इस प्रकार अपने दामाद चंद्रमा से स्वयं प्रार्थना करके, पूरा भरोसा करके दक्ष अपने घर चले गए।",
+   "en": "Having pleaded thus with the Moon, his son-in-law, and feeling quite sure of him, Daksha went home.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 14,
+   "sa": "चन्द्रोऽपि वचनं तस्य न चकार विमोहितः ।\nशिवमायाप्रभावेण यया सम्मोहितं जगत् ॥",
+   "hi": "पर मोहित चंद्रमा ने उनका वचन नहीं माना, शिव की माया के प्रभाव से, जिससे सारा जगत मोहित है।",
+   "en": "But the Moon, deluded, did not do as he said, through the power of Shiva's maya, which deludes the whole world."
+  },
+  {
+   "n": 15,
+   "sa": "शुभं भावि यदा यस्य शुभं भवति तस्य वै ।\nअशुभं च यदा भावि कथं तस्य शुभं भवेत् ॥",
+   "hi": "जिसका भविष्य शुभ होता है, उसका शुभ ही होता है; जिसका भविष्य अशुभ हो, उसका शुभ कैसे हो?",
+   "en": "When good is destined for someone, good comes to him; when ill is destined, how could good come?"
+  },
+  {
+   "n": 16,
+   "sa": "चन्द्रोऽपि बलवद्भाविवशान्मेने न तद्वचः ।\nरोहिण्यां च समासक्तो नान्यां मेने कदाचन ॥",
+   "hi": "प्रबल भवितव्यता के वश चंद्रमा ने भी उनकी बात नहीं मानी; रोहिणी में आसक्त होकर उन्होंने कभी दूसरी को नहीं माना।",
+   "en": "Under the sway of a powerful fate, the Moon ignored his words; attached to Rohini, he never paid regard to any other."
+  },
+  {
+   "n": 17,
+   "sa": "तच्छ्रुत्वा पुनरागत्य स्वयं दुःखसमन्वितः ।\nप्रार्थयामास चन्द्रं स दक्षो दक्षः सुनीतितः ॥",
+   "hi": "यह सुनकर दुःख से भरे नीतिज्ञ, कुशल दक्ष स्वयं फिर आए और चंद्रमा से कहा:",
+   "en": "Hearing of this, Daksha, wise in conduct and capable, came again himself, full of sorrow, and said to the Moon:"
+  },
+  {
+   "n": 18,
+   "sa": "श्रूयतां चन्द्र यत्पूर्वं प्रार्थितो बहुधा मया ।\nन मानितं त्वया यस्मात्तस्मात्त्वं च क्षयी भव ॥",
+   "hi": "हे चंद्र, सुनो; पहले मैंने तुमसे बहुत प्रकार प्रार्थना की, पर तुमने नहीं माना, इसलिए तुम क्षयी (क्षय-रोगी) हो जाओ।",
+   "en": "Listen, Moon; I pleaded with you many times before, but you did not listen, so you shall waste away.",
+   "speaker_sa": "दक्ष उवाच",
+   "speaker_hi": "दक्ष ने कहा",
+   "speaker_en": "Daksha said"
+  },
+  {
+   "n": 19,
+   "sa": "इत्युक्ते तेन चन्द्रो वै क्षयी जातः क्षणादिह ।\nहाहाकारो महानासीत्तदेन्दौ क्षीणतां गते ॥",
+   "hi": "उनके ऐसा कहते ही चंद्रमा क्षण भर में क्षयी हो गए; चंद्रमा के क्षीण होने पर बड़ा हाहाकार मच गया।",
+   "en": "As soon as he said this, the Moon began to waste away; as the Moon dwindled, a great cry of distress went up.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 20,
+   "sa": "देवर्षयस्तदा सर्वे किं कार्यं हा कथं भवेत् ।\nइति दुःखं समापन्ना विह्वला ह्यभवन्मुने ॥",
+   "hi": "हे मुनि, तब सब देवता और ऋषि \"क्या करें, हाय कैसे होगा\" ऐसे दुःख में पड़कर व्याकुल हो गए।",
+   "en": "Sage, then all the gods and seers, crying \"What shall we do, how will this end?\", fell into sorrow and were deeply troubled."
+  },
+  {
+   "n": 21,
+   "sa": "विज्ञापिताश्च चन्द्रेण सर्वे शक्रादयः सुराः ।\nऋषयश्च वसिष्ठाद्या ब्रह्माणं शरणं ययुः ॥",
+   "hi": "चंद्रमा द्वारा बताए जाने पर इंद्र आदि सब देवता और वसिष्ठ आदि ऋषि ब्रह्मा की शरण गए।",
+   "en": "Told of it by the Moon, Indra and all the gods, and Vasishtha and the other seers, went to Brahma for refuge."
+  },
+  {
+   "n": 22,
+   "sa": "गत्वापि तु तदा प्रोचुस्तद् वृत्तं निखिलं मुने ।\nब्रह्मणे ऋषयो देवा नत्वा नुत्वातिविह्वलाः ॥",
+   "hi": "हे मुनि, जाकर अत्यंत व्याकुल ऋषियों और देवताओं ने ब्रह्मा को प्रणाम और स्तुति करके वह सारा वृत्तांत कहा।",
+   "en": "Sage, going there, the seers and gods, deeply troubled, bowed to Brahma, praised him and told him the whole story."
+  },
+  {
+   "n": 23,
+   "sa": "ब्रह्मापि तद्वचः श्रुत्वा विस्मयं परमं ययौ ।\nशिवमायां सुप्रशस्य श्रावयंस्तानुवाच ह ॥",
+   "hi": "उनकी बात सुनकर ब्रह्मा भी परम विस्मित हुए, और शिव की माया की प्रशंसा करते हुए उन्हें सुनाकर बोले:",
+   "en": "Hearing them, Brahma too was greatly amazed, and, praising Shiva's maya, he said to them:"
+  },
+  {
+   "n": 24,
+   "sa": "अहो कष्टं महज्जातं सर्वलोकस्य दुःखदम् ।\nचन्द्रस्तु सर्वदा दुष्टो दक्षश्च शप्तवानमुम् ॥",
+   "hi": "अहो, सब लोकों को दुःख देने वाला बड़ा कष्ट आ पड़ा; चंद्रमा सदा से दुष्ट है, और दक्ष ने उसे शाप दिया है।",
+   "en": "Alas, a great calamity has come about, bringing sorrow to all the worlds; the Moon has always been wicked, and now Daksha has cursed him.",
+   "speaker_sa": "ब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 25,
+   "sa": "सर्वं दुष्टेन चन्द्रेण कृतं कर्माप्यनेकशः ।\nश्रूयतामृषयो देवाश्चन्द्रकृत्यं पुरातनम् ॥",
+   "hi": "दुष्ट चंद्रमा ने अनेक बार बहुत-से (बुरे) कर्म किए हैं; हे ऋषियो और देवताओ, चंद्रमा का पुराना कृत्य सुनिए।",
+   "en": "The wicked Moon has done many bad deeds many times; seers and gods, hear what the Moon did long ago."
+  },
+  {
+   "n": 26,
+   "sa": "बृहस्पतेर्गृहं गत्वा तारा दुष्टेन वै हृता ।\nतस्य भार्या पुनश्चैव स दैत्यान्समुपस्थितः ॥",
+   "hi": "बृहस्पति के घर जाकर उस दुष्ट ने उनकी पत्नी तारा का हरण किया, और फिर वह दैत्यों के पास जा पहुँचा।",
+   "en": "He went to Brihaspati's house and carried off his wife Tara, and then he went over to the demons."
+  },
+  {
+   "n": 27,
+   "sa": "समाश्रितस्तदा दैत्यान्युद्धं देवैश्चकार ह ।\nमयात्रिणा निषिद्धश्च तस्मै तारां ददौ शशी ॥",
+   "hi": "तब दैत्यों का आश्रय लेकर उसने देवताओं से युद्ध किया; मेरे और अत्रि के रोकने पर चंद्रमा ने तारा (बृहस्पति को) लौटा दी।",
+   "en": "Then, sheltered by the demons, he fought the gods; when Atri and I forbade him, the Moon gave Tara back."
+  },
+  {
+   "n": 28,
+   "sa": "तां च गर्भवतीं दृष्ट्वा न गृह्णामीति सोऽब्रवीत् ।\nअस्माभिर्वारितो जीवः कृच्छ्राज्जग्राह तां तदा ॥",
+   "hi": "उसे गर्भवती देखकर (बृहस्पति ने) कहा: मैं इसे नहीं लूँगा; हमारे समझाने पर जीव (बृहस्पति) ने कठिनाई से उसे स्वीकार किया।",
+   "en": "Seeing her pregnant, Brihaspati said: I will not take her back; at our urging, Brihaspati reluctantly accepted her."
+  },
+  {
+   "n": 29,
+   "sa": "यदि गर्भं जहातीह गृह्णामीत्यब्रवीत्पुनः ।\nगर्भे मया पुनस्तत्र त्याजिते मुनिसत्तमाः ॥",
+   "hi": "फिर उन्होंने कहा: यदि यह यहाँ गर्भ त्याग दे तो लूँगा; हे मुनिश्रेष्ठो, फिर मैंने वहाँ गर्भ त्याग कराया।",
+   "en": "Then he said: I will take her if she gives up the child here; best of sages, I then had the child delivered there."
+  },
+  {
+   "n": 30,
+   "sa": "कस्यायं च पुनर्गर्भः सोमस्येति च साब्रवीत् ।\nपश्चात्तेन गृहीता सा मया च वारितेन वै ॥",
+   "hi": "यह गर्भ किसका है? (पूछने पर) उसने कहा: सोम का। फिर मेरे समझाने पर उन्होंने उसे स्वीकार किया।",
+   "en": "Whose child is this? When asked, she said: Soma's. Afterwards, at my urging, Brihaspati took her back."
+  },
+  {
+   "n": 31,
+   "sa": "एवंविधानि चन्द्रस्य दुश्चरित्राण्यनेकशः ।\nवर्ण्यन्ते किं पुनस्तानि सोऽद्यापि कुरुते कथम् ॥",
+   "hi": "चंद्रमा के ऐसे अनेक दुश्चरित्र वर्णित हैं; उनका क्या कहना, वह आज भी कैसा करता है!",
+   "en": "Many such misdeeds of the Moon are told; what more need be said? Look how he still behaves even today!"
+  },
+  {
+   "n": 32,
+   "sa": "यज्जातं तत् सुसञ्जातं नान्यथा भवति ध्रुवम् ।\nअतः परमुपायं वो वक्ष्यामि श‍ृणुतादरात् ॥",
+   "hi": "जो हुआ, वह होना ही था, वह निश्चय ही अन्यथा नहीं होता; अब मैं तुम्हें उपाय बताता हूँ, आदर से सुनो।",
+   "en": "What has happened had to happen; it surely could not be otherwise; now I will tell you the remedy; listen carefully."
+  },
+  {
+   "n": 33,
+   "sa": "प्रभासके शुभे क्षेत्रे व्रजेश्चन्द्रः सदैवतैः ।\nशिवमाराधयेत्तत्र मृत्युञ्जयविधानतः ॥",
+   "hi": "चंद्रमा देवताओं के साथ शुभ प्रभास क्षेत्र में जाएँ और वहाँ मृत्युंजय विधि से शिव की आराधना करें।",
+   "en": "Let the Moon go with the gods to the holy land of Prabhasa and worship Shiva there by the Mrityunjaya rite."
+  },
+  {
+   "n": 34,
+   "sa": "निधायेशं पुरस्तत्र चन्द्रस्तपतु नित्यशः ।\nप्रसन्नश्च शिवः पश्चादक्षयं तं करिष्यति ॥",
+   "hi": "वहाँ ईश (के लिंग) को सामने स्थापित करके चंद्रमा नित्य तप करें; फिर प्रसन्न होकर शिव उन्हें अक्षय कर देंगे।",
+   "en": "There, setting the Lord's linga before him, let the Moon do penance every day; then Shiva, pleased, will make him free of waning."
+  },
+  {
+   "n": 35,
+   "sa": "इति श्रुत्वा वचस्तस्य ब्रह्मणस्ते सुरर्षयः ।\nसन्निवृत्याययुः सर्वे यत्र दक्षविधू ततः ॥",
+   "hi": "ब्रह्मा का यह वचन सुनकर वे सब देवता और ऋषि लौटकर वहाँ आए जहाँ दक्ष और चंद्रमा थे।",
+   "en": "Hearing Brahma's words, all the gods and seers turned back and came to where Daksha and the Moon were.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 36,
+   "sa": "गृहीत्वा ते ततश्चन्द्रं दक्षं चाश्वास्य निर्जराः ।\nप्रभासे ऋषयश्चक्रुस्तत्र गत्वाखिलाश्च वै ॥",
+   "hi": "फिर देवता चंद्रमा को लेकर और दक्ष को आश्वासन देकर, सब ऋषियों के साथ प्रभास जाकर वहाँ (आराधना) करने लगे।",
+   "en": "Then the gods took the Moon, reassured Daksha, and, going to Prabhasa with all the seers, began the worship there."
+  },
+  {
+   "n": 37,
+   "sa": "आवाह्य तीर्थवर्याणि सरस्वत्यादिकानि च ।\nपार्थिवेन तदा पूजां मृत्युञ्जयविधानतः ॥",
+   "hi": "सरस्वती आदि श्रेष्ठ तीर्थों का आवाहन करके उन्होंने मृत्युंजय विधि से पार्थिव (लिंग) द्वारा पूजा की।",
+   "en": "Invoking the finest tirthas, the Sarasvati and others, they worshipped with an earthen linga by the Mrityunjaya rite."
+  },
+  {
+   "n": 38,
+   "sa": "ते देवाश्च तदा सर्वे ऋषयो निर्मलाशयाः ।\nस्थाप्य चन्द्रं प्रभासे च स्वं स्वं धाम ययुर्मुदा ॥",
+   "hi": "तब वे सब देवता और निर्मल मन वाले ऋषि चंद्रमा को प्रभास में स्थापित करके प्रसन्नता से अपने-अपने धाम गए।",
+   "en": "Then all the gods and the pure-hearted seers left the Moon at Prabhasa and went happily to their own abodes."
+  },
+  {
+   "n": 39,
+   "sa": "चन्द्रेण च तपस्तप्तं षण्मासं च निरन्तरम् ।\nमृत्युञ्जयेन मन्त्रेण पूजितो वृषभध्वजः ॥",
+   "hi": "चंद्रमा ने छह महीने निरंतर तप किया और मृत्युंजय मंत्र से वृषभध्वज की पूजा की।",
+   "en": "The Moon did penance for six months without a break and worshipped the bull-bannered Lord with the Mrityunjaya mantra."
+  },
+  {
+   "n": 40,
+   "sa": "दशकोटिमितं मन्त्रं समावृत्य शशी च तम् ।\nध्यात्वा मृत्युञ्जयं मन्त्रं तस्थौ निश्चलमानसः ॥",
+   "hi": "दस करोड़ बार मंत्र की आवृत्ति करके चंद्रमा मृत्युंजय मंत्र का ध्यान करते हुए अचल मन से स्थित रहे।",
+   "en": "Having repeated the mantra a hundred million times, the Moon stayed meditating on the Mrityunjaya mantra with an unwavering mind."
+  },
+  {
+   "n": 41,
+   "sa": "तं दृष्ट्वा शङ्करो देवः प्रसन्नोऽभूत्ततः प्रभुः ।\nआविर्भूय विधुं प्राह स्वभक्तं भक्तवत्सलः ॥",
+   "hi": "उन्हें देखकर प्रभु शंकर देव प्रसन्न हुए, और प्रकट होकर भक्तवत्सल ने अपने भक्त चंद्रमा से कहा:",
+   "en": "Seeing him, the Lord Shankara was pleased, and, appearing before him, the one tender to devotees said to his devotee the Moon:"
+  },
+  {
+   "n": 42,
+   "sa": "वरं वृणीष्व भद्रं ते मनसा यत्समीप्सितम् ।\nप्रसन्नोऽहं शशिन्सर्वं दास्ये वरमनुत्तमम् ॥",
+   "hi": "तुम्हारा कल्याण हो; मन में जो चाहते हो वह वर माँगो; हे चंद्र, मैं प्रसन्न हूँ, सब उत्तम वर दूँगा।",
+   "en": "Bless you; ask for whatever boon your heart desires; Moon, I am pleased and will give every excellent boon.",
+   "speaker_sa": "शङ्कर उवाच",
+   "speaker_hi": "शंकर ने कहा",
+   "speaker_en": "Shankara said"
+  },
+  {
+   "n": 43,
+   "sa": "यदि प्रसन्नो देवेश किमसाध्यं भवेन्मम ।\nतथापि मे शरीरस्य क्षयं वारय शङ्कर ॥",
+   "hi": "हे देवेश, यदि आप प्रसन्न हैं तो मेरे लिए क्या असाध्य है? फिर भी हे शंकर, मेरे शरीर का क्षय रोकिए।",
+   "en": "Lord of the gods, if you are pleased, what is beyond my reach? Still, Shankara, stop my body from wasting away.",
+   "speaker_sa": "चन्द्र उवाच",
+   "speaker_hi": "चंद्र ने कहा",
+   "speaker_en": "The Moon said"
+  },
+  {
+   "n": 44,
+   "sa": "क्षन्तव्यो मेऽपराधश्च कल्याणं कुरु सर्वदा ।\nइत्युक्ते च तदा तेन शिवो वचनमब्रवीत् ॥",
+   "hi": "मेरा अपराध क्षमा कीजिए और सदा कल्याण कीजिए। उनके ऐसा कहने पर शिव ने यह वचन कहा:",
+   "en": "Forgive my offence and always grant me welfare. When he said this, Shiva replied:"
+  },
+  {
+   "n": 45,
+   "sa": "पक्षे च क्षीयतां चन्द्र कला ते च दिने दिने ।\nपुनश्च वर्धतां पक्षे सा कला च निरन्तरम् ॥",
+   "hi": "हे चंद्र, एक पक्ष में तुम्हारी कला दिन-दिन घटे, और फिर दूसरे पक्ष में वह कला निरंतर बढ़े।",
+   "en": "Moon, in one fortnight let your digits wane day by day, and in the next fortnight let them wax again, without fail.",
+   "speaker_sa": "शिव उवाच",
+   "speaker_hi": "शिव ने कहा",
+   "speaker_en": "Shiva said"
+  },
+  {
+   "n": 46,
+   "sa": "एवं सति तदा देवा हर्षनिर्भरमानसाः ।\nऋषयश्च तथा सर्वे समाजग्मुर्द्रुतं द्विजाः ॥",
+   "hi": "हे द्विजो, ऐसा होने पर तब हर्ष से भरे मन वाले देवता और सब ऋषि शीघ्र वहाँ आए।",
+   "en": "Brahmins, when this came about, the gods, their hearts full of joy, and all the seers quickly came there.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 47,
+   "sa": "आगत्य च तदा सर्वे चन्द्रायाशिषमब्रुवन् ।\nशिवं नत्वा करौ बद्ध्वा प्रार्थयामासुरादरात् ॥",
+   "hi": "आकर सबने चंद्रमा को आशीर्वाद दिया और शिव को प्रणाम करके हाथ जोड़कर आदर से प्रार्थना की:",
+   "en": "Coming there, they all blessed the Moon, and bowing to Shiva with joined hands, they prayed to him with reverence:"
+  },
+  {
+   "n": 48,
+   "sa": "देवदेव महादेव परमेश नमोऽस्तु ते ।\nउमया सहितः शम्भो स्वामिन्नत्र स्थिरो भव ॥",
+   "hi": "हे देवों के देव, हे महादेव, हे परमेश, आपको नमस्कार; हे शम्भु, हे स्वामी, उमा सहित यहाँ स्थिर होइए।",
+   "en": "God of gods, Mahadeva, Supreme Lord, salutations to you; Shambhu, our master, stay here with Uma for ever.",
+   "speaker_sa": "देवाः ऊचुः",
+   "speaker_hi": "देवताओं ने कहा",
+   "speaker_en": "The gods said"
+  },
+  {
+   "n": 49,
+   "sa": "ततश्चन्द्रेण सद्भक्त्या संस्तुतः शङ्करः पुरा ।\nनिराकारश्च साकारः पुनश्चैवाभवत्प्रभुः ॥",
+   "hi": "पहले चंद्रमा द्वारा सच्ची भक्ति से स्तुति किए गए प्रभु शंकर निराकार होते हुए भी फिर साकार हुए।",
+   "en": "Shankara the Lord, earlier praised by the Moon with true devotion, though formless, took on form once more.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 50,
+   "sa": "प्रसन्नश्च स देवानां क्षेत्रमाहात्म्यहेतवे ।\nचन्द्रस्य यशसे तत्र नाम्ना चन्द्रस्य शङ्करः ॥",
+   "hi": "देवताओं पर प्रसन्न होकर, क्षेत्र की महिमा के लिए और चंद्रमा के यश के लिए, शंकर वहाँ चंद्रमा के नाम से,",
+   "en": "Pleased with the gods, for the glory of that holy land and for the Moon's fame, Shankara there, by the Moon's name,"
+  },
+  {
+   "n": 51,
+   "sa": "सोमेश्वरश्च नाम्नासीद्विख्यातो भुवनत्रये ।\nक्षयकुष्ठादिरोगाणां नाशकः पूजनाद् द्विजाः ॥",
+   "hi": "सोमेश्वर नाम से तीनों लोकों में विख्यात हुए; हे द्विजो, पूजा से वे क्षय, कुष्ठ आदि रोगों का नाश करते हैं।",
+   "en": "became famed in the three worlds as Someshvara; Brahmins, worshipped, he destroys diseases such as consumption and leprosy."
+  },
+  {
+   "n": 52,
+   "sa": "धन्योऽयं कृतकृत्योऽयं यन्नाम्ना शङ्करः स्वयम् ।\nस्थितश्च जगतां नाथः पावयञ्जगतीतलम् ॥",
+   "hi": "यह (चंद्रमा) धन्य है, कृतकृत्य है, जिसके नाम से जगत के नाथ शंकर स्वयं पृथ्वी को पवित्र करते हुए स्थित हैं।",
+   "en": "Blessed is the Moon, fulfilled is he, in whose name Shankara himself, Lord of the worlds, abides, purifying the earth."
+  },
+  {
+   "n": 53,
+   "sa": "तत्कुण्डं तैश्च तत्रैव सर्वैर्देवैः प्रतिष्ठितम् ।\nशिवेन ब्रह्मणा तत्र ह्यविभक्तं तु तत्पुनः ॥",
+   "hi": "वहीं उन सब देवताओं ने वह कुंड प्रतिष्ठित किया; वहाँ शिव और ब्रह्मा (के सान्निध्य) से वह फिर अविभक्त (पवित्र) हुआ।",
+   "en": "There too all the gods established that pool; there, through the presence of Shiva and Brahma, it remained undivided in holiness."
+  },
+  {
+   "n": 54,
+   "sa": "चन्द्रकुण्डं प्रसिद्धं च पृथिव्यां पापनाशनम् ।\nतत्र स्नाति नरो यः स सर्वैः पापैः प्रमुच्यते ॥",
+   "hi": "पृथ्वी पर पापों का नाश करने वाला चंद्रकुंड प्रसिद्ध है; जो मनुष्य वहाँ स्नान करता है, वह सब पापों से छूट जाता है।",
+   "en": "The Chandrakunda, destroyer of sins, is famous on earth; whoever bathes there is freed from all sins."
+  },
+  {
+   "n": 55,
+   "sa": "रोगाः सर्वे क्षयाद्याश्च ह्यसाध्या ये भवन्ति वै ।\nते सर्वे च क्षयं यान्ति षण्मासं स्नानमात्रतः ॥",
+   "hi": "क्षय आदि जो भी असाध्य रोग होते हैं, वे सब छह महीने केवल स्नान से नष्ट हो जाते हैं।",
+   "en": "Whatever incurable diseases there are, consumption and the rest, all of them are destroyed by bathing there alone for six months."
+  },
+  {
+   "n": 56,
+   "sa": "प्रभासं च परिक्रम्य पृथिवीक्रमसम्भवम् ।\nफलं प्राप्नोति शुद्धात्मा मृतः स्वर्गे महीयते ॥",
+   "hi": "प्रभास की परिक्रमा करके शुद्ध आत्मा वाला (मनुष्य) पृथ्वी की परिक्रमा का फल पाता है और मरकर स्वर्ग में पूजित होता है।",
+   "en": "Walking round Prabhasa, a pure-hearted person gains the fruit of walking round the whole earth, and after death is honoured in heaven."
+  },
+  {
+   "n": 57,
+   "sa": "सोमलिङ्गं नरो दृष्ट्वा सर्वपापात्प्रमुच्यते ।\nलब्ध्वा फलं मनोऽभीष्टं मृतः स्वर्गं समीहते ॥",
+   "hi": "सोम-लिंग का दर्शन करके मनुष्य सब पापों से छूट जाता है, मनचाहा फल पाकर मरने पर स्वर्ग पाता है।",
+   "en": "Seeing the Soma linga, one is freed from all sins, gains the fruit one desires and after death attains heaven."
+  },
+  {
+   "n": 58,
+   "sa": "यद्यत्फलं समुद्दिश्य कुरुते तीर्थमुत्तमम् ।\nतत्तत्फलमवाप्नोति सर्वथा नात्र संशयः ॥",
+   "hi": "जिस-जिस फल के उद्देश्य से (मनुष्य) उत्तम तीर्थ (यात्रा) करता है, वह-वह फल सब प्रकार पाता है; इसमें संशय नहीं।",
+   "en": "Whatever fruit one seeks in visiting this excellent tirtha, one gains that very fruit in every way; there is no doubt."
+  },
+  {
+   "n": 59,
+   "sa": "इति ते ऋषयो देवाः फलं दृष्ट्वा तथाविधम् ।\nमुदा शिवं नमस्कृत्य गृहीत्वा चन्द्रमक्षयम् ॥",
+   "hi": "इस प्रकार वे ऋषि और देवता ऐसा फल देखकर प्रसन्नता से शिव को नमस्कार करके, अक्षय हुए चंद्रमा को लेकर,",
+   "en": "Seeing such fruit, the seers and gods joyfully bowed to Shiva, took the Moon, now free from waning,"
+  },
+  {
+   "n": 60,
+   "sa": "परिक्रम्य च तत्तीर्थं प्रशंसन्तश्च ते ययुः ।\nचन्द्रश्चापि स्वकीयं च कार्यं चक्रे पुरातनम् ॥",
+   "hi": "उस तीर्थ की परिक्रमा और प्रशंसा करते हुए चले गए; और चंद्रमा भी अपना पुराना कार्य करने लगे।",
+   "en": "walked round that tirtha praising it, and went away; and the Moon too took up his former work."
+  },
+  {
+   "n": 61,
+   "sa": "इति सर्वः समाख्यातः सोमेशस्य समुद्भवः ।\nएवं सोमेश्वरं लिङ्गं समुत्पन्नं मुनीश्वराः ॥",
+   "hi": "इस प्रकार सोमेश की उत्पत्ति पूरी कही गई; हे मुनीश्वरो, इस प्रकार सोमेश्वर लिंग उत्पन्न हुआ।",
+   "en": "Thus the whole origin of Somesha has been told; lords of sages, this is how the Someshvara linga came to be."
+  },
+  {
+   "n": 62,
+   "sa": "यः श‍ृणोति तदुत्पत्तिं श्रावयेद्वा परान्नरः ।\nसर्वान्कामानवाप्नोति सर्वपापैः प्रमुच्यते ॥",
+   "hi": "जो मनुष्य उसकी उत्पत्ति सुनता है या दूसरों को सुनाता है, वह सब कामनाएँ पाता है और सब पापों से छूट जाता है।",
+   "en": "Whoever hears of its origin or tells it to others gains every desire and is freed from all sins."
+  }
+ ],
+ "notes": [
+  {
+   "after": 51,
+   "tag": "place",
+   "title_hi": "सोमनाथ मंदिर, प्रभास पाटन",
+   "title_en": "Somnath Temple, Prabhas Patan",
+   "text_hi": "सोमनाथ मंदिर गुजरात के सौराष्ट्र तट पर प्रभास पाटन (वेरावल के पास) में अरब सागर के किनारे है। इतिहास में यह मंदिर कई बार तोड़ा और फिर बनाया गया; वर्तमान मंदिर स्वतंत्रता के बाद बना और 1951 में इसकी प्राण-प्रतिष्ठा हुई। पास ही त्रिवेणी संगम (हिरण, कपिला और सरस्वती नदियाँ) है।",
+   "text_en": "The Somnath temple stands on the Arabian Sea at Prabhas Patan, near Veraval, on the Saurashtra coast of Gujarat. It was destroyed and rebuilt several times in history; the present temple was built after Indian independence and consecrated in 1951. Nearby is the Triveni Sangam, the meeting of the Hiran, Kapila and Sarasvati rivers."
+  }
+ ],
+ "folds": []
+}
