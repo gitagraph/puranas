@@ -89,3 +89,6 @@ html[lang=hi] .note .tag{text-transform:none;letter-spacing:0;font-size:13px}
   font:600 13px var(--ui);display:grid;place-items:center}
 .label a{color:inherit}
 .sub b{color:var(--ink);font-weight:500}
+
+.sub p{margin:0 0 10px}
+.sub p:last-child{margin-bottom:0}

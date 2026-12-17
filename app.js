@@ -63,7 +63,7 @@ async function chapter(kid, n) {
       ${(notesAt[v.n]||[]).map(noteHtml).join('')}`).join('');
   const prev = k.chapters.find(c => c.n === n - 1 && c.ready), next = k.chapters.find(c => c.n === n + 1 && c.ready);
   app.innerHTML = `<div class="crumb"><a href="#/">${esc(T(k,'title'))}</a><span>${L().ch} ${n} / ${k.chapters.length}</span></div>
-    <p class="chnum">${k.num}.${n}</p><h1 class="chtitle">${esc(d.title_sa)}</h1><p class="sub">${esc(T(d,'title'))} — ${esc(T(d,'summary'))}</p>
+    <p class="chnum">${k.num}.${n}</p><h1 class="chtitle">${esc(d.title_sa)}</h1><div class="sub"><p><b>${esc(T(d,'title'))}</b></p>${paras(T(d,'summary')).map(x=>'<p>'+esc(x)+'</p>').join('')}</div>
     ${body}
     <nav class="pager"><span>${prev ? `<a href="#/shiv/${kid}/${n-1}">${L().prev}</a>` : ''}</span><span>${next ? `<a class="next" href="#/shiv/${kid}/${n+1}">${L().next}</a>` : ''}</span></nav>`;
 }
@@ -78,3 +78,5 @@ async function route() {
 }
 window.addEventListener('hashchange', route);
 applyPrefs(); route();
+
+function paras(s,cap=280){const out=[];let cur='';for(const sent of (s||'').trim().split(/(?<=[।.?!])\s+/)){const bits=sent.length>320?sent.split(/(?<=;)\s+/):[sent];for(const b of bits){if(cur&&cur.length+b.length>cap){out.push(cur);cur=b}else cur=(cur+' '+b).trim()}}if(cur)out.push(cur);return out}

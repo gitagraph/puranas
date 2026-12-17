@@ -42,6 +42,18 @@ T = lambda o, k, l: o.get(f"{k}_{l}") or o.get(f"{k}_en") or ""
 pad = lambda n: f"{int(n):02d}"
 
 
+def paras(s, cap=280):
+    out, cur = [], ""
+    for sent in re.split(r"(?<=[।.?!])\s+", (s or "").strip()):
+        bits = re.split(r"(?<=;)\s+", sent) if len(sent) > 320 else [sent]
+        for b in bits:
+            if cur and len(cur) + len(b) > cap:
+                out.append(cur); cur = b
+            else:
+                cur = (cur + " " + b).strip()
+    if cur: out.append(cur)
+    return out
+
 def clip(s, n):
     s = re.sub(r"\s+", " ", str(s or "")).strip()
     return s if len(s) <= n else s[: n - 1].rsplit(" ", 1)[0] + "…"
@@ -185,7 +197,7 @@ def main():
                 cp = rel(lang, P, slug, str(n))
                 body = (f'<div class="crumb"><a href="../">{e(T(k, "title", lang))}</a><span>{L["ch"]} {n} / {len(k["chapters"])}</span></div>'
                         f'<p class="chnum">{k["num"]}.{n}</p><h1 class="chtitle" lang="sa">{e(d.get("title_sa"))}</h1>'
-                        f'<p class="sub"><b>{e(T(d, "title", lang))}</b> — {e(T(d, "summary", lang))}</p>' + "".join(parts) + pager)
+                        f'<div class="sub"><p><b>{e(T(d, "title", lang))}</b></p>' + "".join(f"<p>{e(x)}</p>" for x in paras(T(d, "summary", lang))) + '</div>' + "".join(parts) + pager)
                 ctitle = T(d, "title", lang)
                 title = (f"शिव पुराण {short} अध्याय {n}: {ctitle} | {L['suffix']}" if lang == "hi"
                          else f"Shiv Purana {short} Chapter {n}: {ctitle} | {L['suffix']}")
