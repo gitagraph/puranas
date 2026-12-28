@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "recordType": "site",
+  "id": "ghushmeshwar-verul",
+  "slug": "ghushmeshwar-verul",
+  "name": {
+    "text": {
+      "hi": "घृष्णेश्वर मंदिर, वेरुल",
+      "en": "Grishneshwar Temple, Verul"
+    },
+    "refs": [
+      {
+        "sourceId": "gd",
+        "locator": "Ghrishneshwar Jyotirlinga Temple, Verul • proximity to the Ellora caves"
+      },
+      {
+        "sourceId": "gm",
+        "locator": "Grishneshwar Temple • Verul and the twelfth Jyotirlinga"
+      },
+      {
+        "sourceId": "k33",
+        "locator": "The place today • Grishneshwar, Verul, after 33.50"
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "घुश्मेश्वर",
+        "en": "Ghushmeshwar"
+      },
+      "refs": [
+        {
+          "sourceId": "k33",
+          "locator": "The place today • Grishneshwar, Verul, after 33.50"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "घृष्णेश्वर ज्योतिर्लिंग",
+        "en": "Ghrishneshwar Jyotirlinga"
+      },
+      "refs": [
+        {
+          "sourceId": "gd",
+          "locator": "Ghrishneshwar Jyotirlinga Temple, Verul • proximity to the Ellora caves"
+        }
+      ]
+    }
+  ],
+  "administration": {
+    "country": {
+      "hi": "भारत",
+      "en": "India"
+    },
+    "region": {
+      "hi": "महाराष्ट्र",
+      "en": "Maharashtra"
+    },
+    "district": {
+      "hi": "छत्रपति संभाजीनगर",
+      "en": "Chhatrapati Sambhajinagar"
+    },
+    "locality": {
+      "hi": "वेरुल",
+      "en": "Verul"
+    },
+    "refs": [
+      {
+        "sourceId": "gd",
+        "locator": "Ghrishneshwar Jyotirlinga Temple, Verul • proximity to the Ellora caves"
+      },
+      {
+        "sourceId": "gm",
+        "locator": "Grishneshwar Temple • Verul and the twelfth Jyotirlinga"
+      },
+      {
+        "sourceId": "gd",
+        "locator": "How to Reach • Chhatrapati Sambhajinagar"
+      }
+    ]
+  },
+  "location": {
+    "precision": "site",
+    "lat": 20.0249,
+    "lon": 75.1698,
+    "refs": [
+      {
+        "sourceId": "vmap",
+        "locator": "Latitude and longitude of OSM way 245251348 (20.02492, 75.1698)"
+      }
+    ]
+  },
+  "localTraditions": [
+    {
+      "text": {
+        "hi": "वेरुल में शिव के इस रूप को घृष्णेश्वर कहते हैं। यहाँ रुद्राभिषेक और पंचामृत से पूजा होती है। भक्त महामृत्युंजय मंत्र का जप भी करते हैं।",
+        "en": "At Verul this form of Shiva is known as Grishneshwar. Worship here includes Rudrabhishek and offerings of panchamrit. Devotees also recite the Mahamrityunjaya mantra."
+      },
+      "refs": [
+        {
+          "sourceId": "k33",
+          "locator": "The place today • Grishneshwar, Verul, after 33.50"
+        },
+        {
+          "sourceId": "gm",
+          "locator": "Daily Rituals and Vibrant Festivities"
+        }
+      ]
+    }
+  ],
+  "geography": {
+    "landscape": [
+      {
+        "text": {
+          "hi": "लाल पत्थर के मंदिर का शिखर पाँच मंज़िलों में ऊपर उठता है। शिखर पर देवी-देवताओं की मूर्तियाँ हैं। सभा मंडप के 24 खंभों पर शिव की कथाओं के दृश्य उकेरे गए हैं।",
+          "en": "The red stone temple has a five-tiered tower carved with figures of deities. Scenes from stories of Shiva appear on the 24 pillars of the assembly hall."
+        },
+        "refs": [
+          {
+            "sourceId": "gm",
+            "locator": "Temple architecture • red volcanic rock, shikhara and hall"
+          }
+        ]
+      }
+    ],
+    "waters": [
+      {
+        "text": {
+          "hi": "मंदिर के पास शिवालय कुंड है। यहाँ की परंपरा इसे वही तालाब मानती है जहाँ घुश्मा रोज़ शिवलिंग विसर्जित करती थीं।",
+          "en": "Local tradition identifies the Shivalaya tank near the temple with the pond where Ghushma immersed the lingas each day."
+        },
+        "refs": [
+          {
+            "sourceId": "k33",
+            "locator": "The place today • Grishneshwar, Verul, after 33.50"
+          },
+          {
+            "sourceId": "k32",
+            "locator": "32.45–47",
+            "passage": {
+              "workId": "shiv-purana",
+              "sectionId": "kotirudra-samhita",
+              "chapter": 32,
+              "fromVerse": 45,
+              "toVerse": 47,
+              "links": {
+                "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/32/",
+                "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/32/"
+              }
+            }
+          },
+          {
+            "sourceId": "k33",
+            "locator": "33.45–46",
+            "passage": {
+              "workId": "shiv-purana",
+              "sectionId": "kotirudra-samhita",
+              "chapter": 33,
+              "fromVerse": 45,
+              "toVerse": 46,
+              "links": {
+                "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/33/",
+                "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/33/"
+              }
+            }
+          },
+          {
+            "sourceId": "k33",
+            "locator": "33.50",
+            "passage": {
+              "workId": "shiv-purana",
+              "sectionId": "kotirudra-samhita",
+              "chapter": 33,
+              "fromVerse": 50,
+              "toVerse": 50,
+              "links": {
+                "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/33/",
+                "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/33/"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "hills": [
+      {
+        "text": {
+          "hi": "मंदिर से करीब एक किलोमीटर पर एलोरा की गुफाएँ हैं। यहाँ चरणाद्रि की पहाड़ियों की चट्टानें काटकर बौद्ध, हिन्दू और जैन उपासना स्थल बनाए गए थे।",
+          "en": "The Ellora caves are about a kilometre from the temple. Buddhist, Hindu and Jain places of worship were cut into the rock of the Charanandri hills here."
+        },
+        "refs": [
+          {
+            "sourceId": "gd",
+            "locator": "Ghrishneshwar Jyotirlinga Temple, Verul • proximity to the Ellora caves"
+          },
+          {
+            "sourceId": "gd",
+            "locator": "Ellora Leni • rock-cut structures of the Charanandri hills"
+          }
+        ]
+      }
+    ]
+  },
+  "history": [
+    {
+      "when": {
+        "hi": "16वीं सदी",
+        "en": "16th century"
+      },
+      "precision": "century",
+      "event": {
+        "hi": "महाराष्ट्र पर्यटन के अनुसार मालोजी भोसले ने यहाँ मंदिर का पुनर्निर्माण कराया था।",
+        "en": "Maharashtra Tourism credits Maloji Bhosale with rebuilding the temple in this period."
+      },
+      "refs": [
+        {
+          "sourceId": "gm",
+          "locator": "History of the temple • Maloji Bhosale"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hi": "18वीं सदी",
+        "en": "18th century"
+      },
+      "precision": "century",
+      "event": {
+        "hi": "इंदौर की महारानी अहिल्याबाई होलकर ने मंदिर का जीर्णोद्धार कराया। ज़िला प्रशासन वर्तमान मंदिर को इसी सदी का बताता है।",
+        "en": "Maharani Ahilyabai Holkar of Indore restored the temple. The district account dates the present building to this century."
+      },
+      "refs": [
+        {
+          "sourceId": "gm",
+          "locator": "History of the temple • Ahilyabai Holkar"
+        },
+        {
+          "sourceId": "gd",
+          "locator": "Ghrishneshwar Jyotirlinga Temple, Verul • proximity to the Ellora caves"
+        }
+      ]
+    }
+  ],
+  "visit": [
+    {
+      "topic": "approach",
+      "text": {
+        "hi": "छत्रपति संभाजीनगर से वेरुल तक सड़क से करीब 31 किलोमीटर का सफ़र है। राज्य परिवहन की बस या टैक्सी से आ सकते हैं।",
+        "en": "Verul is about 31 km by road from Chhatrapati Sambhajinagar. State transport buses and taxis serve the route."
+      },
+      "officialUrl": "https://chhatrapatisambhajinagar.maharashtra.gov.in/en/tourist-place/ellora-leni-and-ghrishneshwar-jyotirlinga-temple-verul/",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "gd",
+          "locator": "How to Reach • By Road"
+        }
+      ]
+    },
+    {
+      "topic": "season",
+      "text": {
+        "hi": "महाराष्ट्र पर्यटन अक्तूबर से मार्च के बीच आने की सलाह देता है। इन महीनों में मौसम अपेक्षाकृत ठंडा रहता है।",
+        "en": "Maharashtra Tourism recommends the cooler months from October to March."
+      },
+      "officialUrl": "https://maharashtratourism.gov.in/temple/ghrishneshwar/",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "gm",
+          "locator": "Best Time to Visit"
+        }
+      ]
+    },
+    {
+      "topic": "festival",
+      "text": {
+        "hi": "महाशिवरात्रि पर रात भर जागरण, मंत्र जप और विशेष पूजा होती है।",
+        "en": "Maha Shivaratri brings an all-night vigil, chanting and special worship."
+      },
+      "officialUrl": "https://maharashtratourism.gov.in/temple/ghrishneshwar/",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "gm",
+          "locator": "Daily Rituals and Vibrant Festivities • Mahashivratri"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "verul",
+      "subject": "site",
+      "fileName": "File:Ghrishneshwar Jyotirling.JPG",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Ghrishneshwar_Jyotirling.JPG",
+      "pageRevision": 1272865055,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Ghrishneshwar_Jyotirling.JPG",
+      "fileTimestamp": "2012-09-11T14:42:00Z",
+      "title": "Ghrishneshwar Jyotirling.JPG",
+      "rightsBasis": "CC-BY-SA",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "creators": [
+        {
+          "name": "Pr1delhi"
+        }
+      ],
+      "creditLine": "Ghrishneshwar Jyotirling.JPG — Pr1delhi, Wikimedia Commons, CC BY-SA 3.0",
+      "creditLinks": [
+        "https://commons.wikimedia.org/wiki/File:Ghrishneshwar_Jyotirling.JPG",
+        "https://creativecommons.org/licenses/by-sa/3.0/"
+      ],
+      "changes": {
+        "hi": "मूल फ़ाइल में कोई बदलाव नहीं।",
+        "en": "Original file unchanged."
+      },
+      "alt": {
+        "hi": "वेरुल में लाल पत्थर की दीवारों के ऊपर उभरता घृष्णेश्वर मंदिर का नक्काशीदार शिखर।",
+        "en": "The carved tower of Grishneshwar Temple rises above red stone walls at Verul."
+      },
+      "caption": {
+        "hi": "एलोरा के पास वेरुल का घृष्णेश्वर मंदिर।",
+        "en": "Grishneshwar Temple at Verul near Ellora."
+      },
+      "refs": [
+        {
+          "sourceId": "verul",
+          "locator": "Summary, Licensing and current file history (UTC, minute precision)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    }
+  ],
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "gd",
+      "kind": "government",
+      "title": "Ellora Leni and Ghrishneshwar Jyotirlinga Temple, Verul",
+      "creatorOrPublisher": "Chhatrapati Sambhajinagar District, Maharashtra",
+      "url": "https://chhatrapatisambhajinagar.maharashtra.gov.in/en/tourist-place/ellora-leni-and-ghrishneshwar-jyotirlinga-temple-verul/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "gm",
+      "kind": "government",
+      "title": "Ghrishneshwar",
+      "creatorOrPublisher": "Department of Tourism, Maharashtra",
+      "url": "https://maharashtratourism.gov.in/temple/ghrishneshwar/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k33",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 33",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/33/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "vmap",
+      "kind": "cartography",
+      "title": "Ghrishneshwar Temple • OSM way 245251348",
+      "creatorOrPublisher": "© OpenStreetMap contributors via Mapcarta",
+      "url": "https://mapcarta.com/W245251348",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k32",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 32",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/32/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "verul",
+      "kind": "other",
+      "title": "File:Ghrishneshwar Jyotirling.JPG",
+      "creatorOrPublisher": "Pr1delhi",
+      "url": "https://commons.wikimedia.org/wiki/File:Ghrishneshwar_Jyotirling.JPG",
+      "edition": "Commons oldid 1272865055",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

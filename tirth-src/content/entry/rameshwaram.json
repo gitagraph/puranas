@@ -1,0 +1,524 @@
+{
+  "schemaVersion": 1,
+  "recordType": "entry",
+  "id": "rameshwaram",
+  "slug": "rameshwaram",
+  "name": {
+    "text": {
+      "hi": "रामेश्वरम्",
+      "en": "Rameshwaram"
+    },
+    "sa": "रामेश्वर",
+    "iast": "Rāmeśvara",
+    "refs": [
+      {
+        "sourceId": "rd",
+        "locator": "Ramanathaswamy Temple • Rama’s worship, 22 theerthams and Jyotirlinga"
+      },
+      {
+        "sourceId": "rc",
+        "locator": "Motif • Ramanathaswamy Temple, Rameswaram, Sita and Hanuman"
+      },
+      {
+        "sourceId": "k31",
+        "locator": "31.40",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 31,
+          "fromVerse": 40,
+          "toVerse": 40,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/31/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/31/"
+          }
+        }
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "रामेश्वर",
+        "en": "Rameshvara"
+      },
+      "refs": [
+        {
+          "sourceId": "k31",
+          "locator": "31.40",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 31,
+            "fromVerse": 40,
+            "toVerse": 40,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/31/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/31/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "रामेश",
+        "en": "Ramesha"
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.23",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 23,
+            "toVerse": 23,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "रामनाथस्वामी",
+        "en": "Ramanathaswamy"
+      },
+      "refs": [
+        {
+          "sourceId": "rd",
+          "locator": "Ramanathaswamy Temple • Rama’s worship, 22 theerthams and Jyotirlinga"
+        },
+        {
+          "sourceId": "rc",
+          "locator": "Motif • Ramanathaswamy Temple, Rameswaram, Sita and Hanuman"
+        }
+      ]
+    }
+  ],
+  "kind": "jyotirlinga",
+  "lead": {
+    "text": {
+      "hi": "समुद्र सामने था और पीने का पानी राम के हाथ में। पहला घूँट लेने से पहले ही उन्हें याद आया कि अभी तो शिव के दर्शन नहीं किए। उन्होंने पानी एक ओर रख दिया।",
+      "en": "Rama sat looking out to sea with drinking water in his hands. Just before his first sip, he remembered that he had yet to see Shiva. He set the water aside."
+    },
+    "refs": [
+      {
+        "sourceId": "k31",
+        "locator": "31.9–11",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 31,
+          "fromVerse": 9,
+          "toVerse": 11,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/31/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/31/"
+          }
+        }
+      },
+      {
+        "sourceId": "k31",
+        "locator": "31.14–21",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 31,
+          "fromVerse": 14,
+          "toVerse": 21,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/31/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/31/"
+          }
+        }
+      }
+    ]
+  },
+  "readings": [
+    {
+      "listId": "kotirudra-gitagraph",
+      "position": 11,
+      "sourceName": {
+        "hi": "रामेश",
+        "en": "Ramesha"
+      },
+      "sourceNameSa": "रामेशं",
+      "locationPhraseSa": "सेतुबन्धे",
+      "form": {
+        "hi": "रामेश",
+        "en": "Ramesha"
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.23",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 23,
+            "toVerse": 23,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "listId": "dvadasha-sanskritdocuments",
+      "position": 7,
+      "sourceName": {
+        "hi": "रामेश",
+        "en": "Ramesha"
+      },
+      "sourceNameSa": "रामेशं",
+      "locationPhraseSa": "सेतुबन्धे",
+      "form": {
+        "hi": "रामेश",
+        "en": "Ramesha"
+      },
+      "refs": [
+        {
+          "sourceId": "st",
+          "locator": "2b • सेतुबन्धे तु रामेशं"
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "text": {
+        "hi": "रावण सीता को लंका ले गया था। उनकी खोज में राम किष्किन्धा पहुँचे और सुग्रीव से मित्रता की। चारों दिशाओं में वानर भेजे गए। जब राम को सीता की चूड़ामणि मिली और पता चला कि वे लंका में हैं, तो वे लक्ष्मण, सुग्रीव और वानर सेना के साथ दक्षिण के समुद्र तट पर पहुँचे।",
+        "en": "Ravana had taken Sita to Lanka. Searching for her, Rama reached Kishkindha and made friends with Sugriva. Search parties went out in all four directions. When Rama received Sita’s hair ornament and learned she was in Lanka, he set out for the southern shore with Lakshmana, Sugriva and the monkey army."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k31",
+          "locator": "31.3–10",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 31,
+            "fromVerse": 3,
+            "toVerse": 10,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/31/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/31/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तट पर बैठे राम सोच रहे थे कि सीता से फिर कब भेंट होगी। इतने गहरे समुद्र को पूरी सेना कैसे पार करेगी? उधर लंका तक पहुँचना भी कठिन था। अंगद और उनके साथी राम को ढाढ़स बँधाने लगे।",
+        "en": "Sitting on the shore, Rama wondered when he would see Sita again. How would the whole army cross such deep water? Even the fortress of Lanka would be hard to reach. Angada and his companions tried to comfort him."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k31",
+          "locator": "31.10–13",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 31,
+            "fromVerse": 10,
+            "toVerse": 13,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/31/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/31/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "राम को प्यास लगी। उनके कहने पर वानर दौड़कर मीठा, ठंडा पानी ले आए। पानी पीने ही वाले थे कि शिव का स्मरण हो आया। राम ने पानी रख दिया और मिट्टी के शिवलिंग की पूजा की। उन्होंने पहले शिव का आवाहन किया और फिर विधि से पूजा के सोलह उपचार पूरे किए।",
+        "en": "Rama was thirsty. At his request the monkeys hurried away and brought back cool, sweet water. Just as he was about to drink, he thought of Shiva. Rama put the water down and worshipped an earthen linga, beginning the sixteen acts of worship by inviting Shiva to be present."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k31",
+          "locator": "31.14–23",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 31,
+            "fromVerse": 14,
+            "toVerse": 23,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/31/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/31/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "राम ने शिव से सहायता माँगी। उन्होंने शिव को याद दिलाया कि वे सबको संसार के सागर से पार लगाते हैं। आज राम के सामने समुद्र था और उस पार रावण, जिसे शिव ने ही वर दिया था। रावण भी शिव का भक्त था और राम भी। शिव की सहायता के बिना वे सीता को कैसे वापस लाते?",
+        "en": "Rama asked Shiva for help. He spoke of how Shiva carries people across the ocean of worldly life. Now an ocean lay before him. Ravana too belonged to Shiva and had received a boon from him. Rama was also his servant. How could he bring Sita back without Shiva’s help?"
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k31",
+          "locator": "31.24–29",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 31,
+            "fromVerse": 24,
+            "toVerse": 29,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/31/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/31/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "राम ने बार-बार प्रणाम किया, शंकर की जय पुकारते हुए मंत्र जपा और नृत्य किया। प्रेम में भरकर उन्होंने गाल बजाए। शिव प्रसन्न होकर अपने गणों के साथ ज्योति के रूप में प्रकट हुए। राम ने रावण से युद्ध में विजय माँगी और शिव ने आशीर्वाद दिया।",
+        "en": "Rama bowed again and again, called out in praise of Shankara, recited his mantra and danced. In his joy he puffed out his cheeks to make a sound. Shiva appeared as light, surrounded by his attendants. Rama asked for victory over Ravana, and Shiva granted it."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k31",
+          "locator": "31.30–37",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 31,
+            "fromVerse": 30,
+            "toVerse": 37,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/31/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/31/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "अब राम ने हाथ जोड़कर एक और विनती की कि सबके भले के लिए शिव यहीं रह जाएँ। शिव लिंग रूप में वहीं रहे और रामेश्वर कहलाए। इसके बाद राम ने समुद्र पार किया, रावण को हराया और सीता से फिर मिले।",
+        "en": "Rama folded his hands and asked one more thing. Would Shiva stay here for the good of everyone? Shiva remained in the form of a linga and became known as Rameshvara. Rama then crossed the sea, defeated Ravana and was reunited with Sita."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k31",
+          "locator": "31.38–41",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 31,
+            "fromVerse": 38,
+            "toVerse": 41,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/31/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/31/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "अध्याय के अंत में सूत गंगाजल से रामेश्वर के अभिषेक की बात कहते हैं। उनके अनुसार जो भक्त श्रद्धा से यह अभिषेक करता है, उसे जीते जी मुक्ति मिलती है।",
+        "en": "At the close of the chapter, Suta speaks of pouring water from the Ganga over the linga of Rameshvara. He says that those who do so with devotion attain liberation in this very life."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k31",
+          "locator": "31.42–45",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 31,
+            "fromVerse": 42,
+            "toVerse": 45,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/31/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/31/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "रामेश्वरम् में एक और कथा सुनाई जाती है। इसमें राम रावण से युद्ध के बाद शिव की पूजा करते हैं। हनुमान शिवलिंग लेने गए थे। उनके लौटने में देर हुई तो सीता ने रेत का शिवलिंग बना दिया, ताकि पूजा का मुहूर्त न बीते। हनुमान लौटे तो राम ने उनका लाया शिवलिंग भी स्थापित किया और कहा कि पहले उसी की पूजा हो।",
+        "en": "Another telling at Rameshwaram places the worship after the war. Hanuman had gone to fetch a linga. When he was delayed, Sita shaped one from sand so that Rama could worship at the appointed hour. On Hanuman’s return, Rama installed the linga he had brought and gave it first place in worship."
+      },
+      "basis": "wider-tradition",
+      "refs": [
+        {
+          "sourceId": "rc",
+          "locator": "Motif • Ramanathaswamy Temple, Rameswaram, Sita and Hanuman"
+        }
+      ]
+    }
+  ],
+  "identifications": {
+    "status": "single",
+    "assessment": {
+      "text": {
+        "hi": "ज्योतिर्लिंगों की सूची में सेतुबन्ध पर रामेश का नाम है। अध्याय 31 में राम दक्षिण के समुद्र तट पर पूजा करते हैं। तमिलनाडु में रामेश्वरम् द्वीप पर रामनाथस्वामी मंदिर इसी ज्योतिर्लिंग का तीर्थ माना जाता है।",
+        "en": "The list places Ramesha at Setubandha. Chapter 31 describes Rama worshipping on the southern shore. The shrine identified with this Jyotirlinga is Ramanathaswamy Temple on Rameshwaram island in Tamil Nadu."
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.23",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 23,
+            "toVerse": 23,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "k31",
+          "locator": "31.9–10",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 31,
+            "fromVerse": 9,
+            "toVerse": 10,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/31/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/31/"
+            }
+          }
+        },
+        {
+          "sourceId": "k31",
+          "locator": "31.39–40",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 31,
+            "fromVerse": 39,
+            "toVerse": 40,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/31/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/31/"
+            }
+          }
+        },
+        {
+          "sourceId": "rd",
+          "locator": "Ramanathaswamy Temple • Rama’s worship, 22 theerthams and Jyotirlinga"
+        },
+        {
+          "sourceId": "rh",
+          "locator": "Ramanathaswamy Temple • the island, Rama before the crossing and the third corridor"
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "siteId": "rameshwaram-ramanathaswamy",
+        "basis": "multiple",
+        "explanation": {
+          "hi": "रामनाथपुरम ज़िले के विवरण में रामनाथस्वामी मंदिर को राम की शिवपूजा से जोड़ा गया है और बारह ज्योतिर्लिंगों में गिना गया है।",
+          "en": "The Ramanathapuram district account associates Ramanathaswamy Temple with Rama’s worship of Shiva and counts it among the twelve Jyotirlingas."
+        },
+        "refs": [
+          {
+            "sourceId": "rd",
+            "locator": "Ramanathaswamy Temple • Rama’s worship, 22 theerthams and Jyotirlinga"
+          },
+          {
+            "sourceId": "k31",
+            "locator": "31.39–40",
+            "passage": {
+              "workId": "shiv-purana",
+              "sectionId": "kotirudra-samhita",
+              "chapter": 31,
+              "fromVerse": 39,
+              "toVerse": 40,
+              "links": {
+                "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/31/",
+                "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/31/"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "rd",
+      "kind": "government",
+      "title": "Ramanathaswamy Temple",
+      "creatorOrPublisher": "Ramanathapuram District, Tamil Nadu",
+      "url": "https://ramanathapuram.nic.in/tourist-place/ramanathaswamy-temple/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "rc",
+      "kind": "government",
+      "title": "District Census Handbook, Ramanathapuram, 2011 • Part XII-B",
+      "creatorOrPublisher": "Directorate of Census Operations, Tamil Nadu",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/45392/download/49566/DH_2011_3325_PART_B_DCHB_RAMANATHAPURAM.pdf#page=5",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k31",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 31",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/31/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k1",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 1",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "st",
+      "kind": "hymn",
+      "title": "द्वादशज्योतिर्लिङ्गानि",
+      "creatorOrPublisher": "Sanskrit Documents",
+      "url": "https://sanskritdocuments.org/doc_shiva/jyotirling.html",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "rh",
+      "kind": "government",
+      "title": "Ramanathapuram District Handbook 2024–25",
+      "creatorOrPublisher": "Ramanathapuram District, Tamil Nadu",
+      "url": "https://cdn.s3waas.gov.in/s3f9b902fc3289af4dd08de5d1de54f68f/uploads/2026/02/17719286412203.pdf#page=25",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

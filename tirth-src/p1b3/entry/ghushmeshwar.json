@@ -1,0 +1,693 @@
+{
+  "schemaVersion": 1,
+  "recordType": "entry",
+  "id": "ghushmeshwar",
+  "slug": "ghushmeshwar",
+  "name": {
+    "text": {
+      "hi": "घुश्मेश्वर",
+      "en": "Ghushmeshwar"
+    },
+    "sa": "घुश्मेश्वर",
+    "iast": "Ghuśmeśvara",
+    "refs": [
+      {
+        "sourceId": "k33",
+        "locator": "33.43–46",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 33,
+          "fromVerse": 43,
+          "toVerse": 46,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/33/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/33/"
+          }
+        }
+      },
+      {
+        "sourceId": "k33",
+        "locator": "The place today • Grishneshwar, Verul, after 33.50"
+      },
+      {
+        "sourceId": "sr",
+        "locator": "Significant religious sites • Ghushmeshwar Temple, Siwar and the Devagiri hills"
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "घुश्मेश",
+        "en": "Ghushmesha"
+      },
+      "refs": [
+        {
+          "sourceId": "k33",
+          "locator": "33.50",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 33,
+            "fromVerse": 50,
+            "toVerse": 50,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/33/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/33/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "घृष्णेश्वर",
+        "en": "Grishneshwar"
+      },
+      "refs": [
+        {
+          "sourceId": "k33",
+          "locator": "The place today • Grishneshwar, Verul, after 33.50"
+        },
+        {
+          "sourceId": "gm",
+          "locator": "Grishneshwar Temple • Verul and the twelfth Jyotirlinga"
+        }
+      ]
+    }
+  ],
+  "kind": "jyotirlinga",
+  "lead": {
+    "text": {
+      "hi": "घुश्मा रोज़ एक ही तालाब में मिट्टी के शिवलिंग विसर्जित करती थीं। एक दिन वहाँ से लौटते हुए उन्हें अपना बेटा जीवित मिला। शिव ने वर माँगने को कहा तो घुश्मा ने सबसे पहले अपनी बहन की रक्षा माँगी, जिसने उनके बेटे की जान ली थी।",
+      "en": "Each day Ghushma took the lingas she had made from earth to the same pond. One day, as she turned to leave, she saw her son alive again. When Shiva offered her a boon, her first request was protection for the sister who had killed him."
+    },
+    "refs": [
+      {
+        "sourceId": "k32",
+        "locator": "32.45–47",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 32,
+          "fromVerse": 45,
+          "toVerse": 47,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/32/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/32/"
+          }
+        }
+      },
+      {
+        "sourceId": "k33",
+        "locator": "33.15–17",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 33,
+          "fromVerse": 15,
+          "toVerse": 17,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/33/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/33/"
+          }
+        }
+      },
+      {
+        "sourceId": "k33",
+        "locator": "33.30–36",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 33,
+          "fromVerse": 30,
+          "toVerse": 36,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/33/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/33/"
+          }
+        }
+      }
+    ]
+  },
+  "readings": [
+    {
+      "listId": "kotirudra-gitagraph",
+      "position": 12,
+      "sourceName": {
+        "hi": "घुश्मेश",
+        "en": "Ghushmesha"
+      },
+      "sourceNameSa": "घुश्मेशं",
+      "locationPhraseSa": "शिवालये",
+      "form": {
+        "hi": "घुश्मेश",
+        "en": "Ghushmesha"
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.23",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 23,
+            "toVerse": 23,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "listId": "dvadasha-sanskritdocuments",
+      "position": 12,
+      "sourceName": {
+        "hi": "घुश्मेश",
+        "en": "Ghushmesha"
+      },
+      "sourceNameSa": "घुश्मेशं",
+      "locationPhraseSa": "शिवालये",
+      "form": {
+        "hi": "घुश्मेश",
+        "en": "Ghushmesha"
+      },
+      "refs": [
+        {
+          "sourceId": "st",
+          "locator": "3b • घुश्मेशं च शिवालये, main reading"
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "text": {
+        "hi": "दक्षिण में देव नाम के पर्वत के पास सुधर्मा और उनकी पत्नी सुदेहा रहते थे। सुधर्मा शिष्यों को पढ़ाते थे और शिव की पूजा करते थे। उनके कोई पुत्र नहीं था। सुधर्मा इससे दुखी नहीं थे, पर सुदेहा के मन में पुत्र की बड़ी चाह थी।",
+        "en": "Sudharma and his wife Sudeha lived near a mountain called Deva in the south. Sudharma taught pupils and worshipped Shiva. They had no son. Sudharma was at peace with this, but Sudeha longed for a child."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k32",
+          "locator": "32.2–11",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 32,
+            "fromVerse": 2,
+            "toVerse": 11,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/32/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/32/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "एक दिन पड़ोसन से कहासुनी हुई। उसने ताना मारा कि तुम्हारे बाद तुम्हारा धन किसे मिलेगा। सुदेहा को यह बात बहुत चुभी। उन्होंने घर लौटकर सुधर्मा को सब बताया। सुधर्मा ने बहुत समझाया, पर उनकी पीड़ा कम नहीं हुई।",
+        "en": "One day a neighbour taunted Sudeha during a quarrel. Who would inherit her wealth when she died? Deeply hurt, Sudeha went home and told Sudharma what had happened. Sudharma tried to comfort her, but the hurt stayed with her."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k32",
+          "locator": "32.16–23",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 32,
+            "fromVerse": 16,
+            "toVerse": 23,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/32/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/32/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "सुधर्मा ने अग्नि के सामने दो फूल रखे। मन ही मन उन्होंने दाहिने फूल को पुत्र मिलने का संकेत माना और सुदेहा से एक फूल चुनने को कहा। शिव को प्रणाम करके सुदेहा ने दूसरा फूल उठा लिया।",
+        "en": "Sudharma placed two flowers before the fire. Silently he decided that the flower on the right would mean they would have a son. He asked Sudeha to choose. She bowed to Shiva and picked the other flower."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k32",
+          "locator": "32.24–31",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 32,
+            "fromVerse": 24,
+            "toVerse": 31,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/32/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/32/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "सुदेहा ने सुधर्मा से अपनी छोटी बहन घुश्मा से विवाह करने को कहा। सुधर्मा को डर था कि अगर घुश्मा को बेटा हुआ तो सुदेहा को उससे ईर्ष्या होने लगेगी। सुदेहा ने भरोसा दिलाया कि ऐसा नहीं होगा। विवाह के बाद वे घुश्मा का ख़याल एक सखी की तरह रखने लगीं।",
+        "en": "Sudeha asked Sudharma to marry her younger sister, Ghushma. He feared that if Ghushma bore a son, Sudeha would grow jealous. She assured him she would not. After the marriage, she cared for her sister as a friend."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k32",
+          "locator": "32.33–44",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 32,
+            "fromVerse": 33,
+            "toVerse": 44,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/32/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/32/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "घुश्मा रोज़ मिट्टी के 101 शिवलिंग बनातीं, पूजा करतीं और पास के तालाब में उनका विसर्जन कर देतीं। इस तरह एक लाख शिवलिंगों की पूजा पूरी हुई। कथा कहती है कि शिव की कृपा से उनके यहाँ एक बेटे का जन्म हुआ।",
+        "en": "Every day Ghushma shaped 101 lingas from earth, worshipped them and immersed them in a nearby pond. In time she had worshipped a hundred thousand lingas. By Shiva’s grace, the story says, she gave birth to a son."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k32",
+          "locator": "32.45–50",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 32,
+            "fromVerse": 45,
+            "toVerse": 50,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/32/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/32/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "सब घुश्मा को बधाई देते तो सुदेहा को भीतर ही भीतर ईर्ष्या होती। बेटा बड़ा हुआ और उसका विवाह हो गया। घुश्मा सुदेहा से कहतीं कि ये तुम्हारे ही बेटे और बहू हैं। दोनों उनसे प्यार भी करते थे। फिर भी सुदेहा के मन की जलन नहीं गई।",
+        "en": "As people celebrated Ghushma’s good fortune, jealousy took hold of Sudeha. The boy grew up and married. Ghushma would tell Sudeha that the young couple were her own son and daughter-in-law. Both loved her, yet her jealousy persisted."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k32",
+          "locator": "32.51–52",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 32,
+            "fromVerse": 51,
+            "toVerse": 52,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/32/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/32/"
+            }
+          }
+        },
+        {
+          "sourceId": "k33",
+          "locator": "33.1–12",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 33,
+            "fromVerse": 1,
+            "toVerse": 12,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/33/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/33/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "एक रात सुदेहा ने सोते हुए युवक की हत्या कर दी और उसके शरीर के टुकड़े उसी तालाब में फेंक दिए जहाँ घुश्मा शिवलिंग विसर्जित करती थीं। सुबह बहू ने बिस्तर पर खून देखा तो वह रोती हुई अपनी सास के पास पहुँची।",
+        "en": "One night Sudeha killed the young man in his sleep and threw the remains into the pond where Ghushma immersed the lingas. In the morning his wife found blood on the bed and went weeping to her mother-in-law."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k33",
+          "locator": "33.13–23",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 33,
+            "fromVerse": 13,
+            "toVerse": 23,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/33/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/33/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "बहू का दुख सुनकर भी घुश्मा ने अपनी रोज़ की पूजा पूरी की। दोपहर में उन्होंने बिस्तर देखा। उनके मन में आया कि जिसने मुझे बेटा दिया, वही उसकी रक्षा करेगा। वे शिव का नाम लेती हुई मिट्टी के शिवलिंग लेकर तालाब पर गईं।",
+        "en": "Ghushma heard her daughter-in-law’s distress and finished her daily worship. At noon she saw the bed. She thought that the one who had given her a son would also protect him. Repeating Shiva’s names, she carried the earthen lingas to the pond."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k33",
+          "locator": "33.24–30",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 33,
+            "fromVerse": 24,
+            "toVerse": 30,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/33/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/33/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "विसर्जन करके वे मुड़ीं तो बेटा किनारे पर खड़ा था। उसने माँ को गले लगाने के लिए बुलाया और कहा कि तुम्हारे पुण्य और शिव की कृपा से मैं फिर जीवित हो गया हूँ। सूत कहते हैं कि बेटे को सामने देखकर भी घुश्मा का मन पहले की तरह शांत रहा।",
+        "en": "As she turned from the water, her son was standing on the bank. He called to his mother to embrace him. Her good deeds and Shiva’s grace, he said, had brought him back to life. Suta says that even at the sight of her son, Ghushma remained as calm as before."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k33",
+          "locator": "33.30–33",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 33,
+            "fromVerse": 30,
+            "toVerse": 33,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/33/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/33/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तभी शिव ज्योति के रूप में प्रकट हुए। उन्होंने कहा कि वे सुदेहा को अपने त्रिशूल से मार देंगे। घुश्मा ने सिर झुकाकर अपनी बहन की रक्षा माँगी। शिव ने पूछा कि जिसने तुम्हारा इतना बुरा किया, तुम उसका भला क्यों चाहती हो? घुश्मा ने कहा कि आपके दर्शन से उसका पाप मिट जाएगा। उन्होंने यह भी याद दिलाया कि अपकार करने वाले का भी भला करना चाहिए।",
+        "en": "Shiva appeared as light and said he would kill Sudeha with his trident. Ghushma bowed and asked him to spare her sister. Why wish her well after the harm she had done, Shiva asked. Ghushma replied that the sight of him would wash away Sudeha’s sin. She recalled a teaching about doing good even to those who have harmed us."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k33",
+          "locator": "33.34–40",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 33,
+            "fromVerse": 34,
+            "toVerse": 40,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/33/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/33/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "शिव ने एक और वर माँगने को कहा। घुश्मा ने प्रार्थना की कि शिव सबकी रक्षा के लिए यहीं रहें और उनके नाम से जाने जाएँ। शिव ने यह वर दिया और उनके वंश को 101 पीढ़ियों तक फलने-फूलने का आशीर्वाद दिया। शिवलिंग घुश्मेश कहलाया और तालाब का नाम शिवालय पड़ा।",
+        "en": "Shiva offered another boon. Ghushma asked him to stay here under her name to protect everyone. He agreed and blessed her family for 101 generations. The linga became known as Ghushmesha and the pond as Shivalaya."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k33",
+          "locator": "33.41–50",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 33,
+            "fromVerse": 41,
+            "toVerse": 50,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/33/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/33/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "सुधर्मा, घुश्मा और सुदेहा ने मिलकर शिव की 101 परिक्रमाएँ कीं। परिवार में फिर मेल हो गया। सुदेहा ने दोनों से क्षमा माँगी और प्रायश्चित्त का व्रत रखा। इसी कथा के साथ सूत बारह ज्योतिर्लिंगों का वर्णन पूरा करते हैं।",
+        "en": "Together Sudharma, Ghushma and Sudeha walked around Shiva 101 times. The family was reconciled. Sudeha asked them both for forgiveness and undertook a vow of atonement. With this story Suta brings his account of the twelve Jyotirlingas to a close."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k33",
+          "locator": "33.51–56",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 33,
+            "fromVerse": 51,
+            "toVerse": 56,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/33/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/33/"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "identifications": {
+    "status": "multiple",
+    "assessment": {
+      "text": {
+        "hi": "सूची में घुश्मेश का स्थान शिवालय है। कथा में दक्षिण के एक पर्वत का नाम देव और तालाब का नाम शिवालय है। महाराष्ट्र के वेरुल और राजस्थान के शिवाड़ में इस कथा से जुड़ी अलग-अलग परंपराएँ हैं। इन श्लोकों में आज के किसी गाँव का नाम नहीं आता।",
+        "en": "The list places Ghushmesha at Shivalaya. The story names a mountain called Deva in the south and a pond called Shivalaya. Traditions at Verul in Maharashtra and Shivad in Rajasthan both connect their shrines with this story. Neither modern village is named in these verses."
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.23",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 23,
+            "toVerse": 23,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "k32",
+          "locator": "32.2–3",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 32,
+            "fromVerse": 2,
+            "toVerse": 3,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/32/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/32/"
+            }
+          }
+        },
+        {
+          "sourceId": "k33",
+          "locator": "33.45–50",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 33,
+            "fromVerse": 45,
+            "toVerse": 50,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/33/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/33/"
+            }
+          }
+        },
+        {
+          "sourceId": "gd",
+          "locator": "Ghrishneshwar Jyotirlinga Temple, Verul • proximity to the Ellora caves"
+        },
+        {
+          "sourceId": "k33",
+          "locator": "The place today • Grishneshwar, Verul, after 33.50"
+        },
+        {
+          "sourceId": "sr",
+          "locator": "Significant religious sites • Ghushmeshwar Temple, Siwar and the Devagiri hills"
+        },
+        {
+          "sourceId": "sn",
+          "locator": "Competing identifications of Shivad and Verul, and the section on Dev Giri hill"
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "siteId": "ghushmeshwar-verul",
+        "basis": "multiple",
+        "explanation": {
+          "hi": "महाराष्ट्र में एलोरा के पास वेरुल का घृष्णेश्वर मंदिर बारहवाँ ज्योतिर्लिंग माना जाता है। पास के शिवालय कुंड को घुश्मा की कथा से जोड़ा जाता है।",
+          "en": "Maharashtra’s tradition identifies Grishneshwar at Verul near Ellora as the twelfth Jyotirlinga. A nearby tank called Shivalaya is associated with Ghushma’s story."
+        },
+        "refs": [
+          {
+            "sourceId": "gd",
+            "locator": "Ghrishneshwar Jyotirlinga Temple, Verul • proximity to the Ellora caves"
+          },
+          {
+            "sourceId": "gm",
+            "locator": "Grishneshwar Temple • Verul and the twelfth Jyotirlinga"
+          },
+          {
+            "sourceId": "k33",
+            "locator": "The place today • Grishneshwar, Verul, after 33.50"
+          }
+        ]
+      },
+      {
+        "siteId": "ghushmeshwar-shivad",
+        "basis": "local-tradition",
+        "explanation": {
+          "hi": "राजस्थान के सवाई माधोपुर ज़िले में शिवाड़ की परंपरा घुश्मेश्वर मंदिर को पास की देवगिरि पहाड़ी से जोड़ती है। यहाँ एक तालाब भी शिवालय सरोवर कहलाता है।",
+          "en": "At Shivad in Rajasthan’s Sawai Madhopur district, local tradition links Ghushmeshwar Temple with nearby Devagiri hill. A pond here is also called Shivalaya Sarovar."
+        },
+        "refs": [
+          {
+            "sourceId": "sr",
+            "locator": "Significant religious sites • Ghushmeshwar Temple, Siwar and the Devagiri hills"
+          },
+          {
+            "sourceId": "sb",
+            "locator": "शिवालय (शिवाड़) • name of the village and Devagiri to the south"
+          },
+          {
+            "sourceId": "sw",
+            "locator": "Tourism Place in Shiwar • items 1–3, fort and two ponds"
+          }
+        ]
+      }
+    ]
+  },
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "k33",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 33",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/33/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "sr",
+      "kind": "government",
+      "title": "Sawai Madhopur • Ghushmeshwar Temple",
+      "creatorOrPublisher": "Rajasthan Foundation, Government of Rajasthan",
+      "url": "https://foundation.rajasthan.gov.in/rf/pdf/Sawai%20Madhopur.pdf#page=9",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "gm",
+      "kind": "government",
+      "title": "Ghrishneshwar",
+      "creatorOrPublisher": "Department of Tourism, Maharashtra",
+      "url": "https://maharashtratourism.gov.in/temple/ghrishneshwar/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k32",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 32",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/32/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k1",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 1",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "st",
+      "kind": "hymn",
+      "title": "द्वादशज्योतिर्लिङ्गानि",
+      "creatorOrPublisher": "Sanskrit Documents",
+      "url": "https://sanskritdocuments.org/doc_shiva/jyotirling.html",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "gd",
+      "kind": "government",
+      "title": "Ellora Leni and Ghrishneshwar Jyotirlinga Temple, Verul",
+      "creatorOrPublisher": "Chhatrapati Sambhajinagar District, Maharashtra",
+      "url": "https://chhatrapatisambhajinagar.maharashtra.gov.in/en/tourist-place/ellora-leni-and-ghrishneshwar-jyotirlinga-temple-verul/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "sn",
+      "kind": "other",
+      "title": "शिवाड़ का घुश्मेश्वर महादेव मंदिर • सावन 2025",
+      "creatorOrPublisher": "NDTV Rajasthan",
+      "url": "https://rajasthan.ndtv.in/know-your-state/sawan-2025-shivad-12-jyotirling-ghushmeshwar-mahadev-temple-swayambhu-shivling-situated-form-for-900-years-8914301/amp/1",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "sb",
+      "kind": "custodian",
+      "title": "शिवालय (शिवाड़) • मंदिर की पुस्तिका",
+      "creatorOrPublisher": "Shree Ghushmeshwar Mandir, Shiwad",
+      "url": "https://ghushmeshwar.com/wp-content/uploads/2015/12/MANDIRBOOKLET.pdf#page=3",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "sw",
+      "kind": "custodian",
+      "title": "Tourism Place in Shiwar",
+      "creatorOrPublisher": "Shree Ghushmeshwar Mandir, Shiwad",
+      "url": "https://ghushmeshwar.com/tourism-place-in-shiwar/",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

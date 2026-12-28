@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 1,
+  "recordType": "site",
+  "id": "ghushmeshwar-shivad",
+  "slug": "ghushmeshwar-shivad",
+  "name": {
+    "text": {
+      "hi": "घुश्मेश्वर महादेव मंदिर, शिवाड़",
+      "en": "Ghushmeshwar Mahadev Temple, Shivad"
+    },
+    "refs": [
+      {
+        "sourceId": "sr",
+        "locator": "Significant religious sites • Ghushmeshwar Temple, Siwar and the Devagiri hills"
+      },
+      {
+        "sourceId": "sn",
+        "locator": "Competing identifications of Shivad and Verul, and the section on Dev Giri hill"
+      },
+      {
+        "sourceId": "sj",
+        "locator": "Location of Shiwar, Sawai Madhopur district and routes from Isarda and Jaipur"
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "घुश्मेश्वर, शिवाड़",
+        "en": "Ghushmeshwar, Shiwad"
+      },
+      "refs": [
+        {
+          "sourceId": "sj",
+          "locator": "Location of Shiwar, Sawai Madhopur district and routes from Isarda and Jaipur"
+        },
+        {
+          "sourceId": "sn",
+          "locator": "Competing identifications of Shivad and Verul, and the section on Dev Giri hill"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "घुश्मेश्वर, शिवाड़",
+        "en": "Ghushmeshwar, Shiwar"
+      },
+      "refs": [
+        {
+          "sourceId": "sj",
+          "locator": "Location of Shiwar, Sawai Madhopur district and routes from Isarda and Jaipur"
+        }
+      ]
+    }
+  ],
+  "administration": {
+    "country": {
+      "hi": "भारत",
+      "en": "India"
+    },
+    "region": {
+      "hi": "राजस्थान",
+      "en": "Rajasthan"
+    },
+    "district": {
+      "hi": "सवाई माधोपुर",
+      "en": "Sawai Madhopur"
+    },
+    "locality": {
+      "hi": "शिवाड़",
+      "en": "Shivad"
+    },
+    "refs": [
+      {
+        "sourceId": "sr",
+        "locator": "Significant religious sites • Ghushmeshwar Temple, Siwar and the Devagiri hills"
+      },
+      {
+        "sourceId": "sj",
+        "locator": "Location of Shiwar, Sawai Madhopur district and routes from Isarda and Jaipur"
+      },
+      {
+        "sourceId": "sn",
+        "locator": "Competing identifications of Shivad and Verul, and the section on Dev Giri hill"
+      }
+    ]
+  },
+  "location": {
+    "precision": "site",
+    "lat": 26.1956,
+    "lon": 76.0348,
+    "refs": [
+      {
+        "sourceId": "smap",
+        "locator": "Ghushmeshwar temple • OSM node 6456665953 (26.19555, 76.0348)"
+      }
+    ]
+  },
+  "localTraditions": [
+    {
+      "text": {
+        "hi": "शिवाड़ में सुनाई जाने वाली कथा में घुश्मा को उनका बेटा यहीं वापस मिला था। यहाँ मान्यता है कि घुश्मा की विनती पर शिव देवगिरि की पहाड़ियों में घुश्मेश्वर नाम से बस गए।",
+        "en": "In Shivad’s telling, this is where Ghushma found her son alive again. Local tradition holds that Shiva answered her prayer by staying in the Devagiri hills as Ghushmeshwar."
+      },
+      "refs": [
+        {
+          "sourceId": "sr",
+          "locator": "Significant religious sites • Ghushmeshwar Temple, Siwar and the Devagiri hills"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मंदिर की पुस्तिका में गाँव के नाम की भी एक व्याख्या मिलती है। उसके अनुसार शिवालय से शिवाल और फिर शिवाड़ नाम बना।",
+        "en": "The temple booklet traces the village name from Shivalaya through Shival to Shivad. This is the explanation handed down at the shrine."
+      },
+      "refs": [
+        {
+          "sourceId": "sb",
+          "locator": "शिवालय (शिवाड़) • name of the village and Devagiri to the south"
+        }
+      ]
+    }
+  ],
+  "geography": {
+    "landscape": [
+      {
+        "text": {
+          "hi": "शिवाड़ में मंदिर के अलावा एक पुराना किला और दो तालाब हैं। स्थानीय बोलचाल में इन तालाबों को बड़ा तालाब और छोटा तालाब कहते हैं।",
+          "en": "Alongside the temple, Shivad has an old fort and two ponds. Locally the ponds are distinguished by size, the big pond and the small pond."
+        },
+        "refs": [
+          {
+            "sourceId": "sw",
+            "locator": "Tourism Place in Shiwar • items 1–3, fort and two ponds"
+          }
+        ]
+      }
+    ],
+    "waters": [
+      {
+        "text": {
+          "hi": "बड़े तालाब का नाम शिव सागर है। घुश्मा की कथा में आए शिवालय का नाम यहाँ छोटे तालाब में मिलता है, जिसे शिवालय सरोवर कहते हैं।",
+          "en": "The larger pond is Shiv Sagar. The smaller one, Shivalaya Sarovar, shares its name with the pond in Ghushma’s story."
+        },
+        "refs": [
+          {
+            "sourceId": "sw",
+            "locator": "Tourism Place in Shiwar • items 1–3, fort and two ponds"
+          },
+          {
+            "sourceId": "k33",
+            "locator": "33.50",
+            "passage": {
+              "workId": "shiv-purana",
+              "sectionId": "kotirudra-samhita",
+              "chapter": 33,
+              "fromVerse": 50,
+              "toVerse": 50,
+              "links": {
+                "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/33/",
+                "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/33/"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "hills": [
+      {
+        "text": {
+          "hi": "मंदिर की पुस्तिका के अनुसार इसके दक्षिण में देवगिरि पहाड़ी है। पहाड़ी पर देवी का एक मंदिर भी है।",
+          "en": "The temple booklet places Devagiri hill south of the shrine. A shrine to the goddess stands on the hill."
+        },
+        "refs": [
+          {
+            "sourceId": "sb",
+            "locator": "शिवालय (शिवाड़) • name of the village and Devagiri to the south"
+          },
+          {
+            "sourceId": "sn",
+            "locator": "Competing identifications of Shivad and Verul, and the section on Dev Giri hill"
+          }
+        ]
+      }
+    ]
+  },
+  "history": [
+    {
+      "when": {
+        "hi": "2021",
+        "en": "2021"
+      },
+      "precision": "year",
+      "event": {
+        "hi": "शिवाड़ के मंदिर, तालाबों और बावड़ियों पर हरीश पाराशर ने ‘घुश्मेश्वर गाथा’ लिखी। जुलाई 2021 में इसकी पहली प्रति राजस्थान के राज्यपाल को भेंट की गई।",
+        "en": "Harish Parashar’s book Ghushmeshwar Gatha documents the shrine, ponds and stepwells of Shivad. Its first copy was presented to the governor of Rajasthan in July 2021."
+      },
+      "refs": [
+        {
+          "sourceId": "sh",
+          "locator": "August 2021 • घुश्मेश्वर गाथा, first copy presented 30 July"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hi": "जुलाई 2025 तक",
+        "en": "By July 2025"
+      },
+      "precision": "approximate",
+      "event": {
+        "hi": "जुलाई 2025 की एक रिपोर्ट के अनुसार मंदिर न्यास ने देवगिरि पहाड़ी पर देवी मंदिर में काम कराया और वहाँ देवी-देवताओं की बड़ी प्रतिमाएँ लगवाईं।",
+        "en": "A July 2025 report describes work by the temple trust at the goddess shrine on Devagiri hill, including the installation of large statues of deities."
+      },
+      "refs": [
+        {
+          "sourceId": "sn",
+          "locator": "Competing identifications of Shivad and Verul, and the section on Dev Giri hill"
+        }
+      ]
+    }
+  ],
+  "visit": [
+    {
+      "topic": "approach",
+      "text": {
+        "hi": "जयपुर और सवाई माधोपुर के बीच रेल मार्ग पर ईसरदा स्टेशन है। मंदिर के अनुसार वहाँ से शिवाड़ करीब तीन किलोमीटर है।",
+        "en": "Isarda station is on the Jaipur–Sawai Madhopur rail line. The temple gives the onward distance to Shivad as about 3 km."
+      },
+      "officialUrl": "https://ghushmeshwar.com/reservation/",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "sj",
+          "locator": "Direction and Map • Isarda railway station"
+        }
+      ]
+    },
+    {
+      "topic": "festival",
+      "text": {
+        "hi": "सावन और महाशिवरात्रि पर मंदिर में उत्सव होते हैं। यात्रा से पहले मंदिर की घोषणाओं में इस साल की तिथियाँ देख लें।",
+        "en": "The temple holds festivals during Shravan and at Maha Shivaratri. Check its announcements for this year’s dates before travelling."
+      },
+      "officialUrl": "https://ghushmeshwar.com/historical-facts/",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "sf",
+          "locator": "Latest updates • Sawan and Mahashivratri festival notices"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "shivad",
+      "subject": "site",
+      "fileName": "File:Ghushmeshwar Jyotirlinga.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Ghushmeshwar_Jyotirlinga.jpg",
+      "pageRevision": 1272869873,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Ghushmeshwar_Jyotirlinga.jpg",
+      "fileTimestamp": "2017-01-27T05:21:00Z",
+      "title": "Ghushmeshwar Jyotirlinga.jpg",
+      "rightsBasis": "CC-BY-SA",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "creators": [
+        {
+          "name": "Ananyacy"
+        }
+      ],
+      "creditLine": "Ghushmeshwar Jyotirlinga.jpg — Ananyacy, Wikimedia Commons, CC BY-SA 4.0",
+      "creditLinks": [
+        "https://commons.wikimedia.org/wiki/File:Ghushmeshwar_Jyotirlinga.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "changes": {
+        "hi": "मूल फ़ाइल में कोई बदलाव नहीं।",
+        "en": "Original file unchanged."
+      },
+      "alt": {
+        "hi": "शिवाड़ में सीढ़ियों के ऊपर घुश्मेश्वर मंदिर का मेहराबदार प्रवेश द्वार और पीछे पहाड़ी।",
+        "en": "Steps lead to the arched entrance of Ghushmeshwar Temple at Shivad, with a hill behind it."
+      },
+      "caption": {
+        "hi": "शिवाड़ में घुश्मेश्वर मंदिर का प्रवेश द्वार।",
+        "en": "Entrance to Ghushmeshwar Temple at Shivad."
+      },
+      "refs": [
+        {
+          "sourceId": "shivad",
+          "locator": "Summary, Licensing and current file history (UTC, minute precision)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    }
+  ],
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "sr",
+      "kind": "government",
+      "title": "Sawai Madhopur • Ghushmeshwar Temple",
+      "creatorOrPublisher": "Rajasthan Foundation, Government of Rajasthan",
+      "url": "https://foundation.rajasthan.gov.in/rf/pdf/Sawai%20Madhopur.pdf#page=9",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "sn",
+      "kind": "other",
+      "title": "शिवाड़ का घुश्मेश्वर महादेव मंदिर • सावन 2025",
+      "creatorOrPublisher": "NDTV Rajasthan",
+      "url": "https://rajasthan.ndtv.in/know-your-state/sawan-2025-shivad-12-jyotirling-ghushmeshwar-mahadev-temple-swayambhu-shivling-situated-form-for-900-years-8914301/amp/1",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "sj",
+      "kind": "custodian",
+      "title": "Direction and Map",
+      "creatorOrPublisher": "Shree Ghushmeshwar Mandir, Shiwad",
+      "url": "https://ghushmeshwar.com/reservation/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "smap",
+      "kind": "cartography",
+      "title": "Ghushmeshwar • OSM node 6456665953",
+      "creatorOrPublisher": "© OpenStreetMap contributors via Mapcarta",
+      "url": "https://mapcarta.com/N6456665953",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "sb",
+      "kind": "custodian",
+      "title": "शिवालय (शिवाड़) • मंदिर की पुस्तिका",
+      "creatorOrPublisher": "Shree Ghushmeshwar Mandir, Shiwad",
+      "url": "https://ghushmeshwar.com/wp-content/uploads/2015/12/MANDIRBOOKLET.pdf#page=3",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "sw",
+      "kind": "custodian",
+      "title": "Tourism Place in Shiwar",
+      "creatorOrPublisher": "Shree Ghushmeshwar Mandir, Shiwad",
+      "url": "https://ghushmeshwar.com/tourism-place-in-shiwar/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k33",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 33",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/33/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "sh",
+      "kind": "other",
+      "title": "Rajasthan Current Affairs • घुश्मेश्वर गाथा, August 2021",
+      "creatorOrPublisher": "Drishti IAS",
+      "url": "https://www.drishtiias.com/hindi/images/pdf/Rajasthan-August-2021.pdf#page=6",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "sf",
+      "kind": "custodian",
+      "title": "Festival announcements • Sawan and Mahashivratri",
+      "creatorOrPublisher": "Shree Ghushmeshwar Mandir, Shiwad",
+      "url": "https://ghushmeshwar.com/historical-facts/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "shivad",
+      "kind": "other",
+      "title": "File:Ghushmeshwar Jyotirlinga.jpg",
+      "creatorOrPublisher": "Ananyacy",
+      "url": "https://commons.wikimedia.org/wiki/File:Ghushmeshwar_Jyotirlinga.jpg",
+      "edition": "Commons oldid 1272869873",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

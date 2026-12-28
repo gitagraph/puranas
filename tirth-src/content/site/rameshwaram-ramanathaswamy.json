@@ -1,0 +1,478 @@
+{
+  "schemaVersion": 1,
+  "recordType": "site",
+  "id": "rameshwaram-ramanathaswamy",
+  "slug": "rameshwaram-ramanathaswamy",
+  "name": {
+    "text": {
+      "hi": "रामनाथस्वामी मंदिर, रामेश्वरम्",
+      "en": "Ramanathaswamy Temple, Rameswaram"
+    },
+    "refs": [
+      {
+        "sourceId": "rd",
+        "locator": "Ramanathaswamy Temple • Rama’s worship, 22 theerthams and Jyotirlinga"
+      },
+      {
+        "sourceId": "rc",
+        "locator": "Motif • Ramanathaswamy Temple, Rameswaram, Sita and Hanuman"
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "अरुल्मिगु रामनाथस्वामी मंदिर",
+        "en": "Arulmigu Ramanathaswamy Temple"
+      },
+      "refs": [
+        {
+          "sourceId": "rt",
+          "locator": "Temple name • TM035671"
+        }
+      ]
+    }
+  ],
+  "administration": {
+    "country": {
+      "hi": "भारत",
+      "en": "India"
+    },
+    "region": {
+      "hi": "तमिलनाडु",
+      "en": "Tamil Nadu"
+    },
+    "district": {
+      "hi": "रामनाथपुरम",
+      "en": "Ramanathapuram"
+    },
+    "locality": {
+      "hi": "रामेश्वरम्",
+      "en": "Rameswaram"
+    },
+    "refs": [
+      {
+        "sourceId": "rd",
+        "locator": "Ramanathaswamy Temple • Rama’s worship, 22 theerthams and Jyotirlinga"
+      },
+      {
+        "sourceId": "rc",
+        "locator": "Motif • Ramanathaswamy Temple, Rameswaram, Sita and Hanuman"
+      },
+      {
+        "sourceId": "rt",
+        "locator": "Temple TM035671 • address"
+      }
+    ]
+  },
+  "location": {
+    "precision": "site",
+    "lat": 9.2881,
+    "lon": 79.3172,
+    "refs": [
+      {
+        "sourceId": "rmap",
+        "locator": "Latitude and longitude of OSM way 362706060 (9.28805, 79.31716)"
+      }
+    ]
+  },
+  "localTraditions": [
+    {
+      "text": {
+        "hi": "यहाँ शिव की पूजा रामनाथस्वामी के रूप में होती है। राम की शिवपूजा से जुड़े इस तीर्थ में शैव और वैष्णव दोनों परंपराओं के श्रद्धालु आते हैं।",
+        "en": "Shiva is worshipped here as Ramanathaswamy. Rama’s worship of Shiva makes this a place of pilgrimage for both Shaiva and Vaishnava devotees."
+      },
+      "refs": [
+        {
+          "sourceId": "rd",
+          "locator": "Ramanathaswamy Temple • Rama’s worship, 22 theerthams and Jyotirlinga"
+        },
+        {
+          "sourceId": "rc",
+          "locator": "Motif • Ramanathaswamy Temple, Rameswaram, Sita and Hanuman"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "एक तीर्थ परंपरा में उत्तर की काशी और दक्षिण के रामेश्वरम् की यात्राएँ एक-दूसरे से जुड़ी हैं। काशी की यात्रा के बाद रामेश्वरम् आकर तीर्थयात्रा पूरी मानी जाती है।",
+        "en": "One pilgrimage tradition links Kashi in the north with Rameshwaram in the south. In this tradition, pilgrims complete their journey to Kashi by coming here."
+      },
+      "refs": [
+        {
+          "sourceId": "rc",
+          "locator": "Motif • Ramanathaswamy Temple, Rameswaram, Sita and Hanuman"
+        }
+      ]
+    }
+  ],
+  "geography": {
+    "landscape": [
+      {
+        "text": {
+          "hi": "मंदिर रामेश्वरम् द्वीप के पूर्वी किनारे पर समुद्र के पास है। पाम्बन का पुल द्वीप को मुख्य भूमि से जोड़ता है।",
+          "en": "The temple is close to the sea on the eastern side of Rameshwaram island. The Pamban bridge links the island to the mainland."
+        },
+        "refs": [
+          {
+            "sourceId": "rc",
+            "locator": "Motif • Ramanathaswamy Temple, Rameswaram, Sita and Hanuman"
+          },
+          {
+            "sourceId": "rp",
+            "locator": "Pamban Bridge"
+          }
+        ]
+      },
+      {
+        "text": {
+          "hi": "गोपुरम से भीतर आने पर लंबे गलियारों में नक्काशीदार खंभों की कतारें दिखाई देती हैं। ज़िले की पुस्तिका में अकेले तीसरे गलियारे के 1,212 खंभों का ज़िक्र है।",
+          "en": "Beyond the gateway tower, rows of carved pillars line the long corridors. The district handbook counts 1,212 pillars in the third corridor alone."
+        },
+        "refs": [
+          {
+            "sourceId": "rc",
+            "locator": "Motif • Ramanathaswamy Temple, Rameswaram, Sita and Hanuman"
+          },
+          {
+            "sourceId": "rh",
+            "locator": "Ramanathaswamy Temple • the island, Rama before the crossing and the third corridor"
+          }
+        ]
+      }
+    ],
+    "waters": [
+      {
+        "text": {
+          "hi": "द्वीप के पास समुद्र के दो हिस्से हैं, पाक खाड़ी और मन्नार की खाड़ी। मंदिर के सामने समुद्र तट का स्नान स्थल अग्नि तीर्थ कहलाता है।",
+          "en": "The island lies between Palk Bay and the Gulf of Mannar. The stretch of seashore where pilgrims bathe in front of the temple is called Agni Theertham."
+        },
+        "refs": [
+          {
+            "sourceId": "rsea",
+            "locator": "Coastal setting between Palk Bay and the Gulf of Mannar"
+          },
+          {
+            "sourceId": "rp",
+            "locator": "Agni Theertham"
+          },
+          {
+            "sourceId": "ri",
+            "locator": "Ramanathaswamy Temple • 22 wells and Agni Teertham Beach"
+          }
+        ]
+      },
+      {
+        "text": {
+          "hi": "मंदिर परिसर में 22 कुएँ हैं। इनका जल तीर्थजल माना जाता है। समुद्र किनारे का अग्नि तीर्थ इनसे अलग है।",
+          "en": "Inside the temple are 22 wells whose waters are held sacred. Agni Theertham is a separate bathing place by the sea."
+        },
+        "refs": [
+          {
+            "sourceId": "rd",
+            "locator": "Ramanathaswamy Temple • Rama’s worship, 22 theerthams and Jyotirlinga"
+          },
+          {
+            "sourceId": "ri",
+            "locator": "Ramanathaswamy Temple • 22 wells and Agni Teertham Beach"
+          }
+        ]
+      }
+    ],
+    "hills": [
+      {
+        "text": {
+          "hi": "गंधमादन पहाड़ी से पूरा द्वीप दिखाई देता है। स्थानीय कथा में राम सीता की खोज करते हुए यहाँ से दूर तक देखते हैं।",
+          "en": "Gandhamadana hill offers a view across the island. A local story tells of Rama looking out from this height as he searched for Sita."
+        },
+        "refs": [
+          {
+            "sourceId": "rhill",
+            "locator": "Gandhamathanaparvartham • island view and local tradition"
+          }
+        ]
+      }
+    ]
+  },
+  "history": [
+    {
+      "when": {
+        "hi": "12वीं सदी से",
+        "en": "From the 12th century"
+      },
+      "precision": "century",
+      "event": {
+        "hi": "रामनाथपुरम ज़िले की पुस्तिका के अनुसार 12वीं सदी से दक्षिण भारत के कई राजवंशों ने इस मंदिर का निर्माण कराया। इनमें चोल, पाण्ड्य और नायक शासक शामिल हैं।",
+        "en": "District accounts trace building work here from the 12th century onward. The Chola, Pandya and Nayak rulers were among those who contributed."
+      },
+      "refs": [
+        {
+          "sourceId": "rc",
+          "locator": "Motif • Ramanathaswamy Temple, Rameswaram, Sita and Hanuman"
+        },
+        {
+          "sourceId": "rh",
+          "locator": "Ramanathaswamy Temple • the island, Rama before the crossing and the third corridor"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hi": "सेतुपति शासकों का समय",
+        "en": "Sethupathi period"
+      },
+      "precision": "undated",
+      "event": {
+        "hi": "रामनाथपुरम के सेतुपति शासकों ने मंदिर का विस्तार कराया। ज़िले की पुस्तिका तीसरे गलियारे का निर्माण मुत्तुरामलिंग सेतुपति के समय का बताती है।",
+        "en": "The Sethupathi rulers of Ramanathapuram enlarged the temple. The district handbook credits Muthuramalinga Sethupathi with building the third corridor."
+      },
+      "refs": [
+        {
+          "sourceId": "rh",
+          "locator": "Ramanathaswamy Temple • the island, Rama before the crossing and the third corridor"
+        },
+        {
+          "sourceId": "rp",
+          "locator": "Ramanathaswamy Temple • Sethupathy rulers and the third corridor"
+        }
+      ]
+    }
+  ],
+  "visit": [
+    {
+      "topic": "approach",
+      "text": {
+        "hi": "रामेश्वरम् रेलवे स्टेशन से मंदिर करीब 1.3 किलोमीटर और बस अड्डे से करीब 2 किलोमीटर है।",
+        "en": "The temple is about 1.3 km from Rameswaram railway station and 2 km from the bus stand."
+      },
+      "officialUrl": "https://ramanathapuram.nic.in/tourist-place/ramanathaswamy-temple/",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "rd",
+          "locator": "How to Reach • By Train and By Road"
+        }
+      ]
+    },
+    {
+      "topic": "festival",
+      "text": {
+        "hi": "महाशिवरात्रि का उत्सव दस दिन चलता है। इन दिनों श्रद्धालु नगर की गलियों में शिव और पार्वती के रथ खींचते हैं।",
+        "en": "Maha Shivaratri celebrations last ten days. Devotees pull the chariots of Shiva and Parvati through the streets of Rameswaram."
+      },
+      "officialUrl": "https://www.tnurbantree.tn.gov.in/rameswaram/events-and-festivals/",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "rf",
+          "locator": "Mahashivaratri • rituals and chariot processions"
+        }
+      ]
+    },
+    {
+      "topic": "official-information",
+      "text": {
+        "hi": "दर्शन से पहले मंदिर की वेबसाइट पर कपाट खुलने और पूजा के समय देख लें।",
+        "en": "Check the temple’s schedule for opening hours and worship times before you visit."
+      },
+      "officialUrl": "https://rameswaramramanathar.hrce.tn.gov.in/hrcehome/index_temple.php?action=pooja_info&tid=35671",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "rt",
+          "locator": "Temple Opening and Closing Timings and Pooja Details"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "ramanatha",
+      "subject": "site",
+      "fileName": "File:Ramanathaswamy temple Entrance.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Ramanathaswamy_temple_Entrance.jpg",
+      "pageRevision": 1095455826,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Ramanathaswamy_temple_Entrance.jpg",
+      "fileTimestamp": "2022-09-03T09:21:00Z",
+      "title": "Ramanathaswamy temple Entrance.jpg",
+      "rightsBasis": "CC-BY-SA",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "creators": [
+        {
+          "name": "Wanderlusts"
+        }
+      ],
+      "creditLine": "Ramanathaswamy temple Entrance.jpg — Wanderlusts, Wikimedia Commons, CC BY-SA 4.0",
+      "creditLinks": [
+        "https://commons.wikimedia.org/wiki/File:Ramanathaswamy_temple_Entrance.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "changes": {
+        "hi": "मूल फ़ाइल में कोई बदलाव नहीं।",
+        "en": "Original file unchanged."
+      },
+      "alt": {
+        "hi": "नीले आकाश और बादलों के सामने रामनाथस्वामी मंदिर के प्रवेश द्वार का ऊँचा पीला गोपुरम।",
+        "en": "The tall yellow gateway tower of Ramanathaswamy Temple against blue sky and clouds."
+      },
+      "caption": {
+        "hi": "रामनाथस्वामी मंदिर का मुख्य प्रवेश द्वार।",
+        "en": "The main entrance to Ramanathaswamy Temple."
+      },
+      "refs": [
+        {
+          "sourceId": "ramanatha",
+          "locator": "Summary, Licensing and current file history (UTC, minute precision)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "agni",
+      "subject": "landscape",
+      "fileName": "File:Sea Bathing Ghats of Rameswaram.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Sea_Bathing_Ghats_of_Rameswaram.jpg",
+      "pageRevision": 1264263314,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/Sea_Bathing_Ghats_of_Rameswaram.jpg",
+      "fileTimestamp": "2021-12-05T16:47:00Z",
+      "title": "Sea Bathing Ghats of Rameswaram.jpg",
+      "rightsBasis": "CC-BY-SA",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "creators": [
+        {
+          "name": "Kondephy"
+        }
+      ],
+      "creditLine": "Sea Bathing Ghats of Rameswaram.jpg — Kondephy, Wikimedia Commons, CC BY-SA 4.0",
+      "creditLinks": [
+        "https://commons.wikimedia.org/wiki/File:Sea_Bathing_Ghats_of_Rameswaram.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "changes": {
+        "hi": "मूल फ़ाइल में कोई बदलाव नहीं।",
+        "en": "Original file unchanged."
+      },
+      "alt": {
+        "hi": "समुद्र से दिखती रामेश्वरम् के स्नान घाट की सीढ़ियाँ और पानी में उतरते श्रद्धालु।",
+        "en": "Steps at the bathing ghats of Rameswaram, with pilgrims wading into the sea."
+      },
+      "caption": {
+        "hi": "रामेश्वरम् में समुद्र किनारे स्नान घाट।",
+        "en": "The seaside bathing ghats at Rameswaram."
+      },
+      "refs": [
+        {
+          "sourceId": "agni",
+          "locator": "Summary, Licensing and current file history (UTC, minute precision)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    }
+  ],
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "rd",
+      "kind": "government",
+      "title": "Ramanathaswamy Temple",
+      "creatorOrPublisher": "Ramanathapuram District, Tamil Nadu",
+      "url": "https://ramanathapuram.nic.in/tourist-place/ramanathaswamy-temple/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "rc",
+      "kind": "government",
+      "title": "District Census Handbook, Ramanathapuram, 2011 • Part XII-B",
+      "creatorOrPublisher": "Directorate of Census Operations, Tamil Nadu",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/45392/download/49566/DH_2011_3325_PART_B_DCHB_RAMANATHAPURAM.pdf#page=5",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "rt",
+      "kind": "custodian",
+      "title": "Arulmigu Ramanathaswamy Temple • Pooja information",
+      "creatorOrPublisher": "Tamil Nadu Hindu Religious and Charitable Endowments Department",
+      "url": "https://rameswaramramanathar.hrce.tn.gov.in/hrcehome/index_temple.php?action=pooja_info&tid=35671",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "rmap",
+      "kind": "cartography",
+      "title": "Rameshwaram Ramanathaswamy Temple • OSM way 362706060",
+      "creatorOrPublisher": "© OpenStreetMap contributors via Mapcarta",
+      "url": "https://mapcarta.com/W362706060",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "rp",
+      "kind": "government",
+      "title": "Places of Interest",
+      "creatorOrPublisher": "Ramanathapuram District, Tamil Nadu",
+      "url": "https://ramanathapuram.nic.in/places-of-interest/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "rh",
+      "kind": "government",
+      "title": "Ramanathapuram District Handbook 2024–25",
+      "creatorOrPublisher": "Ramanathapuram District, Tamil Nadu",
+      "url": "https://cdn.s3waas.gov.in/s3f9b902fc3289af4dd08de5d1de54f68f/uploads/2026/02/17719286412203.pdf#page=25",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "rsea",
+      "kind": "government",
+      "title": "Rameswaram Port",
+      "creatorOrPublisher": "Tamil Nadu Maritime Board",
+      "url": "https://tnmaritime.tn.gov.in/en/ports/government-port/rameswaram-port/details/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "ri",
+      "kind": "government",
+      "title": "Rameswaram",
+      "creatorOrPublisher": "Incredible India, Ministry of Tourism",
+      "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/rameswaram",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "rhill",
+      "kind": "government",
+      "title": "Ramanathapuram district handbook • Gandhamathanaparvartham",
+      "creatorOrPublisher": "Ramanathapuram District, Tamil Nadu",
+      "url": "https://cdn.s3waas.gov.in/s3f9b902fc3289af4dd08de5d1de54f68f/uploads/2021/07/2021070813.pdf#page=24",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "rf",
+      "kind": "government",
+      "title": "Events and Festivals",
+      "creatorOrPublisher": "Rameswaram Municipality",
+      "url": "https://www.tnurbantree.tn.gov.in/rameswaram/events-and-festivals/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "ramanatha",
+      "kind": "other",
+      "title": "File:Ramanathaswamy temple Entrance.jpg",
+      "creatorOrPublisher": "Wanderlusts",
+      "url": "https://commons.wikimedia.org/wiki/File:Ramanathaswamy_temple_Entrance.jpg",
+      "edition": "Commons oldid 1095455826",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "agni",
+      "kind": "other",
+      "title": "File:Sea Bathing Ghats of Rameswaram.jpg",
+      "creatorOrPublisher": "Kondephy",
+      "url": "https://commons.wikimedia.org/wiki/File:Sea_Bathing_Ghats_of_Rameswaram.jpg",
+      "edition": "Commons oldid 1264263314",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}
