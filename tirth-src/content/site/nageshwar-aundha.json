@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 1,
+  "recordType": "site",
+  "id": "nageshwar-aundha",
+  "slug": "nageshwar-aundha",
+  "name": {
+    "text": {
+      "hi": "औंढा नागनाथ मंदिर",
+      "en": "Aundha Nagnath Temple"
+    },
+    "refs": [
+      {
+        "sourceId": "ah",
+        "locator": "Aundha Nagnath • Jyotirlinga and tradition of Dharmraj"
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "नागनाथ",
+        "en": "Nagnath"
+      },
+      "refs": [
+        {
+          "sourceId": "ah",
+          "locator": "Aundha Nagnath • Jyotirlinga and tradition of Dharmraj"
+        }
+      ]
+    }
+  ],
+  "administration": {
+    "country": {
+      "hi": "भारत",
+      "en": "India"
+    },
+    "region": {
+      "hi": "महाराष्ट्र",
+      "en": "Maharashtra"
+    },
+    "district": {
+      "hi": "हिंगोली",
+      "en": "Hingoli"
+    },
+    "locality": {
+      "hi": "औंढा नागनाथ",
+      "en": "Aundha Nagnath"
+    },
+    "nearestTown": {
+      "hi": "हिंगोली",
+      "en": "Hingoli"
+    },
+    "refs": [
+      {
+        "sourceId": "ah",
+        "locator": "Aundha Nagnath • Jyotirlinga and tradition of Dharmraj"
+      },
+      {
+        "sourceId": "ah",
+        "locator": "How to Reach • road from Hingoli"
+      }
+    ]
+  },
+  "location": {
+    "precision": "site",
+    "lat": 19.5374,
+    "lon": 77.0404,
+    "refs": [
+      {
+        "sourceId": "amap",
+        "locator": "Latitude and longitude of OSM way 1041724468 (19.53737, 77.04043)"
+      }
+    ]
+  },
+  "localTraditions": [
+    {
+      "text": {
+        "hi": "औंढा में एक मान्यता है कि वनवास के दौरान पाण्डवों में सबसे बड़े युधिष्ठिर ने यहाँ मंदिर बनवाया था।",
+        "en": "A tradition at Aundha credits Yudhishthira, the eldest Pandava, with building a shrine here during the brothers’ exile."
+      },
+      "refs": [
+        {
+          "sourceId": "ah",
+          "locator": "Aundha Nagnath • Jyotirlinga and tradition of Dharmraj"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "संत नामदेव की एक कथा भी इस मंदिर से जुड़ी है। कहते हैं कि अपने भक्त की ओर मुख करने के लिए भगवान ने मंदिर का प्रवेश द्वार ही नामदेव की ओर घुमा दिया।",
+        "en": "A story about the poet-saint Namdev tells how the Lord turned the very entrance of the temple to face his devotee."
+      },
+      "refs": [
+        {
+          "sourceId": "ag",
+          "locator": "Aundha • legend of Namdev and the entrance"
+        }
+      ]
+    }
+  ],
+  "geography": {
+    "landscape": [
+      {
+        "text": {
+          "hi": "मंदिर के निचले हिस्से में गहरे रंग के पत्थर पर नक्काशी की कई कतारें हैं। उनके ऊपर हल्के रंग का शिखर उठता है। हिंगोली ज़िले का विवरण मंदिर को हेमाडपंती शैली का बताता है।",
+          "en": "Bands of carving run around the dark stone walls beneath a pale tower. The Hingoli district account describes the temple as an example of Hemadpanti architecture."
+        },
+        "refs": [
+          {
+            "sourceId": "ah",
+            "locator": "Carvings and Hemadpanthi architecture"
+          },
+          {
+            "sourceId": "aundha",
+            "locator": "Photograph • walls and tower"
+          }
+        ]
+      }
+    ],
+    "waters": [
+      {
+        "text": {
+          "hi": "औंढा नगर में हरिहर तालाब है। इस मानव निर्मित तालाब में बारिश और ज़मीन से रिसकर आने वाला पानी भरता है।",
+          "en": "Aundha town has a man-made lake called Harihar Talav, fed by rain and groundwater seepage."
+        },
+        "refs": [
+          {
+            "sourceId": "aw",
+            "locator": "Annexure I • Harihar talav, Aundha Nagar Panchayat, Hingoli"
+          }
+        ]
+      }
+    ],
+    "hills": []
+  },
+  "history": [
+    {
+      "when": {
+        "hi": "संभवतः 13वीं सदी",
+        "en": "Probably the 13th century"
+      },
+      "precision": "approximate",
+      "event": {
+        "hi": "महाराष्ट्र के गज़ेटियर में मंदिर को देवगिरि के यादवों के समय का माना गया है। महाराष्ट्र पर्यटन इस काल के काम को मंदिर का पुनर्निर्माण बताता है।",
+        "en": "The Maharashtra gazetteer places the temple in the period of the Yadavas of Devagiri. Maharashtra Tourism describes the work in this period as a rebuilding."
+      },
+      "refs": [
+        {
+          "sourceId": "ag",
+          "locator": "Aundha • probable date under the Yadavas of Devagiri"
+        },
+        {
+          "sourceId": "at",
+          "locator": "Seuna or Yadava reconstruction"
+        }
+      ]
+    }
+  ],
+  "visit": [
+    {
+      "topic": "approach",
+      "text": {
+        "hi": "हिंगोली से औंढा सड़क मार्ग से करीब 24 किलोमीटर है। रेल से आने वालों के लिए हिंगोली निकटतम स्टेशन है।",
+        "en": "Aundha is about 24 kilometres by road from Hingoli, the nearest railway station."
+      },
+      "officialUrl": "https://hingoli.nic.in/en/tourist-place/aundha-nagnath/",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "ah",
+          "locator": "How to Reach • By Train and By Road"
+        }
+      ]
+    },
+    {
+      "topic": "festival",
+      "text": {
+        "hi": "शिवरात्रि और विजयादशमी पर यहाँ बड़ी संख्या में श्रद्धालु आते हैं।",
+        "en": "Shivaratri and Vijayadashami draw large numbers of pilgrims."
+      },
+      "officialUrl": "https://hingoli.nic.in/en/tourist-place/aundha-nagnath/",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "ah",
+          "locator": "Festivals at Aundha Nagnath"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "aundha",
+      "subject": "site",
+      "fileName": "File:Aundha Nagnath.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Aundha_Nagnath.jpg",
+      "pageRevision": 1043735723,
+      "fileTimestamp": "2024-04-12T00:05:00Z",
+      "title": "Aundha Nagnath.jpg",
+      "rightsBasis": "CC-BY-SA",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Aundha_Nagnath.jpg",
+      "creators": [
+        {
+          "name": "Kmohankar"
+        }
+      ],
+      "creditLine": "Aundha Nagnath.jpg — Kmohankar, Wikimedia Commons, CC BY-SA 4.0",
+      "creditLinks": [
+        "https://commons.wikimedia.org/wiki/File:Aundha_Nagnath.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "changes": {
+        "hi": "मूल फ़ाइल में कोई बदलाव नहीं।",
+        "en": "Original file unchanged."
+      },
+      "alt": {
+        "hi": "औंढा नागनाथ मंदिर की गहरे पत्थर की नक्काशीदार दीवारों के ऊपर सफ़ेद शिखर।",
+        "en": "A white tower above the carved dark stone walls of Aundha Nagnath Temple."
+      },
+      "caption": {
+        "hi": "औंढा नागनाथ मंदिर।",
+        "en": "Aundha Nagnath Temple."
+      },
+      "refs": [
+        {
+          "sourceId": "aundha",
+          "locator": "Summary, Licensing and current file history (UTC, minute precision)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    }
+  ],
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "ah",
+      "kind": "government",
+      "title": "Aundha Nagnath",
+      "creatorOrPublisher": "Hingoli District",
+      "url": "https://hingoli.nic.in/en/tourist-place/aundha-nagnath/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "amap",
+      "kind": "cartography",
+      "title": "Nageshwar Jyotirling, Aundha Nagnath • OSM way 1041724468",
+      "creatorOrPublisher": "© OpenStreetMap contributors via Mapcarta",
+      "url": "https://mapcarta.com/W1041724468",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "ag",
+      "kind": "gazetteer",
+      "title": "Parbhani District Gazetteer • Places, Aundha",
+      "creatorOrPublisher": "Gazetteers Department, Maharashtra",
+      "url": "https://www.gazetteers.maharashtra.gov.in/cultural.maharashtra.gov.in/english/gazetteer/parbhani/chapters/places/main_frame.htm",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "aundha",
+      "kind": "other",
+      "title": "File:Aundha Nagnath.jpg",
+      "creatorOrPublisher": "Kmohankar",
+      "url": "https://commons.wikimedia.org/wiki/File:Aundha_Nagnath.jpg",
+      "edition": "Commons oldid 1043735723",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "aw",
+      "kind": "government",
+      "title": "Action plan for restoration of lake and water bodies in Maharashtra • Annexure I",
+      "creatorOrPublisher": "Maharashtra Pollution Control Board",
+      "url": "https://www.mpcb.gov.in/sites/default/files/actionplan/FINALACTIONPLANrestorationofwaterbodiesMaharashtra15072021.pdf#page=101",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "at",
+      "kind": "government",
+      "title": "Aundha Nagnath",
+      "creatorOrPublisher": "Maharashtra Tourism",
+      "url": "https://maharashtratourism.gov.in/temple/aundha-nagnath/",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

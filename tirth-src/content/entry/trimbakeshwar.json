@@ -1,0 +1,701 @@
+{
+  "schemaVersion": 1,
+  "recordType": "entry",
+  "id": "trimbakeshwar",
+  "slug": "trimbakeshwar",
+  "name": {
+    "text": {
+      "hi": "त्र्यंबकेश्वर",
+      "en": "Trimbakeshwar"
+    },
+    "sa": "त्र्यम्बकेश्वर",
+    "iast": "Tryambakeśvara",
+    "refs": [
+      {
+        "sourceId": "tn",
+        "locator": "Temple, Brahmagiri and the Godavari"
+      },
+      {
+        "sourceId": "tt",
+        "locator": "Trimbakeshwar at the foot of Brahmagiri • Jyotirlinga"
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "त्र्यंबक",
+        "en": "Tryambaka"
+      },
+      "refs": [
+        {
+          "sourceId": "k26",
+          "locator": "26.50",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 26,
+            "fromVerse": 50,
+            "toVerse": 50,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/26/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/26/"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "kind": "jyotirlinga",
+  "lead": {
+    "text": {
+      "hi": "सौ साल के सूखे में गौतम ने वरुण से पानी का ऐसा सोता माँगा जो कभी न सूखे। वरुण ने एक छोटा सा गड्ढा पानी से भर दिया। फिर उसी जल से खेत लहलहाए और उजड़ा हुआ वन फिर से आबाद हो गया।",
+      "en": "During a hundred-year drought, Gautama asked Varuna for water that would never run out. It first filled a small hollow. With that water crops grew and life returned to the forest."
+    },
+    "refs": [
+      {
+        "sourceId": "k24",
+        "locator": "24.4–8",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 24,
+          "fromVerse": 4,
+          "toVerse": 8,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/24/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/24/"
+          }
+        }
+      },
+      {
+        "sourceId": "k24",
+        "locator": "24.14–18",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 24,
+          "fromVerse": 14,
+          "toVerse": 18,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/24/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/24/"
+          }
+        }
+      },
+      {
+        "sourceId": "k24",
+        "locator": "24.28–33",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 24,
+          "fromVerse": 28,
+          "toVerse": 33,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/24/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/24/"
+          }
+        }
+      }
+    ]
+  },
+  "readings": [
+    {
+      "listId": "kotirudra-gitagraph",
+      "position": 8,
+      "sourceName": {
+        "hi": "त्र्यंबक",
+        "en": "Tryambaka"
+      },
+      "sourceNameSa": "त्र्यम्बकं",
+      "locationPhraseSa": "गौतमीतटे",
+      "form": {
+        "hi": "त्र्यंबक",
+        "en": "Tryambaka"
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.22",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 22,
+            "toVerse": 22,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "listId": "dvadasha-sanskritdocuments",
+      "position": 10,
+      "sourceName": {
+        "hi": "त्र्यंबक",
+        "en": "Tryambaka"
+      },
+      "sourceNameSa": "त्र्यम्बकं",
+      "locationPhraseSa": "गौतमीतटे",
+      "form": {
+        "hi": "त्र्यंबक",
+        "en": "Tryambaka"
+      },
+      "refs": [
+        {
+          "sourceId": "st",
+          "locator": "3a"
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "text": {
+        "hi": "गौतम ऋषि और उनकी पत्नी अहल्या ब्रह्मगिरि पर रहते थे। ऐसा सूखा पड़ा कि एक हरा पत्ता भी नज़र नहीं आता था। गौतम ने छह महीने तप करके वरुण से वर्षा माँगी। वरुण ने कहा कि वे वर्षा नहीं करा सकते। तब गौतम ने जल का ऐसा स्रोत माँगा जो कभी न सूखे।",
+        "en": "The sage Gautama and his wife Ahalya lived on Brahmagiri. A drought left scarcely a green leaf in sight. After six months of penance Gautama asked Varuna for rain. When Varuna said he could not grant rain, Gautama asked for a source of water that would never dry up."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k24",
+          "locator": "24.2–14",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 24,
+            "fromVerse": 2,
+            "toVerse": 14,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/24/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/24/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "वरुण के कहने पर गौतम ने एक हाथ जितना चौड़ा गड्ढा खोदा। वरुण ने उसे जल से भर दिया और कहा कि यह तीर्थ गौतम के नाम से जाना जाएगा। गौतम ने धान और जौ बोए। ऋषि, पशु और पक्षी बड़ी संख्या में वहाँ आकर बस गए।",
+        "en": "At Varuna’s bidding Gautama dug a hollow a hand’s breadth across. Varuna filled it with water and said the place would bear Gautama’s name. Gautama sowed rice and barley. Sages, animals and birds came in great numbers to live there."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k24",
+          "locator": "24.15–20",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 24,
+            "fromVerse": 15,
+            "toVerse": 20,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/24/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/24/"
+            }
+          }
+        },
+        {
+          "sourceId": "k24",
+          "locator": "24.28–33",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 24,
+            "fromVerse": 28,
+            "toVerse": 33,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/24/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/24/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "एक दिन पानी भरने को लेकर गौतम के शिष्यों और कुछ ऋषियों की पत्नियों के बीच कहासुनी हो गई। बात ऋषियों तक बदले हुए रूप में पहुँची। उन्होंने गणेश से वर माँगा कि गौतम को आश्रम से निकलवा दें। गणेश ने याद दिलाया कि भूख के दिनों में गौतम ने ही उनकी मदद की थी। फिर भी वे अपनी बात पर अड़े रहे।",
+        "en": "One day Gautama’s pupils and the wives of some sages quarrelled over drawing water. The sages heard a distorted account and asked Ganesha to have Gautama driven out. Ganesha reminded them who had helped them when they were hungry. They insisted."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k25",
+          "locator": "25.1–12",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 25,
+            "fromVerse": 1,
+            "toVerse": 12,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/25/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/25/"
+            }
+          }
+        },
+        {
+          "sourceId": "k25",
+          "locator": "25.14–26",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 25,
+            "fromVerse": 14,
+            "toVerse": 26,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/25/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/25/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "गणेश एक दुर्बल गाय बनकर गौतम के खेत में अनाज खाने लगे। गौतम ने घास के एक गुच्छे से गाय को हटाना चाहा। घास छूते ही वह गिर पड़ी और मर गई। ऋषियों ने गौतम पर गोहत्या का आरोप लगाया। तिरस्कार और पत्थरों की मार सहकर गौतम और अहल्या को आश्रम छोड़ना पड़ा।",
+        "en": "Ganesha took the form of a frail cow and began eating the grain in Gautama’s field. Gautama tried to shoo her away with a tuft of grass. At its touch she fell dead. The sages accused him of killing a cow. Amid insults and a shower of stones, Gautama and Ahalya left the hermitage."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k25",
+          "locator": "25.26–43",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 25,
+            "fromVerse": 26,
+            "toVerse": 43,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/25/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/25/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "गौतम ने उन्हीं ऋषियों से प्रायश्चित्त की विधि पूछी। एक उपाय था गंगा को वहाँ लाना और मिट्टी के शिवलिंग बनाकर पूजा करना। गौतम और अहल्या पूजा में लग गए। शिव ने प्रकट होकर कहा कि गौतम निर्दोष हैं और उनके साथ छल हुआ है। गौतम ने कहा कि उन ऋषियों ने तो मेरा उपकार किया, उन्हीं के कारण आपके दर्शन हुए।",
+        "en": "Gautama asked those same sages how to make amends. One course they proposed was to bring the Ganga there and worship Shiva in lingas made of earth. Gautama and Ahalya began their worship. Shiva appeared and told Gautama he was innocent and had been deceived. Gautama said the sages had done him a kindness. Thanks to them, he had seen Shiva."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k25",
+          "locator": "25.45–58",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 25,
+            "fromVerse": 45,
+            "toVerse": 58,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/25/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/25/"
+            }
+          }
+        },
+        {
+          "sourceId": "k26",
+          "locator": "26.1–13",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 26,
+            "fromVerse": 1,
+            "toVerse": 13,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/26/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/26/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "गौतम ने सबके भले के लिए गंगा माँगी। गंगा ने शिव से कहा कि वे भी देवी और गणों के साथ यहीं रहें। शिव बोले, “गंगा, मैं तुमसे अलग कहाँ हूँ?” गंगा यहाँ गौतमी नाम से और शिव त्र्यंबक नाम से रहे।",
+        "en": "Gautama asked for the Ganga for the good of all. Ganga asked Shiva to stay near her with the goddess and his attendants. Shiva replied that he was never apart from her. Here the river came to be known as Gautami and Shiva as Tryambaka."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k26",
+          "locator": "26.17–24",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 26,
+            "fromVerse": 17,
+            "toVerse": 24,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/26/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/26/"
+            }
+          }
+        },
+        {
+          "sourceId": "k26",
+          "locator": "26.28–35",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 26,
+            "fromVerse": 28,
+            "toVerse": 35,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/26/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/26/"
+            }
+          }
+        },
+        {
+          "sourceId": "k26",
+          "locator": "26.39–50",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 26,
+            "fromVerse": 39,
+            "toVerse": 50,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/26/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/26/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "देवताओं ने गंगा से कहा कि जब भी बृहस्पति सिंह राशि में होंगे, वे सब यहाँ आएँगे। पुराण में इस समय देवताओं के साथ सभी तीर्थों के भी यहाँ आने की बात है।",
+        "en": "The gods promised Ganga they would all come here whenever Jupiter was in Leo. The Purana says that all the sacred places come with them."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k26",
+          "locator": "26.41–47",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 26,
+            "fromVerse": 41,
+            "toVerse": 47,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/26/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/26/"
+            }
+          }
+        },
+        {
+          "sourceId": "k26",
+          "locator": "26.51–53",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 26,
+            "fromVerse": 51,
+            "toVerse": 53,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/26/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/26/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "ब्रह्मगिरि पर गूलर की एक डाल से जलधारा फूटी। इस जगह का नाम गंगाद्वार पड़ा। गौतम को सताने वाले ऋषि स्नान करने आए तो गंगा ओझल हो गईं। गौतम ने उनके लिए भी विनती की। गंगा के कहने पर उन्होंने पर्वत की 101 परिक्रमाएँ कीं और गौतम से क्षमा माँगी। गंगाद्वार के नीचे गौतम ने कुश घास का घेरा बनाया। गंगा वहाँ फिर प्रकट हुईं। यही कुशावर्त तीर्थ है।",
+        "en": "Water flowed from a branch of a cluster fig on Brahmagiri. The place became known as Gangadvara. When the sages who had wronged Gautama came to bathe, Ganga vanished. Gautama pleaded for them too. At her request they walked around the mountain 101 times and asked his forgiveness. Below Gangadvara, Gautama made a ring of kusha grass. Ganga appeared there again, at the place called Kushavarta."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k27",
+          "locator": "27.3–22",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 27,
+            "fromVerse": 3,
+            "toVerse": 22,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/27/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/27/"
+            }
+          }
+        },
+        {
+          "sourceId": "k27",
+          "locator": "Chapter summary • enclosure of kusha grass"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "ऋषियों ने सूत से पूछा कि उन्होंने तो गौतम के शाप की कथा सुनी थी। सूत ने कहा कि वह दूसरे कल्प की कथा है। उस कथा में ऋषि खुद एक नकली गाय बनाते हैं। छल का पता चलने पर गौतम क्रोध में उन्हें शाप देते हैं कि वे शिव की भक्ति से दूर हो जाएँगे।",
+        "en": "The listeners had heard that Gautama cursed the sages. Suta explained that this telling belonged to another cycle of creation. In it the sages themselves fashion a counterfeit cow. Discovering the trick, Gautama angrily curses them to lose their devotion to Shiva."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k27",
+          "locator": "27.23–24",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 27,
+            "fromVerse": 23,
+            "toVerse": 24,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/27/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/27/"
+            }
+          }
+        },
+        {
+          "sourceId": "k27",
+          "locator": "27.28–35",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 27,
+            "fromVerse": 28,
+            "toVerse": 35,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/27/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/27/"
+            }
+          }
+        },
+        {
+          "sourceId": "k27",
+          "locator": "27.40–45",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 27,
+            "fromVerse": 40,
+            "toVerse": 45,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/27/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/27/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "नाशिक और त्र्यंबकेश्वर में सिंहस्थ कुंभ का संबंध बृहस्पति के सिंह राशि में आने से है। परंपरा के अनुसार शैव साधु त्र्यंबकेश्वर के कुशावर्त में और वैष्णव साधु नाशिक के रामतीर्थ में स्नान करते हैं।",
+        "en": "The Simhastha Kumbh at Nashik and Trimbakeshwar is associated with Jupiter entering Leo. By tradition, Shaiva ascetics bathe at Kushavarta in Trimbakeshwar and Vaishnava ascetics at Ramtirth in Nashik."
+      },
+      "basis": "wider-tradition",
+      "refs": [
+        {
+          "sourceId": "k26",
+          "locator": "Wider tradition • after 26.51"
+        },
+        {
+          "sourceId": "sim",
+          "locator": "Two bathing places • Kushavarta and Ramtirth"
+        }
+      ]
+    }
+  ],
+  "identifications": {
+    "status": "single",
+    "assessment": {
+      "text": {
+        "hi": "सूची में त्र्यंबक गौतमी के तट पर हैं। नाशिक ज़िले में ब्रह्मगिरि के नीचे त्र्यंबकेश्वर मंदिर और उसके पास कुशावर्त कुंड है। यहाँ गोदावरी को गौतमी भी कहा जाता है।",
+        "en": "The list places Tryambaka on the Gautami. In Nashik district, Trimbakeshwar Temple stands below Brahmagiri, near the Kushavarta tank. Gautami is another name for the Godavari here."
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.22",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 22,
+            "toVerse": 22,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "k26",
+          "locator": "26.50",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 26,
+            "fromVerse": 50,
+            "toVerse": 50,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/26/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/26/"
+            }
+          }
+        },
+        {
+          "sourceId": "tn",
+          "locator": "Temple, Brahmagiri and the Godavari"
+        },
+        {
+          "sourceId": "tk",
+          "locator": "Kushavart Tirtha • location, construction and reappearance of the Godavari"
+        },
+        {
+          "sourceId": "k26",
+          "locator": "The place today • after 26.50"
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "siteId": "trimbakeshwar-trimbak",
+        "basis": "multiple",
+        "explanation": {
+          "hi": "ब्रह्मगिरि, गोदावरी का उद्गम और कुशावर्त, तीनों इस तीर्थ की पहचान से जुड़े हैं। मंदिर न्यास इसे बारह ज्योतिर्लिंगों में गिनता है।",
+          "en": "Brahmagiri, the source of the Godavari and Kushavarta all figure in the identification of this shrine. The temple trust counts it among the twelve Jyotirlingas."
+        },
+        "refs": [
+          {
+            "sourceId": "tt",
+            "locator": "Trimbakeshwar at the foot of Brahmagiri • Jyotirlinga"
+          },
+          {
+            "sourceId": "tk",
+            "locator": "Kushavart Tirtha • location, construction and reappearance of the Godavari"
+          },
+          {
+            "sourceId": "k27",
+            "locator": "27.3–6",
+            "passage": {
+              "workId": "shiv-purana",
+              "sectionId": "kotirudra-samhita",
+              "chapter": 27,
+              "fromVerse": 3,
+              "toVerse": 6,
+              "links": {
+                "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/27/",
+                "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/27/"
+              }
+            }
+          },
+          {
+            "sourceId": "k27",
+            "locator": "27.19–20",
+            "passage": {
+              "workId": "shiv-purana",
+              "sectionId": "kotirudra-samhita",
+              "chapter": 27,
+              "fromVerse": 19,
+              "toVerse": 20,
+              "links": {
+                "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/27/",
+                "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/27/"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "tn",
+      "kind": "government",
+      "title": "Trimbakeshwar Temple",
+      "creatorOrPublisher": "Nashik District",
+      "url": "https://nashik.gov.in/en/tourist-place/trimbakeshwar-temple/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "tt",
+      "kind": "custodian",
+      "title": "History",
+      "creatorOrPublisher": "Shri Trimbakeshwar Devsthan Trust",
+      "url": "https://trimbakeshwartrust.com/history",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k26",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 26",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/26/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k24",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 24",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/24/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k1",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 1",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "st",
+      "kind": "hymn",
+      "title": "द्वादशज्योतिर्लिङ्गानि",
+      "creatorOrPublisher": "Sanskrit Documents",
+      "url": "https://sanskritdocuments.org/doc_shiva/jyotirling.html",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k25",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 25",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/25/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k27",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 27",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/27/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "sim",
+      "kind": "government",
+      "title": "About Simhastha Kumbh",
+      "creatorOrPublisher": "Government of Maharashtra",
+      "url": "https://simhasthamahakumbh.maharashtra.gov.in/about-kumbh",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "tk",
+      "kind": "government",
+      "title": "Kushavart Tirtha",
+      "creatorOrPublisher": "Nashik District",
+      "url": "https://nashik.gov.in/en/tourist-place/kushavart-tirtha-trimbakeshwar/",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

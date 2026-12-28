@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "recordType": "entry",
+  "id": "kashi-vishwanath",
+  "slug": "kashi-vishwanath",
+  "name": {
+    "text": {
+      "hi": "काशी विश्वनाथ",
+      "en": "Kashi Vishwanath"
+    },
+    "sa": "काशीविश्वनाथ",
+    "iast": "Kāśīviśvanātha",
+    "refs": [
+      {
+        "sourceId": "vd",
+        "locator": "Opening paragraph • location, deity and names"
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "विश्वेश्वर",
+        "en": "Vishveshvara"
+      },
+      "refs": [
+        {
+          "sourceId": "k22",
+          "locator": "22.32",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 22,
+            "fromVerse": 32,
+            "toVerse": 32,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/22/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/22/"
+            }
+          }
+        },
+        {
+          "sourceId": "vd",
+          "locator": "Opening paragraph • location, deity and names"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "विश्वेश",
+        "en": "Vishvesha"
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.22",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 22,
+            "toVerse": 22,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "kind": "jyotirlinga",
+  "lead": {
+    "text": {
+      "hi": "सृष्टि से पहले आकाश में एक नगरी थी। जब वह जल में बहने लगी तो शिव ने उसे अपने त्रिशूल पर थाम लिया। शिवपुराण में काशी की कथा यहीं से शुरू होती है।",
+      "en": "Before the world was made, a city stood in the sky. When a flood threatened to carry it away, Shiva caught it on his trident. This is where the Shiv Purana begins the story of Kashi."
+    },
+    "refs": [
+      {
+        "sourceId": "k22",
+        "locator": "22.7–17",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 22,
+          "fromVerse": 7,
+          "toVerse": 17,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/22/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/22/"
+          }
+        }
+      }
+    ]
+  },
+  "readings": [
+    {
+      "listId": "kotirudra-gitagraph",
+      "position": 7,
+      "sourceName": {
+        "hi": "विश्वेश",
+        "en": "Vishvesha"
+      },
+      "sourceNameSa": "विश्वेशं",
+      "locationPhraseSa": "वाराणस्यां",
+      "form": {
+        "hi": "विश्वेश",
+        "en": "Vishvesha"
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.22",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 22,
+            "toVerse": 22,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "listId": "dvadasha-sanskritdocuments",
+      "position": 9,
+      "sourceName": {
+        "hi": "विश्वेश",
+        "en": "Vishvesha"
+      },
+      "sourceNameSa": "विश्वेशं",
+      "locationPhraseSa": "वाराणस्यां",
+      "form": {
+        "hi": "विश्वेश",
+        "en": "Vishvesha"
+      },
+      "refs": [
+        {
+          "sourceId": "st",
+          "locator": "3a"
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "text": {
+        "hi": "प्रकृति और पुरुष को तप करने का आदेश मिला। दोनों ने पूछा कि अभी तो कोई जगह ही नहीं है, हम तप कहाँ करें? शिव ने अपने तेज से पाँच कोस की एक नगरी बनाई और उसे आकाश में ठहरा दिया।",
+        "en": "Prakriti and Purusha were asked to practise austerities. Where could they do so, they asked, when there was no place yet? From his own radiance Shiva made a city five kroshas across and set it in the sky."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k22",
+          "locator": "22.5–10",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 22,
+            "fromVerse": 5,
+            "toVerse": 10,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/22/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/22/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "विष्णु वहाँ तप में बैठ गए। उनके श्रम से जल की धाराएँ बह निकलीं। यह अद्भुत दृश्य देखकर उन्होंने सिर हिलाया तो उनके कान से एक मणि गिर पड़ी। जहाँ वह गिरी, वह तीर्थ मणिकर्णिका कहलाया। जल में बहती नगरी को शिव ने त्रिशूल पर सँभाल लिया।",
+        "en": "Vishnu settled there in meditation. Streams of water poured from him with the effort. As he shook his head in wonder, a jewel fell from his ear. The spot became the sacred place called Manikarnika. Shiva caught the city on his trident as the waters swept it away."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k22",
+          "locator": "22.11–15",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 22,
+            "fromVerse": 11,
+            "toVerse": 15,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/22/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/22/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "सृष्टि बनी तो शिव ने अविमुक्त लिंग की स्थापना की और उसे यह स्थान कभी न छोड़ने को कहा। फिर काशी को त्रिशूल से उतारकर धरती पर रखा। कथा कहती है कि ब्रह्मा का दिन बीतने पर शिव काशी को फिर उठा लेते हैं और नई सृष्टि के साथ उसे लौटा देते हैं।",
+        "en": "Once creation was under way, Shiva installed the Avimukta linga and asked it never to leave this place. He lowered Kashi from his trident to earth. At the end of each day of Brahma, the story says, Shiva lifts the city again and sets it down when creation begins anew."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k22",
+          "locator": "22.16–24",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 22,
+            "fromVerse": 16,
+            "toVerse": 24,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/22/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/22/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "अविमुक्त ने शिव से प्रार्थना की कि वे काशी को अपनी राजधानी बनाएँ और सबको संसार के सागर से पार लगाएँ। शिव सबके कल्याण के लिए वहीं रहे।",
+        "en": "Avimukta asked Shiva to make Kashi his capital and help all beings cross the ocean of worldly existence. Shiva stayed for the good of all."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k22",
+          "locator": "22.34–40",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 22,
+            "fromVerse": 34,
+            "toVerse": 40,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/22/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/22/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "पार्वती ने पूछा कि अविमुक्त क्षेत्र की ऐसी क्या महिमा है। शिव ने कहा कि यहाँ प्राण छोड़ने वाले हर जीव को मुक्ति मिलती है। वे उम्र, जन्म और जीवन की अलग-अलग स्थितियाँ गिनाकर कहते हैं कि इसके लिए विद्या, भक्ति, कर्मकाण्ड या दान की शर्त भी नहीं है।",
+        "en": "Parvati asked what made Avimukta special. Shiva told her that every being who dies here attains liberation. He spoke of people of many ages, backgrounds and circumstances. Learning, devotion, ritual and gifts, he said, were no prerequisites."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k23",
+          "locator": "23.3–7",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 23,
+            "fromVerse": 3,
+            "toVerse": 7,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/23/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/23/"
+            }
+          }
+        },
+        {
+          "sourceId": "k23",
+          "locator": "23.13–19",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 23,
+            "fromVerse": 13,
+            "toVerse": 19,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/23/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/23/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "फिर शिव समझाते हैं कि कर्म का फल भी भोगना पड़ता है। उनके अनुसार यहीं पाप करने वाले को मुक्ति से पहले भैरव का दंड सहना होता है। वे पिछले जन्मों के संचित कर्म, इस जन्म में किए जा रहे कर्म और उन कर्मों का भेद बताते हैं जिनका फल अभी मिल रहा है।",
+        "en": "Shiva goes on to say that actions still have consequences. Someone who does wrong in Kashi, he says, undergoes Bhairava’s punishment before liberation. He distinguishes deeds accumulated in past lives, deeds being done now and those already bearing fruit."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k23",
+          "locator": "23.35–45",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 23,
+            "fromVerse": 35,
+            "toVerse": 45,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/23/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/23/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "शिव के अनुसार काशी में गंगा स्नान से पहले दो तरह के कर्म मिट जाते हैं। जिनका फल मिलना शुरू हो चुका है, वे उसे भोगने पर ही समाप्त होते हैं। काशी में मृत्यु के साथ उनका भी अंत हो जाता है।",
+        "en": "In Shiva’s account, bathing in the Ganga at Kashi clears the first two kinds of karma. The third must run its course. At death in Kashi, that too comes to an end."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k23",
+          "locator": "23.45–49",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 23,
+            "fromVerse": 45,
+            "toVerse": 49,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/23/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/23/"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "identifications": {
+    "status": "single",
+    "assessment": {
+      "text": {
+        "hi": "सूची में वाराणसी के विश्वेश हैं। कथा में शिव को विश्वेश्वर भी कहा गया है। वाराणसी में आज इसी तीर्थ को काशी विश्वनाथ के नाम से जाना जाता है।",
+        "en": "The list names Vishvesha in Varanasi. The story also addresses Shiva as Vishveshvara. The shrine in Varanasi is widely known today as Kashi Vishwanath."
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.22",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 22,
+            "toVerse": 22,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "k22",
+          "locator": "22.32",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 22,
+            "fromVerse": 32,
+            "toVerse": 32,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/22/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/22/"
+            }
+          }
+        },
+        {
+          "sourceId": "vd",
+          "locator": "Opening paragraph • location, deity and names"
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "siteId": "kashi-vishwanath-varanasi",
+        "basis": "multiple",
+        "explanation": {
+          "hi": "वाराणसी का ज़िला प्रशासन गंगा के पश्चिमी तट पर स्थित विश्वनाथ मंदिर को बारह ज्योतिर्लिंगों में गिनता है।",
+          "en": "The Varanasi district account identifies Vishwanath Temple on the west bank of the Ganga as one of the twelve Jyotirlingas."
+        },
+        "refs": [
+          {
+            "sourceId": "vd",
+            "locator": "Opening paragraph • location, deity and names"
+          },
+          {
+            "sourceId": "k1",
+            "locator": "1.22",
+            "passage": {
+              "workId": "shiv-purana",
+              "sectionId": "kotirudra-samhita",
+              "chapter": 1,
+              "fromVerse": 22,
+              "toVerse": 22,
+              "links": {
+                "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+                "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "vd",
+      "kind": "government",
+      "title": "Shree Kashi Vishvanath Temple",
+      "creatorOrPublisher": "Varanasi District",
+      "url": "https://varanasi.nic.in/tourist-place/shri-kashi-vishwanath-temple/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k22",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 22",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/22/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k1",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 1",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "st",
+      "kind": "hymn",
+      "title": "द्वादशज्योतिर्लिङ्गानि",
+      "creatorOrPublisher": "Sanskrit Documents",
+      "url": "https://sanskritdocuments.org/doc_shiva/jyotirling.html",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k23",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 23",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/23/",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

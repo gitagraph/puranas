@@ -1,0 +1,604 @@
+{
+  "schemaVersion": 1,
+  "recordType": "entry",
+  "id": "bhimashankar",
+  "slug": "bhimashankar",
+  "name": {
+    "text": {
+      "hi": "भीमाशंकर",
+      "en": "Bhimashankar"
+    },
+    "sa": "भीमशङ्कर",
+    "iast": "Bhīmaśaṅkara",
+    "refs": [
+      {
+        "sourceId": "k1",
+        "locator": "1.22",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 1,
+          "fromVerse": 22,
+          "toVerse": 22,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+          }
+        }
+      },
+      {
+        "sourceId": "k21",
+        "locator": "21.53",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 21,
+          "fromVerse": 53,
+          "toVerse": 53,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/21/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/21/"
+          }
+        }
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "भीमेश्वर",
+        "en": "Bhimeshvara"
+      },
+      "refs": [
+        {
+          "sourceId": "k21",
+          "locator": "21.33",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 21,
+            "fromVerse": 33,
+            "toVerse": 33,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/21/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/21/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "भीमशंकर",
+        "en": "Bhimashankara"
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.22",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 22,
+            "toVerse": 22,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "kind": "jyotirlinga",
+  "lead": {
+    "text": {
+      "hi": "कैद में राजा सुदक्षिण ने मिट्टी का शिवलिंग बनाया और मन ही मन स्नान किया। भीम की तलवार उस लिंग को छू पाती, उससे पहले ही शिव उसमें से प्रकट हो गए।",
+      "en": "In prison King Sudakshina made a linga of earth and pictured himself bathing for worship. Before Bhima’s sword could touch the linga, Shiva appeared from it."
+    },
+    "refs": [
+      {
+        "sourceId": "k20",
+        "locator": "20.38–45",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 20,
+          "fromVerse": 38,
+          "toVerse": 45,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/20/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/20/"
+          }
+        }
+      },
+      {
+        "sourceId": "k21",
+        "locator": "21.30–34",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 21,
+          "fromVerse": 30,
+          "toVerse": 34,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/21/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/21/"
+          }
+        }
+      }
+    ]
+  },
+  "readings": [
+    {
+      "listId": "kotirudra-gitagraph",
+      "position": 6,
+      "sourceName": {
+        "hi": "भीमशंकर",
+        "en": "Bhimashankara"
+      },
+      "sourceNameSa": "भीमशङ्करम्",
+      "locationPhraseSa": "डाकिन्यां",
+      "form": {
+        "hi": "भीमशंकर",
+        "en": "Bhimashankara"
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.22",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 22,
+            "toVerse": 22,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "listId": "dvadasha-sanskritdocuments",
+      "position": 6,
+      "sourceName": {
+        "hi": "भीमशंकर",
+        "en": "Bhimashankara"
+      },
+      "sourceNameSa": "भीमशङ्करम्",
+      "locationPhraseSa": "डाकिन्यां",
+      "form": {
+        "hi": "भीमशंकर",
+        "en": "Bhimashankara"
+      },
+      "refs": [
+        {
+          "sourceId": "st",
+          "locator": "2a"
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "text": {
+        "hi": "सह्य पर्वत पर भीम अपनी माँ कर्कटी के साथ रहता था। एक दिन उसने माँ से पूछा, “मेरे पिता कौन हैं? वे कहाँ हैं? तुम यहाँ अकेली क्यों रहती हो?” कर्कटी ने बताया कि उसके पिता रावण के छोटे भाई कुम्भकर्ण थे। राम के हाथों उनकी मृत्यु हुई थी।",
+        "en": "Bhima lived with his mother Karkati on Mount Sahya. One day he asked her who his father was, where he was and why she lived there alone. She told him that his father was Kumbhakarna, Ravana’s younger brother, and that Rama had killed him."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k20",
+          "locator": "20.4–12",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 20,
+            "fromVerse": 4,
+            "toVerse": 12,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/20/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/20/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "माँ की बात सुनकर भीम ने विष्णु से बदला लेने की ठानी। एक पैर पर खड़े होकर उसने हज़ार वर्ष तक ब्रह्मा की तपस्या की और उनसे बेजोड़ बल का वर पाया। उसने देवताओं और विष्णु को भी युद्ध में हरा दिया।",
+        "en": "Bhima resolved to take revenge on Vishnu. Standing on one foot, he spent a thousand years in penance and won a boon of unmatched strength from Brahma. In battle he overcame the gods and even Vishnu."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k20",
+          "locator": "20.19–35",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 20,
+            "fromVerse": 19,
+            "toVerse": 35,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/20/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/20/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "फिर भीम ने कामरूप के राजा सुदक्षिण को हराकर बेड़ियों में डाल दिया। वहीं राजा ने मिट्टी का शिवलिंग बनाया। गंगा की स्तुति की, मन ही मन स्नान किया और शिव का मंत्र जपने लगे। रानी दक्षिणा भी उनके साथ पूजा करने लगीं।",
+        "en": "Bhima then defeated Sudakshina, king of Kamarupa, and put him in chains. The king made an earthen linga, praised the Ganga, bathed in his mind and recited Shiva’s mantra. His queen, Dakshina, joined him in worship."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k20",
+          "locator": "20.36–47",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 20,
+            "fromVerse": 36,
+            "toVerse": 47,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/20/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/20/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "देवताओं और ऋषियों ने महाकोशी के तट पर शिव से सहायता माँगी। शिव ने उन्हें राजा के लिए आश्वासन देकर भेजा और खुद अपने गणों के साथ चुपचाप सुदक्षिण के पास पहुँच गए।",
+        "en": "On the bank of the Mahakoshi the gods and sages appealed to Shiva. He sent them to reassure the king, then quietly took his place beside Sudakshina with his attendants."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k20",
+          "locator": "20.51–67",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 20,
+            "fromVerse": 51,
+            "toVerse": 67,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/20/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/20/"
+            }
+          }
+        },
+        {
+          "sourceId": "k21",
+          "locator": "21.1–2",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 21,
+            "fromVerse": 1,
+            "toVerse": 2,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/21/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/21/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "किसी ने भीम को खबर दी कि राजा उसके विरुद्ध कोई अनुष्ठान कर रहा है। भीम तलवार लेकर पहुँचा। राजा ने साफ़ कहा कि वे शिव की पूजा कर रहे हैं और उन्हें कभी नहीं छोड़ेंगे। भीम ने मिट्टी के लिंग पर तलवार चला दी।",
+        "en": "Someone told Bhima that the king was performing a rite against him. Bhima arrived with his sword drawn. Sudakshina told him plainly that he worshipped Shiva and would never forsake him. Bhima struck at the earthen linga."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k21",
+          "locator": "21.3–7",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 21,
+            "fromVerse": 3,
+            "toVerse": 7,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/21/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/21/"
+            }
+          }
+        },
+        {
+          "sourceId": "k21",
+          "locator": "21.13–16",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 21,
+            "fromVerse": 13,
+            "toVerse": 16,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/21/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/21/"
+            }
+          }
+        },
+        {
+          "sourceId": "k21",
+          "locator": "21.21–31",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 21,
+            "fromVerse": 21,
+            "toVerse": 31,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/21/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/21/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तलवार पड़ने से पहले ही शिव प्रकट हुए। उन्होंने अपना नाम भीमेश्वर बताया और पिनाक धनुष से तलवार के दो टुकड़े कर दिए। युद्ध से धरती काँप उठी। नारद की विनती पर शिव ने एक हुँकार से भीम और उसकी सेना को भस्म कर दिया।",
+        "en": "Before the blow fell, Shiva emerged, called himself Bhimeshvara and broke the sword in two with his bow, Pinaka. The battle shook the earth. At Narada’s appeal, a single roar from Shiva reduced Bhima and his forces to ashes."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k21",
+          "locator": "21.32–46",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 21,
+            "fromVerse": 32,
+            "toVerse": 46,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/21/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/21/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "देवताओं और ऋषियों ने विनती की कि शिव यहीं रहें। उन्होंने कहा कि यहाँ आप भीमशंकर के नाम से जाने जाएँगे। शिव ने उनकी बात मान ली।",
+        "en": "The gods and sages asked Shiva to stay. In their prayer they gave him the name Bhimashankara. Shiva agreed to remain there."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k21",
+          "locator": "21.51–54",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 21,
+            "fromVerse": 51,
+            "toVerse": 54,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/21/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/21/"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "identifications": {
+    "status": "multiple",
+    "assessment": {
+      "text": {
+        "hi": "बारह नामों की सूची में डाकिनी का उल्लेख है। कथा की शुरुआत में सूत शिव के प्रकट होने का स्थान कामरूप बताते हैं। सह्य पर्वत का ज़िक्र भीम और उसकी माँ के घर के रूप में आता है। आज इस ज्योतिर्लिंग से दो तीर्थों की परंपराएँ जुड़ी हैं।",
+        "en": "The list names Dakini. At the start of the story Suta places Shiva’s appearance in Kamarupa. Mount Sahya enters the story as the home of Bhima and his mother. Two shrines today are associated with this Jyotirlinga."
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.22",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 22,
+            "toVerse": 22,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "k20",
+          "locator": "20.1–5",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 20,
+            "fromVerse": 1,
+            "toVerse": 5,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/20/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/20/"
+            }
+          }
+        },
+        {
+          "sourceId": "assam",
+          "locator": "Bhimashankar Jyotirlinga • Dakini-pahar, Pamohi and Pune"
+        },
+        {
+          "sourceId": "k21",
+          "locator": "The place today • Bhimashankar, after 21.53"
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "siteId": "bhimashankar-pune",
+        "basis": "multiple",
+        "explanation": {
+          "hi": "पुणे ज़िले में भीमा नदी के उद्गम के पास भीमाशंकर का मंदिर है। इस क्षेत्र की सह्याद्रि पहाड़ियों को कथा के सह्य पर्वत से जोड़ा जाता है।",
+          "en": "In Pune district, Bhimashankar stands near the source of the Bhima. This identification connects the Sahyadri hills with Mount Sahya in the story."
+        },
+        "refs": [
+          {
+            "sourceId": "pune",
+            "locator": "Bhimashankar • Jyotirlinga and temple architecture"
+          },
+          {
+            "sourceId": "bhwater",
+            "locator": "Section 6 • Bhimashankar hills and source of the Bhima"
+          },
+          {
+            "sourceId": "k20",
+            "locator": "20.5",
+            "passage": {
+              "workId": "shiv-purana",
+              "sectionId": "kotirudra-samhita",
+              "chapter": 20,
+              "fromVerse": 5,
+              "toVerse": 5,
+              "links": {
+                "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/20/",
+                "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/20/"
+              }
+            }
+          },
+          {
+            "sourceId": "k21",
+            "locator": "The place today • Bhimashankar, after 21.53"
+          }
+        ]
+      },
+      {
+        "siteId": "bhimashankar-pamohi",
+        "basis": "multiple",
+        "explanation": {
+          "hi": "गुवाहाटी के पास पामोही का तीर्थ डाकिनी पहाड़ पर है। असम की परंपरा यहाँ के नाम और पुराण में आए कामरूप, दोनों की ओर ध्यान दिलाती है।",
+          "en": "The Pamohi shrine near Guwahati is on Dakini Hill. The Assam tradition points both to the hill’s name and to the account of Kamarupa in the Purana."
+        },
+        "refs": [
+          {
+            "sourceId": "assam",
+            "locator": "Bhimashankar Jyotirlinga • Dakini-pahar, Pamohi and Pune"
+          },
+          {
+            "sourceId": "pti",
+            "locator": "Pamohi visit and identification with ancient Kamarupa, 19 February 2023"
+          },
+          {
+            "sourceId": "k1",
+            "locator": "1.22",
+            "passage": {
+              "workId": "shiv-purana",
+              "sectionId": "kotirudra-samhita",
+              "chapter": 1,
+              "fromVerse": 22,
+              "toVerse": 22,
+              "links": {
+                "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+                "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+              }
+            }
+          },
+          {
+            "sourceId": "k20",
+            "locator": "20.2",
+            "passage": {
+              "workId": "shiv-purana",
+              "sectionId": "kotirudra-samhita",
+              "chapter": 20,
+              "fromVerse": 2,
+              "toVerse": 2,
+              "links": {
+                "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/20/",
+                "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/20/"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "k1",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 1",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k21",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 21",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/21/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k20",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 20",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/20/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "st",
+      "kind": "hymn",
+      "title": "द्वादशज्योतिर्लिङ्गानि",
+      "creatorOrPublisher": "Sanskrit Documents",
+      "url": "https://sanskritdocuments.org/doc_shiva/jyotirling.html",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "assam",
+      "kind": "government",
+      "title": "Anupam Assam • Bhimashankar Jyotirlinga",
+      "creatorOrPublisher": "Assam Tourism",
+      "url": "https://publications.assamtourism.gov.in/publications/files/Anupam_Assam.pdf#page=57",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "pune",
+      "kind": "government",
+      "title": "Religious Places • Bhimashankar",
+      "creatorOrPublisher": "Pune District",
+      "url": "https://pune.gov.in/en/tourism/religious-places/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "bhwater",
+      "kind": "government",
+      "title": "Bhima River • section 6",
+      "creatorOrPublisher": "Maharashtra Pollution Control Board",
+      "url": "https://www.mpcb.gov.in/sites/default/files/focus-area-reports-documents/BhimaRiverReport%20_CPCBguidelines%2018thNovember15.pdf#page=19",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "pti",
+      "kind": "other",
+      "title": "Bhimashankar Jyotirlinga located in Assam’s Kamrup, says Chief Minister",
+      "creatorOrPublisher": "Press Trust of India via ThePrint",
+      "url": "https://theprint.in/india/bhimashankar-jyotirlinga-located-in-assams-kamrup-himanta/1384444/",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

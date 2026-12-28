@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "recordType": "site",
+  "id": "bhimashankar-pamohi",
+  "slug": "bhimashankar-pamohi",
+  "name": {
+    "text": {
+      "hi": "भीमेश्वर धाम, पामोही",
+      "en": "Bhimeswar Dham, Pamohi"
+    },
+    "refs": [
+      {
+        "sourceId": "pbudget",
+        "locator": "List of religious places • item 5, Bhimeswar Dham Dwadas Jyotirlinga, Pamohi, Gorchuk"
+      },
+      {
+        "sourceId": "assam",
+        "locator": "Bhimashankar Jyotirlinga • Dakini-pahar, Pamohi and Pune"
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "भीमाशंकर धाम",
+        "en": "Bhimashankar Dham"
+      },
+      "refs": [
+        {
+          "sourceId": "pti",
+          "locator": "Pamohi visit and identification with ancient Kamarupa, 19 February 2023"
+        }
+      ]
+    }
+  ],
+  "administration": {
+    "country": {
+      "hi": "भारत",
+      "en": "India"
+    },
+    "region": {
+      "hi": "असम",
+      "en": "Assam"
+    },
+    "district": {
+      "hi": "कामरूप महानगर",
+      "en": "Kamrup Metropolitan"
+    },
+    "locality": {
+      "hi": "पामोही",
+      "en": "Pamohi"
+    },
+    "nearestTown": {
+      "hi": "गुवाहाटी",
+      "en": "Guwahati"
+    },
+    "refs": [
+      {
+        "sourceId": "kam",
+        "locator": "Pamohi–Dhalbama scheme • Schedule I, district"
+      },
+      {
+        "sourceId": "assam",
+        "locator": "Bhimashankar Jyotirlinga • Dakini-pahar, Pamohi and Pune"
+      },
+      {
+        "sourceId": "pbudget",
+        "locator": "List of religious places • item 5, Bhimeswar Dham Dwadas Jyotirlinga, Pamohi, Gorchuk"
+      }
+    ]
+  },
+  "location": {
+    "precision": "site",
+    "lat": 26.0971,
+    "lon": 91.6961,
+    "refs": [
+      {
+        "sourceId": "pam",
+        "locator": "Bhimeswar Dham • location on Dakini Hill near Pamohi, shrine vicinity (26.0971, 91.696054)"
+      }
+    ]
+  },
+  "localTraditions": [
+    {
+      "text": {
+        "hi": "पामोही में भीमेश्वर धाम को भीमाशंकर भी कहते हैं। स्थानीय मान्यता में डाकिनी पहाड़ वही डाकिनी है जिसका नाम ज्योतिर्लिंगों की सूची में आता है।",
+        "en": "Bhimeswar Dham at Pamohi is also known as Bhimashankar. Local tradition identifies Dakini Hill with the Dakini named in the list of Jyotirlingas."
+      },
+      "refs": [
+        {
+          "sourceId": "pbudget",
+          "locator": "List of religious places • item 5, Bhimeswar Dham Dwadas Jyotirlinga, Pamohi, Gorchuk"
+        },
+        {
+          "sourceId": "assam",
+          "locator": "Bhimashankar Jyotirlinga • Dakini-pahar, Pamohi and Pune"
+        },
+        {
+          "sourceId": "pti",
+          "locator": "Pamohi visit and identification with ancient Kamarupa, 19 February 2023"
+        },
+        {
+          "sourceId": "k1",
+          "locator": "1.22",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 22,
+            "toVerse": 22,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "geography": {
+    "landscape": [
+      {
+        "text": {
+          "hi": "पूजा का स्थान चट्टानों के बीच है। चढ़ाई में पत्थरों की पगडंडी आती है और करीब आधे रास्ते पर गणेश का मंदिर है।",
+          "en": "The place of worship lies among rocks. A stony footpath climbs the hill, passing a Ganesha temple about halfway up."
+        },
+        "refs": [
+          {
+            "sourceId": "assam",
+            "locator": "Bhimashankar Jyotirlinga • Dakini-pahar, Pamohi and Pune"
+          },
+          {
+            "sourceId": "pamohi",
+            "locator": "Photograph • stream and rocks"
+          }
+        ]
+      }
+    ],
+    "waters": [
+      {
+        "text": {
+          "hi": "पहाड़ी धारा का पानी शिवलिंग के ऊपर से बहता है। असम पर्यटन के विवरण में पास ही गर्म पानी के एक सोते का भी उल्लेख है।",
+          "en": "Water from a hill stream runs over the linga. Assam Tourism also describes a hot spring nearby."
+        },
+        "refs": [
+          {
+            "sourceId": "assam",
+            "locator": "Bhimashankar Jyotirlinga • Dakini-pahar, Pamohi and Pune"
+          }
+        ]
+      }
+    ],
+    "hills": [
+      {
+        "text": {
+          "hi": "डाकिनी पहाड़ गुवाहाटी के दक्षिणी छोर पर पामोही के पास है।",
+          "en": "Dakini Hill is near Pamohi on the southern edge of Guwahati."
+        },
+        "refs": [
+          {
+            "sourceId": "assam",
+            "locator": "Bhimashankar Jyotirlinga • Dakini-pahar, Pamohi and Pune"
+          }
+        ]
+      }
+    ]
+  },
+  "history": [
+    {
+      "when": {
+        "hi": "2019–20",
+        "en": "2019–20"
+      },
+      "precision": "range",
+      "event": {
+        "hi": "असम सरकार के बजट भाषण के साथ दी गई धार्मिक स्थलों की सूची में पामोही के भीमेश्वर धाम का नाम “द्वादश ज्योतिर्लिंग” के साथ दर्ज है।",
+        "en": "The list of religious sites accompanying Assam’s budget speech records Bhimeswar Dham at Pamohi under a name that includes “Dwadas Jyotirlinga”."
+      },
+      "refs": [
+        {
+          "sourceId": "pbudget",
+          "locator": "List of religious places • item 5, Bhimeswar Dham Dwadas Jyotirlinga, Pamohi, Gorchuk"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hi": "फ़रवरी 2023",
+        "en": "February 2023"
+      },
+      "precision": "year",
+      "event": {
+        "hi": "पामोही की यात्रा के दौरान असम के मुख्यमंत्री ने शिवपुराण में आए कामरूप के आधार पर यहाँ के धाम को भीमाशंकर मानने का पक्ष रखा।",
+        "en": "On a visit to Pamohi, the chief minister of Assam publicly supported the identification of the shrine as Bhimashankar, citing Kamarupa in the Shiv Purana."
+      },
+      "refs": [
+        {
+          "sourceId": "pti",
+          "locator": "Pamohi visit and identification with ancient Kamarupa, 19 February 2023"
+        }
+      ]
+    }
+  ],
+  "visit": [
+    {
+      "topic": "approach",
+      "text": {
+        "hi": "गुवाहाटी से पामोही की ओर आएँ। डाकिनी पहाड़ पर मंदिर तक पहुँचने के लिए पथरीले रास्ते पर पैदल चढ़ना पड़ता है।",
+        "en": "Approach from Guwahati via Pamohi. The final climb up Dakini Hill is on foot along a rocky path."
+      },
+      "officialUrl": "https://publications.assamtourism.gov.in/publications/files/Anupam_Assam.pdf#page=57",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "assam",
+          "locator": "Bhimashankar Jyotirlinga • rock foot-track"
+        }
+      ]
+    },
+    {
+      "topic": "festival",
+      "text": {
+        "hi": "महाशिवरात्रि पर श्रद्धालु डाकिनी पहाड़ पर शिवलिंग के दर्शन और पूजा के लिए आते हैं।",
+        "en": "On Maha Shivaratri, worshippers climb Dakini Hill to offer prayers at the linga."
+      },
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "sent",
+          "locator": "Mahashivratri prayers at Pamohi"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "pamohi",
+      "subject": "site",
+      "fileName": "File:A Shiva Linga within a waterfall in Pamohi, Guwahati.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:A_Shiva_Linga_within_a_waterfall_in_Pamohi,_Guwahati.jpg",
+      "pageRevision": 1128166250,
+      "fileTimestamp": "2025-03-29T17:28:00Z",
+      "title": "A Shiva Linga within a waterfall in Pamohi, Guwahati.jpg",
+      "rightsBasis": "CC-BY-SA",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/A_Shiva_Linga_within_a_waterfall_in_Pamohi%2C_Guwahati.jpg",
+      "creators": [
+        {
+          "name": "Ishani Nath"
+        }
+      ],
+      "creditLine": "A Shiva Linga within a waterfall in Pamohi, Guwahati.jpg — Ishani Nath, Wikimedia Commons, CC BY-SA 4.0",
+      "creditLinks": [
+        "https://commons.wikimedia.org/wiki/File:A_Shiva_Linga_within_a_waterfall_in_Pamohi,_Guwahati.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "changes": {
+        "hi": "मूल फ़ाइल में कोई बदलाव नहीं।",
+        "en": "Original file unchanged."
+      },
+      "alt": {
+        "hi": "पामोही में चट्टानों के बीच शिवलिंग पर बहता पानी और आसपास चढ़ाए गए फूल।",
+        "en": "Water running over the linga among rocks at Pamohi, with flowers offered nearby."
+      },
+      "caption": {
+        "hi": "डाकिनी पहाड़ की धारा में शिवलिंग।",
+        "en": "The linga in the stream on Dakini Hill."
+      },
+      "refs": [
+        {
+          "sourceId": "pamohi",
+          "locator": "Summary, Licensing and current file history (UTC, minute precision)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    }
+  ],
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "pbudget",
+      "kind": "government",
+      "title": "Assam Budget Speech 2019–20 • list of religious places",
+      "creatorOrPublisher": "Government of Assam",
+      "url": "https://sita.assam.gov.in/sites/default/files/swf_utility_folder/departments/sita_medhassu_in_oid_4/menu/right_menu/right_menu/english_speech-2019.pdf#page=187",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "assam",
+      "kind": "government",
+      "title": "Anupam Assam • Bhimashankar Jyotirlinga",
+      "creatorOrPublisher": "Assam Tourism",
+      "url": "https://publications.assamtourism.gov.in/publications/files/Anupam_Assam.pdf#page=57",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "pti",
+      "kind": "other",
+      "title": "Bhimashankar Jyotirlinga located in Assam’s Kamrup, says Chief Minister",
+      "creatorOrPublisher": "Press Trust of India via ThePrint",
+      "url": "https://theprint.in/india/bhimashankar-jyotirlinga-located-in-assams-kamrup-himanta/1384444/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "kam",
+      "kind": "government",
+      "title": "Pamohi–Dhalbama Special Scheme Area",
+      "creatorOrPublisher": "Guwahati Metropolitan Development Authority",
+      "url": "https://gmda.assam.gov.in/sites/default/files/swf_utility_folder/departments/gmda_webcomindia_org_oid_4/menu/document/pdf_report-1-20.pdf#page=1",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "pam",
+      "kind": "cartography",
+      "title": "Bhimeswar Dham",
+      "creatorOrPublisher": "MandirFinder",
+      "url": "https://mandirfinder.com/temple/bhimeswar-dham",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k1",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 1",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "pamohi",
+      "kind": "other",
+      "title": "File:A Shiva Linga within a waterfall in Pamohi, Guwahati.jpg",
+      "creatorOrPublisher": "Ishani Nath",
+      "url": "https://commons.wikimedia.org/wiki/File:A_Shiva_Linga_within_a_waterfall_in_Pamohi,_Guwahati.jpg",
+      "edition": "Commons oldid 1128166250",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "sent",
+      "kind": "other",
+      "title": "Bhimashankar Jyotirlinga is in Kamrup, says CM Himanta Biswa Sarma",
+      "creatorOrPublisher": "The Sentinel",
+      "url": "https://www.sentinelassam.com/amp/story/topheadlines/bhimashankar-jyotirlinga-is-in-kamrup-says-cm-himanta-biswa-sarma-638233",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

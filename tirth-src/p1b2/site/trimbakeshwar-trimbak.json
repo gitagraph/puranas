@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "recordType": "site",
+  "id": "trimbakeshwar-trimbak",
+  "slug": "trimbakeshwar-trimbak",
+  "name": {
+    "text": {
+      "hi": "त्र्यंबकेश्वर मंदिर, त्र्यंबक",
+      "en": "Trimbakeshwar Temple, Trimbak"
+    },
+    "refs": [
+      {
+        "sourceId": "tn",
+        "locator": "Temple, Brahmagiri and the Godavari"
+      },
+      {
+        "sourceId": "tt",
+        "locator": "Trimbakeshwar at the foot of Brahmagiri • Jyotirlinga"
+      },
+      {
+        "sourceId": "k26",
+        "locator": "Wider tradition • after 26.51"
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "त्र्यंबक",
+        "en": "Tryambaka"
+      },
+      "refs": [
+        {
+          "sourceId": "k26",
+          "locator": "26.50",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 26,
+            "fromVerse": 50,
+            "toVerse": 50,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/26/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/26/"
+            }
+          }
+        },
+        {
+          "sourceId": "tt",
+          "locator": "Trimbakeshwar at the foot of Brahmagiri • Jyotirlinga"
+        }
+      ]
+    }
+  ],
+  "administration": {
+    "country": {
+      "hi": "भारत",
+      "en": "India"
+    },
+    "region": {
+      "hi": "महाराष्ट्र",
+      "en": "Maharashtra"
+    },
+    "district": {
+      "hi": "नाशिक",
+      "en": "Nashik"
+    },
+    "locality": {
+      "hi": "त्र्यंबक",
+      "en": "Trimbak"
+    },
+    "nearestTown": {
+      "hi": "नाशिक",
+      "en": "Nashik"
+    },
+    "refs": [
+      {
+        "sourceId": "tn",
+        "locator": "Temple, Brahmagiri and the Godavari"
+      },
+      {
+        "sourceId": "tt",
+        "locator": "Trimbakeshwar at the foot of Brahmagiri • Jyotirlinga"
+      },
+      {
+        "sourceId": "k26",
+        "locator": "Wider tradition • after 26.51"
+      }
+    ]
+  },
+  "location": {
+    "precision": "site",
+    "lat": 19.9321,
+    "lon": 73.5308,
+    "refs": [
+      {
+        "sourceId": "tmap",
+        "locator": "Latitude and longitude of OSM way 431774966 (19.93213, 73.53075)"
+      }
+    ]
+  },
+  "localTraditions": [
+    {
+      "text": {
+        "hi": "गर्भगृह में नीचे की ओर एक छोटे से गड्ढे में शिवलिंग है। यहाँ उसके तीन रूपों में ब्रह्मा, विष्णु और महेश के दर्शन की मान्यता है।",
+        "en": "The linga lies in a small recess in the floor of the sanctum. Worshippers see its three forms as Brahma, Vishnu and Mahesha."
+      },
+      "refs": [
+        {
+          "sourceId": "tf",
+          "locator": "Palkhi Sohala • three forms"
+        },
+        {
+          "sourceId": "k26",
+          "locator": "The place today • after 26.50"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "सोमवार को पालकी निकलती है। मुकुट से सजी त्र्यंबकेश्वर की प्रतिमा पालकी में रखी जाती है और श्रद्धालु उसके साथ चलते हैं।",
+        "en": "On Mondays a crowned image of Trimbakeshwar is carried in a palanquin. Worshippers walk behind it in procession."
+      },
+      "refs": [
+        {
+          "sourceId": "tf",
+          "locator": "Palkhi Sohala • Monday procession"
+        }
+      ]
+    }
+  ],
+  "geography": {
+    "landscape": [
+      {
+        "text": {
+          "hi": "ब्रह्मगिरि की तलहटी में त्र्यंबक नगर है। मंदिर से लगभग 400 मीटर दूर, नगर के बीचोंबीच कुशावर्त कुंड है।",
+          "en": "Trimbak lies at the foot of Brahmagiri. About 400 metres from the temple, the Kushavarta tank sits in the heart of town."
+        },
+        "refs": [
+          {
+            "sourceId": "tt",
+            "locator": "Trimbakeshwar at the foot of Brahmagiri • Jyotirlinga"
+          },
+          {
+            "sourceId": "tk",
+            "locator": "Kushavart Tirtha • location, construction and reappearance of the Godavari"
+          }
+        ]
+      }
+    ],
+    "waters": [
+      {
+        "text": {
+          "hi": "गोदावरी का उद्गम ब्रह्मगिरि पर है। यहाँ मान्यता है कि पहाड़ पर ओझल हुई नदी कुशावर्त में फिर दिखाई देती है।",
+          "en": "The Godavari rises on Brahmagiri. Local tradition holds that the river disappears on the hill and surfaces again at Kushavarta."
+        },
+        "refs": [
+          {
+            "sourceId": "tn",
+            "locator": "Temple, Brahmagiri and the Godavari"
+          },
+          {
+            "sourceId": "tk",
+            "locator": "Kushavart Tirtha • location, construction and reappearance of the Godavari"
+          }
+        ]
+      }
+    ],
+    "hills": [
+      {
+        "text": {
+          "hi": "पुराण में ब्रह्मगिरि से निकलने वाली धारा के पहले तीर्थ का नाम गंगाद्वार है। कुशावर्त उससे नीचे बताया गया है।",
+          "en": "The Purana calls the first bathing place on the stream from Brahmagiri Gangadvara. It places Kushavarta farther down the slope."
+        },
+        "refs": [
+          {
+            "sourceId": "k27",
+            "locator": "27.3–6",
+            "passage": {
+              "workId": "shiv-purana",
+              "sectionId": "kotirudra-samhita",
+              "chapter": 27,
+              "fromVerse": 3,
+              "toVerse": 6,
+              "links": {
+                "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/27/",
+                "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/27/"
+              }
+            }
+          },
+          {
+            "sourceId": "k27",
+            "locator": "27.19–20",
+            "passage": {
+              "workId": "shiv-purana",
+              "sectionId": "kotirudra-samhita",
+              "chapter": 27,
+              "fromVerse": 19,
+              "toVerse": 20,
+              "links": {
+                "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/27/",
+                "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/27/"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "history": [
+    {
+      "when": {
+        "hi": "1750",
+        "en": "1750"
+      },
+      "precision": "year",
+      "event": {
+        "hi": "नाशिक ज़िले के विवरण के अनुसार कुशावर्त कुंड का निर्माण इस वर्ष हुआ।",
+        "en": "The Nashik district account dates construction of the Kushavarta tank to this year."
+      },
+      "refs": [
+        {
+          "sourceId": "tk",
+          "locator": "Kushavart Tirtha • location, construction and reappearance of the Godavari"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hi": "18वीं सदी",
+        "en": "18th century"
+      },
+      "precision": "century",
+      "event": {
+        "hi": "पेशवा बालाजी बाजीराव ने पुराने मंदिर के स्थान पर वर्तमान मंदिर बनवाया।",
+        "en": "Peshwa Balaji Bajirao commissioned the present temple on the site of an earlier shrine."
+      },
+      "refs": [
+        {
+          "sourceId": "tn",
+          "locator": "Temple, Brahmagiri and the Godavari"
+        },
+        {
+          "sourceId": "tt",
+          "locator": "Constructed By Peshwa Balaji Bajirao"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hi": "1954",
+        "en": "1954"
+      },
+      "precision": "year",
+      "event": {
+        "hi": "मंदिर संस्थान का सार्वजनिक न्यास के रूप में पंजीकरण हुआ।",
+        "en": "The temple institution was registered as a public trust."
+      },
+      "refs": [
+        {
+          "sourceId": "tt",
+          "locator": "Sansthan Registration • 1954"
+        }
+      ]
+    }
+  ],
+  "visit": [
+    {
+      "topic": "approach",
+      "text": {
+        "hi": "नाशिक से त्र्यंबकेश्वर लगभग 28 किलोमीटर दूर है। राज्य परिवहन की बसें दोनों जगहों को जोड़ती हैं।",
+        "en": "Trimbakeshwar is about 28 kilometres from Nashik and is served by state transport buses."
+      },
+      "officialUrl": "https://nashik.gov.in/en/tourist-place/trimbakeshwar-temple/",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "tn",
+          "locator": "Distance from Nashik and state transport"
+        }
+      ]
+    },
+    {
+      "topic": "festival",
+      "text": {
+        "hi": "सिंहस्थ कुंभ में त्र्यंबकेश्वर का स्नान कुशावर्त में होता है। नाशिक शहर का स्नान स्थल पंचवटी में रामतीर्थ है।",
+        "en": "During the Simhastha Kumbh, the bathing place at Trimbakeshwar is Kushavarta. The one in Nashik city is Ramtirth in Panchavati."
+      },
+      "officialUrl": "https://simhasthamahakumbh.maharashtra.gov.in/about-kumbh",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "sim",
+          "locator": "Bathing at two locations"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "trimbak",
+      "subject": "site",
+      "fileName": "File:Trimbakeshwar Temple-Nashik-Maharashtra-1.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Trimbakeshwar_Temple-Nashik-Maharashtra-1.jpg",
+      "pageRevision": 1098559326,
+      "fileTimestamp": "2019-09-24T16:31:00Z",
+      "title": "Trimbakeshwar Temple-Nashik-Maharashtra-1.jpg",
+      "rightsBasis": "CC-BY-SA",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Trimbakeshwar_Temple-Nashik-Maharashtra-1.jpg",
+      "creators": [
+        {
+          "name": "Abhideo21"
+        }
+      ],
+      "creditLine": "Trimbakeshwar Temple-Nashik-Maharashtra-1.jpg — Abhideo21, Wikimedia Commons, CC BY-SA 4.0",
+      "creditLinks": [
+        "https://commons.wikimedia.org/wiki/File:Trimbakeshwar_Temple-Nashik-Maharashtra-1.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "changes": {
+        "hi": "मूल फ़ाइल में कोई बदलाव नहीं।",
+        "en": "Original file unchanged."
+      },
+      "alt": {
+        "hi": "साँझ के आकाश के सामने त्र्यंबकेश्वर मंदिर का ऊँचा पत्थर का शिखर और साथ में छोटे गुंबद।",
+        "en": "The tall stone tower and lower domes of Trimbakeshwar Temple against the evening sky."
+      },
+      "caption": {
+        "hi": "त्र्यंबकेश्वर मंदिर का बाहरी दृश्य।",
+        "en": "Exterior of Trimbakeshwar Temple."
+      },
+      "refs": [
+        {
+          "sourceId": "trimbak",
+          "locator": "Summary, Licensing and current file history (UTC, minute precision)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    }
+  ],
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "tn",
+      "kind": "government",
+      "title": "Trimbakeshwar Temple",
+      "creatorOrPublisher": "Nashik District",
+      "url": "https://nashik.gov.in/en/tourist-place/trimbakeshwar-temple/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "tt",
+      "kind": "custodian",
+      "title": "History",
+      "creatorOrPublisher": "Shri Trimbakeshwar Devsthan Trust",
+      "url": "https://trimbakeshwartrust.com/history",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k26",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 26",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/26/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "tmap",
+      "kind": "cartography",
+      "title": "Trimbakeshwar Temple • OSM way 431774966",
+      "creatorOrPublisher": "© OpenStreetMap contributors via Mapcarta",
+      "url": "https://mapcarta.com/W431774966",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "tf",
+      "kind": "custodian",
+      "title": "Palkhi Sohala and Kumbh Mela",
+      "creatorOrPublisher": "Shri Trimbakeshwar Devsthan Trust",
+      "url": "https://trimbakeshwartrust.com/news_feed_grid",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "tk",
+      "kind": "government",
+      "title": "Kushavart Tirtha",
+      "creatorOrPublisher": "Nashik District",
+      "url": "https://nashik.gov.in/en/tourist-place/kushavart-tirtha-trimbakeshwar/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k27",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 27",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/27/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "sim",
+      "kind": "government",
+      "title": "About Simhastha Kumbh",
+      "creatorOrPublisher": "Government of Maharashtra",
+      "url": "https://simhasthamahakumbh.maharashtra.gov.in/about-kumbh",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "trimbak",
+      "kind": "other",
+      "title": "File:Trimbakeshwar Temple-Nashik-Maharashtra-1.jpg",
+      "creatorOrPublisher": "Abhideo21",
+      "url": "https://commons.wikimedia.org/wiki/File:Trimbakeshwar_Temple-Nashik-Maharashtra-1.jpg",
+      "edition": "Commons oldid 1098559326",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

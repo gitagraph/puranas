@@ -16,6 +16,13 @@ for p in seed['jyotirlinga']:
     locs = [(sid, (S_.get(sid) or {}).get('location') or {}) for sid in sids]
     if locs and locs[0][1].get('lat') is not None:
         p['lat'], p['lon'] = locs[0][1]['lat'], locs[0][1]['lon']
+    def where(sid, lang):
+        a = (S_.get(sid) or {}).get('administration') or {}
+        parts = [(a.get(k) or {}).get(lang) for k in ('locality', 'region')]
+        return ', '.join(x for x in parts if x)
+    if sids and all(where(x, 'en') for x in sids):
+        p['place_hi'] = ' · '.join(where(x, 'hi') for x in sids)
+        p['place_en'] = ' · '.join(where(x, 'en') for x in sids)
     alts = [(sid, l) for sid, l in locs[1:] if l.get('lat') is not None]
     if alts:
         p['alt'] = [[l['lat'], l['lon']] for sid, l in alts]

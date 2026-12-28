@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 1,
+  "recordType": "site",
+  "id": "bhimashankar-pune",
+  "slug": "bhimashankar-pune",
+  "name": {
+    "text": {
+      "hi": "भीमाशंकर मंदिर, पुणे ज़िला",
+      "en": "Bhimashankar Temple, Pune district"
+    },
+    "refs": [
+      {
+        "sourceId": "pune",
+        "locator": "Bhimashankar • Jyotirlinga and temple architecture"
+      },
+      {
+        "sourceId": "bhwater",
+        "locator": "Section 6 • Bhimashankar hills and source of the Bhima"
+      }
+    ]
+  },
+  "aliases": [],
+  "administration": {
+    "country": {
+      "hi": "भारत",
+      "en": "India"
+    },
+    "region": {
+      "hi": "महाराष्ट्र",
+      "en": "Maharashtra"
+    },
+    "district": {
+      "hi": "पुणे",
+      "en": "Pune"
+    },
+    "locality": {
+      "hi": "भीमाशंकर",
+      "en": "Bhimashankar"
+    },
+    "refs": [
+      {
+        "sourceId": "bhwater",
+        "locator": "Section 6 • Bhimashankar hills and source of the Bhima"
+      },
+      {
+        "sourceId": "pune",
+        "locator": "Bhimashankar • Jyotirlinga and temple architecture"
+      }
+    ]
+  },
+  "location": {
+    "precision": "site",
+    "lat": 19.0720,
+    "lon": 73.5360,
+    "refs": [
+      {
+        "sourceId": "bmap",
+        "locator": "Latitude and longitude of OSM way 373720739 (19.07201, 73.53604)"
+      }
+    ]
+  },
+  "localTraditions": [
+    {
+      "text": {
+        "hi": "यहाँ भीमा नदी के जन्म की एक और कथा सुनाई जाती है। त्रिपुरासुर को हराने के बाद शिव इन पहाड़ियों में विश्राम करने बैठे। कहते हैं कि उनके पसीने की बूँदों से भीमा नदी निकली।",
+        "en": "A local account of the river’s birth tells of Shiva resting in these hills after defeating Tripurasura. Drops of sweat from his body are said to have become the Bhima River."
+      },
+      "refs": [
+        {
+          "sourceId": "mh",
+          "locator": "Legend of Tripurasura and the Bhima River"
+        }
+      ]
+    }
+  ],
+  "geography": {
+    "landscape": [
+      {
+        "text": {
+          "hi": "मंदिर का पत्थर का शिखर ऊपर जाते-जाते सँकरा होता जाता है। इसकी नागर शैली में कई छोटी आकृतियाँ और नक्काशी साथ-साथ दिखाई देती हैं।",
+          "en": "The stone tower tapers as it rises. Look closely at this Nagara-style temple and you can see small sculpted figures among the carvings."
+        },
+        "refs": [
+          {
+            "sourceId": "mh",
+            "locator": "Nagara architecture and sculptures"
+          },
+          {
+            "sourceId": "sahya",
+            "locator": "Photograph • temple tower"
+          }
+        ]
+      }
+    ],
+    "waters": [
+      {
+        "text": {
+          "hi": "भीमा नदी का उद्गम मंदिर के पास है। यहाँ से वह भीमाशंकर वन्यजीव अभयारण्य से होकर बहती है।",
+          "en": "The Bhima rises near the temple and flows through Bhimashankar Wildlife Sanctuary."
+        },
+        "refs": [
+          {
+            "sourceId": "bhwater",
+            "locator": "Section 6 • Bhimashankar hills and source of the Bhima"
+          }
+        ]
+      }
+    ],
+    "hills": [
+      {
+        "text": {
+          "hi": "पुणे ज़िले के खेड़ तालुका की ये पहाड़ियाँ सह्याद्रि का हिस्सा हैं। सह्याद्रि को पश्चिमी घाट भी कहते हैं।",
+          "en": "These hills in Khed taluka of Pune district belong to the Sahyadri range, also known as the Western Ghats."
+        },
+        "refs": [
+          {
+            "sourceId": "bhwater",
+            "locator": "Section 6 • Bhimashankar hills and source of the Bhima"
+          }
+        ]
+      }
+    ]
+  },
+  "history": [
+    {
+      "when": {
+        "hi": "13वीं सदी",
+        "en": "13th century"
+      },
+      "precision": "century",
+      "event": {
+        "hi": "पुणे ज़िले का विवरण मंदिर की पुरानी वास्तुकला को 13वीं सदी से जोड़ता है।",
+        "en": "The Pune district account dates the temple’s earlier architecture to the 13th century."
+      },
+      "refs": [
+        {
+          "sourceId": "pune",
+          "locator": "Bhimashankar • Jyotirlinga and temple architecture"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hi": "18वीं सदी",
+        "en": "18th century"
+      },
+      "precision": "century",
+      "event": {
+        "hi": "पुणे ज़िले के विवरण के अनुसार नाना फडणवीस ने सभा मंडप और शिखर बनवाए।",
+        "en": "The Pune district account credits Nana Phadnavis with commissioning the assembly hall and tower."
+      },
+      "refs": [
+        {
+          "sourceId": "pune",
+          "locator": "Bhimashankar • Jyotirlinga and temple architecture"
+        }
+      ]
+    }
+  ],
+  "visit": [
+    {
+      "topic": "season",
+      "text": {
+        "hi": "अक्तूबर से फ़रवरी तक मौसम ठंडा रहता है। जून से सितंबर की बारिश में पहाड़ियाँ हरी हो जाती हैं।",
+        "en": "October to February brings cooler weather. The monsoon from June to September turns the hills green."
+      },
+      "officialUrl": "https://maharashtratourism.gov.in/temple/bhimashankar/",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "mh",
+          "locator": "Best Time to Visit Bhimashankar"
+        }
+      ]
+    },
+    {
+      "topic": "approach",
+      "text": {
+        "hi": "पुणे से भीमाशंकर तक राज्य परिवहन की बस या टैक्सी से जा सकते हैं।",
+        "en": "State transport buses and taxis connect Pune with Bhimashankar."
+      },
+      "officialUrl": "https://maharashtratourism.gov.in/nature/bhimashankar/",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "bus",
+          "locator": "How to reach • onward travel from Pune"
+        }
+      ]
+    },
+    {
+      "topic": "festival",
+      "text": {
+        "hi": "महाशिवरात्रि यहाँ का बड़ा पर्व है। इस दिन जाने से पहले सार्वजनिक दर्शन की व्यवस्था की पुष्टि कर लें।",
+        "en": "Maha Shivaratri is a major occasion here. Check the arrangements for public darshan before making a festival trip."
+      },
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "bnews",
+          "locator": "Annual pilgrimage and temporary restrictions during renovation"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "sahya",
+      "subject": "site",
+      "fileName": "File:Bhimashankar temple, Maharashtra.JPG",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Bhimashankar_temple,_Maharashtra.JPG",
+      "pageRevision": 1280173921,
+      "fileTimestamp": "2012-03-09T15:21:00Z",
+      "title": "Bhimashankar temple, Maharashtra.JPG",
+      "rightsBasis": "CC-BY-SA",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Bhimashankar_temple%2C_Maharashtra.JPG",
+      "creators": [
+        {
+          "name": "ସୁରଥ କୁମାର ପାଢ଼ୀ"
+        }
+      ],
+      "creditLine": "Bhimashankar temple, Maharashtra.JPG — ସୁରଥ କୁମାର ପାଢ଼ୀ, Wikimedia Commons, CC BY-SA 3.0",
+      "creditLinks": [
+        "https://commons.wikimedia.org/wiki/File:Bhimashankar_temple,_Maharashtra.JPG",
+        "https://creativecommons.org/licenses/by-sa/3.0/"
+      ],
+      "changes": {
+        "hi": "मूल फ़ाइल में कोई बदलाव नहीं।",
+        "en": "Original file unchanged."
+      },
+      "alt": {
+        "hi": "आसपास की छतों के ऊपर उठता भीमाशंकर मंदिर का गहरे रंग का पत्थर का शिखर।",
+        "en": "The dark stone tower of Bhimashankar Temple rising above the surrounding roofs."
+      },
+      "caption": {
+        "hi": "सह्याद्रि में भीमाशंकर मंदिर।",
+        "en": "Bhimashankar Temple in the Sahyadri hills."
+      },
+      "refs": [
+        {
+          "sourceId": "sahya",
+          "locator": "Summary, Licensing and current file history (UTC, minute precision)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    }
+  ],
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "pune",
+      "kind": "government",
+      "title": "Religious Places • Bhimashankar",
+      "creatorOrPublisher": "Pune District",
+      "url": "https://pune.gov.in/en/tourism/religious-places/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "bhwater",
+      "kind": "government",
+      "title": "Bhima River • section 6",
+      "creatorOrPublisher": "Maharashtra Pollution Control Board",
+      "url": "https://www.mpcb.gov.in/sites/default/files/focus-area-reports-documents/BhimaRiverReport%20_CPCBguidelines%2018thNovember15.pdf#page=19",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "bmap",
+      "kind": "cartography",
+      "title": "Bhimashankar Temple • OSM way 373720739",
+      "creatorOrPublisher": "© OpenStreetMap contributors via Mapcarta",
+      "url": "https://mapcarta.com/W373720739",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "mh",
+      "kind": "government",
+      "title": "Bhimashankar Temple",
+      "creatorOrPublisher": "Maharashtra Tourism",
+      "url": "https://maharashtratourism.gov.in/temple/bhimashankar/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "sahya",
+      "kind": "other",
+      "title": "File:Bhimashankar temple, Maharashtra.JPG",
+      "creatorOrPublisher": "ସୁରଥ କୁମାର ପାଢ଼ୀ",
+      "url": "https://commons.wikimedia.org/wiki/File:Bhimashankar_temple,_Maharashtra.JPG",
+      "edition": "Commons oldid 1280173921",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "bus",
+      "kind": "government",
+      "title": "Bhimashankar • nature and access",
+      "creatorOrPublisher": "Maharashtra Tourism",
+      "url": "https://maharashtratourism.gov.in/nature/bhimashankar/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "bnews",
+      "kind": "other",
+      "title": "Bhimashankar temple remains closed on Mahashivratri for first time in decades",
+      "creatorOrPublisher": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/pune/bhimashankar-temple-remains-closed-on-mahashivratri-for-first-time-in-decades/articleshow/133812302.cms",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

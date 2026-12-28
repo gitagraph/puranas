@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "recordType": "site",
+  "id": "nageshwar-jageshwar",
+  "slug": "nageshwar-jageshwar",
+  "name": {
+    "text": {
+      "hi": "जागेश्वर धाम, अल्मोड़ा ज़िला",
+      "en": "Jageshwar Dham, Almora district"
+    },
+    "refs": [
+      {
+        "sourceId": "jd",
+        "locator": "Jageshwar Dham Temples • group of temples and Jata Ganga"
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "जागेश्वर मंदिर समूह",
+        "en": "Jageshwar temple complex"
+      },
+      "refs": [
+        {
+          "sourceId": "jd",
+          "locator": "Jageshwar Dham Temples • group of temples and Jata Ganga"
+        }
+      ]
+    }
+  ],
+  "administration": {
+    "country": {
+      "hi": "भारत",
+      "en": "India"
+    },
+    "region": {
+      "hi": "उत्तराखंड",
+      "en": "Uttarakhand"
+    },
+    "district": {
+      "hi": "अल्मोड़ा",
+      "en": "Almora"
+    },
+    "locality": {
+      "hi": "जागेश्वर",
+      "en": "Jageshwar"
+    },
+    "nearestTown": {
+      "hi": "अल्मोड़ा",
+      "en": "Almora"
+    },
+    "refs": [
+      {
+        "sourceId": "jd",
+        "locator": "Jageshwar Dham Temples • group of temples and Jata Ganga"
+      },
+      {
+        "sourceId": "jf",
+        "locator": "Jageshwar • distance from Almora"
+      }
+    ]
+  },
+  "location": {
+    "precision": "site",
+    "lat": 29.6375,
+    "lon": 79.8543,
+    "refs": [
+      {
+        "sourceId": "jmap",
+        "locator": "Latitude and longitude of OSM way 484251650 (29.6375, 79.85428)"
+      }
+    ]
+  },
+  "localTraditions": [
+    {
+      "text": {
+        "hi": "स्थानीय परंपरा में कुछ लोग देवदार के इस वन को नागेश का वन मानते हैं। इसी आधार पर जागेश्वर को दारुकावन के ज्योतिर्लिंग से जोड़ा जाता है।",
+        "en": "One local tradition sees this deodar forest as the home of Nagesha and identifies Jageshwar with the Jyotirlinga of Darukavana."
+      },
+      "refs": [
+        {
+          "sourceId": "jlocal",
+          "locator": "Jageshwar Temple • local belief about Nagesh and the deodar forest"
+        },
+        {
+          "sourceId": "k30",
+          "locator": "The place today • Nageshwar, after 30.32"
+        },
+        {
+          "sourceId": "k1",
+          "locator": "1.23",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 23,
+            "toVerse": 23,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मुख्य मंदिर में शिव के बालरूप की पूजा होती है। उन्हें बाल जागेश्वर या तरुण जागेश्वर भी कहते हैं।",
+        "en": "In the main shrine Shiva is worshipped in his youthful form, also called Bal Jageshwar or Tarun Jageshwar."
+      },
+      "refs": [
+        {
+          "sourceId": "jt",
+          "locator": "Jageshwar Mahadev • Tarun or Bal Jageshwar"
+        },
+        {
+          "sourceId": "jlocal",
+          "locator": "Bal Jageshwar in the main temple"
+        }
+      ]
+    }
+  ],
+  "geography": {
+    "landscape": [
+      {
+        "text": {
+          "hi": "जागेश्वर में पत्थर के सौ से अधिक छोटे-बड़े मंदिर पास-पास बने हैं। कहीं ऊँचे शिखर हैं, कहीं छोटे देवालय। वेदियों पर भी पत्थर की नक्काशी है।",
+          "en": "More than a hundred stone temples of different sizes stand close together at Jageshwar. Small shrines nestle beside tall towers. Even the altars bear carved stonework."
+        },
+        "refs": [
+          {
+            "sourceId": "jd",
+            "locator": "Jageshwar Dham Temples • group of temples and Jata Ganga"
+          },
+          {
+            "sourceId": "jageshwar",
+            "locator": "Photograph • temple group"
+          }
+        ]
+      }
+    ],
+    "waters": [
+      {
+        "text": {
+          "hi": "मंदिरों के पास जटा गंगा की धारा बहती है।",
+          "en": "The Jata Ganga stream runs beside the temples."
+        },
+        "refs": [
+          {
+            "sourceId": "jd",
+            "locator": "Jageshwar Dham Temples • group of temples and Jata Ganga"
+          }
+        ]
+      }
+    ],
+    "hills": [
+      {
+        "text": {
+          "hi": "मंदिर समूह कुमाऊँ की पहाड़ियों में है। घाटी में ऊँचे देवदार, चीड़ और बुरांश के पेड़ हैं।",
+          "en": "The temples lie in the hills of Kumaon. Tall deodars, pines and rhododendrons grow in the valley."
+        },
+        "refs": [
+          {
+            "sourceId": "jk",
+            "locator": "Jageshwar • setting in Kumaon"
+          },
+          {
+            "sourceId": "jt",
+            "locator": "Jata Ganga valley and trees"
+          }
+        ]
+      }
+    ]
+  },
+  "history": [
+    {
+      "when": {
+        "hi": "8वीं सदी",
+        "en": "8th century"
+      },
+      "precision": "century",
+      "event": {
+        "hi": "कुमाऊँ मंडल का विवरण मृत्युंजय मंदिर को 8वीं सदी का बताता है। जागेश्वर और नवदुर्गा समेत कई और मंदिरों का निर्माण आरंभिक कत्यूरी राजाओं से जोड़ा गया है।",
+        "en": "The Kumaon division account dates the Mrityunjaya shrine to the eighth century. It attributes several other temples, including Jageshwar and Navadurga, to the early Katyuri rulers."
+      },
+      "refs": [
+        {
+          "sourceId": "jk",
+          "locator": "Mritunjaya and the early Katyuri temples"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hi": "11वीं से 14वीं सदी",
+        "en": "11th to 14th centuries"
+      },
+      "precision": "range",
+      "event": {
+        "hi": "कुमाऊँ मंडल के अनुसार बाद के कत्यूरी शासकों के समय सूर्य, नवग्रह और नीलकंठेश्वर के मंदिर बने।",
+        "en": "The Kumaon division account attributes the Surya, Navagraha and Neelkantheshwar shrines to later Katyuri rulers."
+      },
+      "refs": [
+        {
+          "sourceId": "jk",
+          "locator": "Later Katyuri additions"
+        }
+      ]
+    }
+  ],
+  "visit": [
+    {
+      "topic": "approach",
+      "text": {
+        "hi": "अल्मोड़ा से जागेश्वर की दूरी करीब 36 किलोमीटर है।",
+        "en": "Jageshwar is about 36 kilometres from Almora."
+      },
+      "officialUrl": "https://sbb.uk.gov.in/files/Newsletters/UBB_Newsletter-Colored-08July2013.pdf#page=6",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "jf",
+          "locator": "Jageshwar • distance from Almora"
+        }
+      ]
+    },
+    {
+      "topic": "approach",
+      "text": {
+        "hi": "रेल से आने पर काठगोदाम से आगे का सफ़र सड़क से होता है।",
+        "en": "Rail travellers can continue by road from Kathgodam."
+      },
+      "officialUrl": "https://kumaon.gov.in/places-centres/jageshwar/",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "jk",
+          "locator": "How to Reach • By Train and By Road"
+        }
+      ]
+    },
+    {
+      "topic": "festival",
+      "text": {
+        "hi": "जागेश्वर में एक मेला सावन में लगता है और दूसरा महाशिवरात्रि पर।",
+        "en": "Jageshwar holds a fair during Shravan and another on Maha Shivaratri."
+      },
+      "officialUrl": "https://sbb.uk.gov.in/files/Newsletters/UBB_Newsletter-Colored-08July2013.pdf#page=6",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "jf",
+          "locator": "Jageshwar Monsoon Festival and Maha Shivratri Mela"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "jageshwar",
+      "subject": "site",
+      "fileName": "File:Jageshwar Temple.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Jageshwar_Temple.jpg",
+      "pageRevision": 727034750,
+      "fileTimestamp": "2022-10-07T05:32:00Z",
+      "title": "Jageshwar Temple.jpg",
+      "rightsBasis": "CC-BY-SA",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Jageshwar_Temple.jpg",
+      "creators": [
+        {
+          "name": "Harshit.S.R"
+        }
+      ],
+      "creditLine": "Jageshwar Temple.jpg — Harshit.S.R, Wikimedia Commons, CC BY-SA 4.0",
+      "creditLinks": [
+        "https://commons.wikimedia.org/wiki/File:Jageshwar_Temple.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "changes": {
+        "hi": "मूल फ़ाइल में कोई बदलाव नहीं।",
+        "en": "Original file unchanged."
+      },
+      "alt": {
+        "hi": "देवदार के जंगल के सामने पत्थर के आँगन में जागेश्वर के छोटे-बड़े मंदिरों की कतार।",
+        "en": "Stone shrines of different heights in a paved courtyard against the deodar forest at Jageshwar."
+      },
+      "caption": {
+        "hi": "जागेश्वर धाम के मंदिरों का एक समूह।",
+        "en": "A group of shrines at Jageshwar Dham."
+      },
+      "refs": [
+        {
+          "sourceId": "jageshwar",
+          "locator": "Summary, Licensing and current file history (UTC, minute precision)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    }
+  ],
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "jd",
+      "kind": "government",
+      "title": "Jageshwar Dham Temples",
+      "creatorOrPublisher": "Almora District",
+      "url": "https://almora.nic.in/tourist-place/jageshwar-dham-temples-almora/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "jf",
+      "kind": "government",
+      "title": "Jageshwar festivals",
+      "creatorOrPublisher": "Government of Uttarakhand",
+      "url": "https://sbb.uk.gov.in/files/Newsletters/UBB_Newsletter-Colored-08July2013.pdf#page=6",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "jmap",
+      "kind": "cartography",
+      "title": "Jageshwar temple complex • OSM way 484251650",
+      "creatorOrPublisher": "© OpenStreetMap contributors via Mapcarta",
+      "url": "https://mapcarta.com/W484251650",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "jlocal",
+      "kind": "government",
+      "title": "Jageshwar Temple",
+      "creatorOrPublisher": "Indo-Tibetan Border Police",
+      "url": "https://www.itbpolice.nic.in/Home/DownloadPressRelease/2113#page=85",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k30",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 30",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/30/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k1",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 1",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "jt",
+      "kind": "government",
+      "title": "Jageshwar archaeological site",
+      "creatorOrPublisher": "Uttarakhand Tourism",
+      "url": "https://uttarakhandtourism.gov.in/public/destination/jageshwar-archeological-museum",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "jageshwar",
+      "kind": "other",
+      "title": "File:Jageshwar Temple.jpg",
+      "creatorOrPublisher": "Harshit.S.R",
+      "url": "https://commons.wikimedia.org/wiki/File:Jageshwar_Temple.jpg",
+      "edition": "Commons oldid 727034750",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "jk",
+      "kind": "government",
+      "title": "Jageshwar",
+      "creatorOrPublisher": "Kumaon Division, Uttarakhand",
+      "url": "https://kumaon.gov.in/places-centres/jageshwar/",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "schemaVersion": 1,
+  "recordType": "entry",
+  "id": "nageshwar",
+  "slug": "nageshwar",
+  "name": {
+    "text": {
+      "hi": "नागेश्वर",
+      "en": "Nageshwar"
+    },
+    "sa": "नागेश्वर",
+    "iast": "Nāgeśvara",
+    "refs": [
+      {
+        "sourceId": "k30",
+        "locator": "30.32",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 30,
+          "fromVerse": 32,
+          "toVerse": 32,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/30/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/30/"
+          }
+        }
+      },
+      {
+        "sourceId": "gd",
+        "locator": "About the Location and Brief History"
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "नागेश",
+        "en": "Nagesha"
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.23",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 23,
+            "toVerse": 23,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "kind": "jyotirlinga",
+  "lead": {
+    "text": {
+      "hi": "समुद्र के बीच एक कारागार में सुप्रिय ने दूसरे बंदियों को शिव की पूजा सिखाई। छह महीने तक शिव खुद उनकी पूजा स्वीकार करते रहे। सुप्रिय को भी इसकी खबर नहीं थी।",
+      "en": "In a prison out at sea, Supriya taught his fellow captives to worship Shiva. For six months Shiva received their offerings in person. Even Supriya did not know."
+    },
+    "refs": [
+      {
+        "sourceId": "k29",
+        "locator": "29.30–34",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 29,
+          "fromVerse": 30,
+          "toVerse": 34,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/29/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/29/"
+          }
+        }
+      },
+      {
+        "sourceId": "k29",
+        "locator": "29.40–52",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 29,
+          "fromVerse": 40,
+          "toVerse": 52,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/29/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/29/"
+          }
+        }
+      }
+    ]
+  },
+  "readings": [
+    {
+      "listId": "kotirudra-gitagraph",
+      "position": 10,
+      "sourceName": {
+        "hi": "नागेश",
+        "en": "Nagesha"
+      },
+      "sourceNameSa": "नागेशं",
+      "locationPhraseSa": "दारुकावने",
+      "form": {
+        "hi": "नागेश",
+        "en": "Nagesha"
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.23",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 23,
+            "toVerse": 23,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "listId": "dvadasha-sanskritdocuments",
+      "position": 8,
+      "sourceName": {
+        "hi": "नागेश",
+        "en": "Nagesha"
+      },
+      "sourceNameSa": "नागेशं",
+      "locationPhraseSa": "दारुकावने",
+      "form": {
+        "hi": "नागेश",
+        "en": "Nagesha"
+      },
+      "refs": [
+        {
+          "sourceId": "st",
+          "locator": "2b"
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "text": {
+        "hi": "पश्चिमी समुद्र के किनारे एक बड़ा वन था। पार्वती के वर से राक्षसी दारुका जहाँ चाहती, उस वन को साथ ले जा सकती थी। उसका पति दारुक और उसके साथी लोगों को सताते और यज्ञ उजाड़ते थे।",
+        "en": "A great forest stood beside the western sea. A boon from Parvati allowed the demoness Daruka to take the forest with her wherever she went. Her husband, Daruk, and his followers harassed people and disrupted their sacrifices."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k29",
+          "locator": "29.2–7",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 29,
+            "fromVerse": 2,
+            "toVerse": 7,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/29/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/29/"
+            }
+          }
+        },
+        {
+          "sourceId": "k29",
+          "locator": "29.21–24",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 29,
+            "fromVerse": 21,
+            "toVerse": 24,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/29/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/29/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "लोगों ने और्व ऋषि से रक्षा की प्रार्थना की। उन्होंने शाप दिया कि धरती पर जीवों को मारने वाले राक्षस खुद भी मर जाएँगे। देवता युद्ध करने पहुँचे तो दारुका ने पार्वती के वर का सहारा लिया। पूरे वन और नगरी को उड़ाकर वह समुद्र के बीच ले गई।",
+        "en": "The people appealed to the sage Aurva. He pronounced a curse that demons who killed living beings on land would themselves die. When the gods came to fight, Daruka used Parvati’s boon. She lifted the whole forest and city into the air and carried them out to sea."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k29",
+          "locator": "29.8–18",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 29,
+            "fromVerse": 8,
+            "toVerse": 18,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/29/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/29/"
+            }
+          }
+        },
+        {
+          "sourceId": "k29",
+          "locator": "29.21–32",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 29,
+            "fromVerse": 21,
+            "toVerse": 32,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/29/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/29/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "अब राक्षस नावों को घेरकर यात्रियों को पकड़ने लगे। बंदियों में एक व्यापारी था, सुप्रिय। उसका नियम था कि शिव की पूजा के बाद ही भोजन करेगा। कारागार में भी उसने यह नियम निभाया और दूसरों को भी मिट्टी का शिवलिंग बनाकर पूजा करना सिखाया।",
+        "en": "The demons began intercepting boats and taking passengers captive. Among the prisoners was a merchant, Supriya, who ate only after worshipping Shiva. He kept this practice even in prison and taught others how to make and worship a linga of earth."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k29",
+          "locator": "29.33–46",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 29,
+            "fromVerse": 33,
+            "toVerse": 46,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/29/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/29/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "कुछ बंदी मन ही मन पूजा करते थे। जिन्हें विधि नहीं आती थी, वे “नमः शिवाय” जपते हुए शिव का ध्यान करते थे। छह महीने ऐसे ही बीते। फिर एक दिन दारुक के सेवक को सुप्रिय के सामने शिव दिखाई दिए।",
+        "en": "Some prisoners made their offerings in their minds. Those unfamiliar with the ritual meditated on Shiva, repeating “Namah Shivaya”. Six months passed. Then one day a servant of Daruk saw Shiva standing before Supriya."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k29",
+          "locator": "29.46–52",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 29,
+            "fromVerse": 46,
+            "toVerse": 52,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/29/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/29/"
+            }
+          }
+        },
+        {
+          "sourceId": "k30",
+          "locator": "30.1–2",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 30,
+            "fromVerse": 1,
+            "toVerse": 2,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/30/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/30/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "दारुक ने सुप्रिय को मार डालने का आदेश दिया। डरे हुए सुप्रिय ने शिव को पुकारा। धरती की एक दरार से चार द्वारों वाले मंदिर सहित शिव प्रकट हुए। उन्होंने सुप्रिय को पाशुपत अस्त्र दिया और आक्रमण करने वाले राक्षसों का संहार किया।",
+        "en": "Daruk ordered Supriya’s death. Terrified, the merchant called to Shiva. From a cleft in the ground Shiva rose with a temple that had four doors. He gave Supriya the Pashupata weapon and destroyed the attacking demons."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k30",
+          "locator": "30.3–14",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 30,
+            "fromVerse": 3,
+            "toVerse": 14,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/30/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/30/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "उधर दारुका ने पार्वती से अपने वंश की रक्षा माँगी। पार्वती ने चाहा कि युग के अंत तक उसकी संतान को वन में रहने दिया जाए। शिव ने भक्तों की रक्षा के लिए वहीं रहने का वचन दिया। शिव नागेश्वर और पार्वती नागेश्वरी कहलाए।",
+        "en": "Daruka turned to Parvati to save her line. Parvati asked that Daruka’s descendants be allowed to live in the forest until the end of the age. Shiva promised to remain there to protect his devotees. Shiva became known as Nageshvara and Parvati as Nageshvari."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k30",
+          "locator": "30.17–32",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 30,
+            "fromVerse": 17,
+            "toVerse": 32,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/30/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/30/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "ऋषियों ने पूछा कि आगे चलकर राजा वीरसेन इस वन तक कैसे पहुँचेंगे। सूत ने बताया कि बारह वर्ष की तपस्या के बाद शिव उन्हें लकड़ी की मछली बनाकर उस पर राँगा चढ़ाने को कहेंगे। शिव की शक्ति से वीरसेन उसी में बैठकर नावों के साथ जाएँगे और नागेश्वर की पूजा करेंगे।",
+        "en": "The sages asked how a future king, Virasena, would reach the forest. Suta told them that after twelve years of penance Shiva would instruct him to make a wooden fish and coat it with tin. With Shiva’s power, Virasena would travel inside it alongside the boats and worship Nageshvara."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k30",
+          "locator": "30.29–30",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 30,
+            "fromVerse": 29,
+            "toVerse": 30,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/30/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/30/"
+            }
+          }
+        },
+        {
+          "sourceId": "k30",
+          "locator": "30.33–41",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 30,
+            "fromVerse": 33,
+            "toVerse": 41,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/30/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/30/"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "identifications": {
+    "status": "multiple",
+    "assessment": {
+      "text": {
+        "hi": "सूची में नागेश का स्थान दारुकावन है। कथा पहले पश्चिमी समुद्र का किनारा बताती है और फिर वन को समुद्र के बीच ले जाती है। द्वारका के पास नागेश्वर, महाराष्ट्र के औंढा और उत्तराखंड के जागेश्वर की अपनी-अपनी परंपराएँ हैं। इन श्लोकों में आज के किसी नगर का नाम नहीं है।",
+        "en": "The list names Darukavana. The story begins on the shore of the western sea, then moves the forest out to sea. Nageshwar near Dwarka, Aundha in Maharashtra and Jageshwar in Uttarakhand each have a tradition of identification. The verses give no modern town name."
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.23",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 23,
+            "toVerse": 23,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "k29",
+          "locator": "29.4",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 29,
+            "fromVerse": 4,
+            "toVerse": 4,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/29/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/29/"
+            }
+          }
+        },
+        {
+          "sourceId": "k29",
+          "locator": "29.28–32",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 29,
+            "fromVerse": 28,
+            "toVerse": 32,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/29/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/29/"
+            }
+          }
+        },
+        {
+          "sourceId": "k30",
+          "locator": "The place today • Nageshwar, after 30.32"
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "siteId": "nageshwar-dwarka",
+        "basis": "multiple",
+        "explanation": {
+          "hi": "द्वारका के पास का यह तीर्थ पश्चिमी समुद्र के संकेत से मेल खाता है। गुजरात पर्यटन यहाँ सुप्रिय और दारुक की कथा सुनाता है।",
+          "en": "The coastal setting near Dwarka fits the reference to the western sea. Gujarat Tourism tells the story of Supriya and Daruk at this shrine."
+        },
+        "refs": [
+          {
+            "sourceId": "k29",
+            "locator": "29.4",
+            "passage": {
+              "workId": "shiv-purana",
+              "sectionId": "kotirudra-samhita",
+              "chapter": 29,
+              "fromVerse": 4,
+              "toVerse": 4,
+              "links": {
+                "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/29/",
+                "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/29/"
+              }
+            }
+          },
+          {
+            "sourceId": "gd",
+            "locator": "About the Location and Brief History"
+          },
+          {
+            "sourceId": "k30",
+            "locator": "The place today • Nageshwar, after 30.32"
+          }
+        ]
+      },
+      {
+        "siteId": "nageshwar-aundha",
+        "basis": "local-tradition",
+        "explanation": {
+          "hi": "महाराष्ट्र की परंपरा में औंढा के नागनाथ को यह ज्योतिर्लिंग माना जाता है। हिंगोली ज़िले का विवरण इसे बारह में आठवाँ गिनता है।",
+          "en": "In Maharashtra, Nagnath at Aundha is identified with this Jyotirlinga. The Hingoli district account counts it eighth among the twelve."
+        },
+        "refs": [
+          {
+            "sourceId": "ah",
+            "locator": "Aundha Nagnath • Jyotirlinga and tradition of Dharmraj"
+          },
+          {
+            "sourceId": "k30",
+            "locator": "The place today • Nageshwar, after 30.32"
+          }
+        ]
+      },
+      {
+        "siteId": "nageshwar-jageshwar",
+        "basis": "local-tradition",
+        "explanation": {
+          "hi": "कुमाऊँ में जागेश्वर के आसपास के देवदार वन को स्थानीय परंपरा नागेश से जोड़ती है। यहाँ मानचित्र पर पूरे मंदिर समूह का स्थान है।",
+          "en": "Local tradition connects Nagesha with the deodar forest around Jageshwar in Kumaon. The map marks the temple complex as a whole."
+        },
+        "refs": [
+          {
+            "sourceId": "k30",
+            "locator": "The place today • Nageshwar, after 30.32"
+          },
+          {
+            "sourceId": "jd",
+            "locator": "Jageshwar Dham Temples • group of temples and Jata Ganga"
+          },
+          {
+            "sourceId": "jmap",
+            "locator": "Jageshwar temple complex • OSM way 484251650"
+          },
+          {
+            "sourceId": "jlocal",
+            "locator": "Jageshwar Temple • local belief about Nagesh and the deodar forest"
+          }
+        ]
+      }
+    ]
+  },
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "k30",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 30",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/30/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "gd",
+      "kind": "government",
+      "title": "Nageshwar Jyotirlinga",
+      "creatorOrPublisher": "Gujarat Tourism",
+      "url": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/nageshwar-jyotirlinga.html",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k1",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 1",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k29",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 29",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/29/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "st",
+      "kind": "hymn",
+      "title": "द्वादशज्योतिर्लिङ्गानि",
+      "creatorOrPublisher": "Sanskrit Documents",
+      "url": "https://sanskritdocuments.org/doc_shiva/jyotirling.html",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "ah",
+      "kind": "government",
+      "title": "Aundha Nagnath",
+      "creatorOrPublisher": "Hingoli District",
+      "url": "https://hingoli.nic.in/en/tourist-place/aundha-nagnath/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "jd",
+      "kind": "government",
+      "title": "Jageshwar Dham Temples",
+      "creatorOrPublisher": "Almora District",
+      "url": "https://almora.nic.in/tourist-place/jageshwar-dham-temples-almora/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "jmap",
+      "kind": "cartography",
+      "title": "Jageshwar temple complex • OSM way 484251650",
+      "creatorOrPublisher": "© OpenStreetMap contributors via Mapcarta",
+      "url": "https://mapcarta.com/W484251650",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "jlocal",
+      "kind": "government",
+      "title": "Jageshwar Temple",
+      "creatorOrPublisher": "Indo-Tibetan Border Police",
+      "url": "https://www.itbpolice.nic.in/Home/DownloadPressRelease/2113#page=85",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 1,
+  "recordType": "site",
+  "id": "kashi-vishwanath-varanasi",
+  "slug": "kashi-vishwanath-varanasi",
+  "name": {
+    "text": {
+      "hi": "श्री काशी विश्वनाथ मंदिर, वाराणसी",
+      "en": "Shri Kashi Vishwanath Temple, Varanasi"
+    },
+    "refs": [
+      {
+        "sourceId": "vd",
+        "locator": "Opening paragraph • location, deity and names"
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "काशी विश्वेश्वर",
+        "en": "Kashi Vishveshvara"
+      },
+      "refs": [
+        {
+          "sourceId": "vd",
+          "locator": "Opening paragraph • location, deity and names"
+        }
+      ]
+    }
+  ],
+  "administration": {
+    "country": {
+      "hi": "भारत",
+      "en": "India"
+    },
+    "region": {
+      "hi": "उत्तर प्रदेश",
+      "en": "Uttar Pradesh"
+    },
+    "district": {
+      "hi": "वाराणसी",
+      "en": "Varanasi"
+    },
+    "locality": {
+      "hi": "वाराणसी",
+      "en": "Varanasi"
+    },
+    "refs": [
+      {
+        "sourceId": "vd",
+        "locator": "Opening paragraph • location, deity and names"
+      }
+    ]
+  },
+  "location": {
+    "precision": "site",
+    "lat": 25.3108,
+    "lon": 83.0107,
+    "refs": [
+      {
+        "sourceId": "vmap",
+        "locator": "Latitude and longitude of OSM way 1231838840 (25.31082, 83.01067)"
+      }
+    ]
+  },
+  "localTraditions": [
+    {
+      "text": {
+        "hi": "यहाँ शिव के दो नाम सुनने को मिलते हैं, विश्वनाथ और विश्वेश्वर। दोनों का अर्थ है जगत के स्वामी। नगर का नाम काशी होने से मंदिर काशी विश्वनाथ कहलाता है।",
+        "en": "Two names for Shiva are heard here, Vishwanath and Vishveshvara. Both mean Lord of the Universe. The temple takes the first part of its name from Kashi, another name for Varanasi."
+      },
+      "refs": [
+        {
+          "sourceId": "vd",
+          "locator": "Opening paragraph • location, deity and names"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "काशी में मृत्यु और मुक्ति की मान्यता से मणिकर्णिका घाट जुड़ा है। आज यह वाराणसी के प्रमुख श्मशान घाटों में है। शिवपुराण में इसी तीर्थ के नाम की कथा विष्णु के कान की मणि से जुड़ती है।",
+        "en": "Manikarnika Ghat, one of Varanasi’s principal cremation grounds, is closely tied to the belief in liberation at death in Kashi. The Shiv Purana traces the sacred place’s name to the jewel that fell from Vishnu’s ear."
+      },
+      "refs": [
+        {
+          "sourceId": "k23",
+          "locator": "The place today • after 23.7"
+        },
+        {
+          "sourceId": "k22",
+          "locator": "22.13–14",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 22,
+            "fromVerse": 13,
+            "toVerse": 14,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/22/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/22/"
+            }
+          }
+        },
+        {
+          "sourceId": "k23",
+          "locator": "23.13–19",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 23,
+            "fromVerse": 13,
+            "toVerse": 19,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/23/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/23/"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "geography": {
+    "landscape": [
+      {
+        "text": {
+          "hi": "आज घाट से मंदिर की ओर आते हुए यात्री काशी विश्वनाथ धाम के खुले परिसर से होकर जाते हैं।",
+          "en": "Visitors approaching from the ghats can now walk through the open precinct of Kashi Vishwanath Dham to the temple."
+        },
+        "refs": [
+          {
+            "sourceId": "vpi",
+            "locator": "Expanded temple precinct and direct route from the Ganga"
+          }
+        ]
+      }
+    ],
+    "waters": [
+      {
+        "text": {
+          "hi": "मंदिर गंगा के पश्चिमी किनारे पर है। मणिकर्णिका घाट भी पास ही है।",
+          "en": "The temple stands near the west bank of the Ganga, close to Manikarnika Ghat."
+        },
+        "refs": [
+          {
+            "sourceId": "vd",
+            "locator": "Opening paragraph • location, deity and names"
+          },
+          {
+            "sourceId": "k23",
+            "locator": "The place today • after 23.7"
+          }
+        ]
+      }
+    ],
+    "hills": []
+  },
+  "history": [
+    {
+      "when": {
+        "hi": "1669",
+        "en": "1669"
+      },
+      "precision": "year",
+      "event": {
+        "hi": "मुग़ल सम्राट औरंगज़ेब के आदेश पर उस समय का विश्वनाथ मंदिर गिराया गया।",
+        "en": "The earlier Vishwanath temple was demolished on the orders of the Mughal emperor Aurangzeb."
+      },
+      "refs": [
+        {
+          "sourceId": "vie",
+          "locator": "The 1669 farmaan • order and accounts of the demolition"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hi": "1780",
+        "en": "1780"
+      },
+      "precision": "year",
+      "event": {
+        "hi": "इंदौर की महारानी अहिल्याबाई होलकर ने वर्तमान मंदिर बनवाया। काशी के सरकारी पोर्टल में इसके निर्माण का वर्ष 1780 दिया गया है।",
+        "en": "Maharani Ahilyabai Holkar of Indore commissioned the present temple. The city’s official portal dates it to 1780."
+      },
+      "refs": [
+        {
+          "sourceId": "vhi",
+          "locator": "Present temple and Maharani Ahilya Bai Holkar"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hi": "19वीं सदी",
+        "en": "19th century"
+      },
+      "precision": "century",
+      "event": {
+        "hi": "पंजाब के महाराजा रणजीत सिंह ने मंदिर के शिखर और गुंबद पर सोना चढ़वाया।",
+        "en": "Maharaja Ranjit Singh of Punjab sponsored the gilding of the temple’s spire and dome."
+      },
+      "refs": [
+        {
+          "sourceId": "vgold",
+          "locator": "Vishwanath Mandir • gold spire and dome, Ranjeet Singh"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hi": "13 दिसंबर 2021",
+        "en": "13 December 2021"
+      },
+      "precision": "year",
+      "event": {
+        "hi": "काशी विश्वनाथ धाम का उद्घाटन हुआ। विस्तृत परिसर से गंगा के घाट और मंदिर के बीच सीधा रास्ता खुला।",
+        "en": "Kashi Vishwanath Dham opened with an enlarged precinct and a direct route between the Ganga ghats and the temple."
+      },
+      "refs": [
+        {
+          "sourceId": "vpi",
+          "locator": "Inauguration and direct access from the Ganga"
+        }
+      ]
+    }
+  ],
+  "visit": [
+    {
+      "topic": "approach",
+      "text": {
+        "hi": "वाराणसी रेल मार्ग से कई बड़े शहरों से जुड़ी है।",
+        "en": "Varanasi has rail connections to major Indian cities."
+      },
+      "officialUrl": "https://varanasi.nic.in/tourist-place/shri-kashi-vishwanath-temple/",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "vd",
+          "locator": "How to Reach • By Train"
+        }
+      ]
+    },
+    {
+      "topic": "official-information",
+      "text": {
+        "hi": "दिन की शुरुआत मंगला आरती से होती है। आरती के समय और प्रवेश की जानकारी के लिए मंदिर की दिनचर्या देख लें।",
+        "en": "The day begins with Mangala Aarti. Consult the temple’s daily schedule for timings and admission details."
+      },
+      "officialUrl": "https://www.shrikashivishwanath.org/general/daily_schedule",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "va",
+          "locator": "Daily schedule • Mangla Aarti and Bhog Aarti"
+        }
+      ]
+    },
+    {
+      "topic": "festival",
+      "text": {
+        "hi": "महाशिवरात्रि पर शिव की बारात दारानगर के महामृत्युंजय मंदिर से काशी विश्वनाथ मंदिर तक आती है।",
+        "en": "On Maha Shivaratri, Shiva’s wedding procession makes its way from the Mahamrityunjaya Temple in Daranagar to Kashi Vishwanath."
+      },
+      "officialUrl": "https://utsav.gov.in/public/view-event/maha-shivratri-mahotsav",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "vs",
+          "locator": "Marriage procession on Mahashivaratri"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "kashi",
+      "subject": "site",
+      "fileName": "File:Shree Kashi Vishwanath temple.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Shree_Kashi_Vishwanath_temple.jpg",
+      "pageRevision": 1083508855,
+      "fileTimestamp": "2025-07-30T07:55:00Z",
+      "title": "Shree Kashi Vishwanath temple.jpg",
+      "rightsBasis": "CC-BY",
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Shree_Kashi_Vishwanath_temple.jpg",
+      "creators": [
+        {
+          "name": "Thenerdatul"
+        }
+      ],
+      "creditLine": "Shree Kashi Vishwanath temple.jpg — Thenerdatul, Wikimedia Commons, CC BY 4.0",
+      "creditLinks": [
+        "https://commons.wikimedia.org/wiki/File:Shree_Kashi_Vishwanath_temple.jpg",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "changes": {
+        "hi": "मूल फ़ाइल में कोई बदलाव नहीं।",
+        "en": "Original file unchanged."
+      },
+      "alt": {
+        "hi": "मेहराब से दिखाई देते काशी विश्वनाथ मंदिर के सुनहरे शिखर और नीचे श्रद्धालुओं की कतार।",
+        "en": "The gilded towers of Kashi Vishwanath seen through an arch, with worshippers lined up below."
+      },
+      "caption": {
+        "hi": "काशी विश्वनाथ मंदिर की एक झलक।",
+        "en": "A view of Kashi Vishwanath Temple."
+      },
+      "refs": [
+        {
+          "sourceId": "kashi",
+          "locator": "Summary, Licensing and current file history (UTC, minute precision)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    }
+  ],
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "vd",
+      "kind": "government",
+      "title": "Shree Kashi Vishvanath Temple",
+      "creatorOrPublisher": "Varanasi District",
+      "url": "https://varanasi.nic.in/tourist-place/shri-kashi-vishwanath-temple/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "vmap",
+      "kind": "cartography",
+      "title": "Kashi Vishwanath Temple • OSM way 1231838840",
+      "creatorOrPublisher": "© OpenStreetMap contributors via Mapcarta",
+      "url": "https://mapcarta.com/W1231838840",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k23",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 23",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/23/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k22",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 22",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/22/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "vpi",
+      "kind": "government",
+      "title": "PM inaugurates Shri Kashi Vishwanath Dham in Varanasi",
+      "creatorOrPublisher": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1780884&lang=2&reg=48",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "vie",
+      "kind": "other",
+      "title": "Evidence from history on Gyanvapi and Kashi Vishwanath",
+      "creatorOrPublisher": "The Indian Express",
+      "url": "https://indianexpress.com/article/explained/explained-history/the-temple-that-aurangzeb-razed-evidence-from-history-9129714/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "vhi",
+      "kind": "government",
+      "title": "Shri Kashi Vishwanath",
+      "creatorOrPublisher": "Kashi Official Web Portal",
+      "url": "https://kashi.gov.in/listing-details/shri-kashi-vishwanath",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "vgold",
+      "kind": "government",
+      "title": "Vishwanath Mandir",
+      "creatorOrPublisher": "Incredible India, Ministry of Tourism",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/varanasi/vishwanath-mandir.html",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "va",
+      "kind": "custodian",
+      "title": "Daily schedule",
+      "creatorOrPublisher": "Shri Kashi Vishwanath Temple",
+      "url": "https://www.shrikashivishwanath.org/general/daily_schedule",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "vs",
+      "kind": "government",
+      "title": "Maha Shivratri Mahotsav",
+      "creatorOrPublisher": "Ministry of Tourism • Utsav",
+      "url": "https://utsav.gov.in/public/view-event/maha-shivratri-mahotsav",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "kashi",
+      "kind": "other",
+      "title": "File:Shree Kashi Vishwanath temple.jpg",
+      "creatorOrPublisher": "Thenerdatul",
+      "url": "https://commons.wikimedia.org/wiki/File:Shree_Kashi_Vishwanath_temple.jpg",
+      "edition": "Commons oldid 1083508855",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

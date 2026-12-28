@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "recordType": "site",
+  "id": "nageshwar-dwarka",
+  "slug": "nageshwar-dwarka",
+  "name": {
+    "text": {
+      "hi": "नागेश्वर मंदिर, द्वारका के पास",
+      "en": "Nageshwar Temple near Dwarka"
+    },
+    "refs": [
+      {
+        "sourceId": "gd",
+        "locator": "About the Location and Brief History"
+      },
+      {
+        "sourceId": "gd",
+        "locator": "By Road"
+      }
+    ]
+  },
+  "aliases": [],
+  "administration": {
+    "country": {
+      "hi": "भारत",
+      "en": "India"
+    },
+    "region": {
+      "hi": "गुजरात",
+      "en": "Gujarat"
+    },
+    "district": {
+      "hi": "देवभूमि द्वारका",
+      "en": "Devbhoomi Dwarka"
+    },
+    "locality": {
+      "hi": "नागेश्वर",
+      "en": "Nageshwar"
+    },
+    "nearestTown": {
+      "hi": "द्वारका",
+      "en": "Dwarka"
+    },
+    "refs": [
+      {
+        "sourceId": "gd",
+        "locator": "Nageshwar Jyotirlinga, Devbhoomi Dwarka • By Road"
+      },
+      {
+        "sourceId": "dmap",
+        "locator": "Nageshvara Jyotirlinga • location"
+      }
+    ]
+  },
+  "location": {
+    "precision": "site",
+    "lat": 22.3359,
+    "lon": 69.0870,
+    "refs": [
+      {
+        "sourceId": "dmap",
+        "locator": "Latitude and longitude of OSM way 1313040081 (22.33594, 69.08697)"
+      }
+    ]
+  },
+  "localTraditions": [
+    {
+      "text": {
+        "hi": "द्वारका के पास सुनाई जाने वाली कथा में बंदी सुप्रिय “ॐ नमः शिवाय” जपते हैं। शिव उनकी पुकार सुनकर आते हैं। यहाँ के शिवलिंग को भक्त स्वयंभू मानते हैं।",
+        "en": "In the telling from near Dwarka, the captive Supriya chants “Om Namah Shivaya” and Shiva comes in answer. Worshippers regard the linga here as self-manifested."
+      },
+      "refs": [
+        {
+          "sourceId": "gd",
+          "locator": "About the Location and Brief History"
+        }
+      ]
+    }
+  ],
+  "geography": {
+    "landscape": [
+      {
+        "text": {
+          "hi": "द्वारका और बेट द्वारका के बीच, तट के पास लाल रंग का मंदिर है। भीतर बड़े सभा मंडप के दूसरे सिरे पर गर्भगृह है।",
+          "en": "On the coastal route between Dwarka and Bet Dwarka stands a red temple. Inside, the sanctum is at the far end of a large hall."
+        },
+        "refs": [
+          {
+            "sourceId": "k30",
+            "locator": "The place today • Nageshwar, after 30.32"
+          },
+          {
+            "sourceId": "gd",
+            "locator": "About the Location and Brief History"
+          }
+        ]
+      }
+    ],
+    "waters": [
+      {
+        "text": {
+          "hi": "मंदिर के पास गोपी तालाब है। यहाँ की कथाएँ इस झील को कृष्ण से मिलने आई गोपियों से जोड़ती हैं।",
+          "en": "Nearby is Gopi Talav, a lake associated in local stories with the gopis who came to see Krishna."
+        },
+        "refs": [
+          {
+            "sourceId": "gd",
+            "locator": "About the Location and Brief History"
+          }
+        ]
+      }
+    ],
+    "hills": []
+  },
+  "history": [
+    {
+      "when": {
+        "hi": "1990 का दशक",
+        "en": "1990s"
+      },
+      "precision": "approximate",
+      "event": {
+        "hi": "गुजराती समाचार पत्रों के अनुसार यहाँ पहले एक छोटा मंदिर था। गुलशन कुमार ने एक सार्वजनिक न्यास बनाकर बड़े मंदिर के निर्माण का काम शुरू कराया। उनके निधन के बाद उनके परिवार ने इसे पूरा कराया।",
+        "en": "Gujarati press accounts describe a smaller shrine here before Gulshan Kumar set up a public trust and began work on a larger temple. His family saw the work through after his death."
+      },
+      "refs": [
+        {
+          "sourceId": "gw",
+          "locator": "1990s • public trust, rebuilding and completion by the family"
+        },
+        {
+          "sourceId": "gh",
+          "locator": "Earlier small shrine and rebuilding by Gulshan Kumar"
+        }
+      ]
+    }
+  ],
+  "visit": [
+    {
+      "topic": "approach",
+      "text": {
+        "hi": "गुजरात पर्यटन के अनुसार द्वारका शहर और द्वारका रेलवे स्टेशन, दोनों से मंदिर की दूरी लगभग 18 किलोमीटर है।",
+        "en": "Gujarat Tourism puts the temple about 18 kilometres from both Dwarka town and Dwarka railway station."
+      },
+      "officialUrl": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/nageshwar-jyotirlinga.html",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "gd",
+          "locator": "By Road and By Train"
+        }
+      ]
+    },
+    {
+      "topic": "season",
+      "text": {
+        "hi": "गुजरात पर्यटन नवंबर से फ़रवरी के बीच आने की सलाह देता है।",
+        "en": "Gujarat Tourism recommends a visit between November and February."
+      },
+      "officialUrl": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/nageshwar-jyotirlinga.html",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "gd",
+          "locator": "Best time to visit"
+        }
+      ]
+    },
+    {
+      "topic": "festival",
+      "text": {
+        "hi": "शिवरात्रि यहाँ का प्रमुख उत्सव है।",
+        "en": "Shivaratri is a major festival at this temple."
+      },
+      "officialUrl": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/nageshwar-jyotirlinga.html",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "gd",
+          "locator": "Best time to visit • Shivratri"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "dwarka",
+      "subject": "site",
+      "fileName": "File:Nageshwar Temple Gujarat.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Nageshwar_Temple_Gujarat.jpg",
+      "pageRevision": 1293484680,
+      "fileTimestamp": "2025-12-31T08:39:00Z",
+      "title": "Nageshwar Temple Gujarat.jpg",
+      "rightsBasis": "CC-BY",
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Nageshwar_Temple_Gujarat.jpg",
+      "creators": [
+        {
+          "name": "YAKSH75"
+        }
+      ],
+      "creditLine": "Nageshwar Temple Gujarat.jpg — YAKSH75, Wikimedia Commons, CC BY 4.0",
+      "creditLinks": [
+        "https://commons.wikimedia.org/wiki/File:Nageshwar_Temple_Gujarat.jpg",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "changes": {
+        "hi": "मूल फ़ाइल में कोई बदलाव नहीं।",
+        "en": "Original file unchanged."
+      },
+      "alt": {
+        "hi": "नीले आकाश के नीचे नागेश्वर मंदिर का लाल और क्रीम रंग का प्रवेश भाग और शिखर पर ध्वजा।",
+        "en": "The red and cream facade of Nageshwar Temple beneath a blue sky, with a flag on the tower."
+      },
+      "caption": {
+        "hi": "द्वारका के पास नागेश्वर मंदिर।",
+        "en": "Nageshwar Temple near Dwarka."
+      },
+      "refs": [
+        {
+          "sourceId": "dwarka",
+          "locator": "Summary, Licensing and current file history (UTC, minute precision)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    }
+  ],
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "gd",
+      "kind": "government",
+      "title": "Nageshwar Jyotirlinga",
+      "creatorOrPublisher": "Gujarat Tourism",
+      "url": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/nageshwar-jyotirlinga.html",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "dmap",
+      "kind": "cartography",
+      "title": "Nageshvara Jyotirlinga • OSM way 1313040081",
+      "creatorOrPublisher": "© OpenStreetMap contributors via Mapcarta",
+      "url": "https://mapcarta.com/W1313040081",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k30",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 30",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/30/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "gw",
+      "kind": "other",
+      "title": "નાગેશ્વર ધામ • નવનિર્માણ",
+      "creatorOrPublisher": "Western Times",
+      "url": "https://westerntimesnews.in/news/217354/jyotirlinga-nageswara-dham-renovated-at-a-cost-of-one-crore/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "gh",
+      "kind": "other",
+      "title": "ગુજરાતના આ જ્યોતિર્લિંગનું ભજનસમ્રાટ ગુલશનકુમારે કરાવ્યું છે નવનિર્માણ",
+      "creatorOrPublisher": "Gujarati Mid-day",
+      "url": "https://www.gujaratimidday.com/lifestyle-news/culture-and-heritage/article/know-about-jyotirlinga-nageshwar-situated-in-dwarka-102310",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "dwarka",
+      "kind": "other",
+      "title": "File:Nageshwar Temple Gujarat.jpg",
+      "creatorOrPublisher": "YAKSH75",
+      "url": "https://commons.wikimedia.org/wiki/File:Nageshwar_Temple_Gujarat.jpg",
+      "edition": "Commons oldid 1293484680",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}
