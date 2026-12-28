@@ -68,6 +68,8 @@ ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width=
 
 
 def page(lang, path, other_path, title, desc, body, crumbs, extra_ld=None):
+    if len(desc) < 110:   # short search snippets get one sentence about the text (Bing, 28 Dec)
+        desc = desc.rstrip(" .।") + ("। शिव पुराण, संस्कृत श्लोक और हिंदी अर्थ के साथ।" if lang == "hi" else ". The Shiv Purana in Sanskrit with English meaning.")
     depth = path.count("/")
     up = "../" * depth
     url, alt = SITE + path, SITE + other_path
