@@ -2,7 +2,7 @@
 <html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
-<script>(function(){try{var g=localStorage.getItem('gg-lang'),w=g||(null);if(w&&w!=='en'&&!/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent))location.replace('../../../../shiv-purana/shatarudra-samhita/19/'+location.hash)}catch(e){}})();</script>
+<script>(function(){try{var q=location.search;if(/[?&]app=1/.test(q))sessionStorage.setItem('gg-app','1');var m=q.match(/[?&]lang=(hi|en)/);if(m)localStorage.setItem('gg-lang',m[1]);var g=localStorage.getItem('gg-lang'),w=g||(null);if(w&&w!=='en'&&!/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent))location.replace('../../../../shiv-purana/shatarudra-samhita/19/'+location.hash)}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shiv Purana Shatarudra Samhita Chapter 19: The Story of Durvasa | Sanskrit with English meaning</title>
 <meta name="description" content="With his wife Anasuya, Atri performs penance for a son for a hundred years on the bank of the Nirvindhya river; the fire of his penance scorches the worlds.…">
@@ -105,6 +105,7 @@
 (function(){var S={get:function(k,d){try{return localStorage.getItem(k)||d}catch(e){return d}},set:function(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 document.getElementById('theme').onclick=function(){var t=S.get('theme','light')==='light'?'dark':'light';S.set('theme',t);document.documentElement.dataset.theme=t};
 document.getElementById('lang').onclick=function(){S.set('gg-lang','hi')};
+try{if(sessionStorage.getItem('gg-app')){var b=document.querySelector('.brand');b.href='https://localhost/library/';b.insertAdjacentHTML('afterbegin','<span aria-hidden="true" style="margin-right:4px">‹</span>')}}catch(e){}
 var here=document.body.getAttribute('data-last');if(here)S.set('last2',here);
 var c=document.getElementById('cont');if(c){var l=S.get('last2','');if(l){c.href='../../../../'+('en'==='hi'?'':'en/')+l;c.textContent=c.getAttribute('data-cont')}}
 })();

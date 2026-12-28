@@ -78,7 +78,7 @@ def page(lang, path, other_path, title, desc, body, crumbs, extra_ld=None):
     # language: saved choice (gg-lang, shared with the whole site) wins everywhere;
     # first-time visitors get English on hub pages; chapter/story pages from search keep their language
     hub = not re.search(r"/(\d+|katha/[^/]+)/$", "/" + path) or path.endswith("katha/")
-    pref = f"""<script>(function(){{try{{var g=localStorage.getItem('gg-lang'),w=g||({'"en"' if hub else 'null'});if(w&&w!=='{lang}'&&!/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent))location.replace('{up}{other_path}'+location.hash)}}catch(e){{}}}})();</script>"""
+    pref = f"""<script>(function(){{try{{var q=location.search;if(/[?&]app=1/.test(q))sessionStorage.setItem('gg-app','1');var m=q.match(/[?&]lang=(hi|en)/);if(m)localStorage.setItem('gg-lang',m[1]);var g=localStorage.getItem('gg-lang'),w=g||({'"en"' if hub else 'null'});if(w&&w!=='{lang}'&&!/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent))location.replace('{up}{other_path}'+location.hash)}}catch(e){{}}}})();</script>"""
     ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "name": n, "item": SITE + p} for i, (n, p) in enumerate(crumbs)]}]
     if extra_ld:
@@ -119,6 +119,7 @@ def page(lang, path, other_path, title, desc, body, crumbs, extra_ld=None):
 (function(){{var S={{get:function(k,d){{try{{return localStorage.getItem(k)||d}}catch(e){{return d}}}},set:function(k,v){{try{{localStorage.setItem(k,v)}}catch(e){{}}}}}};
 document.getElementById('theme').onclick=function(){{var t=S.get('theme','light')==='light'?'dark':'light';S.set('theme',t);document.documentElement.dataset.theme=t}};
 document.getElementById('lang').onclick=function(){{S.set('gg-lang','{'en' if lang == 'hi' else 'hi'}')}};
+try{{if(sessionStorage.getItem('gg-app')){{var b=document.querySelector('.brand');b.href='https://localhost/library/';b.insertAdjacentHTML('afterbegin','<span aria-hidden="true" style="margin-right:4px">‹</span>')}}}}catch(e){{}}
 var here=document.body.getAttribute('data-last');if(here)S.set('last2',here);
 var c=document.getElementById('cont');if(c){{var l=S.get('last2','');if(l){{c.href='{up}'+('{lang}'==='hi'?'':'en/')+l;c.textContent=c.getAttribute('data-cont')}}}}
 }})();
