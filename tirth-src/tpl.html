@@ -40,8 +40,9 @@ header>*{pointer-events:auto}.brand{display:flex;align-items:center;gap:8px;colo
 #start{position:fixed;left:50%;transform:translateX(-50%);bottom:24px;z-index:4;height:50px;padding:0 22px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);font:600 16px var(--ui);box-shadow:0 10px 30px rgb(0 0 0/.25);cursor:pointer;animation:rise .6s .9s both;white-space:nowrap}
 @keyframes rise{from{opacity:0;transform:translate(-50%,20px)}}
 /* the sheet: peek / explore / read */
-#sheet{position:fixed;left:0;right:0;bottom:0;z-index:6;height:92%;background:var(--card);border-radius:20px 20px 0 0;box-shadow:0 -10px 40px rgb(0 0 0/.18);transform:translateY(100%);transition:transform .45s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column}
-#sheet.peek{transform:translateY(calc(100% - 15vh))}#sheet.explore{transform:translateY(calc(100% - 48vh))}#sheet.read{transform:translateY(0)}
+#sheet{position:fixed;left:0;right:0;bottom:0;z-index:6;height:100%;background:var(--card);border-radius:20px 20px 0 0;box-shadow:0 -10px 40px rgb(0 0 0/.18);transform:translateY(100%);transition:transform .45s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column}
+#sheet.peek{transform:translateY(calc(100% - 15vh))}#sheet.explore{transform:translateY(calc(100% - 48vh))}#sheet.read{transform:translateY(0);border-radius:0;padding-top:env(safe-area-inset-top,0px)}
+.stools{position:absolute;top:8px;right:12px;display:flex;gap:6px;z-index:2}.stools .btn{height:34px;min-width:34px;padding:0;box-shadow:0 2px 8px rgb(0 0 0/.12)}#sheet.read #sexp{transform:rotate(180deg)}
 #sheet .grab{flex:none;height:26px;display:grid;place-items:center;cursor:grab;touch-action:none}#sheet .grab i{width:40px;height:5px;border-radius:9px;background:var(--line)}
 #sheet .body{overflow-y:auto;padding:0 20px 40px;flex:1;overscroll-behavior:contain}
 .hero{position:relative;height:190px;border-radius:16px;overflow:hidden;background:var(--saffron);color:#fff;display:grid;place-items:center;margin-bottom:14px}
@@ -55,7 +56,7 @@ header>*{pointer-events:auto}.brand{display:flex;align-items:center;gap:8px;colo
 .nav{display:flex;justify-content:space-between;gap:8px;margin-top:26px}
 .todo{border:1px dashed var(--line);border-radius:12px;padding:12px;color:var(--mute);font-size:14px}
 #list{position:fixed;inset:104px 0 0;z-index:5;background:var(--bg);overflow-y:auto;padding:4px 16px 40px}#list a{display:flex;gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;cursor:pointer}#list img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid var(--saffron)}#list b{display:block;font-size:17px}#list small{color:var(--mute)}
-@media(min-width:900px){#list{left:16px;right:auto;width:420px;top:110px;border-radius:16px;border:1px solid var(--line)}#sheet{left:auto;right:16px;top:16px;bottom:16px;width:420px;height:auto;border-radius:20px;transform:translateX(120%)}
+@media(min-width:900px){.stools #sexp{display:none}#list{left:16px;right:auto;width:420px;top:110px;border-radius:16px;border:1px solid var(--line)}#sheet{left:auto;right:16px;top:16px;bottom:16px;width:420px;height:auto;border-radius:20px;transform:translateX(120%)}
 #sheet.peek,#sheet.explore,#sheet.read{transform:none}#sheet .grab{display:none}#verse{left:16px;top:110px}#start{left:calc(50% - 220px)}#zoom{right:452px;bottom:24px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head>
@@ -66,7 +67,7 @@ header>*{pointer-events:auto}.brand{display:flex;align-items:center;gap:8px;colo
 <div id="verse"><p class="l" id="vl"></p><div class="row"><span id="vsrc"></span><span class="sp"></span><button class="btn" id="vprev">‹</button><button class="btn" id="vnext">›</button><button class="btn" id="vall" aria-label="Whole verse">⤢</button><button class="btn" id="vclose">✕</button></div></div>
 <button id="start">श्लोक के साथ १२ ज्योतिर्लिंग यात्रा →</button>
 <div id="zoom"><button class="btn" id="zin" aria-label="Zoom in">+</button><button class="btn" id="zout" aria-label="Zoom out">−</button><button class="btn" id="zhome" aria-label="Whole map">⌂</button></div>
-<div id="list" hidden></div><section id="sheet" aria-live="polite"><div class="grab" id="grab"><i></i></div><div class="body" id="body"></div></section>
+<div id="list" hidden></div><section id="sheet" aria-live="polite"><div class="grab" id="grab"><i></i></div><div class="stools"><button class="btn" id="sexp" aria-label="Full page">⌃</button><button class="btn" id="sx" aria-label="Close">✕</button></div><div class="body" id="body"></div></section>
 <script src="d3.min.js"></script>
 <script>
 const D={{DATA}};
@@ -130,6 +131,10 @@ window.go=go;
 (()=>{let y0=null,st;const g=document.getElementById('grab');const order=['peek','explore','read'];
  g.addEventListener('pointerdown',e=>{y0=e.clientY;st=sheet.className;g.setPointerCapture(e.pointerId)});
  g.addEventListener('pointerup',e=>{if(y0==null)return;const dy=e.clientY-y0;let i=order.indexOf(st);if(Math.abs(dy)<8)i=(i+1)%3;else i=Math.max(0,Math.min(2,i+(dy<0?1:-1)));if(dy>140&&st==='peek'){close();return}setSheet(order[i]);y0=null});})();
+document.getElementById('sexp').onclick=()=>setSheet(sheet.classList.contains('read')?'explore':'read');
+document.getElementById('sx').onclick=()=>close();
+// scrolling the card's text opens it to the full page, so long reads never happen in a half-height box
+body.addEventListener('scroll',()=>{if(innerWidth<900&&body.scrollTop>24&&!sheet.classList.contains('read'))setSheet('read')},{passive:true});
 function close(){setSheet('');cur=-1;d3.selectAll('.pin').classed('on dim',false);journey=false;document.getElementById('verse').classList.remove('show');home();history.replaceState(null,'',location.pathname)}
 svg.on('click',()=>{if(cur>=0&&!journey)setSheet('peek')});
 const listEl=document.getElementById('list');
