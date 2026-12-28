@@ -2,6 +2,7 @@
 <html lang="hi" data-theme="light">
 <head>
 <meta charset="utf-8">
+<script>(function(){try{var g=localStorage.getItem('gg-lang'),w=g||("en");if(w&&w!=='hi'&&!/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent))location.replace('en/'+location.hash)}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>शिव पुराण: संपूर्ण शिव महापुराण संस्कृत श्लोक, हिंदी अर्थ के साथ</title>
 <meta name="description" content="शिव महापुराण आरम्भ से, अध्याय दर अध्याय: हर मूल संस्कृत श्लोक के नीचे उसका हिंदी अर्थ। माहात्म्य, विद्येश्वर संहिता और रुद्र संहिता।">
@@ -32,7 +33,7 @@
 <script>
 (function(){var S={get:function(k,d){try{return localStorage.getItem(k)||d}catch(e){return d}},set:function(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 document.getElementById('theme').onclick=function(){var t=S.get('theme','light')==='light'?'dark':'light';S.set('theme',t);document.documentElement.dataset.theme=t};
-document.getElementById('lang').onclick=function(){S.set('lang','en')};
+document.getElementById('lang').onclick=function(){S.set('gg-lang','en')};
 var here=document.body.getAttribute('data-last');if(here)S.set('last2',here);
 var c=document.getElementById('cont');if(c){var l=S.get('last2','');if(l){c.href=''+('hi'==='hi'?'':'en/')+l;c.textContent=c.getAttribute('data-cont')}}
 })();
