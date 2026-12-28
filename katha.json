@@ -1,0 +1,390 @@
+{
+ "note": "Famous Shiv Purana stories, each a page that names the story the way people search for it and links to the chapters that tell it (28 Dec 2026). Chapters: [khanda id, first, last] ranges, or [khanda id, n, n] for one.",
+ "stories": [
+  {
+   "slug": "ganesh-janm",
+   "title_hi": "गणेश जन्म की कथा",
+   "title_en": "The Birth of Ganesha",
+   "alt_hi": "गणेश जी का जन्म और हाथी का सिर",
+   "alt_en": "how Ganesha got an elephant's head",
+   "intro_hi": "शिव पुराण की रुद्र संहिता के कुमार खंड में गणेश जन्म की कथा छह अध्यायों में आती है। पार्वती अपने शरीर के मैल से एक पुत्र बनाकर उसे द्वार पर पहरे के लिए बिठाती हैं। बालक शिव को भी भीतर नहीं जाने देता, शिव के गणों और देवताओं से अकेला युद्ध करता है, और अंत में शिव उसका सिर काट देते हैं। पार्वती के क्रोध को शांत करने के लिए शिव हाथी का सिर लगाकर उसे फिर जीवित करते हैं, और गणेश सब देवताओं में प्रथम पूज्य और गणों के स्वामी बनते हैं।",
+   "intro_en": "The Shiv Purana tells the birth of Ganesha in six chapters of the Kumara Khand of the Rudra Samhita. Parvati shapes a son and sets him to guard her door. The boy will not let even Shiva in, fights Shiva's ganas and the gods single-handed, and Shiva cuts off his head. To calm Parvati's fury, Shiva brings him back to life with an elephant's head, and Ganesha is made lord of the ganas and the first to be worshipped.",
+   "chapters": [
+    [
+     "kumara",
+     13,
+     18
+    ]
+   ],
+   "color": "#a0522d",
+   "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><ellipse cx=\"68\" cy=\"54\" rx=\"18\" ry=\"24\" opacity=\".8\"/><ellipse cx=\"132\" cy=\"54\" rx=\"18\" ry=\"24\" opacity=\".8\"/><circle cx=\"100\" cy=\"52\" r=\"26\"/><path d=\"M90 26l10-14 10 14z\"/><path d=\"M100 70c0 18-4 26 6 32c6 4 12-2 8-8\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"9\"/><circle cx=\"90\" cy=\"48\" r=\"3\" fill=\"var(--c)\"/><circle cx=\"110\" cy=\"48\" r=\"3\" fill=\"var(--c)\"/>"
+  },
+  {
+   "slug": "12-jyotirlinga",
+   "title_hi": "बारह ज्योतिर्लिंगों की कथा",
+   "title_en": "The Twelve Jyotirlingas",
+   "alt_hi": "12 ज्योतिर्लिंग कथा",
+   "alt_en": "the stories of the 12 Jyotirlingas",
+   "intro_hi": "शिव पुराण की कोटिरुद्र संहिता बारहों ज्योतिर्लिंगों की उत्पत्ति की कथाएँ एक-एक करके सुनाती है: सोमनाथ, मल्लिकार्जुन, महाकाल, ओंकारेश्वर, केदारनाथ, भीमाशंकर, काशी विश्वनाथ, त्र्यंबकेश्वर, वैद्यनाथ, नागेश्वर, रामेश्वर और घुश्मेश्वर। हर कथा बताती है कि शिव उस स्थान पर ज्योति के रूप में क्यों प्रकट हुए और वहीं क्यों रह गए।",
+   "intro_en": "The Kotirudra Samhita of the Shiv Purana tells, one by one, how each of the twelve Jyotirlingas came to be: Somanatha, Mallikarjuna, Mahakala, Omkareshvara, Kedarnatha, Bhimashankar, Kashi Vishvanatha, Tryambakeshvara, Vaidyanatha, Nageshvara, Rameshvara and Ghushmeshvara. Each story tells why Shiva appeared at that place as a pillar of light, and why he stayed.",
+   "chapters": [
+    [
+     "kotirudra",
+     1,
+     1
+    ],
+    [
+     "kotirudra",
+     14,
+     33
+    ]
+   ],
+   "color": "#7a2e2e",
+   "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><path d=\"M58 104c0-10 18-14 42-14s42 4 42 14z\"/><path d=\"M84 92V58a16 16 0 0 1 32 0v34z\"/><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" opacity=\".75\"><path d=\"M100 18v10M74 26l6 8M126 26l-6 8M62 46h10M128 46h10\"/></g>"
+  },
+  {
+   "slug": "shiv-sati-vivah",
+   "title_hi": "शिव-सती विवाह की कथा",
+   "title_en": "The Marriage of Shiva and Sati",
+   "alt_hi": "सती का नंदा व्रत और शिव से विवाह",
+   "alt_en": "Sati's vow and her marriage to Shiva",
+   "intro_hi": "दक्ष की पुत्री सती बचपन से ही शिव को पति रूप में पाना चाहती हैं। वे पूरी निष्ठा से नंदा व्रत करती हैं, और आश्विन की नवमी को शिव प्रकट होकर उन्हें वर देते हैं। ब्रह्मा और विष्णु के आग्रह पर विवाह तय होता है, दक्ष सती का कन्यादान करते हैं, और विवाह के बीच ब्रह्मा के मोह की कथा भी आती है।",
+   "intro_en": "From childhood Sati, Daksha's daughter, longs to have Shiva as her husband. She keeps the Nanda vow with full devotion, and on the ninth day of Ashvin Shiva appears and grants her wish. At the urging of Brahma and Vishnu the marriage is arranged and Daksha gives his daughter away; the wedding also holds the story of Brahma's delusion.",
+   "chapters": [
+    [
+     "sati",
+     14,
+     20
+    ]
+   ],
+   "color": "#9c2f3f",
+   "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><path d=\"M70 104h60l-8-22H78z\"/><path d=\"M100 82c-14-10-8-28 0-40c2 10 10 12 10 22c4-4 4-10 2-14c10 10 8 26-12 32z\" opacity=\".9\"/><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" opacity=\".7\"><circle cx=\"40\" cy=\"58\" r=\"16\"/><circle cx=\"160\" cy=\"58\" r=\"16\"/></g>"
+  },
+  {
+   "slug": "sati-ram-pariksha",
+   "title_hi": "सती द्वारा राम की परीक्षा",
+   "title_en": "Sati Tests Rama",
+   "alt_hi": "सती ने सीता का रूप धरकर राम की परीक्षा ली",
+   "alt_en": "Sati takes Sita's form to test Rama",
+   "intro_hi": "दंडक वन में घूमते हुए शिव सीता के वियोग में व्याकुल राम को प्रणाम करते हैं। सती को संदेह होता है कि शोक में डूबा एक मनुष्य शिव का पूज्य कैसे हो सकता है, और वे राम की परीक्षा लेती हैं। यही संदेह आगे शिव और सती के बीच दूरी का कारण बनता है।",
+   "intro_en": "Roaming the Dandaka forest, Shiva bows to Rama, who is grieving for the lost Sita. Sati doubts how a grieving man could be worthy of Shiva's reverence, and she puts Rama to the test. That doubt becomes the start of the distance between Shiva and Sati.",
+   "chapters": [
+    [
+     "sati",
+     24,
+     25
+    ]
+   ],
+   "color": "#2f6b3f",
+   "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M70 20q-34 42 0 84\" stroke-width=\"5\"/><path d=\"M70 20v84\" stroke-width=\"1.8\"/><path d=\"M60 62h90\" stroke-width=\"3.5\"/><path d=\"M150 62l-10-6M150 62l-10 6\" stroke-width=\"3.5\"/></g><path d=\"M128 96l6-18h22l8 18h-6l-4-10h-16l-4 10z\" opacity=\".75\"/>"
+  },
+  {
+   "slug": "daksha-yagya-sati-dahan",
+   "title_hi": "दक्ष यज्ञ और सती का देह-त्याग",
+   "title_en": "Daksha's Sacrifice and Sati's Self-Immolation",
+   "alt_hi": "सती दहन की कथा",
+   "alt_en": "the story of Sati's death",
+   "intro_hi": "प्रयाग में शिव के प्रणाम न करने से क्रोधित दक्ष उन्हें यज्ञ-भाग से वंचित होने का शाप देते हैं। फिर वे एक महायज्ञ करते हैं जिसमें सबको बुलाया जाता है, पर शिव को नहीं। सती बिना बुलाए पिता के यज्ञ में जाती हैं, वहाँ शिव का अपमान देखकर योग से अपना शरीर त्याग देती हैं, और आकाशवाणी दक्ष को धिक्कारती है।",
+   "intro_en": "Angered when Shiva does not rise to bow to him at Prayaga, Daksha curses him to be shut out of sacrificial shares. He then holds a great sacrifice to which everyone is invited except Shiva. Sati goes to her father's sacrifice uninvited, and seeing Shiva dishonoured there, she gives up her body through yoga, while a voice from the sky rebukes Daksha.",
+   "chapters": [
+    [
+     "sati",
+     26,
+     31
+    ]
+   ],
+   "color": "#b5651d",
+   "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><path d=\"M62 104h76l-10-20H72z\"/><path d=\"M100 84c-26-12-18-40-2-62c2 16 16 18 16 34c6-6 8-14 4-22c18 18 14 42-18 50z\"/><path d=\"M80 84c-8-6-6-16 0-22c0 8 6 10 6 16z\" opacity=\".7\"/><path d=\"M122 84c8-6 6-16 0-22c0 8-6 10-6 16z\" opacity=\".7\"/>"
+  },
+  {
+   "slug": "virabhadra-daksha-yagya",
+   "title_hi": "वीरभद्र और दक्ष यज्ञ का विध्वंस",
+   "title_en": "Virabhadra Destroys Daksha's Sacrifice",
+   "alt_hi": "वीरभद्र की उत्पत्ति और दक्ष को बकरे का सिर",
+   "alt_en": "Virabhadra, and Daksha's goat head",
+   "intro_hi": "सती के देह-त्याग का समाचार सुनकर शिव वीरभद्र को प्रकट करते हैं। वीरभद्र महाकाली और असंख्य गणों के साथ दक्ष के यज्ञ पर टूट पड़ते हैं, देवताओं और विष्णु से युद्ध करते हैं, और यज्ञ नष्ट कर देते हैं। अंत में देवताओं की स्तुति से प्रसन्न होकर शिव सबको ठीक करते हैं, दक्ष को बकरे का सिर देकर जीवित करते हैं, और यज्ञ पूरा होता है।",
+   "intro_en": "Hearing that Sati has given up her body, Shiva brings forth Virabhadra. With Mahakali and countless ganas, Virabhadra falls on Daksha's sacrifice, battles the gods and Vishnu, and destroys it. In the end, pleased by the gods' hymns, Shiva heals the wounded, brings Daksha back to life with a goat's head, and the sacrifice is completed.",
+   "chapters": [
+    [
+     "sati",
+     32,
+     43
+    ]
+   ],
+   "color": "#5b1f1f",
+   "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M100 108V22\" stroke-width=\"5\"/><path d=\"M80 30c0 16 8 24 20 24s20-8 20-24\" stroke-width=\"5\"/><path d=\"M60 104L140 30\" stroke-width=\"5\" opacity=\".75\"/><path d=\"M134 24l12 0l0 12\" stroke-width=\"4\" opacity=\".75\"/></g><path d=\"M100 12l-6 12h12z\"/>"
+  },
+  {
+   "slug": "narad-moh",
+   "title_hi": "नारद मोह की कथा",
+   "title_en": "The Delusion of Narada",
+   "alt_hi": "नारद का अभिमान और विष्णु को शाप",
+   "alt_en": "Narada's pride, and his curse on Vishnu",
+   "intro_hi": "हिमालय की गुफा में नारद की तपस्या भंग करने कामदेव आते हैं, पर असफल रहते हैं, और नारद को काम को जीतने का अभिमान हो जाता है। शिव की इच्छा से विष्णु अपनी माया से एक नगर रचते हैं जहाँ राजकुमारी श्रीमती का स्वयंवर है, और मोहित नारद अपमानित होते हैं। क्रोध में वे विष्णु को मनुष्य बनकर पत्नी-वियोग सहने का शाप देते हैं।",
+   "intro_en": "Kama comes to break Narada's penance in a Himalayan cave and fails, and Narada grows proud of having conquered desire. By Shiva's will Vishnu conjures a city where Princess Shrimati is choosing a husband, and the infatuated Narada is humiliated. In anger he curses Vishnu to be born a man and suffer separation from his wife.",
+   "chapters": [
+    [
+     "srishti",
+     2,
+     5
+    ]
+   ],
+   "color": "#4f46a5",
+   "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M40 92L168 30\" stroke-width=\"5\"/><path d=\"M150 34l18-10M156 46l16-6\" stroke-width=\"2.5\"/></g><circle cx=\"54\" cy=\"86\" r=\"18\"/><circle cx=\"132\" cy=\"46\" r=\"11\" opacity=\".85\"/>"
+  },
+  {
+   "slug": "gunanidhi-kubera",
+   "title_hi": "गुणनिधि से कुबेर बनने की कथा",
+   "title_en": "Gunanidhi Becomes Kubera",
+   "alt_hi": "कुबेर की शिव से मित्रता",
+   "alt_en": "how Kubera became Shiva's friend",
+   "intro_hi": "दीक्षित यज्ञदत्त का पुत्र गुणनिधि जुए और बुरी संगत में पड़कर घर से निकाल दिया जाता है। शिवरात्रि की रात वह भूखा एक शिव मंदिर में नैवेद्य चुराने जाता है और अपने कपड़े की बत्ती से दीपक को उजाला करता है। अनजाने में हुई इसी सेवा से वह अगले जन्मों में आगे बढ़ता है, काशी में तप करता है, और शिव उसे धन का स्वामी कुबेर और अपना मित्र बनाते हैं।",
+   "intro_en": "Gunanidhi, son of the Dikshita Yajnadatta, falls into gambling and bad company and is thrown out of home. On the night of Shivaratri, hungry, he goes to a Shiva temple to steal the food offering and brightens the lamp with a wick torn from his own cloth. That unknowing service carries him onward through later births; he does penance in Kashi, and Shiva makes him Kubera, lord of treasures, and his friend.",
+   "chapters": [
+    [
+     "srishti",
+     17,
+     19
+    ]
+   ],
+   "color": "#8a5a12",
+   "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3.5\" opacity=\".6\"><path d=\"M50 104V52l50-30 50 30v52\"/></g><path d=\"M80 92c0 8 40 8 40 0l-4-8H84z\"/><path d=\"M100 82c-8-6-6-18 0-26c0 8 8 10 6 18c-1 5-3 7-6 8z\"/>"
+  },
+  {
+   "slug": "jyoti-stambh",
+   "title_hi": "अनंत ज्योति-स्तंभ की कथा (शिवलिंग का प्राकट्य)",
+   "title_en": "The Pillar of Light: How the Shiva Linga Appeared",
+   "alt_hi": "ब्रह्मा-विष्णु विवाद और शिवरात्रि का आरंभ",
+   "alt_en": "the Brahma-Vishnu dispute and the first Shivaratri",
+   "intro_hi": "ब्रह्मा और विष्णु में श्रेष्ठता को लेकर विवाद युद्ध बन जाता है। तब शिव दोनों के बीच एक अनंत अग्नि-स्तंभ के रूप में प्रकट होते हैं, जिसका न आदि मिलता है न अंत। ब्रह्मा के झूठ पर शिव भैरव को प्रकट करते हैं, और जिस दिन यह स्तंभ प्रकट हुआ, उसे शिव शिवरात्रि घोषित करते हैं।",
+   "intro_en": "A quarrel between Brahma and Vishnu over who is greater turns into battle. Shiva then appears between them as an endless pillar of fire, with no top or bottom to be found. When Brahma lies, Shiva brings forth Bhairava, and Shiva declares the day the pillar appeared to be Shivaratri.",
+   "chapters": [
+    [
+     "vidyeshvara",
+     5,
+     9
+    ]
+   ],
+   "color": "#1f5f8b",
+   "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><rect x=\"88\" y=\"10\" width=\"24\" height=\"98\" rx=\"12\"/><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" opacity=\".7\"><path d=\"M70 30l-12-6M70 56H54M70 82l-12 6M130 30l12-6M130 56h16M130 82l12 6\"/></g><path d=\"M150 16c6-4 14-4 18 2c-6 0-10 2-12 6z\" opacity=\".85\"/>"
+  },
+  {
+   "slug": "rudraksha-bhasma",
+   "title_hi": "रुद्राक्ष और भस्म की महिमा",
+   "title_en": "The Glory of Rudraksha and Sacred Ash",
+   "alt_hi": "रुद्राक्ष की उत्पत्ति और त्रिपुंड",
+   "alt_en": "where rudraksha comes from, and the tripundra",
+   "intro_hi": "विद्येश्वर संहिता के अंतिम अध्यायों में सूत भस्म, रुद्राक्ष और शिव-नाम की महिमा बताते हैं। भस्म के प्रकार, उसे धारण करने के मंत्र और त्रिपुंड का महत्व आता है, और शिव पार्वती को रुद्राक्ष की कथा सुनाते हैं: शिव के आँसुओं से उसकी उत्पत्ति, उसके रंग, आकार और धारण करने की विधि।",
+   "intro_en": "In the last chapters of the Vidyeshvara Samhita, Suta tells the glory of sacred ash, rudraksha and Shiva's name. He gives the kinds of ash, the mantras for wearing it and the meaning of the tripundra, and tells how Shiva explained rudraksha to Parvati: its birth from Shiva's tears, its colours and sizes, and how to wear it.",
+   "chapters": [
+    [
+     "vidyeshvara",
+     23,
+     25
+    ]
+   ],
+   "color": "#6b3a2a",
+   "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><circle cx=\"140.0\" cy=\"58.0\" r=\"5\"/><circle cx=\"136.0\" cy=\"75.4\" r=\"5\"/><circle cx=\"124.9\" cy=\"89.3\" r=\"5\"/><circle cx=\"108.9\" cy=\"97.0\" r=\"5\"/><circle cx=\"91.1\" cy=\"97.0\" r=\"5\"/><circle cx=\"75.1\" cy=\"89.3\" r=\"5\"/><circle cx=\"64.0\" cy=\"75.4\" r=\"5\"/><circle cx=\"60.0\" cy=\"58.0\" r=\"5\"/><circle cx=\"64.0\" cy=\"40.6\" r=\"5\"/><circle cx=\"75.1\" cy=\"26.7\" r=\"5\"/><circle cx=\"91.1\" cy=\"19.0\" r=\"5\"/><circle cx=\"108.9\" cy=\"19.0\" r=\"5\"/><circle cx=\"124.9\" cy=\"26.7\" r=\"5\"/><circle cx=\"136.0\" cy=\"40.6\" r=\"5\"/><circle cx=\"100\" cy=\"108\" r=\"9\"/><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" opacity=\".6\"><path d=\"M84 46h32M84 56h32M84 66h32\"/></g>"
+  },
+  {
+   "slug": "kamadev-dahan",
+   "title_hi": "कामदेव दहन की कथा",
+   "title_en": "Kamadeva Burned to Ashes",
+   "alt_hi": "शिव का तीसरा नेत्र और रति का विलाप",
+   "alt_en": "Shiva's third eye, and Rati's grief",
+   "intro_hi": "तारकासुर को केवल शिव का पुत्र मार सकता है, इसलिए इंद्र कामदेव को रति और वसंत के साथ शिव की समाधि भंग करने भेजते हैं। कामदेव बाण चलाते हैं, और क्रोधित शिव के तीसरे नेत्र की अग्नि उन्हें भस्म कर देती है। बाद में शिव-पार्वती विवाह के समय रति की प्रार्थना पर शिव कामदेव को फिर जीवित करते हैं।",
+   "intro_en": "Only a son of Shiva can slay Tarakasura, so Indra sends Kamadeva, with Rati and Spring, to break Shiva's meditation. Kama draws his bow, and the fire from the angry Shiva's third eye burns him to ashes. Later, at the wedding of Shiva and Parvati, Shiva brings Kama back to life at Rati's plea.",
+   "chapters": [
+    [
+     "parvati",
+     17,
+     19
+    ],
+    [
+     "parvati",
+     51,
+     51
+    ]
+   ],
+   "color": "#c0392b",
+   "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><path d=\"M100 20c14 14 14 34 0 48c-14-14-14-34 0-48z\"/><circle cx=\"100\" cy=\"44\" r=\"5\" fill=\"var(--c)\"/><path d=\"M100 104c-22-8-16-28-2-40c0 12 14 14 12 26c6-4 6-10 4-16c12 12 8 26-14 30z\" opacity=\".75\"/><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" opacity=\".6\"><path d=\"M150 30q22 34 0 68M150 30v68\"/></g>"
+  },
+  {
+   "slug": "parvati-tapasya",
+   "title_hi": "पार्वती की तपस्या",
+   "title_en": "Parvati's Penance",
+   "alt_hi": "शिव को पाने के लिए पार्वती का तप और सप्तर्षियों की परीक्षा",
+   "alt_en": "Parvati's austerities, and the tests of the seven sages",
+   "intro_hi": "कामदेव के भस्म होने के बाद पार्वती तप से शिव को पाने का संकल्प करती हैं। शिव पहले सप्तर्षियों को उनकी परीक्षा लेने भेजते हैं, फिर स्वयं एक वृद्ध जटाधारी ब्रह्मचारी बनकर आते हैं और शिव की निंदा करते हैं। पार्वती अडिग रहकर शिव की महिमा बताती हैं, और शिव अपने रूप में प्रकट होकर विवाह के लिए मान जाते हैं।",
+   "intro_en": "After Kama is burned, Parvati resolves to win Shiva through penance. Shiva first sends the seven sages to test her, then comes himself as an old, matted-haired celibate and reviles Shiva. Parvati stands firm and speaks of Shiva's greatness, and Shiva reveals himself and agrees to marry her.",
+   "chapters": [
+    [
+     "parvati",
+     21,
+     29
+    ]
+   ],
+   "color": "#2f6b3f",
+   "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><path d=\"M10 108L60 40l30 34 20-24 40 58z\" opacity=\".35\"/><g transform=\"translate(70 36) scale(0.45)\"><path d=\"M80 76C58 76 50 90 48 108L41 130C22 134 12 146 16 160H144C148 146 138 134 119 130L112 108C110 90 102 76 80 76Z\"/><circle cx=\"80\" cy=\"54\" r=\"18\"/></g><path d=\"M150 30a12 12 0 1 0 8 20a9 9 0 1 1-8-20z\" opacity=\".8\"/>"
+  },
+  {
+   "slug": "shiv-parvati-vivah",
+   "title_hi": "शिव-पार्वती विवाह की कथा",
+   "title_en": "The Wedding of Shiva and Parvati",
+   "alt_hi": "शिव की बारात, मैना का मोह और विवाह",
+   "alt_en": "Shiva's wedding procession and the wedding",
+   "intro_hi": "हिमालय विवाह-पत्र भेजते हैं और शिव देवताओं और गणों की अद्भुत बारात लेकर आते हैं। शिव का भयंकर रूप देखकर मैना मूर्च्छित हो जाती हैं, तब शिव अपना परम सुंदर रूप धारण करते हैं। विधि-विधान से विवाह होता है, रति के अनुरोध पर कामदेव जीवित होते हैं, और विदाई के बाद शिव-पार्वती कैलास जाते हैं।",
+   "intro_en": "Himalaya sends the wedding letter, and Shiva arrives with a wondrous procession of gods and ganas. Mena faints at the sight of Shiva's fearsome form, so Shiva takes on his most beautiful form. The wedding is performed with full rites, Kama is brought back to life at Rati's request, and after a tearful farewell Shiva and Parvati leave for Kailasa.",
+   "chapters": [
+    [
+     "parvati",
+     36,
+     55
+    ]
+   ],
+   "color": "#9c2f3f",
+   "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><g transform=\"translate(34 36) scale(0.45)\"><path d=\"M80 76C58 76 50 90 48 108L41 130C22 134 12 146 16 160H144C148 146 138 134 119 130L112 108C110 90 102 76 80 76Z\"/><circle cx=\"80\" cy=\"54\" r=\"18\"/><path d=\"M62 40L62 22L71 31L80 16L89 31L98 22L98 40Z\"/></g><g transform=\"translate(98 40) scale(0.42)\"><path d=\"M80 76C58 76 50 90 48 108L41 130C22 134 12 146 16 160H144C148 146 138 134 119 130L112 108C110 90 102 76 80 76Z\"/><circle cx=\"80\" cy=\"54\" r=\"18\"/></g><path d=\"M92 104h16l-3-8h-10z\" opacity=\".8\"/><path d=\"M100 96c-5-4-3-10 0-14c1 5 4 6 3 10z\" opacity=\".8\"/>"
+  },
+  {
+   "slug": "kartikeya-tarakasur",
+   "title_hi": "कार्तिकेय जन्म और तारकासुर वध",
+   "title_en": "Kartikeya's Birth and the Slaying of Tarakasura",
+   "alt_hi": "कुमार कार्तिकेय की कथा",
+   "alt_en": "the story of Kumara Kartikeya",
+   "intro_hi": "शिव का तेज अग्नि और गंगा से होता हुआ सरकंडों के वन में बालक बनता है, जिसे कृत्तिकाएँ पालती हैं। अग्नि उसे शक्ति (भाला) देते हैं, और कैलास पहुँचकर देवता उसे सेनापति बनाते हैं। देवताओं की सेना के आगे कुमार कार्तिकेय तारकासुर का वध करते हैं, और क्रौंच पर्वत पर बाण असुर का भी अंत करते हैं।",
+   "intro_en": "Shiva's seed passes through Agni and the Ganga and becomes a child in a forest of reeds, who is raised by the Krittikas. Agni gives him a spear, and when he reaches Kailasa the gods make him their general. Leading the gods' army, Kumara Kartikeya slays Tarakasura, and at Mount Krauncha he also ends the demon Bana.",
+   "chapters": [
+    [
+     "kumara",
+     1,
+     12
+    ]
+   ],
+   "color": "#b5651d",
+   "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M70 108V40\" stroke-width=\"5\"/></g><path d=\"M70 10c-14 12-14 26 0 34c14-8 14-22 0-34z\"/><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\"><path d=\"M140 108c-6-30-4-56 6-84\"/></g><path d=\"M146 24c-14 4-18 18-10 28c8 8 20 6 22-6c2-12-4-20-12-22z\"/><ellipse cx=\"145\" cy=\"40\" rx=\"5\" ry=\"7\" fill=\"var(--c)\"/>"
+  },
+  {
+   "slug": "ganesh-parikrama",
+   "title_hi": "गणेश की माता-पिता परिक्रमा",
+   "title_en": "Ganesha Circles His Parents",
+   "alt_hi": "गणेश विवाह और कार्तिकेय का क्रौंच जाना",
+   "alt_en": "Ganesha's marriage, and Kartikeya leaving for Krauncha",
+   "intro_hi": "शिव-पार्वती अपने दोनों पुत्रों के विवाह की सोचते हैं, और शर्त रखते हैं कि जो पहले पृथ्वी की परिक्रमा करके लौटेगा, उसका विवाह पहले होगा। कार्तिकेय पृथ्वी की परिक्रमा पर निकल जाते हैं, और गणेश अपने माता-पिता की ही परिक्रमा करते हैं। गणेश का विवाह सिद्धि और बुद्धि से होता है, और लौटकर यह जानने पर कार्तिकेय रूठकर क्रौंच पर्वत चले जाते हैं।",
+   "intro_en": "Shiva and Parvati think of marrying their two sons and set a condition: whoever circles the earth and returns first will marry first. Kartikeya sets off around the earth, while Ganesha circles his parents instead. Ganesha marries Siddhi and Buddhi, and Kartikeya, learning of it on his return, leaves in hurt for Mount Krauncha.",
+   "chapters": [
+    [
+     "kumara",
+     19,
+     20
+    ]
+   ],
+   "color": "#a0522d",
+   "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><g transform=\"translate(66 50) scale(0.3)\"><path d=\"M80 76C58 76 50 90 48 108L41 130C22 134 12 146 16 160H144C148 146 138 134 119 130L112 108C110 90 102 76 80 76Z\"/><circle cx=\"80\" cy=\"54\" r=\"18\"/></g><g transform=\"translate(96 52) scale(0.28)\"><path d=\"M80 76C58 76 50 90 48 108L41 130C22 134 12 146 16 160H144C148 146 138 134 119 130L112 108C110 90 102 76 80 76Z\"/><circle cx=\"80\" cy=\"54\" r=\"18\"/></g><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" stroke-dasharray=\"6 7\" opacity=\".75\"><ellipse cx=\"100\" cy=\"74\" rx=\"66\" ry=\"34\"/></g><circle cx=\"166\" cy=\"74\" r=\"8\"/>"
+  },
+  {
+   "slug": "tripurasur-vadh",
+   "title_hi": "त्रिपुरासुर वध की कथा",
+   "title_en": "The Burning of Tripura",
+   "alt_hi": "त्रिपुर दहन: शिव का एक बाण",
+   "alt_en": "Tripura burned by Shiva's single arrow",
+   "intro_hi": "तारकासुर के तीन पुत्र तप करके ब्रह्मा से तीन उड़ते नगर (त्रिपुर) पाते हैं, जिन्हें एक ही बाण से नष्ट किया जा सकता है। देवता शिव की शरण जाते हैं, विश्वकर्मा पूरे जगत से बना रथ बनाते हैं, और गणेश की पूजा के बाद शिव एक ही बाण से तीनों नगरों को भस्म कर देते हैं। बचे हुए मय को शिव भक्ति का वर देते हैं।",
+   "intro_en": "Through penance the three sons of Tarakasura win from Brahma three flying cities, Tripura, that can be destroyed only by a single arrow. The gods seek Shiva's help, Vishvakarma builds him a chariot made of the whole universe, and after Ganesha is worshipped Shiva burns all three cities with one arrow. Maya, the one survivor, receives the boon of devotion.",
+   "chapters": [
+    [
+     "yuddha",
+     1,
+     12
+    ]
+   ],
+   "color": "#4f46a5",
+   "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><circle cx=\"52\" cy=\"56\" r=\"16\" opacity=\".85\"/><circle cx=\"100\" cy=\"56\" r=\"16\" opacity=\".85\"/><circle cx=\"148\" cy=\"56\" r=\"16\" opacity=\".85\"/><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"><path d=\"M14 56H186\"/><path d=\"M186 56l-12-8M186 56l-12 8\"/><path d=\"M24 50l-8 6l8 6\"/></g>"
+  },
+  {
+   "slug": "jalandhar-vrinda",
+   "title_hi": "जलंधर और वृंदा की कथा",
+   "title_en": "Jalandhara and Vrinda",
+   "alt_hi": "जलंधर वध और वृंदा का पतिव्रत",
+   "alt_en": "the slaying of Jalandhara, and Vrinda's faithfulness",
+   "intro_hi": "शिव के तीसरे नेत्र की अग्नि समुद्र में गिरकर जलंधर नाम का असुर बनती है, जो देवताओं को जीत लेता है और पार्वती को पाना चाहता है। उसकी पत्नी वृंदा का पतिव्रत उसकी रक्षा करता है। विष्णु छल से वृंदा का व्रत भंग करते हैं, और तब शिव जलंधर का वध करते हैं।",
+   "intro_en": "The fire of Shiva's third eye falls into the sea and becomes the demon Jalandhara, who conquers the gods and wants Parvati for himself. The faithfulness of his wife Vrinda protects him. Vishnu breaks Vrinda's vow by deceit, and then Shiva slays Jalandhara.",
+   "chapters": [
+    [
+     "yuddha",
+     13,
+     26
+    ]
+   ],
+   "color": "#1f5f8b",
+   "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"><path d=\"M10 92q15-10 30 0t30 0t30 0t30 0t30 0t30 0\"/><path d=\"M10 106q15-10 30 0t30 0t30 0t30 0t30 0t30 0\" opacity=\".6\"/></g><path d=\"M100 76c-20-10-14-36 0-56c2 14 14 16 14 30c6-6 6-12 4-18c14 16 10 36-18 44z\"/>"
+  },
+  {
+   "slug": "shankhachud-tulsi",
+   "title_hi": "शंखचूड़ वध, तुलसी का शाप और शालिग्राम",
+   "title_en": "Shankhachuda, Tulsi's Curse and the Shaligram",
+   "alt_hi": "तुलसी और शालिग्राम की कथा",
+   "alt_en": "the story of Tulsi and the Shaligram",
+   "intro_hi": "शंखचूड़ पूर्व जन्म में श्रीकृष्ण का पार्षद सुदामा था, जो राधा के शाप से दानव बना। ब्रह्मा के वर और श्रीकृष्ण के कवच से अजेय होकर वह तुलसी से विवाह करता है और तीनों लोक जीत लेता है। शिव और उसके बीच महायुद्ध होता है; विष्णु शंखचूड़ का रूप धरकर तुलसी को छलते हैं, शंखचूड़ मारा जाता है, और तुलसी विष्णु को पत्थर (शालिग्राम) बनने का शाप देती हैं।",
+   "intro_en": "In a former life Shankhachuda was Sudama, an attendant of Krishna, who became a Danava through Radha's curse. Made invincible by Brahma's boon and Krishna's armour, he marries Tulsi and conquers the three worlds. A great war follows between him and Shiva; Vishnu, taking Shankhachuda's form, deceives Tulsi, Shankhachuda is slain, and Tulsi curses Vishnu to become a stone, the Shaligram.",
+   "chapters": [
+    [
+     "yuddha",
+     27,
+     41
+    ]
+   ],
+   "color": "#2f6b3f",
+   "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><path d=\"M48 96c-8-22 2-50 22-60c16-6 28 4 26 20c-2 20-18 36-40 40c-4 1-6 1-8 0z\"/><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\"><path d=\"M140 108V34\"/></g><path d=\"M140 40c-12-2-16-10-14-16c8 2 14 8 14 16zM140 56c12-2 16-10 14-16c-8 2-14 8-14 16zM140 72c-12-2-16-10-14-16c8 2 14 8 14 16zM140 88c12-2 16-10 14-16c-8 2-14 8-14 16z\"/><ellipse cx=\"100\" cy=\"102\" rx=\"12\" ry=\"8\" opacity=\".8\"/>"
+  },
+  {
+   "slug": "shiv-avatar",
+   "title_hi": "शिव के अवतार: अर्धनारीश्वर, भैरव, हनुमान और किरात",
+   "title_en": "Shiva's Incarnations: Ardhanarishvara, Bhairava, Hanuman and the Kirata",
+   "alt_hi": "शिव के प्रमुख अवतारों की कथाएँ",
+   "alt_en": "the stories of Shiva's best-known forms",
+   "intro_hi": "शतरुद्र संहिता शिव के अवतारों की कथाएँ कहती है। सृष्टि आगे नहीं बढ़ती तो शिव आधे नर, आधे नारी रूप में प्रकट होते हैं। ब्रह्मा के अहंकार पर भैरव प्रकट होकर उनका पाँचवाँ सिर काटते हैं। राम-कार्य के लिए शिव हनुमान के रूप में जन्म लेते हैं। और किरात (भील) बनकर शिव अर्जुन से युद्ध करते हैं, फिर प्रसन्न होकर उसे वर देते हैं।",
+   "intro_en": "The Shatarudra Samhita tells the stories of Shiva's incarnations. When creation will not grow, Shiva appears as half man, half woman. When Brahma grows proud, Bhairava appears and cuts off his fifth head. For Rama's mission Shiva is born as Hanuman. And as a Kirata, a hunter, Shiva fights Arjuna, then, pleased, grants him a boon.",
+   "chapters": [
+    [
+     "shatarudra",
+     3,
+     3
+    ],
+    [
+     "shatarudra",
+     8,
+     9
+    ],
+    [
+     "shatarudra",
+     20,
+     20
+    ],
+    [
+     "shatarudra",
+     37,
+     41
+    ]
+   ],
+   "color": "#5b4a99",
+   "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><path d=\"M40 38l16 18l-16 18l16 18\" opacity=\"0\"/><path d=\"M36 30l28 0l-14 22zM36 92l28 0l-14-22z\" opacity=\".85\"/><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"5\"><path d=\"M110 104V40\"/></g><path d=\"M100 26h20v20h-20z\" rx=\"4\"/><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M150 22q30 40 0 82\" stroke-width=\"5\"/><path d=\"M150 22v82\" stroke-width=\"1.8\"/></g>"
+  },
+  {
+   "slug": "shivratri-vrat-katha",
+   "title_hi": "महाशिवरात्रि व्रत कथा",
+   "title_en": "The Mahashivratri Vow Story",
+   "alt_hi": "शिकारी गुरुद्रुह और बेल पत्र की कथा",
+   "alt_en": "the hunter Gurudruha and the bilva leaves",
+   "intro_hi": "शिव बताते हैं कि उनके व्रतों में शिवरात्रि सबसे श्रेष्ठ है, और उसके नियम और उद्यापन की विधि बताते हैं। फिर गुरुद्रुह नाम के भील शिकारी की कथा आती है, जो शिवरात्रि की रात भूखा बेल के पेड़ पर बैठा रहता है। हर पहर में अनजाने में उसके हाथ से बेलपत्र और जल नीचे के शिवलिंग पर गिरता है, वह हिरणों को छोड़ देता है, और शिव की कृपा पाता है।",
+   "intro_en": "Shiva says that of all his vows Shivaratri is the greatest, and gives its rules and the rite for completing it. Then comes the story of Gurudruha, a Bhil hunter who sits hungry all night in a bilva tree on Shivaratri. In each watch of the night, without knowing it, he lets bilva leaves and water fall on a Shiva linga below, spares the deer, and wins Shiva's grace.",
+   "chapters": [
+    [
+     "kotirudra",
+     38,
+     40
+    ]
+   ],
+   "color": "#1b2a4a",
+   "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><path d=\"M150 14a20 20 0 1 0 14 32a16 16 0 1 1-14-32z\"/><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"><path d=\"M30 108C40 80 60 60 100 50\"/></g><path d=\"M100 50c-6-12-2-22 6-26c4 10 0 20-6 26zM100 50c10-6 22-4 26 4c-10 4-20 2-26-4zM100 50c-12 2-20 10-18 18c10-2 16-10 18-18z\"/><circle cx=\"62\" cy=\"96\" r=\"4\" opacity=\".7\"/><circle cx=\"74\" cy=\"84\" r=\"3\" opacity=\".7\"/>"
+  }
+ ]
+}

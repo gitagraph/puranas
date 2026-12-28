@@ -92,3 +92,13 @@ html[lang=hi] .note .tag{text-transform:none;letter-spacing:0;font-size:13px}
 
 .sub p{margin:0 0 10px}
 .sub p:last-child{margin-bottom:0}
+/* story pages (katha, 28 Dec): a coloured picture card like the Gitagraph library covers */
+.khero{background:var(--c);color:#fff;border-radius:16px;padding:18px 22px 8px;margin:0 0 22px;box-shadow:0 8px 24px rgb(0 0 0 / .10)}
+.khero svg{display:block;width:100%;max-height:200px}
+.kgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}
+@media(min-width:620px){.kgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.kcard{display:flex;flex-direction:column;gap:8px;color:var(--ink)}
+.kcard .kart{display:block;background:var(--c);color:#fff;border-radius:14px;padding:10px 12px 4px;box-shadow:0 6px 18px rgb(0 0 0 / .08)}
+.kcard .kart svg{display:block;width:100%}
+.kcard b{font:600 15.5px/1.35 var(--ui)}
+.pill.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink);margin-left:6px}
