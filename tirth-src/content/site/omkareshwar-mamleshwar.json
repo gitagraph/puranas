@@ -1,0 +1,422 @@
+{
+  "schemaVersion": 1,
+  "recordType": "site",
+  "id": "omkareshwar-mamleshwar",
+  "slug": "omkareshwar-mamleshwar",
+  "name": {
+    "text": {
+      "hi": "ममलेश्वर मंदिर, ओंकारेश्वर",
+      "en": "Mamleshwar Temple, Omkareshwar"
+    },
+    "refs": [
+      {
+        "sourceId": "kh",
+        "locator": "Omkareshwar • first paragraph, both banks and equal standing"
+      },
+      {
+        "sourceId": "am",
+        "locator": "Mamleshwar Temple • location, other name and worship"
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "अमरेश्वर",
+        "en": "Amareshwar"
+      },
+      "refs": [
+        {
+          "sourceId": "kh",
+          "locator": "Omkareshwar • first paragraph, both banks and equal standing"
+        },
+        {
+          "sourceId": "am",
+          "locator": "Mamleshwar Temple • location, other name and worship"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "ममलेश्वर",
+        "en": "Mamaleshwar"
+      },
+      "refs": [
+        {
+          "sourceId": "kh",
+          "locator": "Omkareshwar • first paragraph, both banks and equal standing"
+        }
+      ]
+    }
+  ],
+  "administration": {
+    "country": {
+      "hi": "भारत",
+      "en": "India"
+    },
+    "region": {
+      "hi": "मध्य प्रदेश",
+      "en": "Madhya Pradesh"
+    },
+    "district": {
+      "hi": "खंडवा",
+      "en": "Khandwa"
+    },
+    "locality": {
+      "hi": "ओंकारेश्वर",
+      "en": "Omkareshwar"
+    },
+    "refs": [
+      {
+        "sourceId": "kh",
+        "locator": "Omkareshwar • first paragraph, both banks and equal standing"
+      },
+      {
+        "sourceId": "am",
+        "locator": "Mamleshwar Temple • location, other name and worship"
+      }
+    ]
+  },
+  "location": {
+    "precision": "site",
+    "lat": 22.2422,
+    "lon": 76.1505,
+    "refs": [
+      {
+        "sourceId": "mmap",
+        "locator": "Latitude and longitude of OSM way 1163007413 (22.24219, 76.15053)"
+      }
+    ]
+  },
+  "localTraditions": [
+    {
+      "text": {
+        "hi": "यहाँ शिव का एक नाम अमरेश्वर है। भक्त ममलेश्वर और ओंकारेश्वर दोनों के दर्शन करते हैं। खंडवा ज़िले के विवरण में दोनों शिवलिंगों को समान स्थान मिला है।",
+        "en": "Shiva is also known here as Amareshwar. Pilgrims visit both Mamleshwar and Omkareshwar. The Khandwa district account gives both lingas equal standing."
+      },
+      "refs": [
+        {
+          "sourceId": "am",
+          "locator": "Mamleshwar Temple • location, other name and worship"
+        },
+        {
+          "sourceId": "kh",
+          "locator": "Omkareshwar • first paragraph, both banks and equal standing"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "शिवपुराण में विन्ध्य के बनाए मिट्टी के लिंग में प्रकट शिव को परमेश्वर कहा गया है। ओंकारेश्वर के मंदिर की परंपरा इस रूप को ममलेश्वर से जोड़ती है।",
+        "en": "The Shiv Purana calls the form of Shiva that appeared in Vindhya’s earthen linga Parameshvara. The Omkareshwar temple tradition identifies that form with Mamleshwar."
+      },
+      "refs": [
+        {
+          "sourceId": "k18",
+          "locator": "18.12",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 18,
+            "fromVerse": 12,
+            "toVerse": 12,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/18/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/18/"
+            }
+          }
+        },
+        {
+          "sourceId": "k18",
+          "locator": "18.22–23",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 18,
+            "fromVerse": 22,
+            "toVerse": 23,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/18/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/18/"
+            }
+          }
+        },
+        {
+          "sourceId": "ot",
+          "locator": "Vindhya’s penance and the two lingas"
+        }
+      ]
+    }
+  ],
+  "geography": {
+    "landscape": [
+      {
+        "text": {
+          "hi": "मंदिर की पत्थर की दीवारों पर नक्काशी के साथ लिखावट भी दिखती है। इनमें शिव की स्तुति के श्लोक उकेरे गए हैं।",
+          "en": "Alongside the stone carvings on the temple walls are lines of writing. They include verses in praise of Shiva."
+        },
+        "refs": [
+          {
+            "sourceId": "am",
+            "locator": "Mamleshwar Temple • Mahimn Stotras on the walls"
+          },
+          {
+            "sourceId": "kd",
+            "locator": "Onkar Mandhata • Amareśvara or Māmaleśvara, plate 23 and notes 21–22"
+          }
+        ]
+      }
+    ],
+    "waters": [
+      {
+        "text": {
+          "hi": "ममलेश्वर नर्मदा के दक्षिणी किनारे पर है। यहाँ से नदी पार करने पर मान्धाता द्वीप आता है, जहाँ ओंकारेश्वर का मंदिर है।",
+          "en": "Mamleshwar stands on the south bank of the Narmada. Across the river is Mandhata island with the temple of Omkareshwar."
+        },
+        "refs": [
+          {
+            "sourceId": "kh",
+            "locator": "Omkareshwar • first paragraph, both banks and equal standing"
+          },
+          {
+            "sourceId": "ot",
+            "locator": "Mandhata or Shivpuri • the two channels of the Narmada"
+          }
+        ]
+      }
+    ],
+    "hills": []
+  },
+  "history": [
+    {
+      "when": {
+        "hi": "10वीं सदी का उत्तरार्ध",
+        "en": "Second half of the 10th century"
+      },
+      "precision": "approximate",
+      "event": {
+        "hi": "मंदिर की बाहरी दीवार का एक पुराना हिस्सा बचा है। उसकी बनावट के आधार पर कला इतिहासकार कृष्ण देव ने पहले मंदिर को इस समय का माना है।",
+        "en": "Part of an earlier outer wall survives. From the style of the remains, art historian Krishna Deva places the earlier temple in this period."
+      },
+      "refs": [
+        {
+          "sourceId": "kd",
+          "locator": "Onkar Mandhata • Amareśvara or Māmaleśvara, plate 23 and notes 21–22"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hi": "1063 ई.",
+        "en": "1063 CE"
+      },
+      "precision": "year",
+      "event": {
+        "hi": "मंदिर का ज़िक्र यहाँ मिले सन् 1063 के एक अभिलेख में है। इससे पता चलता है कि तब तक यह मंदिर मौजूद था।",
+        "en": "Several dedicatory inscriptions refer to the temple. One bears the date 1063, evidence that the shrine was known by then."
+      },
+      "refs": [
+        {
+          "sourceId": "kd",
+          "locator": "Onkar Mandhata • Amareśvara or Māmaleśvara, plate 23 and notes 21–22"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hi": "11वीं सदी का अंत",
+        "en": "Late 11th century"
+      },
+      "precision": "approximate",
+      "event": {
+        "hi": "बचे हुए स्थापत्य के आधार पर कृष्ण देव का अनुमान है कि इस समय मंदिर का पुनर्निर्माण हुआ।",
+        "en": "Krishna Deva dates a rebuilding of the temple to this period on the evidence of the surviving architecture."
+      },
+      "refs": [
+        {
+          "sourceId": "kd",
+          "locator": "Onkar Mandhata • Amareśvara or Māmaleśvara, plate 23 and notes 21–22"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hi": "अहिल्याबाई होलकर का समय",
+        "en": "Time of Ahilyabai Holkar"
+      },
+      "precision": "undated",
+      "event": {
+        "hi": "ओंकारेश्वर न्यास के विवरण में अहिल्याबाई होलकर की यहाँ पूजा और होलकर राज्य के पुजारियों की सेवा का उल्लेख है।",
+        "en": "The Omkareshwar trust records that Ahilyabai Holkar worshipped here and that priests of the Holkar state served the shrine."
+      },
+      "refs": [
+        {
+          "sourceId": "am",
+          "locator": "Mamleshwar Temple • Maharani Ahilyabai Holkar and priests"
+        }
+      ]
+    }
+  ],
+  "visit": [
+    {
+      "topic": "approach",
+      "text": {
+        "hi": "खंडवा और इंदौर से बस या टैक्सी से ओंकारेश्वर पहुँच सकते हैं।",
+        "en": "Buses and taxis run to Omkareshwar from Khandwa and Indore."
+      },
+      "officialUrl": "https://khandwa.nic.in/en/tourist-place/omkareshwar/",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "kh",
+          "locator": "How to Reach"
+        }
+      ]
+    },
+    {
+      "topic": "approach",
+      "text": {
+        "hi": "दोनों मंदिर देखने हों तो दक्षिण किनारे पर ममलेश्वर के लिए भी समय रखें। ओंकारेश्वर का मंदिर नदी पार द्वीप पर है।",
+        "en": "For a visit to both shrines, allow time for Mamleshwar on the south bank as well as Omkareshwar across the water on the island."
+      },
+      "officialUrl": "https://khandwa.nic.in/en/tourist-place/omkareshwar/",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "kh",
+          "locator": "Location of the two temples"
+        }
+      ]
+    },
+    {
+      "topic": "festival",
+      "text": {
+        "hi": "कार्तिक में नगर में मेला लगता है। इन्हीं दिनों पंचक्रोशी यात्रा के लिए भी बड़ी संख्या में यात्री आते हैं।",
+        "en": "A fair is held in town during Kartik, when many visitors also come for the Panchkroshi pilgrimage."
+      },
+      "officialUrl": "https://www.shriomkareshwar.org/ParvaPanchang.aspx",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "of",
+          "locator": "Kartik fair and pilgrimage"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "mamleshwar",
+      "subject": "site",
+      "fileName": "File:Mamleshwar Temple 01.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Mamleshwar_Temple_01.jpg",
+      "pageRevision": 1181696906,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Mamleshwar_Temple_01.jpg",
+      "fileTimestamp": "2014-03-26T20:11:00Z",
+      "title": "Mamleshwar Temple 01.jpg",
+      "rightsBasis": "CC-BY-SA",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "creators": [
+        {
+          "name": "Bernard Gagnon"
+        }
+      ],
+      "creditLine": "Mamleshwar Temple 01.jpg — Bernard Gagnon, Wikimedia Commons, CC BY-SA 3.0",
+      "creditLinks": [
+        "https://commons.wikimedia.org/wiki/File:Mamleshwar_Temple_01.jpg",
+        "https://creativecommons.org/licenses/by-sa/3.0/"
+      ],
+      "changes": {
+        "hi": "मूल फ़ाइल में कोई बदलाव नहीं।",
+        "en": "Original file unchanged."
+      },
+      "alt": {
+        "hi": "ममलेश्वर मंदिर का नक्काशीदार पत्थर का शिखर और उसके पास प्रवेश द्वार।",
+        "en": "The carved stone tower of Mamleshwar Temple beside the entrance."
+      },
+      "caption": {
+        "hi": "नर्मदा के दक्षिणी तट पर ममलेश्वर मंदिर।",
+        "en": "Mamleshwar Temple on the south bank of the Narmada."
+      },
+      "refs": [
+        {
+          "sourceId": "mamleshwar",
+          "locator": "Summary, Licensing and current file history (UTC, minute precision)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    }
+  ],
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "kh",
+      "kind": "government",
+      "title": "Omkareshwar",
+      "creatorOrPublisher": "Khandwa District, Madhya Pradesh",
+      "url": "https://khandwa.nic.in/en/tourist-place/omkareshwar/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "am",
+      "kind": "custodian",
+      "title": "Other Temples • Mamleshwar Temple",
+      "creatorOrPublisher": "Shri Omkareshwar Mandir Trust",
+      "url": "https://shriomkareshwar.org/OtherTemples.aspx",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "mmap",
+      "kind": "cartography",
+      "title": "Mamleshwar Temple • OSM way 1163007413",
+      "creatorOrPublisher": "© OpenStreetMap contributors via Mapcarta",
+      "url": "https://mapcarta.com/W1163007413",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k18",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 18",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/18/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "ot",
+      "kind": "custodian",
+      "title": "Main Temple",
+      "creatorOrPublisher": "Shri Omkareshwar Mandir Trust",
+      "url": "https://www.shriomkareshwar.org/MainTemple.aspx",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "kd",
+      "kind": "scholarship",
+      "title": "Bhūmija Temples • Studies in Indian Temple Architecture",
+      "creatorOrPublisher": "Krishna Deva, digitised by IGNCA",
+      "url": "https://ignca.gov.in/Asi_data/57638.pdf#page=111",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "of",
+      "kind": "custodian",
+      "title": "Parva Panchang",
+      "creatorOrPublisher": "Shri Omkareshwar Mandir Trust",
+      "url": "https://www.shriomkareshwar.org/ParvaPanchang.aspx",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "mamleshwar",
+      "kind": "other",
+      "title": "File:Mamleshwar Temple 01.jpg",
+      "creatorOrPublisher": "Bernard Gagnon",
+      "url": "https://commons.wikimedia.org/wiki/File:Mamleshwar_Temple_01.jpg",
+      "edition": "Commons oldid 1181696906",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

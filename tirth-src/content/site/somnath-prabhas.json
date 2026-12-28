@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 1,
+  "recordType": "site",
+  "id": "somnath-prabhas",
+  "slug": "somnath-prabhas",
+  "name": {
+    "text": {
+      "hi": "सोमनाथ मंदिर, प्रभास पाटन",
+      "en": "Somnath Temple, Prabhas Patan"
+    },
+    "refs": [
+      {
+        "sourceId": "gs",
+        "locator": "The Somnath Temple, opening paragraphs"
+      }
+    ]
+  },
+  "aliases": [],
+  "administration": {
+    "country": {
+      "hi": "भारत",
+      "en": "India"
+    },
+    "region": {
+      "hi": "गुजरात",
+      "en": "Gujarat"
+    },
+    "district": {
+      "hi": "गिर सोमनाथ",
+      "en": "Gir Somnath"
+    },
+    "locality": {
+      "hi": "प्रभास पाटन",
+      "en": "Prabhas Patan"
+    },
+    "nearestTown": {
+      "hi": "वेरावल",
+      "en": "Veraval"
+    },
+    "refs": [
+      {
+        "sourceId": "gs",
+        "locator": "The Somnath Temple, opening paragraphs"
+      },
+      {
+        "sourceId": "gt",
+        "locator": "Gir Somnath"
+      }
+    ]
+  },
+  "location": {
+    "precision": "site",
+    "lat": 20.8880,
+    "lon": 70.4011,
+    "refs": [
+      {
+        "sourceId": "sm",
+        "locator": "OSM way 120383261 (20.88797, 70.40109)"
+      }
+    ]
+  },
+  "localTraditions": [
+    {
+      "text": {
+        "hi": "मंदिर की परंपरा में अलग-अलग युगों के मंदिरों की एक कथा है। कहते हैं कि सोम ने सोने का, रावण ने चाँदी का और कृष्ण ने चंदन की लकड़ी का मंदिर बनवाया था।",
+        "en": "A story preserved by the temple trust describes successive shrines. Soma built in gold, Ravana in silver and Krishna in sandalwood."
+      },
+      "refs": [
+        {
+          "sourceId": "trust",
+          "locator": "Pauranic traditions"
+        }
+      ]
+    }
+  ],
+  "geography": {
+    "landscape": [
+      {
+        "text": {
+          "hi": "वेरावल के पास सौराष्ट्र के तट पर मंदिर की एक ओर अरब सागर है। लहरें किनारे तक आती हैं और उनके ऊपर मंदिर का नक्काशीदार शिखर दिखाई देता है।",
+          "en": "Near Veraval on the Saurashtra coast, the carved tower of Somnath rises above the waves of the Arabian Sea."
+        },
+        "refs": [
+          {
+            "sourceId": "gs",
+            "locator": "The Somnath Temple, opening paragraphs"
+          },
+          {
+            "sourceId": "gt",
+            "locator": "About Place"
+          },
+          {
+            "sourceId": "s2",
+            "locator": "Coastal photograph"
+          }
+        ]
+      }
+    ],
+    "waters": [
+      {
+        "text": {
+          "hi": "प्रभास में हिरण, कपिला और सरस्वती के संगम को त्रिवेणी कहा जाता है। इस संगम से भी प्रभास की तीर्थ-परंपरा जुड़ी है।",
+          "en": "At Prabhasa, the meeting of the Hiran, Kapila and Sarasvati is known as the Triveni. The confluence is itself a place of pilgrimage."
+        },
+        "refs": [
+          {
+            "sourceId": "gs",
+            "locator": "The Somnath Temple, opening paragraphs"
+          }
+        ]
+      }
+    ],
+    "hills": []
+  },
+  "history": [
+    {
+      "when": {
+        "hi": "1025 के अंत या 1026 की शुरुआत में",
+        "en": "Late 1025 or early 1026"
+      },
+      "precision": "approximate",
+      "event": {
+        "hi": "महमूद ग़ज़नी ने सोमनाथ पर आक्रमण किया। मंदिर लूटा और तोड़ा गया। बाद की सदियों में यहाँ कई बार पुनर्निर्माण हुआ।",
+        "en": "Mahmud of Ghazni attacked Somnath, plundering and destroying the temple. It was rebuilt several times over the centuries."
+      },
+      "refs": [
+        {
+          "sourceId": "gt",
+          "locator": "Brief History"
+        },
+        {
+          "sourceId": "trust",
+          "locator": "Destruction and reconstruction"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hi": "1947",
+        "en": "1947"
+      },
+      "precision": "year",
+      "event": {
+        "hi": "सरदार वल्लभभाई पटेल ने सोमनाथ के खंडहर देखे और मंदिर को फिर से बनवाने की पहल की।",
+        "en": "After visiting the ruins, Sardar Vallabhbhai Patel took the initiative to rebuild the temple."
+      },
+      "refs": [
+        {
+          "sourceId": "trust",
+          "locator": "Visit of 13 November 1947"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hi": "11 मई 1951",
+        "en": "11 May 1951"
+      },
+      "precision": "year",
+      "event": {
+        "hi": "राष्ट्रपति डॉ. राजेन्द्र प्रसाद ने वर्तमान मंदिर में प्राण-प्रतिष्ठा की। मंदिर का निर्माण कई चरणों में हुआ।",
+        "en": "President Rajendra Prasad performed the consecration ceremony in the present temple. Construction took place in stages."
+      },
+      "refs": [
+        {
+          "sourceId": "trust",
+          "locator": "Pran-Pratistha and stages of construction"
+        }
+      ]
+    }
+  ],
+  "visit": [
+    {
+      "topic": "season",
+      "text": {
+        "hi": "अक्टूबर से फ़रवरी तक मौसम अपेक्षाकृत ठंडा रहता है।",
+        "en": "October to February are the cooler months."
+      },
+      "officialUrl": "https://gujarattourism.com/saurashtra/gir-somnath/somnath-temple.html",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "gt",
+          "locator": "Best time to visit"
+        }
+      ]
+    },
+    {
+      "topic": "festival",
+      "text": {
+        "hi": "शिवरात्रि और कार्तिक पूर्णिमा यहाँ के दो प्रमुख उत्सव हैं।",
+        "en": "Shivaratri and Kartik Purnima are two major celebrations here."
+      },
+      "officialUrl": "https://gujarattourism.com/saurashtra/gir-somnath/somnath-temple.html",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "gt",
+          "locator": "Best time to visit"
+        }
+      ]
+    },
+    {
+      "topic": "approach",
+      "text": {
+        "hi": "रेल से आने के लिए सोमनाथ स्टेशन का कोड SMNH है।",
+        "en": "For rail connections, look for Somnath station, code SMNH."
+      },
+      "officialUrl": "https://girsomnath.nic.in/tourist-place/the-somnath-temple/",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "gs",
+          "locator": "How to Reach, By Train"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "s1",
+      "subject": "site",
+      "fileName": "File:Somnath Jyotirling Temple, Gujarat.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Somnath_Jyotirling_Temple,_Gujarat.jpg",
+      "pageRevision": 1285180143,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Somnath_Jyotirling_Temple%2C_Gujarat.jpg",
+      "fileTimestamp": "2026-09-29T22:53:00Z",
+      "title": "Somnath Jyotirling Temple, Gujarat.jpg",
+      "rightsBasis": "CC-BY-SA",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "creators": [
+        {
+          "name": "Kakarrote"
+        }
+      ],
+      "creditLine": "Somnath Jyotirling Temple, Gujarat.jpg — Kakarrote, Wikimedia Commons, CC BY-SA 4.0",
+      "creditLinks": [
+        "https://commons.wikimedia.org/wiki/File:Somnath_Jyotirling_Temple,_Gujarat.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "changes": {
+        "hi": "मूल फ़ाइल में कोई बदलाव नहीं।",
+        "en": "Original file unchanged."
+      },
+      "alt": {
+        "hi": "धूप में चमकता मंदिर का शिखर और ऊपर लहराती ध्वजा।",
+        "en": "The sunlit temple tower with a flag flying above it."
+      },
+      "caption": {
+        "hi": "प्रभास पाटन में सोमनाथ मंदिर।",
+        "en": "Somnath Temple at Prabhas Patan."
+      },
+      "refs": [
+        {
+          "sourceId": "s1",
+          "locator": "Summary, Licensing and current file history (UTC, minute precision)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "s2",
+      "subject": "landscape",
+      "fileName": "File:Somnath seashore.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Somnath_seashore.jpg",
+      "pageRevision": 877350624,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Somnath_seashore.jpg",
+      "fileTimestamp": "2023-09-07T14:50:00Z",
+      "title": "Somnath seashore.jpg",
+      "rightsBasis": "CC-BY-SA",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "creators": [
+        {
+          "name": "Sneha G Gupta"
+        }
+      ],
+      "creditLine": "Somnath seashore.jpg — Sneha G Gupta, Wikimedia Commons, CC BY-SA 4.0",
+      "creditLinks": [
+        "https://commons.wikimedia.org/wiki/File:Somnath_seashore.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "changes": {
+        "hi": "मूल फ़ाइल में कोई बदलाव नहीं।",
+        "en": "Original file unchanged."
+      },
+      "alt": {
+        "hi": "बाईं ओर मंदिर, नीचे तट के पत्थर और दूर तक फैला समुद्र।",
+        "en": "The temple on the left, with waves breaking against the sea defences below."
+      },
+      "caption": {
+        "hi": "अरब सागर के तट पर सोमनाथ।",
+        "en": "Somnath along the seafront."
+      },
+      "refs": [
+        {
+          "sourceId": "s2",
+          "locator": "Summary, Licensing and current file history (UTC, minute precision)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    }
+  ],
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "gs",
+      "kind": "government",
+      "title": "The Somnath Temple",
+      "creatorOrPublisher": "Gir Somnath District",
+      "url": "https://girsomnath.nic.in/tourist-place/the-somnath-temple/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "gt",
+      "kind": "government",
+      "title": "Shree Somnath Jyotirlinga Temple",
+      "creatorOrPublisher": "Gujarat Tourism",
+      "url": "https://gujarattourism.com/saurashtra/gir-somnath/somnath-temple.html",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "sm",
+      "kind": "cartography",
+      "title": "Somnath Temple",
+      "creatorOrPublisher": "© OpenStreetMap contributors via Mapcarta",
+      "url": "https://mapcarta.com/W120383261",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "trust",
+      "kind": "custodian",
+      "title": "Introduction",
+      "creatorOrPublisher": "Shree Somnath Trust",
+      "url": "https://somnath.org/sts23/introduction",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "s2",
+      "kind": "other",
+      "title": "File:Somnath seashore.jpg",
+      "creatorOrPublisher": "Sneha G Gupta",
+      "url": "https://commons.wikimedia.org/wiki/File:Somnath_seashore.jpg",
+      "edition": "Commons oldid 877350624",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "s1",
+      "kind": "other",
+      "title": "File:Somnath Jyotirling Temple, Gujarat.jpg",
+      "creatorOrPublisher": "Kakarrote",
+      "url": "https://commons.wikimedia.org/wiki/File:Somnath_Jyotirling_Temple,_Gujarat.jpg",
+      "edition": "Commons oldid 1285180143",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

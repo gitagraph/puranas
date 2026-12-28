@@ -1,0 +1,444 @@
+{
+  "schemaVersion": 1,
+  "recordType": "entry",
+  "id": "somnath",
+  "slug": "somnath",
+  "name": {
+    "text": {
+      "hi": "सोमनाथ",
+      "en": "Somnath"
+    },
+    "sa": "सोमनाथ",
+    "iast": "Somanātha",
+    "refs": [
+      {
+        "sourceId": "k1",
+        "locator": "1.21",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 1,
+          "fromVerse": 21,
+          "toVerse": 21,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+          }
+        }
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "सोमेश्वर",
+        "en": "Someshvara"
+      },
+      "refs": [
+        {
+          "sourceId": "k14",
+          "locator": "14.50–52",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 14,
+            "fromVerse": 50,
+            "toVerse": 52,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/14/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/14/"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "kind": "jyotirlinga",
+  "lead": {
+    "text": {
+      "hi": "दक्ष के शाप से चन्द्रमा की चमक घटने लगी। प्रभास में उन्होंने शिव से प्रार्थना की। शिव ने जो वर दिया, उसमें चाँद के घटने और फिर बढ़ने की कहानी है।",
+      "en": "As the Moon faded under Daksha’s curse, he turned to Shiva at Prabhasa. The boon he received there tells the story of why the Moon wanes and grows full again."
+    },
+    "refs": [
+      {
+        "sourceId": "k14",
+        "locator": "14.18–19",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 14,
+          "fromVerse": 18,
+          "toVerse": 19,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/14/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/14/"
+          }
+        }
+      },
+      {
+        "sourceId": "k14",
+        "locator": "14.36–45",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 14,
+          "fromVerse": 36,
+          "toVerse": 45,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/14/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/14/"
+          }
+        }
+      },
+      {
+        "sourceId": "trust",
+        "locator": "Moon and the curse of darkness"
+      }
+    ]
+  },
+  "readings": [
+    {
+      "listId": "kotirudra-gitagraph",
+      "position": 1,
+      "sourceName": {
+        "hi": "सोमनाथ",
+        "en": "Somnath"
+      },
+      "sourceNameSa": "सोमनाथं",
+      "locationPhraseSa": "सौराष्ट्रे",
+      "form": {
+        "hi": "सोमनाथ",
+        "en": "Somnath"
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.21",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 21,
+            "toVerse": 21,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "listId": "dvadasha-sanskritdocuments",
+      "position": 1,
+      "sourceName": {
+        "hi": "सोमनाथ",
+        "en": "Somnath"
+      },
+      "sourceNameSa": "सोमनाथं",
+      "locationPhraseSa": "सौराष्ट्रे",
+      "form": {
+        "hi": "सोमनाथ",
+        "en": "Somnath"
+      },
+      "refs": [
+        {
+          "sourceId": "st",
+          "locator": "1a"
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "text": {
+        "hi": "दक्ष की सत्ताईस बेटियों का विवाह चन्द्रमा से हुआ था। चन्द्रमा को रोहिणी इतनी प्रिय थीं कि वे बाकी पत्नियों की ओर ध्यान ही नहीं देते थे। दुखी होकर वे अपने पिता के पास गईं।",
+        "en": "Daksha’s twenty-seven daughters married the Moon. He was so fond of Rohini that he paid little attention to his other wives. Hurt, they went to their father."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k14",
+          "locator": "14.5–9",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 14,
+            "fromVerse": 5,
+            "toVerse": 9,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/14/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/14/"
+            }
+          }
+        },
+        {
+          "sourceId": "k14",
+          "locator": "14.16",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 14,
+            "fromVerse": 16,
+            "toVerse": 16,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/14/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/14/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "पहली बार दक्ष ने दामाद को शान्ति से समझाया। उन्होंने कहा कि जो बीत गया, उसे जाने दो, आगे से ऐसा भेद मत करना। जब चन्द्रमा का व्यवहार नहीं बदला तो दक्ष ने उन्हें क्षय का शाप दे दिया। चन्द्रमा का तेज घटने लगा।",
+        "en": "At first Daksha spoke gently to his son-in-law. Let the past go, he urged, but treat them all alike from now on. When nothing changed, Daksha cursed the Moon to waste away. His light began to fade."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k14",
+          "locator": "14.10–19",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 14,
+            "fromVerse": 10,
+            "toVerse": 19,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/14/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/14/"
+            }
+          }
+        },
+        {
+          "sourceId": "trust",
+          "locator": "Moon and the curse of darkness"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "ब्रह्मा ने उपाय बताया। देवता और ऋषि चन्द्रमा को प्रभास ले गए। वहाँ उन्होंने मिट्टी का शिवलिंग बनाकर पूजा की। सबके लौट जाने के बाद भी चन्द्रमा वहीं रहे। छह महीने तक वे मृत्युंजय मंत्र जपते रहे।",
+        "en": "On Brahma’s advice, the gods and sages took the Moon to Prabhasa. There they worshipped Shiva with a linga made of earth. After the others left, the Moon stayed on, repeating the Mrityunjaya mantra for six months."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k14",
+          "locator": "14.33–40",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 14,
+            "fromVerse": 33,
+            "toVerse": 40,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/14/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/14/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "शिव सामने आए तो चन्द्रमा ने अपनी भूल की क्षमा माँगी और क्षय रोकने की विनती की। शिव ने कहा कि एक पक्ष में तुम्हारी कलाएँ रोज़ घटेंगी और अगले पक्ष में फिर बढ़ेंगी।",
+        "en": "When Shiva appeared, the Moon asked forgiveness and begged him to stop the wasting. Shiva promised that the Moon would wane day by day for one fortnight and grow again over the next."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k14",
+          "locator": "14.41–45",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 14,
+            "fromVerse": 41,
+            "toVerse": 45,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/14/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/14/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "देवताओं ने हाथ जोड़कर प्रार्थना की कि शिव उमा के साथ सदा यहीं रहें। शिव ने उनकी प्रार्थना स्वीकार की। चन्द्रमा का एक नाम सोम है। उन्हीं के नाम पर शिव यहाँ सोमेश्वर कहलाए।",
+        "en": "The gods folded their hands and asked Shiva to stay here with Uma. He agreed. Here he became known as Someshvara, taking his name from Soma, the Moon."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k14",
+          "locator": "14.46–52",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 14,
+            "fromVerse": 46,
+            "toVerse": 52,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/14/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/14/"
+            }
+          }
+        },
+        {
+          "sourceId": "gs",
+          "locator": "The Somnath Temple, opening paragraphs"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "आगे सूत चन्द्रकुंड का ज़िक्र करते हैं। कथा के अंत में देवता और ऋषि चन्द्रमा के साथ प्रभास की परिक्रमा करते हैं। अब चन्द्रमा फिर से अपना काम सँभालते हैं।",
+        "en": "Suta goes on to describe a sacred pool called Chandrakunda. As the story closes, the gods and sages walk around Prabhasa with the Moon. Then the Moon returns to his duties."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k14",
+          "locator": "14.53–54",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 14,
+            "fromVerse": 53,
+            "toVerse": 54,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/14/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/14/"
+            }
+          }
+        },
+        {
+          "sourceId": "k14",
+          "locator": "14.59–60",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 14,
+            "fromVerse": 59,
+            "toVerse": 60,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/14/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/14/"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "identifications": {
+    "status": "single",
+    "assessment": {
+      "text": {
+        "hi": "शिव पुराण के पहले अध्याय में सौराष्ट्र का नाम है। चौदहवें अध्याय में कथा प्रभास में घटती है। आज का सोमनाथ मंदिर इसी तट पर प्रभास पाटन में है।",
+        "en": "The opening list names Saurashtra. Chapter 14 places the story at Prabhasa. Today’s Somnath temple stands on that coast at Prabhas Patan."
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.21",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 21,
+            "toVerse": 21,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "k14",
+          "locator": "14.33–39",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 14,
+            "fromVerse": 33,
+            "toVerse": 39,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/14/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/14/"
+            }
+          }
+        },
+        {
+          "sourceId": "gs",
+          "locator": "The Somnath Temple, opening paragraphs"
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "siteId": "somnath-prabhas",
+        "basis": "multiple",
+        "explanation": {
+          "hi": "प्रभास पाटन के इस मंदिर में शिव को सोमनाथ के रूप में पूजा जाता है। मंदिर की परंपरा भी इसे चन्द्रमा की तपस्या से जोड़ती है।",
+          "en": "The shrine at Prabhas Patan honours Shiva as Somnath. Its own tradition connects the site with the Moon’s penance."
+        },
+        "refs": [
+          {
+            "sourceId": "gs",
+            "locator": "The Somnath Temple, opening paragraphs"
+          },
+          {
+            "sourceId": "trust",
+            "locator": "Moon at Prabhas Tirth"
+          }
+        ]
+      }
+    ]
+  },
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "k1",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 1",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k14",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 14",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/14/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "trust",
+      "kind": "custodian",
+      "title": "Introduction",
+      "creatorOrPublisher": "Shree Somnath Trust",
+      "url": "https://somnath.org/sts23/introduction",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "st",
+      "kind": "hymn",
+      "title": "द्वादशज्योतिर्लिङ्गानि",
+      "creatorOrPublisher": "Sanskrit Documents",
+      "url": "https://sanskritdocuments.org/doc_shiva/jyotirling.html",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "gs",
+      "kind": "government",
+      "title": "The Somnath Temple",
+      "creatorOrPublisher": "Gir Somnath District",
+      "url": "https://girsomnath.nic.in/tourist-place/the-somnath-temple/",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

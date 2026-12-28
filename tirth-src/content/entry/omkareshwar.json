@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "recordType": "entry",
+  "id": "omkareshwar",
+  "slug": "omkareshwar",
+  "name": {
+    "text": {
+      "hi": "ओंकारेश्वर",
+      "en": "Omkareshwar"
+    },
+    "sa": "ओंकारेश्वर",
+    "iast": "Oṃkāreśvara",
+    "refs": [
+      {
+        "sourceId": "kh",
+        "locator": "Omkareshwar • first paragraph, both banks and equal standing"
+      },
+      {
+        "sourceId": "ot",
+        "locator": "Vindhya’s penance and the two lingas"
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "ओंकार",
+        "en": "Omkara"
+      },
+      "refs": [
+        {
+          "sourceId": "k18",
+          "locator": "18.22",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 18,
+            "fromVerse": 22,
+            "toVerse": 22,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/18/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/18/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "ओंकार में परमेश्वर",
+        "en": "Parameshvara at Omkara"
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.21",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 21,
+            "toVerse": 21,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "k18",
+          "locator": "18.2–3",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 18,
+            "fromVerse": 2,
+            "toVerse": 3,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/18/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/18/"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "kind": "jyotirlinga",
+  "lead": {
+    "text": {
+      "hi": "विन्ध्य ने मिट्टी का शिवलिंग बनाया। कथा के अंत में एक ही लिंग के दो रूप हुए। नर्मदा के तट पर आज भी भक्त दो मंदिरों में दर्शन करते हैं।",
+      "en": "Vindhya shaped a linga from earth. By the end of the story, one linga had taken two forms. Today pilgrims visit two temples on the Narmada."
+    },
+    "refs": [
+      {
+        "sourceId": "k18",
+        "locator": "18.12–13",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 18,
+          "fromVerse": 12,
+          "toVerse": 13,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/18/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/18/"
+          }
+        }
+      },
+      {
+        "sourceId": "k18",
+        "locator": "18.20–23",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 18,
+          "fromVerse": 20,
+          "toVerse": 23,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/18/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/18/"
+          }
+        }
+      },
+      {
+        "sourceId": "am",
+        "locator": "Mamleshwar Temple • location, other name and worship"
+      }
+    ]
+  },
+  "readings": [
+    {
+      "listId": "kotirudra-gitagraph",
+      "position": 4,
+      "sourceName": {
+        "hi": "परमेश्वर",
+        "en": "Parameshvara"
+      },
+      "sourceNameSa": "परमेश्वरम्",
+      "locationPhraseSa": "ओङ्कारे",
+      "form": {
+        "hi": "परमेश्वर",
+        "en": "Parameshvara"
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.21",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 21,
+            "toVerse": 21,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "k18",
+          "locator": "18.2–3",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 18,
+            "fromVerse": 2,
+            "toVerse": 3,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/18/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/18/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "listId": "dvadasha-sanskritdocuments",
+      "position": 4,
+      "sourceName": {
+        "hi": "अमलेश्वर",
+        "en": "Amaleshvara"
+      },
+      "sourceNameSa": "अमलेश्वरम्",
+      "locationPhraseSa": "ओङ्कारम्",
+      "form": {
+        "hi": "अमलेश्वर",
+        "en": "Amaleshvara"
+      },
+      "refs": [
+        {
+          "sourceId": "st",
+          "locator": "1b • ओङ्कारम् अमलेश्वरम्, separated at the word boundary"
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "text": {
+        "hi": "नारद विन्ध्य पर्वत के पास पहुँचे तो विन्ध्य ने बड़े आदर से उनका स्वागत किया। विन्ध्य को गर्व था कि उनके पास सब कुछ है। नारद ने लंबी साँस ली। विन्ध्य ने पूछा, “आपको मुझमें क्या कमी दिखी?” नारद बोले, “मेरु तुमसे ऊँचा है। उसे देवताओं में भी स्थान मिला है।”",
+        "en": "When Narada came to Mount Vindhya, the mountain welcomed him warmly, proud in the thought that he had everything. Narada sighed. Vindhya asked what he thought was missing. Meru, said Narada, was taller and even had a place among the gods."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k18",
+          "locator": "18.4–10",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 18,
+            "fromVerse": 4,
+            "toVerse": 10,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/18/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/18/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "यह बात विन्ध्य को चुभ गई। वे ओंकार पहुँचे, मिट्टी का शिवलिंग बनाया और छह महीने तक एक ही जगह रहकर शिव की उपासना की। शिव प्रसन्न होकर उनके सामने प्रकट हुए।",
+        "en": "The remark stung. Vindhya went to Omkara, made a linga of earth and worshipped Shiva for six months without moving from the spot. Pleased, Shiva appeared before him."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k18",
+          "locator": "18.10–14",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 18,
+            "fromVerse": 10,
+            "toVerse": 14,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/18/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/18/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "वर माँगने की बारी आई तो विन्ध्य ने ऐसी बुद्धि माँगी जिससे उनका मनचाहा काम हो सके। शिव सोचने लगे कि इस वर से कहीं दूसरों को दुख न हो। फिर उन्होंने विन्ध्य को अपनी इच्छा के अनुसार काम करने की छूट दे दी।",
+        "en": "Invited to choose a boon, Vindhya asked for the understanding to achieve his purpose. Shiva wondered how to grant it without causing others pain. In the end he let Vindhya act as he wished."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k18",
+          "locator": "18.15–19",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 18,
+            "fromVerse": 15,
+            "toVerse": 19,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/18/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/18/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तभी देवताओं और ऋषियों ने शिव से वहीं रहने की विनती की। शिव मान गए। एक ही लिंग के दो रूप हुए। प्रणव यानी ॐ में जो रूप था, उसका नाम ओंकार हुआ। मिट्टी के लिंग में जो प्रकट हुए, वे परमेश्वर कहलाए।",
+        "en": "The gods and sages then asked Shiva to stay. He agreed, and the one linga took two forms. In the sacred syllable Om, also called the pranava, Shiva was Omkara. In the earthen linga he appeared as Parameshvara."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k18",
+          "locator": "18.20–23",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 18,
+            "fromVerse": 20,
+            "toVerse": 23,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/18/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/18/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मंदिर की परंपरा में ओंकार का संबंध मान्धाता द्वीप के ओंकारेश्वर से है और मिट्टी के लिंग का दक्षिण तट के ममलेश्वर से। स्तोत्र में चौथे स्थान पर अमलेश्वर नाम आता है।",
+        "en": "Temple tradition associates Omkara with Omkareshwar on Mandhata island and the earthen linga with Mamleshwar on the south bank. The hymn uses the name Amaleshvara in fourth place."
+      },
+      "basis": "wider-tradition",
+      "refs": [
+        {
+          "sourceId": "ot",
+          "locator": "Vindhya’s penance and the two lingas"
+        },
+        {
+          "sourceId": "kh",
+          "locator": "Omkareshwar • first paragraph, both banks and equal standing"
+        },
+        {
+          "sourceId": "st",
+          "locator": "1b"
+        }
+      ]
+    }
+  ],
+  "identifications": {
+    "status": "multiple",
+    "assessment": {
+      "text": {
+        "hi": "एक ही ज्योतिर्लिंग से दो मंदिर जुड़े हैं। खंडवा ज़िले के विवरण में दोनों का दर्जा बराबर है। भक्त दोनों जगह दर्शन करते हैं।",
+        "en": "These two temples are counted together as one Jyotirlinga. The Khandwa district account gives them equal standing, and pilgrims visit both."
+      },
+      "refs": [
+        {
+          "sourceId": "kh",
+          "locator": "Omkareshwar • first paragraph, both banks and equal standing"
+        },
+        {
+          "sourceId": "am",
+          "locator": "Mamleshwar Temple • location, other name and worship"
+        },
+        {
+          "sourceId": "ot",
+          "locator": "Vindhya’s penance and the two lingas"
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "siteId": "omkareshwar-mandhata",
+        "basis": "multiple",
+        "explanation": {
+          "hi": "मान्धाता द्वीप के मंदिर को स्थानीय परंपरा प्रणव में प्रकट हुए ओंकार से जोड़ती है।",
+          "en": "Local tradition connects the island shrine on Mandhata with Omkara manifest in the sacred syllable Om."
+        },
+        "refs": [
+          {
+            "sourceId": "kh",
+            "locator": "Omkareshwar • first paragraph, both banks and equal standing"
+          },
+          {
+            "sourceId": "ot",
+            "locator": "Vindhya’s penance and the two lingas"
+          },
+          {
+            "sourceId": "k18",
+            "locator": "18.22",
+            "passage": {
+              "workId": "shiv-purana",
+              "sectionId": "kotirudra-samhita",
+              "chapter": 18,
+              "fromVerse": 22,
+              "toVerse": 22,
+              "links": {
+                "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/18/",
+                "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/18/"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "siteId": "omkareshwar-mamleshwar",
+        "basis": "multiple",
+        "explanation": {
+          "hi": "नर्मदा के दक्षिण तट पर ममलेश्वर हैं। मंदिर की परंपरा इन्हें कथा के पार्थिव यानी मिट्टी के लिंग से जोड़ती है।",
+          "en": "Mamleshwar stands on the south bank of the Narmada. Temple tradition connects it with the earthen linga of the story."
+        },
+        "refs": [
+          {
+            "sourceId": "am",
+            "locator": "Mamleshwar Temple • location, other name and worship"
+          },
+          {
+            "sourceId": "ot",
+            "locator": "Vindhya’s penance and the two lingas"
+          },
+          {
+            "sourceId": "k18",
+            "locator": "18.23",
+            "passage": {
+              "workId": "shiv-purana",
+              "sectionId": "kotirudra-samhita",
+              "chapter": 18,
+              "fromVerse": 23,
+              "toVerse": 23,
+              "links": {
+                "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/18/",
+                "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/18/"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "kh",
+      "kind": "government",
+      "title": "Omkareshwar",
+      "creatorOrPublisher": "Khandwa District, Madhya Pradesh",
+      "url": "https://khandwa.nic.in/en/tourist-place/omkareshwar/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "ot",
+      "kind": "custodian",
+      "title": "Main Temple",
+      "creatorOrPublisher": "Shri Omkareshwar Mandir Trust",
+      "url": "https://www.shriomkareshwar.org/MainTemple.aspx",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k18",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 18",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/18/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k1",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 1",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "am",
+      "kind": "custodian",
+      "title": "Other Temples • Mamleshwar Temple",
+      "creatorOrPublisher": "Shri Omkareshwar Mandir Trust",
+      "url": "https://shriomkareshwar.org/OtherTemples.aspx",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "st",
+      "kind": "hymn",
+      "title": "द्वादशज्योतिर्लिङ्गानि",
+      "creatorOrPublisher": "Sanskrit Documents",
+      "url": "https://sanskritdocuments.org/doc_shiva/jyotirling.html",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

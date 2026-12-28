@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "recordType": "site",
+  "id": "mahakala-ujjain",
+  "slug": "mahakala-ujjain",
+  "name": {
+    "text": {
+      "hi": "महाकालेश्वर मंदिर, उज्जैन",
+      "en": "Mahakaleshwar Temple, Ujjain"
+    },
+    "refs": [
+      {
+        "sourceId": "uj",
+        "locator": "Shri Mahakaleshwar of Ujjayini • opening paragraph"
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "महाकाल मंदिर",
+        "en": "Mahakal Temple"
+      },
+      "refs": [
+        {
+          "sourceId": "ut",
+          "locator": "Opening description"
+        }
+      ]
+    }
+  ],
+  "administration": {
+    "country": {
+      "hi": "भारत",
+      "en": "India"
+    },
+    "region": {
+      "hi": "मध्य प्रदेश",
+      "en": "Madhya Pradesh"
+    },
+    "district": {
+      "hi": "उज्जैन",
+      "en": "Ujjain"
+    },
+    "locality": {
+      "hi": "उज्जैन",
+      "en": "Ujjain"
+    },
+    "refs": [
+      {
+        "sourceId": "uj",
+        "locator": "Shri Mahakaleshwar of Ujjayini • opening paragraph"
+      },
+      {
+        "sourceId": "ut",
+        "locator": "Temple location"
+      }
+    ]
+  },
+  "location": {
+    "precision": "site",
+    "lat": 23.1831,
+    "lon": 75.7682,
+    "refs": [
+      {
+        "sourceId": "umap",
+        "locator": "Latitude and longitude of OSM way 373720479 (23.18312, 75.76819)"
+      }
+    ]
+  },
+  "localTraditions": [
+    {
+      "text": {
+        "hi": "महाकाल का मुख दक्षिण की ओर है। भक्त यहाँ के शिवलिंग को स्वयंभू मानते हैं, यानी ऐसा लिंग जो अपने आप प्रकट हुआ।",
+        "en": "Mahakala faces south. Devotees regard the linga as svayambhu, one that appeared of its own accord."
+      },
+      "refs": [
+        {
+          "sourceId": "uj",
+          "locator": "Swayambhu and Dakshinamurti"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "सावन में महाकाल की सवारी निकलती है। उज्जैन में मान्यता है कि राजा महाकाल अपनी प्रजा का हाल जानने नगर में आते हैं।",
+        "en": "During Shravan, Mahakal is carried in procession through Ujjain. People here speak of their king coming out to see how his subjects are faring."
+      },
+      "refs": [
+        {
+          "sourceId": "mt",
+          "locator": "Sawari in Shravan"
+        }
+      ]
+    }
+  ],
+  "geography": {
+    "landscape": [
+      {
+        "text": {
+          "hi": "उज्जैन मालवा के पठार के दक्षिणी किनारे पर है। पुराने समय में मथुरा से दक्कन जाने वाला व्यापार मार्ग उज्जैन से होकर नर्मदा पर महेश्वर तक जाता था।",
+          "en": "Ujjain sits on the southern edge of the Malwa Plateau. An old trade route from Mathura to the Deccan ran through the city and on to Maheshwar on the Narmada."
+        },
+        "refs": [
+          {
+            "sourceId": "ug",
+            "locator": "Location on the Malwa Plateau"
+          },
+          {
+            "sourceId": "uh",
+            "locator": "Trade route from Mathura to Mahismati"
+          }
+        ]
+      },
+      {
+        "text": {
+          "hi": "महाकाल के गर्भगृह के ऊपर ओंकारेश्वर का मंदिर है। तीसरी मंज़िल पर नागचन्द्रेश्वर हैं।",
+          "en": "Above Mahakala’s sanctum is a shrine to Omkareshwar. Nagchandreshwar occupies the third level."
+        },
+        "refs": [
+          {
+            "sourceId": "uj",
+            "locator": "Sanctum above Mahakal and third storey"
+          }
+        ]
+      }
+    ],
+    "waters": [
+      {
+        "text": {
+          "hi": "उज्जैन क्षिप्रा नदी के किनारे बसा है। महाकाल की सवारी के दौरान नदी के घाट पर भी पूजा होती है।",
+          "en": "Ujjain stands on the Shipra. The procession of Mahakal includes worship at a ghat on the river."
+        },
+        "refs": [
+          {
+            "sourceId": "ut",
+            "locator": "Introduction and the ride to Shipra Ghat"
+          }
+        ]
+      }
+    ],
+    "hills": []
+  },
+  "history": [
+    {
+      "when": {
+        "hi": "1230 का दशक",
+        "en": "1230s"
+      },
+      "precision": "approximate",
+      "event": {
+        "hi": "मंदिर के इतिहास के अनुसार दिल्ली के सुल्तान इल्तुतमिश के उज्जैन पर आक्रमण के दौरान उस समय का मंदिर ध्वस्त हुआ।",
+        "en": "According to the temple history, the earlier shrine was destroyed when Iltutmish, the Sultan of Delhi, attacked Ujjain."
+      },
+      "refs": [
+        {
+          "sourceId": "mt",
+          "locator": "Medieval period • campaign of Iltutmish"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hi": "1730 का दशक",
+        "en": "1730s"
+      },
+      "precision": "approximate",
+      "event": {
+        "hi": "मराठा शासन में राणोजी शिंदे के दीवान रामचन्द्र बाबा शेणवी ने महाकालेश्वर मंदिर का पुनर्निर्माण कराया।",
+        "en": "Under Maratha rule, Ramchandra Baba Shenvi, the minister of Ranoji Shinde, oversaw the rebuilding of the temple."
+      },
+      "refs": [
+        {
+          "sourceId": "mt",
+          "locator": "Maratha period • reconstruction under Ramchandra Baba Shenvi"
+        }
+      ]
+    }
+  ],
+  "visit": [
+    {
+      "topic": "approach",
+      "text": {
+        "hi": "उज्जैन जंक्शन का स्टेशन कोड UJN है। इंदौर और भोपाल से उज्जैन के लिए नियमित बसें चलती हैं।",
+        "en": "The railway code for Ujjain Junction is UJN. Regular buses connect the city with Indore and Bhopal."
+      },
+      "officialUrl": "https://ujjain.nic.in/en/tourist-place/shri-mahakaleshwar-temple/",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "uj",
+          "locator": "How to Reach • rail and road"
+        }
+      ]
+    },
+    {
+      "topic": "official-information",
+      "text": {
+        "hi": "भस्म आरती रोज़ भोर में होती है।",
+        "en": "The Bhasma Aarti takes place every day before dawn."
+      },
+      "officialUrl": "https://www.mptourism.com/mahakaleshwar-jyotirlinga-temple-ujjain-mp.html",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "ut",
+          "locator": "Bhasma Aarti at Mahakaleshwar Jyotirlinga"
+        }
+      ]
+    },
+    {
+      "topic": "official-information",
+      "text": {
+        "hi": "भस्म आरती में शामिल होना हो तो मंदिर के बुकिंग पन्ने पर उपलब्धता और प्रवेश के निर्देश देख लें।",
+        "en": "For the Bhasma Aarti, check availability and entry instructions on the temple booking page."
+      },
+      "officialUrl": "https://www.shrimahakaleshwar.mp.gov.in/services/bhasmaarti-booking",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "ua",
+          "locator": "Bhasma Aarti Booking"
+        }
+      ]
+    },
+    {
+      "topic": "festival",
+      "text": {
+        "hi": "महाशिवरात्रि पर मंदिर के पास मेला लगता है और रात भर पूजा चलती है। तीसरी मंज़िल पर नागचन्द्रेश्वर के दर्शन साल में सिर्फ़ नागपंचमी को होते हैं।",
+        "en": "On Maha Shivaratri a fair fills the area around the temple and worship continues through the night. The third-floor shrine of Nagchandreshwar opens for darshan only on Nag Panchami."
+      },
+      "officialUrl": "https://ujjain.nic.in/en/tourist-place/shri-mahakaleshwar-temple/",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "uj",
+          "locator": "Nagchandreshwar and Mahashivaratri"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "mahakal",
+      "subject": "site",
+      "fileName": "File:Mahakal Temple, Ujjain, India.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Mahakal_Temple,_Ujjain,_India.jpg",
+      "pageRevision": 1153467862,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Mahakal_Temple%2C_Ujjain%2C_India.jpg",
+      "fileTimestamp": "2018-09-02T19:53:00Z",
+      "title": "Mahakal Temple, Ujjain, India.jpg",
+      "rightsBasis": "CC-BY-SA",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "creators": [
+        {
+          "name": "Hardanddeeps"
+        }
+      ],
+      "creditLine": "Mahakal Temple, Ujjain, India.jpg — Hardanddeeps, Wikimedia Commons, CC BY-SA 4.0",
+      "creditLinks": [
+        "https://commons.wikimedia.org/wiki/File:Mahakal_Temple,_Ujjain,_India.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "changes": {
+        "hi": "मूल फ़ाइल में कोई बदलाव नहीं।",
+        "en": "Original file unchanged."
+      },
+      "alt": {
+        "hi": "रात में रंगीन रोशनी से जगमगाता उज्जैन के महाकालेश्वर मंदिर का शिखर।",
+        "en": "The tower of Mahakaleshwar Temple in Ujjain illuminated in colour at night."
+      },
+      "caption": {
+        "hi": "रात में महाकालेश्वर मंदिर।",
+        "en": "Mahakaleshwar Temple at night."
+      },
+      "refs": [
+        {
+          "sourceId": "mahakal",
+          "locator": "Summary, Licensing and current file history (UTC, minute precision)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    }
+  ],
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "uj",
+      "kind": "government",
+      "title": "Shri Mahakaleshwar Temple",
+      "creatorOrPublisher": "Ujjain District, Madhya Pradesh",
+      "url": "https://ujjain.nic.in/en/tourist-place/shri-mahakaleshwar-temple/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "ut",
+      "kind": "government",
+      "title": "Shree Mahakaleshwar Jyotirlinga Temple in Ujjain",
+      "creatorOrPublisher": "Madhya Pradesh Tourism",
+      "url": "https://www.mptourism.com/mahakaleshwar-jyotirlinga-temple-ujjain-mp.html",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "umap",
+      "kind": "cartography",
+      "title": "Mahakaleshwar Temple • OSM way 373720479",
+      "creatorOrPublisher": "© OpenStreetMap contributors via Mapcarta",
+      "url": "https://mapcarta.com/W373720479",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "mt",
+      "kind": "custodian",
+      "title": "History of Shri Mahakaleshwar Temple",
+      "creatorOrPublisher": "Shri Mahakaleshwar Mandir Prabandh Samiti, Ujjain",
+      "url": "https://www.shrimahakaleshwar.mp.gov.in/history",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "ug",
+      "kind": "government",
+      "title": "About the District",
+      "creatorOrPublisher": "Ujjain District, Madhya Pradesh",
+      "url": "https://ujjain.nic.in/en/about-the-district/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "uh",
+      "kind": "government",
+      "title": "History of Ujjain",
+      "creatorOrPublisher": "Ujjain District, Madhya Pradesh",
+      "url": "https://ujjain.nic.in/en/history/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "ua",
+      "kind": "custodian",
+      "title": "Bhasma Aarti booking",
+      "creatorOrPublisher": "Shri Mahakaleshwar Mandir Prabandh Samiti",
+      "url": "https://www.shrimahakaleshwar.mp.gov.in/services/bhasmaarti-booking",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "mahakal",
+      "kind": "other",
+      "title": "File:Mahakal Temple, Ujjain, India.jpg",
+      "creatorOrPublisher": "Hardanddeeps",
+      "url": "https://commons.wikimedia.org/wiki/File:Mahakal_Temple,_Ujjain,_India.jpg",
+      "edition": "Commons oldid 1153467862",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

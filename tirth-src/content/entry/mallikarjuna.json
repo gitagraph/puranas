@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "recordType": "entry",
+  "id": "mallikarjuna",
+  "slug": "mallikarjuna",
+  "name": {
+    "text": {
+      "hi": "मल्लिकार्जुन",
+      "en": "Mallikarjuna"
+    },
+    "sa": "मल्लिकार्जुन",
+    "iast": "Mallikārjuna",
+    "refs": [
+      {
+        "sourceId": "k1",
+        "locator": "1.21",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 1,
+          "fromVerse": 21,
+          "toVerse": 21,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+          }
+        }
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "मल्लिकार्जुन स्वामी",
+        "en": "Mallikarjuna Swamy"
+      },
+      "refs": [
+        {
+          "sourceId": "sd",
+          "locator": "Main Temple • Mallikarjuna Swamy and Bhramaramba Devi"
+        }
+      ]
+    }
+  ],
+  "kind": "jyotirlinga",
+  "lead": {
+    "text": {
+      "hi": "बेटे को मनाने शिव और पार्वती खुद क्रौंच पर्वत पर गए। कार्तिकेय और दूर चले गए, फिर भी माता-पिता उनसे मिलने जाते रहे।",
+      "en": "Shiva and Parvati went to Mount Krauncha to bring their son home. Kartikeya moved farther away, but his parents kept going to see him."
+    },
+    "refs": [
+      {
+        "sourceId": "k15",
+        "locator": "15.9–18",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 15,
+          "fromVerse": 9,
+          "toVerse": 18,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/15/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/15/"
+          }
+        }
+      }
+    ]
+  },
+  "readings": [
+    {
+      "listId": "kotirudra-gitagraph",
+      "position": 2,
+      "sourceName": {
+        "hi": "मल्लिकार्जुन",
+        "en": "Mallikarjuna"
+      },
+      "sourceNameSa": "मल्लिकार्जुनम्",
+      "locationPhraseSa": "श्रीशैले",
+      "form": {
+        "hi": "मल्लिकार्जुन",
+        "en": "Mallikarjuna"
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.21",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 21,
+            "toVerse": 21,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "listId": "dvadasha-sanskritdocuments",
+      "position": 2,
+      "sourceName": {
+        "hi": "मल्लिकार्जुन",
+        "en": "Mallikarjuna"
+      },
+      "sourceNameSa": "मल्लिकार्जुनम्",
+      "locationPhraseSa": "श्रीशैले",
+      "form": {
+        "hi": "मल्लिकार्जुन",
+        "en": "Mallikarjuna"
+      },
+      "refs": [
+        {
+          "sourceId": "st",
+          "locator": "1a"
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "text": {
+        "hi": "कुमार कार्तिकेय पृथ्वी की परिक्रमा करके कैलास लौटे तो नारद ने उन्हें गणेश के विवाह की बात बताई। कुमार ने माता-पिता को प्रणाम किया और उनके रोकने पर भी क्रौंच पर्वत चले गए।",
+        "en": "When Kumara, also known as Kartikeya, returned to Kailasa after circling the earth, Narada told him that Ganesha had married. Kumara bowed to his parents and left for Mount Krauncha, though they tried to stop him."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k15",
+          "locator": "15.2–5",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 15,
+            "fromVerse": 2,
+            "toVerse": 5,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/15/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/15/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "शिव ने पार्वती को समझाया कि बेटा लौट आएगा। उनका मन फिर भी उदास रहा। शिव ने देवताओं, ऋषियों और गणों को भेजा। सबने बहुत समझाया, पर कुमार लौटने को राज़ी नहीं हुए।",
+        "en": "Shiva assured Parvati that their son would come home. When that brought her little comfort, Shiva sent the gods, sages and his attendants to fetch him. They pleaded with Kumara and came back without him."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k15",
+          "locator": "15.6–12",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 15,
+            "fromVerse": 6,
+            "toVerse": 12,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/15/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/15/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "अंत में शिव और पार्वती खुद वहाँ पहुँचे। उनके आने की खबर मिली तो कुमार तीन योजन और दूर चले गए। शिव और पार्वती वहीं ज्योति का रूप लेकर बस गए।",
+        "en": "At last Shiva and Parvati went themselves. Hearing they had arrived, Kumara moved another three yojanas away. His parents stayed there in the form of light."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k15",
+          "locator": "15.13–16",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 15,
+            "fromVerse": 13,
+            "toVerse": 16,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/15/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/15/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "दोनों अपने बेटे से मिलने जाते रहे। अमावस्या को शिव जाते और पूर्णिमा को पार्वती। तभी से वहाँ का शिवलिंग मल्लिकार्जुन नाम से प्रसिद्ध हुआ।",
+        "en": "They kept visiting their son, Shiva at the new moon and Parvati at the full moon. From then on, the linga there was known as Mallikarjuna."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k15",
+          "locator": "15.17–19",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 15,
+            "fromVerse": 17,
+            "toVerse": 19,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/15/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/15/"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "identifications": {
+    "status": "single",
+    "assessment": {
+      "text": {
+        "hi": "बारह नामों की सूची में मल्लिकार्जुन का स्थान श्रीशैल है। कार्तिकेय की कथा में पर्वत का नाम क्रौंच है। आज श्रीशैलम में मल्लिकार्जुन स्वामी की पूजा होती है।",
+        "en": "The list of twelve names gives Shrishaila as the home of Mallikarjuna. The story of Kartikeya names Mount Krauncha. Today the shrine of Mallikarjuna Swamy is at Srisailam."
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.21",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 21,
+            "toVerse": 21,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "k15",
+          "locator": "15.5",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 15,
+            "fromVerse": 5,
+            "toVerse": 5,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/15/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/15/"
+            }
+          }
+        },
+        {
+          "sourceId": "nd",
+          "locator": "Srisailam • location and presiding deities"
+        },
+        {
+          "sourceId": "sd",
+          "locator": "Main Temple • Mallikarjuna Swamy and Bhramaramba Devi"
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "siteId": "mallikarjuna-srisailam",
+        "basis": "multiple",
+        "explanation": {
+          "hi": "श्रीशैलम में मल्लिकार्जुन स्वामी और देवी भ्रामराम्बा के मंदिर एक ही परिसर में हैं। यहाँ मल्लिकार्जुन को बारह ज्योतिर्लिंगों में गिना जाता है।",
+          "en": "At Srisailam, Mallikarjuna Swamy and the goddess Bhramaramba share a temple complex. The shrine honours Mallikarjuna as one of the twelve Jyotirlingas."
+        },
+        "refs": [
+          {
+            "sourceId": "nd",
+            "locator": "Srisailam • location and presiding deities"
+          },
+          {
+            "sourceId": "sd",
+            "locator": "Main Temple • Mallikarjuna Swamy and Bhramaramba Devi"
+          }
+        ]
+      }
+    ]
+  },
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "k1",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 1",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "sd",
+      "kind": "custodian",
+      "title": "Main Temple",
+      "creatorOrPublisher": "Srisaila Devasthanam",
+      "url": "https://v1.srisailadevasthanam.org/en-in/about/the-temple/main-temple",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k15",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 15",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/15/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "st",
+      "kind": "hymn",
+      "title": "द्वादशज्योतिर्लिङ्गानि",
+      "creatorOrPublisher": "Sanskrit Documents",
+      "url": "https://sanskritdocuments.org/doc_shiva/jyotirling.html",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "nd",
+      "kind": "government",
+      "title": "Places of Interest • Srisailam",
+      "creatorOrPublisher": "Nandyal District, Andhra Pradesh",
+      "url": "https://nandyal.ap.gov.in/places-of-interest/",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

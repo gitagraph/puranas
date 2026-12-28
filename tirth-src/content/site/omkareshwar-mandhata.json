@@ -1,0 +1,342 @@
+{
+  "schemaVersion": 1,
+  "recordType": "site",
+  "id": "omkareshwar-mandhata",
+  "slug": "omkareshwar-mandhata",
+  "name": {
+    "text": {
+      "hi": "ओंकारेश्वर मंदिर, मान्धाता द्वीप",
+      "en": "Omkareshwar Temple, Mandhata Island"
+    },
+    "refs": [
+      {
+        "sourceId": "kh",
+        "locator": "Omkareshwar • first paragraph, both banks and equal standing"
+      }
+    ]
+  },
+  "aliases": [],
+  "administration": {
+    "country": {
+      "hi": "भारत",
+      "en": "India"
+    },
+    "region": {
+      "hi": "मध्य प्रदेश",
+      "en": "Madhya Pradesh"
+    },
+    "district": {
+      "hi": "खंडवा",
+      "en": "Khandwa"
+    },
+    "locality": {
+      "hi": "मान्धाता द्वीप",
+      "en": "Mandhata Island"
+    },
+    "nearestTown": {
+      "hi": "ओंकारेश्वर",
+      "en": "Omkareshwar"
+    },
+    "refs": [
+      {
+        "sourceId": "kh",
+        "locator": "Omkareshwar • first paragraph, both banks and equal standing"
+      },
+      {
+        "sourceId": "ot",
+        "locator": "Mandhata or Shivpuri • the two channels of the Narmada"
+      }
+    ]
+  },
+  "location": {
+    "precision": "site",
+    "lat": 22.2457,
+    "lon": 76.1508,
+    "refs": [
+      {
+        "sourceId": "omap",
+        "locator": "Latitude and longitude of OSM way 373720700 (22.2457, 76.1508)"
+      }
+    ]
+  },
+  "localTraditions": [
+    {
+      "text": {
+        "hi": "मंदिर में विन्ध्य की कथा के साथ राजा मान्धाता की कथा भी सुनाई जाती है। मान्यता है कि इक्ष्वाकु वंश के राजा मान्धाता ने यहाँ तप किया और शिव ने उन्हें दर्शन दिए।",
+        "en": "Alongside the story of Vindhya, the temple tells of King Mandhata of the Ikshvaku line. Tradition says that the king meditated here and Shiva appeared to him."
+      },
+      "refs": [
+        {
+          "sourceId": "ot",
+          "locator": "King Mandhata of the Ikshvaku dynasty"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "सोमवार को ओंकारेश्वर की तीन मुखों वाली प्रतिमा पालकी में निकलती है। नदी किनारे पूजा के बाद ढोल और झाँझ के साथ सवारी नगर में घूमती है। सावन में यह उत्सव और बड़ा होता है।",
+        "en": "On Mondays a palanquin carries a three-faced image of Omkareshwar. After worship on the riverbank, the procession winds through town to the sound of drums and cymbals. The celebrations grow larger during Shravan."
+      },
+      "refs": [
+        {
+          "sourceId": "ot",
+          "locator": "Monday Dola or Palki"
+        }
+      ]
+    }
+  ],
+  "geography": {
+    "landscape": [
+      {
+        "text": {
+          "hi": "मान्धाता द्वीप को शिवपुरी भी कहते हैं। यहाँ की परंपरा में द्वीप के आकार में ॐ की आकृति देखी जाती है।",
+          "en": "Mandhata island is also called Shivpuri. Local tradition sees the outline of the syllable Om in its shape."
+        },
+        "refs": [
+          {
+            "sourceId": "ot",
+            "locator": "Mandhata or Shivpuri • the two channels of the Narmada"
+          }
+        ]
+      },
+      {
+        "text": {
+          "hi": "मंदिर के सभा मंडप में साठ खंभे हैं। भीतर पुराने गर्भगृह और बाहर के ऊँचे शिखर को ध्यान से देखें तो दोनों एक सीध में नहीं हैं।",
+          "en": "Sixty pillars support the assembly hall. The older sanctum is out of alignment with both the main entrance and the high spire."
+        },
+        "refs": [
+          {
+            "sourceId": "ot",
+            "locator": "Architecture • old sanctum, newer building and assembly hall"
+          }
+        ]
+      }
+    ],
+    "waters": [
+      {
+        "text": {
+          "hi": "यहाँ नर्मदा दो धाराओं में बँटती है। उनके बीच द्वीप पर ओंकारेश्वर हैं। नदी के दक्षिणी तट पर दूसरा मंदिर ममलेश्वर है।",
+          "en": "The Narmada divides into two channels here. Omkareshwar stands on the island between them. Its companion shrine, Mamleshwar, is on the south bank."
+        },
+        "refs": [
+          {
+            "sourceId": "ot",
+            "locator": "Mandhata or Shivpuri • the two channels of the Narmada"
+          },
+          {
+            "sourceId": "kh",
+            "locator": "Omkareshwar • first paragraph, both banks and equal standing"
+          }
+        ]
+      }
+    ],
+    "hills": []
+  },
+  "history": [
+    {
+      "when": {
+        "hi": "निर्माण की तिथि अज्ञात",
+        "en": "Construction date unknown"
+      },
+      "precision": "undated",
+      "event": {
+        "hi": "मंदिर न्यास के अनुसार पहले मंदिर के निर्माता या निर्माण की तिथि का पक्का लेखा नहीं मिलता। पत्थर की परतों से ढका पुराना गर्भगृह आज बड़े मंदिर के भीतर है।",
+        "en": "The trust has no firm record of who first built the temple or when. The older sanctum, roofed with layers of stone, survives within the larger temple."
+      },
+      "refs": [
+        {
+          "sourceId": "ot",
+          "locator": "Architecture • old sanctum, newer building and assembly hall"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hi": "11 अगस्त 1957",
+        "en": "11 August 1957"
+      },
+      "precision": "year",
+      "event": {
+        "hi": "श्री ओंकारेश्वर सार्वजनिक न्यास का गठन हुआ। राव सौभाग्य सिंह को न्यासी नियुक्त किया गया।",
+        "en": "The Shri Omkareshwar Public Trust was formed, with Rao Saubhagya Singh as trustee."
+      },
+      "refs": [
+        {
+          "sourceId": "oh",
+          "locator": "Formation of the public trust, 11 August 1957"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hi": "2004",
+        "en": "2004"
+      },
+      "precision": "year",
+      "event": {
+        "hi": "श्रद्धालुओं की बढ़ती संख्या को देखते हुए ममलेश्वर सेतु बनाया गया। इससे द्वीप पर मंदिर के मुख्य द्वार तक सीधा रास्ता मिला।",
+        "en": "As pilgrim numbers grew, the Mamleshwar Setu was built to provide a direct crossing to the main temple gate on the island."
+      },
+      "refs": [
+        {
+          "sourceId": "ob",
+          "locator": "Jhula Bridge or Mamleshwar Setu • connection to the main temple"
+        }
+      ]
+    }
+  ],
+  "visit": [
+    {
+      "topic": "approach",
+      "text": {
+        "hi": "इंदौर या खंडवा तक रेल से आ सकते हैं। दोनों शहरों से ओंकारेश्वर के लिए बसें और टैक्सियाँ मिलती हैं।",
+        "en": "Travel by train to Indore or Khandwa. Buses and taxis run from both cities to Omkareshwar."
+      },
+      "officialUrl": "https://khandwa.nic.in/en/tourist-place/omkareshwar/",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "kh",
+          "locator": "How to Reach • rail and onward travel"
+        }
+      ]
+    },
+    {
+      "topic": "approach",
+      "text": {
+        "hi": "ममलेश्वर सेतु से द्वीप पर ओंकारेश्वर मंदिर के मुख्य द्वार तक पहुँचा जा सकता है। पुल से नर्मदा और मंदिर दोनों दिखते हैं।",
+        "en": "Mamleshwar Setu leads to the main gate of the island temple. From the bridge you can see both the river and the shrine."
+      },
+      "officialUrl": "https://www.shriomkareshwar.org/Bridges.aspx",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "ob",
+          "locator": "Jhula Bridge"
+        }
+      ]
+    },
+    {
+      "topic": "festival",
+      "text": {
+        "hi": "कार्तिक शुक्ल एकादशी को पंचक्रोशी यात्रा गोमुख घाट से शुरू होती है। पूर्णिमा को ओंकारेश्वर के दर्शन के साथ यात्रा पूरी होती है।",
+        "en": "The Panchkroshi pilgrimage starts at Gomukh Ghat on the eleventh day of the waxing moon in Kartik. It ends at Omkareshwar Temple on the full moon."
+      },
+      "officialUrl": "https://www.shriomkareshwar.org/ParvaPanchang.aspx",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "of",
+          "locator": "Kartik • Panchkroshi Yatra"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "omkar",
+      "subject": "site",
+      "fileName": "File:Omkareshwar Temple 06.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Omkareshwar_Temple_06.jpg",
+      "pageRevision": 1311779792,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Omkareshwar_Temple_06.jpg",
+      "fileTimestamp": "2014-03-26T20:54:00Z",
+      "title": "Omkareshwar Temple 06.jpg",
+      "rightsBasis": "CC-BY-SA",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "creators": [
+        {
+          "name": "Bernard Gagnon"
+        }
+      ],
+      "creditLine": "Omkareshwar Temple 06.jpg — Bernard Gagnon, Wikimedia Commons, CC BY-SA 3.0",
+      "creditLinks": [
+        "https://commons.wikimedia.org/wiki/File:Omkareshwar_Temple_06.jpg",
+        "https://creativecommons.org/licenses/by-sa/3.0/"
+      ],
+      "changes": {
+        "hi": "मूल फ़ाइल में कोई बदलाव नहीं।",
+        "en": "Original file unchanged."
+      },
+      "alt": {
+        "hi": "नर्मदा के पार घाटों और नावों के ऊपर ओंकारेश्वर मंदिर का सफ़ेद शिखर।",
+        "en": "The white spire of Omkareshwar above the ghats and boats, seen across the Narmada."
+      },
+      "caption": {
+        "hi": "मान्धाता द्वीप पर ओंकारेश्वर मंदिर।",
+        "en": "Omkareshwar Temple on Mandhata island."
+      },
+      "refs": [
+        {
+          "sourceId": "omkar",
+          "locator": "Summary, Licensing and current file history (UTC, minute precision)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    }
+  ],
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "kh",
+      "kind": "government",
+      "title": "Omkareshwar",
+      "creatorOrPublisher": "Khandwa District, Madhya Pradesh",
+      "url": "https://khandwa.nic.in/en/tourist-place/omkareshwar/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "ot",
+      "kind": "custodian",
+      "title": "Main Temple",
+      "creatorOrPublisher": "Shri Omkareshwar Mandir Trust",
+      "url": "https://www.shriomkareshwar.org/MainTemple.aspx",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "omap",
+      "kind": "cartography",
+      "title": "Omkareshwar Temple • OSM way 373720700",
+      "creatorOrPublisher": "© OpenStreetMap contributors via Mapcarta",
+      "url": "https://mapcarta.com/Omkareshwar",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "oh",
+      "kind": "custodian",
+      "title": "About the Trust",
+      "creatorOrPublisher": "Shri Omkareshwar Mandir Trust",
+      "url": "https://www.shriomkareshwar.org/AboutTrust.aspx",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "ob",
+      "kind": "custodian",
+      "title": "Bridges",
+      "creatorOrPublisher": "Shri Omkareshwar Mandir Trust",
+      "url": "https://www.shriomkareshwar.org/Bridges.aspx",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "of",
+      "kind": "custodian",
+      "title": "Parva Panchang",
+      "creatorOrPublisher": "Shri Omkareshwar Mandir Trust",
+      "url": "https://www.shriomkareshwar.org/ParvaPanchang.aspx",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "omkar",
+      "kind": "other",
+      "title": "File:Omkareshwar Temple 06.jpg",
+      "creatorOrPublisher": "Bernard Gagnon",
+      "url": "https://commons.wikimedia.org/wiki/File:Omkareshwar_Temple_06.jpg",
+      "edition": "Commons oldid 1311779792",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

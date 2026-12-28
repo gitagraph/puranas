@@ -1,0 +1,443 @@
+{
+  "schemaVersion": 1,
+  "recordType": "entry",
+  "id": "vaidyanath",
+  "slug": "vaidyanath",
+  "name": {
+    "text": {
+      "hi": "वैद्यनाथ",
+      "en": "Vaidyanath"
+    },
+    "sa": "वैद्यनाथ",
+    "iast": "Vaidyanātha",
+    "refs": [
+      {
+        "sourceId": "k1",
+        "locator": "1.23",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 1,
+          "fromVerse": 23,
+          "toVerse": 23,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+          }
+        }
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "वैद्यनाथेश्वर",
+        "en": "Vaidyanatheshvara"
+      },
+      "refs": [
+        {
+          "sourceId": "k28",
+          "locator": "28.20",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 28,
+            "fromVerse": 20,
+            "toVerse": 20,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/28/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/28/"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "kind": "jyotirlinga",
+  "lead": {
+    "text": {
+      "hi": "रावण शिव को अपने साथ लंका ले जाना चाहता था। शिव ने उसे अपना लिंग सौंपते समय एक शर्त रखी। रास्ते में जहाँ भी वह ज़मीन पर रखा जाएगा, वहीं रह जाएगा।",
+      "en": "Ravana wanted Shiva to come home with him to Lanka. Shiva gave him a linga with one condition. Wherever it touched the ground, it would stay."
+    },
+    "refs": [
+      {
+        "sourceId": "k28",
+        "locator": "28.11–16",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 28,
+          "fromVerse": 11,
+          "toVerse": 16,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/28/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/28/"
+          }
+        }
+      }
+    ]
+  },
+  "readings": [
+    {
+      "listId": "kotirudra-gitagraph",
+      "position": 9,
+      "sourceName": {
+        "hi": "वैद्यनाथ",
+        "en": "Vaidyanath"
+      },
+      "sourceNameSa": "वैद्यनाथं",
+      "locationPhraseSa": "चिताभूमौ",
+      "form": {
+        "hi": "वैद्यनाथ",
+        "en": "Vaidyanath"
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.23",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 23,
+            "toVerse": 23,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "listId": "dvadasha-sanskritdocuments",
+      "position": 5,
+      "sourceName": {
+        "hi": "वैद्यनाथ",
+        "en": "Vaidyanath"
+      },
+      "sourceNameSa": "वैद्यनाथं",
+      "locationPhraseSa": "परल्यां",
+      "form": {
+        "hi": "वैद्यनाथ",
+        "en": "Vaidyanath"
+      },
+      "refs": [
+        {
+          "sourceId": "st",
+          "locator": "2a"
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "text": {
+        "hi": "रावण ने पहले कैलास पर शिव की आराधना की। फिर हिमालय के दक्षिण में एक वन में जाकर उसने तप किया। गर्मियों में वह अग्नियों के बीच बैठा, बरसात में खुली ज़मीन पर सोया और सर्दियों में पानी में खड़ा रहा।",
+        "en": "Ravana first worshipped Shiva on Kailasa. He then went to a grove south of the Himalaya. In summer he sat among fires, in the rains he slept on bare earth, and in winter he stood in water."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k28",
+          "locator": "28.1–6",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 28,
+            "fromVerse": 1,
+            "toVerse": 6,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/28/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/28/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "शिव के दर्शन फिर भी नहीं हुए। रावण ने एक-एक करके अपने नौ सिर अर्पित कर दिए। वह दसवाँ सिर अर्पित करने ही वाला था कि शिव प्रकट हुए। उन्होंने उसके सिर फिर से जोड़ दिए और उसे अतुल बल दिया।",
+        "en": "Still Shiva did not appear. Ravana offered nine of his heads, one by one. As he was about to offer the tenth, Shiva appeared, restored his heads and granted him matchless strength."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k28",
+          "locator": "28.7–10",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 28,
+            "fromVerse": 7,
+            "toVerse": 10,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/28/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/28/"
+            }
+          }
+        },
+        {
+          "sourceId": "k28",
+          "locator": "28.48–55",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 28,
+            "fromVerse": 48,
+            "toVerse": 55,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/28/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/28/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "अब रावण ने शिव से लंका चलने की विनती की। शिव ने उसे लिंग दिया और समझाया कि उसे ज़मीन पर रखने का क्या परिणाम होगा। रावण ने शर्त मान ली और चल पड़ा।",
+        "en": "Ravana then asked Shiva to come to Lanka. Shiva handed him the linga and explained what would happen if he set it down. Ravana agreed and set out."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k28",
+          "locator": "28.11–16",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 28,
+            "fromVerse": 11,
+            "toVerse": 16,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/28/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/28/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "रास्ते में रावण को लघुशंका लगी। पास ही एक ग्वाला दिखा तो रावण ने उसे कुछ देर के लिए लिंग थमा दिया। एक मुहूर्त बीतते-बीतते ग्वाला उसके भार से थक गया। उसने लिंग धरती पर रख दिया और वह वहीं स्थिर हो गया।",
+        "en": "On the way, Ravana needed to relieve himself. He asked a passing cowherd to hold the linga for a while. By the time a muhurta had passed, the weight was too much for the cowherd. He set the linga down, and there it stayed."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k28",
+          "locator": "28.17–20",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 28,
+            "fromVerse": 17,
+            "toVerse": 20,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/28/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/28/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "देवताओं ने वहाँ पूजा करके लिंग की प्रतिष्ठा की और उसे वैद्यनाथ कहा। बाद में नारद को अपनी कथा सुनाते हुए रावण ने बताया कि शिव ने कैसे एक वैद्य की तरह उसके सिर फिर से जोड़ दिए थे।",
+        "en": "The gods worshipped and consecrated the linga, calling it Vaidyanatha. Later, telling Narada what had happened, Ravana recalled how Shiva had tended to him like a physician, joining his heads back together."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k28",
+          "locator": "28.23–25",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 28,
+            "fromVerse": 23,
+            "toVerse": 25,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/28/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/28/"
+            }
+          }
+        },
+        {
+          "sourceId": "k28",
+          "locator": "28.53–57",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 28,
+            "fromVerse": 53,
+            "toVerse": 57,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/28/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/28/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "कथा यहीं खत्म नहीं होती। नारद ने रावण को सुझाया कि वह कैलास उठाकर अपना बल परख ले। रावण ने पर्वत उठा लिया तो वहाँ हड़बड़ी मच गई। पार्वती ने हँसकर शिव को उनके दिए वर की याद दिलाई। शिव ने रावण को शाप दिया कि जल्द ही कोई उसकी भुजाओं का घमंड तोड़ेगा।",
+        "en": "There is a twist at the end. Narada suggested that Ravana test his strength by lifting Kailasa. When he did, everyone on the mountain was thrown into confusion. Parvati laughed and reminded Shiva of the boon he had given. Shiva cursed Ravana, saying someone would soon humble him."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k28",
+          "locator": "28.60–72",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 28,
+            "fromVerse": 60,
+            "toVerse": 72,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/28/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/28/"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "identifications": {
+    "status": "multiple",
+    "assessment": {
+      "text": {
+        "hi": "कोटिरुद्र संहिता में वैद्यनाथ के साथ “चिताभूमौ” आता है। बारह ज्योतिर्लिंगों के एक प्रचलित पाठ में यहाँ “परल्यां” है। रावण और ग्वाले की कथा में आज के किसी नगर का नाम नहीं दिया गया है।",
+        "en": "The Kotirudra list places Vaidyanatha in Chitabhumi. A widely recited version reads Paralyam here. The encounter between Ravana and the cowherd names no present-day town."
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.23",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 23,
+            "toVerse": 23,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "st",
+          "locator": "2a"
+        },
+        {
+          "sourceId": "k28",
+          "locator": "28.16–20",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 28,
+            "fromVerse": 16,
+            "toVerse": 20,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/28/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/28/"
+            }
+          }
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "siteId": "vaidyanath-deoghar",
+        "basis": "local-tradition",
+        "explanation": {
+          "hi": "झारखंड के देवघर में बाबा बैद्यनाथ धाम को बारह ज्योतिर्लिंगों में गिना जाता है। सावन में काँवड़िए यहीं गंगाजल चढ़ाने आते हैं।",
+          "en": "In Deoghar, Jharkhand, Baba Baidyanath Dham is honoured as one of the twelve. In Shravan, pilgrims bring water from the Ganga to this shrine."
+        },
+        "refs": [
+          {
+            "sourceId": "de",
+            "locator": "Baba Baidyanath Dham Temple, introduction"
+          },
+          {
+            "sourceId": "dm",
+            "locator": "Pilgrimage from Sultanganj"
+          }
+        ]
+      },
+      {
+        "siteId": "vaidyanath-parli",
+        "basis": "multiple",
+        "explanation": {
+          "hi": "महाराष्ट्र में परली के वैजनाथ मंदिर से भी रावण की यही कथा जुड़ी है। प्रचलित पाठ में “परल्यां वैद्यनाथं” शब्द आते हैं।",
+          "en": "The tradition at Parli Vaijnath in Maharashtra also tells the story of Ravana. The recited list includes the phrase Paralyam Vaidyanatham."
+        },
+        "refs": [
+          {
+            "sourceId": "mh",
+            "locator": "Parli Vaijnath Temple and The History"
+          },
+          {
+            "sourceId": "st",
+            "locator": "2a"
+          }
+        ]
+      }
+    ]
+  },
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "k1",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 1",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k28",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 28",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/28/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "st",
+      "kind": "hymn",
+      "title": "द्वादशज्योतिर्लिङ्गानि",
+      "creatorOrPublisher": "Sanskrit Documents",
+      "url": "https://sanskritdocuments.org/doc_shiva/jyotirling.html",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "de",
+      "kind": "government",
+      "title": "Baba Baidyanath Dham Temple",
+      "creatorOrPublisher": "Deoghar District",
+      "url": "https://deoghar.nic.in/tourist-place/baidyanath-temple/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "dm",
+      "kind": "government",
+      "title": "Shrawani Mela",
+      "creatorOrPublisher": "Deoghar District",
+      "url": "https://deoghar.nic.in/shrawani-mela/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "mh",
+      "kind": "government",
+      "title": "Parli Vaijnath",
+      "creatorOrPublisher": "Maharashtra Tourism",
+      "url": "https://maharashtratourism.gov.in/temple/parli-vaijnath/",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

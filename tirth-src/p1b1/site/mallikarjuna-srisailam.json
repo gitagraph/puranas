@@ -1,0 +1,454 @@
+{
+  "schemaVersion": 1,
+  "recordType": "site",
+  "id": "mallikarjuna-srisailam",
+  "slug": "mallikarjuna-srisailam",
+  "name": {
+    "text": {
+      "hi": "मल्लिकार्जुन स्वामी मंदिर, श्रीशैलम",
+      "en": "Mallikarjuna Swamy Temple, Srisailam"
+    },
+    "refs": [
+      {
+        "sourceId": "nd",
+        "locator": "Srisailam • location and presiding deities"
+      },
+      {
+        "sourceId": "sd",
+        "locator": "Main Temple • Mallikarjuna Swamy and Bhramaramba Devi"
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "श्रीशैल",
+        "en": "Shrishaila"
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.21",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 21,
+            "toVerse": 21,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "nd",
+          "locator": "Srisailam • location and presiding deities"
+        }
+      ]
+    }
+  ],
+  "administration": {
+    "country": {
+      "hi": "भारत",
+      "en": "India"
+    },
+    "region": {
+      "hi": "आंध्र प्रदेश",
+      "en": "Andhra Pradesh"
+    },
+    "district": {
+      "hi": "नंद्याल",
+      "en": "Nandyal"
+    },
+    "locality": {
+      "hi": "श्रीशैलम",
+      "en": "Srisailam"
+    },
+    "refs": [
+      {
+        "sourceId": "nd",
+        "locator": "Srisailam • location and presiding deities"
+      },
+      {
+        "sourceId": "k15",
+        "locator": "The place today • after 15.19"
+      }
+    ]
+  },
+  "location": {
+    "precision": "site",
+    "lat": 16.0741,
+    "lon": 78.8682,
+    "refs": [
+      {
+        "sourceId": "smap",
+        "locator": "Latitude and longitude of OSM way 130512419 (16.07405, 78.86815)"
+      }
+    ]
+  },
+  "localTraditions": [
+    {
+      "text": {
+        "hi": "श्रीशैलम में मल्लिकार्जुन स्वामी के साथ भ्रामराम्बा देवी के भी दर्शन होते हैं। देवस्थान की परंपरा में दोनों को स्वयंभू माना जाता है।",
+        "en": "Pilgrims at Srisailam visit both Mallikarjuna Swamy and Bhramaramba Devi. Temple tradition holds that both manifested here of their own accord."
+      },
+      "refs": [
+        {
+          "sourceId": "sd",
+          "locator": "Main Temple • Mallikarjuna Swamy and Bhramaramba Devi"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "यहाँ की एक कथा में मल्लिकार्जुन शिकार पर निकले और जंगल में उनकी भेंट एक युवती से हुई। दोनों का विवाह हुआ। आज भी यहाँ लोग मल्लिकार्जुन को अपना दामाद मानते हैं और प्यार से चेंचु मल्लन्ना कहते हैं।",
+        "en": "A local story tells how Mallikarjuna met a young woman while hunting in the forest. They married, and people here came to regard him as their son-in-law. One of their names for him is Chenchu Mallanna."
+      },
+      "refs": [
+        {
+          "sourceId": "sh",
+          "locator": "Chenchu Mallanna and Chenchu Mallayya"
+        }
+      ]
+    }
+  ],
+  "geography": {
+    "landscape": [
+      {
+        "text": {
+          "hi": "मंदिर के द्वारों पर ऊँचे गोपुरम हैं। दीवारों पर हाथियों, शिकार और शिव के अलग-अलग रूपों के दृश्य दिखाई देते हैं।",
+          "en": "Tall gateway towers mark the temple precinct. Look closely at the walls and you can pick out elephants, hunting scenes and different forms of Shiva."
+        },
+        "refs": [
+          {
+            "sourceId": "si",
+            "locator": "Temple complex and gopurams"
+          },
+          {
+            "sourceId": "nd",
+            "locator": "Srisailam • carvings on the walls"
+          }
+        ]
+      }
+    ],
+    "waters": [
+      {
+        "text": {
+          "hi": "मंदिर से नीचे कृष्णा नदी बहती है। नदी पर पातालगंगा का स्नान घाट है। घाट से थोड़ा आगे नदी पर श्रीशैलम बाँध है।",
+          "en": "The Krishna flows below the temple. Patalaganga is a bathing ghat on the river, a little upstream of the Srisailam dam."
+        },
+        "refs": [
+          {
+            "sourceId": "si",
+            "locator": "Nallamala Hills and the Krishna"
+          },
+          {
+            "sourceId": "nw",
+            "locator": "Chapter 7 • Srisailam dam downstream of Patalganga bathing ghat"
+          }
+        ]
+      }
+    ],
+    "hills": [
+      {
+        "text": {
+          "hi": "श्रीशैलम नल्लमला की पहाड़ियों के उत्तरी छोर पर है। मंदिर के चारों ओर पहाड़ी जंगल हैं।",
+          "en": "Srisailam lies at the northern end of the Nallamala Hills, surrounded by forest."
+        },
+        "refs": [
+          {
+            "sourceId": "nd",
+            "locator": "Srisailam • location and presiding deities"
+          },
+          {
+            "sourceId": "si",
+            "locator": "Forests of the Nallamala Hills"
+          }
+        ]
+      }
+    ]
+  },
+  "history": [
+    {
+      "when": {
+        "hi": "विजयनगर काल",
+        "en": "Vijayanagara period"
+      },
+      "precision": "undated",
+      "event": {
+        "hi": "देवस्थान के इतिहास के अनुसार हरिहर द्वितीय ने मुख्य मंडप बनवाया। कृष्णदेवराय को दक्षिण, पूर्व और पश्चिम के गोपुरम बनवाने का श्रेय दिया जाता है।",
+        "en": "The temple history credits Harihara II with commissioning the main hall and Krishnadevaraya with the south, east and west gateway towers."
+      },
+      "refs": [
+        {
+          "sourceId": "sh",
+          "locator": "Hariharaya II and Sri Krishnadevaraya"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hi": "छत्रपति शिवाजी का समय",
+        "en": "Time of Chhatrapati Shivaji"
+      },
+      "precision": "undated",
+      "event": {
+        "hi": "देवस्थान के अनुसार उत्तर के गोपुरम का निर्माण छत्रपति शिवाजी के आदेश पर हुआ।",
+        "en": "The temple account attributes the commission for the north gateway tower to Chhatrapati Shivaji."
+      },
+      "refs": [
+        {
+          "sourceId": "sh",
+          "locator": "Northern Gopuram"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hi": "18वीं और 19वीं सदियाँ",
+        "en": "18th and 19th centuries"
+      },
+      "precision": "range",
+      "event": {
+        "hi": "देवस्थान के इतिहास में चेंचु समुदाय के लोगों के मंदिर की पूजा और अनुष्ठानों में भाग लेने का उल्लेख है।",
+        "en": "The temple history records the participation of members of the Chenchu community in worship and rituals here."
+      },
+      "refs": [
+        {
+          "sourceId": "sh",
+          "locator": "Chenchus in the 18th and 19th centuries"
+        }
+      ]
+    }
+  ],
+  "visit": [
+    {
+      "topic": "festival",
+      "text": {
+        "hi": "महाशिवरात्रि पर विशेष पूजा के साथ पारंपरिक संगीत और नृत्य के कार्यक्रम होते हैं।",
+        "en": "Maha Shivaratri brings special rituals, traditional music and dance to the temple."
+      },
+      "officialUrl": "https://www.incredibleindia.gov.in/en/andhra-pradesh/kurnool/srisailam-temple",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "si",
+          "locator": "Annual festival of Maha Shivaratri"
+        }
+      ]
+    },
+    {
+      "topic": "approach",
+      "text": {
+        "hi": "आंध्र प्रदेश, तेलंगाना और कर्नाटक से श्रीशैलम के लिए सरकारी बसें चलती हैं। आखिरी हिस्सा पहाड़ी रास्ते से होकर जाता है।",
+        "en": "State buses serve Srisailam from Andhra Pradesh, Telangana and Karnataka. The final stretch follows a hill road."
+      },
+      "officialUrl": "https://v1.srisailadevasthanam.org/en-in/support/connectivity",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "sc",
+          "locator": "Road"
+        }
+      ]
+    },
+    {
+      "topic": "access-rules",
+      "text": {
+        "hi": "नल्लमला के जंगल से आने वाली सड़कों पर रात में वन विभाग के फाटक बंद रहते हैं। निकलने से पहले अपने रास्ते के फाटक का समय देख लें।",
+        "en": "Forest gates on the roads through the Nallamala close at night. Check the gate hours for your route before setting out."
+      },
+      "officialUrl": "https://v1.srisailadevasthanam.org/en-in/support/connectivity",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "sc",
+          "locator": "Road • Forest Department gates"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "srisailam",
+      "subject": "site",
+      "fileName": "File:Srisailam Entrance Gopuram.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Srisailam_Entrance_Gopuram.jpg",
+      "pageRevision": 1173205380,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Srisailam_Entrance_Gopuram.jpg",
+      "fileTimestamp": "2012-11-29T08:05:00Z",
+      "title": "Srisailam Entrance Gopuram.jpg",
+      "rightsBasis": "CC-BY-SA",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "creators": [
+        {
+          "name": "Srinivas Chidumalla"
+        }
+      ],
+      "creditLine": "Srisailam Entrance Gopuram.jpg — Srinivas Chidumalla, Wikimedia Commons, CC BY-SA 3.0",
+      "creditLinks": [
+        "https://commons.wikimedia.org/wiki/File:Srisailam_Entrance_Gopuram.jpg",
+        "https://creativecommons.org/licenses/by-sa/3.0/"
+      ],
+      "changes": {
+        "hi": "मूल फ़ाइल में कोई बदलाव नहीं।",
+        "en": "Original file unchanged."
+      },
+      "alt": {
+        "hi": "पेड़ों के बीच श्रीशैलम मंदिर के प्रवेश द्वार पर हल्के रंग का ऊँचा गोपुरम।",
+        "en": "A tall, pale gateway tower framed by trees at the entrance to the Srisailam temple."
+      },
+      "caption": {
+        "hi": "श्रीशैलम मंदिर का प्रवेश द्वार।",
+        "en": "Entrance to the Srisailam temple."
+      },
+      "refs": [
+        {
+          "sourceId": "srisailam",
+          "locator": "Summary, Licensing and current file history (UTC, minute precision)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "ganga",
+      "subject": "landscape",
+      "fileName": "File:Srisailam Patalganga Ghat.JPG",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Srisailam_Patalganga_Ghat.JPG",
+      "pageRevision": 1154331278,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Srisailam_Patalganga_Ghat.JPG",
+      "fileTimestamp": "2013-01-12T19:10:00Z",
+      "title": "Srisailam Patalganga Ghat.JPG",
+      "rightsBasis": "CC-BY-SA",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "creators": [
+        {
+          "name": "Anand t83"
+        }
+      ],
+      "creditLine": "Srisailam Patalganga Ghat.JPG — Anand t83, Wikimedia Commons, CC BY-SA 3.0",
+      "creditLinks": [
+        "https://commons.wikimedia.org/wiki/File:Srisailam_Patalganga_Ghat.JPG",
+        "https://creativecommons.org/licenses/by-sa/3.0/"
+      ],
+      "changes": {
+        "hi": "मूल फ़ाइल में कोई बदलाव नहीं।",
+        "en": "Original file unchanged."
+      },
+      "alt": {
+        "hi": "नदी से दिखती पातालगंगा घाट की सीढ़ियाँ, किनारे पर लोग और एक नाव।",
+        "en": "Steps crowded with visitors and a boat at Patalaganga Ghat, seen from the river."
+      },
+      "caption": {
+        "hi": "श्रीशैलम में पातालगंगा घाट।",
+        "en": "Patalaganga Ghat at Srisailam."
+      },
+      "refs": [
+        {
+          "sourceId": "ganga",
+          "locator": "Summary, Licensing and current file history (UTC, minute precision)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    }
+  ],
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "nd",
+      "kind": "government",
+      "title": "Places of Interest • Srisailam",
+      "creatorOrPublisher": "Nandyal District, Andhra Pradesh",
+      "url": "https://nandyal.ap.gov.in/places-of-interest/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "sd",
+      "kind": "custodian",
+      "title": "Main Temple",
+      "creatorOrPublisher": "Srisaila Devasthanam",
+      "url": "https://v1.srisailadevasthanam.org/en-in/about/the-temple/main-temple",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k1",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 1",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k15",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 15",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/15/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "smap",
+      "kind": "cartography",
+      "title": "Mallikarjuna Temple • OSM way 130512419",
+      "creatorOrPublisher": "© OpenStreetMap contributors via Mapcarta",
+      "url": "https://mapcarta.com/W130512419",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "sh",
+      "kind": "custodian",
+      "title": "The History",
+      "creatorOrPublisher": "Srisaila Devasthanam",
+      "url": "https://v1.srisailadevasthanam.org/en-in/about/the-temple-history/the-history",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "si",
+      "kind": "government",
+      "title": "Srisailam Temple",
+      "creatorOrPublisher": "Incredible India, Ministry of Tourism",
+      "url": "https://www.incredibleindia.gov.in/en/andhra-pradesh/kurnool/srisailam-temple",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "nw",
+      "kind": "government",
+      "title": "Reservoirs • Srisailam dam",
+      "creatorOrPublisher": "National Water Development Agency",
+      "url": "https://www.nwda.gov.in/upload/uploadfiles/files/3203151075.pdf#page=1",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "sc",
+      "kind": "custodian",
+      "title": "Connectivity",
+      "creatorOrPublisher": "Srisaila Devasthanam",
+      "url": "https://v1.srisailadevasthanam.org/en-in/support/connectivity",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "srisailam",
+      "kind": "other",
+      "title": "File:Srisailam Entrance Gopuram.jpg",
+      "creatorOrPublisher": "Srinivas Chidumalla",
+      "url": "https://commons.wikimedia.org/wiki/File:Srisailam_Entrance_Gopuram.jpg",
+      "edition": "Commons oldid 1173205380",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "ganga",
+      "kind": "other",
+      "title": "File:Srisailam Patalganga Ghat.JPG",
+      "creatorOrPublisher": "Anand t83",
+      "url": "https://commons.wikimedia.org/wiki/File:Srisailam_Patalganga_Ghat.JPG",
+      "edition": "Commons oldid 1154331278",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

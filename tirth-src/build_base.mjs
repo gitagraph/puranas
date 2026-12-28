@@ -21,6 +21,6 @@ fs.writeFileSync('base.svg.txt', s);
 const pr = proj.scale(), tr = proj.translate();
 fs.writeFileSync('proj.json', JSON.stringify({ W, H, scale: pr, translate: tr, parallels: [12, 28], rotate: [-80, 0] }));
 console.log('base', (s.length / 1024).toFixed(0), 'KB', 'scale', pr.toFixed(2));
-const seed = rd('places_seed.json');
+const seed = rd(fs.existsSync('merged.json') ? 'merged.json' : 'places_seed.json');
 for (const p of seed.jyotirlinga) { [p.x, p.y] = proj([p.lon, p.lat]).map(v => +v.toFixed(1)); if (p.alt) p.altxy = p.alt.map(([la, lo]) => proj([lo, la]).map(v => +v.toFixed(1))); }
 fs.writeFileSync('data.json', JSON.stringify(seed));

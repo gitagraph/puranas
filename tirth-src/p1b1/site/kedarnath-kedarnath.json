@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 1,
+  "recordType": "site",
+  "id": "kedarnath-kedarnath",
+  "slug": "kedarnath-kedarnath",
+  "name": {
+    "text": {
+      "hi": "केदारनाथ मंदिर",
+      "en": "Kedarnath Temple"
+    },
+    "refs": [
+      {
+        "sourceId": "rd",
+        "locator": "Kedarnath • district, river and route from Gaurikund"
+      },
+      {
+        "sourceId": "kt",
+        "locator": "Shri Kedarnath • the shrine and the Panch Kedar"
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "केदार",
+        "en": "Kedara"
+      },
+      "refs": [
+        {
+          "sourceId": "k19",
+          "locator": "19.7",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 19,
+            "fromVerse": 7,
+            "toVerse": 7,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/19/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/19/"
+            }
+          }
+        },
+        {
+          "sourceId": "rd",
+          "locator": "Kedarnath • district, river and route from Gaurikund"
+        }
+      ]
+    }
+  ],
+  "administration": {
+    "country": {
+      "hi": "भारत",
+      "en": "India"
+    },
+    "region": {
+      "hi": "उत्तराखंड",
+      "en": "Uttarakhand"
+    },
+    "district": {
+      "hi": "रुद्रप्रयाग",
+      "en": "Rudraprayag"
+    },
+    "locality": {
+      "hi": "केदारनाथ",
+      "en": "Kedarnath"
+    },
+    "refs": [
+      {
+        "sourceId": "rd",
+        "locator": "Kedarnath • district, river and route from Gaurikund"
+      }
+    ]
+  },
+  "location": {
+    "precision": "site",
+    "lat": 30.7352,
+    "lon": 79.0669,
+    "refs": [
+      {
+        "sourceId": "kmap",
+        "locator": "Latitude and longitude of OSM way 226843462 (30.73524, 79.06687)"
+      }
+    ]
+  },
+  "localTraditions": [
+    {
+      "text": {
+        "hi": "गर्भगृह में एक शिला है जो ऊपर की ओर सँकरी होती जाती है। पंचकेदार की कथा में इसे शिव की पीठ का उभरा हुआ भाग माना गया है। यहाँ इसी शिला की पूजा सदाशिव के रूप में होती है।",
+        "en": "A rock tapering towards the top occupies the sanctum. The Panch Kedar story identifies it as the hump that remained when Shiva sank into the earth. Pilgrims worship the rock as Sadashiva."
+      },
+      "refs": [
+        {
+          "sourceId": "kt",
+          "locator": "Conical rock in the sanctum and the Pandavas"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मंदिर समिति के पारंपरिक वृत्तांत में एक पुराने मंदिर का संबंध पाण्डवों से है और उसके पास बने मंदिर का आदि शंकराचार्य से।",
+        "en": "The account handed down by the temple committee associates an earlier shrine with the Pandavas and the temple beside it with Adi Shankaracharya."
+      },
+      "refs": [
+        {
+          "sourceId": "kt",
+          "locator": "Temple on the plateau • accounts of the two shrines"
+        }
+      ]
+    }
+  ],
+  "geography": {
+    "landscape": [
+      {
+        "text": {
+          "hi": "एक चौड़े, समतल मैदान में धूसर पत्थर की बड़ी-बड़ी सिलाओं से बना मंदिर खड़ा है। दरवाज़े के सामने नंदी हैं। भीतर सभा मंडप की दीवारों पर देवी-देवताओं की आकृतियाँ और कथाओं के दृश्य हैं।",
+          "en": "The temple stands on a broad plateau, built of large slabs of grey stone. Nandi sits before the entrance. Inside, figures of deities and scenes from sacred stories line the walls of the assembly hall."
+        },
+        "refs": [
+          {
+            "sourceId": "kt",
+            "locator": "Plateau, Nandi, assembly hall and grey stone slabs"
+          }
+        ]
+      }
+    ],
+    "waters": [
+      {
+        "text": {
+          "hi": "मन्दाकिनी नदी का उद्गम केदारनाथ के पास ही है।",
+          "en": "The Mandakini rises close to Kedarnath."
+        },
+        "refs": [
+          {
+            "sourceId": "rd",
+            "locator": "Kedarnath • district, river and route from Gaurikund"
+          }
+        ]
+      }
+    ],
+    "hills": [
+      {
+        "text": {
+          "hi": "केदारनाथ समुद्र तल से करीब 3,580 मीटर की ऊँचाई पर है। चारों ओर हिमालय की बर्फ़ से ढकी चोटियाँ हैं।",
+          "en": "Kedarnath lies about 3,580 metres above sea level, ringed by snow-covered Himalayan peaks."
+        },
+        "refs": [
+          {
+            "sourceId": "kt",
+            "locator": "Rudra Himalaya • elevation and snow-covered peaks"
+          },
+          {
+            "sourceId": "rd",
+            "locator": "Kedarnath • district, river and route from Gaurikund"
+          }
+        ]
+      }
+    ]
+  },
+  "history": [
+    {
+      "when": {
+        "hi": "जून से अक्तूबर 2013",
+        "en": "June to October 2013"
+      },
+      "precision": "range",
+      "event": {
+        "hi": "16 और 17 जून की बाढ़ में केदारनाथ धाम के बड़े हिस्से को नुकसान पहुँचा। अक्तूबर में भारतीय पुरातत्त्व सर्वेक्षण ने मंदिर के ढाँचे और पत्थरों के संरक्षण का काम शुरू किया।",
+        "en": "Flash floods on 16 and 17 June damaged much of the pilgrimage town. In October the Archaeological Survey of India began work to conserve the temple structure and preserve its stone surfaces."
+      },
+      "refs": [
+        {
+          "sourceId": "km",
+          "locator": "Opening paragraph • June floods and conservation from October"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hi": "मई और जून 2014",
+        "en": "May and June 2014"
+      },
+      "precision": "range",
+      "event": {
+        "hi": "कपाट खुलने पर भारतीय पुरातत्त्व सर्वेक्षण का छह सदस्यों का दल केदारनाथ में संरक्षण के काम में लगा। जून में आईआईटी मद्रास और सर्वेक्षण के विशेषज्ञों ने मिलकर मंदिर का निरीक्षण किया।",
+        "en": "After the shrine reopened, a six-member Archaeological Survey of India team took up conservation work at Kedarnath. In June the team and specialists from IIT Madras inspected the temple together."
+      },
+      "refs": [
+        {
+          "sourceId": "ka",
+          "locator": "18 June 2014 • team stationed in May and joint inspection on 6–7 June"
+        }
+      ]
+    }
+  ],
+  "visit": [
+    {
+      "topic": "season",
+      "text": {
+        "hi": "सर्दियों में भारी बर्फ़ पड़ती है। तब शिव की चल प्रतिमा ऊखीमठ ले जाई जाती है और वहीं पूजा होती है। आम तौर पर मई में प्रतिमा के लौटने पर केदारनाथ के कपाट खुलते हैं। यात्रा से पहले उस साल की घोषित तिथियाँ देख लें।",
+        "en": "Heavy snow covers Kedarnath in winter. A portable image of Shiva is taken to Ukhimath for worship. The temple usually reopens when the image returns in May. Check the dates announced for your year of travel."
+      },
+      "officialUrl": "https://badrinath-kedarnath.gov.in/AboutUs/shri-kedarnath.aspx",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "kt",
+          "locator": "Winter worship at Ukhimath and reopening of the temple"
+        }
+      ]
+    },
+    {
+      "topic": "approach",
+      "text": {
+        "hi": "केदारनाथ का पैदल रास्ता गौरीकुंड से शुरू होता है। यात्रा से पहले रुद्रप्रयाग ज़िले के यात्रा पन्ने पर ताज़ा जानकारी और सहायता के नंबर देख लें।",
+        "en": "The walking route to Kedarnath begins at Gaurikund. Check the Rudraprayag district pilgrimage page for updates and helpline numbers before you leave."
+      },
+      "officialUrl": "https://rudraprayag.gov.in/kedarnath-yatra-2/",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "rd",
+          "locator": "Kedarnath Yatra • helplines and trek from Gaurikund"
+        }
+      ]
+    },
+    {
+      "topic": "official-information",
+      "text": {
+        "hi": "चारधाम यात्रा के पंजीकरण और यात्रा पत्र की जाँच के लिए उत्तराखंड पर्यटन का आधिकारिक पोर्टल देखें।",
+        "en": "Use the Uttarakhand Tourism portal for Char Dham registration and to verify your travel letter."
+      },
+      "officialUrl": "https://registrationandtouristcare.uk.gov.in/",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "uk",
+          "locator": "Char Dham registration and Verify Yatra Letter"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "kedar",
+      "subject": "site",
+      "fileName": "File:Kedarnath temple01.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Kedarnath_temple01.jpg",
+      "pageRevision": 1180883046,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Kedarnath_temple01.jpg",
+      "fileTimestamp": "2023-08-17T06:54:00Z",
+      "title": "Kedarnath temple01.jpg",
+      "rightsBasis": "CC-BY-SA",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "creators": [
+        {
+          "name": "Anjalikaushal1910"
+        }
+      ],
+      "creditLine": "Kedarnath temple01.jpg — Anjalikaushal1910, Wikimedia Commons, CC BY-SA 4.0",
+      "creditLinks": [
+        "https://commons.wikimedia.org/wiki/File:Kedarnath_temple01.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "changes": {
+        "hi": "मूल फ़ाइल में कोई बदलाव नहीं।",
+        "en": "Original file unchanged."
+      },
+      "alt": {
+        "hi": "केदारनाथ के पत्थर के मंदिर के सामने श्रद्धालु और पीछे बर्फ़ से ढकी चोटियाँ।",
+        "en": "Pilgrims in front of the stone temple at Kedarnath, with snowy peaks behind."
+      },
+      "caption": {
+        "hi": "केदारनाथ मंदिर का सामने से दृश्य।",
+        "en": "The front of Kedarnath Temple."
+      },
+      "refs": [
+        {
+          "sourceId": "kedar",
+          "locator": "Summary, Licensing and current file history (UTC, minute precision)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "valley",
+      "subject": "landscape",
+      "fileName": "File:Kedarnath valley.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Kedarnath_valley.jpg",
+      "pageRevision": 1083559180,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Kedarnath_valley.jpg",
+      "fileTimestamp": "2025-06-19T16:03:00Z",
+      "title": "Kedarnath valley.jpg",
+      "rightsBasis": "CC-BY-SA",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "creators": [
+        {
+          "name": "ThenorthIndian"
+        }
+      ],
+      "creditLine": "Kedarnath valley.jpg — ThenorthIndian, Wikimedia Commons, CC BY-SA 4.0",
+      "creditLinks": [
+        "https://commons.wikimedia.org/wiki/File:Kedarnath_valley.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "changes": {
+        "hi": "मूल फ़ाइल में कोई बदलाव नहीं।",
+        "en": "Original file unchanged."
+      },
+      "alt": {
+        "hi": "दो ऊँची ढलानों के बीच केदारनाथ घाटी और दूर एक के पीछे एक दिखती पहाड़ों की कतारें।",
+        "en": "Steep slopes frame the Kedarnath valley, with successive mountain ridges in the distance."
+      },
+      "caption": {
+        "hi": "केदारनाथ की घाटी।",
+        "en": "The Kedarnath valley."
+      },
+      "refs": [
+        {
+          "sourceId": "valley",
+          "locator": "Summary, Licensing and current file history (UTC, minute precision)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    }
+  ],
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "rd",
+      "kind": "government",
+      "title": "Kedarnath Yatra",
+      "creatorOrPublisher": "Rudraprayag District, Uttarakhand",
+      "url": "https://rudraprayag.gov.in/kedarnath-yatra-2/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "kt",
+      "kind": "custodian",
+      "title": "Shri Kedarnath",
+      "creatorOrPublisher": "Shri Badarinath Kedarnath Temple Committee",
+      "url": "https://badrinath-kedarnath.gov.in/AboutUs/shri-kedarnath.aspx",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k19",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 19",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/19/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "kmap",
+      "kind": "cartography",
+      "title": "Kedarnath Temple • OSM way 226843462",
+      "creatorOrPublisher": "© OpenStreetMap contributors via Mapcarta",
+      "url": "https://mapcarta.com/W226843462",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "km",
+      "kind": "government",
+      "title": "Conservation Work of Shri Kedarnath Temple",
+      "creatorOrPublisher": "Ministry of Culture, Press Information Bureau, Government of India",
+      "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=100700",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "ka",
+      "kind": "government",
+      "title": "Restoration Work at Kedarnath Shrine by Archaeological Survey of India",
+      "creatorOrPublisher": "Ministry of Culture, Press Information Bureau, Government of India",
+      "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=105718",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "uk",
+      "kind": "government",
+      "title": "Char Dham and Hemkund Sahib Yatra registration",
+      "creatorOrPublisher": "Uttarakhand Tourism",
+      "url": "https://registrationandtouristcare.uk.gov.in/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "kedar",
+      "kind": "other",
+      "title": "File:Kedarnath temple01.jpg",
+      "creatorOrPublisher": "Anjalikaushal1910",
+      "url": "https://commons.wikimedia.org/wiki/File:Kedarnath_temple01.jpg",
+      "edition": "Commons oldid 1180883046",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "valley",
+      "kind": "other",
+      "title": "File:Kedarnath valley.jpg",
+      "creatorOrPublisher": "ThenorthIndian",
+      "url": "https://commons.wikimedia.org/wiki/File:Kedarnath_valley.jpg",
+      "edition": "Commons oldid 1083559180",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

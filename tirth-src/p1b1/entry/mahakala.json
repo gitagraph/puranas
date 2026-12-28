@@ -1,0 +1,513 @@
+{
+  "schemaVersion": 1,
+  "recordType": "entry",
+  "id": "mahakala",
+  "slug": "mahakala",
+  "name": {
+    "text": {
+      "hi": "महाकालेश्वर",
+      "en": "Mahakaleshwar"
+    },
+    "sa": "महाकालेश्वर",
+    "iast": "Mahākāleśvara",
+    "refs": [
+      {
+        "sourceId": "uj",
+        "locator": "Shri Mahakaleshwar of Ujjayini • opening paragraph"
+      },
+      {
+        "sourceId": "k16",
+        "locator": "16.47–50",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 16,
+          "fromVerse": 47,
+          "toVerse": 50,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/16/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/16/"
+          }
+        }
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "महाकाल",
+        "en": "Mahakal"
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.21",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 21,
+            "toVerse": 21,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "k16",
+          "locator": "16.37",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 16,
+            "fromVerse": 37,
+            "toVerse": 37,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/16/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/16/"
+            }
+          }
+        },
+        {
+          "sourceId": "ut",
+          "locator": "Opening description"
+        }
+      ]
+    }
+  ],
+  "kind": "jyotirlinga",
+  "lead": {
+    "text": {
+      "hi": "उज्जयिनी की दो कथाएँ हैं। एक में महाकाल अपने भक्तों की रक्षा के लिए प्रकट होते हैं। दूसरी में एक बच्चा राजा को पूजा करते देखता है और एक पत्थर को ही अपना शिवलिंग बना लेता है।",
+      "en": "Two stories unfold in Ujjayini. In one, Mahakala rises to protect his devotees. In the other, a child watches a king at worship and finds a stone to make a linga of his own."
+    },
+    "refs": [
+      {
+        "sourceId": "k16",
+        "locator": "16.36–41",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 16,
+          "fromVerse": 36,
+          "toVerse": 41,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/16/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/16/"
+          }
+        }
+      },
+      {
+        "sourceId": "k17",
+        "locator": "17.18–24",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 17,
+          "fromVerse": 18,
+          "toVerse": 24,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/17/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/17/"
+          }
+        }
+      }
+    ]
+  },
+  "readings": [
+    {
+      "listId": "kotirudra-gitagraph",
+      "position": 3,
+      "sourceName": {
+        "hi": "महाकाल",
+        "en": "Mahakala"
+      },
+      "sourceNameSa": "महाकालम्",
+      "locationPhraseSa": "उज्जयिन्यां",
+      "form": {
+        "hi": "महाकाल",
+        "en": "Mahakala"
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.21",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 21,
+            "toVerse": 21,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "listId": "dvadasha-sanskritdocuments",
+      "position": 3,
+      "sourceName": {
+        "hi": "महाकाल",
+        "en": "Mahakala"
+      },
+      "sourceNameSa": "महाकालम्",
+      "locationPhraseSa": "उज्जयिन्यां",
+      "form": {
+        "hi": "महाकाल",
+        "en": "Mahakala"
+      },
+      "refs": [
+        {
+          "sourceId": "st",
+          "locator": "1b, महाकालम् before ओङ्कारम्"
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "text": {
+        "hi": "अवन्ती में वेदप्रिय नाम के एक ब्राह्मण रहते थे। वे रोज़ मिट्टी के शिवलिंग की पूजा करते थे। उनके चारों बेटे भी शिवभक्त थे।",
+        "en": "In Avanti lived a Brahmin named Vedapriya. Each day he worshipped Shiva in an earthen linga. His four sons shared his devotion."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k16",
+          "locator": "16.5–12",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 16,
+            "fromVerse": 5,
+            "toVerse": 12,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/16/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/16/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "रत्नमाला पर्वत से दूषण ने आकर नगर पर हमला कर दिया। उसने अपने साथियों को आदेश दिया कि ब्राह्मणों से शिव की पूजा और वैदिक अनुष्ठान बंद करा दें। नगर के लोग घबराकर चारों भाइयों के पास पहुँचे। भाइयों के पास हथियार नहीं थे। वे मिट्टी के शिवलिंग के सामने ध्यान में बैठ गए।",
+        "en": "Dushana came down from Mount Ratnamala and attacked the city. He sent his men to force the Brahmins to give up the worship of Shiva and their Vedic rites. Frightened townspeople turned to the four brothers. They had no weapons. They sat in meditation before the earthen linga."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k16",
+          "locator": "16.14–25",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 16,
+            "fromVerse": 14,
+            "toVerse": 25,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/16/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/16/"
+            }
+          }
+        },
+        {
+          "sourceId": "k16",
+          "locator": "16.28–35",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 16,
+            "fromVerse": 28,
+            "toVerse": 35,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/16/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/16/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "दूषण वार करने बढ़ा तो जहाँ शिवलिंग था, वहाँ गर्जना के साथ एक गड्ढा खुल गया। उसी में से महाकाल प्रकट हुए। उनकी एक हुँकार से दूषण भस्म हो गया। ब्राह्मणों ने मुक्ति माँगी और विनती की कि सबकी रक्षा के लिए शिव यहीं रहें। महाकाल ने उनकी बात मान ली।",
+        "en": "As Dushana advanced, the ground broke open with a roar where the linga stood. Mahakala rose from the hollow. One thunderous sound from him reduced Dushana to ashes. The Brahmins asked for liberation and begged Shiva to stay and protect everyone. He agreed."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k16",
+          "locator": "16.36–41",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 16,
+            "fromVerse": 36,
+            "toVerse": 41,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/16/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/16/"
+            }
+          }
+        },
+        {
+          "sourceId": "k16",
+          "locator": "16.43–50",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 16,
+            "fromVerse": 43,
+            "toVerse": 50,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/16/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/16/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "अगले अध्याय में उज्जयिनी के राजा चन्द्रसेन को मणिभद्र से चिन्तामणि मिलती है। दूसरे राजा वह मणि माँगते हैं। चन्द्रसेन के मना करने पर वे नगर घेर लेते हैं। चन्द्रसेन उपवास रखकर दिन-रात महाकाल की पूजा करने लगते हैं।",
+        "en": "In the next chapter, Manibhadra gives King Chandrasena of Ujjayini a jewel called Chintamani. Other kings demand it. When Chandrasena refuses, they lay siege to the city. The king fasts and worships Mahakala day and night."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k17",
+          "locator": "17.3–16",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 17,
+            "fromVerse": 3,
+            "toVerse": 16,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/17/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/17/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "एक विधवा ग्वालिन अपने पाँच साल के बेटे को गोद में लिए वहाँ पहुँचती है। बच्चा देखता है कि राजा कैसे पूजा कर रहे हैं। घर के पास एक खाली तंबू में वह एक सुंदर पत्थर को शिवलिंग मानकर बैठ जाता है। धूप, दीप और वस्त्र वह मन ही मन अर्पित करता है। पत्ते और फूल सचमुच चढ़ाता है और फिर नाचने लगता है।",
+        "en": "A widowed cowherd woman comes by with her five-year-old son in her arms. The boy watches the king at worship. In an empty tent near home, the boy sets up a beautiful stone as his linga. He offers incense, lamps and cloth in his imagination. The leaves and flowers he lays down are real. Then he dances."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k17",
+          "locator": "17.18–24",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 17,
+            "fromVerse": 18,
+            "toVerse": 24,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/17/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/17/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "माँ बार-बार खाने को बुलाती है। बच्चा नहीं उठता तो वह गुस्से में पत्थर दूर फेंक देती है और पूजा का सामान बिखेर देती है। दुख से बच्चा बेहोश हो जाता है। आँख खुलती है तो सामने महाकाल का भव्य मंदिर है। रत्नों से बने शिवलिंग पर वही फूल-पत्ते हैं जो उसने चढ़ाए थे।",
+        "en": "His mother calls him to eat again and again. When he will not move, she angrily throws the stone away and scatters his offerings. The child faints with grief. He opens his eyes to a splendid temple of Mahakala. On a jewelled linga he sees his own offerings."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k17",
+          "locator": "17.25–36",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 17,
+            "fromVerse": 25,
+            "toVerse": 36,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/17/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/17/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "माँ राजा को खबर देती है। बात नगर घेरने वाले राजाओं तक भी पहुँचती है। वे हथियार रख देते हैं और चन्द्रसेन से मित्रता कर लेते हैं। हनुमान बालक को गले लगाते हैं, उसे श्रीकर नाम देते हैं और शिव की पूजा सिखाते हैं।",
+        "en": "His mother tells the king. When word reaches the besieging kings, they lay down their arms and make peace with Chandrasena. Hanuman embraces the boy, names him Shrikara and teaches him how to worship Shiva."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k17",
+          "locator": "17.41–46",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 17,
+            "fromVerse": 41,
+            "toVerse": 46,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/17/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/17/"
+            }
+          }
+        },
+        {
+          "sourceId": "k17",
+          "locator": "17.49–56",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 17,
+            "fromVerse": 49,
+            "toVerse": 56,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/17/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/17/"
+            }
+          }
+        },
+        {
+          "sourceId": "k17",
+          "locator": "17.62–71",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 17,
+            "fromVerse": 62,
+            "toVerse": 71,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/17/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/17/"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "identifications": {
+    "status": "single",
+    "assessment": {
+      "text": {
+        "hi": "सूची में उज्जयिनी के महाकाल हैं। आज उज्जैन में इसी नाम से पूजे जाने वाले शिव का मंदिर महाकालेश्वर कहलाता है।",
+        "en": "The list names Mahakala of Ujjayini. The shrine where Shiva is worshipped by this name in present-day Ujjain is known as Mahakaleshwar."
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.21",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 21,
+            "toVerse": 21,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "uj",
+          "locator": "Shri Mahakaleshwar of Ujjayini • opening paragraph"
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "siteId": "mahakala-ujjain",
+        "basis": "multiple",
+        "explanation": {
+          "hi": "उज्जैन के महाकालेश्वर को स्थानीय परंपरा में उज्जयिनी का ज्योतिर्लिंग माना जाता है।",
+          "en": "Local tradition identifies Mahakaleshwar in Ujjain with the Jyotirlinga of Ujjayini."
+        },
+        "refs": [
+          {
+            "sourceId": "k1",
+            "locator": "1.21",
+            "passage": {
+              "workId": "shiv-purana",
+              "sectionId": "kotirudra-samhita",
+              "chapter": 1,
+              "fromVerse": 21,
+              "toVerse": 21,
+              "links": {
+                "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+                "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+              }
+            }
+          },
+          {
+            "sourceId": "uj",
+            "locator": "Shri Mahakaleshwar of Ujjayini • opening paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "uj",
+      "kind": "government",
+      "title": "Shri Mahakaleshwar Temple",
+      "creatorOrPublisher": "Ujjain District, Madhya Pradesh",
+      "url": "https://ujjain.nic.in/en/tourist-place/shri-mahakaleshwar-temple/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k16",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 16",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/16/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k1",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 1",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "ut",
+      "kind": "government",
+      "title": "Shree Mahakaleshwar Jyotirlinga Temple in Ujjain",
+      "creatorOrPublisher": "Madhya Pradesh Tourism",
+      "url": "https://www.mptourism.com/mahakaleshwar-jyotirlinga-temple-ujjain-mp.html",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k17",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 17",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/17/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "st",
+      "kind": "hymn",
+      "title": "द्वादशज्योतिर्लिङ्गानि",
+      "creatorOrPublisher": "Sanskrit Documents",
+      "url": "https://sanskritdocuments.org/doc_shiva/jyotirling.html",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

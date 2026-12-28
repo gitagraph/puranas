@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "recordType": "entry",
+  "id": "kedarnath",
+  "slug": "kedarnath",
+  "name": {
+    "text": {
+      "hi": "केदारनाथ",
+      "en": "Kedarnath"
+    },
+    "sa": "केदारनाथ",
+    "iast": "Kedāranātha",
+    "refs": [
+      {
+        "sourceId": "rd",
+        "locator": "Kedarnath • district, river and route from Gaurikund"
+      },
+      {
+        "sourceId": "kt",
+        "locator": "Shri Kedarnath • the shrine and the Panch Kedar"
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "केदार",
+        "en": "Kedara"
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.22",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 22,
+            "toVerse": 22,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "केदारेश्वर",
+        "en": "Kedareshvara"
+      },
+      "refs": [
+        {
+          "sourceId": "k19",
+          "locator": "19.9",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 19,
+            "fromVerse": 9,
+            "toVerse": 9,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/19/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/19/"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "kind": "jyotirlinga",
+  "lead": {
+    "text": {
+      "hi": "नर और नारायण की पूजा स्वीकार करने शिव रोज़ आते थे। जब शिव ने वर माँगने को कहा तो दोनों ने चाहा कि वे यहीं रहें, ताकि सब उनके दर्शन कर सकें।",
+      "en": "Shiva came each day to receive the worship of Nara and Narayana. When he offered them a boon, they asked him to stay so that everyone could see him."
+    },
+    "refs": [
+      {
+        "sourceId": "k19",
+        "locator": "19.1–9",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 19,
+          "fromVerse": 1,
+          "toVerse": 9,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/19/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/19/"
+          }
+        }
+      }
+    ]
+  },
+  "readings": [
+    {
+      "listId": "kotirudra-gitagraph",
+      "position": 5,
+      "sourceName": {
+        "hi": "केदार",
+        "en": "Kedara"
+      },
+      "sourceNameSa": "केदारं",
+      "locationPhraseSa": "हिमवत्पृष्ठे",
+      "form": {
+        "hi": "केदार",
+        "en": "Kedara"
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.22",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 22,
+            "toVerse": 22,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "listId": "dvadasha-sanskritdocuments",
+      "position": 11,
+      "sourceName": {
+        "hi": "केदार",
+        "en": "Kedara"
+      },
+      "sourceNameSa": "केदारं",
+      "locationPhraseSa": "हिमालये तु",
+      "form": {
+        "hi": "केदार",
+        "en": "Kedara"
+      },
+      "refs": [
+        {
+          "sourceId": "st",
+          "locator": "3b"
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "text": {
+        "hi": "बदरी आश्रम में विष्णु के दो अवतार नर और नारायण तप कर रहे थे। उनकी प्रार्थना पर शिव रोज़ मिट्टी के शिवलिंग में आकर उनकी पूजा स्वीकार करते थे। इस तरह बहुत समय बीत गया।",
+        "en": "At the Badari hermitage, Nara and Narayana, two incarnations of Vishnu, were practising austerities. At their request Shiva came each day to receive their worship in an earthen linga. A long time passed this way."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k19",
+          "locator": "19.1–3",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 19,
+            "fromVerse": 1,
+            "toVerse": 3,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/19/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/19/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "एक दिन शिव ने प्रसन्न होकर उनसे वर माँगने को कहा। दोनों ने सबकी भलाई के लिए प्रार्थना की कि शिव स्वयं यहीं रहकर पूजा स्वीकार करें। हिमालय में केदार नाम के स्थान पर शिव ज्योति के रूप में बस गए। वहाँ वे केदारेश्वर कहलाए।",
+        "en": "One day Shiva invited them to ask for a boon. Thinking of the good of all, they asked him to stay in person and receive the worship of others. Shiva remained as light at Kedara in the Himalaya, where he became known as Kedareshvara."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k19",
+          "locator": "19.4–9",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 19,
+            "fromVerse": 4,
+            "toVerse": 9,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/19/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/19/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "इसी अध्याय में आगे पाण्डवों की कथा आती है। उन्हें देखकर शिव ने भैंसे का रूप लिया और भागने लगे। पाण्डवों ने उनकी पूँछ पकड़ ली और बार-बार विनती की। शिव वहीं मुँह नीचे किए ठहर गए। कथा कहती है कि उनका सिर नेपाल में जा बसा।",
+        "en": "Later in the chapter, Shiva sees the Pandavas and tries to escape in the form of a buffalo. They catch him by the tail and plead with him again and again. He stays there facing downwards. The account says that his head came to rest in Nepal."
+      },
+      "basis": "source-text",
+      "refs": [
+        {
+          "sourceId": "k19",
+          "locator": "19.13–15",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 19,
+            "fromVerse": 13,
+            "toVerse": 15,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/19/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/19/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "पंचकेदार की परंपरा में इस कथा का एक और रूप है। शिव धरती में समा गए और उनकी पीठ का उभरा हुआ भाग केदारनाथ में रह गया। भुजाएँ तुंगनाथ में, मुख रुद्रनाथ में, उदर मध्यमहेश्वर में और सिर व जटाएँ कल्पेश्वर में प्रकट हुए। इन पाँच तीर्थों को मिलाकर पंचकेदार कहते हैं।",
+        "en": "The Panch Kedar tradition tells the story another way. Shiva sank into the earth, leaving his hump at Kedarnath. His arms appeared at Tungnath, his face at Rudranath, his belly at Madhyamaheshwar, and his head and matted hair at Kalpeshwar. Together these five shrines are the Panch Kedar."
+      },
+      "basis": "wider-tradition",
+      "refs": [
+        {
+          "sourceId": "kt",
+          "locator": "Panch Kedar • the five manifestations"
+        },
+        {
+          "sourceId": "k19",
+          "locator": "The place today • after 19.15"
+        }
+      ]
+    }
+  ],
+  "identifications": {
+    "status": "single",
+    "assessment": {
+      "text": {
+        "hi": "शिवपुराण में केदार का स्थान हिमालय में बताया गया है। आज उत्तराखंड में मन्दाकिनी के उद्गम के पास केदारनाथ का मंदिर है।",
+        "en": "The Shiv Purana places Kedara in the Himalaya. The temple at Kedarnath stands near the source of the Mandakini in Uttarakhand."
+      },
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.22",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 22,
+            "toVerse": 22,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "k19",
+          "locator": "19.7",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 19,
+            "fromVerse": 7,
+            "toVerse": 7,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/19/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/19/"
+            }
+          }
+        },
+        {
+          "sourceId": "rd",
+          "locator": "Kedarnath • district, river and route from Gaurikund"
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "siteId": "kedarnath-kedarnath",
+        "basis": "multiple",
+        "explanation": {
+          "hi": "मंदिर समिति केदारनाथ को बारह ज्योतिर्लिंगों और पंचकेदार, दोनों में गिनती है।",
+          "en": "The temple committee counts Kedarnath among both the twelve Jyotirlingas and the five shrines of the Panch Kedar."
+        },
+        "refs": [
+          {
+            "sourceId": "kt",
+            "locator": "Shri Kedarnath • the shrine and the Panch Kedar"
+          },
+          {
+            "sourceId": "kt",
+            "locator": "Jyotirlinga and Rudra Himalaya"
+          }
+        ]
+      }
+    ]
+  },
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "rd",
+      "kind": "government",
+      "title": "Kedarnath Yatra",
+      "creatorOrPublisher": "Rudraprayag District, Uttarakhand",
+      "url": "https://rudraprayag.gov.in/kedarnath-yatra-2/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "kt",
+      "kind": "custodian",
+      "title": "Shri Kedarnath",
+      "creatorOrPublisher": "Shri Badarinath Kedarnath Temple Committee",
+      "url": "https://badrinath-kedarnath.gov.in/AboutUs/shri-kedarnath.aspx",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k1",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 1",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "k19",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 19",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/19/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "st",
+      "kind": "hymn",
+      "title": "द्वादशज्योतिर्लिङ्गानि",
+      "creatorOrPublisher": "Sanskrit Documents",
+      "url": "https://sanskritdocuments.org/doc_shiva/jyotirling.html",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}
