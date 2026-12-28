@@ -93,7 +93,7 @@ JL.forEach((p,i)=>{
 });
 // the screen is the viewBox: the base map (1000 x 1100 units) is fitted into the free area by the zoom transform
 function vw(){return innerWidth} function vh(){return innerHeight}
-function fitT(){const top=104,bot=90,s=Math.min(vw()/1000,(vh()-top-bot)/1100)*1.02;return d3.zoomIdentity.translate((vw()-1000*s)/2,top+((vh()-top-bot)-1100*s)/2).scale(s)}
+let BB=null;function fitT(){if(!BB){const n=document.querySelector('.in path');BB=n?n.getBBox():{x:0,y:0,width:1000,height:1100}}const top=104,bot=90,pad=vw()<600?14:40,aw=vw()-2*pad,ah=vh()-top-bot,s=Math.min(aw/BB.width,ah/BB.height);return d3.zoomIdentity.translate(pad+(aw-BB.width*s)/2-BB.x*s,top+(ah-BB.height*s)/2-BB.y*s).scale(s)}
 function sizeSvg(){svg.attr('viewBox',`0 0 ${vw()} ${vh()}`)}
 sizeSvg();addEventListener('resize',()=>{sizeSvg();if(cur<0)svg.call(zoom.transform,fitT())});
 let base=1;
