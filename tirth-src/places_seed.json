@@ -1,0 +1,333 @@
+{
+ "jyotirlinga": [
+  {
+   "id": "somnath",
+   "hi": "सोमनाथ",
+   "en": "Somnath",
+   "sa": "सोमनाथं",
+   "place_hi": "प्रभास पाटन, गुजरात",
+   "place_en": "Prabhas Patan, Gujarat",
+   "lat": 20.888,
+   "lon": 70.4013,
+   "ch": [
+    14,
+    14
+   ],
+   "photoSite": "somnath-prabhas",
+   "thumb": "img/somnath-prabhas-t.webp",
+   "hero": "img/somnath-prabhas-h.webp",
+   "credit": {
+    "text": "Somnath Jyotirling Temple, Gujarat.jpg — Kakarrote, Wikimedia Commons, CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Somnath_Jyotirling_Temple,_Gujarat.jpg"
+   },
+   "alt_text": {
+    "hi": "धूप में चमकता सोमनाथ मंदिर का शिखर और ऊपर लहराती ध्वजा।",
+    "en": "The sunlit tower of Somnath Temple with a flag flying above it."
+   }
+  },
+  {
+   "id": "mallikarjuna",
+   "hi": "मल्लिकार्जुन",
+   "en": "Mallikarjuna",
+   "sa": "मल्लिकार्जुनम्",
+   "place_hi": "श्रीशैलम, आंध्र प्रदेश",
+   "place_en": "Srisailam, Andhra Pradesh",
+   "lat": 16.074,
+   "lon": 78.868,
+   "ch": [
+    15,
+    15
+   ],
+   "photoSite": "mallikarjuna-srisailam",
+   "thumb": "img/mallikarjuna-srisailam-t.webp",
+   "hero": "img/mallikarjuna-srisailam-h.webp",
+   "credit": {
+    "text": "Srisailam Entrance Gopuram.jpg — Srinivas Chidumalla, Wikimedia Commons, CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Srisailam_Entrance_Gopuram.jpg"
+   },
+   "alt_text": {
+    "hi": "हरे पेड़ों के बीच श्रीशैलम के मल्लिकार्जुन मंदिर का ऊँचा गोपुरम।",
+    "en": "The entrance gopuram of Mallikarjuna Temple at Srisailam, framed by green trees."
+   }
+  },
+  {
+   "id": "mahakaleshwar",
+   "hi": "महाकालेश्वर",
+   "en": "Mahakaleshwar",
+   "sa": "महाकालम्",
+   "place_hi": "उज्जैन, मध्य प्रदेश",
+   "place_en": "Ujjain, Madhya Pradesh",
+   "lat": 23.1828,
+   "lon": 75.7682,
+   "ch": [
+    16,
+    17
+   ],
+   "photoSite": "mahakala-ujjain",
+   "thumb": "img/mahakala-ujjain-t.webp",
+   "hero": "img/mahakala-ujjain-h.webp",
+   "credit": {
+    "text": "Mahakal Temple, Ujjain, India.jpg — Hardanddeeps, Wikimedia Commons, CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mahakal_Temple,_Ujjain,_India.jpg"
+   },
+   "alt_text": {
+    "hi": "रात में रंगीन रोशनी से जगमगाता उज्जैन का महाकालेश्वर मंदिर।",
+    "en": "Mahakaleshwar Temple in Ujjain illuminated in colourful lights at night."
+   }
+  },
+  {
+   "id": "omkareshwar",
+   "hi": "ओंकारेश्वर",
+   "en": "Omkareshwar",
+   "sa": "परमेश्वरम्",
+   "place_hi": "ओंकारेश्वर, मध्य प्रदेश",
+   "place_en": "Omkareshwar, Madhya Pradesh",
+   "lat": 22.2457,
+   "lon": 76.151,
+   "ch": [
+    18,
+    18
+   ],
+   "photoSite": "omkareshwar-mandhata",
+   "thumb": "img/omkareshwar-mandhata-t.webp",
+   "hero": "img/omkareshwar-mandhata-h.webp",
+   "credit": {
+    "text": "Omkareshwar Temple 06.jpg — Bernard Gagnon, Wikimedia Commons, CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Omkareshwar_Temple_06.jpg"
+   },
+   "alt_text": {
+    "hi": "नर्मदा के किनारे ओंकारेश्वर मंदिर का सफ़ेद शिखर, घाट और नावें।",
+    "en": "The white tower of Omkareshwar Temple above the ghats and boats on the Narmada."
+   }
+  },
+  {
+   "id": "kedarnath",
+   "hi": "केदारनाथ",
+   "en": "Kedarnath",
+   "sa": "केदारं",
+   "place_hi": "केदारनाथ, उत्तराखंड",
+   "place_en": "Kedarnath, Uttarakhand",
+   "lat": 30.7352,
+   "lon": 79.0669,
+   "ch": [
+    19,
+    19
+   ],
+   "photoSite": "kedarnath-kedarnath",
+   "thumb": "img/kedarnath-kedarnath-t.webp",
+   "hero": "img/kedarnath-kedarnath-h.webp",
+   "credit": {
+    "text": "Kedarnath temple01.jpg — Anjalikaushal1910, Wikimedia Commons, CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kedarnath_temple01.jpg"
+   },
+   "alt_text": {
+    "hi": "बर्फ़ से ढकी चोटियों के सामने केदारनाथ मंदिर और दर्शन के लिए आए श्रद्धालु।",
+    "en": "Kedarnath Temple and pilgrims against a backdrop of snow-covered Himalayan peaks."
+   }
+  },
+  {
+   "id": "bhimashankar",
+   "hi": "भीमाशंकर",
+   "en": "Bhimashankar",
+   "sa": "भीमशङ्करम्",
+   "place_hi": "पुणे ज़िला, महाराष्ट्र",
+   "place_en": "Pune district, Maharashtra",
+   "lat": 19.0719,
+   "lon": 73.5356,
+   "ch": [
+    20,
+    21
+   ],
+   "disputed": true,
+   "photoSite": "bhimashankar-pune",
+   "thumb": "img/bhimashankar-pune-t.webp",
+   "hero": "img/bhimashankar-pune-h.webp",
+   "credit": {
+    "text": "Bhimashankar temple, Maharashtra.JPG — ସୁରଥ କୁମାର ପାଢ଼ୀ, Wikimedia Commons, CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bhimashankar_temple,_Maharashtra.JPG"
+   },
+   "alt_text": {
+    "hi": "नीले आकाश के सामने महाराष्ट्र के भीमाशंकर मंदिर का पत्थर का शिखर।",
+    "en": "The stone tower of Bhimashankar Temple in Maharashtra against a clear blue sky."
+   }
+  },
+  {
+   "id": "kashi-vishwanath",
+   "hi": "काशी विश्वनाथ",
+   "en": "Kashi Vishwanath",
+   "sa": "विश्वेशं",
+   "place_hi": "वाराणसी, उत्तर प्रदेश",
+   "place_en": "Varanasi, Uttar Pradesh",
+   "lat": 25.3109,
+   "lon": 83.0107,
+   "ch": [
+    22,
+    23
+   ],
+   "photoSite": "kashi-vishwanath-varanasi",
+   "thumb": "img/kashi-vishwanath-varanasi-t.webp",
+   "hero": "img/kashi-vishwanath-varanasi-h.webp",
+   "credit": {
+    "text": "Shree Kashi Vishwanath temple.jpg — Thenerdatul, Wikimedia Commons, CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Shree_Kashi_Vishwanath_temple.jpg"
+   },
+   "alt_text": {
+    "hi": "मेहराब से दिखाई देता काशी विश्वनाथ मंदिर का सुनहरा शिखर।",
+    "en": "The golden spire of Kashi Vishwanath Temple seen through an archway."
+   }
+  },
+  {
+   "id": "trimbakeshwar",
+   "hi": "त्र्यंबकेश्वर",
+   "en": "Trimbakeshwar",
+   "sa": "त्र्यम्बकं",
+   "place_hi": "नासिक, महाराष्ट्र",
+   "place_en": "Nashik, Maharashtra",
+   "lat": 19.9322,
+   "lon": 73.5308,
+   "ch": [
+    24,
+    27
+   ],
+   "photoSite": "trimbakeshwar-trimbak",
+   "thumb": "img/trimbakeshwar-trimbak-t.webp",
+   "hero": "img/trimbakeshwar-trimbak-h.webp",
+   "credit": {
+    "text": "Trimbakeshwar Temple-Nashik-Maharashtra-1.jpg — Abhideo21, Wikimedia Commons, CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Trimbakeshwar_Temple-Nashik-Maharashtra-1.jpg"
+   },
+   "alt_text": {
+    "hi": "त्र्यंबकेश्वर मंदिर की काले पत्थर की दीवारें, नक्काशीदार शिखर और सामने का आँगन।",
+    "en": "The dark stone walls, intricately carved tower and courtyard of Trimbakeshwar Temple."
+   }
+  },
+  {
+   "id": "vaidyanath",
+   "hi": "वैद्यनाथ",
+   "en": "Vaidyanath",
+   "sa": "वैद्यनाथं",
+   "place_hi": "देवघर, झारखंड · परली, महाराष्ट्र",
+   "place_en": "Deoghar, Jharkhand · Parli, Maharashtra",
+   "lat": 24.4925,
+   "lon": 86.7,
+   "alt": [
+    [
+     18.853,
+     76.529
+    ]
+   ],
+   "ch": [
+    28,
+    28
+   ],
+   "disputed": true,
+   "photoSite": "vaidyanath-deoghar",
+   "thumb": "img/vaidyanath-deoghar-t.webp",
+   "hero": "img/vaidyanath-deoghar-h.webp",
+   "credit": {
+    "text": "Baidyanath Dham Deoghar.jpg — Shivsh0336 at hi.wikipedia, Wikimedia Commons, CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Baidyanath_Dham_Deoghar.jpg"
+   },
+   "alt_text": {
+    "hi": "रात की रोशनी में देवघर के बैद्यनाथ मंदिर का सफ़ेद शिखर और पास खड़े श्रद्धालु।",
+    "en": "The white tower of Baidyanath Temple in Deoghar lit at night, with visitors beside the shrine."
+   },
+   "altthumb": [
+    "img/vaidyanath-parli-t.webp"
+   ]
+  },
+  {
+   "id": "nageshwar",
+   "hi": "नागेश्वर",
+   "en": "Nageshwar",
+   "sa": "नागेशं",
+   "place_hi": "द्वारका, गुजरात · औंढा, महाराष्ट्र",
+   "place_en": "Dwarka, Gujarat · Aundha, Maharashtra",
+   "lat": 22.335,
+   "lon": 69.0875,
+   "alt": [
+    [
+     19.536,
+     77.041
+    ]
+   ],
+   "ch": [
+    29,
+    30
+   ],
+   "disputed": true,
+   "photoSite": "nageshwar-dwarka",
+   "thumb": "img/nageshwar-dwarka-t.webp",
+   "hero": "img/nageshwar-dwarka-h.webp",
+   "credit": {
+    "text": "Nageshwar Temple Gujarat.jpg — YAKSH75, Wikimedia Commons, CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nageshwar_Temple_Gujarat.jpg"
+   },
+   "alt_text": {
+    "hi": "द्वारका के पास नागेश्वर मंदिर की लाल और पीली दीवारें और ऊपर लहराती ध्वजा।",
+    "en": "The red and yellow facade of Nageshwar Temple near Dwarka, with a flag above its tower."
+   },
+   "altthumb": [
+    "img/nageshwar-aundha-t.webp"
+   ]
+  },
+  {
+   "id": "rameshwaram",
+   "hi": "रामेश्वरम",
+   "en": "Rameshwaram",
+   "sa": "रामेशं",
+   "place_hi": "रामेश्वरम, तमिलनाडु",
+   "place_en": "Rameswaram, Tamil Nadu",
+   "lat": 9.2881,
+   "lon": 79.3174,
+   "ch": [
+    31,
+    31
+   ],
+   "photoSite": "rameshwaram-ramanathaswamy",
+   "thumb": "img/rameshwaram-ramanathaswamy-t.webp",
+   "hero": "img/rameshwaram-ramanathaswamy-h.webp",
+   "credit": {
+    "text": "Ramanathaswamy temple Entrance.jpg — Wanderlusts, Wikimedia Commons, CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ramanathaswamy_temple_Entrance.jpg"
+   },
+   "alt_text": {
+    "hi": "रामेश्वरम के रामनाथस्वामी मंदिर का ऊँचा पीला गोपुरम और मुख्य प्रवेश द्वार।",
+    "en": "The tall yellow gopuram and main entrance of Ramanathaswamy Temple in Rameshwaram."
+   }
+  },
+  {
+   "id": "grishneshwar",
+   "hi": "घृष्णेश्वर",
+   "en": "Grishneshwar",
+   "sa": "घुश्मेशं",
+   "place_hi": "वेरूल, महाराष्ट्र",
+   "place_en": "Verul, Maharashtra",
+   "lat": 20.0247,
+   "lon": 75.17,
+   "ch": [
+    32,
+    33
+   ],
+   "photoSite": "ghushmeshwar-verul",
+   "thumb": "img/ghushmeshwar-verul-t.webp",
+   "hero": "img/ghushmeshwar-verul-h.webp",
+   "credit": {
+    "text": "Ghrishneshwar Jyotirling.JPG — Pr1delhi, Wikimedia Commons, CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ghrishneshwar_Jyotirling.JPG"
+   },
+   "alt_text": {
+    "hi": "वेरुल में घृष्णेश्वर मंदिर की लाल पत्थर की दीवारों के ऊपर नक्काशीदार शिखर।",
+    "en": "The intricately carved tower rising above the red stone walls of Grishneshwar Temple in Verul."
+   }
+  }
+ ],
+ "verse": [
+  "सौराष्ट्रे सोमनाथं च श्रीशैले मल्लिकार्जुनम् ।",
+  "उज्जयिन्यां महाकालमोङ्कारे परमेश्वरम् ॥",
+  "केदारं हिमवत्पृष्ठे डाकिन्यां भीमशङ्करम् ।",
+  "वाराणस्यां च विश्वेशं त्र्यम्बकं गौतमीतटे ॥",
+  "वैद्यनाथं चिताभूमौ नागेशं दारुकावने ।",
+  "सेतुबन्धे च रामेशं घुश्मेशं च शिवालये ॥"
+ ]
+}

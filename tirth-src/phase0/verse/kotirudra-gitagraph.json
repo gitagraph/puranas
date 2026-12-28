@@ -1,0 +1,532 @@
+{
+  "schemaVersion": 1,
+  "recordType": "verse",
+  "id": "kotirudra-gitagraph",
+  "slug": "kotirudra-gitagraph",
+  "name": {
+    "text": {
+      "hi": "बारह ज्योतिर्लिंगों के नाम",
+      "en": "The twelve Jyotirlingas"
+    },
+    "refs": [
+      {
+        "sourceId": "k1",
+        "locator": "1.21–23",
+        "passage": {
+          "workId": "shiv-purana",
+          "sectionId": "kotirudra-samhita",
+          "chapter": 1,
+          "fromVerse": 21,
+          "toVerse": 23,
+          "links": {
+            "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+            "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+          }
+        }
+      }
+    ]
+  },
+  "aliases": [],
+  "verses": [
+    {
+      "n": 21,
+      "sa": "सौराष्ट्रे सोमनाथं च श्रीशैले मल्लिकार्जुनम् । उज्जयिन्यां महाकालमोङ्कारे परमेश्वरम् ॥",
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.21",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 21,
+            "toVerse": 21,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "sa": "केदारं हिमवत्पृष्ठे डाकिन्यां भीमशङ्करम् । वाराणस्यां च विश्वेशं त्र्यम्बकं गौतमीतटे ॥",
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.22",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 22,
+            "toVerse": 22,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "sa": "वैद्यनाथं चिताभूमौ नागेशं दारुकावने । सेतुबन्धे च रामेशं घुश्मेशं च शिवालये ॥",
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.23",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 23,
+            "toVerse": 23,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "readingOrder": [
+    {
+      "position": 1,
+      "entryId": "somnath",
+      "label": {
+        "hi": "सोमनाथ",
+        "en": "Somnath"
+      },
+      "verse": 21,
+      "highlightSa": "सोमनाथं",
+      "chapters": [
+        14
+      ],
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.21",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 21,
+            "toVerse": 21,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "ix",
+          "locator": "Ch. 14"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "entryId": "mallikarjuna",
+      "label": {
+        "hi": "मल्लिकार्जुन",
+        "en": "Mallikarjuna"
+      },
+      "verse": 21,
+      "highlightSa": "मल्लिकार्जुनम्",
+      "chapters": [
+        15
+      ],
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.21",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 21,
+            "toVerse": 21,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "ix",
+          "locator": "Ch. 15"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "entryId": "mahakala",
+      "label": {
+        "hi": "महाकाल",
+        "en": "Mahakala"
+      },
+      "verse": 21,
+      "highlightSa": "महाकाल",
+      "chapters": [
+        16,
+        17
+      ],
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.21",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 21,
+            "toVerse": 21,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "ix",
+          "locator": "Ch. 16–17"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "entryId": "omkareshwar",
+      "label": {
+        "hi": "ओंकारेश्वर",
+        "en": "Omkareshwar"
+      },
+      "verse": 21,
+      "highlightSa": "परमेश्वरम्",
+      "chapters": [
+        18
+      ],
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.21",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 21,
+            "toVerse": 21,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "ix",
+          "locator": "Ch. 18"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "entryId": "kedarnath",
+      "label": {
+        "hi": "केदारनाथ",
+        "en": "Kedarnath"
+      },
+      "verse": 22,
+      "highlightSa": "केदारं",
+      "chapters": [
+        19
+      ],
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.22",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 22,
+            "toVerse": 22,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "ix",
+          "locator": "Ch. 19"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "entryId": "bhimashankar",
+      "label": {
+        "hi": "भीमशंकर",
+        "en": "Bhimashankar"
+      },
+      "verse": 22,
+      "highlightSa": "भीमशङ्करम्",
+      "chapters": [
+        20,
+        21
+      ],
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.22",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 22,
+            "toVerse": 22,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "ix",
+          "locator": "Ch. 20–21"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "entryId": "kashi-vishwanath",
+      "label": {
+        "hi": "काशी विश्वनाथ",
+        "en": "Kashi Vishwanath"
+      },
+      "verse": 22,
+      "highlightSa": "विश्वेशं",
+      "chapters": [
+        22,
+        23
+      ],
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.22",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 22,
+            "toVerse": 22,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "ix",
+          "locator": "Ch. 22–23"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "entryId": "trimbakeshwar",
+      "label": {
+        "hi": "त्र्यंबकेश्वर",
+        "en": "Trimbakeshwar"
+      },
+      "verse": 22,
+      "highlightSa": "त्र्यम्बकं",
+      "chapters": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.22",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 22,
+            "toVerse": 22,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "ix",
+          "locator": "Ch. 24–27"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "entryId": "vaidyanath",
+      "label": {
+        "hi": "वैद्यनाथ",
+        "en": "Vaidyanath"
+      },
+      "verse": 23,
+      "highlightSa": "वैद्यनाथं",
+      "chapters": [
+        28
+      ],
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.23",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 23,
+            "toVerse": 23,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "ix",
+          "locator": "Ch. 28"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "entryId": "nageshwar",
+      "label": {
+        "hi": "नागेश्वर",
+        "en": "Nageshwar"
+      },
+      "verse": 23,
+      "highlightSa": "नागेशं",
+      "chapters": [
+        29,
+        30
+      ],
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.23",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 23,
+            "toVerse": 23,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "ix",
+          "locator": "Ch. 29–30"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "entryId": "rameshwaram",
+      "label": {
+        "hi": "रामेश्वर",
+        "en": "Rameshwar"
+      },
+      "verse": 23,
+      "highlightSa": "रामेशं",
+      "chapters": [
+        31
+      ],
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.23",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 23,
+            "toVerse": 23,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "ix",
+          "locator": "Ch. 31"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "entryId": "ghushmeshwar",
+      "label": {
+        "hi": "घुश्मेश्वर",
+        "en": "Ghushmeshwar"
+      },
+      "verse": 23,
+      "highlightSa": "घुश्मेशं",
+      "chapters": [
+        32,
+        33
+      ],
+      "refs": [
+        {
+          "sourceId": "k1",
+          "locator": "1.23",
+          "passage": {
+            "workId": "shiv-purana",
+            "sectionId": "kotirudra-samhita",
+            "chapter": 1,
+            "fromVerse": 23,
+            "toVerse": 23,
+            "links": {
+              "hi": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+              "en": "https://gitagraph.com/puranas/en/shiv-purana/kotirudra-samhita/1/"
+            }
+          }
+        },
+        {
+          "sourceId": "ix",
+          "locator": "Ch. 32–33"
+        }
+      ]
+    }
+  ],
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "k1",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita 1",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/1/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "ix",
+      "kind": "scripture",
+      "title": "Shiv Purana, Kotirudra Samhita, chapter index",
+      "creatorOrPublisher": "Gitagraph",
+      "url": "https://gitagraph.com/puranas/shiv-purana/kotirudra-samhita/",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

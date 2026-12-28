@@ -1,0 +1,1156 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Gitagraph Tirth Atlas · record v1",
+  "description": "One file per entry or site. UTF-8 plain text only. Validate formats. Generate map, directory, tours and both language pages from these records.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/entry"
+    },
+    {
+      "$ref": "#/$defs/site"
+    }
+  ],
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "url": {
+      "type": "string",
+      "pattern": "^https?://",
+      "format": "uri"
+    },
+    "bilingual": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "hi",
+        "en"
+      ],
+      "properties": {
+        "hi": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "title",
+        "creatorOrPublisher",
+        "checkedOn"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "scripture",
+            "hymn",
+            "critical-edition",
+            "scholarship",
+            "inscription",
+            "archaeology",
+            "gazetteer",
+            "government",
+            "custodian",
+            "cartography",
+            "fieldwork",
+            "other"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "creatorOrPublisher": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "edition": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "published": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "url": {
+          "$ref": "#/$defs/url"
+        },
+        "identifier": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "checkedOn": {
+          "type": "string",
+          "format": "date"
+        }
+      },
+      "anyOf": [
+        {
+          "required": [
+            "url"
+          ]
+        },
+        {
+          "required": [
+            "identifier"
+          ]
+        }
+      ],
+      "description": "Keep original bibliographic spelling. For print, give an ISBN, catalogue number or full bibliographic identifier. checkedOn is when this source was consulted."
+    },
+    "passage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "workId",
+        "fromVerse",
+        "toVerse"
+      ],
+      "properties": {
+        "workId": {
+          "$ref": "#/$defs/id"
+        },
+        "sectionId": {
+          "$ref": "#/$defs/id"
+        },
+        "chapter": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "fromVerse": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "toVerse": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "links": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "hi",
+            "en"
+          ],
+          "properties": {
+            "hi": {
+              "$ref": "#/$defs/url"
+            },
+            "en": {
+              "$ref": "#/$defs/url"
+            }
+          }
+        }
+      },
+      "description": "Inclusive range within a single chapter or independent work. Omit links until real anchors are verified. Multiple chapters require separate citations."
+    },
+    "citations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "sourceId",
+          "locator"
+        ],
+        "properties": {
+          "sourceId": {
+            "$ref": "#/$defs/id"
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "passage": {
+            "$ref": "#/$defs/passage"
+          }
+        }
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "description": "Resolve sourceId within this record. Give exact verse, page, inscription, map feature or section in locator. Include passage for numbered verses."
+    },
+    "statement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "text",
+        "refs"
+      ],
+      "properties": {
+        "text": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "refs": {
+          "$ref": "#/$defs/citations"
+        }
+      },
+      "description": "One assertion or group of sentences with identical support in both languages. Split when the evidence changes."
+    },
+    "name": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "text",
+        "refs"
+      ],
+      "properties": {
+        "text": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "sa": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "iast": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "refs": {
+          "$ref": "#/$defs/citations"
+        }
+      }
+    },
+    "association": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "meaning"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "body-part",
+            "ornament",
+            "other",
+            "uncertain"
+          ]
+        },
+        "termSa": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "meaning": {
+          "$ref": "#/$defs/bilingual"
+        }
+      }
+    },
+    "jyotirlingaReading": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "listId",
+        "position",
+        "sourceName",
+        "refs",
+        "form"
+      ],
+      "properties": {
+        "listId": {
+          "$ref": "#/$defs/id"
+        },
+        "position": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sourceName": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "sourceNameSa": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "locationPhraseSa": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "refs": {
+          "$ref": "#/$defs/citations"
+        },
+        "form": {
+          "$ref": "#/$defs/bilingual"
+        }
+      },
+      "description": "Use one edition-specific listId. Position indexes a name in that list, never a modern site or a verse number. All fields belong to that reading alone."
+    },
+    "peethaReading": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "listId",
+        "position",
+        "sourceName",
+        "refs",
+        "devi",
+        "bhairava",
+        "associations"
+      ],
+      "properties": {
+        "listId": {
+          "$ref": "#/$defs/id"
+        },
+        "position": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sourceName": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "sourceNameSa": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "locationPhraseSa": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "refs": {
+          "$ref": "#/$defs/citations"
+        },
+        "devi": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/bilingual"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "bhairava": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/bilingual"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "associations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/association"
+          },
+          "minItems": 0
+        },
+        "gapNote": {
+          "$ref": "#/$defs/bilingual"
+        }
+      },
+      "description": "Use one edition-specific listId. Position indexes a name in that list, never a modern site or a verse number. All fields belong to that reading alone.",
+      "if": {
+        "anyOf": [
+          {
+            "properties": {
+              "devi": {
+                "type": "null"
+              }
+            }
+          },
+          {
+            "properties": {
+              "bhairava": {
+                "type": "null"
+              }
+            }
+          },
+          {
+            "properties": {
+              "associations": {
+                "maxItems": 0
+              }
+            }
+          }
+        ]
+      },
+      "then": {
+        "required": [
+          "gapNote"
+        ]
+      }
+    },
+    "identification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "siteId",
+        "basis",
+        "explanation",
+        "refs"
+      ],
+      "properties": {
+        "siteId": {
+          "$ref": "#/$defs/id"
+        },
+        "basis": {
+          "type": "string",
+          "enum": [
+            "textual-interpretation",
+            "local-tradition",
+            "scholarship",
+            "multiple"
+          ]
+        },
+        "explanation": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "refs": {
+          "$ref": "#/$defs/citations"
+        }
+      },
+      "description": "Explain who associates this site with the entry and why. Site coordinates alone cannot support the association."
+    },
+    "identifications": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "assessment",
+        "candidates"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "single",
+            "multiple",
+            "unresolved"
+          ]
+        },
+        "assessment": {
+          "$ref": "#/$defs/statement"
+        },
+        "candidates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identification"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      },
+      "oneOf": [
+        {
+          "properties": {
+            "status": {
+              "const": "single"
+            },
+            "candidates": {
+              "minItems": 1,
+              "maxItems": 1
+            }
+          }
+        },
+        {
+          "properties": {
+            "status": {
+              "const": "multiple"
+            },
+            "candidates": {
+              "minItems": 2
+            }
+          }
+        },
+        {
+          "properties": {
+            "status": {
+              "const": "unresolved"
+            },
+            "candidates": {
+              "maxItems": 0
+            }
+          }
+        }
+      ],
+      "description": "Counts documented associations in this atlas, never theological certainty. Omit unsupported candidate claims and explain remaining uncertainty in assessment."
+    },
+    "storyBlock": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "basis",
+        "text",
+        "refs"
+      ],
+      "properties": {
+        "basis": {
+          "type": "string",
+          "enum": [
+            "source-text",
+            "wider-tradition"
+          ]
+        },
+        "text": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "refs": {
+          "$ref": "#/$defs/citations"
+        }
+      },
+      "description": "A sourced paragraph. Do not extend a list entry into a narrative unless another source actually supplies one."
+    },
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "id",
+        "slug",
+        "name",
+        "aliases",
+        "reviewedOn",
+        "sources",
+        "recordType",
+        "kind",
+        "lead",
+        "readings",
+        "story",
+        "identifications"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "slug": {
+          "$ref": "#/$defs/id"
+        },
+        "name": {
+          "$ref": "#/$defs/name"
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/name"
+          },
+          "minItems": 0
+        },
+        "reviewedOn": {
+          "type": "string",
+          "format": "date"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "recordType": {
+          "const": "entry"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "jyotirlinga",
+            "shakti-peetha"
+          ]
+        },
+        "lead": {
+          "$ref": "#/$defs/statement"
+        },
+        "readings": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "$ref": "#/$defs/jyotirlingaReading"
+              },
+              {
+                "$ref": "#/$defs/peethaReading"
+              }
+            ]
+          },
+          "minItems": 1
+        },
+        "story": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/storyBlock"
+          },
+          "minItems": 0
+        },
+        "identifications": {
+          "$ref": "#/$defs/identifications"
+        }
+      },
+      "description": "One sacred name, independent of any physical site. First reading is the base edition. Additional lists can have their own order and associations. Empty story is valid for a terse textual notice.",
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "jyotirlinga"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "readings": {
+            "items": {
+              "$ref": "#/$defs/jyotirlingaReading"
+            }
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "readings": {
+            "items": {
+              "$ref": "#/$defs/peethaReading"
+            }
+          }
+        }
+      }
+    },
+    "location": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "precision",
+            "lat",
+            "lon",
+            "refs"
+          ],
+          "properties": {
+            "precision": {
+              "const": "site"
+            },
+            "lat": {
+              "type": "number",
+              "minimum": -90,
+              "maximum": 90
+            },
+            "lon": {
+              "type": "number",
+              "minimum": -180,
+              "maximum": 180
+            },
+            "refs": {
+              "$ref": "#/$defs/citations"
+            }
+          },
+          "description": "WGS84. Point for a verified physical site only. Do not infer a point from a town or a camera position."
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "precision",
+            "bounds",
+            "refs"
+          ],
+          "properties": {
+            "precision": {
+              "type": "string",
+              "enum": [
+                "locality",
+                "region"
+              ]
+            },
+            "bounds": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "west",
+                "south",
+                "east",
+                "north"
+              ],
+              "properties": {
+                "west": {
+                  "type": "number",
+                  "minimum": -180,
+                  "maximum": 180
+                },
+                "south": {
+                  "type": "number",
+                  "minimum": -90,
+                  "maximum": 90
+                },
+                "east": {
+                  "type": "number",
+                  "minimum": -180,
+                  "maximum": 180
+                },
+                "north": {
+                  "type": "number",
+                  "minimum": -90,
+                  "maximum": 90
+                }
+              }
+            },
+            "refs": {
+              "$ref": "#/$defs/citations"
+            }
+          },
+          "description": "WGS84 viewing extent, not a boundary. Use a label, not a shrine marker."
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "precision",
+            "reason"
+          ],
+          "properties": {
+            "precision": {
+              "const": "unmapped"
+            },
+            "reason": {
+              "$ref": "#/$defs/statement"
+            }
+          }
+        }
+      ]
+    },
+    "administration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "country",
+        "refs"
+      ],
+      "properties": {
+        "country": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "region": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "district": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "locality": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "nearestTown": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "refs": {
+          "$ref": "#/$defs/citations"
+        }
+      },
+      "description": "Use present-day geographic labels. Region may be a state, province, autonomous region or equivalent. Omit unsupported subdivisions."
+    },
+    "geography": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "landscape",
+        "waters",
+        "hills"
+      ],
+      "properties": {
+        "landscape": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/statement"
+          },
+          "minItems": 0
+        },
+        "waters": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/statement"
+          },
+          "minItems": 0
+        },
+        "hills": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/statement"
+          },
+          "minItems": 0
+        },
+        "elevation": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "metres",
+            "feature",
+            "refs"
+          ],
+          "properties": {
+            "metres": {
+              "type": "number"
+            },
+            "feature": {
+              "$ref": "#/$defs/bilingual"
+            },
+            "refs": {
+              "$ref": "#/$defs/citations"
+            }
+          }
+        }
+      }
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "when",
+        "precision",
+        "event",
+        "refs"
+      ],
+      "properties": {
+        "when": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "precision": {
+          "type": "string",
+          "enum": [
+            "year",
+            "range",
+            "century",
+            "approximate",
+            "undated"
+          ]
+        },
+        "event": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "refs": {
+          "$ref": "#/$defs/citations"
+        }
+      },
+      "description": "Chronological display order. Distinguish early attestation from later construction or restoration. If undated, say so."
+    },
+    "visit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "topic",
+        "text",
+        "checkedOn",
+        "reviewBy",
+        "refs"
+      ],
+      "properties": {
+        "topic": {
+          "type": "string",
+          "enum": [
+            "season",
+            "festival",
+            "approach",
+            "accessibility",
+            "access-rules",
+            "official-information"
+          ]
+        },
+        "text": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "officialUrl": {
+          "$ref": "#/$defs/url"
+        },
+        "checkedOn": {
+          "type": "string",
+          "format": "date"
+        },
+        "reviewBy": {
+          "type": "string",
+          "format": "date"
+        },
+        "refs": {
+          "$ref": "#/$defs/citations"
+        }
+      },
+      "description": "Omit a stale item after reviewBy. For access restrictions, check the current competent authority and link to it.",
+      "if": {
+        "properties": {
+          "topic": {
+            "enum": [
+              "access-rules",
+              "official-information"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "officialUrl"
+        ]
+      }
+    },
+    "photo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "subject",
+        "fileName",
+        "filePage",
+        "pageRevision",
+        "originalUrl",
+        "fileTimestamp",
+        "title",
+        "creators",
+        "creditLine",
+        "creditLinks",
+        "rightsBasis",
+        "licenseName",
+        "licenseUrl",
+        "changes",
+        "alt",
+        "caption",
+        "refs",
+        "checkedOn"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "subject": {
+          "type": "string",
+          "enum": [
+            "site",
+            "landscape",
+            "detail",
+            "historical"
+          ]
+        },
+        "fileName": {
+          "type": "string",
+          "pattern": "^File:.+"
+        },
+        "filePage": {
+          "type": "string",
+          "pattern": "^https://commons\\.wikimedia\\.org/wiki/File:.+"
+        },
+        "pageRevision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "originalUrl": {
+          "$ref": "#/$defs/url"
+        },
+        "fileTimestamp": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "creators": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "url": {
+                "$ref": "#/$defs/url"
+              }
+            }
+          },
+          "minItems": 1
+        },
+        "creditLine": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "creditLinks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/url"
+          },
+          "minItems": 0
+        },
+        "rightsBasis": {
+          "type": "string",
+          "enum": [
+            "CC0",
+            "PD",
+            "CC-BY",
+            "CC-BY-SA"
+          ]
+        },
+        "licenseName": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "licenseUrl": {
+          "$ref": "#/$defs/url"
+        },
+        "publicDomainBasis": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "changes": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "alt": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "caption": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "refs": {
+          "$ref": "#/$defs/citations"
+        },
+        "checkedOn": {
+          "type": "string",
+          "format": "date"
+        }
+      },
+      "description": "One verified Commons file. Preserve exact author credit and notices. For PD use licenseUrl for the supporting rights statement. Local renditions are derived at build time from id. License adapted BY-SA images under the same license.",
+      "if": {
+        "properties": {
+          "rightsBasis": {
+            "const": "PD"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "publicDomainBasis"
+        ]
+      }
+    },
+    "site": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "id",
+        "slug",
+        "name",
+        "aliases",
+        "reviewedOn",
+        "sources",
+        "recordType",
+        "administration",
+        "location",
+        "localTraditions",
+        "geography",
+        "history",
+        "visit",
+        "photos"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "slug": {
+          "$ref": "#/$defs/id"
+        },
+        "name": {
+          "$ref": "#/$defs/name"
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/name"
+          },
+          "minItems": 0
+        },
+        "reviewedOn": {
+          "type": "string",
+          "format": "date"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "recordType": {
+          "const": "site"
+        },
+        "administration": {
+          "$ref": "#/$defs/administration"
+        },
+        "location": {
+          "$ref": "#/$defs/location"
+        },
+        "localTraditions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/statement"
+          },
+          "minItems": 0
+        },
+        "geography": {
+          "$ref": "#/$defs/geography"
+        },
+        "history": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/event"
+          },
+          "minItems": 0
+        },
+        "visit": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/visit"
+          },
+          "minItems": 0
+        },
+        "photos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/photo"
+          },
+          "minItems": 0,
+          "maxItems": 3
+        }
+      },
+      "description": "A physical shrine or a geographical area, reusable across entries. Empty arrays mean no supported statements or media. Hide empty sections."
+    }
+  },
+  "$comment": "Build checks beyond JSON Schema: unique global record IDs and slugs, unique source IDs per file, all sourceId/siteId references resolve to the right type, no repeated candidate, no repeated listId in an entry, unique and continuous positions per published list, required base edition and verified verse ranges, fromVerse <= toVerse, real links, west < east and south < north, checkedOn <= reviewBy, hide expired visit items, approved image rights and source provenance. Render no point for non-site geometry. Do not rank candidate sites by array order."
+}

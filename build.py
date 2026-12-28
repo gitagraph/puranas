@@ -152,7 +152,8 @@ def katha_pages(idx, urls):
             svg = f'<svg viewBox="0 0 200 120" fill="currentColor" aria-hidden="true">{st["art"]}</svg>'
             body = (f'<div class="crumb"><a href="../">{"शिव पुराण की कथाएँ" if lang == "hi" else "Stories of the Shiv Purana"}</a><span>{n_ch} {L["ch"]}</span></div>'
                     f'<div class="khero" style="--c:{st["color"]}">{svg}</div><p class="eyebrow">{e(L["name"])}</p><h1>{e(t)}</h1><p class="lede">{e(T(st, "intro", lang))}</p>'
-                    f'<p class="label">{"इस कथा के अध्याय, श्लोक दर श्लोक" if lang == "hi" else "The chapters that tell it, shloka by shloka"}</p><div class="toc">{items}</div>')
+                    + (f'<p><a class="pill" href="{"../../../" if lang == "hi" else "../../../../"}tirth/">{"मानचित्र पर देखें →" if lang == "hi" else "See them on the map →"}</a></p>' if st["slug"] == "12-jyotirlinga" else "")
+                    + f'<p class="label">{"इस कथा के अध्याय, श्लोक दर श्लोक" if lang == "hi" else "The chapters that tell it, shloka by shloka"}</p><div class="toc">{items}</div>')
             title = (f"{t}: शिव पुराण से ({alt}) | संस्कृत श्लोक और हिंदी अर्थ" if lang == "hi"
                      else f"{t} in the Shiv Purana ({alt}) | Sanskrit with English meaning")
             (ROOT / sp).mkdir(parents=True, exist_ok=True)
@@ -193,7 +194,8 @@ def main():
             toc += f'<p class="label">{head}</p><div class="toc">{rows}</div>'
         body = (f'<p class="eyebrow">{L["eyebrow"]}</p><h1>{e(T(idx, "title", lang))}</h1><p class="lede">{e(T(idx, "about", lang))}</p>'
                 f'<a class="pill" id="cont" data-cont="{L["cont"]} →" href="{first}">{L["start"]} →</a>'
-                f' <a class="pill ghost" href="{P}/katha/">{"प्रमुख कथाएँ" if lang == "hi" else "The great stories"} →</a>' + toc)
+                f' <a class="pill ghost" href="{P}/katha/">{"प्रमुख कथाएँ" if lang == "hi" else "The great stories"} →</a>'
+                f' <a class="pill ghost" href="{"" if lang == "hi" else "../"}tirth/">{"१२ ज्योतिर्लिंग का मानचित्र" if lang == "hi" else "Map of the 12 Jyotirlingas"} →</a>' + toc)
         # old links were #/shiv/<khanda>/<n>: send them to the new page
         body += "<script>(function(){var m=location.hash.match(/^#\\/shiv\\/(\\w+)\\/(\\d+)/),s=" + json.dumps({k: v[0] for k, v in KH.items()}) + ";if(m&&s[m[1]])location.replace('" + P + "/'+s[m[1]]+'/'+m[2]+'/')})()</script>"
         home_rel = rel(lang)
@@ -259,6 +261,7 @@ def main():
                 urls.append(cp)
                 n_ch += 1
     katha_pages(idx, urls)
+    urls.append("tirth/")
     today = time.strftime("%Y-%m-%d")
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                       + "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")

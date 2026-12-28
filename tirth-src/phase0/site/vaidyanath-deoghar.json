@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "recordType": "site",
+  "id": "vaidyanath-deoghar",
+  "slug": "vaidyanath-deoghar",
+  "name": {
+    "text": {
+      "hi": "बाबा बैद्यनाथ धाम, देवघर",
+      "en": "Baba Baidyanath Dham, Deoghar"
+    },
+    "refs": [
+      {
+        "sourceId": "de",
+        "locator": "Baba Baidyanath Dham Temple, introduction"
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "बाबाधाम",
+        "en": "Babadham"
+      },
+      "refs": [
+        {
+          "sourceId": "dh",
+          "locator": "How Deoghar Was Named"
+        }
+      ]
+    }
+  ],
+  "administration": {
+    "country": {
+      "hi": "भारत",
+      "en": "India"
+    },
+    "region": {
+      "hi": "झारखंड",
+      "en": "Jharkhand"
+    },
+    "district": {
+      "hi": "देवघर",
+      "en": "Deoghar"
+    },
+    "locality": {
+      "hi": "देवघर",
+      "en": "Deoghar"
+    },
+    "refs": [
+      {
+        "sourceId": "dh",
+        "locator": "History, opening paragraph"
+      }
+    ]
+  },
+  "location": {
+    "precision": "site",
+    "lat": 24.4927,
+    "lon": 86.6999,
+    "refs": [
+      {
+        "sourceId": "dmapp",
+        "locator": "OSM way 154382123 (24.49273, 86.69991)"
+      }
+    ]
+  },
+  "localTraditions": [
+    {
+      "text": {
+        "hi": "सावन में काँवड़िए सुल्तानगंज में गंगा से जल भरते हैं। कंधे पर काँवड़ रखकर वे “बोल बम” कहते हुए पैदल देवघर आते हैं। यहाँ शिवगंगा में स्नान करके वे बाबा बैद्यनाथ को जल चढ़ाते हैं।",
+        "en": "In Shravan, pilgrims fill vessels with Ganga water at Sultanganj. They carry them on shoulder poles called kanwars, calling out “Bol Bam” as they walk to Deoghar. After bathing in the Shivaganga, they offer the water to Baba Baidyanath."
+      },
+      "refs": [
+        {
+          "sourceId": "dm",
+          "locator": "Shrawan pilgrimage and Shivaganga"
+        }
+      ]
+    }
+  ],
+  "geography": {
+    "landscape": [
+      {
+        "text": {
+          "hi": "देवघर झारखंड के संथाल परगना में है। यहाँ शहर और तीर्थ, दोनों के लिए लोग बाबाधाम नाम भी इस्तेमाल करते हैं।",
+          "en": "Deoghar lies in Jharkhand’s Santhal Parganas. The name Babadham is used for both the pilgrimage centre and the town."
+        },
+        "refs": [
+          {
+            "sourceId": "dh",
+            "locator": "History and How Deoghar Was Named"
+          },
+          {
+            "sourceId": "dm",
+            "locator": "Shrawan pilgrimage and Shivaganga"
+          }
+        ]
+      }
+    ],
+    "waters": [
+      {
+        "text": {
+          "hi": "सुल्तानगंज में गंगा उत्तर की ओर बहती है। वहीं से काँवड़ यात्रा शुरू होती है। देवघर पहुँचकर यात्री जिस जलाशय में स्नान करते हैं, उसका नाम शिवगंगा है।",
+          "en": "At Sultanganj, where the walk begins, the Ganga flows north. The bathing pool at the Deoghar end of the pilgrimage is called Shivaganga."
+        },
+        "refs": [
+          {
+            "sourceId": "dm",
+            "locator": "Shrawan pilgrimage and Shivaganga"
+          }
+        ]
+      }
+    ],
+    "hills": []
+  },
+  "history": [
+    {
+      "when": {
+        "hi": "1596",
+        "en": "1596"
+      },
+      "precision": "year",
+      "event": {
+        "hi": "देवघर के ज़िला इतिहास में मंदिर के सामने के कुछ हिस्सों का निर्माण पूरन मल से जोड़ा गया है। मूल मंदिर किसने बनवाया, इसका पता नहीं है।",
+        "en": "The district history attributes parts of the temple front to Puran Mal. It leaves the builder of the original shrine unidentified."
+      },
+      "refs": [
+        {
+          "sourceId": "dh",
+          "locator": "How Deoghar Was Named, Puran Mal"
+        }
+      ]
+    }
+  ],
+  "visit": [
+    {
+      "topic": "festival",
+      "text": {
+        "hi": "सावन के मेले में बड़ी संख्या में काँवड़िए आते हैं। यात्रा की योजना बनाते समय इस भीड़ का ध्यान रखें।",
+        "en": "The Shravan fair draws large crowds of pilgrims. Allow for the crowds if visiting that month."
+      },
+      "officialUrl": "https://deoghar.nic.in/shrawani-mela/",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "dm",
+          "locator": "Shrawan crowds"
+        }
+      ]
+    },
+    {
+      "topic": "approach",
+      "text": {
+        "hi": "रेल यात्रा के लिए देवघर, बैद्यनाथधाम और जसीडीह, तीनों स्टेशनों के विकल्प देख सकते हैं।",
+        "en": "For rail connections, check Deoghar, Baidyanathdham and Jasidih."
+      },
+      "officialUrl": "https://deoghar.nic.in/tourist-place/baidyanath-temple/",
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "de",
+          "locator": "How to Reach, By Train"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "d2",
+      "subject": "site",
+      "fileName": "File:Baidyanath Dham Deoghar.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Baidyanath_Dham_Deoghar.jpg",
+      "pageRevision": 815388563,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Baidyanath_Dham_Deoghar.jpg",
+      "fileTimestamp": "2011-12-18T17:35:00Z",
+      "title": "Baidyanath Dham Deoghar.jpg",
+      "rightsBasis": "CC-BY-SA",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "creators": [
+        {
+          "name": "Shivsh0336",
+          "url": "https://hi.wikipedia.org/wiki/User:Shivsh0336"
+        }
+      ],
+      "creditLine": "Baidyanath Dham Deoghar.jpg — Shivsh0336 at hi.wikipedia, Wikimedia Commons, CC BY-SA 3.0",
+      "creditLinks": [
+        "https://commons.wikimedia.org/wiki/File:Baidyanath_Dham_Deoghar.jpg",
+        "https://creativecommons.org/licenses/by-sa/3.0/",
+        "https://hi.wikipedia.org/wiki/User:Shivsh0336"
+      ],
+      "changes": {
+        "hi": "मूल फ़ाइल में कोई बदलाव नहीं।",
+        "en": "Original file unchanged."
+      },
+      "alt": {
+        "hi": "रात की रोशनी में सफ़ेद शिखर और मंदिर के पास खड़े श्रद्धालु।",
+        "en": "The white tower lit at night, with visitors beside the shrine."
+      },
+      "caption": {
+        "hi": "रात में देवघर का बैद्यनाथ मंदिर।",
+        "en": "Baidyanath Temple in Deoghar at night."
+      },
+      "refs": [
+        {
+          "sourceId": "d2",
+          "locator": "Summary, Licensing and current file history (UTC, minute precision)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "d76",
+      "subject": "landscape",
+      "fileName": "File:Sacred Pond - Baidyanath Dham Temple Complex - Deoghar.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Sacred_Pond_-_Baidyanath_Dham_Temple_Complex_-_Deoghar.jpg",
+      "pageRevision": 1184268703,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Sacred_Pond_-_Baidyanath_Dham_Temple_Complex_-_Deoghar.jpg",
+      "fileTimestamp": "2011-12-18T17:34:00Z",
+      "title": "Sacred Pond - Baidyanath Dham Temple Complex - Deoghar.jpg",
+      "rightsBasis": "CC-BY-SA",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "creators": [
+        {
+          "name": "Shivsh0336",
+          "url": "https://hi.wikipedia.org/wiki/User:Shivsh0336"
+        }
+      ],
+      "creditLine": "Sacred Pond - Baidyanath Dham Temple Complex - Deoghar.jpg — Shivsh0336 at hi.wikipedia, Wikimedia Commons, CC BY-SA 3.0",
+      "creditLinks": [
+        "https://commons.wikimedia.org/wiki/File:Sacred_Pond_-_Baidyanath_Dham_Temple_Complex_-_Deoghar.jpg",
+        "https://creativecommons.org/licenses/by-sa/3.0/",
+        "https://hi.wikipedia.org/wiki/User:Shivsh0336"
+      ],
+      "changes": {
+        "hi": "मूल फ़ाइल में कोई बदलाव नहीं।",
+        "en": "Original file unchanged."
+      },
+      "alt": {
+        "hi": "जलाशय के किनारे सीढ़ियाँ और पानी में पड़ती रोशनी।",
+        "en": "Steps beside the pool, with light reflected on the water."
+      },
+      "caption": {
+        "hi": "बैद्यनाथ धाम का पवित्र सरोवर।",
+        "en": "The sacred pool at Baidyanath Dham."
+      },
+      "refs": [
+        {
+          "sourceId": "d76",
+          "locator": "Summary, Licensing and current file history (UTC, minute precision)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    }
+  ],
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "de",
+      "kind": "government",
+      "title": "Baba Baidyanath Dham Temple",
+      "creatorOrPublisher": "Deoghar District",
+      "url": "https://deoghar.nic.in/tourist-place/baidyanath-temple/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "dh",
+      "kind": "government",
+      "title": "History",
+      "creatorOrPublisher": "Deoghar District",
+      "url": "https://deoghar.nic.in/history/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "dmapp",
+      "kind": "cartography",
+      "title": "Baidyanath Temple",
+      "creatorOrPublisher": "© OpenStreetMap contributors via Mapcarta",
+      "url": "https://mapcarta.com/14901236",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "dm",
+      "kind": "government",
+      "title": "Shrawani Mela",
+      "creatorOrPublisher": "Deoghar District",
+      "url": "https://deoghar.nic.in/shrawani-mela/",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "d2",
+      "kind": "other",
+      "title": "File:Baidyanath Dham Deoghar.jpg",
+      "creatorOrPublisher": "Shivsh0336",
+      "url": "https://commons.wikimedia.org/wiki/File:Baidyanath_Dham_Deoghar.jpg",
+      "edition": "Commons oldid 815388563",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "d76",
+      "kind": "other",
+      "title": "File:Sacred Pond - Baidyanath Dham Temple Complex - Deoghar.jpg",
+      "creatorOrPublisher": "Shivsh0336",
+      "url": "https://commons.wikimedia.org/wiki/File:Sacred_Pond_-_Baidyanath_Dham_Temple_Complex_-_Deoghar.jpg",
+      "edition": "Commons oldid 1184268703",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

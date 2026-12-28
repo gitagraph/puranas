@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 1,
+  "recordType": "site",
+  "id": "hinglaj-mata",
+  "slug": "hinglaj-mata",
+  "name": {
+    "text": {
+      "hi": "हिंगलाज माता मंदिर",
+      "en": "Hinglaj Mata Temple"
+    },
+    "refs": [
+      {
+        "sourceId": "pk",
+        "locator": "Description and District"
+      },
+      {
+        "sourceId": "un",
+        "locator": "Description, cave and worship"
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "text": {
+        "hi": "नानी मंदिर",
+        "en": "Nani Mandir"
+      },
+      "refs": [
+        {
+          "sourceId": "pk",
+          "locator": "Description and District"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "हिंगुला देवी",
+        "en": "Hingula Devi"
+      },
+      "refs": [
+        {
+          "sourceId": "pk",
+          "locator": "Description and District"
+        }
+      ]
+    }
+  ],
+  "administration": {
+    "country": {
+      "hi": "पाकिस्तान",
+      "en": "Pakistan"
+    },
+    "region": {
+      "hi": "बलूचिस्तान",
+      "en": "Balochistan"
+    },
+    "district": {
+      "hi": "लासबेला",
+      "en": "Lasbela"
+    },
+    "locality": {
+      "hi": "हिंगलाज",
+      "en": "Hinglaj"
+    },
+    "refs": [
+      {
+        "sourceId": "pk",
+        "locator": "Description and District"
+      }
+    ]
+  },
+  "location": {
+    "precision": "site",
+    "lat": 25.5139,
+    "lon": 65.5153,
+    "refs": [
+      {
+        "sourceId": "pk",
+        "locator": "Site 9186, Latitude and Longitude (25.513889, 65.515278)"
+      }
+    ]
+  },
+  "localTraditions": [
+    {
+      "text": {
+        "hi": "आसपास के मुस्लिम समुदाय के लोग भी इस स्थान को मानते हैं और इसे नानी मंदिर कहते हैं।",
+        "en": "Local Muslims also revere the shrine and call it Nani Mandir."
+      },
+      "refs": [
+        {
+          "sourceId": "un",
+          "locator": "Description, cave and worship"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "कई यात्री गुफा तक जाने से पहले मिट्टी के ज्वालामुखी पर चढ़ते हैं। ऊपर पहुँचकर वे नारियल और गुलाब की पंखुड़ियाँ चढ़ाते हैं और माता के दर्शन की अनुमति माँगते हैं।",
+        "en": "Many pilgrims first climb a mud volcano. At the top they offer coconuts and rose petals, asking permission to visit the Goddess in her cave."
+      },
+      "refs": [
+        {
+          "sourceId": "ap",
+          "locator": "Opening account of the ascent"
+        }
+      ]
+    }
+  ],
+  "geography": {
+    "landscape": [
+      {
+        "text": {
+          "hi": "मकरान तट के हिंगोल नेशनल पार्क में ऊँची चट्टानों के बीच गहरी खाइयाँ और प्राकृतिक गुफाएँ हैं। इन्हीं में से एक गुफा में माता का स्थान है।",
+          "en": "On the Makran coast, steep cliffs enclose gullies and natural caves in Hingol National Park. One of these caves holds the shrine."
+        },
+        "refs": [
+          {
+            "sourceId": "un",
+            "locator": "Description, geography and stream"
+          }
+        ]
+      }
+    ],
+    "waters": [
+      {
+        "text": {
+          "hi": "गुफा के पास से एक छोटी धारा हिंगोल नदी तक जाती है। आगे चलकर हिंगोल अरब सागर में मिलती है।",
+          "en": "A stream beside the cave feeds the Hingol River. Farther downstream, the river meets the Arabian Sea."
+        },
+        "refs": [
+          {
+            "sourceId": "un",
+            "locator": "Description, geography and stream"
+          }
+        ]
+      }
+    ],
+    "hills": []
+  },
+  "history": [
+    {
+      "when": {
+        "hi": "1980 के दशक के मध्य में",
+        "en": "Mid-1980s"
+      },
+      "precision": "approximate",
+      "event": {
+        "hi": "हिंगलाज की तीर्थ-परंपरा पुरानी है। शोधकर्ता युर्गेन शाफ़लेख़नर के अनुसार आज के सालाना उत्सव की शुरुआत इस दौर में हुई।",
+        "en": "Pilgrimage to Hinglaj has a long history. Researcher Jürgen Schaflechner dates the start of the annual festival in its present form to this period."
+      },
+      "refs": [
+        {
+          "sourceId": "hs",
+          "locator": "Abstract"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hi": "मकरान कोस्टल हाईवे बनने के बाद",
+        "en": "After the Makran Coastal Highway opened"
+      },
+      "precision": "undated",
+      "event": {
+        "hi": "नई सड़क ने दूर बसे इस तीर्थ तक पाकिस्तान के शहरों से पहुँचना आसान कर दिया।",
+        "en": "The new road made it easier for pilgrims from Pakistan’s cities to reach the remote shrine."
+      },
+      "refs": [
+        {
+          "sourceId": "hs",
+          "locator": "Abstract"
+        }
+      ]
+    }
+  ],
+  "visit": [
+    {
+      "topic": "festival",
+      "text": {
+        "hi": "अप्रैल में हिंगलाज यात्रा के लिए श्रद्धालु इकट्ठा होते हैं।",
+        "en": "Pilgrims gather in April for the Hinglaj Yatra."
+      },
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "un",
+          "locator": "Description, April pilgrimage"
+        }
+      ]
+    },
+    {
+      "topic": "approach",
+      "text": {
+        "hi": "कराची और हैदराबाद से तीर्थयात्रियों की बसें मकरान कोस्टल हाईवे से जाती हैं।",
+        "en": "Pilgrimage buses from Karachi and Hyderabad in Pakistan use the Makran Coastal Highway."
+      },
+      "checkedOn": "2026-12-28",
+      "reviewBy": "2027-12-28",
+      "refs": [
+        {
+          "sourceId": "ap",
+          "locator": "Buses and Makran Coastal Highway"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "h4",
+      "subject": "site",
+      "fileName": "File:Nani ki Mandir.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Nani_ki_Mandir.jpg",
+      "pageRevision": 1275488278,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/Nani_ki_Mandir.jpg",
+      "fileTimestamp": "2011-11-06T21:33:00Z",
+      "title": "Nani ki Mandir.jpg",
+      "rightsBasis": "CC-BY-SA",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "creators": [
+        {
+          "name": "Bilal Mirza",
+          "url": "https://en.wikipedia.org/wiki/User:Billmirza"
+        }
+      ],
+      "creditLine": "Nani ki Mandir.jpg — Bilal Mirza (Billmirza at en.wikipedia), Wikimedia Commons, CC BY-SA 3.0",
+      "creditLinks": [
+        "https://commons.wikimedia.org/wiki/File:Nani_ki_Mandir.jpg",
+        "https://creativecommons.org/licenses/by-sa/3.0/",
+        "https://en.wikipedia.org/wiki/User:Billmirza"
+      ],
+      "changes": {
+        "hi": "मूल फ़ाइल में कोई बदलाव नहीं।",
+        "en": "Original file unchanged."
+      },
+      "alt": {
+        "hi": "चट्टान की छत के नीचे सीढ़ियों के ऊपर छोटा-सा पूजा स्थल और केसरिया ध्वज।",
+        "en": "Steps lead to a small shrine and saffron flags beneath an overhanging rock face."
+      },
+      "caption": {
+        "hi": "हिंगलाज की गुफा में नानी मंदिर।",
+        "en": "Nani Mandir in the cave at Hinglaj."
+      },
+      "refs": [
+        {
+          "sourceId": "h4",
+          "locator": "Summary, Licensing and current file history (UTC, minute precision)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "h1",
+      "subject": "landscape",
+      "fileName": "File:Nani Mandir Hinglaj Mata.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Nani_Mandir_Hinglaj_Mata.jpg",
+      "pageRevision": 1228490778,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Nani_Mandir_Hinglaj_Mata.jpg",
+      "fileTimestamp": "2021-10-26T06:04:00Z",
+      "title": "Nani Mandir Hinglaj Mata.jpg",
+      "rightsBasis": "CC-BY-SA",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "creators": [
+        {
+          "name": "Mhtoori"
+        }
+      ],
+      "creditLine": "Nani Mandir Hinglaj Mata.jpg — Mhtoori, Wikimedia Commons, CC BY-SA 4.0",
+      "creditLinks": [
+        "https://commons.wikimedia.org/wiki/File:Nani_Mandir_Hinglaj_Mata.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "changes": {
+        "hi": "मूल फ़ाइल में कोई बदलाव नहीं।",
+        "en": "Original file unchanged."
+      },
+      "alt": {
+        "hi": "पथरीली धारा, किनारे खजूर के पेड़ और झंडियों से घिरा रास्ता।",
+        "en": "A rocky stream beside palms and a path lined with flags."
+      },
+      "caption": {
+        "hi": "हिंगलाज माता मंदिर के पास का दृश्य।",
+        "en": "The landscape beside Hinglaj Mata Temple."
+      },
+      "refs": [
+        {
+          "sourceId": "h1",
+          "locator": "Summary, Licensing and current file history (UTC, minute precision)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    }
+  ],
+  "reviewedOn": "2026-12-28",
+  "sources": [
+    {
+      "id": "pk",
+      "kind": "government",
+      "title": "Hinglaj Mandir/ Nani Mandir",
+      "creatorOrPublisher": "Department of Archaeology and Museums, Pakistan",
+      "url": "https://doam.gov.pk/public/sites/9186",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "un",
+      "kind": "government",
+      "title": "Hingol Cultural Landscape",
+      "creatorOrPublisher": "Directorate General of Archaeology, Pakistan, via UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/tentativelists/6109",
+      "published": "2016-04-12",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "ap",
+      "kind": "other",
+      "title": "A Hindu festival in southwestern Pakistan brings a mountainous region to life",
+      "creatorOrPublisher": "Associated Press",
+      "url": "https://apnews.com/article/bbebc541b403875a15c675bab353821c",
+      "published": "2024-04-28",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "hs",
+      "kind": "scholarship",
+      "title": "Hinglaj Devi: Identity, Change, and Solidification at a Hindu Temple in Pakistan",
+      "creatorOrPublisher": "Jürgen Schaflechner",
+      "url": "https://academic.oup.com/book/5901",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "h4",
+      "kind": "other",
+      "title": "File:Nani ki Mandir.jpg",
+      "creatorOrPublisher": "Bilal Mirza",
+      "url": "https://commons.wikimedia.org/wiki/File:Nani_ki_Mandir.jpg",
+      "edition": "Commons oldid 1275488278",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "h1",
+      "kind": "other",
+      "title": "File:Nani Mandir Hinglaj Mata.jpg",
+      "creatorOrPublisher": "Mhtoori",
+      "url": "https://commons.wikimedia.org/wiki/File:Nani_Mandir_Hinglaj_Mata.jpg",
+      "edition": "Commons oldid 1228490778",
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}

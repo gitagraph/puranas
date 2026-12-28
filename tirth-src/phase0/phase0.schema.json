@@ -1,0 +1,194 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Gitagraph Phase 0 · entry, site, article or verse",
+  "description": "Use the adjacent unmodified gitagraph-tirth.schema.json for the two original types and shared definitions. An article uses body paragraphs. A verse record is a three-verse journey with 12 ordered stops. highlightSa is a literal substring of the original verse, including when sandhi joins two names.",
+  "oneOf": [
+    {
+      "$ref": "gitagraph-tirth.schema.json"
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "recordType",
+        "schemaVersion",
+        "id",
+        "slug",
+        "name",
+        "aliases",
+        "reviewedOn",
+        "sources",
+        "body"
+      ],
+      "properties": {
+        "recordType": {
+          "const": "article"
+        },
+        "schemaVersion": {
+          "const": 1
+        },
+        "id": {
+          "$ref": "gitagraph-tirth.schema.json#/$defs/id"
+        },
+        "slug": {
+          "$ref": "gitagraph-tirth.schema.json#/$defs/id"
+        },
+        "name": {
+          "$ref": "gitagraph-tirth.schema.json#/$defs/name"
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "$ref": "gitagraph-tirth.schema.json#/$defs/name"
+          },
+          "minItems": 0
+        },
+        "reviewedOn": {
+          "type": "string",
+          "format": "date"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "gitagraph-tirth.schema.json#/$defs/source"
+          },
+          "minItems": 1
+        },
+        "body": {
+          "type": "array",
+          "items": {
+            "$ref": "gitagraph-tirth.schema.json#/$defs/storyBlock"
+          },
+          "minItems": 1
+        }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "recordType",
+        "schemaVersion",
+        "id",
+        "slug",
+        "name",
+        "aliases",
+        "reviewedOn",
+        "sources",
+        "verses",
+        "readingOrder"
+      ],
+      "properties": {
+        "recordType": {
+          "const": "verse"
+        },
+        "schemaVersion": {
+          "const": 1
+        },
+        "id": {
+          "$ref": "gitagraph-tirth.schema.json#/$defs/id"
+        },
+        "slug": {
+          "$ref": "gitagraph-tirth.schema.json#/$defs/id"
+        },
+        "name": {
+          "$ref": "gitagraph-tirth.schema.json#/$defs/name"
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "$ref": "gitagraph-tirth.schema.json#/$defs/name"
+          },
+          "minItems": 0
+        },
+        "reviewedOn": {
+          "type": "string",
+          "format": "date"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "gitagraph-tirth.schema.json#/$defs/source"
+          },
+          "minItems": 1
+        },
+        "verses": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "n",
+              "sa",
+              "refs"
+            ],
+            "properties": {
+              "n": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "sa": {
+                "type": "string",
+                "minLength": 1
+              },
+              "refs": {
+                "$ref": "gitagraph-tirth.schema.json#/$defs/citations"
+              }
+            }
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "readingOrder": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "position",
+              "entryId",
+              "label",
+              "verse",
+              "highlightSa",
+              "chapters",
+              "refs"
+            ],
+            "properties": {
+              "position": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "entryId": {
+                "$ref": "gitagraph-tirth.schema.json#/$defs/id"
+              },
+              "label": {
+                "$ref": "gitagraph-tirth.schema.json#/$defs/bilingual"
+              },
+              "verse": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "highlightSa": {
+                "type": "string",
+                "minLength": 1
+              },
+              "chapters": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "minItems": 1
+              },
+              "refs": {
+                "$ref": "gitagraph-tirth.schema.json#/$defs/citations"
+              }
+            }
+          },
+          "minItems": 12,
+          "maxItems": 12
+        }
+      }
+    }
+  ]
+}
