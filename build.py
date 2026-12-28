@@ -136,6 +136,18 @@ def note_html(n, lang):
     return f'<aside class="note"><div class="tag">{UI[lang]["tag"].get(n.get("tag"), "")}</div><b>{e(T(n, "title", lang))}</b>{e(T(n, "text", lang))}{link}</aside>'
 
 
+# home page order of the story cards: the most-searched first, then the rest in katha.json order
+HOME_FIRST = ["ganesh-janm", "shiv-parvati-vivah", "12-jyotirlinga", "daksha-yagya-sati-dahan", "shivratri-vrat-katha"]
+# the 12 Jyotirlingas as dots at their real positions (from the map page), for the map card
+MAP_DOTS = ("<svg viewBox=\"0 0 100 100\" fill=\"currentColor\" aria-hidden=\"true\">" + "".join(f'<circle cx="{x}" cy="{y}" r="3.6"/>' for x, y in [
+    (21, 45), (54, 67), (42, 36), (43, 40), (55, 5), (33, 53), (70, 28), (33, 50), (84, 31), (16, 39), (55, 95), (39, 50)]) + "</svg>")
+
+
+def kcard(st, lang, href):
+    svg = f'<svg viewBox="0 0 200 120" fill="currentColor" aria-hidden="true">{st["art"]}</svg>'
+    return f'<a class="kcard" href="{href}" style="--c:{st["color"]}"><span class="kart">{svg}</span><b>{e(T(st, "title", lang))}</b></a>'
+
+
 def katha_pages(idx, urls):
     """Famous stories (katha.json): one page per story naming it as people search for it, with the chapters that
     tell it, plus an index of all the stories. Hindi at shiv-purana/katha/<slug>/, English under en/ (28 Dec 2026)."""
@@ -169,7 +181,7 @@ def katha_pages(idx, urls):
             (ROOT / sp / "index.html").write_text(page(lang, sp, rel(oth, P, "katha", st["slug"]), title, clip(T(st, "intro", lang), 158), body,
                                                        [(L["name"], home_rel), ("कथाएँ" if lang == "hi" else "Stories", ip), (t, sp)]), encoding="utf-8")
             urls.append(sp)
-            rows += f'<a class="kcard" href="{st["slug"]}/" style="--c:{st["color"]}"><span class="kart">{svg}</span><b>{e(t)}</b></a>'
+            rows += kcard(st, lang, f'{st["slug"]}/')
         body = (f'<div class="crumb"><a href="../../">{e(L["home"])}</a><span>{len(K)}</span></div><p class="eyebrow">{e(L["name"])}</p>'
                 f'<h1>{"शिव पुराण की प्रमुख कथाएँ" if lang == "hi" else "The great stories of the Shiv Purana"}</h1><p class="lede">{"हर कथा के साथ वे अध्याय जिनमें वह कही गई है, श्लोक दर श्लोक।" if lang == "hi" else "Each story with the chapters that tell it, shloka by shloka."}</p><div class="kgrid">{rows}</div>')
         title = ("शिव पुराण की प्रमुख कथाएँ: गणेश जन्म, 12 ज्योतिर्लिंग और भी | मूल श्लोक और हिंदी अर्थ" if lang == "hi"
@@ -184,27 +196,31 @@ def katha_pages(idx, urls):
 def main():
     idx = json.loads((ROOT / "shiv-index.json").read_text(encoding="utf-8"))
     urls, n_ch = [], 0
+    stories = json.loads((ROOT / "katha.json").read_text(encoding="utf-8"))["stories"]
+    assert set(HOME_FIRST) <= {st["slug"] for st in stories}
+    stories.sort(key=lambda st: HOME_FIRST.index(st["slug"]) if st["slug"] in HOME_FIRST else len(HOME_FIRST))
     for lang in ("hi", "en"):
         L, oth = UI[lang], ("en" if lang == "hi" else "hi")
-        # home
-        toc = ""
-        first = None
+        # home: the stories first, then the map, then the full text as one row per khanda (28 Dec)
+        cards = "".join(kcard(st, lang, f'{P}/katha/{st["slug"]}/') for st in stories)
+        rows, first = "", None
         for k in idx["khandas"]:
             slug = KH[k["id"]][0]
-            rows = ""
-            for c in k["chapters"]:
-                lab = f'<span class="num">{c["n"]}</span><span class="t">{e(c.get("sa") or L["ch"] + " " + str(c["n"]))}</span>'
-                if c.get("ready"):
-                    first = first or f"{P}/{slug}/{c['n']}/"
-                    rows += f'<a href="{P}/{slug}/{c["n"]}/">{lab}<span></span><small>{e(T(c, "title", lang))}</small></a>'
-                else:
-                    rows += f'<a class="soon">{lab}<span class="badge">{L["soon"]}</span><small>{e(T(c, "title", lang))}</small></a>'
-            head = f'<a href="{P}/{slug}/">{e(T(k, "title", lang))}</a>' if any(c.get("ready") for c in k["chapters"]) else e(T(k, "title", lang))
-            toc += f'<p class="label">{head}</p><div class="toc">{rows}</div>'
+            ready = [c for c in k["chapters"] if c.get("ready")]
+            if not ready:
+                continue
+            first = first or f"{P}/{slug}/{ready[0]['n']}/"
+            rows += (f'<a href="{P}/{slug}/"><b>{e(T(k, "title", lang))}</b><small>{len(ready)} {"अध्याय" if lang == "hi" else "chapters"}</small>'
+                     f'<span class="go">{"पढ़ें" if lang == "hi" else "Read"} →</span></a>')
+        tirth = ("" if lang == "hi" else "../") + "tirth/"
+        map_t = "१२ ज्योतिर्लिंग का मानचित्र" if lang == "hi" else "Map of the 12 Jyotirlingas"
         body = (f'<p class="eyebrow">{L["eyebrow"]}</p><h1>{e(T(idx, "title", lang))}</h1><p class="lede">{e(T(idx, "about", lang))}</p>'
-                f'<a class="pill" id="cont" data-cont="{L["cont"]} →" href="{first}">{L["start"]} →</a>'
-                f' <a class="pill ghost" href="{P}/katha/">{"प्रमुख कथाएँ" if lang == "hi" else "The great stories"} →</a>'
-                f' <a class="pill ghost" href="{"" if lang == "hi" else "../"}tirth/">{"१२ ज्योतिर्लिंग का मानचित्र" if lang == "hi" else "Map of the 12 Jyotirlingas"} →</a>' + toc)
+                f'<div class="pills"><a class="pill" id="cont" data-cont="{L["cont"]} →" href="{first}">{L["start"]} →</a>'
+                f'<a class="pill ghost" href="{P}/katha/">{"प्रमुख कथाएँ" if lang == "hi" else "The great stories"} →</a>'
+                f'<a class="pill ghost" href="{tirth}">{map_t} →</a></div>'
+                f'<div class="kgrid">{cards}</div>'
+                f'<a class="mapcard" href="{tirth}">{MAP_DOTS}<b>{map_t}</b><span class="go">→</span></a>'
+                f'<h2 class="label">{L["all"]}</h2><div class="khandas">{rows}</div>')
         # old links were #/shiv/<khanda>/<n>: send them to the new page
         body += "<script>(function(){var m=location.hash.match(/^#\\/shiv\\/(\\w+)\\/(\\d+)/),s=" + json.dumps({k: v[0] for k, v in KH.items()}) + ";if(m&&s[m[1]])location.replace('" + P + "/'+s[m[1]]+'/'+m[2]+'/')})()</script>"
         home_rel = rel(lang)

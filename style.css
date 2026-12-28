@@ -101,4 +101,13 @@ html[lang=hi] .note .tag{text-transform:none;letter-spacing:0;font-size:13px}
 .kcard .kart{display:block;background:var(--c);color:#fff;border-radius:14px;padding:10px 12px 4px;box-shadow:0 6px 18px rgb(0 0 0 / .08)}
 .kcard .kart svg{display:block;width:100%}
 .kcard b{font:600 15.5px/1.35 var(--ui)}
-.pill.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink);margin-left:6px}
+.pill.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+/* home (28 Dec): buttons in one wrapping row, map card, one compact row per khanda */
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.mapcard{display:flex;align-items:center;gap:16px;margin-top:28px;padding:14px 20px;border-radius:14px;background:#0b5c60;color:#fff}
+.mapcard svg{width:72px;height:72px;flex:none}
+.mapcard b{flex:1;font:600 18px/1.35 var(--ui)}
+.khandas a{display:grid;grid-template-columns:1fr auto auto;gap:14px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line);color:var(--ink)}
+.khandas b{font:600 16px/1.35 var(--ui)}
+.khandas small{font:400 14px var(--ui);color:var(--mute);white-space:nowrap}
+.khandas .go{font:600 14px var(--ui);color:var(--teal);white-space:nowrap}
