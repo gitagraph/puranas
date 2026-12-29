@@ -193,6 +193,9 @@ def katha_pages(idx, urls):
         urls.append(ip)
 
 
+NB = "\u00a0"   # keeps a closing danda on the same line as its verse
+
+
 def bhagavata_pages(urls):
     """Bhagavata Purana, stories first (29 Dec 2026): a home page and one page per story in bhagavata-katha.json.
     A chapter is live when bhagavata-index.json marks it "ready"; until then it shows "complete text coming"."""
@@ -209,7 +212,7 @@ def bhagavata_pages(urls):
             sp = rel(lang, BP, "katha", st["slug"])
             t = T(st, "title", lang)
             svg = f'<svg viewBox="0 0 200 120" fill="currentColor" aria-hidden="true">{st["art"]}</svg>'
-            verses = "".join(f'<div class="v"><div class="no">{sk_w} {a} · {ch_w} {b} · {v_w} {c}</div><div class="sa" lang="sa">{e(v["sa"])}</div><div class="tr">{e(v[lang])}</div></div>'
+            verses = "".join(f'<div class="v"><div class="no">{sk_w} {a} · {ch_w} {b} · {v_w} {c}</div><div class="sa" lang="sa">{e(v["sa"]).replace(" ॥", NB + "॥").replace(" ।", NB + "।")}</div><div class="tr">{e(v[lang])}</div></div>'
                              for v in st["verses"] for a, b, c in [v["ref"]])
             items = ""
             for s, a, b in st["chapters"]:

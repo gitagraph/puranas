@@ -160,6 +160,1786 @@
      "en": "Putana was a rakshasi who killed people's children and drank blood. She gave Hari her breast wishing to kill him, and even so she reached a blessed end."
     }
    ]
+  },
+  {
+   "slug": "makhan-chori",
+   "title_hi": "माखन चोरी की कथा",
+   "title_en": "Makhan Chori: Krishna the Butter Thief",
+   "seo_hi": "माखन चोरी कथा",
+   "seo_en": "Makhan Chori Katha",
+   "intro_hi": "गोकुल की गोपियाँ यशोदा से शिकायत करती हैं कि कृष्ण घर-घर से दही-दूध चुराकर खाते हैं और बंदरों को बाँट देते हैं। एक दिन बालक बताते हैं कि कृष्ण ने मिट्टी खाई है। यशोदा मुँह खुलवाती हैं तो उसमें उन्हें पूरा विश्व दिखाई देता है। फिर एक दिन कृष्ण दही का मटका फोड़कर माखन खाते और बंदरों को खिलाते पकड़े जाते हैं। यशोदा उन्हें ऊखल से बाँधना चाहती हैं, पर हर रस्सी दो अंगुल छोटी पड़ जाती है। माँ को थका देखकर कृष्ण स्वयं बँध जाते हैं।",
+   "intro_en": "The gopis of Gokula complain to Yashoda that Krishna steals curd and milk from their houses and shares it with the monkeys. One day the boys say he has eaten earth. Yashoda makes him open his mouth and sees the whole universe inside it. Another day he breaks a pot of curd and is caught feeding butter to the monkeys. Yashoda tries to tie him to a mortar, but every rope is two fingers too short. Seeing how tired she is, Krishna lets himself be bound.",
+   "chapters": [
+    [
+     10,
+     8,
+     9
+    ]
+   ],
+   "color": "#8a5a12",
+   "art": "<path d=\"M10 112H190\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" opacity=\"0.4\"/><path d=\"M100 4V22M100 22L82 38M100 22L118 38\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\"/><path d=\"M80 38H120C130 50 122 68 100 68S70 50 80 38z\"/><path d=\"M86 38C92 30 108 30 114 38z\" opacity=\"0.6\"/><circle cx=\"146\" cy=\"67.0\" r=\"6.3\"/><path d=\"M138.8 76H153.2L156.8 112H135.2z\"/><path d=\"M140 78L118 60\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><path d=\"M104 68C104 76 98 78 98 84A5 5 0 0 0 108 84C108 78 106 76 106 68z\" opacity=\"0.7\"/><path d=\"M40 112C36 96 46 86 56 88C66 90 66 104 62 112z\" opacity=\"0.6\"/><circle cx=\"54\" cy=\"80\" r=\"8\" opacity=\"0.6\"/><path d=\"M40 108C28 106 26 92 34 88\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" opacity=\"0.6\"/>",
+   "verses": [
+    {
+     "ref": [
+      10,
+      8,
+      29
+     ],
+     "sa": "वत्सान्मुञ्चन्क्वचिदसमये क्रोशसञ्जातहासः\nस्तेयं स्वाद्वत्त्यथ दधिपयः कल्पितैः स्तेययोगैः ।\nमर्कान्भोक्ष्यन्विभजति स चेन्नात्ति भाण्डं भिन्नत्ति\nद्रव्यालाभे सगृहकुपितो यात्युपक्रोश्य तोकान् ॥",
+     "hi": "[गोपियों ने कहा] “कभी वह असमय बछड़ों को खोल देता है और डाँटने पर हँसता है। चोरी के उपाय रचकर स्वादिष्ट दही-दूध चुराकर खाता है। खाते समय बंदरों को भी बाँटता है, और कोई न खाए तो बर्तन फोड़ देता है। कुछ न मिले तो घर वालों पर क्रोधित होकर बच्चों को रुलाकर चला जाता है।”",
+     "en": "[The gopis said] “Sometimes he lets the calves loose at the wrong time and laughs when he is scolded. He thinks up ways to steal, and eats our sweet curd and milk. He shares it with the monkeys, and if one will not eat, he breaks the pot. If he finds nothing, he is angry with the household and goes off after making the babies cry.”"
+    },
+    {
+     "ref": [
+      10,
+      8,
+      35
+     ],
+     "sa": "नाहं भक्षितवानम्ब सर्वे मिथ्याभिशंसिनः ।\nयदि सत्यगिरस्तर्हि समक्षं पश्य मे मुखम् ॥",
+     "hi": "“माँ, मैंने मिट्टी नहीं खाई। ये सब झूठ बोल रहे हैं। यदि ये सच बोलते हैं, तो तुम स्वयं मेरा मुँह देख लो।”",
+     "en": "“Mother, I have not eaten any earth. They are all lying. If they are telling the truth, then look into my mouth yourself.”"
+    },
+    {
+     "ref": [
+      10,
+      8,
+      37
+     ],
+     "sa": "सा तत्र ददृशे विश्वं जगत्स्थास्नु च खं दिशः ।\nसाद्रिद्वीपाब्धिभूगोलं सवाय्वग्नीन्दुतारकम् ॥",
+     "hi": "उसमें यशोदा ने चर-अचर सारा विश्व देखा: आकाश, दिशाएँ, पर्वत, द्वीप और समुद्रों सहित पृथ्वी, और वायु, अग्नि, चंद्रमा और तारे।",
+     "en": "There she saw the whole universe, moving and unmoving: the sky and the directions, the earth with its mountains, continents and seas, and the wind, fire, moon and stars."
+    },
+    {
+     "ref": [
+      10,
+      9,
+      15
+     ],
+     "sa": "तद्दाम बध्यमानस्य स्वार्भकस्य कृतागसः ।\nद्व्यङ्गुलोनमभूत्तेन सन्दधेऽन्यच्च गोपिका ॥",
+     "hi": "अपराध करने वाले अपने बालक को बाँधते समय वह रस्सी दो अंगुल छोटी पड़ गई। तब गोपी यशोदा ने उसमें दूसरी रस्सी जोड़ी।",
+     "en": "As she was tying up her naughty child, the rope fell two fingers short. So the gopi joined another rope to it."
+    },
+    {
+     "ref": [
+      10,
+      9,
+      18
+     ],
+     "sa": "स्वमातुः स्विन्नगात्राया विस्रस्तकबरस्रजः ।\nदृष्ट्वा परिश्रमं कृष्णः कृपयासीत्स्वबन्धने ॥",
+     "hi": "माँ का शरीर पसीने से भीग गया था और केशों की माला खिसक गई थी। उनका परिश्रम देखकर कृष्ण कृपा करके स्वयं बँध गए।",
+     "en": "His mother's body was wet with sweat and the garland had slipped from her hair. Seeing her labour, Krishna took pity and let himself be bound."
+    },
+    {
+     "ref": [
+      10,
+      9,
+      20
+     ],
+     "sa": "नेमं विरिञ्चो न भवो न श्रीरप्यङ्गसंश्रया ।\nप्रसादं लेभिरे गोपी यत्तत्प्राप विमुक्तिदात् ॥",
+     "hi": "मुक्ति देने वाले भगवान से जो कृपा इस गोपी को मिली, वह न ब्रह्मा को मिली, न शिव को, न उनके अंग में रहने वाली लक्ष्मी को।",
+     "en": "Neither Brahma, nor Shiva, nor even Lakshmi, who rests upon his body, received the grace that this gopi received from the giver of liberation."
+    }
+   ]
+  },
+  {
+   "slug": "kaliya-daman",
+   "title_hi": "कालिय दमन की कथा",
+   "title_en": "Kaliya Daman: Krishna Dances on the Serpent",
+   "seo_hi": "कालिया नाग दमन कथा",
+   "seo_en": "Kaliya Daman Katha",
+   "intro_hi": "यमुना के एक कुंड में कालिय नाग रहता था। उसके विष से जल खौलता था और ऊपर उड़ने वाले पक्षी भी गिर पड़ते थे। कृष्ण ऊँचे कदंब पर चढ़कर उस कुंड में कूद पड़े। नाग ने उन्हें लपेट लिया, पर कृष्ण छूटकर उसके फनों पर चढ़ गए और नाचने लगे, जब तक वह थककर उनकी शरण में न आ गया। नाग की पत्नियों ने उसके प्राण माँगे। कृष्ण ने कालिय को परिवार सहित समुद्र में भेज दिया और यमुना का जल फिर शुद्ध हो गया।",
+   "intro_en": "The serpent Kaliya lived in a pool of the Yamuna. His poison made the water boil, and even birds flying over it fell in. Krishna climbed a tall kadamba tree and leaped into the pool. The serpent wrapped him in its coils, but Krishna broke free, climbed onto its hoods and danced there until Kaliya, worn out, turned to him for refuge. The serpent's wives begged for his life. Krishna sent Kaliya and his family away to the ocean, and the Yamuna ran pure again.",
+   "chapters": [
+    [
+     10,
+     16,
+     17
+    ]
+   ],
+   "color": "#0b5c60",
+   "art": "<path d=\"M44 78C32 74 32 58 44 52C56 58 56 74 44 78z\" opacity=\"0.6\"/><path d=\"M44 78Q72 92 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"5\" opacity=\"0.6\"/><path d=\"M70 68C58 64 58 48 70 42C82 48 82 64 70 68z\" opacity=\"0.6\"/><path d=\"M70 68Q85 92 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"5\" opacity=\"0.6\"/><path d=\"M130 68C118 64 118 48 130 42C142 48 142 64 130 68z\" opacity=\"0.6\"/><path d=\"M130 68Q115 92 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"5\" opacity=\"0.6\"/><path d=\"M156 78C144 74 144 58 156 52C168 58 168 74 156 78z\" opacity=\"0.6\"/><path d=\"M156 78Q128 92 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"5\" opacity=\"0.6\"/><circle cx=\"100\" cy=\"14\" r=\"6\"/><path d=\"M93 22H107L104 42H96z\"/><path d=\"M94 24L80 18M106 24L122 30M98 42L92 58M102 42L114 50L108 58\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><path d=\"M78 62C84 56 116 56 122 62C118 76 110 82 100 84C90 82 82 76 78 62z\" opacity=\"0.8\"/><path d=\"M12 98q11-9 22 0t22 0 22 0 22 0 22 0 22 0 22 0 22 0\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><path d=\"M12 110q11-9 22 0t22 0 22 0 22 0 22 0 22 0 22 0 22 0\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\" opacity=\"0.55\"/><circle cx=\"40\" cy=\"64\" r=\"1.8\" fill=\"var(--c)\"/><circle cx=\"48\" cy=\"64\" r=\"1.8\" fill=\"var(--c)\"/><circle cx=\"66\" cy=\"54\" r=\"1.8\" fill=\"var(--c)\"/><circle cx=\"74\" cy=\"54\" r=\"1.8\" fill=\"var(--c)\"/><circle cx=\"126\" cy=\"54\" r=\"1.8\" fill=\"var(--c)\"/><circle cx=\"134\" cy=\"54\" r=\"1.8\" fill=\"var(--c)\"/><circle cx=\"152\" cy=\"64\" r=\"1.8\" fill=\"var(--c)\"/><circle cx=\"160\" cy=\"64\" r=\"1.8\" fill=\"var(--c)\"/><circle cx=\"92\" cy=\"70\" r=\"2.2\" fill=\"var(--c)\"/><circle cx=\"108\" cy=\"70\" r=\"2.2\" fill=\"var(--c)\"/>",
+   "verses": [
+    {
+     "ref": [
+      10,
+      16,
+      4
+     ],
+     "sa": "कालिन्द्यां कालियस्यासीध्रदः कश्चिद्विषाग्निना ।\nश्रप्यमाणपया यस्मिन्पतन्त्युपरिगाः खगाः ॥",
+     "hi": "यमुना में कालिय का एक कुंड था, जिसका जल उसके विष की अग्नि से खौलता रहता था। उसके ऊपर से उड़ने वाले पक्षी भी उसमें गिर पड़ते थे।",
+     "en": "In the Yamuna was a pool of Kaliya's, its water boiling with the fire of his poison. Even birds flying above it fell in."
+    },
+    {
+     "ref": [
+      10,
+      16,
+      6
+     ],
+     "sa": "तं चण्डवेगविषवीर्यमवेक्ष्य तेन\nदुष्टां नदीं च खलसंयमनावतारः ।\nकृष्णः कदम्बमधिरुह्य ततोऽतितुङ्गम्\nआस्फोट्य गाढरशनो न्यपतद्विषोदे ॥",
+     "hi": "उस प्रचंड वेग वाले विष का बल और उससे दूषित नदी को देखकर, दुष्टों के दमन के लिए अवतरित कृष्ण बहुत ऊँचे कदंब पर चढ़े, कमर का फेंटा कसा, ताल ठोकी और विषैले जल में कूद पड़े।",
+     "en": "Krishna, who had come down to subdue the wicked, saw the force of that fierce poison and the river it had fouled. He climbed a very tall kadamba, tightened his belt, slapped his arms and leaped into the poisoned water."
+    },
+    {
+     "ref": [
+      10,
+      16,
+      26
+     ],
+     "sa": "एवं परिभ्रमहतौजसमुन्नतांसम्\nआनम्य तत्पृथुशिरःस्वधिरूढ आद्यः ।\nतन्मूर्धरत्ननिकरस्पर्शातिताम्र\nपादाम्बुजोऽखिलकलादिगुरुर्ननर्त ॥",
+     "hi": "इस प्रकार घूमते-घूमते नाग का बल क्षीण हो गया। तब आदिपुरुष कृष्ण उसके उठे हुए कंधों को झुकाकर उसके चौड़े फनों पर चढ़ गए। नाग के सिर की मणियों के स्पर्श से उनके चरण-कमल और लाल हो गए, और सब कलाओं के आदि गुरु नाचने लगे।",
+     "en": "Circling like this wore out the serpent's strength. Then Krishna, the first of beings, bent down its raised shoulders and climbed onto its broad heads. His lotus feet glowed deep red from the jewels on those heads, and the first master of all the arts began to dance."
+    },
+    {
+     "ref": [
+      10,
+      16,
+      30
+     ],
+     "sa": "तच्चित्रताण्डवविरुग्नफणासहस्रो\nरक्तं मुखैरुरु वमन्नृप भग्नगात्रः ।\nस्मृत्वा चराचरगुरुं पुरुषं पुराणं\nनारायणं तमरणं मनसा जगाम ॥",
+     "hi": "हे राजन्! उस अद्भुत तांडव से नाग के हज़ार फन टूट गए, उसका शरीर चूर हो गया और वह मुखों से बहुत रक्त उगलने लगा। तब उसने चर-अचर के गुरु, पुराण पुरुष नारायण को स्मरण किया और मन से उनकी शरण ली।",
+     "en": "O king, that wondrous dance broke his thousand hoods and crushed his body, and blood poured from his mouths. Then he remembered Narayana, the ancient Person, guru of all that moves and does not move, and took refuge in him with his mind."
+    },
+    {
+     "ref": [
+      10,
+      16,
+      60
+     ],
+     "sa": "इत्याकर्ण्य वचः प्राह भगवान्कार्यमानुषः ।\nनात्र स्थेयं त्वया सर्प समुद्रं याहि मा चिरम् ।\nस्वज्ञात्यपत्यदाराढ्यो गोनृभिर्भुज्यते नदी ॥",
+     "hi": "यह सुनकर, कार्य के लिए मनुष्य बने भगवान ने कहा, “सर्प! तुम्हें यहाँ नहीं रहना चाहिए। अपने कुटुंब, संतान और पत्नियों के साथ तुरंत समुद्र में चले जाओ। इस नदी का उपयोग गायें और मनुष्य करें।”",
+     "en": "Hearing this, the Lord, who had become human for a purpose, said: “Serpent, you must not stay here. Go to the ocean at once with your kin, your children and your wives. Let cows and people use this river.”"
+    },
+    {
+     "ref": [
+      10,
+      16,
+      63
+     ],
+     "sa": "द्वीपं रमणकं हित्वा ह्रदमेतमुपाश्रितः ।\nयद्भयात्स सुपर्णस्त्वां नाद्यान्मत्पादलाञ्छितम् ॥",
+     "hi": "“तुम जिस गरुड़ के भय से रमणक द्वीप छोड़कर इस कुंड में आए थे, वह अब तुम्हें नहीं खाएगा, क्योंकि तुम पर मेरे चरणों के चिह्न हैं।”",
+     "en": "“You left the island of Ramanaka and sheltered in this pool for fear of Garuda. He will not eat you now, for you bear the marks of my feet.”"
+    }
+   ]
+  },
+  {
+   "slug": "govardhan-dharan",
+   "title_hi": "गोवर्धन धारण की कथा",
+   "title_en": "Govardhan Dharan: Krishna Lifts the Hill",
+   "seo_hi": "गोवर्धन पर्वत कथा",
+   "seo_en": "Govardhan Parvat Katha",
+   "intro_hi": "नंद और गोप इंद्र के यज्ञ की तैयारी कर रहे थे। कृष्ण ने उन्हें इंद्र के बदले गायों, ब्राह्मणों और गोवर्धन पर्वत की पूजा करने को कहा। क्रोधित इंद्र ने व्रज को डुबाने के लिए प्रलय के मेघ भेज दिए। कृष्ण ने एक हाथ से गोवर्धन को उठा लिया, और सात दिन तक सारा व्रज अपनी गायों के साथ उसके नीचे सुरक्षित रहा। इंद्र का गर्व टूट गया। उसने कृष्ण का अभिषेक किया और उन्हें गोविंद नाम दिया।",
+   "intro_en": "Nanda and the cowherds were preparing a sacrifice to Indra. Krishna told them to honour the cows, the brahmins and Govardhan hill instead. Furious, Indra sent the clouds of the world's end to drown Vraja. Krishna lifted Govardhan with one hand, and for seven days all of Vraja sheltered beneath it with their cattle. Indra's pride was broken. He came to Krishna, bathed him in consecration, and named him Govinda.",
+   "chapters": [
+    [
+     10,
+     24,
+     27
+    ]
+   ],
+   "color": "#2f6b3f",
+   "art": "<path d=\"M10 112H190\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" opacity=\"0.4\"/><path d=\"M24 52C34 30 58 30 72 16C86 4 112 4 124 18C140 24 164 30 176 52C140 60 60 60 24 52z\"/><circle cx=\"100\" cy=\"69.5\" r=\"6.0\"/><path d=\"M93.2 78H106.8L110.2 112H89.8z\"/><path d=\"M106 80L116 58\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><circle cx=\"50\" cy=\"82.0\" r=\"4.2\" opacity=\"0.6\"/><path d=\"M45.2 88H54.8L57.2 112H42.8z\" opacity=\"0.6\"/><circle cx=\"70\" cy=\"82.0\" r=\"4.2\" opacity=\"0.6\"/><path d=\"M65.2 88H74.8L77.2 112H62.8z\" opacity=\"0.6\"/><path d=\"M128 112V96C134 88 156 88 162 94L170 90V100H164V112H158V102H136V112z\" opacity=\"0.6\"/>",
+   "verses": [
+    {
+     "ref": [
+      10,
+      25,
+      3
+     ],
+     "sa": "अहो श्रीमदमाहात्म्यं गोपानां काननौकसाम् ।\nकृष्णं मर्त्यमुपाश्रित्य ये चक्रुर्देवहेलनम् ॥",
+     "hi": "[इंद्र ने कहा] “अहो, वन में रहने वाले इन गोपों को धन का कितना घमंड है! एक मनुष्य कृष्ण का सहारा लेकर इन्होंने देवताओं का अपमान किया है।”",
+     "en": "[Indra said] “How drunk with wealth these forest cowherds are! Trusting in Krishna, a mere mortal, they have insulted the gods.”"
+    },
+    {
+     "ref": [
+      10,
+      25,
+      18
+     ],
+     "sa": "तस्मान्मच्छरणं गोष्ठं मन्नाथं मत्परिग्रहम् ।\nगोपाये स्वात्मयोगेन सोऽयं मे व्रत आहितः ॥",
+     "hi": "“इसलिए मैं अपनी योगशक्ति से इस व्रज की रक्षा करूँगा। यह मेरी शरण में है, मैं ही इसका स्वामी हूँ और यह मेरा अपना परिवार है। यही मेरा लिया हुआ व्रत है।”",
+     "en": "“So by my own power of yoga I will protect this settlement. It has taken refuge in me, I am its lord, and it is my own family. This is the vow I have taken.”"
+    },
+    {
+     "ref": [
+      10,
+      25,
+      19
+     ],
+     "sa": "इत्युक्त्वैकेन हस्तेन कृत्वा गोवर्धनाचलम् ।\nदधार लीलया विष्णुश्छत्राकमिव बालकः ॥",
+     "hi": "यह कहकर विष्णु ने एक हाथ से गोवर्धन पर्वत को उठाया और उसे खेल-खेल में ऐसे धारण कर लिया जैसे कोई बालक कुकुरमुत्ते को।",
+     "en": "With these words Vishnu lifted Govardhan hill with one hand and held it up in play, as a child holds up a mushroom."
+    },
+    {
+     "ref": [
+      10,
+      25,
+      23
+     ],
+     "sa": "क्षुत्तृड्व्यथां सुखापेक्षां हित्वा तैर्व्रजवासिभिः ।\nवीक्ष्यमाणो दधाराद्रिं सप्ताहं नाचलत्पदात् ॥",
+     "hi": "भूख-प्यास की पीड़ा और सुख की इच्छा छोड़कर, व्रजवासियों के देखते-देखते, उन्होंने सात दिन तक पर्वत को धारण किया और अपने स्थान से नहीं हिले।",
+     "en": "Setting aside hunger, thirst and any wish for comfort, he held up the hill for seven days while the people of Vraja looked on, and did not move from his place."
+    },
+    {
+     "ref": [
+      10,
+      25,
+      24
+     ],
+     "sa": "कृष्णयोगानुभावं तं निशम्येन्द्रोऽतिविस्मितः ।\nनिस्तम्भो भ्रष्टसङ्कल्पः स्वान्मेघान्सन्न्यवारयत् ॥",
+     "hi": "कृष्ण की योगशक्ति का यह प्रभाव जानकर इंद्र बहुत चकित हुए। उनका गर्व जाता रहा, संकल्प टूट गया, और उन्होंने अपने मेघों को लौटा लिया।",
+     "en": "Learning of the power of Krishna's yoga, Indra was astonished. His pride was gone and his purpose broken, and he called back his clouds."
+    },
+    {
+     "ref": [
+      10,
+      27,
+      23
+     ],
+     "sa": "इन्द्रः सुरर्षिभिः साकं चोदितो देवमातृभिः ।\nअभ्यसिञ्चत दाशार्हं गोविन्द इति चाभ्यधात् ॥",
+     "hi": "देवमाताओं की प्रेरणा से इंद्र ने देवर्षियों के साथ कृष्ण का अभिषेक किया और उन्हें ‘गोविंद’ नाम दिया।",
+     "en": "Urged by the mothers of the gods, Indra, together with the divine sages, consecrated Krishna and named him Govinda."
+    }
+   ]
+  },
+  {
+   "slug": "raas-leela",
+   "title_hi": "रास लीला की कथा",
+   "title_en": "Raas Leela: Krishna's Dance with the Gopis",
+   "seo_hi": "रास लीला कथा",
+   "seo_en": "Raas Leela Katha",
+   "intro_hi": "शरद की पूर्णिमा की रात कृष्ण ने वन में मधुर गीत छेड़ा और गोपियाँ घर के काम छोड़कर उनके पास चली आईं। जब उन्हें अपने सौभाग्य पर गर्व हुआ, तो कृष्ण अदृश्य हो गए। गोपियाँ वृक्षों से उनका पता पूछती फिरीं और यमुना के तट पर गोपी गीत गाया। कृष्ण फिर प्रकट हुए और रास आरम्भ हुआ, जिसमें हर दो गोपियों के बीच एक कृष्ण थे। यह कथा दशम स्कंध के पाँच अध्यायों में है, जिन्हें रास पंचाध्यायी कहते हैं।",
+   "intro_en": "On a full-moon night in autumn Krishna made sweet music in the forest, and the gopis left their housework and came to him. When they grew proud of their good fortune, he vanished. They wandered asking the trees where he was, and sang the Gopi Gita on the bank of the Yamuna. Krishna appeared again and the raas began, with a Krishna between every two gopis. The story fills five chapters of Skandha 10, known as the Raas Panchadhyayi.",
+   "chapters": [
+    [
+     10,
+     29,
+     33
+    ]
+   ],
+   "color": "#5b2a63",
+   "art": "<circle cx=\"160\" cy=\"20\" r=\"10\" opacity=\"0.7\"/><ellipse cx=\"100\" cy=\"76\" rx=\"70\" ry=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" stroke-dasharray=\"3 7\" opacity=\".6\"/><circle cx=\"100\" cy=\"44.5\" r=\"6.6\"/><path d=\"M92.4 54H107.6L111.4 92H88.6z\"/><path d=\"M88 58L112 54\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\"/><circle cx=\"34\" cy=\"60.5\" r=\"3.9\" opacity=\"0.8\"/><path d=\"M29.6 66H38.4L40.6 88H27.4z\" opacity=\"0.8\"/><circle cx=\"56\" cy=\"40.5\" r=\"3.9\" opacity=\"0.8\"/><path d=\"M51.6 46H60.4L62.6 68H49.4z\" opacity=\"0.8\"/><circle cx=\"144\" cy=\"40.5\" r=\"3.9\" opacity=\"0.8\"/><path d=\"M139.6 46H148.4L150.6 68H137.4z\" opacity=\"0.8\"/><circle cx=\"166\" cy=\"60.5\" r=\"3.9\" opacity=\"0.8\"/><path d=\"M161.6 66H170.4L172.6 88H159.4z\" opacity=\"0.8\"/><circle cx=\"66\" cy=\"84.5\" r=\"3.9\" opacity=\"0.8\"/><path d=\"M61.6 90H70.4L72.6 112H59.4z\" opacity=\"0.8\"/><circle cx=\"134\" cy=\"84.5\" r=\"3.9\" opacity=\"0.8\"/><path d=\"M129.6 90H138.4L140.6 112H127.4z\" opacity=\"0.8\"/>",
+   "verses": [
+    {
+     "ref": [
+      10,
+      29,
+      1
+     ],
+     "sa": "भगवानपि ता रात्रीः शारदोत्फुल्लमल्लिकाः ।\nवीक्ष्य रन्तुं मनश्चक्रे योगमायामुपाश्रितः ॥",
+     "hi": "शरद ऋतु की वे रातें, जिनमें मल्लिका के फूल खिले थे, देखकर भगवान ने भी अपनी योगमाया का आश्रय लेकर रमण करने का मन बनाया।",
+     "en": "Seeing those autumn nights with the jasmine in full bloom, even the Lord, drawing on his Yogamaya, set his mind on the delight of love."
+    },
+    {
+     "ref": [
+      10,
+      29,
+      4
+     ],
+     "sa": "निशम्य गीतां तदनङ्गवर्धनं व्रजस्त्रियः कृष्णगृहीतमानसाः ।\nआजग्मुरन्योन्यमलक्षितोद्यमाः स यत्र कान्तो जवलोलकुण्डलाः ॥",
+     "hi": "प्रेम को बढ़ाने वाला वह गीत सुनकर व्रज की स्त्रियाँ, जिनका मन कृष्ण ने हर लिया था, एक-दूसरे को बताए बिना वहाँ चली आईं जहाँ उनके प्रिय थे। वेग से उनके कुंडल झूल रहे थे।",
+     "en": "Hearing that song, which stirred their desire, the women of Vraja, their minds captured by Krishna, came to where their beloved was. None told the others she was going, and their earrings swung as they hurried."
+    },
+    {
+     "ref": [
+      10,
+      31,
+      9
+     ],
+     "sa": "तव कथामृतं तप्तजीवनं कविभिरीडितं कल्मषापहम् ।\nश्रवणमङ्गलं श्रीमदाततं भुवि गृणन्ति ये भूरिदा जनाः ॥",
+     "hi": "“आपकी कथा का अमृत संतप्त लोगों का जीवन है। कवियों ने उसकी स्तुति की है, वह पाप हरती है, सुनने में मंगलमय है, सुंदर है और सब ओर फैली है। पृथ्वी पर जो उसे गाते हैं, वे सबसे बड़े दानी हैं।”",
+     "en": "“The nectar of your story is life to those who suffer. Poets praise it, it removes sin, it is a blessing to hear, beautiful and spread far and wide. Those who tell it on earth are the greatest of givers.”"
+    },
+    {
+     "ref": [
+      10,
+      32,
+      2
+     ],
+     "sa": "तासामाविरभूच्छौरिः स्मयमानमुखाम्बुजः ।\nपीताम्बरधरः स्रग्वी साक्षान्मन्मथमन्मथः ॥",
+     "hi": "उनके बीच कृष्ण प्रकट हुए। उनका मुख-कमल मुस्कुरा रहा था, वे पीतांबर और माला धारण किए थे, और साक्षात् कामदेव के मन को भी मथने वाले थे।",
+     "en": "Krishna appeared among them, his lotus face smiling, dressed in yellow and garlanded, one who stirs the heart of the god of love himself."
+    },
+    {
+     "ref": [
+      10,
+      32,
+      22
+     ],
+     "sa": "न पारयेऽहं निरवद्यसंयुजां स्वसाधुकृत्यं विबुधायुषापि वः ।\nया माभजन्दुर्जरगेहशृङ्खलाः संवृश्च्य तद्वः प्रतियातु साधुना ॥",
+     "hi": "“तुम्हारा मुझसे यह मिलन निर्दोष है। देवताओं की आयु पाकर भी मैं तुम्हारे उपकार का बदला नहीं चुका सकता। तुमने घर की कठिन बेड़ियाँ तोड़कर मुझे भजा है। तुम्हारी अपनी भलाई ही उसका बदला हो।”",
+     "en": "“Your union with me is without blame. Even in the lifetime of a god I could not repay the good you have done. You broke the stubborn chains of home and gave me your love. Let your own goodness be your reward.”"
+    },
+    {
+     "ref": [
+      10,
+      33,
+      3
+     ],
+     "sa": "रासोत्सवः सम्प्रवृत्तो गोपीमण्डलमण्डितः ।\nयोगेश्वरेण कृष्णेन तासां मध्ये द्वयोर्द्वयोः ।\nप्रविष्टेन गृहीतानां कण्ठे स्वनिकटं स्त्रियः ।\nयं मन्येरन्नभस्तावद्विमानशतसङ्कुलम् ।\nदिवौकसां सदाराणामौत्सुक्यापहृतात्मनाम् ॥",
+     "hi": "गोपियों के मंडल से सजा रास का उत्सव आरम्भ हुआ। योगेश्वर कृष्ण हर दो गोपियों के बीच आकर उनके गले में बाँहें डाले थे, और हर स्त्री समझती थी कि वे उसी के पास हैं। तभी आकाश देवताओं और उनकी पत्नियों के सैकड़ों विमानों से भर गया, जिनके मन उत्सुकता से खिंचे चले आए थे।",
+     "en": "The festival of the raas began, bright with the circle of the gopis. Krishna, lord of yoga, came between every two of them with his arms about their necks, and each woman thought he was beside her alone. At once the sky filled with hundreds of the chariots of the gods and their wives, their hearts carried away by longing to see it."
+    }
+   ]
+  },
+  {
+   "slug": "kansa-vadh",
+   "title_hi": "कंस वध की कथा",
+   "title_en": "Kansa Vadh: The Slaying of Kansa",
+   "seo_hi": "कंस वध कथा",
+   "seo_en": "Kansa Vadh Katha",
+   "intro_hi": "कंस ने कृष्ण और बलराम को मथुरा के धनुष-यज्ञ और दंगल में बुलाया, ताकि वे वहाँ मारे जाएँ। कृष्ण ने यज्ञ का धनुष तोड़ दिया, रंगभूमि के द्वार पर कुवलयापीड हाथी को मारा, और दोनों भाइयों ने चाणूर और मुष्टिक जैसे पहलवानों को हराया। तब कृष्ण उछलकर कंस के ऊँचे मंच पर पहुँचे, उसे केश पकड़कर नीचे गिराया और उसका अंत कर दिया। इसके बाद दोनों भाइयों ने देवकी और वसुदेव को बंधन से छुड़ाया।",
+   "intro_en": "Kansa invited Krishna and Balarama to a bow festival and wrestling match in Mathura, meaning to have them killed there. Krishna broke the great bow, killed the elephant Kuvalayapida at the gate of the arena, and the brothers defeated the wrestlers Chanura and Mushtika. Then Krishna leaped onto Kansa's high platform, seized him by the hair, threw him down and ended his life. Afterwards the brothers freed Devaki and Vasudeva from their chains.",
+   "chapters": [
+    [
+     10,
+     42,
+     44
+    ]
+   ],
+   "color": "#7a2e2e",
+   "art": "<path d=\"M10 112H190\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" opacity=\"0.4\"/><path d=\"M30 112V84H60V66H90\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\" opacity=\"0.5\"/><path d=\"M96 98L88 58L108 74L118 46L134 70L152 54L150 98z\"/><circle cx=\"88\" cy=\"54\" r=\"4\"/><circle cx=\"118\" cy=\"42\" r=\"4\"/><circle cx=\"152\" cy=\"50\" r=\"4\"/><path d=\"M96 102H150V108H96z\" opacity=\"0.7\"/><path d=\"M40 60C40 40 56 26 74 24\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"6\" opacity=\"0.7\"/>",
+   "verses": [
+    {
+     "ref": [
+      10,
+      43,
+      14
+     ],
+     "sa": "पतितस्य पदाक्रम्य मृगेन्द्र इव लीलया ।\nदन्तमुत्पाट्य तेनेभं हस्तिपांश्चाहनद्धरिः ॥",
+     "hi": "गिरे हुए हाथी को सिंह की तरह सहज ही पैर से दबाकर हरि ने उसका दाँत उखाड़ लिया और उसी से हाथी और महावतों को मार डाला।",
+     "en": "Setting his foot on the fallen elephant, as easily as a lion, Hari pulled out its tusk and with it killed the elephant and its keepers."
+    },
+    {
+     "ref": [
+      10,
+      43,
+      17
+     ],
+     "sa": "मल्लानामशनिर्नृणां नरवरः स्त्रीणां स्मरो मूर्तिमान्\nगोपानां स्वजनोऽसतां क्षितिभुजां शास्ता स्वपित्रोः शिशुः ।\nमृत्युर्भोजपतेर्विराडविदुषां तत्त्वं परं योगिनां\nवृष्णीनां परदेवतेति विदितो रङ्गं गतः साग्रजः ॥",
+     "hi": "जब वे बड़े भाई के साथ रंगभूमि में आए, तो पहलवानों को वे वज्र लगे, मनुष्यों को श्रेष्ठ पुरुष, स्त्रियों को साकार कामदेव, गोपों को अपने स्वजन, दुष्ट राजाओं को दंड देने वाले, अपने माता-पिता को बालक, कंस को मृत्यु, अज्ञानियों को विराट, योगियों को परम तत्त्व और वृष्णियों को परम देवता।",
+     "en": "As he entered the arena with his elder brother, the wrestlers saw a thunderbolt, men the best of men, women the god of love in bodily form, the cowherds one of their own, wicked kings a punisher, his parents a child, Kansa his death, the unknowing the cosmic form, yogis the highest truth, and the Vrishnis their supreme deity."
+    },
+    {
+     "ref": [
+      10,
+      44,
+      34
+     ],
+     "sa": "एवं विकत्थमाने वै कंसे प्रकुपितोऽव्ययः ।\nलघिम्नोत्पत्य तरसा मञ्चमुत्तुङ्गमारुहत् ॥",
+     "hi": "कंस इस प्रकार बढ़-चढ़कर बोल ही रहा था कि अविनाशी कृष्ण क्रोधित होकर फुर्ती से उछले और उस ऊँचे मंच पर चढ़ गए।",
+     "en": "While Kansa was still ranting, the imperishable Krishna, in anger, sprang up lightly and swiftly and mounted the high platform."
+    },
+    {
+     "ref": [
+      10,
+      44,
+      37
+     ],
+     "sa": "प्रगृह्य केशेषु चलत्किरीटं निपात्य रङ्गोपरि तुङ्गमञ्चात् ।\nतस्योपरिष्टात्स्वयमब्जनाभः पपात विश्वाश्रय आत्मतन्त्रः ॥",
+     "hi": "उसके केश पकड़ते ही मुकुट खिसक गया। कृष्ण ने उसे ऊँचे मंच से रंगभूमि में पटका, और सारे विश्व के आश्रय, स्वतंत्र पद्मनाभ स्वयं उसके ऊपर कूद पड़े।",
+     "en": "He seized him by the hair, his crown slipping, and threw him from the high platform into the arena. Then the lotus-naveled one, support of the universe and dependent on none, leaped down upon him."
+    },
+    {
+     "ref": [
+      10,
+      44,
+      39
+     ],
+     "sa": "स नित्यदोद्विग्नधिया तमीश्वरं पिबन्नदन्वा विचरन्स्वपन्श्वसन् ।\nददर्श चक्रायुधमग्रतो यतस्तदेव रूपं दुरवापमाप ॥",
+     "hi": "कंस सदा भयभीत मन से पीते, खाते, चलते, सोते और साँस लेते हुए चक्रधारी भगवान को ही अपने सामने देखता था। इसलिए उसे वही रूप प्राप्त हुआ जो पाना कठिन है।",
+     "en": "Always, in dread, while drinking, eating, walking, sleeping and breathing, Kansa had seen before him the Lord with the discus in his hand. And so he attained that very form, so hard to reach."
+    },
+    {
+     "ref": [
+      10,
+      44,
+      50
+     ],
+     "sa": "मातरं पितरं चैव मोचयित्वाथ बन्धनात् ।\nकृष्णरामौ ववन्दाते शिरसा स्पृश्य पादयोः ॥",
+     "hi": "फिर कृष्ण और बलराम ने माता-पिता को बंधन से छुड़ाया और उनके चरणों को सिर से छूकर प्रणाम किया।",
+     "en": "Then Krishna and Balarama freed their mother and father from their bonds and bowed, touching their feet with their heads."
+    }
+   ]
+  },
+  {
+   "slug": "rukmini-vivah",
+   "title_hi": "रुक्मिणी विवाह की कथा",
+   "title_en": "Rukmini Vivah: The Marriage of Rukmini",
+   "seo_hi": "रुक्मिणी विवाह कथा",
+   "seo_en": "Rukmini Vivah Katha",
+   "intro_hi": "विदर्भ की राजकुमारी रुक्मिणी ने कृष्ण के गुण सुनकर मन में उन्हें ही पति चुन लिया था, पर उनके भाई रुक्मी ने उनका विवाह शिशुपाल से तय कर दिया। रुक्मिणी ने एक ब्राह्मण के हाथ कृष्ण को संदेश भेजा। जब वे देवी के मंदिर से लौट रही थीं, कृष्ण उन्हें राजाओं के सामने से रथ पर ले गए। पीछा करने वालों को हराकर कृष्ण उन्हें द्वारका लाए और विधिपूर्वक विवाह किया।",
+   "intro_en": "Rukmini, princess of Vidarbha, had heard of Krishna and chosen him in her heart, but her brother Rukmi arranged her marriage to Shishupala. She sent Krishna a message through a brahmin. As she came back from the goddess's temple, Krishna carried her off in his chariot in front of the assembled kings. He defeated those who gave chase, brought her to Dvaraka and married her with full rites.",
+   "chapters": [
+    [
+     10,
+     52,
+     54
+    ]
+   ],
+   "color": "#9c2f3f",
+   "art": "<path d=\"M10 112H190\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" opacity=\"0.4\"/><circle cx=\"78\" cy=\"96\" r=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><circle cx=\"78\" cy=\"96\" r=\"3\"/><path d=\"M78 82V110M64 96H92\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\"/><path d=\"M46 72H112L106 86H52z\"/><circle cx=\"66\" cy=\"36.5\" r=\"5.2\"/><path d=\"M60 44H72L75 74H57z\"/><circle cx=\"90\" cy=\"39.0\" r=\"4.9\" opacity=\"0.8\"/><path d=\"M84.4 46H95.6L98.4 74H81.6z\" opacity=\"0.8\"/><path d=\"M50 72V28\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\"/><path d=\"M50 28L30 34L50 42z\"/><path d=\"M110 78L136 84\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\"/><path d=\"M132 112V92C132 82 142 80 152 80L162 58L176 66L170 72L166 92V112H160V98H140V112z\"/>",
+   "verses": [
+    {
+     "ref": [
+      10,
+      52,
+      37
+     ],
+     "sa": "श्रुत्वा गुणान्भुवनसुन्दर शृण्वतां ते\nनिर्विश्य कर्णविवरैर्हरतोऽङ्गतापम् ।\nरूपं दृशां दृशिमतामखिलार्थलाभं\nत्वय्यच्युताविशति चित्तमपत्रपं मे ॥",
+     "hi": "“हे भुवनसुंदर अच्युत! सुनने वालों के कानों से भीतर जाकर शरीर का ताप हरने वाले आपके गुण और नेत्र वालों की दृष्टि का सम्पूर्ण लाभ आपका रूप, इनके विषय में सुनकर मेरा मन लज्जा छोड़कर आप में ही लग गया है।”",
+     "en": "“Most beautiful in all the worlds! I have heard of your virtues, which enter the ears of those who listen and take away their pain, and of your beauty, which is all that eyes could hope to gain. Achyuta, my heart goes to you without shame.”"
+    },
+    {
+     "ref": [
+      10,
+      52,
+      39
+     ],
+     "sa": "तन्मे भवान्खलु वृतः पतिरङ्ग जायाम्\nआत्मार्पितश्च भवतोऽत्र विभो विधेहि ।\nमा वीरभागमभिमर्शतु चैद्य आराद्\nगोमायुवन्मृगपतेर्बलिमम्बुजाक्ष ॥",
+     "hi": "“इसलिए मैंने आपको पति चुना है और स्वयं को आपको अर्पित किया है। प्रभो! मुझे अपनी पत्नी बनाइए। हे कमलनयन! सिंह के भाग को सियार की तरह, शिशुपाल पास आकर वीर के इस भाग को छू न पाए।”",
+     "en": "“So I have chosen you as my husband and given myself to you. Lord, make me your wife. Lotus-eyed one, do not let Shishupala come near and touch what belongs to a hero, like a jackal at a lion's portion.”"
+    },
+    {
+     "ref": [
+      10,
+      52,
+      42
+     ],
+     "sa": "अन्तःपुरान्तरचरीमनिहत्य बन्धून्\nत्वामुद्वहे कथमिति प्रवदाम्युपायम् ।\nपूर्वेद्युरस्ति महती कुलदेवयात्रा\nयस्यां बहिर्नववधूर्गिरिजामुपेयात् ॥",
+     "hi": "“आप कहें कि ‘तुम अंतःपुर में रहती हो, तुम्हारे बंधुओं को मारे बिना मैं तुमसे कैसे विवाह करूँ?’ तो उपाय बताती हूँ। विवाह से एक दिन पहले कुलदेवी की बड़ी यात्रा होती है, जिसमें नववधू बाहर गिरिजा के मंदिर जाती है।”",
+     "en": "“You may ask, ‘You live in the inner palace. How can I marry you without killing your kinsmen?’ I will tell you a way. On the day before, there is a great procession to our family deity, when the new bride goes outside to the goddess Girija.”"
+    },
+    {
+     "ref": [
+      10,
+      53,
+      55
+     ],
+     "sa": "उत्सार्य वामकरजैरलकानपङ्गैः प्राप्तान्ह्रियैक्षत नृपान्ददृशेऽच्युतं च ।\nतां राजकन्यां रथमारुरक्षतीं जहार कृष्णो द्विषतां समीक्षताम् ॥",
+     "hi": "बाएँ हाथ के नखों से केश हटाकर उसने लजाते हुए तिरछी दृष्टि से आए हुए राजाओं को देखा, और वहीं अच्युत दिखाई दिए। राजकुमारी रथ पर चढ़ने ही वाली थी कि शत्रुओं के देखते-देखते कृष्ण उसे हर ले गए।",
+     "en": "Pushing back her hair with the nails of her left hand, she glanced shyly at the kings who had come, and there she saw Achyuta. As the princess was about to mount her chariot, Krishna carried her away before his enemies' eyes."
+    },
+    {
+     "ref": [
+      10,
+      53,
+      56
+     ],
+     "sa": "रथं समारोप्य सुपर्णलक्षणं राजन्यचक्रं परिभूय माधवः ।\nततो ययौ रामपुरोगमः शनैः शृगालमध्यादिव भागहृद्धरिः ॥",
+     "hi": "उसे गरुड़ के चिह्न वाले रथ पर बैठाकर, राजाओं के घेरे को तुच्छ करके, माधव बलराम आदि के साथ धीरे-धीरे चले गए, जैसे सियारों के बीच से सिंह अपना भाग ले जाए।",
+     "en": "He set her on his chariot with its sign of Garuda, brushed aside the ring of kings, and went slowly away with Balarama and the others, like a lion taking its share from among jackals."
+    },
+    {
+     "ref": [
+      10,
+      54,
+      53
+     ],
+     "sa": "भगवान्भीष्मकसुतामेवं निर्जित्य भूमिपान् ।\nपुरमानीय विधिवदुपयेमे कुरूद्वह ॥",
+     "hi": "हे कुरुवंशी! इस प्रकार राजाओं को जीतकर भगवान भीष्मक की पुत्री को अपनी नगरी में लाए और विधिपूर्वक उससे विवाह किया।",
+     "en": "O descendant of Kuru, having defeated the kings in this way, the Lord brought Bhishmaka's daughter to his city and married her with the proper rites."
+    }
+   ]
+  },
+  {
+   "slug": "sudama-charit",
+   "title_hi": "सुदामा चरित की कथा",
+   "title_en": "Sudama Charit: Krishna and His Poor Friend",
+   "seo_hi": "सुदामा चरित्र कथा",
+   "seo_en": "Sudama Charitra Katha",
+   "intro_hi": "कृष्ण के सहपाठी एक ब्राह्मण बहुत निर्धन थे। परम्परा उन्हें सुदामा कहती है। पत्नी के कहने पर वे भेंट के लिए थोड़ा सा चिउड़ा लेकर द्वारका गए। कृष्ण ने दौड़कर उन्हें गले लगाया, उनके चरण धोए और छिपाया हुआ चिउड़ा स्वयं लेकर खाया। सुदामा कुछ माँगे बिना लौट आए। घर पहुँचे तो झोंपड़ी की जगह महल मिला।",
+   "intro_en": "A brahmin who had studied with Krishna was very poor. Tradition calls him Sudama. At his wife's urging he went to Dvaraka with a little flattened rice as a gift. Krishna ran to embrace him, washed his feet, and took and ate the rice he was too ashamed to offer. Sudama went home without asking for anything, and found a palace where his hut had stood.",
+   "chapters": [
+    [
+     10,
+     80,
+     81
+    ]
+   ],
+   "color": "#a0522d",
+   "art": "<path d=\"M10 112H190\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" opacity=\"0.4\"/><circle cx=\"84\" cy=\"48\" r=\"8\"/><circle cx=\"108\" cy=\"44\" r=\"8\"/><path d=\"M66 112C64 84 72 62 86 60L96 72L90 112z\" opacity=\"0.75\"/><path d=\"M126 112C130 82 122 60 108 56L94 70L98 112z\"/><path d=\"M112 66C100 76 86 76 78 72M80 72C92 82 106 82 116 76\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><path d=\"M102 34L108 24L114 34z\"/><path d=\"M142 112C138 100 150 98 150 92H158C158 98 170 100 166 112z\" opacity=\"0.6\"/><path d=\"M150 92L146 86M158 92L162 86\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" opacity=\"0.6\"/>",
+   "verses": [
+    {
+     "ref": [
+      10,
+      80,
+      7
+     ],
+     "sa": "यदृच्छयोपपन्नेन वर्तमानो गृहाश्रमी ।\nतस्य भार्या कुचैलस्य क्षुत्क्षामा च तथाविधा ॥",
+     "hi": "वह गृहस्थ ब्राह्मण अपने आप जो मिल जाए, उसी से निर्वाह करता था। फटे वस्त्र पहनने वाले उस ब्राह्मण की पत्नी भी वैसी ही थी, भूख से दुबली।",
+     "en": "He was a householder who lived on whatever came to him unasked. He wore ragged clothes, and his wife was like him, worn thin with hunger."
+    },
+    {
+     "ref": [
+      10,
+      80,
+      18
+     ],
+     "sa": "तं विलोक्याच्युतो दूरात्प्रियापर्यङ्कमास्थितः ।\nसहसोत्थाय चाभ्येत्य दोर्भ्यां पर्यग्रहीन्मुदा ॥",
+     "hi": "प्रिया के पलंग पर बैठे अच्युत ने उसे दूर से देखा तो तुरंत उठे, पास गए और आनंद से दोनों भुजाओं में भर लिया।",
+     "en": "Achyuta, seated on his beloved's couch, saw him from afar, rose at once, went to him and joyfully took him in his arms."
+    },
+    {
+     "ref": [
+      10,
+      80,
+      19
+     ],
+     "sa": "सख्युः प्रियस्य विप्रर्षेरङ्गसङ्गातिनिर्वृतः ।\nप्रीतो व्यमुञ्चदब्बिन्दून्नेत्राभ्यां पुष्करेक्षणः ॥",
+     "hi": "प्रिय सखा उस ब्रह्मर्षि के अंगों के स्पर्श से परम आनंदित होकर कमलनयन कृष्ण के नेत्रों से प्रेम के आँसू बहने लगे।",
+     "en": "Overjoyed at the touch of his dear friend, the brahmin sage, the lotus-eyed Krishna let tears of love fall from his eyes."
+    },
+    {
+     "ref": [
+      10,
+      81,
+      4
+     ],
+     "sa": "पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति ।\nतदहं भक्त्युपहृतमश्नामि प्रयतात्मनः ॥",
+     "hi": "“जो मुझे भक्ति से पत्र, पुष्प, फल या जल अर्पित करता है, शुद्ध चित्त वाले उस भक्त की प्रेम से दी हुई वह भेंट मैं ग्रहण करता हूँ।”",
+     "en": "“Whoever offers me a leaf, a flower, a fruit or water with devotion, I accept that loving gift from the pure in heart.”"
+    },
+    {
+     "ref": [
+      10,
+      81,
+      10
+     ],
+     "sa": "इति मुष्टिं सकृज्जग्ध्वा द्वितीयां जग्धुमाददे ।\nतावच्छ्रीर्जगृहे हस्तं तत्परा परमेष्ठिनः ॥",
+     "hi": "यह कहकर कृष्ण ने एक मुट्ठी चिउड़ा खा लिया और दूसरी खाने के लिए ली। तभी उनकी अनन्य लक्ष्मी ने परमेश्वर का हाथ पकड़ लिया।",
+     "en": "With these words he ate one handful and took up a second. At that moment Shri, who is devoted to him, caught hold of the supreme Lord's hand."
+    },
+    {
+     "ref": [
+      10,
+      81,
+      20
+     ],
+     "sa": "अधनोऽयं धनं प्राप्य माद्यन्नुच्चैर्न मां स्मरेत् ।\nइति कारुणिको नूनं धनं मेऽभूरि नाददात् ॥",
+     "hi": "“यह निर्धन धन पाकर बहुत मतवाला हो जाएगा और मुझे याद नहीं करेगा, यही सोचकर उन दयालु ने मुझे थोड़ा सा भी धन नहीं दिया।”",
+     "en": "“‘If this poor man gains wealth, he will be drunk with it and forget me.’ Surely that is what he thought in his compassion, and so he gave me not even a little.”"
+    }
+   ]
+  },
+  {
+   "slug": "uddhava-gopi-samvad",
+   "title_hi": "उद्धव-गोपी संवाद की कथा",
+   "title_en": "Uddhava and the Gopis: The Bee Song",
+   "seo_hi": "उद्धव गोपी संवाद",
+   "seo_en": "Uddhava Gopi Samvad",
+   "intro_hi": "मथुरा में रहते हुए कृष्ण ने अपने मित्र उद्धव को व्रज भेजा, ताकि वे नंद-यशोदा को प्रसन्न करें और विरह में डूबी गोपियों को उनका संदेश दें। वहाँ एक गोपी ने भौंरे को कृष्ण का दूत मानकर उससे मन की बात कही, जिसे भ्रमर गीत कहते हैं। उद्धव ने कृष्ण का संदेश सुनाया, पर गोपियों का प्रेम देखकर वे स्वयं उनके चरणों की धूल पाने की कामना करने लगे।",
+   "intro_en": "From Mathura, Krishna sent his friend Uddhava to Vraja to cheer Nanda and Yashoda and to carry a message to the gopis, who were lost in longing for him. There one gopi took a bee for Krishna's messenger and poured out her heart to it, in what is called the Bhramara Gita, the Bee Song. Uddhava gave them Krishna's message, but when he saw their love, he himself longed for the dust of their feet.",
+   "chapters": [
+    [
+     10,
+     46,
+     47
+    ]
+   ],
+   "color": "#4f46a5",
+   "art": "<path d=\"M100 104C84 104 70 92 66 74C80 74 90 82 100 104C110 82 120 74 134 74C130 92 116 104 100 104z\"/><path d=\"M100 104C88 86 90 70 100 58C110 70 112 86 100 104z\" opacity=\"0.75\"/><path d=\"M100 104V116\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\" opacity=\"0.5\"/><ellipse cx=\"132\" cy=\"36\" rx=\"13\" ry=\"8\"/><path d=\"M130 28C122 12 138 8 138 28zM136 28C142 12 154 18 142 30z\" opacity=\"0.6\"/><path d=\"M132 29V43M138 30V42\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"/><path d=\"M118 38C102 44 100 26 84 32C70 38 74 50 60 48\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" opacity=\"0.6\"/>",
+   "verses": [
+    {
+     "ref": [
+      10,
+      46,
+      3
+     ],
+     "sa": "गच्छोद्धव व्रजं सौम्य पित्रोर्नौ प्रीतिमावह ।\nगोपीनां मद्वियोगाधिं मत्सन्देशैर्विमोचय ॥",
+     "hi": "“सौम्य उद्धव! व्रज जाओ। हमारे माता-पिता को प्रसन्न करो, और मेरे संदेश से गोपियों को मेरे वियोग की पीड़ा से छुड़ाओ।”",
+     "en": "“Gentle Uddhava, go to Vraja. Bring joy to our mother and father, and with my messages free the gopis from the pain of being parted from me.”"
+    },
+    {
+     "ref": [
+      10,
+      46,
+      4
+     ],
+     "sa": "ता मन्मनस्का तृष्ट्प्राणा मदर्थे त्यक्तदैहिकाः ।\nमामेव दयितं प्रेष्ठमात्मानं मनसा गताः ।\nये त्यक्तलोकधर्माश्च मदर्थे तान्बिभर्म्यहम् ॥",
+     "hi": "“उनका मन मुझमें है, उनके प्राण मैं हूँ, मेरे लिए उन्होंने शरीर के सब काम छोड़ दिए हैं। मन से वे मुझ प्रियतम, अपने आत्मा को ही प्राप्त हैं। जो मेरे लिए लोक और धर्म छोड़ देते हैं, उनका पालन मैं करता हूँ।”",
+     "en": "“Their minds are in me, I am their very life, and for me they have given up the body's cares. In their hearts they have come to me alone, their dearest, their own self. Those who leave the world and its duties for my sake, I sustain.”"
+    },
+    {
+     "ref": [
+      10,
+      46,
+      5
+     ],
+     "sa": "मयि ताः प्रेयसां प्रेष्ठे दूरस्थे गोकुलस्त्रियः ।\nस्मरन्त्योऽङ्ग विमुह्यन्ति विरहौत्कण्ठ्यविह्वलाः ॥",
+     "hi": "“प्रियजनों में भी सबसे प्रिय मैं दूर हूँ, तो गोकुल की स्त्रियाँ मुझे याद करके विरह की उत्कंठा से व्याकुल होकर सुध-बुध खो देती हैं।”",
+     "en": "“Now that I, dearest of all to them, am far away, the women of Gokula remember me and lose themselves, helpless with the longing of separation.”"
+    },
+    {
+     "ref": [
+      10,
+      47,
+      11
+     ],
+     "sa": "काचिन्मधुकरं दृष्ट्वा ध्यायन्ती कृष्णसङ्गमम् ।\nप्रियप्रस्थापितं दूतं कल्पयित्वेदमब्रवीत् ॥",
+     "hi": "कृष्ण के मिलन का ध्यान करती हुई एक गोपी ने भौंरा देखा। उसे प्रियतम का भेजा हुआ दूत मानकर वह इस प्रकार बोली।",
+     "en": "One gopi, deep in thought of being with Krishna, saw a bee. Imagining it a messenger sent by her beloved, she spoke these words."
+    },
+    {
+     "ref": [
+      10,
+      47,
+      61
+     ],
+     "sa": "आसामहो चरणरेणुजुषामहं स्यां\nवृन्दावने किमपि गुल्मलतौषधीनाम् ।\nया दुस्त्यजं स्वजनमार्यपथं च हित्वा\nभेजुर्मुकुन्दपदवीं श्रुतिभिर्विमृग्याम् ॥",
+     "hi": "“अहो! मैं वृंदावन की कोई झाड़ी, लता या औषधि ही बन जाऊँ, जिस पर इनके चरणों की धूल पड़ती है। इन्होंने स्वजनों को और आर्यों के मार्ग को, जिन्हें छोड़ना कठिन है, छोड़कर मुकुंद की वह राह पकड़ी जिसे वेद भी खोजते हैं।”",
+     "en": "“Ah, may I become some shrub or creeper or herb of Vrindavan, touched by the dust of their feet! They left their own people and the path of the respectable, so hard to leave, and took the way of Mukunda, which the Vedas themselves seek.”"
+    },
+    {
+     "ref": [
+      10,
+      47,
+      63
+     ],
+     "sa": "वन्दे नन्दव्रजस्त्रीणां पादरेणुमभीक्ष्णशः ।\nयासां हरिकथोद्गीतं पुनाति भुवनत्रयम् ॥",
+     "hi": "“नंद के व्रज की स्त्रियों के चरणों की धूल को मैं बार-बार प्रणाम करता हूँ, जिनका गाया हुआ हरि-कथा का गान तीनों लोकों को पवित्र करता है।”",
+     "en": "“Again and again I bow to the dust of the feet of the women of Nanda's Vraja, whose singing of Hari's story purifies the three worlds.”"
+    }
+   ]
+  },
+  {
+   "slug": "dhruva",
+   "title_hi": "ध्रुव की कथा",
+   "title_en": "Dhruva: The Boy Who Became the Pole Star",
+   "seo_hi": "भक्त ध्रुव कथा",
+   "seo_en": "Bhakt Dhruv Katha",
+   "intro_hi": "राजा उत्तानपाद का पाँच वर्ष का पुत्र ध्रुव पिता की गोद में बैठना चाहता था, पर सौतेली माता सुरुचि ने उसे कठोर वचन कहकर रोक दिया। माँ सुनीति के कहने पर वह वन में गया, नारद से मंत्र पाया और यमुना के तट पर मधुवन में कठोर तप किया। भगवान प्रकट हुए और उसे ऐसा लोक दिया जिसकी सब तारे परिक्रमा करते हैं। ध्रुव ने लौटकर बहुत वर्षों तक राज्य किया और अंत में विष्णु के उस अटल धाम को गए।",
+   "intro_en": "Dhruva, the five-year-old son of King Uttanapada, wanted to sit on his father's lap, but his stepmother Suruchi stopped him with cruel words. On the advice of his mother Suniti he went to the forest, received a mantra from Narada, and practised severe penance at Madhuvana on the Yamuna. The Lord appeared and gave him a place that all the stars circle around. Dhruva returned and ruled for many years, and at last went to that fixed abode of Vishnu.",
+   "chapters": [
+    [
+     4,
+     8,
+     12
+    ]
+   ],
+   "color": "#1b2a4a",
+   "art": "<path d=\"M10 112H190\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" opacity=\"0.4\"/><path d=\"M150 10L154 24L168 24L157 32L161 46L150 38L139 46L143 32L132 24L146 24z\"/><circle cx=\"88\" cy=\"48\" r=\"8\"/><path d=\"M78 60H98L96 90H80z\"/><path d=\"M84 90V112M92 90L104 96L90 100\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"5\"/><path d=\"M80 62L88 34L96 62\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><circle cx=\"40\" cy=\"24\" r=\"2\" opacity=\"0.7\"/><circle cx=\"60\" cy=\"14\" r=\"2\" opacity=\"0.7\"/><circle cx=\"28\" cy=\"48\" r=\"2\" opacity=\"0.7\"/><circle cx=\"176\" cy=\"60\" r=\"2\" opacity=\"0.7\"/><circle cx=\"112\" cy=\"16\" r=\"2\" opacity=\"0.7\"/><path d=\"M20 112L44 72L68 112z\" opacity=\"0.35\"/>",
+   "verses": [
+    {
+     "ref": [
+      4,
+      8,
+      11
+     ],
+     "sa": "न वत्स नृपतेर्धिष्ण्यं भवानारोढुमर्हति\nन गृहीतो मया यत्त्वं कुक्षावपि नृपात्मजः ॥",
+     "hi": "[सुरुचि ने कहा] “बच्चे! तुम राजा के आसन पर बैठने योग्य नहीं हो। तुम राजा के पुत्र तो हो, पर मैंने तुम्हें अपनी कोख में धारण नहीं किया।”",
+     "en": "[Suruchi said] “Child, you do not deserve to climb onto the king's seat. You are the king's son, but I did not carry you in my womb.”"
+    },
+    {
+     "ref": [
+      4,
+      8,
+      13
+     ],
+     "sa": "तपसाराध्य पुरुषं तस्यैवानुग्रहेण मे\nगर्भे त्वं साधयात्मानं यदीच्छसि नृपासनम् ॥",
+     "hi": "“यदि तुम राजा का आसन चाहते हो, तो तप से परम पुरुष की आराधना करो और उन्हीं की कृपा से मेरे गर्भ में स्थान पाओ।”",
+     "en": "“If you want the king's seat, worship the supreme Person with penance, and by his grace win yourself a place in my womb.”"
+    },
+    {
+     "ref": [
+      4,
+      8,
+      76
+     ],
+     "sa": "पञ्चमे मास्यनुप्राप्ते जितश्वासो नृपात्मजः\nध्यायन्ब्रह्म पदैकेन तस्थौ स्थाणुरिवाचलः ॥",
+     "hi": "पाँचवाँ महीना आने पर राजकुमार ने श्वास को जीत लिया और ब्रह्म का ध्यान करते हुए एक पैर पर खंभे की तरह अचल खड़ा हो गया।",
+     "en": "When the fifth month came, the prince had mastered his breath. Meditating on Brahman, he stood on one foot, as still as a post."
+    },
+    {
+     "ref": [
+      4,
+      9,
+      4
+     ],
+     "sa": "स तं विवक्षन्तमतद्विदं हरिर्ज्ञात्वास्य सर्वस्य च हृद्यवस्थितः\nकृताञ्जलिं ब्रह्ममयेन कम्बुना पस्पर्श बालं कृपया कपोले ॥",
+     "hi": "ध्रुव कुछ कहना चाहता था, पर जानता नहीं था कि कैसे कहे। उसके और सबके हृदय में रहने वाले हरि ने यह जान लिया, और हाथ जोड़े खड़े उस बालक के गाल को कृपा करके अपने वेदमय शंख से छू दिया।",
+     "en": "The boy wished to speak but did not know how. Hari, who dwells in his heart and in every heart, understood. Out of compassion he touched the child, standing with folded hands, on the cheek with his conch, the very form of the Veda."
+    },
+    {
+     "ref": [
+      4,
+      9,
+      25
+     ],
+     "sa": "ततो गन्तासि मत्स्थानं सर्वलोकनमस्कृतम्\nउपरिष्टादृषिभ्यस्त्वं यतो नावर्तते गतः ॥",
+     "hi": "“फिर तुम मेरे धाम को जाओगे, जिसे सब लोक नमस्कार करते हैं, जो सप्तर्षियों से भी ऊपर है और जहाँ पहुँचकर कोई लौटता नहीं।”",
+     "en": "“Then you will go to my abode, which all the worlds revere, higher than the seven sages, from which one who has reached it does not return.”"
+    },
+    {
+     "ref": [
+      4,
+      12,
+      35
+     ],
+     "sa": "त्रिलोकीं देवयानेन सोऽतिव्रज्य मुनीनपि\nपरस्ताद्यद्ध्रुवगतिर्विष्णोः पदमथाभ्यगात् ॥",
+     "hi": "देवयान से तीनों लोकों को और उनसे परे सप्तर्षियों को भी पार करके ध्रुव विष्णु के परम पद को पहुँचे, और उनकी गति अटल हो गई।",
+     "en": "Travelling by the path of the gods, Dhruva passed beyond the three worlds and beyond the seven sages, and reached the abode of Vishnu, his place fixed for ever."
+    }
+   ]
+  },
+  {
+   "slug": "prahlad-narasimha",
+   "title_hi": "प्रह्लाद और नृसिंह की कथा",
+   "title_en": "Prahlada and Narasimha",
+   "seo_hi": "भक्त प्रह्लाद और नरसिंह अवतार कथा",
+   "seo_en": "Bhakt Prahlad and Narasimha Avatar Katha",
+   "intro_hi": "हिरण्यकशिपु ने ब्रह्मा से ऐसा वर पाया कि उसे न मनुष्य मार सके न पशु, न भीतर न बाहर, न दिन में न रात में, न किसी अस्त्र से। वह स्वयं को ही ईश्वर मानता था, पर उसका पुत्र प्रह्लाद विष्णु का भक्त था। उसने प्रह्लाद को मारने के अनेक उपाय किए, पर सब विफल रहे। अंत में उसने पूछा कि तेरा ईश्वर इस खंभे में क्यों नहीं दिखता। तब खंभे से नृसिंह प्रकट हुए और द्वार पर, अपनी जाँघों पर रखकर नखों से उसका अंत किया।",
+   "intro_en": "Hiranyakashipu won a boon from Brahma that neither man nor beast could kill him, neither indoors nor outdoors, neither by day nor by night, nor with any weapon. He thought himself God, but his son Prahlada was devoted to Vishnu. He tried in many ways to kill the boy, and failed each time. At last he demanded why this God was not to be seen in the pillar. Narasimha appeared from it and, in the doorway, laid him across his thighs and killed him with his nails.",
+   "chapters": [
+    [
+     7,
+     2,
+     10
+    ]
+   ],
+   "color": "#b5461d",
+   "art": "<path d=\"M10 112H190\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" opacity=\"0.4\"/><path d=\"M66 10H134V20H128V40L112 34L100 44L86 32L72 42V20H66z\" opacity=\"0.7\"/><path d=\"M72 112V84L84 92L98 80L112 90L128 82V112z\" opacity=\"0.7\"/><circle cx=\"100\" cy=\"62\" r=\"21\" opacity=\"0.75\"/><path d=\"M90 54C92 46 108 46 110 54L108 70C104 76 96 76 92 70z\"/><path d=\"M80 48L72 40M76 62H64M82 76L74 84M120 48L128 40M124 62H136M118 76L126 84\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><circle cx=\"158\" cy=\"82.0\" r=\"4.2\"/><path d=\"M153.2 88H162.8L165.2 112H150.8z\"/><path d=\"M91 57L97 59M109 57L103 59\" fill=\"none\" stroke=\"var(--c)\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M96 64H104L100 68z\" fill=\"var(--c)\"/><path d=\"M94 72Q100 69 106 72\" fill=\"none\" stroke=\"var(--c)\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>",
+   "verses": [
+    {
+     "ref": [
+      7,
+      5,
+      23
+     ],
+     "sa": "श्रवणं कीर्तनं विष्णोः स्मरणं पादसेवनम्\nअर्चनं वन्दनं दास्यं सख्यमात्मनिवेदनम् ॥",
+     "hi": "[प्रह्लाद ने कहा] “विष्णु की कथा सुनना, उनका कीर्तन, स्मरण, चरण-सेवा, पूजन, वंदन, दास-भाव, सखा-भाव और आत्म-निवेदन,”",
+     "en": "[Prahlada said] “Hearing of Vishnu, singing of him, remembering him, serving his feet, worshipping him, bowing to him, being his servant, being his friend, and offering him one's very self:”"
+    },
+    {
+     "ref": [
+      7,
+      5,
+      24
+     ],
+     "sa": "इति पुंसार्पिता विष्णौ भक्तिश्चेन्नवलक्षणा\nक्रियेत भगवत्यद्धा तन्मन्येऽधीतमुत्तमम् ॥",
+     "hi": "“यह नौ लक्षणों वाली भक्ति यदि मनुष्य सीधे भगवान विष्णु को अर्पित करके करे, तो मैं उसी को उत्तम अध्ययन मानता हूँ।”",
+     "en": "“if a person practises this ninefold devotion, offered directly to Lord Vishnu, that I hold to be the best of learning.”"
+    },
+    {
+     "ref": [
+      7,
+      8,
+      13
+     ],
+     "sa": "यस्त्वया मन्दभाग्योक्तो मदन्यो जगदीश्वरः\nक्वासौ यदि स सर्वत्र कस्मात्स्तम्भे न दृश्यते ॥",
+     "hi": "[हिरण्यकशिपु ने कहा] “अभागे! मेरे सिवा जिस दूसरे जगदीश्वर की तू बात करता है, वह कहाँ है? यदि वह सब जगह है, तो इस खंभे में क्यों नहीं दिखता?”",
+     "en": "[Hiranyakashipu said] “Wretch, this other lord of the world you speak of, besides me, where is he? If he is everywhere, why is he not seen in this pillar?”"
+    },
+    {
+     "ref": [
+      7,
+      8,
+      18
+     ],
+     "sa": "सत्यं विधातुं निजभृत्यभाषितं व्याप्तिं च भूतेष्वखिलेषु चात्मनः\nअदृश्यतात्यद्भुतरूपमुद्वहन्स्तम्भे सभायां न मृगं न मानुषम् ॥",
+     "hi": "अपने सेवक के वचन को और सब प्राणियों में अपनी व्यापकता को सत्य करने के लिए हरि सभा के उस खंभे में अत्यंत अद्भुत रूप में प्रकट हुए, जो न पशु का था न मनुष्य का।",
+     "en": "To make true his servant's words, and his own presence in all beings, he appeared in the pillar of that hall in a most wondrous form, neither beast nor man."
+    },
+    {
+     "ref": [
+      7,
+      8,
+      29
+     ],
+     "sa": "विष्वक्स्फुरन्तं ग्रहणातुरं हरिर्व्यालो यथाखुं कुलिशाक्षतत्वचम्\nद्वार्यूरुमापत्य ददार लीलया नखैर्यथाहिं गरुडो महाविषम् ॥",
+     "hi": "वह पकड़ से व्याकुल होकर चारों ओर छटपटा रहा था। जैसे साँप चूहे को पकड़ता है, वैसे हरि ने उसे पकड़ा और द्वार पर अपनी जाँघों पर गिराकर, जिसकी त्वचा को वज्र भी नहीं काट सका था, उसे नखों से सहज ही चीर डाला, जैसे गरुड़ महाविषैले सर्प को।",
+     "en": "He thrashed on every side, distressed in that grip. Hari held him as a snake holds a mouse, threw him across his thighs in the doorway, and with his nails easily tore open the one whose skin the thunderbolt had not cut, as Garuda tears a deadly snake."
+    },
+    {
+     "ref": [
+      7,
+      9,
+      5
+     ],
+     "sa": "स्वपादमूले पतितं तमर्भकं विलोक्य देवः कृपया परिप्लुतः\nउत्थाप्य तच्छीर्ष्ण्यदधात्कराम्बुजं कालाहिवित्रस्तधियां कृताभयम् ॥",
+     "hi": "अपने चरणों में पड़े उस बालक को देखकर देव करुणा से भर गए। उन्होंने उसे उठाया और उसके सिर पर अपना कर-कमल रखा, जो काल रूपी सर्प से डरे हुए लोगों को अभय देता है।",
+     "en": "Seeing the child fallen at his feet, the god was flooded with compassion. He raised him up and laid on his head the lotus hand that frees from fear all who dread the serpent of time."
+    }
+   ]
+  },
+  {
+   "slug": "gajendra-moksha",
+   "title_hi": "गजेंद्र मोक्ष की कथा",
+   "title_en": "Gajendra Moksha: The Elephant King Set Free",
+   "seo_hi": "गजेंद्र मोक्ष कथा",
+   "seo_en": "Gajendra Moksha Katha",
+   "intro_hi": "त्रिकूट पर्वत के एक सरोवर में हाथियों का राजा गजेंद्र अपने झुंड के साथ जल पीने उतरा। वहाँ एक बलवान ग्राह ने उसका पैर पकड़ लिया। दोनों की खींचतान हज़ार वर्ष चली और गजेंद्र का बल घटता गया। तब उसने सूँड में कमल उठाकर नारायण को पुकारा। हरि गरुड़ पर आए, दोनों को जल से निकाला और चक्र से ग्राह का मुँह चीरकर गजेंद्र को मुक्त किया। गजेंद्र पूर्वजन्म में राजा इंद्रद्युम्न थे और ग्राह हूहू नाम का गंधर्व।",
+   "intro_en": "Gajendra, king of the elephants, went down with his herd to drink at a lake on Mount Trikuta, and a powerful crocodile seized his foot. The two pulled against each other for a thousand years, and Gajendra's strength failed. Then he raised a lotus in his trunk and called on Narayana. Hari came on Garuda, drew them both out of the water, split the crocodile's jaws with his discus and set the elephant free. In an earlier life Gajendra was King Indradyumna, and the crocodile a gandharva named Huhu.",
+   "chapters": [
+    [
+     8,
+     2,
+     4
+    ]
+   ],
+   "color": "#1f5f8b",
+   "art": "<circle cx=\"158\" cy=\"28\" r=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"158\" cy=\"28\" r=\"3\"/><path d=\"M174 28L179 28M169 39L173 43M158 44L158 49M147 39L143 43M142 28L137 28M147 17L143 13M158 12L158 7M169 17L173 13\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\"/><path d=\"M22 98C18 66 34 52 58 52C66 44 78 40 88 42C104 42 114 54 114 70C114 80 108 86 100 88L98 98z\"/><path d=\"M106 66C122 70 128 56 122 42\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"9\"/><path d=\"M84 50C66 46 56 60 62 78C66 88 78 86 82 76C86 68 88 58 84 50z\" fill=\"none\" stroke=\"var(--c)\" stroke-width=\"3\"/><circle cx=\"98\" cy=\"60\" r=\"2.6\" fill=\"var(--c)\"/><path d=\"M104 80C112 84 120 82 126 76\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><path d=\"M122 36C112 32 112 22 114 18C118 20 120 22 122 26C124 22 128 20 132 20C132 28 130 34 122 36z\"/><path d=\"M138 96L176 84L186 90L170 98z\" opacity=\"0.7\"/><path d=\"M12 98q11-9 22 0t22 0 22 0 22 0 22 0 22 0 22 0 22 0\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><path d=\"M12 110q11-9 22 0t22 0 22 0 22 0 22 0 22 0 22 0 22 0\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\" opacity=\"0.55\"/>",
+   "verses": [
+    {
+     "ref": [
+      8,
+      2,
+      27
+     ],
+     "sa": "तं तत्र कश्चिन्नृप दैवचोदितो ग्राहो बलीयांश्चरणे रुषाग्रहीत् ।\nयदृच्छयैवं व्यसनं गतो गजो यथाबलं सोऽतिबलो विचक्रमे ॥",
+     "hi": "हे राजन्! वहाँ दैव की प्रेरणा से एक बलवान ग्राह ने क्रोध से उसका पैर पकड़ लिया। अचानक संकट में पड़े उस महाबली हाथी ने अपनी शक्ति भर ज़ोर लगाया।",
+     "en": "There, O king, driven by fate, a powerful crocodile angrily seized him by the foot. Fallen suddenly into danger, the mighty elephant struggled with all his strength."
+    },
+    {
+     "ref": [
+      8,
+      2,
+      29
+     ],
+     "sa": "नियुध्यतोरेवमिभेन्द्रनक्रयोर्विकर्षतोरन्तरतो बहिर्मिथः ।\nसमाः सहस्रं व्यगमन्महीपते सप्राणयोश्चित्रममंसतामराः ॥",
+     "hi": "हे राजन्! इस प्रकार गजराज और ग्राह लड़ते रहे और एक-दूसरे को भीतर-बाहर खींचते रहे। हज़ार वर्ष बीत गए और दोनों जीवित थे। देवताओं ने भी इसे आश्चर्य माना।",
+     "en": "O king, as elephant and crocodile fought on, dragging each other in and out of the water, a thousand years went by and both still lived. Even the gods thought it a marvel."
+    },
+    {
+     "ref": [
+      8,
+      2,
+      32
+     ],
+     "sa": "न मामिमे ज्ञातय आतुरं गजाः कुतः करिण्यः प्रभवन्ति मोचितुम् ।\nग्राहेण पाशेन विधातुरावृतोऽप्यहं च तं यामि परं परायणम् ॥",
+     "hi": "“मेरे ये बंधु हाथी मुझ पीड़ित को नहीं छुड़ा सके, तो हथिनियाँ कैसे छुड़ाएँगी? विधाता के फंदे इस ग्राह से बँधा हुआ मैं अब उस परमेश्वर की शरण जाता हूँ जो सबका परम आश्रय है।”",
+     "en": "“These elephants, my own kin, cannot free me from my pain; how then could their mates? Caught by this crocodile, the noose of fate, I go now to the supreme one, the highest refuge.”"
+    },
+    {
+     "ref": [
+      8,
+      3,
+      2
+     ],
+     "sa": "ओं नमो भगवते तस्मै यत एतच्चिदात्मकम् ।\nपुरुषायादिबीजाय परेशायाभिधीमहि ॥",
+     "hi": "“ॐ, उन भगवान को नमस्कार, जिनसे यह सब चेतन होता है। हम उन आदि बीज परम पुरुष परमेश्वर का ध्यान करते हैं।”",
+     "en": "“Om. Homage to the Lord, from whom all this has its consciousness. We meditate on him, the Person, the first seed, the supreme ruler.”"
+    },
+    {
+     "ref": [
+      8,
+      3,
+      32
+     ],
+     "sa": "सोऽन्तःसरस्युरुबलेन गृहीत आर्तो\nदृष्ट्वा गरुत्मति हरिं ख उपात्तचक्रम् ।\nउत्क्षिप्य साम्बुजकरं गिरमाह कृच्छ्रान्\nनारायणाखिलगुरो भगवन्नमस्ते ॥",
+     "hi": "सरोवर में बलवान ग्राह से पकड़ा हुआ वह पीड़ित हाथी आकाश में गरुड़ पर चक्र उठाए हरि को देखकर, कमल सहित सूँड ऊपर उठाकर, बड़े कष्ट से बोला, “हे नारायण! हे सबके गुरु! हे भगवन्! आपको नमस्कार।”",
+     "en": "Held fast in the lake by that strong crocodile, and in pain, he saw Hari in the sky on Garuda, his discus raised. Lifting his trunk with a lotus in it, he said with great effort: “Narayana, guru of all, Lord, I bow to you.”"
+    },
+    {
+     "ref": [
+      8,
+      3,
+      33
+     ],
+     "sa": "तं वीक्ष्य पीडितमजः सहसावतीर्य\nसग्राहमाशु सरसः कृपयोज्जहार ।\nग्राहाद्विपाटितमुखादरिणा गजेन्द्रं\nसम्पश्यतां हरिरमूमुचदुच्छ्रियाणाम् ॥",
+     "hi": "उसे पीड़ित देखकर अजन्मा हरि तुरंत उतरे और कृपा करके उसे ग्राह सहित सरोवर से बाहर खींच लिया। देवताओं के देखते-देखते उन्होंने चक्र से ग्राह का मुँह चीरकर गजेंद्र को छुड़ा दिया।",
+     "en": "Seeing him suffer, the unborn Hari came down at once and in his mercy drew him swiftly from the lake, crocodile and all. As the gods looked on, he split the crocodile's jaws with his discus and freed the king of elephants."
+    }
+   ]
+  },
+  {
+   "slug": "samudra-manthan",
+   "title_hi": "समुद्र मंथन की कथा",
+   "title_en": "Samudra Manthan: The Churning of the Ocean",
+   "seo_hi": "समुद्र मंथन कथा",
+   "seo_en": "Samudra Manthan Katha",
+   "intro_hi": "अमृत पाने के लिए देवताओं और असुरों ने मिलकर क्षीरसागर मथा। मंदराचल मथानी बना और वासुकि नाग रस्सी। पर्वत डूबने लगा तो विष्णु ने कच्छप बनकर उसे पीठ पर उठाया। सबसे पहले हालाहल विष निकला, जिसे शिव पी गए। फिर कामधेनु, ऐरावत, पारिजात, लक्ष्मी और दूसरे रत्न निकले, और अंत में अमृत का कलश लिए धन्वंतरि। विष्णु ने मोहिनी रूप धरकर अमृत देवताओं को पिलाया। छल से अमृत पीने वाले राहु का सिर चक्र से काट दिया गया।",
+   "intro_en": "Seeking amrita, the nectar of immortality, the gods and asuras together churned the ocean of milk. Mount Mandara was the churning rod and the serpent Vasuki the rope. When the mountain began to sink, Vishnu became a tortoise and bore it on his back. First came the Halahala poison, which Shiva drank. Then came Kamadhenu, Airavata, the Parijata tree, Lakshmi and other treasures, and at last Dhanvantari with the jar of amrita. Vishnu, as Mohini, gave it to the gods. Rahu, who drank by deceit, had his head cut off by the discus.",
+   "chapters": [
+    [
+     8,
+     5,
+     9
+    ]
+   ],
+   "color": "#0b5c60",
+   "art": "<path d=\"M100 8L128 66H72z\"/><path d=\"M44 44C70 60 74 34 100 44S132 58 158 38\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"6\" opacity=\"0.8\"/><circle cx=\"158\" cy=\"38\" r=\"6\"/><path d=\"M58 88C60 68 140 68 142 88z\" opacity=\"0.8\"/><circle cx=\"152\" cy=\"84\" r=\"7\" opacity=\"0.8\"/><path d=\"M68 88L62 96H74zM126 88L124 96H136z\" opacity=\"0.8\"/><circle cx=\"28\" cy=\"53.5\" r=\"4.5\" opacity=\"0.6\"/><path d=\"M22.8 60H33.2L35.8 86H20.2z\" opacity=\"0.6\"/><circle cx=\"176\" cy=\"53.5\" r=\"4.5\" opacity=\"0.6\"/><path d=\"M170.8 60H181.2L183.8 86H168.2z\" opacity=\"0.6\"/><path d=\"M12 98q11-9 22 0t22 0 22 0 22 0 22 0 22 0 22 0 22 0\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><path d=\"M12 110q11-9 22 0t22 0 22 0 22 0 22 0 22 0 22 0 22 0\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\" opacity=\"0.55\"/>",
+   "verses": [
+    {
+     "ref": [
+      8,
+      7,
+      1
+     ],
+     "sa": "ते नागराजमामन्त्र्य फलभागेन वासुकिम् ।\nपरिवीय गिरौ तस्मिन्नेत्रमब्धिं मुदान्विताः ॥",
+     "hi": "हे कुरुवंशी! फल में भाग देने की बात कहकर उन्होंने नागराज वासुकि को बुलाया, उन्हें मथानी की रस्सी बनाकर पर्वत पर लपेटा और प्रसन्न होकर समुद्र को [मथने लगे]।",
+     "en": "O descendant of Kuru, they invited Vasuki, king of the serpents, with the promise of a share, wound him round the mountain as the churning cord, and joyfully [began to churn] the ocean."
+    },
+    {
+     "ref": [
+      8,
+      7,
+      9
+     ],
+     "sa": "विलोक्य विघ्नेशविधिं तदेश्वरो दुरन्तवीर्योऽवितथाभिसन्धिः ।\nकृत्वा वपुः कच्छपमद्भुतं महत्प्रविश्य तोयं गिरिमुज्जहार ॥",
+     "hi": "विघ्नराज का यह कार्य देखकर, अनंत शक्ति और अचूक संकल्प वाले ईश्वर ने अद्भुत और विशाल कच्छप का रूप लिया, जल में प्रवेश किया और पर्वत को ऊपर उठा लिया।",
+     "en": "Seeing this work of the lord of obstacles, the Lord, whose power is boundless and whose resolve never fails, took the form of a vast and wondrous tortoise, entered the water, and raised the mountain."
+    },
+    {
+     "ref": [
+      8,
+      7,
+      19
+     ],
+     "sa": "निर्मथ्यमानादुदधेरभूद्विषं महोल्बणं हालहलाह्वमग्रतः ।\nसम्भ्रान्तमीनोन्मकराहिकच्छपात्तिमिद्विपग्राहतिमिङ्गिलाकुलात् ॥",
+     "hi": "समुद्र मथा जा रहा था। मछलियाँ, मगर, सर्प और कछुए घबरा गए और तिमि, जलहस्ती, ग्राह और तिमिंगिल व्याकुल हो उठे। तब सबसे पहले हालाहल नाम का अत्यंत उग्र विष निकला।",
+     "en": "As the ocean was churned, its fish, makaras, snakes and tortoises fled in panic, and its whales, water elephants, crocodiles and timingilas were in turmoil. Then, first of all, came the terrible poison called Halahala."
+    },
+    {
+     "ref": [
+      8,
+      7,
+      43
+     ],
+     "sa": "ततः करतलीकृत्य व्यापि हालाहलं विषम् ।\nअभक्षयन्महादेवः कृपया भूतभावनः ॥",
+     "hi": "तब प्राणियों का पालन करने वाले महादेव ने कृपा करके उस फैलते हुए हालाहल विष को हथेली में लिया और पी गए।",
+     "en": "Then Mahadeva, who cares for all beings, took the spreading Halahala poison into his palm and, out of compassion, swallowed it."
+    },
+    {
+     "ref": [
+      8,
+      8,
+      35
+     ],
+     "sa": "अमृतापूर्णकलसं बिभ्रद्वलयभूषितः ।\nस वै भगवतः साक्षाद्विष्णोरंशांशसम्भवः ॥",
+     "hi": "[धन्वंतरि] कंगन पहने, अमृत से भरा कलश लिए हुए थे। वे साक्षात् भगवान विष्णु के अंश के अंश से उत्पन्न थे।",
+     "en": "[Dhanvantari] wore bracelets and carried a jar filled with amrita. He was born of a part of a part of Lord Vishnu himself."
+    },
+    {
+     "ref": [
+      8,
+      9,
+      25
+     ],
+     "sa": "चक्रेण क्षुरधारेण जहार पिबतः शिरः ।\nहरिस्तस्य कबन्धस्तु सुधयाप्लावितोऽपतत् ॥",
+     "hi": "वह अमृत पी ही रहा था कि हरि ने तीखी धार वाले चक्र से उसका सिर काट दिया। उसका धड़, जिसे अमृत ने नहीं छुआ था, गिर पड़ा।",
+     "en": "As he drank, Hari cut off his head with the razor-edged discus. The trunk, which the amrita had not touched, fell to the ground."
+    }
+   ]
+  },
+  {
+   "slug": "vamana-bali",
+   "title_hi": "वामन अवतार और राजा बलि की कथा",
+   "title_en": "Vamana Avatar and King Bali",
+   "seo_hi": "वामन अवतार और राजा बलि कथा",
+   "seo_en": "Vamana Avatar and Raja Bali Katha",
+   "intro_hi": "असुरों के राजा बलि ने स्वर्ग जीत लिया। देवमाता अदिति के व्रत से प्रसन्न होकर विष्णु उनके पुत्र वामन के रूप में जन्मे और बलि के यज्ञ में पहुँचे। उन्होंने केवल तीन पग भूमि माँगी। गुरु शुक्राचार्य ने रोका, पर बलि ने वचन नहीं तोड़ा। वामन ने विराट होकर दो पग में पृथ्वी और स्वर्ग नाप लिए। तीसरे पग के लिए बलि ने अपना सिर आगे कर दिया। प्रसन्न होकर भगवान ने उसे सुतल लोक दिया और स्वयं उसके द्वार के रक्षक बने।",
+   "intro_en": "Bali, king of the asuras, conquered heaven. Pleased by the vow of Aditi, mother of the gods, Vishnu was born as her son Vamana, a dwarf, and came to Bali's sacrifice. He asked for only three paces of land. Bali's guru Shukracharya warned him, but Bali would not break his word. Vamana grew to fill the universe and covered earth and heaven in two steps. For the third, Bali offered his own head. The Lord was pleased, gave him the realm of Sutala, and stood guard there himself.",
+   "chapters": [
+    [
+     8,
+     15,
+     23
+    ]
+   ],
+   "color": "#8a5a12",
+   "art": "<path d=\"M10 112H190\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" opacity=\"0.4\"/><path d=\"M96 4H122V52C140 54 160 58 168 68C168 74 162 74 156 74H96z\" opacity=\"0.8\"/><circle cx=\"52\" cy=\"74.5\" r=\"5.2\"/><path d=\"M46 82H58L61 112H43z\"/><path d=\"M62 88V56\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\"/><path d=\"M44 58C48 44 76 44 80 58z\"/><circle cx=\"130\" cy=\"83.5\" r=\"6.0\"/><path d=\"M113.5 112C113.5 104.5 121 103 122.5 92.5H137.5C139 103 146.5 104.5 146.5 112z\"/>",
+   "verses": [
+    {
+     "ref": [
+      8,
+      18,
+      12
+     ],
+     "sa": "यत्तद्वपुर्भाति विभूषणायुधैरव्यक्तचिद्व्यक्तमधारयद्धरिः ।\nबभूव तेनैव स वामनो वटुः सम्पश्यतोर्दिव्यगतिर्यथा नटः ॥",
+     "hi": "आभूषणों और आयुधों से चमकता जो शरीर अव्यक्त हरि ने प्रकट करके धारण किया था, उसी से वे माता-पिता के देखते-देखते अद्भुत लीला वाले नट की तरह वामन ब्रह्मचारी बन गए।",
+     "en": "From that very body, bright with ornaments and weapons, which the unmanifest Hari had made visible, he became a dwarf, a young brahmin student, before his parents' eyes, like an actor of wondrous skill."
+    },
+    {
+     "ref": [
+      8,
+      19,
+      16
+     ],
+     "sa": "तस्मात्त्वत्तो महीमीषद्वृणेऽहं वरदर्षभात् ।\nपदानि त्रीणि दैत्येन्द्र सम्मितानि पदा मम ॥",
+     "hi": "“हे दैत्यराज! आप वर देने वालों में श्रेष्ठ हैं। मैं आपसे थोड़ी सी भूमि माँगता हूँ, अपने पैर से नपे हुए केवल तीन पग।”",
+     "en": "“So from you, best of givers, I ask for a little land, king of the Daityas: three paces, measured by my own foot.”"
+    },
+    {
+     "ref": [
+      8,
+      20,
+      21
+     ],
+     "sa": "तद्वामनं रूपमवर्धताद्भुतं हरेरनन्तस्य गुणत्रयात्मकम् ।\nभूः खं दिशो द्यौर्विवराः पयोधयस्तिर्यङ्नृदेवा ऋषयो यदासत ॥",
+     "hi": "अनंत हरि का वह त्रिगुणमय वामन रूप अद्भुत ढंग से बढ़ने लगा, यहाँ तक कि पृथ्वी, आकाश, दिशाएँ, स्वर्ग, पाताल, समुद्र, पशु-पक्षी, मनुष्य, देवता और ऋषि सब उसी में आ गए।",
+     "en": "That dwarf form of the infinite Hari, made of the three gunas, grew in a wondrous way until it held the earth, the sky, the directions, heaven, the lower worlds, the oceans, beasts, humans, gods and sages."
+    },
+    {
+     "ref": [
+      8,
+      20,
+      34
+     ],
+     "sa": "पदं द्वितीयं क्रमतस्त्रिविष्टपं न वै तृतीयाय तदीयमण्वपि ।\nउरुक्रमस्याङ्घ्रिरुपर्युपर्यथो महर्जनाभ्यां तपसः परं गतः ॥",
+     "hi": "दूसरा पग रखते ही स्वर्ग नप गया और तीसरे के लिए अणु भर भी स्थान नहीं बचा। लंबे डग भरने वाले भगवान का वह चरण ऊपर उठता हुआ महर्लोक, जनलोक और तपोलोक से भी परे पहुँच गया।",
+     "en": "His second step covered heaven, and not an atom was left for the third. The foot of the wide-striding Lord rose higher and higher, beyond the worlds of Mahar, Jana and Tapas."
+    },
+    {
+     "ref": [
+      8,
+      22,
+      2
+     ],
+     "sa": "यद्युत्तमश्लोक भवान्ममेरितं वचो व्यलीकं सुरवर्य मन्यते ।\nकरोम्यृतं तन्न भवेत्प्रलम्भनं पदं तृतीयं कुरु शीर्ष्णि मे निजम् ॥",
+     "hi": "[बलि ने कहा] “हे देवश्रेष्ठ! यदि आप मेरे दिए वचन को झूठा मानते हैं, तो मैं उसे सत्य करता हूँ, वह छल नहीं होगा। अपना तीसरा पग मेरे सिर पर रखिए।”",
+     "en": "[Bali said] “Best of gods, if you think the word I gave was false, I will make it true. It shall be no deceit. Place your third step upon my head.”"
+    },
+    {
+     "ref": [
+      8,
+      22,
+      35
+     ],
+     "sa": "रक्षिष्ये सर्वतोऽहं त्वां सानुगं सपरिच्छदम् ।\nसदा सन्निहितं वीर तत्र मां द्रक्ष्यते भवान् ॥",
+     "hi": "“हे वीर! मैं सेवकों और सामग्री सहित तुम्हारी सब ओर से रक्षा करूँगा। वहाँ तुम मुझे सदा अपने पास देखोगे।”",
+     "en": "“Hero, I will protect you on every side, with your followers and all you own. There you will always see me close beside you.”"
+    }
+   ]
+  },
+  {
+   "slug": "ajamila",
+   "title_hi": "अजामिल की कथा",
+   "title_en": "Ajamila: Saved by a Name",
+   "seo_hi": "अजामिल कथा",
+   "seo_en": "Ajamila Katha",
+   "intro_hi": "कान्यकुब्ज का ब्राह्मण अजामिल सदाचार छोड़कर जुए, छल और चोरी से जीविका चलाने लगा था। उसने सबसे छोटे पुत्र का नाम नारायण रखा था। मृत्यु के समय यमदूतों को देखकर उसने घबराकर अपने पुत्र को पुकारा, “नारायण!” यह नाम सुनते ही विष्णु के दूत आए और यमदूतों को रोक दिया। दोनों पक्षों का संवाद सुनकर अजामिल को पछतावा हुआ। वह गंगाद्वार गया, योग में मन लगाया और अंत में विष्णु के धाम को गया।",
+   "intro_en": "Ajamila, a brahmin of Kanyakubja, had given up right conduct and lived by gambling, cheating and theft. He had named his youngest son Narayana. At the hour of death he saw Yama's messengers and in terror called out to his son, “Narayana!” At the sound of the name, Vishnu's messengers came and stopped them. Ajamila heard the two sides argue and was filled with remorse. He went to Gangadvara, turned his mind to yoga, and at last went to Vishnu's abode.",
+   "chapters": [
+    [
+     6,
+     1,
+     3
+    ]
+   ],
+   "color": "#6b3a2a",
+   "art": "<circle cx=\"144\" cy=\"40\" r=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"144\" cy=\"40\" r=\"3\"/><path d=\"M166 40L171 40M160 56L163 59M144 62L144 67M128 56L125 59M122 40L117 40M128 24L125 21M144 18L144 13M160 24L163 21\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\"/><path d=\"M20 20C44 24 58 30 66 42\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"5\" opacity=\"0.8\"/><ellipse cx=\"78\" cy=\"60\" rx=\"18\" ry=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"5\" opacity=\".8\"/><path d=\"M108 48L96 54M112 62L100 64\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><path d=\"M40 112C44 98 70 98 88 100H160V112z\"/><circle cx=\"34\" cy=\"102\" r=\"9\"/><path d=\"M10 112H190\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" opacity=\"0.4\"/>",
+   "verses": [
+    {
+     "ref": [
+      6,
+      1,
+      21
+     ],
+     "sa": "कान्यकुब्जे द्विजः कश्चिद्दासीपतिरजामिलः\nनाम्ना नष्टसदाचारो दास्याः संसर्गदूषितः ॥",
+     "hi": "कान्यकुब्ज में अजामिल नाम का एक ब्राह्मण था, जो एक दासी का पति था। दासी की संगति से दूषित होकर उसका सदाचार नष्ट हो गया था।",
+     "en": "In Kanyakubja there was a brahmin named Ajamila, husband of a servant woman. Corrupted by his association with her, he had lost all right conduct."
+    },
+    {
+     "ref": [
+      6,
+      1,
+      24
+     ],
+     "sa": "तस्य प्रवयसः पुत्रा दश तेषां तु योऽवमः\nबालो नारायणो नाम्ना पित्रोश्च दयितो भृशम् ॥",
+     "hi": "उस वृद्ध के दस पुत्र थे। उनमें सबसे छोटा नारायण नाम का बालक था, जो माता-पिता को बहुत प्यारा था।",
+     "en": "The old man had ten sons. The youngest, a little boy named Narayana, was very dear to his parents."
+    },
+    {
+     "ref": [
+      6,
+      1,
+      29
+     ],
+     "sa": "दूरे क्रीडनकासक्तं पुत्रं नारायणाह्वयम्\nप्लावितेन स्वरेणोच्चैराजुहावाकुलेन्द्रियः ॥",
+     "hi": "दूर खेल में लगे अपने नारायण नाम के पुत्र को उसने व्याकुल होकर ऊँचे और लंबे स्वर में पुकारा।",
+     "en": "His senses in turmoil, he called in a loud, long-drawn cry to his son named Narayana, who was busy playing some way off."
+    },
+    {
+     "ref": [
+      6,
+      1,
+      31
+     ],
+     "sa": "विकर्षतोऽन्तर्हृदयाद्दासीपतिमजामिलम्\nयमप्रेष्यान्विष्णुदूता वारयामासुरोजसा ॥",
+     "hi": "यमदूत दासी के पति अजामिल को उसके हृदय के भीतर से खींच रहे थे। विष्णु के दूतों ने उन्हें बलपूर्वक रोक दिया।",
+     "en": "Yama's servants were dragging Ajamila, the servant woman's husband, out from within his heart, when Vishnu's messengers stopped them by force."
+    },
+    {
+     "ref": [
+      6,
+      2,
+      14
+     ],
+     "sa": "साङ्केत्यं पारिहास्यं वा स्तोभं हेलनमेव वा\nवैकुण्ठनामग्रहणमशेषाघहरं विदुः ॥",
+     "hi": "“किसी और के संकेत में, हँसी में, गीत के आलाप में या अनादर से ही लिया गया वैकुंठ का नाम भी सब पापों को हरने वाला माना गया है।”",
+     "en": "“Said to mean someone else, in jest, to fill out a song, or even in scorn, the name of the Lord of Vaikuntha is known to take away every sin.”"
+    },
+    {
+     "ref": [
+      6,
+      2,
+      49
+     ],
+     "sa": "म्रियमाणो हरेर्नाम गृणन्पुत्रोपचारितम्\nअजामिलोऽप्यगाद्धाम किमुत श्रद्धया गृणन् ॥",
+     "hi": "मरते समय पुत्र को पुकारने के बहाने हरि का नाम लेने वाला अजामिल भी भगवान के धाम को गया। फिर जो श्रद्धा से नाम ले, उसका क्या कहना!",
+     "en": "Even Ajamila, who at death spoke Hari's name only in calling to his son, went to his abode. How much more, then, one who speaks it with faith!"
+    }
+   ]
+  },
+  {
+   "slug": "jada-bharata",
+   "title_hi": "जड़ भरत की कथा",
+   "title_en": "Jada Bharata: The King Who Became a Deer",
+   "seo_hi": "जड़ भरत कथा",
+   "seo_en": "Jada Bharata Katha",
+   "intro_hi": "राजा भरत राज्य छोड़कर वन में भगवान की आराधना करते थे। वहाँ उन्होंने नदी में गिरे एक अनाथ मृगशिशु को बचाया और उससे ऐसा मोह हुआ कि मरते समय भी उसी का ध्यान रहा। अगले जन्म में वे मृग हुए, पर पूर्वजन्म की स्मृति बनी रही। तीसरे जन्म में वे ब्राह्मण हुए और आसक्ति से बचने के लिए जड़ जैसे बनकर रहे। राजा रहूगण की पालकी में वे कहार बनाए गए, और उनके उत्तर सुनकर राजा ने उनसे आत्मज्ञान पाया।",
+   "intro_en": "King Bharata gave up his kingdom to worship the Lord in the forest. There he rescued an orphaned fawn from a river, and grew so attached to it that he thought of nothing else even as he died. He was born as a deer, but kept the memory of his past life. In his third birth he was a brahmin, and lived as if dull-witted to stay free of attachment. Made to carry King Rahugana's palanquin, he answered the king's taunts, and the king received from him the knowledge of the self.",
+   "chapters": [
+    [
+     5,
+     7,
+     14
+    ]
+   ],
+   "color": "#2f6b3f",
+   "art": "<path d=\"M10 112H190\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" opacity=\"0.4\"/><path d=\"M58 112V84C58 72 70 70 82 70H106L118 46L132 50L138 58L128 62L122 84V112H116V90H70V112z\"/><path d=\"M120 46L112 24M116 34L104 28M126 46L134 24M130 34L142 28\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><circle cx=\"166\" cy=\"83.5\" r=\"6.0\" opacity=\"0.6\"/><path d=\"M149.5 112C149.5 104.5 157 103 158.5 92.5H173.5C175 103 182.5 104.5 182.5 112z\" opacity=\"0.6\"/><path d=\"M58 74L50 68L60 70z\"/>",
+   "verses": [
+    {
+     "ref": [
+      5,
+      10,
+      9
+     ],
+     "sa": "त्वयोदितं व्यक्तमविप्रलब्धं भर्तुः स मे स्याद्यदि वीर भारः\nगन्तुर्यदि स्यादधिगम्यमध्वा पीवेति राशौ न विदां प्रवादः ॥",
+     "hi": "“वीर! तुमने जो कहा वह स्पष्ट है, उसमें कोई छल नहीं। यदि भार है तो ढोने वाले शरीर का है, यदि मार्ग और गंतव्य है तो चलने वाले का। ‘मोटा’ तो पंचभूतों के इस ढेर को कहते हैं, ज्ञानी आत्मा को ऐसा नहीं कहते।”",
+     "en": "“Hero, what you say is plain and no mockery. If there is a burden, it belongs to the body that bears it; if there is a road and a goal, they belong to the one who walks. ‘Stout’ is said of this heap of elements. The wise do not say it of the self.”"
+    },
+    {
+     "ref": [
+      5,
+      10,
+      16
+     ],
+     "sa": "कस्त्वं निगूढश्चरसि द्विजानां बिभर्षि सूत्रं कतमोऽवधूतः\nकस्यासि कुत्रत्य इहापि कस्मात्क्षेमाय नश्चेदसि नोत शुक्लः ॥",
+     "hi": "[रहूगण ने कहा] “आप कौन हैं जो छिपकर विचरते हैं? आपने द्विजों का यज्ञोपवीत पहना है। आप कौन से अवधूत हैं? किसके पुत्र हैं, कहाँ के हैं और यहाँ क्यों आए हैं? यदि हमारे कल्याण के लिए आए हैं, तो कहीं आप शुद्ध स्वरूप [कपिल] ही तो नहीं?”",
+     "en": "[Rahugana said] “Who are you, going about hidden like this? You wear the thread of the twice-born. Which of the avadhutas are you? Whose son, from where, and why are you here? If you have come for our good, are you not the pure one himself [Kapila]?”"
+    },
+    {
+     "ref": [
+      5,
+      12,
+      12
+     ],
+     "sa": "रहूगणैतत्तपसा न याति न चेज्यया निर्वपणाद्गृहाद्वा\nन च्छन्दसा नैव जलाग्निसूर्यैर्विना महत्पादरजोऽभिषेकम् ॥",
+     "hi": "“रहूगण! महापुरुषों के चरणों की धूल से स्नान किए बिना यह ज्ञान न तप से मिलता है, न यज्ञ से, न अन्नदान से, न गृहस्थ-धर्म से, न वेद से, न जल, अग्नि या सूर्य की उपासना से।”",
+     "en": "“Rahugana, without bathing in the dust of the feet of the great, this is not reached by penance, by sacrifice, by gifts of food, by the duties of a householder, by the Vedas, or by worship of water, fire or the sun.”"
+    },
+    {
+     "ref": [
+      5,
+      12,
+      14
+     ],
+     "sa": "अहं पुरा भरतो नाम राजा विमुक्तदृष्टश्रुतसङ्गबन्धः\nआराधनं भगवत ईहमानो मृगोऽभवं मृगसङ्गाद्धतार्थः ॥",
+     "hi": "“पहले मैं भरत नाम का राजा था। देखे और सुने हुए विषयों के बंधन से मुक्त होकर भगवान की आराधना करता था। एक मृग की आसक्ति से मैं स्वयं मृग हुआ और मेरा प्रयोजन नष्ट हो गया।”",
+     "en": "“Once I was a king named Bharata. Free of all ties to things seen and heard of, I worshipped the Lord. Through attachment to a deer I became a deer, and my purpose was lost.”"
+    },
+    {
+     "ref": [
+      5,
+      12,
+      15
+     ],
+     "sa": "सा मां स्मृतिर्मृगदेहेऽपि वीर कृष्णार्चनप्रभवा नो जहाति\nअथो अहं जनसङ्गादसङ्गो विशङ्कमानोऽविवृतश्चरामि ॥",
+     "hi": "“वीर! कृष्ण की आराधना से उत्पन्न वह स्मृति मृग के शरीर में भी मुझसे नहीं छूटी। इसलिए मैं लोगों की संगति से शंकित, असंग होकर, अपने को छिपाए विचरता हूँ।”",
+     "en": "“Hero, even in a deer's body that memory, born of the worship of Krishna, did not leave me. So now, wary of people's company, I go about unattached and unrecognised.”"
+    }
+   ]
+  },
+  {
+   "slug": "parikshit-shaap",
+   "title_hi": "राजा परीक्षित को शाप की कथा",
+   "title_en": "The Curse of King Parikshit",
+   "seo_hi": "राजा परीक्षित श्राप कथा",
+   "seo_en": "Raja Parikshit Shaap Katha",
+   "intro_hi": "अर्जुन के पौत्र राजा परीक्षित शिकार में भूखे-प्यासे शमीक मुनि के आश्रम पहुँचे। मुनि समाधि में थे और उन्होंने उत्तर नहीं दिया। क्रोध में राजा ने उनके कंधे पर मरा हुआ साँप डाल दिया। मुनि के पुत्र शृंगी ने शाप दिया कि सातवें दिन तक्षक नाग राजा को डसेगा। परीक्षित को अपने काम पर पछतावा हुआ। राज्य छोड़कर वे गंगा के तट पर बैठ गए, जहाँ शुकदेव ने उन्हें भागवत सुनाया।",
+   "intro_en": "Hungry and thirsty from the hunt, King Parikshit, grandson of Arjuna, came to the hermitage of the sage Shamika. The sage was in deep meditation and did not answer. In anger the king laid a dead snake on his shoulder. The sage's son Shringi cursed him to die on the seventh day from the bite of the serpent Takshaka. Parikshit was filled with regret. He gave up his kingdom and sat on the bank of the Ganga, where Shukadeva told him the Bhagavata.",
+   "chapters": [
+    [
+     1,
+     18,
+     19
+    ]
+   ],
+   "color": "#5b1f1f",
+   "art": "<path d=\"M10 112H190\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" opacity=\"0.4\"/><circle cx=\"92\" cy=\"58.8\" r=\"11.2\"/><path d=\"M61.2 112C61.2 98 75.2 95.2 78 75.6H106C108.8 95.2 122.8 98 122.8 112z\"/><path d=\"M66 92C68 72 82 84 94 80S120 70 122 88C122 96 114 98 112 92\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"7\" opacity=\"0.65\"/><path d=\"M150 24C172 44 172 78 150 98M150 24L150 98\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" opacity=\"0.7\"/><path d=\"M88 48L92 34L98 48z\"/>",
+   "verses": [
+    {
+     "ref": [
+      1,
+      18,
+      28
+     ],
+     "sa": "अलब्धतृणभूम्यादिरसम्प्राप्तार्घ्यसूनृतः ।\nअवज्ञातमिवात्मानं मन्यमानश्चुकोप ह ॥",
+     "hi": "बैठने को न आसन मिला न भूमि, न जल मिला न मीठे वचन। राजा ने इसे अपना अपमान समझा और क्रोधित हो गया।",
+     "en": "He was given no seat, not even a place on the ground, no water and no kind word. He felt himself slighted, and grew angry."
+    },
+    {
+     "ref": [
+      1,
+      18,
+      30
+     ],
+     "sa": "स तु ब्रह्मऋषेरंसे गतासुमुरगं रुषा ।\nविनिर्गच्छन्धनुष्कोट्या निधाय पुरमागतः ॥",
+     "hi": "आश्रम से निकलते समय उसने क्रोध में धनुष की नोक से एक मरा हुआ साँप ब्रह्मर्षि के कंधे पर डाल दिया और अपने नगर लौट आया।",
+     "en": "As he left, in his anger he picked up a dead snake with the tip of his bow, laid it on the brahmin sage's shoulder, and went back to his city."
+    },
+    {
+     "ref": [
+      1,
+      18,
+      37
+     ],
+     "sa": "इति लङ्घितमर्यादं तक्षकः सप्तमेऽहनि ।\nदङ्क्ष्यति स्म कुलाङ्गारं चोदितो मे ततद्रुहम् ॥",
+     "hi": "“मर्यादा तोड़ने वाले, मेरे पिता से द्रोह करने वाले इस कुल के अंगारे को मेरी प्रेरणा से तक्षक सातवें दिन डसेगा।”",
+     "en": "“He has crossed all bounds and wronged my father, this burning coal of his family. Sent by me, Takshaka will bite him on the seventh day.”"
+    },
+    {
+     "ref": [
+      1,
+      19,
+      1
+     ],
+     "sa": "महीपतिस्त्वथ तत्कर्म गर्ह्यं विचिन्तयन्नात्मकृतं सुदुर्मनाः ।\nअहो मया नीचमनार्यवत्कृतं निरागसि ब्रह्मणि गूढतेजसि ॥",
+     "hi": "राजा अपने किए उस निंदनीय काम को सोचकर बहुत दुखी हुआ। “हाय! मैंने छिपे हुए तेज वाले एक निरपराध ब्राह्मण के साथ नीच और अनार्य काम किया है।”",
+     "en": "Thinking over the shameful thing he had done, the king was deeply troubled. “Alas, I have done a low and ignoble deed to a blameless brahmin whose power was hidden.”"
+    },
+    {
+     "ref": [
+      1,
+      19,
+      4
+     ],
+     "sa": "स चिन्तयन्नित्थमथाशृणोद्यथा मुनेः सुतोक्तो निरृतिस्तक्षकाख्यः ।\nस साधु मेने न चिरेण तक्षका नलं प्रसक्तस्य विरक्तिकारणम् ॥",
+     "hi": "वह इस प्रकार सोच ही रहा था कि उसने मुनि-पुत्र की कही, तक्षक नाम की अपनी मृत्यु की बात सुनी। उसने तक्षक की उस अग्नि को अच्छा माना, क्योंकि वह आसक्त मनुष्य को शीघ्र ही वैराग्य देने वाली थी।",
+     "en": "As he was thinking this, he heard of the death named Takshaka that the sage's son had pronounced. He judged the fire of Takshaka to be a good thing, for it would soon free an attached man from his attachments."
+    },
+    {
+     "ref": [
+      1,
+      19,
+      5
+     ],
+     "sa": "अथो विहायेमममुं च लोकं विमर्शितौ हेयतया पुरस्तात् ।\nकृष्णाङ्घ्रिसेवामधिमन्यमान उपाविशत्प्रायममर्त्यनद्याम् ॥",
+     "hi": "इस लोक और परलोक को वह पहले ही त्यागने योग्य मान चुका था। अब दोनों को छोड़कर, कृष्ण के चरणों की सेवा को सबसे ऊँचा मानते हुए, वह अन्न-जल त्यागने का व्रत लेकर देवनदी गंगा के तट पर बैठ गया।",
+     "en": "He had already judged this world and the next as things to be given up. Now he left them both, and holding the service of Krishna's feet above all else, sat down by the Ganga, river of the immortals, under the vow of a final fast."
+    }
+   ]
+  },
+  {
+   "slug": "matsya-avatar",
+   "title_hi": "मत्स्य अवतार की कथा",
+   "title_en": "Matsya Avatar: The Great Fish",
+   "seo_hi": "मत्स्य अवतार कथा",
+   "seo_en": "Matsya Avatar Katha",
+   "intro_hi": "राजा सत्यव्रत नदी में जल अर्पण कर रहे थे कि उनकी अंजलि में एक छोटी मछली आ गई और उसने रक्षा माँगी। राजा ने उसे कमंडलु में रखा, पर वह बढ़ती गई और अंत में समुद्र में ले जानी पड़ी। तब राजा ने उसे भगवान जाना। मत्स्य ने बताया कि सातवें दिन तीनों लोक जल में डूब जाएँगे और एक नाव आएगी। राजा सप्तर्षियों, बीजों और औषधियों के साथ उस पर चढ़े और महान सर्प से उसे मत्स्य के सींग से बाँध दिया।",
+   "intro_en": "King Satyavrata was offering water in a river when a tiny fish came into his cupped hands and asked for protection. He kept it in his water pot, but it grew and grew until it had to be taken to the ocean, and the king knew it was the Lord. The fish told him that on the seventh day the three worlds would sink under water and a boat would come. The king boarded it with the seven sages, seeds and herbs, and tied it to the fish's horn with the great serpent.",
+   "chapters": [
+    [
+     8,
+     24,
+     24
+    ]
+   ],
+   "color": "#1f5f8b",
+   "art": "<path d=\"M40 80C58 54 104 52 128 76L152 60V98L128 86C104 104 58 102 40 80z\"/><circle cx=\"62\" cy=\"76\" r=\"4\" opacity=\"0.3\"/><path d=\"M66 58L58 34\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"5\"/><path d=\"M58 36C36 30 30 40 24 44\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" opacity=\"0.7\"/><path d=\"M8 40H52L44 54H16z\" opacity=\"0.8\"/><circle cx=\"24\" cy=\"19.5\" r=\"3.1\" opacity=\"0.8\"/><path d=\"M20.4 24H27.6L29.4 42H18.6z\" opacity=\"0.8\"/><circle cx=\"36\" cy=\"19.5\" r=\"3.1\" opacity=\"0.8\"/><path d=\"M32.4 24H39.6L41.4 42H30.6z\" opacity=\"0.8\"/><path d=\"M12 98q11-9 22 0t22 0 22 0 22 0 22 0 22 0 22 0 22 0\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><path d=\"M12 110q11-9 22 0t22 0 22 0 22 0 22 0 22 0 22 0 22 0\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\" opacity=\"0.55\"/>",
+   "verses": [
+    {
+     "ref": [
+      8,
+      24,
+      12
+     ],
+     "sa": "एकदा कृतमालायां कुर्वतो जलतर्पणम् ।\nतस्याञ्जल्युदके काचिच्छफर्येकाभ्यपद्यत ॥",
+     "hi": "एक बार वे कृतमाला नदी में जल का तर्पण कर रहे थे, तभी उनकी अंजलि के जल में एक छोटी मछली आ गई।",
+     "en": "Once, as he was offering water in the Kritamala river, a tiny fish came into the water in his cupped hands."
+    },
+    {
+     "ref": [
+      8,
+      24,
+      14
+     ],
+     "sa": "तमाह सातिकरुणं महाकारुणिकं नृपम् ।\nयादोभ्यो ज्ञातिघातिभ्यो दीनां मां दीनवत्सल ।\nकथं विसृजसे राजन्भीतामस्मिन्सरिज्जले ॥",
+     "hi": "मछली ने उस परम दयालु राजा से बहुत करुण स्वर में कहा, “हे दीनों पर दया करने वाले राजन्! अपनी ही जाति को मारने वाले जलचरों से डरी हुई मुझ दीन को इस नदी के जल में क्यों छोड़ रहे हैं?”",
+     "en": "The fish spoke most pitifully to that very compassionate king: “O king, kind to the helpless, I am weak and afraid of the water creatures that kill their own kind. How can you throw me into this river?”"
+    },
+    {
+     "ref": [
+      8,
+      24,
+      33
+     ],
+     "sa": "त्रिलोक्यां लीयमानायां संवर्ताम्भसि वै तदा ।\nउपस्थास्यति नौः काचिद्विशाला त्वां मयेरिता ॥",
+     "hi": "“जब तीनों लोक प्रलय के जल में डूबने लगेंगे, तब मेरी भेजी हुई एक विशाल नाव तुम्हारे पास आएगी।”",
+     "en": "“When the three worlds are sinking into the waters of dissolution, a great boat, sent by me, will come to you.”"
+    },
+    {
+     "ref": [
+      8,
+      24,
+      36
+     ],
+     "sa": "दोधूयमानां तां नावं समीरेण बलीयसा ।\nउपस्थितस्य मे शृङ्गे निबध्नीहि महाहिना ॥",
+     "hi": "“जब प्रबल वायु उस नाव को झकझोरेगी, तब मैं पास ही रहूँगा। उस महान सर्प से नाव को मेरे सींग से बाँध देना।”",
+     "en": "“When a mighty wind tosses that boat, I will be close by. Tie it to my horn with the great serpent.”"
+    },
+    {
+     "ref": [
+      8,
+      24,
+      44
+     ],
+     "sa": "सोऽनुध्यातस्ततो राज्ञा प्रादुरासीन्महार्णवे ।\nएकशृङ्गधरो मत्स्यो हैमो नियुतयोजनः ॥",
+     "hi": "राजा ने ध्यान किया, तब महासागर में एक सींग वाला, एक लाख योजन लंबा सोने का मत्स्य प्रकट हुआ।",
+     "en": "Then, as the king meditated on him, a golden fish with a single horn, a hundred thousand yojanas long, appeared in the great ocean."
+    },
+    {
+     "ref": [
+      8,
+      24,
+      57
+     ],
+     "sa": "अतीतप्रलयापाय उत्थिताय स वेधसे ।\nहत्वासुरं हयग्रीवं वेदान्प्रत्याहरद्धरिः ॥",
+     "hi": "पिछली प्रलय के अंत में हरि ने असुर हयग्रीव को मारकर जागे हुए ब्रह्मा को वेद लौटा दिए।",
+     "en": "At the end of the last dissolution, Hari killed the asura Hayagriva and gave the Vedas back to Brahma, who had awakened."
+    }
+   ]
+  },
+  {
+   "slug": "ambarisha",
+   "title_hi": "राजा अम्बरीष की कथा",
+   "title_en": "Ambarisha and the Wrath of Durvasa",
+   "seo_hi": "राजा अंबरीष और दुर्वासा कथा",
+   "seo_en": "Raja Ambarish and Durvasa Katha",
+   "intro_hi": "विष्णु-भक्त राजा अम्बरीष एकादशी व्रत का पारण करने वाले थे कि दुर्वासा ऋषि अतिथि बनकर आए और स्नान को चले गए। द्वादशी बीत रही थी, इसलिए राजा ने केवल जल पीकर व्रत पूरा किया। दुर्वासा ने इसे अपमान माना और राजा को मारने के लिए कृत्या उत्पन्न की। सुदर्शन चक्र ने कृत्या को जला दिया और दुर्वासा के पीछे लग गया। विष्णु ने भी उन्हें अम्बरीष के ही पास भेजा। राजा ने प्रार्थना करके चक्र को शांत किया।",
+   "intro_en": "King Ambarisha, a devotee of Vishnu, was about to end his Ekadashi fast when the sage Durvasa came as a guest and went off to bathe. The time to break the fast was passing, so the king took only a sip of water. Durvasa took this as an insult and created a demoness, a kritya, to kill him. The Sudarshana discus burned her up and then chased Durvasa through all the worlds. Even Vishnu sent him back to Ambarisha, whose prayer calmed the discus.",
+   "chapters": [
+    [
+     9,
+     4,
+     5
+    ]
+   ],
+   "color": "#a0522d",
+   "art": "<path d=\"M10 112H190\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" opacity=\"0.4\"/><circle cx=\"66\" cy=\"68.3\" r=\"9.2\"/><path d=\"M40.7 112C40.7 100.5 52.2 98.2 54.5 82.1H77.5C79.8 98.2 91.3 100.5 91.3 112z\"/><path d=\"M56 60L58 46L64 54L67 44L70 54L76 46L78 60z\"/><circle cx=\"138\" cy=\"46\" r=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"138\" cy=\"46\" r=\"3\"/><path d=\"M162 46L167 46M155 63L159 67M138 70L138 75M121 63L117 67M114 46L109 46M121 29L117 25M138 22L138 17M155 29L159 25\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\"/><path d=\"M122 88C116 78 126 74 124 64C136 70 138 80 134 88zM146 90C142 80 152 78 152 68C162 76 160 86 156 90z\" opacity=\"0.6\"/>",
+   "verses": [
+    {
+     "ref": [
+      9,
+      4,
+      18
+     ],
+     "sa": "स वै मनः कृष्णपदारविन्दयोर्वचांसि वैकुण्ठगुणानुवर्णने\nकरौ हरेर्मन्दिरमार्जनादिषु श्रुतिं चकाराच्युतसत्कथोदये ॥",
+     "hi": "उन्होंने मन को कृष्ण के चरण-कमलों में, वाणी को वैकुंठनाथ के गुणगान में, हाथों को हरि-मंदिर की सफ़ाई में और कानों को अच्युत की पावन कथा सुनने में लगाया।",
+     "en": "He set his mind on Krishna's lotus feet, his speech on the virtues of the Lord of Vaikuntha, his hands on cleaning Hari's temple, and his ears on hearing the good stories of Achyuta."
+    },
+    {
+     "ref": [
+      9,
+      4,
+      40
+     ],
+     "sa": "अम्भसा केवलेनाथ करिष्ये व्रतपारणम्\nआहुरब्भक्षणं विप्रा ह्यशितं नाशितं च तत् ॥",
+     "hi": "“इसलिए मैं केवल जल पीकर व्रत का पारण करूँगा। हे ब्राह्मणो! जल पीने को भोजन करना भी कहा गया है और न करना भी।”",
+     "en": "“So I will end the fast with water alone. O brahmins, drinking water is said to be both eating and not eating.”"
+    },
+    {
+     "ref": [
+      9,
+      4,
+      46
+     ],
+     "sa": "एवं ब्रुवाण उत्कृत्य जटां रोषप्रदीपितः\nतया स निर्ममे तस्मै कृत्यां कालानलोपमाम् ॥",
+     "hi": "यह कहते हुए क्रोध से जलते दुर्वासा ने अपनी एक जटा उखाड़ी और उससे राजा के लिए प्रलय की अग्नि जैसी कृत्या बनाई।",
+     "en": "Saying this, Durvasa, ablaze with anger, tore out a lock of his matted hair and from it made a kritya against the king, like the fire at the end of time."
+    },
+    {
+     "ref": [
+      9,
+      4,
+      48
+     ],
+     "sa": "प्राग्दिष्टं भृत्यरक्षायां पुरुषेण महात्मना\nददाह कृत्यां तां चक्रं क्रुद्धाहिमिव पावकः ॥",
+     "hi": "परम पुरुष ने अपने सेवक की रक्षा के लिए चक्र को पहले ही नियुक्त कर रखा था। उसने कृत्या को ऐसे जला डाला जैसे अग्नि क्रोधित साँप को।",
+     "en": "The supreme Person had already set his discus to protect his servant. It burned up the kritya as fire burns an angry snake."
+    },
+    {
+     "ref": [
+      9,
+      4,
+      63
+     ],
+     "sa": "अहं भक्तपराधीनो ह्यस्वतन्त्र इव द्विज\nसाधुभिर्ग्रस्तहृदयो भक्तैर्भक्तजनप्रियः ॥",
+     "hi": "“हे ब्राह्मण! मैं भक्तों के अधीन हूँ, मानो स्वतंत्र ही नहीं। साधु भक्तों ने मेरे हृदय को बाँध रखा है, और भक्तजन मुझे प्रिय हैं।”",
+     "en": "“Brahmin, I am in the hands of my devotees, as though I were not free. Good and loving devotees hold my heart, and they are dear to me.”"
+    },
+    {
+     "ref": [
+      9,
+      5,
+      12
+     ],
+     "sa": "इति संस्तुवतो राज्ञो विष्णुचक्रं सुदर्शनम्\nअशाम्यत्सर्वतो विप्रं प्रदहद्राजयाच्ञया ॥",
+     "hi": "राजा के इस प्रकार स्तुति करने पर, ब्राह्मण को सब ओर से जलाता हुआ विष्णु का सुदर्शन चक्र राजा की प्रार्थना से शांत हो गया।",
+     "en": "As the king praised it in this way, Vishnu's discus Sudarshana, which was scorching the brahmin on every side, grew calm at the king's prayer."
+    }
+   ]
+  },
+  {
+   "slug": "shukadeva",
+   "title_hi": "शुकदेव जी की कथा",
+   "title_en": "Shukadeva: The Sage Who Told the Bhagavata",
+   "seo_hi": "शुकदेव जी की कथा",
+   "seo_en": "Shukadeva Katha",
+   "intro_hi": "व्यास के पुत्र शुकदेव जन्म से ही विरक्त थे। वे घर छोड़कर चले तो विरह से व्याकुल व्यास ने पुकारा, “पुत्र!” और उत्तर वृक्षों ने दिया। उन्होंने अपने पिता से भागवत पढ़ा था। जब राजा परीक्षित गंगा के तट पर अपनी मृत्यु की प्रतीक्षा कर रहे थे, तब सोलह वर्ष के शुकदेव वहाँ आए। राजा ने पूछा कि मरने वाले मनुष्य को क्या करना चाहिए। उत्तर में शुकदेव ने उन्हें पूरा भागवत सुनाया।",
+   "intro_en": "Shukadeva, the son of Vyasa, was detached from the world from the start. When he walked away from home, Vyasa, grieving at the parting, called out “My son!” and the trees answered. He had studied the Bhagavata with his father. When King Parikshit sat by the Ganga awaiting his death, Shukadeva came there, a youth of sixteen. The king asked what a person about to die should do. In answer, Shukadeva told him the whole Bhagavata.",
+   "chapters": [
+    [
+     1,
+     2,
+     2
+    ],
+    [
+     1,
+     4,
+     4
+    ],
+    [
+     1,
+     19,
+     19
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     12,
+     6,
+     6
+    ]
+   ],
+   "color": "#2f5d50",
+   "art": "<path d=\"M10 112H190\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" opacity=\"0.4\"/><path d=\"M150 112V70H158V112z\" opacity=\"0.6\"/><circle cx=\"154\" cy=\"48\" r=\"26\" opacity=\"0.5\"/><circle cx=\"134\" cy=\"60\" r=\"14\" opacity=\"0.5\"/><circle cx=\"174\" cy=\"60\" r=\"14\" opacity=\"0.5\"/><circle cx=\"82\" cy=\"64.5\" r=\"10.0\"/><path d=\"M54.5 112C54.5 99.5 67 97 69.5 79.5H94.5C97 97 109.5 99.5 109.5 112z\"/><path d=\"M60 100H104V106H60z\" opacity=\"0.35\"/><path d=\"M36 104H54M36 98H54M36 92H54\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\" opacity=\"0.7\"/><path d=\"M112 38C120 30 130 34 130 42L140 48L126 50C118 52 112 46 112 38z\"/>",
+   "verses": [
+    {
+     "ref": [
+      1,
+      2,
+      2
+     ],
+     "sa": "यं प्रव्रजन्तमनुपेतमपेतकृत्यं द्वैपायनो विरहकातर आजुहाव ।\nपुत्रेति तन्मयतया तरवोऽभिनेदुस्तं सर्वभूतहृदयं मुनिमानतोऽस्मि ॥",
+     "hi": "जिनका उपनयन भी नहीं हुआ था और जिन्हें कोई कर्म शेष नहीं था, वे जब संन्यास लेकर चले, तो विरह से व्याकुल व्यास ने “पुत्र!” पुकारा, और उनसे तन्मय हुए वृक्षों ने उत्तर दिया। सब प्राणियों के हृदय में बसे उन मुनि को मैं प्रणाम करता हूँ।",
+     "en": "He went forth uninitiated, with no rites left to perform. Vyasa, grieving at the parting, called out “My son!” and the trees, filled with his presence, answered. I bow to that sage, who is in the heart of all beings."
+    },
+    {
+     "ref": [
+      1,
+      4,
+      5
+     ],
+     "sa": "दृष्ट्वानुयान्तमृषिमात्मजमप्यनग्नं देव्यो ह्रिया परिदधुर्न सुतस्य चित्रम् ।\nतद्वीक्ष्य पृच्छति मुनौ जगदुस्तवास्ति स्त्रीपुम्भिदा न तु सुतस्य विविक्तदृष्टेः ॥",
+     "hi": "पुत्र के पीछे जाते हुए ऋषि व्यास नग्न नहीं थे, फिर भी उन्हें देखकर देवियों ने लज्जा से वस्त्र पहन लिए, पर उनके पुत्र को देखकर नहीं। यह आश्चर्य देखकर मुनि ने पूछा तो वे बोलीं, “आपमें स्त्री-पुरुष का भेद है, पर शुद्ध दृष्टि वाले आपके पुत्र में नहीं।”",
+     "en": "The sage Vyasa was following his son and was not naked, yet the celestial women covered themselves in shyness on seeing him, though not on seeing his son. Struck by this, he asked them why. They said, “You see woman and man as different. Your son, whose sight is pure, does not.”"
+    },
+    {
+     "ref": [
+      1,
+      19,
+      25
+     ],
+     "sa": "तत्राभवद्भगवान्व्यासपुत्रो यदृच्छया गामटमानोऽनपेक्षः ।\nअलक्ष्यलिङ्गो निजलाभतुष्टो वृतश्च बालैरवधूतवेषः ॥",
+     "hi": "तभी व्यास के पुत्र भगवान शुकदेव वहाँ आए। वे अपनी इच्छा से पृथ्वी पर विचरते थे, किसी से कुछ नहीं चाहते थे, किसी आश्रम का चिह्न नहीं रखते थे और आत्मलाभ से संतुष्ट थे। अवधूत वेश में उन्हें बालक घेरे हुए थे।",
+     "en": "Then the revered son of Vyasa came there. He wandered the earth as he pleased, wanting nothing, bearing the marks of no order, content in what he had found within. Children crowded round him, and he looked like one who has cast off the world."
+    },
+    {
+     "ref": [
+      1,
+      19,
+      37
+     ],
+     "sa": "अतः पृच्छामि संसिद्धिं योगिनां परमं गुरुम् ।\nपुरुषस्येह यत्कार्यं म्रियमाणस्य सर्वथा ॥",
+     "hi": "“आप योगियों के परम गुरु हैं। इसलिए मैं आपसे परम सिद्धि के विषय में पूछता हूँ: जो मनुष्य मरने वाला है, उसे सब प्रकार से क्या करना चाहिए?”",
+     "en": "“You are the highest guru of yogis, and so I ask you about perfection: what should a person who is about to die do, above all?”"
+    },
+    {
+     "ref": [
+      2,
+      1,
+      8
+     ],
+     "sa": "इदं भागवतं नाम पुराणं ब्रह्मसम्मितम् ।\nअधीतवान्द्वापरादौ पितुर्द्वैपायनादहम् ॥",
+     "hi": "“वेद के समान यह भागवत नाम का पुराण मैंने द्वापर में अपने पिता द्वैपायन व्यास से पढ़ा था।”",
+     "en": "“This Purana, called the Bhagavata, equal to the Veda, I studied in the Dvapara age with my father, Dvaipayana Vyasa.”"
+    },
+    {
+     "ref": [
+      12,
+      6,
+      8
+     ],
+     "sa": "इत्युक्तस्तमनुज्ञाप्य भगवान्बादरायणिः ।\nजगाम भिक्षुभिः साकं नरदेवेन पूजितः ॥",
+     "hi": "राजा के ऐसा कहने पर भगवान शुकदेव ने उन्हें अनुमति दी और राजा से पूजित होकर भिक्षुओं के साथ चले गए।",
+     "en": "When the king had spoken, the revered Shukadeva gave him leave, and, honoured by the king, went away with the mendicants."
+    }
+   ]
+  },
+  {
+   "slug": "kapila-devahuti",
+   "title_hi": "कपिल और देवहूति की कथा",
+   "title_en": "Kapila and Devahuti",
+   "seo_hi": "कपिल देवहूति संवाद",
+   "seo_en": "Kapila Devahuti Samvad",
+   "intro_hi": "मनु की पुत्री देवहूति का विवाह कर्दम ऋषि से हुआ। उनके पुत्र के रूप में स्वयं भगवान कपिल ने जन्म लिया। पिता के वन चले जाने के बाद देवहूति ने अपने पुत्र से ही मोह के अंधकार से निकलने का मार्ग पूछा। कपिल ने उन्हें सांख्य, योग और भक्ति समझाई। उसी मार्ग पर चलकर देवहूति मुक्त हुईं, और जहाँ उन्हें सिद्धि मिली वह स्थान सिद्धपद कहलाया।",
+   "intro_en": "Devahuti, daughter of Manu, was married to the sage Kardama, and the Lord himself was born as their son Kapila. After Kardama left for the forest, Devahuti asked her own son for the way out of the darkness of delusion. Kapila explained to her Sankhya, yoga and devotion. Following that path she was set free, and the place where she reached perfection became known as Siddhapada.",
+   "chapters": [
+    [
+     3,
+     21,
+     33
+    ]
+   ],
+   "color": "#8a4b12",
+   "art": "<path d=\"M10 112H190\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" opacity=\"0.4\"/><circle cx=\"58\" cy=\"68.3\" r=\"9.2\"/><path d=\"M32.7 112C32.7 100.5 44.2 98.2 46.5 82.1H69.5C71.8 98.2 83.3 100.5 83.3 112z\"/><circle cx=\"144\" cy=\"68.3\" r=\"9.2\" opacity=\"0.75\"/><path d=\"M118.7 112C118.7 100.5 130.2 98.2 132.5 82.1H155.5C157.8 98.2 169.3 100.5 169.3 112z\" opacity=\"0.75\"/><path d=\"M52 62L58 48L64 62z\"/><path d=\"M128 74C128 56 160 56 160 74L156 96H150L154 72C148 64 140 64 134 72z\" opacity=\"0.45\"/><path d=\"M90 108C92 98 110 98 112 108z\"/><path d=\"M101 96C93 88 99 82 101 72C105 82 109 88 101 96z\"/>",
+   "verses": [
+    {
+     "ref": [
+      3,
+      24,
+      6
+     ],
+     "sa": "तस्यां बहुतिथे काले भगवान्मधुसूदनः\nकार्दमं वीर्यमापन्नो जज्ञेऽग्निरिव दारुणि ॥",
+     "hi": "बहुत समय बीतने पर भगवान मधुसूदन कर्दम के वीर्य का आश्रय लेकर देवहूति से ऐसे प्रकट हुए जैसे लकड़ी से अग्नि।",
+     "en": "After a long time, Lord Madhusudana entered Kardama's seed and was born of Devahuti, as fire is born from wood."
+    },
+    {
+     "ref": [
+      3,
+      25,
+      7
+     ],
+     "sa": "निर्विण्णा नितरां भूमन्नसदिन्द्रियतर्षणात्\nयेन सम्भाव्यमानेन प्रपन्नान्धं तमः प्रभो ॥",
+     "hi": "[देवहूति ने कहा] “प्रभो! इन असत् इंद्रियों की लालसा से मैं बहुत ऊब गई हूँ। इन्हीं की तृप्ति में लगी रहकर मैं घोर अंधकार में जा पड़ी हूँ।”",
+     "en": "[Devahuti said] “Great Lord, I am utterly weary of the cravings of these unreal senses. In feeding them I have fallen into blinding darkness.”"
+    },
+    {
+     "ref": [
+      3,
+      25,
+      15
+     ],
+     "sa": "चेतः खल्वस्य बन्धाय मुक्तये चात्मनो मतम्\nगुणेषु सक्तं बन्धाय रतं वा पुंसि मुक्तये ॥",
+     "hi": "“इस जीव के बंधन और मोक्ष का कारण मन ही माना गया है। वह गुणों में आसक्त हो तो बाँधता है, और परम पुरुष में लगे तो मुक्त करता है।”",
+     "en": "“The mind is held to be the cause of both bondage and freedom for the self. Attached to the gunas, it binds. Absorbed in the supreme Person, it sets free.”"
+    },
+    {
+     "ref": [
+      3,
+      25,
+      20
+     ],
+     "sa": "प्रसङ्गमजरं पाशमात्मनः कवयो विदुः\nस एव साधुषु कृतो मोक्षद्वारमपावृतम् ॥",
+     "hi": "“ज्ञानी लोग आसक्ति को आत्मा का कभी न टूटने वाला फंदा मानते हैं। वही आसक्ति साधुओं से हो जाए, तो मोक्ष का खुला द्वार है।”",
+     "en": "“The wise know attachment as a noose on the self that never wears out. But that same attachment, formed with the good, is the open door to liberation.”"
+    },
+    {
+     "ref": [
+      3,
+      29,
+      21
+     ],
+     "sa": "अहं सर्वेषु भूतेषु भूतात्मावस्थितः सदा\nतमवज्ञाय मां मर्त्यः कुरुतेऽर्चाविडम्बनम् ॥",
+     "hi": "“मैं सब प्राणियों में उनके आत्मा के रूप में सदा स्थित हूँ। जो मनुष्य मेरा अनादर करके मूर्ति-पूजा करता है, वह पूजा का दिखावा ही करता है।”",
+     "en": "“I am always present in all beings as their very self. A mortal who disregards me and worships an image makes a mere show of worship.”"
+    },
+    {
+     "ref": [
+      3,
+      33,
+      30
+     ],
+     "sa": "एवं सा कपिलोक्तेन मार्गेणाचिरतः परम्\nआत्मानं ब्रह्मनिर्वाणं भगवन्तमवाप ह ॥",
+     "hi": "इस प्रकार कपिल के बताए मार्ग से देवहूति ने शीघ्र ही परमात्मा, ब्रह्म, निर्वाण स्वरूप भगवान को पा लिया।",
+     "en": "So by the path that Kapila had told her, she soon reached the supreme self, Brahman, final peace, the Lord."
+    }
+   ]
+  },
+  {
+   "slug": "raja-prithu",
+   "title_hi": "राजा पृथु की कथा",
+   "title_en": "King Prithu and the Earth as a Cow",
+   "seo_hi": "राजा पृथु कथा",
+   "seo_en": "Raja Prithu Katha",
+   "intro_hi": "अत्याचारी राजा वेन को ऋषियों ने मार डाला। उसकी भुजाओं के मंथन से पृथु प्रकट हुए, जिन्हें विष्णु का अंश माना गया। पृथ्वी ने अन्न छिपा लिया था और प्रजा भूखी थी। पृथु ने धनुष उठाया तो पृथ्वी गाय बनकर भागी और फिर शरण में आई। उसके कहने पर पृथु ने मनु को बछड़ा बनाकर उससे अन्न और औषधियाँ दुहीं, भूमि को समतल किया और गाँव-नगर बसाए।",
+   "intro_en": "The sages killed the tyrant king Vena. From the churning of his arms came Prithu, held to be a part of Vishnu. The Earth had hidden away her grain, and the people were starving. When Prithu raised his bow, she fled in the form of a cow and then sought his protection. At her word he made Manu the calf and milked from her the grains and herbs. He levelled the land and laid out villages and cities.",
+   "chapters": [
+    [
+     4,
+     13,
+     23
+    ]
+   ],
+   "color": "#4b6b1f",
+   "art": "<path d=\"M10 112H190\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" opacity=\"0.4\"/><path d=\"M74 112V88C70 80 74 70 86 70H134L146 60L158 62L166 74L156 80L148 80L144 90V112H138V94H88V112z\"/><path d=\"M150 60L146 50M156 60L162 50M74 76C64 80 66 94 62 98\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><path d=\"M28 28C54 44 54 86 28 104M28 28V104\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\" opacity=\"0.8\"/><path d=\"M28 66H56\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" opacity=\"0.8\"/><path d=\"M120 94C120 100 132 100 132 94z\" opacity=\"0.6\"/>",
+   "verses": [
+    {
+     "ref": [
+      4,
+      15,
+      4
+     ],
+     "sa": "अयं तु प्रथमो राज्ञां पुमान्प्रथयिता यशः\nपृथुर्नाम महाराजो भविष्यति पृथुश्रवाः ॥",
+     "hi": "“राजाओं में यह पहला होगा जो अपना यश फैलाएगा। यह विशाल कीर्ति वाला पृथु नाम का महाराज होगा।”",
+     "en": "“He will be the first among kings to spread his fame. He will be a great king named Prithu, of wide renown.”"
+    },
+    {
+     "ref": [
+      4,
+      17,
+      10
+     ],
+     "sa": "वयं राजञ्जाठरेणाभितप्ता यथाग्निना कोटरस्थेन वृक्षाः\nत्वामद्य याताः शरणं शरण्यं यः साधितो वृत्तिकरः पतिर्नः ॥",
+     "hi": "“हे राजन्! जैसे खोखल की आग से वृक्ष जलते हैं, वैसे हम पेट की आग से जल रहे हैं। आप शरण देने वाले हैं और हमें जीविका देने के लिए ही हमारे स्वामी बनाए गए हैं। आज हम आपकी शरण में आए हैं।”",
+     "en": "“O king, we burn with the fire in our bellies, as trees burn from the fire in their hollows. Today we come to you for refuge. You were made our lord to give us our living.”"
+    },
+    {
+     "ref": [
+      4,
+      17,
+      14
+     ],
+     "sa": "प्रवेपमाना धरणी निशाम्योदायुधं च तम्\nगौः सत्यपाद्रवद्भीता मृगीव मृगयुद्रुता ॥",
+     "hi": "उसे शस्त्र उठाए देखकर पृथ्वी काँप उठी और गाय का रूप लेकर भय से ऐसे भागी जैसे शिकारी से खदेड़ी हुई हिरनी।",
+     "en": "Seeing him with his weapon raised, the Earth trembled, became a cow, and fled in fear, like a doe chased by a hunter."
+    },
+    {
+     "ref": [
+      4,
+      18,
+      12
+     ],
+     "sa": "इति प्रियं हितं वाक्यं भुव आदाय भूपतिः\nवत्सं कृत्वा मनुं पाणावदुहत्सकलौषधीः ॥",
+     "hi": "पृथ्वी के इन प्रिय और हितकर वचनों को मानकर राजा ने मनु को बछड़ा बनाया और अपने हाथ में सब औषधियाँ और अन्न दुह लिए।",
+     "en": "Accepting the Earth's kind and helpful words, the king made Manu the calf and milked all the plants and grains into his hand."
+    },
+    {
+     "ref": [
+      4,
+      18,
+      29
+     ],
+     "sa": "चूर्णयन्स्वधनुष्कोट्या गिरिकूटानि राजराट्\nभूमण्डलमिदं वैन्यः प्रायश्चक्रे समं विभुः ॥",
+     "hi": "राजाधिराज पृथु ने धनुष की नोक से पर्वतों के शिखर तोड़कर इस भूमंडल को प्रायः समतल कर दिया।",
+     "en": "Crushing the mountain peaks with the tip of his bow, the mighty king of kings, Vena's son, made this round earth mostly level."
+    },
+    {
+     "ref": [
+      4,
+      18,
+      32
+     ],
+     "sa": "प्राक्पृथोरिह नैवैषा पुरग्रामादिकल्पना\nयथासुखं वसन्ति स्म तत्र तत्राकुतोभयाः ॥",
+     "hi": "पृथु से पहले यहाँ नगर और गाँव आदि बसाने की कोई व्यवस्था नहीं थी। लोग जहाँ सुविधा हो, वहीं निर्भय होकर बस जाते थे।",
+     "en": "Before Prithu there was no laying out of towns and villages here. People lived wherever it suited them, without fear."
+    }
+   ]
+  },
+  {
+   "slug": "dvaraka-ant",
+   "title_hi": "द्वारका के अंत की कथा",
+   "title_en": "The End of Dvaraka",
+   "seo_hi": "द्वारका का अंत और यदुवंश विनाश कथा",
+   "seo_en": "End of Dvaraka and the Yadavas Katha",
+   "intro_hi": "यदुकुल के कुमारों ने साम्ब को गर्भवती स्त्री बनाकर ऋषियों से हँसी की। ऋषियों ने शाप दिया कि उससे कुल का नाश करने वाला मूसल जन्मेगा। मूसल का चूरा समुद्र में फेंका गया, जो तट पर एरका घास बनकर उगा। प्रभास में मदिरा से मतवाले यादव उसी घास से लड़कर नष्ट हो गए। बलराम ने देह छोड़ी। जरा नाम के व्याध ने कृष्ण के चरण को मृग समझकर बाण मारा। कृष्ण उसे क्षमा करके अपने धाम को गए, और समुद्र ने द्वारका को डुबा दिया।",
+   "intro_en": "Young men of the Yadava clan dressed Samba as a pregnant woman to mock some sages. The sages cursed them: a pestle would be born that would destroy their family. Ground to powder and thrown into the sea, it grew on the shore as eraka reeds. At Prabhasa the Yadavas, drunk, fought one another with those reeds and perished. Balarama left his body. A hunter named Jara took Krishna's foot for a deer and shot it. Krishna forgave him and went to his own abode, and the sea covered Dvaraka.",
+   "chapters": [
+    [
+     11,
+     1,
+     1
+    ],
+    [
+     11,
+     6,
+     6
+    ],
+    [
+     11,
+     30,
+     31
+    ]
+   ],
+   "color": "#1f3f6b",
+   "art": "<path d=\"M84 88V50C84 34 100 34 100 18C100 34 116 34 116 50V88z\"/><path d=\"M44 92V66C44 54 56 54 56 42C56 54 68 54 68 66V92zM132 92V66C132 54 144 54 144 42C144 54 156 54 156 66V92z\" opacity=\"0.75\"/><path d=\"M100 18V8\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\"/><path d=\"M100 6L114 10L100 14z\"/><path d=\"M8 84q11-9 22 0t22 0 22 0 22 0 22 0 22 0 22 0 22 0\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"5\"/><path d=\"M12 98q11-9 22 0t22 0 22 0 22 0 22 0 22 0 22 0 22 0\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><path d=\"M12 110q11-9 22 0t22 0 22 0 22 0 22 0 22 0 22 0 22 0\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\" opacity=\"0.55\"/>",
+   "verses": [
+    {
+     "ref": [
+      11,
+      1,
+      16
+     ],
+     "sa": "एवं प्रलब्धा मुनयस्तानूचुः कुपिता नृप ।\nजनयिष्यति वो मन्दा मुषलं कुलनाशनम् ॥",
+     "hi": "हे राजन्! इस प्रकार छले जाने पर मुनि क्रोधित होकर बोले, “मूर्खो! यह तुम्हारे कुल का नाश करने वाला मूसल जनेगी।”",
+     "en": "O king, the sages, mocked in this way, said in anger: “Fools, she will bear you a pestle that will destroy your family.”"
+    },
+    {
+     "ref": [
+      11,
+      1,
+      22
+     ],
+     "sa": "कश्चिन्मत्स्योऽग्रसील्लोहं चूर्णानि तरलैस्ततः ।\nउह्यमानानि वेलायां लग्नान्यासन्किलैरकाः ॥",
+     "hi": "बचा हुआ लोहा एक मछली निगल गई। चूरा लहरों के साथ बहकर तट पर आ लगा और वहाँ एरका घास बन गया।",
+     "en": "A fish swallowed the piece of iron. The powder, carried along by the waves, settled on the shore and grew into eraka reeds."
+    },
+    {
+     "ref": [
+      11,
+      30,
+      13
+     ],
+     "sa": "महापानाभिमत्तानां वीराणां दृप्तचेतसाम् ।\nकृष्णमायाविमूढानां सङ्घर्षः सुमहानभूत् ॥",
+     "hi": "अधिक मदिरा से मतवाले, घमंड से भरे और कृष्ण की माया से मोहित उन वीरों में बहुत बड़ा झगड़ा छिड़ गया।",
+     "en": "Drunk with much wine, proud of mind and bewildered by Krishna's maya, those heroes fell into a terrible quarrel."
+    },
+    {
+     "ref": [
+      11,
+      30,
+      33
+     ],
+     "sa": "मुषलावशेषायःखण्डकृतेषुर्लुब्धको जरा ।\nमृगास्याकारं तच्चरणं विव्याध मृगशङ्कया ॥",
+     "hi": "मूसल के बचे हुए लोहे के टुकड़े से बाण बनाने वाले जरा नाम के व्याध ने मृग के मुख जैसे दिखते उनके चरण को मृग समझकर बींध दिया।",
+     "en": "A hunter named Jara had made an arrow with the iron left from the pestle. Krishna's foot looked to him like a deer's face, and taking it for a deer, he pierced it."
+    },
+    {
+     "ref": [
+      11,
+      30,
+      39
+     ],
+     "sa": "मा भैर्जरे त्वमुत्तिष्ठ काम एष कृतो हि मे ।\nयाहि त्वं मदनुज्ञातः स्वर्गं सुकृतिनां पदम् ॥",
+     "hi": "[भगवान ने कहा] “जरा! डरो मत, उठो। तुमने जो किया वह मेरी ही इच्छा थी। मेरी आज्ञा से पुण्यात्माओं के लोक स्वर्ग को जाओ।”",
+     "en": "[The Lord said] “Do not be afraid, Jara. Rise. What you have done was my own wish. Go, with my leave, to heaven, the place of those who do good.”"
+    },
+    {
+     "ref": [
+      11,
+      31,
+      23
+     ],
+     "sa": "द्वारकां हरिणा त्यक्तां समुद्रोऽप्लावयत्क्षणात् ।\nवर्जयित्वा महाराज श्रीमद्भगवदालयम् ॥",
+     "hi": "हे महाराज! हरि के छोड़ते ही समुद्र ने क्षण भर में द्वारका को डुबा दिया, केवल भगवान के अपने भवन को छोड़कर।",
+     "en": "Great king, once Hari had left it, the sea covered Dvaraka in a moment, all but the Lord's own dwelling."
+    }
+   ]
   }
  ]
 }

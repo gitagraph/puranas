@@ -10,61 +10,99 @@
    "title_en": "Skandha 1",
    "chapters": [
     {
-     "n": 1
+     "n": 1,
+     "title_hi": "नैमिषारण्य में ऋषियों के प्रश्न",
+     "title_en": "The sages' questions at Naimisha"
     },
     {
-     "n": 2
+     "n": 2,
+     "title_hi": "भगवान की कथा और भक्ति",
+     "title_en": "The Lord's story and devotion to him"
     },
     {
-     "n": 3
+     "n": 3,
+     "title_hi": "भगवान के अवतार",
+     "title_en": "The avatars of the Lord"
     },
     {
-     "n": 4
+     "n": 4,
+     "title_hi": "व्यास का असंतोष और नारद का आगमन",
+     "title_en": "Vyasa's unrest and Narada's arrival"
     },
     {
-     "n": 5
+     "n": 5,
+     "title_hi": "नारद और व्यास का संवाद",
+     "title_en": "Narada speaks with Vyasa"
     },
     {
-     "n": 6
+     "n": 6,
+     "title_hi": "नारद के पूर्वजन्म की शेष कथा",
+     "title_en": "The rest of Narada's past life"
     },
     {
-     "n": 7
+     "n": 7,
+     "title_hi": "अश्वत्थामा का दमन",
+     "title_en": "Ashvatthama is punished"
     },
     {
-     "n": 8
+     "n": 8,
+     "title_hi": "कुंती की स्तुति और युधिष्ठिर का शोक",
+     "title_en": "Kunti's prayer and Yudhishthira's grief"
     },
     {
-     "n": 9
+     "n": 9,
+     "title_hi": "भीष्म का देह-त्याग",
+     "title_en": "Bhishma leaves his body"
     },
     {
-     "n": 10
+     "n": 10,
+     "title_hi": "कृष्ण का द्वारका को प्रस्थान",
+     "title_en": "Krishna sets out for Dvaraka"
     },
     {
-     "n": 11
+     "n": 11,
+     "title_hi": "द्वारका में कृष्ण का स्वागत",
+     "title_en": "Dvaraka welcomes Krishna"
     },
     {
-     "n": 12
+     "n": 12,
+     "title_hi": "परीक्षित का जन्म",
+     "title_en": "The birth of Parikshit"
     },
     {
-     "n": 13
+     "n": 13,
+     "title_hi": "धृतराष्ट्र का वन-गमन",
+     "title_en": "Dhritarashtra leaves for the forest"
     },
     {
-     "n": 14
+     "n": 14,
+     "title_hi": "अपशकुन और अर्जुन का लौटना",
+     "title_en": "Ill omens and Arjuna's return"
     },
     {
-     "n": 15
+     "n": 15,
+     "title_hi": "पांडवों का स्वर्गारोहण",
+     "title_en": "The Pandavas' last journey"
     },
     {
-     "n": 16
+     "n": 16,
+     "title_hi": "परीक्षित की दिग्विजय, धर्म और पृथ्वी का संवाद",
+     "title_en": "Parikshit's conquests; Dharma and the Earth speak"
     },
     {
-     "n": 17
+     "n": 17,
+     "title_hi": "परीक्षित द्वारा कलि का दमन",
+     "title_en": "Parikshit subdues Kali"
     },
     {
-     "n": 18
+     "n": 18,
+     "title_hi": "परीक्षित को शृंगी का शाप",
+     "title_en": "Shringi curses Parikshit"
     },
     {
-     "n": 19
+     "n": 19,
+     "title_hi": "गंगा तट पर शुकदेव का आगमन",
+     "title_en": "Shukadeva arrives by the Ganga"
     }
    ]
   },
@@ -74,34 +112,54 @@
    "title_en": "Skandha 2",
    "chapters": [
     {
-     "n": 1
+     "n": 1,
+     "title_hi": "ध्यान-विधि और विराट स्वरूप",
+     "title_en": "Meditation and the cosmic form"
     },
     {
-     "n": 2
+     "n": 2,
+     "title_hi": "हृदय में भगवान का ध्यान और मुक्ति",
+     "title_en": "The Lord in the heart, and liberation"
     },
     {
-     "n": 3
+     "n": 3,
+     "title_hi": "कामनाओं के देवता और हरि-भक्ति",
+     "title_en": "Gods for each desire, and devotion to Hari"
     },
     {
-     "n": 4
+     "n": 4,
+     "title_hi": "सृष्टि का प्रश्न और शुकदेव का मंगलाचरण",
+     "title_en": "The question of creation and Shukadeva's prayer"
     },
     {
-     "n": 5
+     "n": 5,
+     "title_hi": "नारद को ब्रह्मा का सृष्टि-वर्णन",
+     "title_en": "Brahma tells Narada of creation"
     },
     {
-     "n": 6
+     "n": 6,
+     "title_hi": "विराट पुरुष की विभूतियाँ",
+     "title_en": "The glories of the cosmic Person"
     },
     {
-     "n": 7
+     "n": 7,
+     "title_hi": "भगवान के लीलावतार",
+     "title_en": "The Lord's avatars and their deeds"
     },
     {
-     "n": 8
+     "n": 8,
+     "title_hi": "परीक्षित के प्रश्न",
+     "title_en": "Parikshit's questions"
     },
     {
-     "n": 9
+     "n": 9,
+     "title_hi": "ब्रह्मा को वैकुंठ-दर्शन और चतुःश्लोकी भागवत",
+     "title_en": "Brahma sees Vaikuntha; the four-verse Bhagavata"
     },
     {
-     "n": 10
+     "n": 10,
+     "title_hi": "भागवत के दस लक्षण",
+     "title_en": "The ten subjects of the Bhagavata"
     }
    ]
   },
@@ -111,103 +169,169 @@
    "title_en": "Skandha 3",
    "chapters": [
     {
-     "n": 1
+     "n": 1,
+     "title_hi": "विदुर और उद्धव की भेंट",
+     "title_en": "Vidura meets Uddhava"
     },
     {
-     "n": 2
+     "n": 2,
+     "title_hi": "उद्धव द्वारा कृष्ण की बाल-लीलाओं का स्मरण",
+     "title_en": "Uddhava remembers Krishna's childhood"
     },
     {
-     "n": 3
+     "n": 3,
+     "title_hi": "मथुरा और द्वारका की लीलाएँ",
+     "title_en": "Krishna's deeds in Mathura and Dvaraka"
     },
     {
-     "n": 4
+     "n": 4,
+     "title_hi": "विदुर का मैत्रेय के पास जाना",
+     "title_en": "Vidura goes to Maitreya"
     },
     {
-     "n": 5
+     "n": 5,
+     "title_hi": "विदुर के प्रश्न और सृष्टि-क्रम",
+     "title_en": "Vidura's questions and the order of creation"
     },
     {
-     "n": 6
+     "n": 6,
+     "title_hi": "विराट शरीर की उत्पत्ति",
+     "title_en": "The cosmic body comes to be"
     },
     {
-     "n": 7
+     "n": 7,
+     "title_hi": "विदुर के और प्रश्न",
+     "title_en": "More questions from Vidura"
     },
     {
-     "n": 8
+     "n": 8,
+     "title_hi": "ब्रह्मा का जन्म",
+     "title_en": "The birth of Brahma"
     },
     {
-     "n": 9
+     "n": 9,
+     "title_hi": "ब्रह्मा की स्तुति और वरदान",
+     "title_en": "Brahma's prayer and the Lord's boon"
     },
     {
-     "n": 10
+     "n": 10,
+     "title_hi": "दस प्रकार की सृष्टि",
+     "title_en": "The ten kinds of creation"
     },
     {
-     "n": 11
+     "n": 11,
+     "title_hi": "काल की गणना",
+     "title_en": "The measures of time"
     },
     {
-     "n": 12
+     "n": 12,
+     "title_hi": "ब्रह्मा की मानस संतान, मनु और शतरूपा",
+     "title_en": "Brahma's mind-born children, Manu and Shatarupa"
     },
     {
-     "n": 13
+     "n": 13,
+     "title_hi": "वराह अवतार",
+     "title_en": "The Varaha avatar"
     },
     {
-     "n": 14
+     "n": 14,
+     "title_hi": "दिति का गर्भ-धारण",
+     "title_en": "Diti conceives"
     },
     {
-     "n": 15
+     "n": 15,
+     "title_hi": "जय-विजय को सनकादि का शाप",
+     "title_en": "The Kumaras curse Jaya and Vijaya"
     },
     {
-     "n": 16
+     "n": 16,
+     "title_hi": "जय-विजय का वैकुंठ से पतन",
+     "title_en": "Jaya and Vijaya fall from Vaikuntha"
     },
     {
-     "n": 17
+     "n": 17,
+     "title_hi": "हिरण्यकशिपु और हिरण्याक्ष का जन्म",
+     "title_en": "The birth of Hiranyakashipu and Hiranyaksha"
     },
     {
-     "n": 18
+     "n": 18,
+     "title_hi": "वराह और हिरण्याक्ष का युद्ध",
+     "title_en": "Varaha fights Hiranyaksha"
     },
     {
-     "n": 19
+     "n": 19,
+     "title_hi": "हिरण्याक्ष वध",
+     "title_en": "The slaying of Hiranyaksha"
     },
     {
-     "n": 20
+     "n": 20,
+     "title_hi": "ब्रह्मा की विविध सृष्टि",
+     "title_en": "Brahma's many creations"
     },
     {
-     "n": 21
+     "n": 21,
+     "title_hi": "कर्दम का तप और भगवान का वर",
+     "title_en": "Kardama's penance and the Lord's boon"
     },
     {
-     "n": 22
+     "n": 22,
+     "title_hi": "कर्दम और देवहूति का विवाह",
+     "title_en": "Kardama marries Devahuti"
     },
     {
-     "n": 23
+     "n": 23,
+     "title_hi": "कर्दम और देवहूति का गृहस्थ जीवन",
+     "title_en": "The married life of Kardama and Devahuti"
     },
     {
-     "n": 24
+     "n": 24,
+     "title_hi": "कपिल का जन्म",
+     "title_en": "The birth of Kapila"
     },
     {
-     "n": 25
+     "n": 25,
+     "title_hi": "देवहूति का प्रश्न और भक्ति की महिमा",
+     "title_en": "Devahuti's question and the greatness of devotion"
     },
     {
-     "n": 26
+     "n": 26,
+     "title_hi": "सांख्य के तत्त्व",
+     "title_en": "The principles of Sankhya"
     },
     {
-     "n": 27
+     "n": 27,
+     "title_hi": "प्रकृति और पुरुष का विवेक",
+     "title_en": "Telling Prakriti from Purusha"
     },
     {
-     "n": 28
+     "n": 28,
+     "title_hi": "अष्टांग योग",
+     "title_en": "The eightfold yoga"
     },
     {
-     "n": 29
+     "n": 29,
+     "title_hi": "भक्ति का स्वरूप और काल की महिमा",
+     "title_en": "The nature of devotion and the power of time"
     },
     {
-     "n": 30
+     "n": 30,
+     "title_hi": "देह में आसक्त मनुष्य की गति",
+     "title_en": "The fate of one attached to the body"
     },
     {
-     "n": 31
+     "n": 31,
+     "title_hi": "जीव का गर्भवास और जन्म",
+     "title_en": "The soul in the womb and at birth"
     },
     {
-     "n": 32
+     "n": 32,
+     "title_hi": "कर्म-मार्ग और भक्ति-मार्ग की गति",
+     "title_en": "Where the paths of ritual and devotion lead"
     },
     {
-     "n": 33
+     "n": 33,
+     "title_hi": "देवहूति की मुक्ति",
+     "title_en": "Devahuti is set free"
     }
    ]
   },
@@ -217,97 +341,159 @@
    "title_en": "Skandha 4",
    "chapters": [
     {
-     "n": 1
+     "n": 1,
+     "title_hi": "मनु की पुत्रियों का वंश",
+     "title_en": "The families of Manu's daughters"
     },
     {
-     "n": 2
+     "n": 2,
+     "title_hi": "शिव और दक्ष का वैर",
+     "title_en": "The quarrel of Shiva and Daksha"
     },
     {
-     "n": 3
+     "n": 3,
+     "title_hi": "शिव का सती को यज्ञ में जाने से रोकना",
+     "title_en": "Shiva asks Sati not to go to the sacrifice"
     },
     {
-     "n": 4
+     "n": 4,
+     "title_hi": "सती का देह-त्याग",
+     "title_en": "Sati gives up her body"
     },
     {
-     "n": 5
+     "n": 5,
+     "title_hi": "वीरभद्र द्वारा दक्ष-यज्ञ का विध्वंस",
+     "title_en": "Virabhadra destroys Daksha's sacrifice"
     },
     {
-     "n": 6
+     "n": 6,
+     "title_hi": "ब्रह्मा और देवताओं का कैलास जाना",
+     "title_en": "Brahma and the gods go to Kailasa"
     },
     {
-     "n": 7
+     "n": 7,
+     "title_hi": "दक्ष-यज्ञ की पूर्ति",
+     "title_en": "Daksha's sacrifice is completed"
     },
     {
-     "n": 8
+     "n": 8,
+     "title_hi": "ध्रुव का वन-गमन और तप",
+     "title_en": "Dhruva's penance in the forest"
     },
     {
-     "n": 9
+     "n": 9,
+     "title_hi": "ध्रुव को वरदान और घर लौटना",
+     "title_en": "Dhruva's boon and return home"
     },
     {
-     "n": 10
+     "n": 10,
+     "title_hi": "ध्रुव का यक्षों से युद्ध",
+     "title_en": "Dhruva's war with the yakshas"
     },
     {
-     "n": 11
+     "n": 11,
+     "title_hi": "मनु का ध्रुव को युद्ध से रोकना",
+     "title_en": "Manu asks Dhruva to stop the war"
     },
     {
-     "n": 12
+     "n": 12,
+     "title_hi": "ध्रुव का विष्णु-धाम जाना",
+     "title_en": "Dhruva goes to Vishnu's abode"
     },
     {
-     "n": 13
+     "n": 13,
+     "title_hi": "ध्रुव का वंश और राजा अंग",
+     "title_en": "Dhruva's line and King Anga"
     },
     {
-     "n": 14
+     "n": 14,
+     "title_hi": "राजा वेन की कथा",
+     "title_en": "The story of King Vena"
     },
     {
-     "n": 15
+     "n": 15,
+     "title_hi": "पृथु का जन्म और राज्याभिषेक",
+     "title_en": "The birth and crowning of Prithu"
     },
     {
-     "n": 16
+     "n": 16,
+     "title_hi": "सूत-मागधों द्वारा पृथु की स्तुति",
+     "title_en": "The bards praise Prithu"
     },
     {
-     "n": 17
+     "n": 17,
+     "title_hi": "पृथ्वी पर पृथु का क्रोध",
+     "title_en": "Prithu's anger at the Earth"
     },
     {
-     "n": 18
+     "n": 18,
+     "title_hi": "पृथ्वी का दोहन",
+     "title_en": "The milking of the Earth"
     },
     {
-     "n": 19
+     "n": 19,
+     "title_hi": "पृथु के अश्वमेध और इंद्र का विघ्न",
+     "title_en": "Prithu's horse sacrifices and Indra's obstruction"
     },
     {
-     "n": 20
+     "n": 20,
+     "title_hi": "पृथु को विष्णु का दर्शन",
+     "title_en": "Vishnu appears to Prithu"
     },
     {
-     "n": 21
+     "n": 21,
+     "title_hi": "प्रजा को पृथु का उपदेश",
+     "title_en": "Prithu speaks to his people"
     },
     {
-     "n": 22
+     "n": 22,
+     "title_hi": "पृथु को सनत्कुमार का उपदेश",
+     "title_en": "Sanatkumara's words to Prithu"
     },
     {
-     "n": 23
+     "n": 23,
+     "title_hi": "पृथु का तप और परम गति",
+     "title_en": "Prithu's penance and final journey"
     },
     {
-     "n": 24
+     "n": 24,
+     "title_hi": "प्रचेताओं को रुद्र का गीत",
+     "title_en": "Rudra's song to the Prachetas"
     },
     {
-     "n": 25
+     "n": 25,
+     "title_hi": "राजा पुरंजन की कथा",
+     "title_en": "The story of King Puranjana"
     },
     {
-     "n": 26
+     "n": 26,
+     "title_hi": "पुरंजन का शिकार और रानी का रूठना",
+     "title_en": "Puranjana's hunt and the queen's displeasure"
     },
     {
-     "n": 27
+     "n": 27,
+     "title_hi": "पुरंजन की नगरी पर चंडवेग का आक्रमण",
+     "title_en": "Chandavega attacks Puranjana's city"
     },
     {
-     "n": 28
+     "n": 28,
+     "title_hi": "पुरंजन का स्त्री-जन्म और मुक्ति",
+     "title_en": "Puranjana reborn as a woman and set free"
     },
     {
-     "n": 29
+     "n": 29,
+     "title_hi": "पुरंजन-कथा का अर्थ",
+     "title_en": "The meaning of Puranjana's story"
     },
     {
-     "n": 30
+     "n": 30,
+     "title_hi": "प्रचेताओं को विष्णु का वर",
+     "title_en": "Vishnu's boon to the Prachetas"
     },
     {
-     "n": 31
+     "n": 31,
+     "title_hi": "प्रचेताओं की मुक्ति",
+     "title_en": "The Prachetas are set free"
     }
    ]
   },
@@ -317,82 +503,134 @@
    "title_en": "Skandha 5",
    "chapters": [
     {
-     "n": 1
+     "n": 1,
+     "title_hi": "राजा प्रियव्रत की कथा",
+     "title_en": "The story of King Priyavrata"
     },
     {
-     "n": 2
+     "n": 2,
+     "title_hi": "राजा आग्नीध्र की कथा",
+     "title_en": "The story of King Agnidhra"
     },
     {
-     "n": 3
+     "n": 3,
+     "title_hi": "राजा नाभि का यज्ञ",
+     "title_en": "King Nabhi's sacrifice"
     },
     {
-     "n": 4
+     "n": 4,
+     "title_hi": "ऋषभदेव का राज्य",
+     "title_en": "The reign of Rishabha"
     },
     {
-     "n": 5
+     "n": 5,
+     "title_hi": "पुत्रों को ऋषभदेव का उपदेश",
+     "title_en": "Rishabha's words to his sons"
     },
     {
-     "n": 6
+     "n": 6,
+     "title_hi": "ऋषभदेव का देह-त्याग",
+     "title_en": "Rishabha leaves his body"
     },
     {
-     "n": 7
+     "n": 7,
+     "title_hi": "राजा भरत की कथा",
+     "title_en": "The story of King Bharata"
     },
     {
-     "n": 8
+     "n": 8,
+     "title_hi": "भरत का मृग-मोह और मृग-जन्म",
+     "title_en": "Bharata's love for a fawn and birth as a deer"
     },
     {
-     "n": 9
+     "n": 9,
+     "title_hi": "जड़ भरत और भद्रकाली",
+     "title_en": "Jada Bharata and Bhadrakali"
     },
     {
-     "n": 10
+     "n": 10,
+     "title_hi": "जड़ भरत और राजा रहूगण",
+     "title_en": "Jada Bharata and King Rahugana"
     },
     {
-     "n": 11
+     "n": 11,
+     "title_hi": "रहूगण को जड़ भरत का उपदेश",
+     "title_en": "Jada Bharata's words to Rahugana"
     },
     {
-     "n": 12
+     "n": 12,
+     "title_hi": "रहूगण के प्रश्न और भरत का उत्तर",
+     "title_en": "Rahugana's questions and Bharata's answers"
     },
     {
-     "n": 13
+     "n": 13,
+     "title_hi": "संसार-रूपी वन",
+     "title_en": "The world as a forest"
     },
     {
-     "n": 14
+     "n": 14,
+     "title_hi": "संसार-वन का अर्थ",
+     "title_en": "The meaning of the forest of the world"
     },
     {
-     "n": 15
+     "n": 15,
+     "title_hi": "भरत का वंश",
+     "title_en": "The line of Bharata"
     },
     {
-     "n": 16
+     "n": 16,
+     "title_hi": "जंबूद्वीप और मेरु पर्वत",
+     "title_en": "Jambudvipa and Mount Meru"
     },
     {
-     "n": 17
+     "n": 17,
+     "title_hi": "गंगा का अवतरण और शिव की स्तुति",
+     "title_en": "The descent of the Ganga and Shiva's prayer"
     },
     {
-     "n": 18
+     "n": 18,
+     "title_hi": "विभिन्न वर्षों में भगवान की उपासना",
+     "title_en": "How the Lord is worshipped in the different lands"
     },
     {
-     "n": 19
+     "n": 19,
+     "title_hi": "किंपुरुष और भारतवर्ष",
+     "title_en": "Kimpurusha and Bharatavarsha"
     },
     {
-     "n": 20
+     "n": 20,
+     "title_hi": "छह द्वीप और लोकालोक पर्वत",
+     "title_en": "The six other continents and Mount Lokaloka"
     },
     {
-     "n": 21
+     "n": 21,
+     "title_hi": "सूर्य का रथ और गति",
+     "title_en": "The sun's chariot and its course"
     },
     {
-     "n": 22
+     "n": 22,
+     "title_hi": "चंद्रमा और ग्रह",
+     "title_en": "The moon and the planets"
     },
     {
-     "n": 23
+     "n": 23,
+     "title_hi": "शिशुमार चक्र",
+     "title_en": "The Shishumara, the wheel of stars"
     },
     {
-     "n": 24
+     "n": 24,
+     "title_hi": "राहु और नीचे के लोक",
+     "title_en": "Rahu and the lower worlds"
     },
     {
-     "n": 25
+     "n": 25,
+     "title_hi": "भगवान संकर्षण शेष",
+     "title_en": "Sankarshana, the serpent Shesha"
     },
     {
-     "n": 26
+     "n": 26,
+     "title_hi": "नरकों का वर्णन",
+     "title_en": "The hells"
     }
    ]
   },
@@ -402,61 +640,99 @@
    "title_en": "Skandha 6",
    "chapters": [
     {
-     "n": 1
+     "n": 1,
+     "title_hi": "अजामिल की कथा का आरम्भ",
+     "title_en": "The story of Ajamila begins"
     },
     {
-     "n": 2
+     "n": 2,
+     "title_hi": "विष्णुदूतों का उत्तर और अजामिल की मुक्ति",
+     "title_en": "Vishnu's messengers reply; Ajamila is saved"
     },
     {
-     "n": 3
+     "n": 3,
+     "title_hi": "यम और यमदूतों का संवाद",
+     "title_en": "Yama speaks with his messengers"
     },
     {
-     "n": 4
+     "n": 4,
+     "title_hi": "दक्ष की तपस्या और हंसगुह्य स्तोत्र",
+     "title_en": "Daksha's penance and the Hamsaguhya hymn"
     },
     {
-     "n": 5
+     "n": 5,
+     "title_hi": "नारद को दक्ष का शाप",
+     "title_en": "Daksha curses Narada"
     },
     {
-     "n": 6
+     "n": 6,
+     "title_hi": "दक्ष की साठ पुत्रियों का वंश",
+     "title_en": "The families of Daksha's sixty daughters"
     },
     {
-     "n": 7
+     "n": 7,
+     "title_hi": "बृहस्पति का इंद्र को त्यागना",
+     "title_en": "Brihaspati abandons Indra"
     },
     {
-     "n": 8
+     "n": 8,
+     "title_hi": "नारायण कवच",
+     "title_en": "The Narayana Kavacha"
     },
     {
-     "n": 9
+     "n": 9,
+     "title_hi": "विश्वरूप का वध और वृत्रासुर का जन्म",
+     "title_en": "Vishvarupa is killed and Vritra is born"
     },
     {
-     "n": 10
+     "n": 10,
+     "title_hi": "दधीचि की अस्थियों से वज्र",
+     "title_en": "The thunderbolt from Dadhichi's bones"
     },
     {
-     "n": 11
+     "n": 11,
+     "title_hi": "युद्ध में वृत्रासुर की प्रार्थना",
+     "title_en": "Vritra's prayer in battle"
     },
     {
-     "n": 12
+     "n": 12,
+     "title_hi": "वृत्रासुर वध",
+     "title_en": "The slaying of Vritra"
     },
     {
-     "n": 13
+     "n": 13,
+     "title_hi": "इंद्र और ब्रह्महत्या",
+     "title_en": "Indra and the sin of killing a brahmin"
     },
     {
-     "n": 14
+     "n": 14,
+     "title_hi": "राजा चित्रकेतु का शोक",
+     "title_en": "King Chitraketu's grief"
     },
     {
-     "n": 15
+     "n": 15,
+     "title_hi": "चित्रकेतु को अंगिरा और नारद की सांत्वना",
+     "title_en": "Angiras and Narada console Chitraketu"
     },
     {
-     "n": 16
+     "n": 16,
+     "title_hi": "चित्रकेतु को संकर्षण का दर्शन",
+     "title_en": "Chitraketu sees Sankarshana"
     },
     {
-     "n": 17
+     "n": 17,
+     "title_hi": "चित्रकेतु को पार्वती का शाप",
+     "title_en": "Parvati curses Chitraketu"
     },
     {
-     "n": 18
+     "n": 18,
+     "title_hi": "मरुद्गणों का जन्म",
+     "title_en": "The birth of the Maruts"
     },
     {
-     "n": 19
+     "n": 19,
+     "title_hi": "पुंसवन व्रत",
+     "title_en": "The Pumsavana vow"
     }
    ]
   },
@@ -466,49 +742,79 @@
    "title_en": "Skandha 7",
    "chapters": [
     {
-     "n": 1
+     "n": 1,
+     "title_hi": "जय-विजय के जन्मों की कथा",
+     "title_en": "The births of Jaya and Vijaya"
     },
     {
-     "n": 2
+     "n": 2,
+     "title_hi": "हिरण्यकशिपु का क्रोध और बंधुओं को सांत्वना",
+     "title_en": "Hiranyakashipu's anger and words to his family"
     },
     {
-     "n": 3
+     "n": 3,
+     "title_hi": "हिरण्यकशिपु का तप और वर",
+     "title_en": "Hiranyakashipu's penance and boon"
     },
     {
-     "n": 4
+     "n": 4,
+     "title_hi": "हिरण्यकशिपु का अत्याचार और प्रह्लाद के गुण",
+     "title_en": "Hiranyakashipu's tyranny and Prahlada's virtues"
     },
     {
-     "n": 5
+     "n": 5,
+     "title_hi": "प्रह्लाद को मारने के प्रयत्न",
+     "title_en": "The attempts to kill Prahlada"
     },
     {
-     "n": 6
+     "n": 6,
+     "title_hi": "असुर बालकों को प्रह्लाद का उपदेश",
+     "title_en": "Prahlada speaks to the asura boys"
     },
     {
-     "n": 7
+     "n": 7,
+     "title_hi": "गर्भ में प्रह्लाद को नारद का उपदेश",
+     "title_en": "Prahlada hears Narada from the womb"
     },
     {
-     "n": 8
+     "n": 8,
+     "title_hi": "नृसिंह का प्राकट्य और हिरण्यकशिपु वध",
+     "title_en": "Narasimha appears and slays Hiranyakashipu"
     },
     {
-     "n": 9
+     "n": 9,
+     "title_hi": "प्रह्लाद की स्तुति",
+     "title_en": "Prahlada's prayer"
     },
     {
-     "n": 10
+     "n": 10,
+     "title_hi": "प्रह्लाद का राज्याभिषेक और त्रिपुर-दहन",
+     "title_en": "Prahlada is crowned; the burning of Tripura"
     },
     {
-     "n": 11
+     "n": 11,
+     "title_hi": "वर्णों के धर्म",
+     "title_en": "The duties of the varnas"
     },
     {
-     "n": 12
+     "n": 12,
+     "title_hi": "ब्रह्मचर्य और वानप्रस्थ",
+     "title_en": "The student and the forest dweller"
     },
     {
-     "n": 13
+     "n": 13,
+     "title_hi": "संन्यास और अवधूत का संवाद",
+     "title_en": "Renunciation, and Prahlada's talk with an avadhuta"
     },
     {
-     "n": 14
+     "n": 14,
+     "title_hi": "गृहस्थ का आचरण",
+     "title_en": "The conduct of a householder"
     },
     {
-     "n": 15
+     "n": 15,
+     "title_hi": "गृहस्थ के लिए मोक्ष-धर्म",
+     "title_en": "The path to liberation for householders"
     }
    ]
   },
@@ -518,76 +824,124 @@
    "title_en": "Skandha 8",
    "chapters": [
     {
-     "n": 1
+     "n": 1,
+     "title_hi": "मन्वंतरों का वर्णन",
+     "title_en": "The ages of the Manus"
     },
     {
-     "n": 2
+     "n": 2,
+     "title_hi": "गजेंद्र को ग्राह का पकड़ना",
+     "title_en": "The crocodile seizes Gajendra"
     },
     {
-     "n": 3
+     "n": 3,
+     "title_hi": "गजेंद्र की स्तुति और मुक्ति",
+     "title_en": "Gajendra's prayer and rescue"
     },
     {
-     "n": 4
+     "n": 4,
+     "title_hi": "गजेंद्र और ग्राह का पूर्वजन्म",
+     "title_en": "The past lives of Gajendra and the crocodile"
     },
     {
-     "n": 5
+     "n": 5,
+     "title_hi": "देवताओं की हार और ब्रह्मा की स्तुति",
+     "title_en": "The gods' defeat and Brahma's prayer"
     },
     {
-     "n": 6
+     "n": 6,
+     "title_hi": "मंदराचल को लाना",
+     "title_en": "Bringing Mount Mandara"
     },
     {
-     "n": 7
+     "n": 7,
+     "title_hi": "समुद्र मंथन और शिव का विष-पान",
+     "title_en": "The churning begins; Shiva drinks the poison"
     },
     {
-     "n": 8
+     "n": 8,
+     "title_hi": "लक्ष्मी, धन्वंतरि और मोहिनी",
+     "title_en": "Lakshmi, Dhanvantari and Mohini"
     },
     {
-     "n": 9
+     "n": 9,
+     "title_hi": "मोहिनी का अमृत बाँटना",
+     "title_en": "Mohini shares out the nectar"
     },
     {
-     "n": 10
+     "n": 10,
+     "title_hi": "देवासुर संग्राम",
+     "title_en": "The war of the gods and asuras"
     },
     {
-     "n": 11
+     "n": 11,
+     "title_hi": "देवासुर संग्राम का अंत",
+     "title_en": "The end of the war"
     },
     {
-     "n": 12
+     "n": 12,
+     "title_hi": "शिव और मोहिनी",
+     "title_en": "Shiva and Mohini"
     },
     {
-     "n": 13
+     "n": 13,
+     "title_hi": "भविष्य के मन्वंतर",
+     "title_en": "The Manus to come"
     },
     {
-     "n": 14
+     "n": 14,
+     "title_hi": "मनु आदि के कर्तव्य",
+     "title_en": "The duties of the Manus and others"
     },
     {
-     "n": 15
+     "n": 15,
+     "title_hi": "बलि का स्वर्ग जीतना",
+     "title_en": "Bali conquers heaven"
     },
     {
-     "n": 16
+     "n": 16,
+     "title_hi": "अदिति का पयोव्रत",
+     "title_en": "Aditi's Payovrata vow"
     },
     {
-     "n": 17
+     "n": 17,
+     "title_hi": "अदिति को भगवान का वर",
+     "title_en": "The Lord's boon to Aditi"
     },
     {
-     "n": 18
+     "n": 18,
+     "title_hi": "वामन का जन्म और बलि के यज्ञ में आगमन",
+     "title_en": "Vamana is born and comes to Bali's sacrifice"
     },
     {
-     "n": 19
+     "n": 19,
+     "title_hi": "तीन पग भूमि की याचना",
+     "title_en": "The request for three paces of land"
     },
     {
-     "n": 20
+     "n": 20,
+     "title_hi": "वामन का विराट रूप",
+     "title_en": "Vamana takes his cosmic form"
     },
     {
-     "n": 21
+     "n": 21,
+     "title_hi": "बलि का बाँधा जाना",
+     "title_en": "Bali is bound"
     },
     {
-     "n": 22
+     "n": 22,
+     "title_hi": "बलि का आत्म-समर्पण",
+     "title_en": "Bali offers himself"
     },
     {
-     "n": 23
+     "n": 23,
+     "title_hi": "बलि का सुतल जाना",
+     "title_en": "Bali goes to Sutala"
     },
     {
-     "n": 24
+     "n": 24,
+     "title_hi": "मत्स्य अवतार",
+     "title_en": "The Matsya avatar"
     }
    ]
   },
@@ -597,76 +951,124 @@
    "title_en": "Skandha 9",
    "chapters": [
     {
-     "n": 1
+     "n": 1,
+     "title_hi": "राजा सुद्युम्न की कथा",
+     "title_en": "The story of King Sudyumna"
     },
     {
-     "n": 2
+     "n": 2,
+     "title_hi": "मनु के पुत्रों का वंश",
+     "title_en": "The families of Manu's sons"
     },
     {
-     "n": 3
+     "n": 3,
+     "title_hi": "च्यवन और सुकन्या",
+     "title_en": "Chyavana and Sukanya"
     },
     {
-     "n": 4
+     "n": 4,
+     "title_hi": "नाभाग और अम्बरीष की कथा",
+     "title_en": "The stories of Nabhaga and Ambarisha"
     },
     {
-     "n": 5
+     "n": 5,
+     "title_hi": "दुर्वासा की रक्षा",
+     "title_en": "Durvasa is saved"
     },
     {
-     "n": 6
+     "n": 6,
+     "title_hi": "इक्ष्वाकु वंश, मांधाता और सौभरि",
+     "title_en": "Ikshvaku's line, Mandhata and Saubhari"
     },
     {
-     "n": 7
+     "n": 7,
+     "title_hi": "राजा त्रिशंकु और हरिश्चंद्र",
+     "title_en": "Kings Trishanku and Harishchandra"
     },
     {
-     "n": 8
+     "n": 8,
+     "title_hi": "राजा सगर की कथा",
+     "title_en": "The story of King Sagara"
     },
     {
-     "n": 9
+     "n": 9,
+     "title_hi": "भगीरथ और गंगा का अवतरण",
+     "title_en": "Bhagiratha and the descent of the Ganga"
     },
     {
-     "n": 10
+     "n": 10,
+     "title_hi": "श्रीराम की कथा",
+     "title_en": "The story of Rama"
     },
     {
-     "n": 11
+     "n": 11,
+     "title_hi": "श्रीराम की शेष लीलाएँ",
+     "title_en": "The rest of Rama's story"
     },
     {
-     "n": 12
+     "n": 12,
+     "title_hi": "कुश का वंश",
+     "title_en": "The line of Kusha"
     },
     {
-     "n": 13
+     "n": 13,
+     "title_hi": "राजा निमि का वंश",
+     "title_en": "The line of King Nimi"
     },
     {
-     "n": 14
+     "n": 14,
+     "title_hi": "चंद्रवंश, पुरूरवा और उर्वशी",
+     "title_en": "The lunar line, Pururavas and Urvashi"
     },
     {
-     "n": 15
+     "n": 15,
+     "title_hi": "परशुराम और सहस्रार्जुन",
+     "title_en": "Parashurama and Sahasrarjuna"
     },
     {
-     "n": 16
+     "n": 16,
+     "title_hi": "जमदग्नि का वध और विश्वामित्र का वंश",
+     "title_en": "The killing of Jamadagni; Vishvamitra's line"
     },
     {
-     "n": 17
+     "n": 17,
+     "title_hi": "आयु का वंश",
+     "title_en": "The line of Ayu"
     },
     {
-     "n": 18
+     "n": 18,
+     "title_hi": "राजा ययाति की कथा",
+     "title_en": "The story of King Yayati"
     },
     {
-     "n": 19
+     "n": 19,
+     "title_hi": "ययाति का वैराग्य",
+     "title_en": "Yayati renounces the world"
     },
     {
-     "n": 20
+     "n": 20,
+     "title_hi": "पुरु वंश, दुष्यंत और भरत",
+     "title_en": "Puru's line, Dushyanta and Bharata"
     },
     {
-     "n": 21
+     "n": 21,
+     "title_hi": "राजा रंतिदेव की कथा",
+     "title_en": "The story of King Rantideva"
     },
     {
-     "n": 22
+     "n": 22,
+     "title_hi": "पांचाल, मगध और कुरु वंश",
+     "title_en": "The Panchala, Magadha and Kuru lines"
     },
     {
-     "n": 23
+     "n": 23,
+     "title_hi": "अनु, द्रुह्यु, तुर्वसु और यदु के वंश",
+     "title_en": "The lines of Anu, Druhyu, Turvasu and Yadu"
     },
     {
-     "n": 24
+     "n": 24,
+     "title_hi": "यदुवंश और कृष्ण का कुल",
+     "title_en": "The Yadu line and Krishna's family"
     }
    ]
   },
@@ -706,256 +1108,424 @@
      "title_en": "The slaying of Putana"
     },
     {
-     "n": 7
+     "n": 7,
+     "title_hi": "शकट-भंजन और तृणावर्त वध",
+     "title_en": "The cart overturned and Trinavarta slain"
     },
     {
-     "n": 8
+     "n": 8,
+     "title_hi": "नामकरण, माखन चोरी और मुख में विश्व-दर्शन",
+     "title_en": "The naming, the butter thefts, and the universe in Krishna's mouth"
     },
     {
-     "n": 9
+     "n": 9,
+     "title_hi": "यशोदा का कृष्ण को ऊखल से बाँधना",
+     "title_en": "Yashoda ties Krishna to the mortar"
     },
     {
-     "n": 10
+     "n": 10,
+     "title_hi": "यमलार्जुन का उद्धार",
+     "title_en": "The twin Arjuna trees set free"
     },
     {
-     "n": 11
+     "n": 11,
+     "title_hi": "वृंदावन जाना, वत्सासुर और बकासुर वध",
+     "title_en": "The move to Vrindavan; Vatsasura and Bakasura slain"
     },
     {
-     "n": 12
+     "n": 12,
+     "title_hi": "अघासुर वध",
+     "title_en": "The slaying of Aghasura"
     },
     {
-     "n": 13
+     "n": 13,
+     "title_hi": "ब्रह्मा का मोह",
+     "title_en": "Brahma is bewildered"
     },
     {
-     "n": 14
+     "n": 14,
+     "title_hi": "ब्रह्मा की स्तुति",
+     "title_en": "Brahma's prayer"
     },
     {
-     "n": 15
+     "n": 15,
+     "title_hi": "धेनुकासुर वध",
+     "title_en": "The slaying of Dhenuka"
     },
     {
-     "n": 16
+     "n": 16,
+     "title_hi": "कालिय दमन",
+     "title_en": "The subduing of Kaliya"
     },
     {
-     "n": 17
+     "n": 17,
+     "title_hi": "कालिय की पूर्वकथा और दावानल से रक्षा",
+     "title_en": "Kaliya's past, and rescue from the forest fire"
     },
     {
-     "n": 18
+     "n": 18,
+     "title_hi": "प्रलंबासुर वध",
+     "title_en": "The slaying of Pralamba"
     },
     {
-     "n": 19
+     "n": 19,
+     "title_hi": "दावानल का पान",
+     "title_en": "Krishna swallows the forest fire"
     },
     {
-     "n": 20
+     "n": 20,
+     "title_hi": "वर्षा और शरद का वर्णन",
+     "title_en": "The rains and the autumn"
     },
     {
-     "n": 21
+     "n": 21,
+     "title_hi": "वेणु गीत",
+     "title_en": "The song of the flute"
     },
     {
-     "n": 22
+     "n": 22,
+     "title_hi": "गोपियों का कात्यायनी व्रत और चीर-हरण",
+     "title_en": "The gopis' vow and the taking of their clothes"
     },
     {
-     "n": 23
+     "n": 23,
+     "title_hi": "यज्ञ करने वाले ब्राह्मणों की पत्नियाँ",
+     "title_en": "The wives of the sacrificing brahmins"
     },
     {
-     "n": 24
+     "n": 24,
+     "title_hi": "इंद्र-यज्ञ का निषेध और गोवर्धन पूजा",
+     "title_en": "Indra's sacrifice stopped; Govardhan worshipped"
     },
     {
-     "n": 25
+     "n": 25,
+     "title_hi": "गोवर्धन धारण",
+     "title_en": "The lifting of Govardhan"
     },
     {
-     "n": 26
+     "n": 26,
+     "title_hi": "गोपों का विस्मय और नंद का उत्तर",
+     "title_en": "The cowherds wonder and Nanda replies"
     },
     {
-     "n": 27
+     "n": 27,
+     "title_hi": "इंद्र द्वारा कृष्ण का अभिषेक",
+     "title_en": "Indra consecrates Krishna"
     },
     {
-     "n": 28
+     "n": 28,
+     "title_hi": "वरुण लोक से नंद को लाना",
+     "title_en": "Nanda brought back from Varuna's realm"
     },
     {
-     "n": 29
+     "n": 29,
+     "title_hi": "रास का आरम्भ",
+     "title_en": "The raas begins"
     },
     {
-     "n": 30
+     "n": 30,
+     "title_hi": "गोपियों द्वारा कृष्ण की खोज",
+     "title_en": "The gopis search for Krishna"
     },
     {
-     "n": 31
+     "n": 31,
+     "title_hi": "गोपी गीत",
+     "title_en": "The Gopi Gita"
     },
     {
-     "n": 32
+     "n": 32,
+     "title_hi": "कृष्ण का फिर प्रकट होना",
+     "title_en": "Krishna returns to the gopis"
     },
     {
-     "n": 33
+     "n": 33,
+     "title_hi": "महारास",
+     "title_en": "The great raas dance"
     },
     {
-     "n": 34
+     "n": 34,
+     "title_hi": "सुदर्शन का उद्धार और शंखचूड़ वध",
+     "title_en": "Sudarshana set free and Shankhachuda slain"
     },
     {
-     "n": 35
+     "n": 35,
+     "title_hi": "युगल गीत",
+     "title_en": "The gopis' song in paired verses"
     },
     {
-     "n": 36
+     "n": 36,
+     "title_hi": "अरिष्टासुर वध और कंस की योजना",
+     "title_en": "Arishta slain, and Kansa's plan"
     },
     {
-     "n": 37
+     "n": 37,
+     "title_hi": "केशी और व्योमासुर वध",
+     "title_en": "Keshi and Vyomasura slain"
     },
     {
-     "n": 38
+     "n": 38,
+     "title_hi": "अक्रूर की व्रज-यात्रा",
+     "title_en": "Akrura travels to Vraja"
     },
     {
-     "n": 39
+     "n": 39,
+     "title_hi": "कृष्ण-बलराम का मथुरा को प्रस्थान",
+     "title_en": "Krishna and Balarama leave for Mathura"
     },
     {
-     "n": 40
+     "n": 40,
+     "title_hi": "अक्रूर की स्तुति",
+     "title_en": "Akrura's prayer"
     },
     {
-     "n": 41
+     "n": 41,
+     "title_hi": "कृष्ण का मथुरा में प्रवेश",
+     "title_en": "Krishna enters Mathura"
     },
     {
-     "n": 42
+     "n": 42,
+     "title_hi": "कुब्जा पर कृपा और धनुष-भंग",
+     "title_en": "Kubja's blessing and the breaking of the bow"
     },
     {
-     "n": 43
+     "n": 43,
+     "title_hi": "कुवलयापीड वध",
+     "title_en": "The slaying of the elephant Kuvalayapida"
     },
     {
-     "n": 44
+     "n": 44,
+     "title_hi": "पहलवानों और कंस का वध",
+     "title_en": "The wrestlers and Kansa slain"
     },
     {
-     "n": 45
+     "n": 45,
+     "title_hi": "गुरु सांदीपनि के पुत्र को लौटाना",
+     "title_en": "Guru Sandipani's son brought back"
     },
     {
-     "n": 46
+     "n": 46,
+     "title_hi": "उद्धव की व्रज-यात्रा",
+     "title_en": "Uddhava travels to Vraja"
     },
     {
-     "n": 47
+     "n": 47,
+     "title_hi": "उद्धव-गोपी संवाद और भ्रमर गीत",
+     "title_en": "Uddhava and the gopis; the Bee Song"
     },
     {
-     "n": 48
+     "n": 48,
+     "title_hi": "कुब्जा और अक्रूर के घर कृष्ण",
+     "title_en": "Krishna visits Kubja and Akrura"
     },
     {
-     "n": 49
+     "n": 49,
+     "title_hi": "अक्रूर का हस्तिनापुर जाना",
+     "title_en": "Akrura goes to Hastinapura"
     },
     {
-     "n": 50
+     "n": 50,
+     "title_hi": "जरासंध से युद्ध और द्वारका का निर्माण",
+     "title_en": "War with Jarasandha and the building of Dvaraka"
     },
     {
-     "n": 51
+     "n": 51,
+     "title_hi": "कालयवन का अंत और मुचुकुंद",
+     "title_en": "Kalayavana's end, and Muchukunda"
     },
     {
-     "n": 52
+     "n": 52,
+     "title_hi": "द्वारका जाना और रुक्मिणी का संदेश",
+     "title_en": "The move to Dvaraka and Rukmini's message"
     },
     {
-     "n": 53
+     "n": 53,
+     "title_hi": "रुक्मिणी हरण",
+     "title_en": "Krishna carries off Rukmini"
     },
     {
-     "n": 54
+     "n": 54,
+     "title_hi": "रुक्मी की हार और रुक्मिणी विवाह",
+     "title_en": "Rukmi's defeat and Rukmini's marriage"
     },
     {
-     "n": 55
+     "n": 55,
+     "title_hi": "प्रद्युम्न का जन्म",
+     "title_en": "The birth of Pradyumna"
     },
     {
-     "n": 56
+     "n": 56,
+     "title_hi": "स्यमंतक मणि, जांबवती और सत्यभामा",
+     "title_en": "The Syamantaka jewel, Jambavati and Satyabhama"
     },
     {
-     "n": 57
+     "n": 57,
+     "title_hi": "सत्राजित का वध और मणि की खोज",
+     "title_en": "Satrajit killed and the jewel sought"
     },
     {
-     "n": 58
+     "n": 58,
+     "title_hi": "कृष्ण के अन्य विवाह",
+     "title_en": "Krishna's other marriages"
     },
     {
-     "n": 59
+     "n": 59,
+     "title_hi": "नरकासुर वध और पारिजात",
+     "title_en": "Narakasura slain, and the Parijata tree"
     },
     {
-     "n": 60
+     "n": 60,
+     "title_hi": "कृष्ण और रुक्मिणी का विनोद",
+     "title_en": "Krishna teases Rukmini"
     },
     {
-     "n": 61
+     "n": 61,
+     "title_hi": "अनिरुद्ध का विवाह और रुक्मी वध",
+     "title_en": "Aniruddha's wedding and Rukmi's death"
     },
     {
-     "n": 62
+     "n": 62,
+     "title_hi": "ऊषा और अनिरुद्ध",
+     "title_en": "Usha and Aniruddha"
     },
     {
-     "n": 63
+     "n": 63,
+     "title_hi": "बाणासुर से युद्ध",
+     "title_en": "The battle with Banasura"
     },
     {
-     "n": 64
+     "n": 64,
+     "title_hi": "राजा नृग का उद्धार",
+     "title_en": "King Nriga set free"
     },
     {
-     "n": 65
+     "n": 65,
+     "title_hi": "बलराम की व्रज-यात्रा और यमुना-कर्षण",
+     "title_en": "Balarama in Vraja; the Yamuna dragged"
     },
     {
-     "n": 66
+     "n": 66,
+     "title_hi": "पौंड्रक वध",
+     "title_en": "The slaying of Paundraka"
     },
     {
-     "n": 67
+     "n": 67,
+     "title_hi": "द्विविद वध",
+     "title_en": "The slaying of Dvivida"
     },
     {
-     "n": 68
+     "n": 68,
+     "title_hi": "बलराम का हस्तिनापुर को खींचना",
+     "title_en": "Balarama drags Hastinapura"
     },
     {
-     "n": 69
+     "n": 69,
+     "title_hi": "नारद का कृष्ण के गृहस्थ जीवन को देखना",
+     "title_en": "Narada sees Krishna's household life"
     },
     {
-     "n": 70
+     "n": 70,
+     "title_hi": "कृष्ण की दिनचर्या और बंदी राजाओं का दूत",
+     "title_en": "Krishna's day and the captive kings' messenger"
     },
     {
-     "n": 71
+     "n": 71,
+     "title_hi": "कृष्ण का इंद्रप्रस्थ जाना",
+     "title_en": "Krishna goes to Indraprastha"
     },
     {
-     "n": 72
+     "n": 72,
+     "title_hi": "जरासंध वध",
+     "title_en": "The slaying of Jarasandha"
     },
     {
-     "n": 73
+     "n": 73,
+     "title_hi": "बंदी राजाओं की मुक्ति",
+     "title_en": "The captive kings set free"
     },
     {
-     "n": 74
+     "n": 74,
+     "title_hi": "राजसूय यज्ञ और शिशुपाल वध",
+     "title_en": "The Rajasuya and the slaying of Shishupala"
     },
     {
-     "n": 75
+     "n": 75,
+     "title_hi": "दुर्योधन का अपमान",
+     "title_en": "Duryodhana's humiliation"
     },
     {
-     "n": 76
+     "n": 76,
+     "title_hi": "शाल्व से युद्ध",
+     "title_en": "The battle with Shalva"
     },
     {
-     "n": 77
+     "n": 77,
+     "title_hi": "शाल्व वध",
+     "title_en": "The slaying of Shalva"
     },
     {
-     "n": 78
+     "n": 78,
+     "title_hi": "दंतवक्र वध और बलराम की तीर्थयात्रा",
+     "title_en": "Dantavakra slain; Balarama's pilgrimage"
     },
     {
-     "n": 79
+     "n": 79,
+     "title_hi": "बल्वल वध और बलराम के तीर्थ",
+     "title_en": "Balvala slain; the holy places Balarama visited"
     },
     {
-     "n": 80
+     "n": 80,
+     "title_hi": "सुदामा का द्वारका आना",
+     "title_en": "Sudama comes to Dvaraka"
     },
     {
-     "n": 81
+     "n": 81,
+     "title_hi": "सुदामा का चिउड़ा और समृद्धि",
+     "title_en": "Sudama's flattened rice and his good fortune"
     },
     {
-     "n": 82
+     "n": 82,
+     "title_hi": "कुरुक्षेत्र में व्रजवासियों से मिलन",
+     "title_en": "Reunion with the people of Vraja at Kurukshetra"
     },
     {
-     "n": 83
+     "n": 83,
+     "title_hi": "द्रौपदी और कृष्ण की रानियों का संवाद",
+     "title_en": "Draupadi talks with Krishna's queens"
     },
     {
-     "n": 84
+     "n": 84,
+     "title_hi": "वसुदेव का यज्ञ",
+     "title_en": "Vasudeva's sacrifice"
     },
     {
-     "n": 85
+     "n": 85,
+     "title_hi": "देवकी के पुत्रों को लौटाना",
+     "title_en": "Devaki's sons brought back"
     },
     {
-     "n": 86
+     "n": 86,
+     "title_hi": "सुभद्रा हरण और श्रुतदेव पर कृपा",
+     "title_en": "Subhadra carried off; Shrutadeva blessed"
     },
     {
-     "n": 87
+     "n": 87,
+     "title_hi": "वेद स्तुति",
+     "title_en": "The prayer of the Vedas"
     },
     {
-     "n": 88
+     "n": 88,
+     "title_hi": "वृकासुर से शिव की रक्षा",
+     "title_en": "Shiva saved from Vrikasura"
     },
     {
-     "n": 89
+     "n": 89,
+     "title_hi": "भृगु की परीक्षा और ब्राह्मण के पुत्रों को लाना",
+     "title_en": "Bhrigu's test, and the brahmin's sons brought back"
     },
     {
-     "n": 90
+     "n": 90,
+     "title_hi": "कृष्ण की लीलाओं का सार",
+     "title_en": "Krishna's life in brief"
     }
    ]
   },
@@ -965,97 +1535,159 @@
    "title_en": "Skandha 11",
    "chapters": [
     {
-     "n": 1
+     "n": 1,
+     "title_hi": "यदुवंश को ऋषियों का शाप",
+     "title_en": "The sages curse the Yadavas"
     },
     {
-     "n": 2
+     "n": 2,
+     "title_hi": "वसुदेव-नारद संवाद और नौ योगीश्वर",
+     "title_en": "Vasudeva and Narada; the nine yogis"
     },
     {
-     "n": 3
+     "n": 3,
+     "title_hi": "माया और उससे पार होने का मार्ग",
+     "title_en": "Maya and the way beyond it"
     },
     {
-     "n": 4
+     "n": 4,
+     "title_hi": "भगवान के अवतारों का वर्णन",
+     "title_en": "The avatars described"
     },
     {
-     "n": 5
+     "n": 5,
+     "title_hi": "युग-युग की उपासना",
+     "title_en": "Worship in each age"
     },
     {
-     "n": 6
+     "n": 6,
+     "title_hi": "देवताओं की प्रार्थना और प्रभास जाने का विचार",
+     "title_en": "The gods' request and the plan to go to Prabhasa"
     },
     {
-     "n": 7
+     "n": 7,
+     "title_hi": "अवधूत और उसके गुरु",
+     "title_en": "The avadhuta and his gurus"
     },
     {
-     "n": 8
+     "n": 8,
+     "title_hi": "अजगर से पिंगला तक के गुरु",
+     "title_en": "The gurus from the python to Pingala"
     },
     {
-     "n": 9
+     "n": 9,
+     "title_hi": "कुरर से भृंगी तक के गुरु",
+     "title_en": "The gurus from the osprey to the wasp"
     },
     {
-     "n": 10
+     "n": 10,
+     "title_hi": "लोक-परलोक के भोगों की असारता",
+     "title_en": "The emptiness of worldly and heavenly pleasures"
     },
     {
-     "n": 11
+     "n": 11,
+     "title_hi": "बद्ध, मुक्त और भक्त के लक्षण",
+     "title_en": "The marks of the bound, the free and the devoted"
     },
     {
-     "n": 12
+     "n": 12,
+     "title_hi": "सत्संग की महिमा",
+     "title_en": "The greatness of good company"
     },
     {
-     "n": 13
+     "n": 13,
+     "title_hi": "हंस रूप में भगवान का उपदेश",
+     "title_en": "The Lord speaks as a swan"
     },
     {
-     "n": 14
+     "n": 14,
+     "title_hi": "भक्ति और ध्यान की विधि",
+     "title_en": "Devotion and the way of meditation"
     },
     {
-     "n": 15
+     "n": 15,
+     "title_hi": "योग की सिद्धियाँ",
+     "title_en": "The powers of yoga"
     },
     {
-     "n": 16
+     "n": 16,
+     "title_hi": "भगवान की विभूतियाँ",
+     "title_en": "The Lord's glories"
     },
     {
-     "n": 17
+     "n": 17,
+     "title_hi": "ब्रह्मचारी और गृहस्थ के धर्म",
+     "title_en": "The duties of students and householders"
     },
     {
-     "n": 18
+     "n": 18,
+     "title_hi": "वानप्रस्थ और संन्यास के धर्म",
+     "title_en": "The duties of forest dwellers and renunciants"
     },
     {
-     "n": 19
+     "n": 19,
+     "title_hi": "ज्ञान, भक्ति और यम-नियम",
+     "title_en": "Knowledge, devotion and the disciplines"
     },
     {
-     "n": 20
+     "n": 20,
+     "title_hi": "ज्ञान, कर्म और भक्ति योग",
+     "title_en": "The yogas of knowledge, action and devotion"
     },
     {
-     "n": 21
+     "n": 21,
+     "title_hi": "गुण और दोष का विचार",
+     "title_en": "What is right and what is wrong"
     },
     {
-     "n": 22
+     "n": 22,
+     "title_hi": "तत्त्वों की गणना",
+     "title_en": "Counting the principles"
     },
     {
-     "n": 23
+     "n": 23,
+     "title_hi": "भिक्षु गीत",
+     "title_en": "The song of the mendicant"
     },
     {
-     "n": 24
+     "n": 24,
+     "title_hi": "सांख्य का वर्णन",
+     "title_en": "An account of Sankhya"
     },
     {
-     "n": 25
+     "n": 25,
+     "title_hi": "तीन गुणों की वृत्तियाँ",
+     "title_en": "The workings of the three gunas"
     },
     {
-     "n": 26
+     "n": 26,
+     "title_hi": "पुरूरवा का गीत",
+     "title_en": "The song of Pururavas"
     },
     {
-     "n": 27
+     "n": 27,
+     "title_hi": "पूजा की विधि",
+     "title_en": "The way of worship"
     },
     {
-     "n": 28
+     "n": 28,
+     "title_hi": "ज्ञान योग का सार",
+     "title_en": "The essence of the yoga of knowledge"
     },
     {
-     "n": 29
+     "n": 29,
+     "title_hi": "भागवत धर्म और उद्धव का बदरिकाश्रम जाना",
+     "title_en": "The Lord's dharma; Uddhava leaves for Badarikashrama"
     },
     {
-     "n": 30
+     "n": 30,
+     "title_hi": "यदुकुल का नाश",
+     "title_en": "The destruction of the Yadavas"
     },
     {
-     "n": 31
+     "n": 31,
+     "title_hi": "कृष्ण का स्वधाम-गमन",
+     "title_en": "Krishna returns to his own abode"
     }
    ]
   },
@@ -1065,43 +1697,69 @@
    "title_en": "Skandha 12",
    "chapters": [
     {
-     "n": 1
+     "n": 1,
+     "title_hi": "कलियुग के राजवंश",
+     "title_en": "The dynasties of the Kali age"
     },
     {
-     "n": 2
+     "n": 2,
+     "title_hi": "कलियुग के दोष और कल्कि",
+     "title_en": "The evils of the Kali age, and Kalki"
     },
     {
-     "n": 3
+     "n": 3,
+     "title_hi": "पृथ्वी का गीत और युगों के धर्म",
+     "title_en": "The Earth's song and the dharma of the ages"
     },
     {
-     "n": 4
+     "n": 4,
+     "title_hi": "चार प्रकार के प्रलय",
+     "title_en": "The four kinds of dissolution"
     },
     {
-     "n": 5
+     "n": 5,
+     "title_hi": "परीक्षित को शुकदेव का अंतिम उपदेश",
+     "title_en": "Shukadeva's last words to Parikshit"
     },
     {
-     "n": 6
+     "n": 6,
+     "title_hi": "परीक्षित की मुक्ति और जनमेजय का सर्प-यज्ञ",
+     "title_en": "Parikshit's release and Janamejaya's snake sacrifice"
     },
     {
-     "n": 7
+     "n": 7,
+     "title_hi": "अथर्ववेद की शाखाएँ और पुराणों के लक्षण",
+     "title_en": "The Atharva Veda's branches and the marks of a Purana"
     },
     {
-     "n": 8
+     "n": 8,
+     "title_hi": "मार्कंडेय का तप और स्तुति",
+     "title_en": "Markandeya's penance and prayer"
     },
     {
-     "n": 9
+     "n": 9,
+     "title_hi": "मार्कंडेय को माया का दर्शन",
+     "title_en": "Markandeya sees the Lord's maya"
     },
     {
-     "n": 10
+     "n": 10,
+     "title_hi": "मार्कंडेय को शिव का वर",
+     "title_en": "Shiva's boon to Markandeya"
     },
     {
-     "n": 11
+     "n": 11,
+     "title_hi": "भगवान के अंग और आयुधों का अर्थ",
+     "title_en": "The meaning of the Lord's form and weapons"
     },
     {
-     "n": 12
+     "n": 12,
+     "title_hi": "भागवत की विषय-सूची",
+     "title_en": "The contents of the Bhagavata in brief"
     },
     {
-     "n": 13
+     "n": 13,
+     "title_hi": "पुराणों की श्लोक-संख्या और भागवत की महिमा",
+     "title_en": "The length of the Puranas and the greatness of the Bhagavata"
     }
    ]
   }
