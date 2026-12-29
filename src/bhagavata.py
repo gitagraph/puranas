@@ -1,0 +1,82 @@
+"""Bhagavata Purana, full text. python3 src/bhagavata.py 10 1 2 3
+Joins src/bhagavata/SS-NN.txt (translation) with the Sanskrit into bhagavata-SS-NN.json and marks the chapter ready.
+Text file lines:  S|summary_hi|summary_en   and   verse|hi|en.   Then run python3 build.py.
+Sanskrit: sanskritdocuments.org text (Sahib45-here dataset), every verse compared letter by letter with GRETIL."""
+import csv, json, re, sys, collections, urllib.request
+from pathlib import Path
+ROOT = Path(__file__).resolve().parent.parent
+C = Path.home() / "bhp"; C.mkdir(exist_ok=True)
+D = "https://raw.githubusercontent.com/Sahib45-here/Bhagavata-Puran-Sanskrit-Dataset-for-NLP/main/data/"
+SRC = {"p.csv": D + "bhagavata_padas.csv", "sp.csv": D + "bhagavata_speakers.csv",
+       "g.txt": "https://raw.githubusercontent.com/tokushige-koyasan/gretil-corpus/main/3_purana/sa_bhAgavatapurANa.txt"}
+for n, u in SRC.items():
+    if not (C / n).exists(): urllib.request.urlretrieve(u, C / n)
+P, SP = collections.defaultdict(list), {}
+for r in csv.DictReader(open(C / "p.csv", encoding="utf-8-sig")):
+    P[int(r["canto"]), int(r["chapter"]), int(r["verse"])].append((int(r["pada"]), r["itrans"].strip(), r["sanskrit"].strip()))
+for r in csv.DictReader(open(C / "sp.csv", encoding="utf-8-sig")):
+    SP[int(r["canto"]), int(r["chapter"]), int(r["verse"])] = r["sanskrit"].strip(" ।|")
+G, buf = {}, []
+for l in open(C / "g.txt", encoding="utf-8"):
+    l = l.strip().replace("&amp;", "&")
+    if not l or re.match(r"BhP_\S+/0", l): continue
+    if not buf or buf[-1] != l: buf.append(l)
+    m = re.search(r"// BhP_(\d+)\.(\d+)\.(\d+)", l)
+    if m:
+        k = tuple(map(int, m.groups())); G[k] = (G.get(k, "") + " " + " ".join(buf)).strip(); buf = []
+SPK = {"राजोवाच": ("राजा परीक्षित ने कहा", "King Parikshit said"), "शुक उवाच": ("शुकदेव ने कहा", "Shukadeva said"), "सूत उवाच": ("सूत ने कहा", "Suta said"),
+       "वसुदेव उवाच": ("वसुदेव ने कहा", "Vasudeva said"), "देवक्युवाच": ("देवकी ने कहा", "Devaki said"), "भगवानुवाच": ("भगवान ने कहा", "The Lord said"),
+       "नन्द उवाच": ("नंद ने कहा", "Nanda said"), "गर्ग उवाच": ("गर्ग ने कहा", "Garga said"),
+       "नागपत्न्य ऊचुः": ("नाग की पत्नियों ने कहा", "The serpent's wives said"), "कालिय उवाच": ("कालिय ने कहा", "Kaliya said"), "ऋषिरुवाच": ("ऋषि ने कहा", "The sage said")}
+MAP = [("R^i", "ṛ"), ("R^I", "ṝ"), ("L^i", "ḷ"), ("~N", "ṅ"), ("~n", "ñ"), ("Sh", "ṣ"), ("sh", "ś"), ("Th", "ṭh"), ("T", "ṭ"), ("Dh", "ḍh"), ("D", "ḍ"), ("N", "ṇ"),
+       ("A", "ā"), ("I", "ī"), ("U", "ū"), ("M", "ṃ"), ("H", "ḥ"), (".a", "")]
+def iast(s):
+    s = s.replace("chCh", "\2").replace("Ch", "\3").replace("ch", "\1")
+    for a, b in MAP: s = s.replace(a, b)
+    return s.replace("\2", "cch").replace("\3", "ch").replace("\1", "c")
+bare = lambda s: re.sub(r"[\s\-.]", "", s).replace("ṃ", "m")
+FIX = json.loads((ROOT / "src/bhagavata/fixes.json").read_text(encoding="utf-8"))   # corrections to the Sanskrit source, by verse
+def sanskrit(ref):
+    L = P[ref]; g = re.sub(r"\s+", " ", re.sub(r"[/$&%*'’]", " ", re.sub(r"// BhP\S+ //", " ", G.get(ref, "")))).strip().lower()
+    a, b = bare("".join(iast(t) for _, t, _ in L)), bare(g)
+    fx = FIX.get(".".join(map(str, ref)), [])
+    if a != b and not fx: print("DIFF", ref, "\n  itx", " / ".join(iast(t) for _, t, _ in L), "\n  gre", g)
+    hy, n = set(), 0
+    for ch in g:
+        if ch == "-": hy.add(n)
+        elif ch != " ": n += 1
+    odd, pos, out = all(p % 2 for p, _, _ in L), 0, []
+    for i, (p, t, d) in enumerate(L):
+        tw, dw = t.split(), d.split(); s = ""
+        for j, x in enumerate(dw):
+            s += x if not j or pos in hy else " " + x
+            pos += len(bare(iast(tw[j]))) if j < len(tw) else 0
+        if re.search(r"a[UI]", t) and not fx: print("HIATUS", ref, t, d)
+        out.append(s + (" ॥" if i == len(L) - 1 else " ।" if odd or p % 2 == 0 else ""))
+    s = "\n".join(out)
+    for x, y in fx:
+        assert x in s, (ref, x, s); s = s.replace(x, y)
+    return s
+def build(s, c):
+    S, tr = None, {}
+    for l in (ROOT / f"src/bhagavata/{s:02d}-{c:02d}.txt").read_text(encoding="utf-8").strip().split("\n"):
+        k, h, e = l.split("|")
+        if k == "S": S = (h, e)
+        else: assert int(k) not in tr; tr[int(k)] = (h, e)
+    ns = sorted(k[2] for k in P if k[:2] == (s, c))
+    assert sorted(tr) == ns, (s, c, set(ns) ^ set(tr))
+    V = []
+    for n in ns:
+        v = {"n": n, "sa": sanskrit((s, c, n)), "hi": tr[n][0], "en": tr[n][1]}
+        if (s, c, n) in SP:
+            x = SP[s, c, n]; h, e = SPK[re.sub(r"^श्री", "", x)]; v.update(speaker_sa=x, speaker_hi=h, speaker_en=e)
+        V.append(v)
+    ip = ROOT / "bhagavata-index.json"; idx = json.loads(ip.read_text(encoding="utf-8"))
+    ch = idx["skandhas"][s - 1]["chapters"][c - 1]; ch["ready"] = True
+    d = {"skandha": s, "chapter": c, "title_hi": ch["title_hi"], "title_en": ch["title_en"], "summary_hi": S[0], "summary_en": S[1], "verses": V}
+    (ROOT / f"bhagavata-{s:02d}-{c:02d}.json").write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+    ip.write_text(json.dumps(idx, ensure_ascii=False, indent=1), encoding="utf-8")
+    bad = [v["n"] for v in V if re.search(r"teaches|lesson|in our lives|today we|सीख|शिक्षा देती", v["en"] + v["hi"], re.I)]
+    print(f"{s}.{c}: {len(V)} verses; flagged {bad}")
+if __name__ == "__main__":
+    for c in sys.argv[2:]: build(int(sys.argv[1]), int(c))

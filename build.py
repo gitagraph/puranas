@@ -228,6 +228,39 @@ def bhagavata_pages(urls):
             (ROOT / sp / "index.html").write_text(page(lang, sp, rel(oth, BP, "katha", st["slug"]), f'{T(st, "seo", lang)} | {name}',
                 clip(T(st, "intro", lang), 158), body, [(name, hp), (t, sp)]), encoding="utf-8")
             urls.append(sp)
+        # full text: a page per skandha that has a finished chapter, and a page per finished chapter
+        for k in idx["skandhas"]:
+            ready = {c["n"] for c in k["chapters"] if c.get("ready")}
+            if not ready:
+                continue
+            sn, seg = k["n"], f"skandha-{k['n']}"
+            kp, kt = rel(lang, BP, seg), T(k, "title", lang)
+            crumbs = [(name, hp), (kt, kp)]
+            rows = "".join((f'<a href="{c["n"]}/"><span class="num">{c["n"]}</span><span class="t">{e(T(c, "title", lang))}</span><span></span></a>' if c["n"] in ready else
+                            f'<a class="soon"><span class="num">{c["n"]}</span><span class="t">{e(T(c, "title", lang))}</span><span class="badge">{UI[lang]["soon"]}</span></a>') for c in k["chapters"])
+            body = (f'<div class="crumb"><a href="../">{name}</a><span>{len(k["chapters"])} {"अध्याय" if hi else "chapters"}</span></div><p class="eyebrow">{name}</p><h1>{e(kt)}</h1><div class="toc">{rows}</div>')
+            (ROOT / kp).mkdir(parents=True, exist_ok=True)
+            (ROOT / kp / "index.html").write_text(page(lang, kp, rel(oth, BP, seg),
+                f"भागवत पुराण {kt}: अध्याय सूची | संस्कृत श्लोक और हिंदी अर्थ" if hi else f"Bhagavata Purana {kt}: chapters | Sanskrit with English meaning",
+                clip((f"भागवत पुराण {kt} के अध्याय, हर श्लोक संस्कृत और हिंदी अर्थ के साथ: " if hi else f"Chapters of the Bhagavata Purana, {kt}, each verse in Sanskrit with English: ")
+                     + "; ".join(T(c, "title", lang) for c in k["chapters"] if c["n"] in ready), 158), body, crumbs), encoding="utf-8")
+            urls.append(kp)
+            for n in sorted(ready):
+                d = json.loads((ROOT / f"bhagavata-{sn:02d}-{n:02d}.json").read_text(encoding="utf-8"))
+                t, cp = T(d, "title", lang), rel(lang, BP, seg, str(n))
+                vs = "".join((f'<span class="speaker">{e(T(v, "speaker", lang))}</span>' if v.get("speaker_en") else "")
+                             + f'<div class="v"><div class="no">{v["n"]}</div><div class="sa" lang="sa">{e(v["sa"]).replace(" ॥", NB + "॥").replace(" ।", NB + "।")}</div><div class="tr">{e(v[lang])}</div></div>' for v in d["verses"])
+                pa = f'<a href="../{n - 1}/">{UI[lang]["prev"]}</a>' if n - 1 in ready else ""
+                na = f'<a class="next" href="../{n + 1}/">{UI[lang]["next"]}</a>' if n + 1 in ready else ""
+                body = (f'<div class="crumb"><a href="../">{name} · {e(kt)}</a><span>{ch_w} {n} / {len(k["chapters"])}</span></div><p class="chnum">{sn}.{n}</p><h1>{e(t)}</h1>'
+                        f'<div class="sub">' + "".join(f"<p>{e(x)}</p>" for x in paras(T(d, "summary", lang))) + f'</div>{vs}<nav class="pager"><span>{pa}</span><span>{na}</span></nav>')
+                title = f"भागवत पुराण स्कंध {sn} अध्याय {n}: {t} | संस्कृत श्लोक और हिंदी अर्थ" if hi else f"Bhagavata Purana Skandha {sn} Chapter {n}: {t} | Sanskrit with English meaning"
+                desc = clip(T(d, "summary", lang), 158)
+                art = {"@context": "https://schema.org", "@type": "Article", "headline": clip(title, 110), "description": desc, "inLanguage": lang, "url": SITE + cp,
+                       "isPartOf": {"@type": "Book", "name": "Bhagavata Purana"}, "publisher": {"@type": "Organization", "name": "Gitagraph", "url": "https://gitagraph.com/"}}
+                (ROOT / cp).mkdir(parents=True, exist_ok=True)
+                (ROOT / cp / "index.html").write_text(page(lang, cp, rel(oth, BP, seg, str(n)), title, desc, body, crumbs + [(f"{ch_w} {n}", cp)], art), encoding="utf-8")
+                urls.append(cp)
         cards = "".join(kcard(st, lang, f'katha/{st["slug"]}/') for st in K)
         rows = ""
         for k in idx["skandhas"]:

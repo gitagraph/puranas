@@ -1,0 +1,214 @@
+{
+ "skandha": 10,
+ "chapter": 5,
+ "title_hi": "गोकुल में नन्दोत्सव और नन्द-वसुदेव का मिलन",
+ "title_en": "Nanda's festival in Gokula and his meeting with Vasudeva",
+ "summary_hi": "पुत्र के जन्म से आनंदित नंद जातकर्म कराते हैं और खुले हाथ दान देते हैं। सारा व्रज सजता है, और गोप-गोपियाँ भेंट लेकर आते हैं और दूध-दही छिड़ककर उत्सव मनाते हैं। फिर नंद कर चुकाने मथुरा जाते हैं और वसुदेव से मिलते हैं। वसुदेव अपने पुत्र का कुशल पूछते हैं और उन्हें चेताते हैं कि गोकुल में उत्पात हो रहे हैं, शीघ्र लौट जाएँ।",
+ "summary_en": "Overjoyed at the birth of a son, Nanda has the birth rites performed and gives with open hands. All Vraja is decorated, and the cowherds and gopis come with gifts and celebrate, sprinkling one another with milk and curd. Nanda then goes to Mathura to pay his tax and meets Vasudeva, who asks after his own son and warns him that there are bad omens in Gokula and he should not stay long.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "नन्दस्त्वात्मज उत्पन्ने जाताह्लादो महामनाः ।\nआहूय विप्रान्वेदज्ञान्स्नातः शुचिरलङ्कृतः ॥",
+   "hi": "पुत्र के जन्म पर उदार मन वाले नंद को बहुत आनंद हुआ। उन्होंने स्नान किया, पवित्र होकर आभूषण पहने और वेद जानने वाले ब्राह्मणों को बुलाया।",
+   "en": "When a son was born to him, the great-hearted Nanda was filled with joy. He bathed, made himself pure, put on his ornaments, and called brahmins who knew the Veda.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 2,
+   "sa": "वाचयित्वा स्वस्त्ययनं जातकर्मात्मजस्य वै ।\nकारयामास विधिवत्पितृदेवार्चनं तथा ॥",
+   "hi": "उन्होंने मंगल-पाठ कराया और विधिपूर्वक पुत्र का जातकर्म और पितरों तथा देवताओं का पूजन कराया।",
+   "en": "He had the blessings recited and his son's birth rites performed as prescribed, along with the worship of the ancestors and the gods."
+  },
+  {
+   "n": 3,
+   "sa": "धेनूनां नियुते प्रादाद्विप्रेभ्यः समलङ्कृते ।\nतिलाद्रीन्सप्त रत्नौघशातकौम्भाम्बरावृतान् ॥",
+   "hi": "उन्होंने ब्राह्मणों को सजी हुई दो लाख गायें और रत्नों तथा सुनहरे वस्त्रों से ढके तिल के सात पर्वत दान में दिए।",
+   "en": "He gave the brahmins two hundred thousand finely decorated cows, and seven hills of sesame covered with heaps of jewels and cloth worked in gold."
+  },
+  {
+   "n": 4,
+   "sa": "कालेन स्नानशौचाभ्यां संस्कारैस्तपसेज्यया ।\nशुध्यन्ति दानैः सन्तुष्ट्या द्रव्याण्यात्मात्मविद्यया ॥",
+   "hi": "काल, स्नान, शौच, संस्कार, तप, यज्ञ, दान और संतोष से वस्तुएँ शुद्ध होती हैं, और आत्मा आत्मज्ञान से शुद्ध होता है।",
+   "en": "Things are purified by time, by bathing and washing, by sacraments, penance and worship, by gifts and contentment. The self is purified by knowledge of the self."
+  },
+  {
+   "n": 5,
+   "sa": "सौमङ्गल्यगिरो विप्राः सूतमागधवन्दिनः ।\nगायकाश्च जगुर्नेदुर्भेर्यो दुन्दुभयो मुहुः ॥",
+   "hi": "ब्राह्मण, सूत, मागध और वंदीजन मंगल-वचन बोलने लगे, गायक गाने लगे, और भेरी और दुंदुभियाँ बार-बार बजने लगीं।",
+   "en": "Brahmins, bards, genealogists and heralds spoke words of blessing, singers sang, and drums and kettledrums sounded again and again."
+  },
+  {
+   "n": 6,
+   "sa": "व्रजः सम्मृष्टसंसिक्तद्वाराजिरगृहान्तरः ।\nचित्रध्वजपताकास्रक्चैलपल्लवतोरणैः ॥",
+   "hi": "सारा व्रज झाड़-बुहारकर और सींचकर स्वच्छ किया गया। द्वार, आँगन और घरों के भीतर रंग-बिरंगी ध्वजा, पताका, माला, वस्त्र और पत्तों की बंदनवारें सजाई गईं।",
+   "en": "Vraja was swept and sprinkled, its doorways, courtyards and the insides of its houses. It was hung with bright flags and banners, garlands, cloths, and arches of fresh leaves."
+  },
+  {
+   "n": 7,
+   "sa": "गावो वृषा वत्सतरा हरिद्रातैलरूषिताः ।\nविचित्रधातुबर्हस्रग्वस्त्रकाञ्चनमालिनः ॥",
+   "hi": "गायें, बैल और बछड़े हल्दी और तेल से रँगे गए। उन्हें रंगीन धातुओं, मोरपंखों, मालाओं, वस्त्रों और सोने के हारों से सजाया गया।",
+   "en": "Cows, bulls and calves were smeared with turmeric and oil and decorated with coloured minerals, peacock feathers, garlands, cloths and golden chains."
+  },
+  {
+   "n": 8,
+   "sa": "महार्हवस्त्राभरणकञ्चुकोष्णीषभूषिताः ।\nगोपाः समाययू राजन्नानोपायनपाणयः ॥",
+   "hi": "हे राजन्! गोप बहुमूल्य वस्त्र, आभूषण, अंगरखे और पगड़ियाँ पहनकर हाथों में तरह-तरह की भेंट लिए आए।",
+   "en": "O king, the cowherds came dressed in costly clothes, ornaments, coats and turbans, with all kinds of gifts in their hands."
+  },
+  {
+   "n": 9,
+   "sa": "गोप्यश्चाकर्ण्य मुदिता यशोदायाः सुतोद्भवम् ।\nआत्मानं भूषयां चक्रुर्वस्त्राकल्पाञ्जनादिभिः ॥",
+   "hi": "यशोदा के पुत्र होने की बात सुनकर गोपियाँ भी आनंदित हुईं और उन्होंने वस्त्र, आभूषण और काजल आदि से अपना शृंगार किया।",
+   "en": "The gopis too were delighted to hear that Yashoda had a son, and adorned themselves with clothes, jewels, kohl and the rest."
+  },
+  {
+   "n": 10,
+   "sa": "नवकुङ्कुमकिञ्जल्कमुखपङ्कजभूतयः ।\nबलिभिस्त्वरितं जग्मुः पृथुश्रोण्यश्चलत्कुचाः ॥",
+   "hi": "ताज़े कुंकुम-केसर से उनके मुख-कमल शोभित थे। भरी देह वाली वे गोपियाँ भेंट लेकर शीघ्र चल पड़ीं और उनके वक्ष हिल रहे थे।",
+   "en": "Their lotus faces were lovely with fresh saffron. With gifts in hand they hurried along, full-hipped, their breasts swaying as they went."
+  },
+  {
+   "n": 11,
+   "sa": "गोप्यः सुमृष्टमणिकुण्डलनिष्ककण्ठ्यश्\nचित्राम्बराः पथि शिखाच्युतमाल्यवर्षाः ।\nनन्दालयं सवलया व्रजतीर्विरेजुर्\nव्यालोलकुण्डलपयोधरहारशोभाः ॥",
+   "hi": "चमकते मणि-कुंडल, गले में सोने के हार और रंग-बिरंगे वस्त्र पहने, कंगन खनकाती गोपियाँ नंद के घर जा रही थीं। मार्ग में उनकी चोटियों से फूल बरसते थे, और हिलते कुंडल, वक्ष और हारों से वे बहुत शोभित थीं।",
+   "en": "In polished jewelled earrings, golden necklaces and bright clothes, bangles on their arms, the gopis were a splendid sight on their way to Nanda's house. Flowers rained from their braids along the path, and their earrings, breasts and necklaces moved as they walked."
+  },
+  {
+   "n": 12,
+   "sa": "ता आशिषः प्रयुञ्जानाश्चिरं पाहीति बालके ।\nहरिद्राचूर्णतैलाद्भिः सिञ्चन्त्योऽजनमुज्जगुः ॥",
+   "hi": "वे बालक को आशीर्वाद देतीं, “चिरकाल तक हमारी रक्षा करो,” और लोगों पर हल्दी, तेल और जल छिड़कती हुई अजन्मा भगवान के गीत गाती थीं।",
+   "en": "They blessed the child, saying, “Protect us for a long time!” and, sprinkling turmeric, oil and water, they sang aloud of the unborn Lord."
+  },
+  {
+   "n": 13,
+   "sa": "अवाद्यन्त विचित्राणि वादित्राणि महोत्सवे ।\nकृष्णे विश्वेश्वरेऽनन्ते नन्दस्य व्रजमागते ॥",
+   "hi": "विश्व के स्वामी अनंत कृष्ण जब नंद के व्रज में आए, तब उस महान उत्सव में अनेक प्रकार के बाजे बजने लगे।",
+   "en": "When Krishna, the infinite lord of the universe, came to Nanda's Vraja, all kinds of instruments were played at that great festival."
+  },
+  {
+   "n": 14,
+   "sa": "गोपाः परस्परं हृष्टा दधिक्षीरघृताम्बुभिः ।\nआसिञ्चन्तो विलिम्पन्तो नवनीतैश्च चिक्षिपुः ॥",
+   "hi": "आनंदित गोप एक-दूसरे पर दही, दूध, घी और जल छिड़कने लगे, माखन मलने लगे और फेंकने लगे।",
+   "en": "The cowherds in their joy sprinkled one another with curd, milk, ghee and water, and smeared and pelted each other with butter."
+  },
+  {
+   "n": 15,
+   "sa": "नन्दो महामनास्तेभ्यो वासोऽलङ्कारगोधनम् ।\nसूतमागधवन्दिभ्यो येऽन्ये विद्योपजीविनः ॥",
+   "hi": "उदार नंद ने उन्हें वस्त्र, आभूषण और गायें दीं। सूत, मागध, वंदीजन और विद्या से जीविका चलाने वाले दूसरे लोगों को भी,",
+   "en": "The generous Nanda gave them clothes, ornaments and cattle. The bards, genealogists, heralds and others who lived by their learning"
+  },
+  {
+   "n": 16,
+   "sa": "तैस्तैः कामैरदीनात्मा यथोचितमपूजयत् ।\nविष्णोराराधनार्थाय स्वपुत्रस्योदयाय च ॥",
+   "hi": "उदार हृदय से उन्होंने जो जिसने चाहा वह देकर यथायोग्य सम्मान किया, ताकि विष्णु प्रसन्न हों और उनके पुत्र का कल्याण हो।",
+   "en": "he honoured as each deserved, giving freely whatever they wished, to please Vishnu and for the good of his son."
+  },
+  {
+   "n": 17,
+   "sa": "रोहिणी च महाभागा नन्दगोपाभिनन्दिता ।\nव्यचरद्दिव्यवासस्रक्कण्ठाभरणभूषिता ॥",
+   "hi": "महाभागा रोहिणी भी, नंद गोप से सम्मान पाकर, दिव्य वस्त्र, माला और गले के आभूषणों से सजी हुई वहाँ विचरने लगीं।",
+   "en": "The noble Rohini too, welcomed by the cowherd Nanda, moved about among them in fine clothes, a garland and necklaces."
+  },
+  {
+   "n": 18,
+   "sa": "तत आरभ्य नन्दस्य व्रजः सर्वसमृद्धिमान् ।\nहरेर्निवासात्मगुणै रमाक्रीडमभून्नृप ॥",
+   "hi": "हे राजन्! तब से नंद का व्रज सब प्रकार की समृद्धि से भर गया। हरि के निवास और उनके गुणों के कारण वह लक्ष्मी की क्रीड़ाभूमि बन गया।",
+   "en": "From that time, O king, Nanda's Vraja had every kind of plenty. Because Hari lived there, with all his own qualities, it became the playground of Lakshmi."
+  },
+  {
+   "n": 19,
+   "sa": "गोपान्गोकुलरक्षायां निरूप्य मथुरां गतः ।\nनन्दः कंसस्य वार्षिक्यं करं दातुं कुरूद्वह ॥",
+   "hi": "हे कुरुवंशी! फिर गोकुल की रक्षा का काम गोपों को सौंपकर नंद कंस का वार्षिक कर चुकाने मथुरा गए।",
+   "en": "Descendant of Kuru, Nanda then set the cowherds to guard Gokula and went to Mathura to pay Kansa his yearly tax."
+  },
+  {
+   "n": 20,
+   "sa": "वसुदेव उपश्रुत्य भ्रातरं नन्दमागतम् ।\nज्ञात्वा दत्तकरं राज्ञे ययौ तदवमोचनम् ॥",
+   "hi": "वसुदेव ने सुना कि भाई नंद आए हैं। यह जानकर कि वे राजा को कर दे चुके हैं, वे उनके ठहरने के स्थान पर गए।",
+   "en": "Vasudeva heard that his brother Nanda had come. When he learned that the tax had been paid to the king, he went to where Nanda was staying."
+  },
+  {
+   "n": 21,
+   "sa": "तं दृष्ट्वा सहसोत्थाय देहः प्राणमिवागतम् ।\nप्रीतः प्रियतमं दोर्भ्यां सस्वजे प्रेमविह्वलः ॥",
+   "hi": "अपने परम प्रिय वसुदेव को देखते ही नंद ऐसे उठ खड़े हुए जैसे शरीर में प्राण लौट आए हों, और प्रेम से विह्वल होकर उन्हें दोनों भुजाओं में भर लिया।",
+   "en": "Seeing his dearest friend, Nanda rose at once, as a body does when life returns to it, and overcome with love, took him joyfully in his arms."
+  },
+  {
+   "n": 22,
+   "sa": "पूजितः सुखमासीनः पृष्ट्वानामयमादृतः ।\nप्रसक्तधीः स्वात्मजयोरिदमाह विशाम्पते ॥",
+   "hi": "हे राजन्! सम्मान पाकर वसुदेव सुख से बैठे और आदर से कुशल पूछा। उनका मन अपने दोनों पुत्रों में लगा था। वे बोले:",
+   "en": "O king, Vasudeva was honoured and comfortably seated. He asked respectfully after Nanda's health and then, his mind on his own two sons, said this:"
+  },
+  {
+   "n": 23,
+   "sa": "दिष्ट्या भ्रातः प्रवयस इदानीमप्रजस्य ते ।\nप्रजाशाया निवृत्तस्य प्रजा यत्समपद्यत ॥",
+   "hi": "“भाई! सौभाग्य की बात है कि इस ढलती आयु में, जब तुम निःसंतान थे और संतान की आशा छोड़ चुके थे, तुम्हें संतान प्राप्त हुई।",
+   "en": "“Brother, how fortunate that at your advanced age, childless and with all hope of children given up, a child has now come to you."
+  },
+  {
+   "n": 24,
+   "sa": "दिष्ट्या संसारचक्रेऽस्मिन्वर्तमानः पुनर्भवः ।\nउपलब्धो भवानद्य दुर्लभं प्रियदर्शनम् ॥",
+   "hi": "और यह भी सौभाग्य है कि संसार के इस चक्र में रहते हुए आज तुमसे ऐसे मिलना हुआ जैसे नया जन्म हो। प्रियजनों का दर्शन दुर्लभ है।",
+   "en": "And how fortunate that in this turning wheel of the world I have found you today, as if born again, for the sight of those we love is rare."
+  },
+  {
+   "n": 25,
+   "sa": "नैकत्र प्रियसंवासः सुहृदां चित्रकर्मणाम् ।\nओघेन व्यूह्यमानानां प्लवानां स्रोतसो यथा ॥",
+   "hi": "जैसे धारा के वेग से बहते हुए तिनके-लकड़ी एक साथ नहीं रहते, वैसे ही अलग-अलग कर्मों वाले प्रिय मित्रों का एक जगह रहना नहीं होता।",
+   "en": "Dear friends, whose lives take different ways, do not live in one place, just as things adrift are carried apart by the force of the current."
+  },
+  {
+   "n": 26,
+   "sa": "कच्चित्पशव्यं निरुजं भूर्यम्बुतृणवीरुधम् ।\nबृहद्वनं तदधुना यत्रास्से त्वं सुहृद्वृतः ॥",
+   "hi": "जिस महान वन में तुम अब मित्रों के साथ रहते हो, वह पशुओं के लिए अच्छा और रोगरहित तो है? वहाँ जल, घास और लता-वृक्ष बहुत हैं न?",
+   "en": "Is the great forest where you now live among your friends good for the cattle and free from disease, with plenty of water, grass and plants?"
+  },
+  {
+   "n": 27,
+   "sa": "भ्रातर्मम सुतः कच्चिन्मात्रा सह भवद्व्रजे ।\nतातं भवन्तं मन्वानो भवद्भ्यामुपलालितः ॥",
+   "hi": "भाई! मेरा पुत्र अपनी माता के साथ तुम्हारे व्रज में रहता है। तुम दोनों उसका लालन-पालन करते हो और वह तुम्हीं को पिता मानता है। वह कुशल से तो है?",
+   "en": "Brother, is my son, who lives with his mother in your Vraja, well? You both care for him tenderly, and he thinks of you as his father."
+  },
+  {
+   "n": 28,
+   "sa": "पुंसस्त्रिवर्गो विहितः सुहृदो ह्यनुभावितः ।\nन तेषु क्लिश्यमानेषु त्रिवर्गोऽर्थाय कल्पते ॥",
+   "hi": "मनुष्य के लिए धर्म, अर्थ और काम तभी सार्थक हैं जब उनसे प्रियजनों को सुख मिले। यदि प्रियजन कष्ट में हों, तो ये तीनों किसी काम के नहीं।”",
+   "en": "A person's three aims, dharma, wealth and pleasure, are right when they bring good to those he loves. When his loved ones suffer, the three serve no purpose.”"
+  },
+  {
+   "n": 29,
+   "sa": "अहो ते देवकीपुत्राः कंसेन बहवो हताः ।\nएकावशिष्टावरजा कन्या सापि दिवं गता ॥",
+   "hi": "“हाय! कंस ने देवकी से उत्पन्न तुम्हारे बहुत से पुत्र मार डाले। अंत में एक छोटी कन्या बची थी, वह भी स्वर्ग चली गई।",
+   "en": "“Alas, Kansa has killed so many of your sons by Devaki. One girl was left, the youngest, and she too has gone to heaven.",
+   "speaker_sa": "श्रीनन्द उवाच",
+   "speaker_hi": "नंद ने कहा",
+   "speaker_en": "Nanda said"
+  },
+  {
+   "n": 30,
+   "sa": "नूनं ह्यदृष्टनिष्ठोऽयमदृष्टपरमो जनः ।\nअदृष्टमात्मनस्तत्त्वं यो वेद न स मुह्यति ॥",
+   "hi": "निश्चय ही मनुष्य अदृष्ट पर टिका है और अदृष्ट ही उसका परम आधार है। जो जानता है कि अपने सुख-दुख का कारण अदृष्ट है, वह मोहित नहीं होता।”",
+   "en": "Surely people depend on unseen destiny, and destiny is the last word for them. One who knows the unseen to be the truth behind his own life is not bewildered.”"
+  },
+  {
+   "n": 31,
+   "sa": "करो वै वार्षिको दत्तो राज्ञे दृष्टा वयं च वः ।\nनेह स्थेयं बहुतिथं सन्त्युत्पाताश्च गोकुले ॥",
+   "hi": "“तुम राजा को वार्षिक कर दे चुके और हम भी मिल लिए। अब यहाँ बहुत दिन मत ठहरो, गोकुल में उत्पात हो रहे हैं।”",
+   "en": "“You have paid the king his yearly tax, and we have seen each other. You should not stay here many days, for there are bad omens in Gokula.”",
+   "speaker_sa": "श्रीवसुदेव उवाच",
+   "speaker_hi": "वसुदेव ने कहा",
+   "speaker_en": "Vasudeva said"
+  },
+  {
+   "n": 32,
+   "sa": "इति नन्दादयो गोपाः प्रोक्तास्ते शौरिणा ययुः ।\nअनोभिरनडुद्युक्तैस्तमनुज्ञाप्य गोकुलम् ॥",
+   "hi": "वसुदेव के यह कहने पर नंद आदि गोपों ने उनसे विदा ली और बैल जुते छकड़ों से गोकुल को चल पड़े।",
+   "en": "When Vasudeva had said this, Nanda and the other cowherds took leave of him and set out for Gokula in carts drawn by oxen.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  }
+ ]
+}

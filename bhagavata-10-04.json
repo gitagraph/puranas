@@ -1,0 +1,298 @@
+{
+ "skandha": 10,
+ "chapter": 4,
+ "title_hi": "योगमाया की वाणी और कंस की मंत्रणा",
+ "title_en": "Yogamaya's words and Kansa's counsel with his ministers",
+ "summary_hi": "द्वार पहले की तरह बंद हो जाते हैं और शिशु का रोना सुनकर पहरेदार कंस को बुलाते हैं। देवकी की विनती न मानकर वह कन्या को शिला पर पटकता है, पर वह हाथ से छूटकर आकाश में अष्टभुजा देवी बनकर प्रकट होती है और बताती है कि उसे मारने वाला जन्म ले चुका है। पछताता हुआ कंस देवकी और वसुदेव को छोड़ देता है, पर अगले दिन मंत्रियों की बात मानकर शिशुओं, ब्राह्मणों और साधुओं को सताने की आज्ञा देता है।",
+ "summary_en": "The doors close as before, and at the sound of a baby crying the guards call Kansa. Ignoring Devaki's plea, he dashes the girl against a stone, but she slips from his hand and appears in the sky as an eight-armed goddess, telling him that his slayer has already been born. In remorse he frees Devaki and Vasudeva. The next day, on his ministers' advice, he orders the persecution of infants, brahmins and holy people.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "बहिरन्तःपुरद्वारः सर्वाः पूर्ववदावृताः ।\nततो बालध्वनिं श्रुत्वा गृहपालाः समुत्थिताः ॥",
+   "hi": "घर और नगर के सब द्वार पहले की तरह बंद हो गए। फिर शिशु के रोने की आवाज़ सुनकर पहरेदार जाग उठे।",
+   "en": "All the doors of the house and the city closed as before. Then the guards heard a baby's cry and woke.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 2,
+   "sa": "ते तु तूर्णमुपव्रज्य देवक्या गर्भजन्म तत् ।\nआचख्युर्भोजराजाय यदुद्विग्नः प्रतीक्षते ॥",
+   "hi": "वे तुरंत कंस के पास गए और देवकी के बालक के जन्म की बात बताई, जिसकी वह घबराया हुआ प्रतीक्षा कर रहा था।",
+   "en": "They went quickly to the king of the Bhojas and told him of the birth of Devaki's child, which he had been awaiting in dread."
+  },
+  {
+   "n": 3,
+   "sa": "स तल्पात्तूर्णमुत्थाय कालोऽयमिति विह्वलः ।\nसूतीगृहमगात्तूर्णं प्रस्खलन्मुक्तमूर्धजः ॥",
+   "hi": "“यह मेरा काल आ गया,” यह सोचकर घबराया हुआ वह तुरंत शय्या से उठा और लड़खड़ाता हुआ, बिखरे केशों से, सूतिका-गृह पहुँचा।",
+   "en": "“Here is my Death!” he thought in alarm. He sprang from his bed and hurried to the birth room, stumbling, his hair loose."
+  },
+  {
+   "n": 4,
+   "sa": "तमाह भ्रातरं देवी कृपणा करुणं सती ।\nस्नुषेयं तव कल्याण स्त्रियं मा हन्तुमर्हसि ॥",
+   "hi": "दीन सती देवी देवकी ने करुण स्वर में भाई से कहा, “हे कल्याणमय! यह तुम्हारी पुत्रवधू के समान है। यह स्त्री है, इसे मत मारो।",
+   "en": "The poor and virtuous Devaki said to her brother piteously, “Good brother, this girl is like a daughter-in-law to you. You should not kill a female child."
+  },
+  {
+   "n": 5,
+   "sa": "बहवो हिंसिता भ्रातः शिशवः पावकोपमाः ।\nत्वया दैवनिसृष्टेन पुत्रिकैका प्रदीयताम् ॥",
+   "hi": "भाई! दैव की प्रेरणा से तुमने अग्नि जैसे तेजस्वी मेरे बहुत से बालक मार डाले। यह एक पुत्री तो मुझे दे दो।",
+   "en": "Brother, driven by fate you have killed so many infants, bright as fire. Give me this one daughter."
+  },
+  {
+   "n": 6,
+   "sa": "नन्वहं ते ह्यवरजा दीना हतसुता प्रभो ।\nदातुमर्हसि मन्दाया अङ्गेमां चरमां प्रजाम् ॥",
+   "hi": "हे प्रभो! मैं तुम्हारी छोटी बहन हूँ, दीन हूँ, मेरे पुत्र मारे जा चुके हैं। हे भाई! मुझ अभागिन को यह अंतिम संतान दे दो।”",
+   "en": "My lord, I am your younger sister, wretched, my sons all killed. Please, brother, leave this last child to me in my misery.”"
+  },
+  {
+   "n": 7,
+   "sa": "उपगुह्यात्मजामेवं रुदत्या दीनदीनवत् ।\nयाचितस्तां विनिर्भर्त्स्य हस्तादाचिच्छिदे खलः ॥",
+   "hi": "देवकी पुत्री को छाती से लगाकर अत्यंत दीन की तरह रोती हुई इस प्रकार माँग रही थीं, पर उस दुष्ट ने उन्हें झिड़ककर कन्या को उनके हाथ से छीन लिया।",
+   "en": "Holding her daughter close, she begged like this, weeping as the most helpless weep. But the cruel man rebuked her and tore the child from her hands.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 8,
+   "sa": "तां गृहीत्वा चरणयोर्जातमात्रां स्वसुः सुताम् ।\nअपोथयच्छिलापृष्ठे स्वार्थोन्मूलितसौहृदः ॥",
+   "hi": "स्वार्थ ने उसके हृदय से स्नेह उखाड़ फेंका था। उसने बहन की उस नवजात कन्या को पैरों से पकड़कर शिला पर पटक दिया।",
+   "en": "Self-interest had rooted out all affection in him. He seized his sister's newborn daughter by the feet and dashed her against a stone."
+  },
+  {
+   "n": 9,
+   "sa": "सा तद्धस्तात्समुत्पत्य सद्यो देव्यम्बरं गता ।\nअदृश्यतानुजा विष्णोः सायुधाष्टमहाभुजा ॥",
+   "hi": "पर वह कन्या उसके हाथ से छूटकर तुरंत आकाश में चली गई। विष्णु की छोटी बहन वह देवी आठ बड़ी भुजाओं में आयुध लिए दिखाई दी।",
+   "en": "But she flew up from his hand and at once went into the sky, a goddess, the younger sister of Vishnu. She was seen with eight great arms, each holding a weapon."
+  },
+  {
+   "n": 10,
+   "sa": "दिव्यस्रगम्बरालेपरत्नाभरणभूषिता ।\nधनुःशूलेषुचर्मासिशङ्खचक्रगदाधरा ॥",
+   "hi": "वह दिव्य माला, वस्त्र, चंदन और रत्नों के आभूषणों से सजी थी, और धनुष, शूल, बाण, ढाल, तलवार, शंख, चक्र और गदा धारण किए थी।",
+   "en": "She was adorned with divine garlands, robes, sandal paste and jewelled ornaments, and held the bow, trident, arrows, shield, sword, conch, discus and mace."
+  },
+  {
+   "n": 11,
+   "sa": "सिद्धचारणगन्धर्वैरप्सरःकिन्नरोरगैः ।\nउपाहृतोरुबलिभिः स्तूयमानेदमब्रवीत् ॥",
+   "hi": "सिद्ध, चारण, गंधर्व, अप्सरा, किन्नर और नाग बहुत सी भेंट लाकर उसकी स्तुति कर रहे थे। उसने यह कहा:",
+   "en": "Siddhas, charanas, gandharvas, apsaras, kinnaras and nagas brought her rich offerings and praised her. She said:"
+  },
+  {
+   "n": 12,
+   "sa": "किं मया हतया मन्द जातः खलु तवान्तकृत् ।\nयत्र क्व वा पूर्वशत्रुर्मा हिंसीः कृपणान्वृथा ॥",
+   "hi": "“अरे मूर्ख! मुझे मारने से तुझे क्या मिलेगा? तेरा अंत करने वाला, तेरा पूर्व का शत्रु, कहीं जन्म ले चुका है। असहायों को व्यर्थ मत मार।”",
+   "en": "“Fool, what would you gain by killing me? The one who will end you, your enemy from before, has already been born somewhere. Do not harm the helpless for nothing.”"
+  },
+  {
+   "n": 13,
+   "sa": "इति प्रभाष्य तं देवी माया भगवती भुवि ।\nबहुनामनिकेतेषु बहुनामा बभूव ह ॥",
+   "hi": "उससे यह कहकर भगवती माया देवी पृथ्वी पर अनेक नामों वाले स्थानों में अनेक नामों से प्रसिद्ध हुई।",
+   "en": "Having spoken to him in this way, the divine Maya became known on earth by many names, in places of many names."
+  },
+  {
+   "n": 14,
+   "sa": "तयाभिहितमाकर्ण्य कंसः परमविस्मितः ।\nदेवकीं वसुदेवं च विमुच्य प्रश्रितोऽब्रवीत् ॥",
+   "hi": "उसकी बात सुनकर कंस बहुत चकित हुआ। उसने देवकी और वसुदेव को छोड़ दिया और विनम्र होकर कहा:",
+   "en": "Kansa was astonished at her words. He released Devaki and Vasudeva and said to them humbly:"
+  },
+  {
+   "n": 15,
+   "sa": "अहो भगिन्यहो भाम मया वां बत पाप्मना ।\nपुरुषाद इवापत्यं बहवो हिंसिताः सुताः ॥",
+   "hi": "“हाय बहन! हाय बहनोई! मुझ पापी ने तुम्हारे बहुत से पुत्र मार डाले, जैसे राक्षस अपनी ही संतान को मार डाले।",
+   "en": "“Ah, sister! Ah, brother-in-law! Wicked as I am, I have killed so many of your sons, as a man-eater might kill his own young."
+  },
+  {
+   "n": 16,
+   "sa": "स त्वहं त्यक्तकारुण्यस्त्यक्तज्ञातिसुहृत्खलः ।\nकान्लोकान्वै गमिष्यामि ब्रह्महेव मृतः श्वसन् ॥",
+   "hi": "मैंने दया छोड़ दी, स्वजनों और मित्रों को छोड़ दिया। मैं दुष्ट हूँ, ब्राह्मण के हत्यारे की तरह जीते जी मरा हुआ हूँ। न जाने किन लोकों में जाऊँगा।",
+   "en": "I have cast off pity, kinsmen and friends. I am cruel, like the killer of a brahmin, dead though I breathe. To what worlds shall I go?"
+  },
+  {
+   "n": 17,
+   "sa": "दैवमप्यनृतं वक्ति न मर्त्या एव केवलम् ।\nयद्विश्रम्भादहं पापः स्वसुर्निहतवाञ्छिशून् ॥",
+   "hi": "केवल मनुष्य ही नहीं, देवता भी झूठ बोलते हैं। उन्हीं पर विश्वास करके मुझ पापी ने बहन के बालकों को मार डाला।",
+   "en": "Not only mortals tell lies, but the gods too. Trusting them, sinner that I am, I killed my sister's children."
+  },
+  {
+   "n": 18,
+   "sa": "मा शोचतं महाभागावात्मजान्स्वकृतं भुजः ।\nजान्तवो न सदैकत्र दैवाधीनास्तदासते ॥",
+   "hi": "हे महाभागो! अपने पुत्रों के लिए शोक मत करो। उन्होंने अपने किए का फल भोगा। प्राणी दैव के अधीन हैं और सदा एक जगह साथ नहीं रहते।",
+   "en": "Noble ones, do not grieve for your sons. They met the fruit of their own deeds. Creatures are in the power of fate and do not stay together always."
+  },
+  {
+   "n": 19,
+   "sa": "भुवि भौमानि भूतानि यथा यान्त्यपयान्ति च ।\nनायमात्मा तथैतेषु विपर्येति यथैव भूः ॥",
+   "hi": "जैसे पृथ्वी पर मिट्टी के पदार्थ बनते और मिटते रहते हैं पर पृथ्वी नहीं बदलती, वैसे ही शरीरों के बदलने पर भी आत्मा नहीं बदलता।",
+   "en": "On the earth, things made of earth come and go, but the earth itself does not change. In the same way the self does not change when these bodies do."
+  },
+  {
+   "n": 20,
+   "sa": "यथानेवंविदो भेदो यत आत्मविपर्ययः ।\nदेहयोगवियोगौ च संसृतिर्न निवर्तते ॥",
+   "hi": "जो इस भेद को ठीक से नहीं जानता, वह शरीर को आत्मा मान बैठता है। उसी से शरीरों का मिलना-बिछुड़ना होता है और संसार का चक्र नहीं रुकता।",
+   "en": "One who does not know this difference as it is mistakes the body for the self. From that come the joining and parting of bodies, and the round of birth does not stop."
+  },
+  {
+   "n": 21,
+   "sa": "तस्माद्भद्रे स्वतनयान्मया व्यापादितानपि ।\nमानुशोच यतः सर्वः स्वकृतं विन्दतेऽवशः ॥",
+   "hi": "इसलिए, हे कल्याणी! यद्यपि मैंने तुम्हारे पुत्रों को मारा, फिर भी उनके लिए शोक मत करो। हर कोई विवश होकर अपने ही किए का फल पाता है।",
+   "en": "So, good sister, do not grieve for your sons, even though I killed them, for everyone helplessly receives what he himself has done."
+  },
+  {
+   "n": 22,
+   "sa": "यावद्धतोऽस्मि हन्तास्मीत्यात्मानं मन्यतेऽस्वदृक् ।\nतावत्तदभिमान्यज्ञो बाध्यबाधकतामियात् ॥",
+   "hi": "जब तक आत्मा को न जानने वाला मनुष्य सोचता है कि ‘मैं मारा गया’ या ‘मैं मारने वाला हूँ’, तब तक शरीर का अभिमान रखने वाला वह अज्ञानी दुख पाता और देता रहता है।",
+   "en": "As long as a person blind to the self thinks ‘I am killed’ or ‘I am the killer’, so long does he, ignorant and identified with the body, suffer harm and do harm."
+  },
+  {
+   "n": 23,
+   "sa": "क्षमध्वं मम दौरात्म्यं साधवो दीनवत्सलाः ।\nइत्युक्त्वाश्रुमुखः पादौ श्यालः स्वस्रोरथाग्रहीत् ॥",
+   "hi": "तुम दोनों साधु हो, दीनों पर दया करने वाले हो। मेरी दुष्टता को क्षमा करो।” यह कहकर कंस ने आँसू बहाते हुए बहन और बहनोई के पैर पकड़ लिए।",
+   "en": "You are good people and kind to the wretched. Forgive my wickedness.” With these words, his face wet with tears, he clasped the feet of his sister and her husband."
+  },
+  {
+   "n": 24,
+   "sa": "मोचयामास निगडाद्विश्रब्धः कन्यकागिरा ।\nदेवकीं वसुदेवं च दर्शयन्नात्मसौहृदम् ॥",
+   "hi": "कन्या की वाणी पर विश्वास करके उसने अपना स्नेह दिखाते हुए देवकी और वसुदेव को बेड़ियों से मुक्त कर दिया।",
+   "en": "Trusting the words of the girl, and to show his own affection, he freed Devaki and Vasudeva from their chains."
+  },
+  {
+   "n": 25,
+   "sa": "भ्रातुः समनुतप्तस्य क्षान्तरोषा च देवकी ।\nव्यसृजद्वसुदेवश्च प्रहस्य तमुवाच ह ॥",
+   "hi": "पछताते हुए भाई को देखकर देवकी ने क्षमा करके क्रोध छोड़ दिया। वसुदेव ने भी क्रोध छोड़कर हँसते हुए उससे कहा:",
+   "en": "Seeing her brother's remorse, Devaki forgave him and let go of her anger. Vasudeva did too, and said to him with a smile:"
+  },
+  {
+   "n": 26,
+   "sa": "एवमेतन्महाभाग यथा वदसि देहिनाम् ।\nअज्ञानप्रभवाहंधीः स्वपरेति भिदा यतः ॥",
+   "hi": "“हे महाभाग! देहधारियों के विषय में तुम जो कहते हो, वह ऐसा ही है। अज्ञान से ‘मैं’ का भाव उत्पन्न होता है, और उसी से अपने-पराए का भेद।",
+   "en": "“Noble one, what you say of embodied beings is so. The sense of ‘I’ is born of ignorance, and from it comes the division into one's own and others."
+  },
+  {
+   "n": 27,
+   "sa": "शोकहर्षभयद्वेषलोभमोहमदान्विताः ।\nमिथो घ्नन्तं न पश्यन्ति भावैर्भावं पृथग्दृशः ॥",
+   "hi": "भेद देखने वाले लोग शोक, हर्ष, भय, द्वेष, लोभ, मोह और मद से भरे रहते हैं। वे नहीं देखते कि एक-दूसरे के द्वारा भगवान ही एक भाव से दूसरे का नाश कर रहे हैं।”",
+   "en": "Those who see separation are full of grief, joy, fear, hatred, greed, delusion and pride. They do not see that it is he who destroys one being by means of another.”"
+  },
+  {
+   "n": 28,
+   "sa": "कंस एवं प्रसन्नाभ्यां विशुद्धं प्रतिभाषितः ।\nदेवकीवसुदेवाभ्यामनुज्ञातोऽविशद्गृहम् ॥",
+   "hi": "इस प्रकार प्रसन्न हुए देवकी और वसुदेव ने निर्मल भाव से उससे बात की। उनकी अनुमति लेकर कंस अपने महल में चला गया।",
+   "en": "Spoken to in this way, sincerely, by Devaki and Vasudeva, who were now at peace with him, Kansa took leave of them and entered his palace.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 29,
+   "sa": "तस्यां रात्र्यां व्यतीतायां कंस आहूय मन्त्रिणः ।\nतेभ्य आचष्ट तत्सर्वं यदुक्तं योगनिद्रया ॥",
+   "hi": "वह रात बीतने पर कंस ने मंत्रियों को बुलाया और योगनिद्रा ने जो कहा था, वह सब उन्हें बताया।",
+   "en": "When that night had passed, Kansa called his ministers and told them all that Yoganidra had said."
+  },
+  {
+   "n": 30,
+   "sa": "आकर्ण्य भर्तुर्गदितं तमूचुर्देवशत्रवः ।\nदेवान्प्रति कृतामर्षा दैतेया नातिकोविदाः ॥",
+   "hi": "अपने स्वामी की बात सुनकर देवताओं के शत्रु, देवताओं पर क्रोधित और कम समझ वाले वे दैत्य बोले:",
+   "en": "Hearing their master's words, the Daityas, enemies of the gods, angry with them and not very wise, replied:"
+  },
+  {
+   "n": 31,
+   "sa": "एवं चेत्तर्हि भोजेन्द्र पुरग्रामव्रजादिषु ।\nअनिर्दशान्निर्दशांश्च हनिष्यामोऽद्य वै शिशून् ॥",
+   "hi": "“हे भोजराज! यदि ऐसा है, तो नगरों, गाँवों और व्रज आदि में जो भी शिशु दस दिन के भीतर के हों या उससे बड़े, हम आज ही उन्हें मार डालेंगे।",
+   "en": "“If that is so, king of the Bhojas, then this very day we will kill the infants in every town, village and cowherd settlement, those under ten days old and those over."
+  },
+  {
+   "n": 32,
+   "sa": "किमुद्यमैः करिष्यन्ति देवाः समरभीरवः ।\nनित्यमुद्विग्नमनसो ज्याघोषैर्धनुषस्तव ॥",
+   "hi": "युद्ध से डरने वाले देवता क्या कर लेंगे? आपके धनुष की डोरी की टंकार से ही उनका मन सदा घबराया रहता है।",
+   "en": "What can the gods do with all their efforts? They are cowards in battle, always shaken at heart by the twang of your bowstring."
+  },
+  {
+   "n": 33,
+   "sa": "अस्यतस्ते शरव्रातैर्हन्यमानाः समन्ततः ।\nजिजीविषव उत्सृज्य पलायनपरा ययुः ॥",
+   "hi": "जब आप चारों ओर बाण बरसाकर उन्हें मार रहे थे, तब जान बचाने के लिए वे युद्ध छोड़कर भाग खड़े हुए।",
+   "en": "When you shot your showers of arrows and struck them on every side, they left the field and ran, wanting only to live."
+  },
+  {
+   "n": 34,
+   "sa": "केचित्प्राञ्जलयो दीना न्यस्तशस्त्रा दिवौकसः ।\nमुक्तकच्छशिखाः केचिद्भीताः स्म इति वादिनः ॥",
+   "hi": "कुछ देवता शस्त्र रखकर, दीन होकर हाथ जोड़े खड़े थे, और कुछ खुली काछ और चोटी से कह रहे थे, ‘हम डरे हुए हैं।’",
+   "en": "Some of the heaven-dwellers laid down their arms and stood wretched, palms joined. Others, their garments and topknots loose, cried, ‘We are afraid!’"
+  },
+  {
+   "n": 35,
+   "sa": "न त्वं विस्मृतशस्त्रास्त्रान्विरथान्भयसंवृतान् ।\nहंस्यन्यासक्तविमुखान्भग्नचापानयुध्यतः ॥",
+   "hi": "जो अपने अस्त्र-शस्त्र भूल गए हों, रथहीन हों, भय से घिरे हों, किसी और से लड़ रहे हों, मुँह फेर चुके हों, जिनका धनुष टूट गया हो या जो युद्ध न कर रहे हों, उन्हें आप नहीं मारते।",
+   "en": "You do not kill those who have forgotten their weapons, who have lost their chariots, who are overcome by fear, who are fighting another or have turned away, whose bow is broken, or who are not fighting."
+  },
+  {
+   "n": 36,
+   "sa": "किं क्षेमशूरैर्विबुधैरसंयुगविकत्थनैः ।\nरहोजुषा किं हरिणा शम्भुना वा वनौकसा ।\nकिमिन्द्रेणाल्पवीर्येण ब्रह्मणा वा तपस्यता ॥",
+   "hi": "देवता वहीं वीर हैं जहाँ भय नहीं, और युद्ध के बाहर ही डींग मारते हैं। उनसे क्या डर? एकांत में रहने वाले हरि से, वनवासी शिव से, कम बल वाले इंद्र से या तपस्वी ब्रह्मा से क्या डर?",
+   "en": "What are the gods, heroes where it is safe and boasters away from the battle? What is Hari, who keeps to hidden places, or Shiva, who lives in the forest, or Indra of little strength, or Brahma at his penance?"
+  },
+  {
+   "n": 37,
+   "sa": "तथापि देवाः सापत्न्यान्नोपेक्ष्या इति मन्महे ।\nततस्तन्मूलखनने नियुङ्क्ष्वास्माननुव्रतान् ॥",
+   "hi": "फिर भी वे शत्रु हैं, इसलिए हमारे विचार से देवताओं की उपेक्षा नहीं करनी चाहिए। उनकी जड़ उखाड़ने के लिए हम सेवकों को नियुक्त कीजिए।",
+   "en": "Even so, they are our rivals, and we think the gods should not be ignored. Set us, your loyal servants, to dig out their root."
+  },
+  {
+   "n": 38,
+   "sa": "यथामयोऽङ्गे समुपेक्षितो नृभिर्न शक्यते रूढपदश्चिकित्सितुम् ।\nयथेन्द्रियग्राम उपेक्षितस्तथा रिपुर्महान्बद्धबलो न चाल्यते ॥",
+   "hi": "जैसे शरीर के रोग की उपेक्षा करने पर वह जड़ पकड़ लेता है और फिर ठीक नहीं होता, या जैसे इंद्रियों की उपेक्षा करने पर वे वश में नहीं आतीं, वैसे ही उपेक्षित शत्रु बल पाकर हिलाया नहीं जा सकता।",
+   "en": "A disease in the body that people ignore takes root and cannot be cured, and the senses, if ignored, cannot be controlled. In the same way a great enemy who has gathered strength cannot be moved."
+  },
+  {
+   "n": 39,
+   "sa": "मूलं हि विष्णुर्देवानां यत्र धर्मः सनातनः ।\nतस्य च ब्रह्मगोविप्रास्तपो यज्ञाः सदक्षिणाः ॥",
+   "hi": "देवताओं की जड़ विष्णु हैं, और वे वहाँ रहते हैं जहाँ सनातन धर्म है। उस धर्म की जड़ वेद, गायें, ब्राह्मण, तप और दक्षिणा वाले यज्ञ हैं।",
+   "en": "The root of the gods is Vishnu, and he is where the eternal dharma is. Its roots are the Veda, cows, brahmins, penance, and sacrifices with their gifts."
+  },
+  {
+   "n": 40,
+   "sa": "तस्मात्सर्वात्मना राजन्ब्राह्मणान्ब्रह्मवादिनः ।\nतपस्विनो यज्ञशीलान्गाश्च हन्मो हविर्दुघाः ॥",
+   "hi": "इसलिए, हे राजन्! हम वेद कहने वाले ब्राह्मणों, तपस्वियों और यज्ञ करने वालों को, और यज्ञ का दूध देने वाली गायों को पूरी शक्ति से मार डालेंगे।",
+   "en": "So, O king, with all our might we will kill the brahmins who speak the Veda, the ascetics, those devoted to sacrifice, and the cows who give milk for the offerings."
+  },
+  {
+   "n": 41,
+   "sa": "विप्रा गावश्च वेदाश्च तपः सत्यं दमः शमः ।\nश्रद्धा दया तितिक्षा च क्रतवश्च हरेस्तनूः ॥",
+   "hi": "ब्राह्मण, गायें, वेद, तप, सत्य, इंद्रिय-संयम, मन की शांति, श्रद्धा, दया, सहनशीलता और यज्ञ, ये हरि के शरीर हैं।",
+   "en": "Brahmins, cows, the Vedas, penance, truth, restraint, calm, faith, compassion, forbearance and sacrifices are the bodies of Hari."
+  },
+  {
+   "n": 42,
+   "sa": "स हि सर्वसुराध्यक्षो ह्यसुरद्विड्गुहाशयः ।\nतन्मूला देवताः सर्वाः सेश्वराः सचतुर्मुखाः ।\nअयं वै तद्वधोपायो यदृषीणां विहिंसनम् ॥",
+   "hi": "वही सब देवताओं के स्वामी हैं, असुरों के शत्रु हैं और हृदय की गुफा में छिपे रहते हैं। शिव और ब्रह्मा सहित सब देवताओं की जड़ वही हैं। उनको मारने का उपाय यही है कि ऋषियों को मारा जाए।”",
+   "en": "He is the overlord of all the gods, the enemy of the asuras, who lives hidden in the heart. All the gods, with Shiva and four-faced Brahma, have him as their root. The way to kill him is this: to harm the sages.”"
+  },
+  {
+   "n": 43,
+   "sa": "एवं दुर्मन्त्रिभिः कंसः सह सम्मन्त्र्य दुर्मतिः ।\nब्रह्महिंसां हितं मेने कालपाशावृतोऽसुरः ॥",
+   "hi": "काल के फंदे में फँसे, दुर्बुद्धि असुर कंस ने उन बुरे मंत्रियों से सलाह करके ब्राह्मणों की हिंसा को ही अपना हित समझा।",
+   "en": "Having taken counsel with these evil advisers, the foolish asura Kansa, caught in the noose of Death, decided that violence against brahmins would serve him well.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 44,
+   "sa": "सन्दिश्य साधुलोकस्य कदने कदनप्रियान् ।\nकामरूपधरान्दिक्षु दानवान्गृहमाविशत् ॥",
+   "hi": "उसने इच्छानुसार रूप धरने वाले, हिंसा-प्रेमी दानवों को सब दिशाओं में सज्जनों का नाश करने की आज्ञा दी और अपने महल में चला गया।",
+   "en": "He ordered the danavas, who love destruction and can take any form, to go in every direction and destroy the good. Then he went into his house."
+  },
+  {
+   "n": 45,
+   "sa": "ते वै रजःप्रकृतयस्तमसा मूढचेतसः ।\nसतां विद्वेषमाचेरुरारादागतमृत्यवः ॥",
+   "hi": "रजोगुणी स्वभाव वाले और तमोगुण से मूढ़ चित्त वाले वे असुर, जिनकी मृत्यु निकट आ चुकी थी, सज्जनों से द्वेष करने लगे।",
+   "en": "Passionate by nature, their minds dulled by darkness, and with death drawing near them, they set about persecuting the good."
+  },
+  {
+   "n": 46,
+   "sa": "आयुः श्रियं यशो धर्मं लोकानाशिष एव च ।\nहन्ति श्रेयांसि सर्वाणि पुंसो महदतिक्रमः ॥",
+   "hi": "महापुरुषों का अपमान मनुष्य की आयु, लक्ष्मी, यश, धर्म, लोक, शुभकामनाएँ और सब कल्याण नष्ट कर देता है।",
+   "en": "To wrong the great destroys a person's life, fortune, fame, dharma, the worlds to come, blessings and every good."
+  }
+ ]
+}

@@ -1,0 +1,448 @@
+{
+ "skandha": 10,
+ "chapter": 1,
+ "title_hi": "वसुदेव-देवकी का विवाह और कंस को आकाशवाणी",
+ "title_en": "The wedding of Vasudeva and Devaki, and the voice that warns Kansa",
+ "summary_hi": "परीक्षित के पूछने पर शुकदेव कृष्ण-कथा आरम्भ करते हैं। पृथ्वी का भार हरने के लिए भगवान वसुदेव के घर जन्म लेने वाले हैं। विवाह के बाद देवकी का रथ हाँकते हुए कंस आकाशवाणी सुनता है और बहन को मारने दौड़ता है। वसुदेव पुत्र सौंपने का वचन देकर उसे रोकते हैं। नारद से देवताओं की योजना जानकर कंस दोनों को बंदी बनाता है और उनके पुत्रों को मारता जाता है।",
+ "summary_en": "At Parikshit's request, Shukadeva begins the story of Krishna. The Lord is to be born in Vasudeva's house to lift the Earth's burden. Driving Devaki's chariot after her wedding, Kansa hears a voice from the sky and turns to kill his sister. Vasudeva stops him by promising to hand over her sons. When Narada tells him of the gods' plan, Kansa imprisons them both and kills their sons one after another.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "कथितो वंशविस्तारो भवता सोमसूर्ययोः ।\nराज्ञां चोभयवंश्यानां चरितं परमाद्भुतम् ॥",
+   "hi": "आपने चंद्रवंश और सूर्यवंश का विस्तार और दोनों वंशों के राजाओं का परम अद्भुत चरित्र सुनाया।",
+   "en": "You have told us of the lines of the Moon and the Sun, and the most wonderful deeds of the kings of both.",
+   "speaker_sa": "श्रीराजोवाच",
+   "speaker_hi": "राजा परीक्षित ने कहा",
+   "speaker_en": "King Parikshit said"
+  },
+  {
+   "n": 2,
+   "sa": "यदोश्च धर्मशीलस्य नितरां मुनिसत्तम ।\nतत्रांशेनावतीर्णस्य विष्णोर्वीर्याणि शंस नः ॥",
+   "hi": "हे मुनिश्रेष्ठ! आपने धर्मशील यदु का वंश भी विस्तार से कहा। अब उस वंश में अपने अंश के साथ अवतरित विष्णु के पराक्रम हमें सुनाइए।",
+   "en": "Best of sages, you have also told us fully of the righteous Yadu. Now tell us the mighty deeds of Vishnu, who came down in that line with his part."
+  },
+  {
+   "n": 3,
+   "sa": "अवतीर्य यदोर्वंशे भगवान्भूतभावनः ।\nकृतवान्यानि विश्वात्मा तानि नो वद विस्तरात् ॥",
+   "hi": "प्राणियों के पालक, विश्व के आत्मा भगवान ने यदुवंश में अवतार लेकर जो-जो किया, वह हमें विस्तार से बताइए।",
+   "en": "The Lord, who sustains all beings and is the self of the universe, came down in Yadu's line. Tell us in full all that he did there."
+  },
+  {
+   "n": 4,
+   "sa": "निवृत्ततर्षैरुपगीयमानाद्भवौषधाच्छ्रोत्रमनोऽभिरामात् ।\nक उत्तमश्लोकगुणानुवादात्पुमान्विरज्येत विना पशुघ्नात् ॥",
+   "hi": "जिनकी तृष्णा मिट चुकी है, वे उत्तमश्लोक भगवान के गुण गाते हैं। वह गान संसार-रोग की औषधि है और कान तथा मन को आनंद देता है। पशुघाती के सिवा कौन मनुष्य उससे विमुख होगा?",
+   "en": "Those whose thirst is gone sing the virtues of the Lord praised in the finest verse. That song is the medicine for worldly existence, a delight to ear and mind. Who but a slaughterer of animals would turn away from it?"
+  },
+  {
+   "n": 5,
+   "sa": "पितामहा मे समरेऽमरञ्जयैर्देवव्रताद्यातिरथैस्तिमिङ्गिलैः ।\nदुरत्ययं कौरवसैन्यसागरं कृत्वातरन्वत्सपदं स्म यत्प्लवाः ॥",
+   "hi": "युद्ध में देवताओं को भी जीतने वाले भीष्म आदि महारथी जिसमें तिमिंगिल जैसे थे, उस दुस्तर कौरव-सेना रूपी समुद्र को मेरे पितामह उन्हीं की नौका से ऐसे पार कर गए जैसे वह बछड़े के खुर का गड्ढा हो।",
+   "en": "The Kaurava army was an ocean hard to cross, its great warriors, Bhishma and others who could defeat the gods, like timingila monsters. With him as their boat my grandfathers crossed it as if it were a calf's footprint."
+  },
+  {
+   "n": 6,
+   "sa": "द्रौण्यस्त्रविप्लुष्टमिदं मदङ्गं सन्तानबीजं कुरुपाण्डवानाम् ।\nजुगोप कुक्षिं गत आत्तचक्रो मातुश्च मे यः शरणं गतायाः ॥",
+   "hi": "कौरवों और पांडवों की संतान का बीज मेरा यह शरीर अश्वत्थामा के अस्त्र से जल रहा था। मेरी माता उनकी शरण गईं, तब चक्र लेकर वे उनके गर्भ में आए और मेरी रक्षा की।",
+   "en": "This body of mine, the seed of the Kuru and Pandava line, was being burned by the weapon of Drona's son. My mother took refuge in him, and he entered her womb, discus in hand, and protected me."
+  },
+  {
+   "n": 7,
+   "sa": "वीर्याणि तस्याखिलदेहभाजामन्तर्बहिः पूरुषकालरूपैः ।\nप्रयच्छतो मृत्युमुतामृतं च मायामनुष्यस्य वदस्व विद्वन् ॥",
+   "hi": "हे विद्वान! जो सब देहधारियों के भीतर पुरुष रूप से और बाहर काल रूप से रहकर अमृत और मृत्यु देते हैं, माया से मनुष्य बने उन भगवान के पराक्रम कहिए।",
+   "en": "Wise one, he is within all embodied beings as the Person and outside them as Time, and gives them deathlessness and death. Tell of the deeds of him who by his maya became a man."
+  },
+  {
+   "n": 8,
+   "sa": "रोहिण्यास्तनयः प्रोक्तो रामः सङ्कर्षणस्त्वया ।\nदेवक्या गर्भसम्बन्धः कुतो देहान्तरं विना ॥",
+   "hi": "आपने संकर्षण बलराम को रोहिणी का पुत्र कहा। दूसरा शरीर लिए बिना देवकी के गर्भ से उनका संबंध कैसे हुआ?",
+   "en": "You called Rama, or Sankarshana, the son of Rohini. How then was he connected with Devaki's womb without taking another body?"
+  },
+  {
+   "n": 9,
+   "sa": "कस्मान्मुकुन्दो भगवान्पितुर्गेहाद्व्रजं गतः ।\nक्व वासं ज्ञातिभिः सार्धं कृतवान्सात्वतां पतिः ॥",
+   "hi": "भगवान मुकुंद पिता के घर से व्रज क्यों गए? भक्तों के स्वामी ने अपने बंधुओं के साथ कहाँ निवास किया?",
+   "en": "Why did Lord Mukunda go from his father's house to Vraja? Where did the lord of the Satvatas live with his kinsmen?"
+  },
+  {
+   "n": 10,
+   "sa": "व्रजे वसन्किमकरोन्मधुपुर्यां च केशवः ।\nभ्रातरं चावधीत्कंसं मातुरद्धातदर्हणम् ॥",
+   "hi": "केशव ने व्रज में और मथुरा में रहकर क्या किया? अपनी माता के भाई कंस को, जो मारने योग्य नहीं था, उन्होंने स्वयं क्यों मारा?",
+   "en": "What did Keshava do while living in Vraja and in Mathura? Why did he himself kill Kansa, his mother's brother, whom it was not right to kill?"
+  },
+  {
+   "n": 11,
+   "sa": "देहं मानुषमाश्रित्य कति वर्षाणि वृष्णिभिः ।\nयदुपुर्यां सहावात्सीत्पत्न्यः कत्यभवन्प्रभोः ॥",
+   "hi": "मनुष्य शरीर धारण करके वे यदुपुरी में वृष्णियों के साथ कितने वर्ष रहे? प्रभु की कितनी पत्नियाँ थीं?",
+   "en": "Having taken a human body, how many years did he live with the Vrishnis in the city of the Yadus? How many wives did the Lord have?"
+  },
+  {
+   "n": 12,
+   "sa": "एतदन्यच्च सर्वं मे मुने कृष्णविचेष्टितम् ।\nवक्तुमर्हसि सर्वज्ञ श्रद्दधानाय विस्तृतम् ॥",
+   "hi": "हे सर्वज्ञ मुनि! मैं श्रद्धा से सुन रहा हूँ। यह सब और कृष्ण की जो भी अन्य लीलाएँ हैं, उन्हें विस्तार से कहिए।",
+   "en": "All-knowing sage, I listen with faith. Please tell me in full all this and everything else that Krishna did."
+  },
+  {
+   "n": 13,
+   "sa": "नैषातिदुःसहा क्षुन्मां त्यक्तोदमपि बाधते ।\nपिबन्तं त्वन्मुखाम्भोजच्युतं हरिकथामृतम् ॥",
+   "hi": "मैंने जल भी छोड़ दिया है, फिर भी यह असह्य भूख मुझे नहीं सताती, क्योंकि मैं आपके मुख-कमल से झरता हुआ हरि-कथा का अमृत पी रहा हूँ।",
+   "en": "I have given up even water, yet this unbearable hunger does not trouble me, for I am drinking the nectar of Hari's story as it flows from your lotus mouth."
+  },
+  {
+   "n": 14,
+   "sa": "एवं निशम्य भृगुनन्दन साधुवादं\nवैयासकिः स भगवानथ विष्णुरातम् ।\nप्रत्यर्च्य कृष्णचरितं कलिकल्मषघ्नं\nव्याहर्तुमारभत भागवतप्रधानः ॥",
+   "hi": "हे भृगुनंदन! परीक्षित का यह उत्तम वचन सुनकर, भागवतों में प्रधान, व्यास के पुत्र भगवान शुकदेव ने उनका सम्मान किया और कलियुग के पाप नष्ट करने वाला कृष्ण-चरित्र कहना आरम्भ किया।",
+   "en": "Son of Bhrigu, hearing these good words, the revered son of Vyasa, foremost of the Lord's devotees, honoured Parikshit and began to tell the story of Krishna, which destroys the stains of the Kali age.",
+   "speaker_sa": "सूत उवाच",
+   "speaker_hi": "सूत ने कहा",
+   "speaker_en": "Suta said"
+  },
+  {
+   "n": 15,
+   "sa": "सम्यग्व्यवसिता बुद्धिस्तव राजर्षिसत्तम ।\nवासुदेवकथायां ते यज्जाता नैष्ठिकी रतिः ॥",
+   "hi": "हे राजर्षियों में श्रेष्ठ! आपकी बुद्धि ने ठीक निश्चय किया है, क्योंकि वासुदेव की कथा में आपका अटल प्रेम उत्पन्न हुआ है।",
+   "en": "Best of royal sages, your mind has resolved well, for a lasting love of Vasudeva's story has been born in you.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 16,
+   "sa": "वासुदेवकथाप्रश्नः पुरुषांस्त्रीन्पुनाति हि ।\nवक्तारं प्रच्छकं श्रोतॄंस्तत्पादसलिलं यथा ॥",
+   "hi": "वासुदेव की कथा के विषय में प्रश्न कहने वाले, पूछने वाले और सुनने वाले, तीनों को पवित्र करता है, जैसे उनके चरणों का जल।",
+   "en": "A question about Vasudeva's story purifies three people, the teller, the asker and the listeners, as the water from his feet does."
+  },
+  {
+   "n": 17,
+   "sa": "भूमिर्दृप्तनृपव्याजदैत्यानीकशतायुतैः ।\nआक्रान्ता भूरिभारेण ब्रह्माणं शरणं ययौ ॥",
+   "hi": "घमंडी राजाओं के वेश में दैत्यों की लाखों सेनाओं के भारी बोझ से दबी हुई पृथ्वी ब्रह्मा की शरण में गई।",
+   "en": "Crushed under the heavy burden of countless armies of Daityas in the guise of arrogant kings, the Earth went to Brahma for refuge."
+  },
+  {
+   "n": 18,
+   "sa": "गौर्भूत्वाश्रुमुखी खिन्ना क्रन्दन्ती करुणं विभोः ।\nउपस्थितान्तिके तस्मै व्यसनं समवोचत ॥",
+   "hi": "वह गाय का रूप धरकर, मुख पर आँसू लिए, दुखी और करुण स्वर में रोती हुई ब्रह्मा के पास पहुँची और उन्हें अपना कष्ट बताया।",
+   "en": "Taking the form of a cow, tears on her face, distressed and crying piteously, she came before Brahma and told him of her trouble."
+  },
+  {
+   "n": 19,
+   "sa": "ब्रह्मा तदुपधार्याथ सह देवैस्तया सह ।\nजगाम सत्रिनयनस्तीरं क्षीरपयोनिधेः ॥",
+   "hi": "उसकी बात सुनकर ब्रह्मा उसे, देवताओं को और तीन नेत्रों वाले शिव को साथ लेकर क्षीरसागर के तट पर गए।",
+   "en": "When he had heard her, Brahma went with her, with the gods and with the three-eyed Shiva to the shore of the ocean of milk."
+  },
+  {
+   "n": 20,
+   "sa": "तत्र गत्वा जगन्नाथं देवदेवं वृषाकपिम् ।\nपुरुषं पुरुषसूक्तेन उपतस्थे समाहितः ॥",
+   "hi": "वहाँ पहुँचकर उन्होंने एकाग्र होकर पुरुष सूक्त से जगत के नाथ, देवों के देव, परम पुरुष वृषाकपि की स्तुति की।",
+   "en": "There, with a collected mind, he worshipped with the Purusha Sukta the lord of the world, the god of gods, the Person, Vrishakapi."
+  },
+  {
+   "n": 21,
+   "sa": "गिरं समाधौ गगने समीरितां निशम्य वेधास्त्रिदशानुवाच ह ।\nगां पौरुषीं मे शृणुतामराः पुनर्विधीयतामाशु तथैव मा चिरम् ॥",
+   "hi": "समाधि में आकाश में कही गई वाणी सुनकर ब्रह्मा ने देवताओं से कहा, “हे देवताओ! मुझसे परम पुरुष की वाणी सुनो और बिना देर किए वैसा ही करो।",
+   "en": "In his trance the creator heard a voice speak in the sky, and he said to the gods: “Immortals, hear from me the words of the Person, and then do as he says, quickly and without delay."
+  },
+  {
+   "n": 22,
+   "sa": "पुरैव पुंसावधृतो धराज्वरो भवद्भिरंशैर्यदुषूपजन्यताम् ।\nस यावदुर्व्या भरमीश्वरेश्वरः स्वकालशक्त्या क्षपयंश्चरेद्भुवि ॥",
+   "hi": "भगवान पृथ्वी का कष्ट पहले से ही जानते हैं। ईश्वरों के ईश्वर अपनी काल-शक्ति से पृथ्वी का भार हरते हुए जब तक धरती पर विचरें, तब तक तुम भी अपने अंशों से यदुवंश में जन्म लो।",
+   "en": "The Lord already knew of the Earth's fever. As long as the lord of lords moves on the earth, wearing away her burden with his power of Time, take birth with your own parts among the Yadus."
+  },
+  {
+   "n": 23,
+   "sa": "वसुदेवगृहे साक्षाद्भगवान्पुरुषः परः ।\nजनिष्यते तत्प्रियार्थं सम्भवन्तु सुरस्त्रियः ॥",
+   "hi": "वसुदेव के घर में साक्षात् परम पुरुष भगवान जन्म लेंगे। उन्हें प्रसन्न करने के लिए देवताओं की स्त्रियाँ भी जन्म लें।",
+   "en": "The supreme Person, the Lord himself, will be born in Vasudeva's house. Let the women of the gods be born too, to please him."
+  },
+  {
+   "n": 24,
+   "sa": "वासुदेवकलानन्तः सहस्रवदनः स्वराट् ।\nअग्रतो भविता देवो हरेः प्रियचिकीर्षया ॥",
+   "hi": "वासुदेव के अंश, हज़ार मुख वाले स्वयंप्रकाश अनंत देव, हरि को प्रसन्न करने की इच्छा से पहले ही प्रकट होंगे।",
+   "en": "Ananta, the thousand-faced and self-luminous god, a part of Vasudeva, will come first, wishing to please Hari."
+  },
+  {
+   "n": 25,
+   "sa": "विष्णोर्माया भगवती यया सम्मोहितं जगत् ।\nआदिष्टा प्रभुणांशेन कार्यार्थे सम्भविष्यति ॥",
+   "hi": "विष्णु की भगवती माया, जिसने जगत को मोहित कर रखा है, प्रभु की आज्ञा से उनका कार्य करने के लिए अपने अंश से जन्म लेगी।”",
+   "en": "And Vishnu's divine Maya, who bewilders the world, will be born with her part at the Lord's command, to carry out his purpose.”"
+  },
+  {
+   "n": 26,
+   "sa": "इत्यादिश्यामरगणान्प्रजापतिपतिर्विभुः ।\nआश्वास्य च महीं गीर्भिः स्वधाम परमं ययौ ॥",
+   "hi": "प्रजापतियों के स्वामी ब्रह्मा देवताओं को यह आज्ञा देकर और पृथ्वी को वचनों से धीरज बँधाकर अपने परम धाम को चले गए।",
+   "en": "Having instructed the hosts of gods in this way and comforted the Earth with his words, Brahma, lord of the Prajapatis, went to his own high abode.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 27,
+   "sa": "शूरसेनो यदुपतिर्मथुरामावसन्पुरीम् ।\nमाथुराञ्छूरसेनांश्च विषयान्बुभुजे पुरा ॥",
+   "hi": "पहले यदुओं के स्वामी शूरसेन मथुरा नगरी में रहकर माथुर और शूरसेन देशों पर राज्य करते थे।",
+   "en": "Long ago Shurasena, lord of the Yadus, lived in the city of Mathura and ruled the lands of Mathura and Shurasena."
+  },
+  {
+   "n": 28,
+   "sa": "राजधानी ततः साभूत्सर्वयादवभूभुजाम् ।\nमथुरा भगवान्यत्र नित्यं सन्निहितो हरिः ॥",
+   "hi": "तब से मथुरा सब यादव राजाओं की राजधानी हो गई। वहाँ भगवान हरि सदा विराजमान रहते हैं।",
+   "en": "From then on Mathura was the capital of all the Yadava kings. There Lord Hari is always present."
+  },
+  {
+   "n": 29,
+   "sa": "तस्यां तु कर्हिचिच्छौरिर्वसुदेवः कृतोद्वहः ।\nदेवक्या सूर्यया सार्धं प्रयाणे रथमारुहत् ॥",
+   "hi": "एक बार वहाँ शूर के पुत्र वसुदेव विवाह करके नवविवाहिता देवकी के साथ जाने के लिए रथ पर चढ़े।",
+   "en": "Once, in that city, Vasudeva, son of Shura, newly married, mounted his chariot with his bride Devaki to set out for home."
+  },
+  {
+   "n": 30,
+   "sa": "उग्रसेनसुतः कंसः स्वसुः प्रियचिकीर्षया ।\nरश्मीन्हयानां जग्राह रौक्मै रथशतैर्वृतः ॥",
+   "hi": "उग्रसेन के पुत्र कंस ने बहन को प्रसन्न करने के लिए स्वयं घोड़ों की लगाम थाम ली। सोने के सैकड़ों रथ उसके साथ थे।",
+   "en": "Kansa, son of Ugrasena, wishing to please his sister, took the horses' reins himself. Hundreds of golden chariots surrounded him."
+  },
+  {
+   "n": 31,
+   "sa": "चतुःशतं पारिबर्हं गजानां हेममालिनाम् ।\nअश्वानामयुतं सार्धं रथानां च त्रिषट्शतम् ॥",
+   "hi": "देवक ने सोने की मालाओं वाले चार सौ हाथी, दस हज़ार से अधिक घोड़े और अठारह सौ रथ दहेज में दिए।",
+   "en": "The gifts were four hundred elephants with golden garlands, more than ten thousand horses, and eighteen hundred chariots."
+  },
+  {
+   "n": 32,
+   "sa": "दासीनां सुकुमारीणां द्वे शते समलङ्कृते ।\nदुहित्रे देवकः प्रादाद्याने दुहितृवत्सलः ॥",
+   "hi": "और पुत्री से स्नेह रखने वाले देवक ने विदाई के समय उसे सजी-धजी दो सौ सुकुमार दासियाँ भी दीं।",
+   "en": "And two hundred delicate, finely adorned maidservants. All this Devaka, who loved his daughter, gave her as she left."
+  },
+  {
+   "n": 33,
+   "sa": "शङ्खतूर्यमृदङ्गाश्च नेदुर्दुन्दुभयः समम् ।\nप्रयाणप्रक्रमे तात वरवध्वोः सुमङ्गलम् ॥",
+   "hi": "हे तात! वर-वधू की मंगलमय विदाई के समय शंख, तुरही, मृदंग और दुंदुभियाँ एक साथ बज उठीं।",
+   "en": "Dear king, as the bride and groom set out, conches, horns, drums and kettledrums sounded together to bless them."
+  },
+  {
+   "n": 34,
+   "sa": "पथि प्रग्रहिणं कंसमाभाष्याहाशरीरवाक् ।\nअस्यास्त्वामष्टमो गर्भो हन्ता यां वहसेऽबुध ॥",
+   "hi": "मार्ग में घोड़ों की लगाम थामे कंस को पुकारकर आकाशवाणी ने कहा, “अरे मूर्ख! जिसे तू रथ में लिए जा रहा है, उसी की आठवीं संतान तुझे मारेगी।”",
+   "en": "On the road, a bodiless voice called out to Kansa as he held the reins: “Fool! The eighth child of the woman you are driving will kill you.”"
+  },
+  {
+   "n": 35,
+   "sa": "इत्युक्तः स खलः पापो भोजानां कुलपांसनः ।\nभगिनीं हन्तुमारब्धं खड्गपाणिः कचेऽग्रहीत् ॥",
+   "hi": "यह सुनते ही भोजकुल के कलंक उस दुष्ट पापी ने बहन को मारने के लिए तलवार उठाई और उसके केश पकड़ लिए।",
+   "en": "At these words that cruel and wicked man, the disgrace of the Bhoja family, took sword in hand and seized his sister by the hair to kill her."
+  },
+  {
+   "n": 36,
+   "sa": "तं जुगुप्सितकर्माणं नृशंसं निरपत्रपम् ।\nवसुदेवो महाभाग उवाच परिसान्त्वयन् ॥",
+   "hi": "वह निर्दयी और निर्लज्ज ऐसा घृणित काम करने चला था। महाभाग वसुदेव ने उसे शांत करते हुए कहा।",
+   "en": "He was merciless and without shame, and his deed was vile. The noble Vasudeva spoke to him, trying to calm him."
+  },
+  {
+   "n": 37,
+   "sa": "श्लाघनीयगुणः शूरैर्भवान्भोजयशस्करः ।\nस कथं भगिनीं हन्यात्स्त्रियमुद्वाहपर्वणि ॥",
+   "hi": "“वीर भी आपके गुणों की प्रशंसा करते हैं। आप भोजकुल का यश बढ़ाने वाले हैं। फिर आप विवाह के उत्सव में एक स्त्री को, अपनी ही बहन को, कैसे मार सकते हैं?",
+   "en": "“Heroes praise your virtues, and you bring glory to the Bhojas. How can you kill a woman, your own sister, at the festival of her wedding?",
+   "speaker_sa": "श्रीवसुदेव उवाच",
+   "speaker_hi": "वसुदेव ने कहा",
+   "speaker_en": "Vasudeva said"
+  },
+  {
+   "n": 38,
+   "sa": "मृत्युर्जन्मवतां वीर देहेन सह जायते ।\nअद्य वाब्दशतान्ते वा मृत्युर्वै प्राणिनां ध्रुवः ॥",
+   "hi": "हे वीर! जन्म लेने वालों की मृत्यु उनके शरीर के साथ ही जन्म लेती है। आज हो या सौ वर्ष बाद, प्राणियों की मृत्यु निश्चित है।",
+   "en": "Hero, death is born together with the body of everyone who is born. Today or after a hundred years, death is certain for living beings."
+  },
+  {
+   "n": 39,
+   "sa": "देहे पञ्चत्वमापन्ने देही कर्मानुगोऽवशः ।\nदेहान्तरमनुप्राप्य प्राक्तनं त्यजते वपुः ॥",
+   "hi": "जब शरीर मिटता है, तब जीव अपने कर्मों के अनुसार विवश होकर दूसरा शरीर पाता है और पुराने को छोड़ देता है।",
+   "en": "When the body returns to the five elements, the soul, helplessly following its deeds, reaches another body and leaves the old one."
+  },
+  {
+   "n": 40,
+   "sa": "व्रजंस्तिष्ठन्पदैकेन यथैवैकेन गच्छति ।\nयथा तृणजलौकैवं देही कर्मगतिं गतः ॥",
+   "hi": "जैसे चलता हुआ मनुष्य एक पैर जमाकर दूसरा उठाता है, या जोंक एक तिनका पकड़कर दूसरा छोड़ती है, वैसे ही जीव अपने कर्म की गति पाता है।",
+   "en": "As a person walking stands on one foot and moves with the other, as a caterpillar passes from one blade of grass to the next, so the soul goes the way its deeds lead."
+  },
+  {
+   "n": 41,
+   "sa": "स्वप्ने यथा पश्यति देहमीदृशं मनोरथेनाभिनिविष्टचेतनः ।\nदृष्टश्रुताभ्यां मनसानुचिन्तयन्प्रपद्यते तत्किमपि ह्यपस्मृतिः ॥",
+   "hi": "जैसे देखी-सुनी बातों को मन में सोचता हुआ मनुष्य स्वप्न या कल्पना में डूबकर अपने को वैसे ही किसी शरीर में देखता है और पहले शरीर को भूल जाता है, वैसे ही जीव के साथ होता है।",
+   "en": "In a dream, or lost in longing, a person dwells on things seen and heard, sees himself in such a body, takes it for his own, and forgets the one he has. So it is with the soul."
+  },
+  {
+   "n": 42,
+   "sa": "यतो यतो धावति दैवचोदितं मनो विकारात्मकमाप पञ्चसु ।\nगुणेषु मायारोचितेषु देह्यसौ प्रपद्यमानः सह तेन जायते ॥",
+   "hi": "भाग्य से प्रेरित, विकारों से भरा मन माया के रचे पाँच भूतों के शरीरों में से जिस-जिस की ओर दौड़ता है, जीव भी उसी को अपना मानकर उसके साथ जन्म लेता है।",
+   "en": "Driven by fate, the ever-changing mind runs toward one or another of the bodies that maya shapes from the five elements. Whichever it reaches, the soul takes it as its own and is born with it."
+  },
+  {
+   "n": 43,
+   "sa": "ज्योतिर्यथैवोदकपार्थिवेष्वदः\nसमीरवेगानुगतं विभाव्यते ।\nएवं स्वमायारचितेष्वसौ पुमान्\nगुणेषु रागानुगतो विमुह्यति ॥",
+   "hi": "जैसे जल से भरे मिट्टी के पात्रों में चंद्रमा का प्रतिबिंब वायु के वेग से हिलता दिखता है, वैसे ही अपनी माया के रचे शरीरों में आसक्त होकर जीव मोहित हो जाता है।",
+   "en": "As a light reflected in pots of water seems to move when the wind stirs them, so the soul, following its attachment to the bodies made by its own maya, is bewildered."
+  },
+  {
+   "n": 44,
+   "sa": "तस्मान्न कस्यचिद्द्रोहमाचरेत्स तथाविधः ।\nआत्मनः क्षेममन्विच्छन्द्रोग्धुर्वै परतो भयम् ॥",
+   "hi": "इसलिए ऐसी दशा वाला जो मनुष्य अपना कल्याण चाहता है, वह किसी से द्रोह न करे। द्रोह करने वाले को दूसरों से भय रहता ही है।",
+   "en": "So one who is in this condition and seeks his own good should harm no one. He who harms has others to fear."
+  },
+  {
+   "n": 45,
+   "sa": "एषा तवानुजा बाला कृपणा पुत्रिकोपमा ।\nहन्तुं नार्हसि कल्याणीमिमां त्वं दीनवत्सलः ॥",
+   "hi": "यह आपकी छोटी बहन अभी बालिका है, दीन है और आपकी पुत्री के समान है। आप दीनों पर दया करने वाले हैं। इस कल्याणी को मारना आपको शोभा नहीं देता।”",
+   "en": "This is your younger sister, a girl, helpless, like a daughter to you. You are kind to the helpless. You should not kill this good woman.”"
+  },
+  {
+   "n": 46,
+   "sa": "एवं स सामभिर्भेदैर्बोध्यमानोऽपि दारुणः ।\nन न्यवर्तत कौरव्य पुरुषादाननुव्रतः ॥",
+   "hi": "हे कौरव! इस प्रकार समझाने और भय दिखाने पर भी वह क्रूर कंस नहीं माना, क्योंकि वह राक्षसों के मार्ग पर चलने वाला था।",
+   "en": "Descendant of Kuru, though he was reasoned with and warned in this way, the cruel Kansa did not turn back, for he followed the way of the man-eaters.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 47,
+   "sa": "निर्बन्धं तस्य तं ज्ञात्वा विचिन्त्यानकदुन्दुभिः ।\nप्राप्तं कालं प्रतिव्योढुमिदं तत्रान्वपद्यत ॥",
+   "hi": "उसका यह हठ जानकर वसुदेव ने सोचा कि आई हुई मृत्यु को कैसे टाला जाए, और इस निश्चय पर पहुँचे।",
+   "en": "Seeing how determined he was, Vasudeva considered how to turn aside the death that had come, and reached this decision."
+  },
+  {
+   "n": 48,
+   "sa": "मृत्युर्बुद्धिमतापोह्यो यावद्बुद्धिबलोदयम् ।\nयद्यसौ न निवर्तेत नापराधोऽस्ति देहिनः ॥",
+   "hi": "“जब तक बुद्धि और बल साथ दें, बुद्धिमान को मृत्यु टालने का प्रयत्न करना चाहिए। फिर भी वह न टले तो मनुष्य का दोष नहीं।",
+   "en": "“As long as mind and strength last, a wise person should try to keep death away. If it still does not turn back, he is not to blame."
+  },
+  {
+   "n": 49,
+   "sa": "प्रदाय मृत्यवे पुत्रान्मोचये कृपणामिमाम् ।\nसुता मे यदि जायेरन्मृत्युर्वा न म्रियेत चेत् ॥",
+   "hi": "इस मृत्यु-रूपी कंस को पुत्र देने का वचन देकर मैं इस दीन को छुड़ा लूँ। यदि मेरे पुत्र हों, और यदि तब तक यह स्वयं न मर जाए।",
+   "en": "I will promise my sons to this Death and set this poor woman free. That is, if sons are born to me, and if he himself does not die first."
+  },
+  {
+   "n": 50,
+   "sa": "विपर्ययो वा किं न स्याद्गतिर्धातुर्दुरत्यया ।\nउपस्थितो निवर्तेत निवृत्तः पुनरापतेत् ॥",
+   "hi": "या फिर उलटा ही क्यों न हो जाए? विधाता की गति को कौन जान सकता है! सामने खड़ी मृत्यु टल जाती है और टली हुई फिर लौट आती है।",
+   "en": "Or why might the opposite not happen? The course of the creator is beyond our reach. Death at hand may turn away, and death turned away may come again."
+  },
+  {
+   "n": 51,
+   "sa": "अग्नेर्यथा दारुवियोगयोगयोरदृष्टतोऽन्यन्न निमित्तमस्ति ।\nएवं हि जन्तोरपि दुर्विभाव्यः शरीरसंयोगवियोगहेतुः ॥",
+   "hi": "जैसे वन की आग किस लकड़ी को जलाएगी और किसे छोड़ेगी, इसका कारण अदृष्ट ही है, वैसे ही जीव के शरीर से मिलने और बिछुड़ने का कारण जानना कठिन है।”",
+   "en": "When fire touches one piece of wood and passes over another, there is no cause but the unseen. In the same way it is hard to know why a being is joined to a body or parted from it.”"
+  },
+  {
+   "n": 52,
+   "sa": "एवं विमृश्य तं पापं यावदात्मनिदर्शनम् ।\nपूजयामास वै शौरिर्बहुमानपुरःसरम् ॥",
+   "hi": "अपनी बुद्धि भर इस प्रकार विचार करके वसुदेव ने उस पापी का बहुत सम्मान करते हुए उसकी प्रशंसा की।",
+   "en": "Having thought it over as far as his understanding allowed, Vasudeva honoured that wicked man with a great show of respect."
+  },
+  {
+   "n": 53,
+   "sa": "प्रसन्नवदनाम्भोजो नृशंसं निरपत्रपम् ।\nमनसा दूयमानेन विहसन्निदमब्रवीत् ॥",
+   "hi": "भीतर से मन जल रहा था, फिर भी मुख-कमल पर प्रसन्नता लाकर, हँसते हुए, उन्होंने उस निर्दयी और निर्लज्ज से कहा।",
+   "en": "His mind burned within, but with a cheerful face and a smile he said this to that merciless and shameless man."
+  },
+  {
+   "n": 54,
+   "sa": "न ह्यस्यास्ते भयं सौम्य यद्वै साहाशरीरवाक् ।\nपुत्रान्समर्पयिष्येऽस्या यतस्ते भयमुत्थितम् ॥",
+   "hi": "“सौम्य! आकाशवाणी ने जो कहा, उससे तुम्हें इस देवकी से कोई भय नहीं। भय इसके पुत्रों से है, और उन्हें मैं तुम्हें सौंप दूँगा।”",
+   "en": "“Gentle sir, you have nothing to fear from her, by what the voice in the sky said. Your fear is of her sons, and I will hand them over to you.”",
+   "speaker_sa": "श्रीवसुदेव उवाच",
+   "speaker_hi": "वसुदेव ने कहा",
+   "speaker_en": "Vasudeva said"
+  },
+  {
+   "n": 55,
+   "sa": "स्वसुर्वधान्निववृते कंसस्तद्वाक्यसारवित् ।\nवसुदेवोऽपि तं प्रीतः प्रशस्य प्राविशद्गृहम् ॥",
+   "hi": "कंस उनके वचन का मूल्य जानता था, इसलिए उसने बहन को मारना छोड़ दिया। प्रसन्न वसुदेव भी उसकी प्रशंसा करके अपने घर गए।",
+   "en": "Kansa knew the worth of his word and gave up killing his sister. Vasudeva, relieved, praised him and went home.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 56,
+   "sa": "अथ काल उपावृत्ते देवकी सर्वदेवता ।\nपुत्रान्प्रसुषुवे चाष्टौ कन्यां चैवानुवत्सरम् ॥",
+   "hi": "समय आने पर सब देवताओं की निवास-रूपा देवकी ने प्रतिवर्ष एक-एक करके आठ पुत्रों और एक कन्या को जन्म दिया।",
+   "en": "Then, in due time, Devaki, in whom all the gods dwell, bore eight sons and one daughter, year after year."
+  },
+  {
+   "n": 57,
+   "sa": "कीर्तिमन्तं प्रथमजं कंसायानकदुन्दुभिः ।\nअर्पयामास कृच्छ्रेण सोऽनृतादतिविह्वलः ॥",
+   "hi": "वसुदेव झूठ से बहुत डरते थे। उन्होंने बड़े कष्ट से पहले पुत्र कीर्तिमान को कंस के हाथों में सौंप दिया।",
+   "en": "Vasudeva dreaded untruth. With great pain he gave his firstborn, Kirtiman, to Kansa."
+  },
+  {
+   "n": 58,
+   "sa": "किं दुःसहं नु साधूनां विदुषां किमपेक्षितम् ।\nकिमकार्यं कदर्याणां दुस्त्यजं किं धृतात्मनाम् ॥",
+   "hi": "साधुओं के लिए क्या असह्य है? ज्ञानियों को किसकी अपेक्षा है? नीच क्या नहीं कर सकते? और जिन्होंने मन को वश में किया है, उनके लिए क्या छोड़ना कठिन है?",
+   "en": "What is unbearable to the good? What do the wise depend on? What will the base not do? What is hard to give up for those who have mastered themselves?"
+  },
+  {
+   "n": 59,
+   "sa": "दृष्ट्वा समत्वं तच्छौरेः सत्ये चैव व्यवस्थितिम् ।\nकंसस्तुष्टमना राजन्प्रहसन्निदमब्रवीत् ॥",
+   "hi": "हे राजन्! वसुदेव का यह समभाव और सत्य पर अटल रहना देखकर कंस प्रसन्न हुआ और हँसकर बोला।",
+   "en": "O king, when Kansa saw Vasudeva's even mind and how he stood by the truth, he was pleased, and said with a laugh:"
+  },
+  {
+   "n": 60,
+   "sa": "प्रतियातु कुमारोऽयं न ह्यस्मादस्ति मे भयम् ।\nअष्टमाद्युवयोर्गर्भान्मृत्युर्मे विहितः किल ॥",
+   "hi": "“यह बालक लौट जाए, इससे मुझे कोई भय नहीं। मेरी मृत्यु तो तुम दोनों की आठवीं संतान से कही गई है।”",
+   "en": "“Let this boy go home. I have no fear of him. It is from the eighth child of you two that my death is ordained.”"
+  },
+  {
+   "n": 61,
+   "sa": "तथेति सुतमादाय ययावानकदुन्दुभिः ।\nनाभ्यनन्दत तद्वाक्यमसतोऽविजितात्मनः ॥",
+   "hi": "“ठीक है,” कहकर वसुदेव पुत्र को लेकर लौट गए, पर उस असंयमी दुष्ट की बात पर उन्हें प्रसन्नता नहीं हुई।",
+   "en": "“So be it,” said Vasudeva, and went back with his son. But he took no joy in the words of a wicked man without self-control."
+  },
+  {
+   "n": 62,
+   "sa": "नन्दाद्या ये व्रजे गोपा याश्चामीषां च योषितः ।\nवृष्णयो वसुदेवाद्या देवक्याद्या यदुस्त्रियः ॥",
+   "hi": "“व्रज में नंद आदि जो गोप हैं और उनकी जो स्त्रियाँ हैं, वसुदेव आदि जो वृष्णि हैं और देवकी आदि जो यदुकुल की स्त्रियाँ हैं,",
+   "en": "“Nanda and the other cowherds who live in Vraja and their women, Vasudeva and the other Vrishnis, Devaki and the other women of the Yadus,"
+  },
+  {
+   "n": 63,
+   "sa": "सर्वे वै देवताप्राया उभयोरपि भारत ।\nज्ञातयो बन्धुसुहृदो ये च कंसमनुव्रताः ॥",
+   "hi": "हे भारत! दोनों कुलों के जो भी सजातीय, बंधु और मित्र हैं, और जो कंस की सेवा में हैं, वे सब प्रायः देवता ही हैं।”",
+   "en": "the kinsmen, relatives and friends of both, and even those who serve Kansa, nearly all of them are gods,” O Bharata."
+  },
+  {
+   "n": 64,
+   "sa": "एतत्कंसाय भगवाञ्छशंसाभ्येत्य नारदः ।\nभूमेर्भारायमाणानां दैत्यानां च वधोद्यमम् ॥",
+   "hi": "भगवान नारद ने कंस के पास आकर यह बात कही, और यह भी कि पृथ्वी पर भार बने दैत्यों के वध की तैयारी हो रही है।",
+   "en": "The revered Narada came to Kansa and told him this, and told him also that the killing of the Daityas who burdened the earth was being prepared."
+  },
+  {
+   "n": 65,
+   "sa": "ऋषेर्विनिर्गमे कंसो यदून्मत्वा सुरानिति ।\nदेवक्या गर्भसम्भूतं विष्णुं च स्ववधं प्रति ॥",
+   "hi": "नारद के जाने पर कंस ने यादवों को देवता मान लिया और यह भी कि देवकी के गर्भ से उसे मारने के लिए विष्णु जन्म लेंगे।",
+   "en": "When the sage had gone, Kansa believed that the Yadus were gods and that Vishnu would be born from Devaki's womb to kill him."
+  },
+  {
+   "n": 66,
+   "sa": "देवकीं वसुदेवं च निगृह्य निगडैर्गृहे ।\nजातं जातमहन्पुत्रं तयोरजनशङ्कया ॥",
+   "hi": "उसने देवकी और वसुदेव को बेड़ियाँ डालकर घर में बंद कर दिया, और जो भी पुत्र जन्म लेता, उसे विष्णु समझकर मार डालता।",
+   "en": "He put Devaki and Vasudeva in chains and shut them up in the house, and killed each son as he was born, suspecting him to be the unborn Lord."
+  },
+  {
+   "n": 67,
+   "sa": "मातरं पितरं भ्रातॄन्सर्वांश्च सुहृदस्तथा ।\nघ्नन्ति ह्यसुतृपो लुब्धा राजानः प्रायशो भुवि ॥",
+   "hi": "अपने ही प्राणों का सुख चाहने वाले लोभी राजा पृथ्वी पर प्रायः माता, पिता, भाइयों और सब मित्रों को भी मार डालते हैं।",
+   "en": "Greedy kings who care only for their own lives often kill mother, father, brothers and all their friends on this earth."
+  },
+  {
+   "n": 68,
+   "sa": "आत्मानमिह सञ्जातं जानन्प्राग्विष्णुना हतम् ।\nमहासुरं कालनेमिं यदुभिः स व्यरुध्यत ॥",
+   "hi": "कंस जानता था कि वह पहले कालनेमि नाम का महान असुर था जिसे विष्णु ने मारा था और अब यहाँ जन्मा है। इसलिए उसने यादवों से विरोध किया।",
+   "en": "He knew that he was the great asura Kalanemi, killed before by Vishnu and now born here, and so he set himself against the Yadus."
+  },
+  {
+   "n": 69,
+   "sa": "उग्रसेनं च पितरं यदुभोजान्धकाधिपम् ।\nस्वयं निगृह्य बुभुजे शूरसेनान्महाबलः ॥",
+   "hi": "उस महाबली ने यदु, भोज और अंधक वंशों के स्वामी अपने पिता उग्रसेन को बंदी बना लिया और शूरसेन देश पर स्वयं राज्य करने लगा।",
+   "en": "That mighty man imprisoned his own father Ugrasena, lord of the Yadus, Bhojas and Andhakas, and ruled the land of the Shurasenas himself."
+  }
+ ]
+}

@@ -1,0 +1,436 @@
+{
+ "skandha": 10,
+ "chapter": 16,
+ "title_hi": "कालिय दमन",
+ "title_en": "The subduing of Kaliya",
+ "summary_hi": "कालिय के विष से यमुना का एक कुंड दूषित है। कृष्ण उसमें कूदते हैं और नाग उन्हें लपेट लेता है। यह देखकर सारा व्रज शोक में डूब जाता है। कृष्ण छूटकर नाग के फनों पर नाचते हैं, जब तक वह टूटकर उनकी शरण नहीं ले लेता। नाग की पत्नियाँ लंबी स्तुति करके पति के प्राण माँगती हैं। कृष्ण कालिय को समुद्र में भेज देते हैं और यमुना का जल अमृत जैसा हो जाता है।",
+ "summary_en": "A pool of the Yamuna is fouled by the poison of Kaliya. Krishna leaps in and the serpent coils around him, and all Vraja is plunged into grief at the sight. He breaks free and dances on the serpent's hoods until Kaliya, broken, takes refuge in him. The serpent's wives praise Krishna at length and beg for their husband's life. Krishna sends Kaliya to the ocean, and the Yamuna's water becomes like nectar.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "विलोक्य दूषितां कृष्णां कृष्णः कृष्णाहिना विभुः ।\nतस्या विशुद्धिमन्विच्छन्सर्पं तमुदवासयत् ॥",
+   "hi": "काले सर्प से यमुना को दूषित देखकर समर्थ कृष्ण ने उसे शुद्ध करने की इच्छा से उस सर्प को वहाँ से निकाल दिया।",
+   "en": "Seeing the dark Yamuna fouled by the black serpent, the mighty Krishna wished to purify her, and drove that serpent out.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 2,
+   "sa": "कथमन्तर्जलेऽगाधे न्यगृह्णाद्भगवानहिम् ।\nस वै बहुयुगावासं यथासीद्विप्र कथ्यताम् ॥",
+   "hi": "“हे विप्र! भगवान ने अथाह जल के भीतर उस सर्प को कैसे वश में किया? और वह अनेक युगों से वहाँ कैसे रह रहा था? यह बताइए।",
+   "en": "“Brahmin, how did the Lord subdue the serpent in that deep water, and how had it come to live there for so many ages? Please tell me.",
+   "speaker_sa": "श्रीराजोवाच",
+   "speaker_hi": "राजा परीक्षित ने कहा",
+   "speaker_en": "King Parikshit said"
+  },
+  {
+   "n": 3,
+   "sa": "ब्रह्मन्भगवतस्तस्य भूम्नः स्वच्छन्दवर्तिनः ।\nगोपालोदारचरितं कस्तृप्येतामृतं जुषन् ॥",
+   "hi": "हे ब्रह्मन्! अपनी इच्छा से विचरने वाले, अनंत भगवान की गोपाल रूप की उदार लीला अमृत है। उसका सेवन करते हुए कौन तृप्त होगा?”",
+   "en": "Brahmin, the generous deeds of the infinite Lord, who moves as he pleases, in his life as a cowherd, are nectar. Who, tasting them, could have enough?”"
+  },
+  {
+   "n": 4,
+   "sa": "कालिन्द्यां कालियस्यासीध्रदः कश्चिद्विषाग्निना ।\nश्रप्यमाणपया यस्मिन्पतन्त्युपरिगाः खगाः ॥",
+   "hi": "“यमुना में कालिय का एक कुंड था, जिसका जल उसके विष की अग्नि से खौलता रहता था। उसके ऊपर से उड़ने वाले पक्षी भी उसमें गिर पड़ते थे।",
+   "en": "“In the Yamuna was a pool of Kaliya's, its water boiling with the fire of his poison. Even birds flying above it fell in.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 5,
+   "sa": "विप्रुष्मता विषदोर्मिमारुतेनाभिमर्शिताः ।\nम्रियन्ते तीरगा यस्य प्राणिनः स्थिरजङ्गमाः ॥",
+   "hi": "उस विषैले जल की लहरों से उठी बूँदों वाली वायु के स्पर्श से तट के चर-अचर सब जीव मर जाते थे।",
+   "en": "Everything on its banks, moving or unmoving, died at the touch of the wind that carried spray from those poisoned waves."
+  },
+  {
+   "n": 6,
+   "sa": "तं चण्डवेगविषवीर्यमवेक्ष्य तेन\nदुष्टां नदीं च खलसंयमनावतारः ।\nकृष्णः कदम्बमधिरुह्य ततोऽतितुङ्गम्\nआस्फोट्य गाढरशनो न्यपतद्विषोदे ॥",
+   "hi": "उस प्रचंड वेग वाले विष का बल और उससे दूषित नदी को देखकर, दुष्टों के दमन के लिए अवतरित कृष्ण बहुत ऊँचे कदंब पर चढ़े, कमर का फेंटा कसा, ताल ठोकी और विषैले जल में कूद पड़े।",
+   "en": "Krishna, who had come down to subdue the wicked, saw the force of that fierce poison and the river it had fouled. He climbed a very tall kadamba, tightened his belt, slapped his arms and leaped into the poisoned water."
+  },
+  {
+   "n": 7,
+   "sa": "सर्पह्रदः पुरुषसारनिपातवेग\nसङ्क्षोभितोरगविषोच्छ्वसिताम्बुराशिः ।\nपर्यक्प्लुतो विषकषायबिभीषणोर्मिर्\nधावन्धनुःशतमनन्तबलस्य किं तत् ॥",
+   "hi": "परम पुरुष के वेग से कूदने से सर्प का वह कुंड खलबला उठा। क्षुब्ध सर्पों की विषैली साँसों से उफनता और विष से कसैली भयानक लहरों वाला उसका जल सौ धनुष दूर तक फैल गया। अनंत बल वाले भगवान के लिए इसमें क्या आश्चर्य!",
+   "en": "At the force of the great Person's leap the serpent's pool was thrown into turmoil. Its waters, swollen with the poisonous breath of the agitated snakes, with waves dreadful and bitter with venom, flooded a hundred bow-lengths on every side. But what is that to one of infinite strength?"
+  },
+  {
+   "n": 8,
+   "sa": "तस्य ह्रदे विहरतो भुजदण्डघूर्ण\nवार्घोषमङ्ग वरवारणविक्रमस्य ।\nआश्रुत्य तत्स्वसदनाभिभवं निरीक्ष्य\nचक्षुःश्रवाः समसरत्तदमृष्यमाणः ॥",
+   "hi": "हे राजन्! वे श्रेष्ठ हाथी की तरह कुंड में क्रीड़ा करने लगे और उनकी भुजाओं से मथे जल का शोर होने लगा। यह सुनकर और अपने घर का अपमान देखकर कालिय से सहा न गया। वह सामने आ गया।",
+   "en": "Dear king, he played in that pool like a mighty elephant, and the water roared, churned by his strong arms. Hearing it, and seeing his home insulted, the serpent could not bear it, and came out."
+  },
+  {
+   "n": 9,
+   "sa": "तं प्रेक्षणीयसुकुमारघनावदातं\nश्रीवत्सपीतवसनं स्मितसुन्दरास्यम् ।\nक्रीडन्तमप्रतिभयं कमलोदराङ्घ्रिं\nसन्दश्य मर्मसु रुषा भुजया चछाद ॥",
+   "hi": "दर्शनीय, सुकुमार, मेघ जैसे श्याम, श्रीवत्स और पीतांबर वाले, मुस्कान से सुंदर मुख वाले और कमल के भीतरी भाग जैसे कोमल चरणों वाले कृष्ण निर्भय खेल रहे थे। कालिय ने क्रोध से उनके मर्मस्थलों में डसा और अपने शरीर से उन्हें लपेट लिया।",
+   "en": "Krishna was playing without fear, lovely to see, tender, bright and dark as a cloud, with the Shrivatsa mark and yellow robe, his face beautiful with its smile, his feet like the heart of a lotus. In fury the serpent bit him in his vital parts and wrapped him in its coils."
+  },
+  {
+   "n": 10,
+   "sa": "तं नागभोगपरिवीतमदृष्टचेष्टम्\nआलोक्य तत्प्रियसखाः पशुपा भृशार्ताः ।\nकृष्णेऽर्पितात्मसुहृदर्थकलत्रकामा\nदुःखानुशोकभयमूढधियो निपेतुः ॥",
+   "hi": "कृष्ण को सर्प की कुंडली में जकड़ा और निश्चेष्ट देखकर उनके प्रिय सखा गोप बहुत व्याकुल हुए। उन्होंने अपना आत्मा, मित्र, धन, स्त्री और कामनाएँ सब कृष्ण को ही सौंप रखी थीं। दुख, पछतावे और भय से मूढ़ होकर वे गिर पड़े।",
+   "en": "His dear friends, the herdsmen, saw him held in the serpent's coils, not moving, and were in agony. They had given to Krishna their selves, their friends, their wealth, their wives and their desires. Their minds numb with grief, remorse and fear, they fell to the ground."
+  },
+  {
+   "n": 11,
+   "sa": "गावो वृषा वत्सतर्यः क्रन्दमानाः सुदुःखिताः ।\nकृष्णे न्यस्तेक्षणा भीता रुदन्त्य इव तस्थिरे ॥",
+   "hi": "गायें, बैल और बछड़ियाँ बहुत दुखी होकर रँभाने लगीं। कृष्ण पर आँखें टिकाए, डरी हुई वे ऐसे खड़ी थीं मानो रो रही हों।",
+   "en": "The cows, bulls and heifers lowed in deep distress. With their eyes fixed on Krishna they stood in fear, as if weeping."
+  },
+  {
+   "n": 12,
+   "sa": "अथ व्रजे महोत्पातास्त्रिविधा ह्यतिदारुणाः ।\nउत्पेतुर्भुवि दिव्यात्मन्यासन्नभयशंसिनः ॥",
+   "hi": "तभी व्रज में पृथ्वी पर, आकाश में और लोगों के शरीरों में तीनों प्रकार के अत्यंत भयानक उत्पात होने लगे, जो निकट के संकट की सूचना दे रहे थे।",
+   "en": "Then in Vraja three kinds of terrible omens appeared, on the earth, in the sky and in people's own bodies, telling of danger close at hand."
+  },
+  {
+   "n": 13,
+   "sa": "तानालक्ष्य भयोद्विग्ना गोपा नन्दपुरोगमाः ।\nविना रामेण गाः कृष्णं ज्ञात्वा चारयितुं गतम् ॥",
+   "hi": "उन्हें देखकर और यह जानकर कि कृष्ण बलराम के बिना गायें चराने गए हैं, नंद आदि गोप भय से घबरा गए।",
+   "en": "Nanda and the other cowherds saw them, and knowing that Krishna had gone to graze the cows without Rama, they were shaken with fear."
+  },
+  {
+   "n": 14,
+   "sa": "तैर्दुर्निमित्तैर्निधनं मत्वा प्राप्तमतद्विदः ।\nतत्प्राणास्तन्मनस्कास्ते दुःखशोकभयातुराः ॥",
+   "hi": "वे कृष्ण का प्रभाव नहीं जानते थे। उन अपशकुनों से उन्होंने समझा कि कृष्ण की मृत्यु हो गई। उनके प्राण और मन कृष्ण में ही थे, इसलिए वे दुख, शोक और भय से व्याकुल हो गए।",
+   "en": "They did not know his power, and from those evil signs they thought that death had come to him. Their life and their minds were in him, and they were overcome with pain, grief and fear."
+  },
+  {
+   "n": 15,
+   "sa": "आबालवृद्धवनिताः सर्वेऽङ्ग पशुवृत्तयः ।\nनिर्जग्मुर्गोकुलाद्दीनाः कृष्णदर्शनलालसाः ॥",
+   "hi": "हे राजन्! बालक, वृद्ध और स्त्रियाँ, सब पशुओं की तरह स्नेह से खिंचे, दीन होकर कृष्ण को देखने की लालसा से गोकुल से निकल पड़े।",
+   "en": "Dear king, all of them, children, old people and women, moved like cattle by pure affection, went out of Gokula in misery, longing to see Krishna."
+  },
+  {
+   "n": 16,
+   "sa": "तांस्तथा कातरान्वीक्ष्य भगवान्माधवो बलः ।\nप्रहस्य किञ्चिन्नोवाच प्रभावज्ञोऽनुजस्य सः ॥",
+   "hi": "उन्हें इस प्रकार व्याकुल देखकर मधुवंशी भगवान बलराम हँसे, पर कुछ बोले नहीं, क्योंकि वे अपने छोटे भाई का प्रभाव जानते थे।",
+   "en": "Seeing them so distressed, Lord Bala, of Madhu's line, laughed but said nothing, for he knew the power of his younger brother."
+  },
+  {
+   "n": 17,
+   "sa": "तेऽन्वेषमाणा दयितं कृष्णं सूचितया पदैः ।\nभगवल्लक्षणैर्जग्मुः पदव्या यमुनातटम् ॥",
+   "hi": "अपने प्रिय कृष्ण को खोजते हुए वे भगवान के चिह्नों वाले पदचिह्नों के सहारे यमुना के तट पर पहुँचे।",
+   "en": "Searching for their beloved Krishna, they followed the trail marked by footprints bearing the Lord's signs, to the bank of the Yamuna."
+  },
+  {
+   "n": 18,
+   "sa": "ते तत्र तत्राब्जयवाङ्कुशाशनिध्वजोपपन्नानि पदानि विश्पतेः ।\nमार्गे गवामन्यपदान्तरान्तरे निरीक्षमाणा ययुरङ्ग सत्वराः ॥",
+   "hi": "हे राजन्! मार्ग में गायों और दूसरों के पैरों के बीच-बीच में प्रजापालक कृष्ण के कमल, यव, अंकुश, वज्र और ध्वजा के चिह्नों वाले पदचिह्न देखते हुए वे शीघ्रता से चले।",
+   "en": "Dear king, here and there on the cows' path, among other footprints, they saw the prints of their lord, marked with the lotus, barley-corn, goad, thunderbolt and banner, and they hurried on."
+  },
+  {
+   "n": 19,
+   "sa": "अन्तर्ह्रदे भुजगभोगपरीतमारात्\nकृष्णं निरीहमुपलभ्य जलाशयान्ते ।\nगोपांश्च मूढधिषणान्परितः पशूंश्च\nसङ्क्रन्दतः परमकश्मलमापुरार्ताः ॥",
+   "hi": "दूर से ही उन्होंने कुंड के भीतर सर्प की कुंडली में जकड़े निश्चेष्ट कृष्ण को, तट पर मूर्छित पड़े गोपों को और चारों ओर रँभाते पशुओं को देखा। वे अत्यंत दुखी होकर मूढ़ हो गए।",
+   "en": "From a distance they saw Krishna in the pool, motionless, wrapped in the serpent's coils, the cowherds senseless at the water's edge, and the cattle crying all around. In their pain they were utterly stunned."
+  },
+  {
+   "n": 20,
+   "sa": "गोप्योऽनुरक्तमनसो भगवत्यनन्ते\nतत्सौहृदस्मितविलोकगिरः स्मरन्त्यः ।\nग्रस्तेऽहिना प्रियतमे भृशदुःखतप्ताः\nशून्यं प्रियव्यतिहृतं ददृशुस्त्रिलोकम् ॥",
+   "hi": "अनंत भगवान में अनुरक्त मन वाली गोपियाँ उनका स्नेह, मुस्कान, चितवन और वचन याद करने लगीं। प्रियतम को सर्प से ग्रस्त देखकर वे तीव्र दुख से जल उठीं और प्रिय के बिना उन्हें तीनों लोक सूने दिखाई दिए।",
+   "en": "The gopis, their hearts in love with the infinite Lord, remembered his affection, his smiles, his glances and his words. With their dearest in the grip of the serpent they burned with bitter grief, and saw the three worlds empty without him."
+  },
+  {
+   "n": 21,
+   "sa": "ताः कृष्णमातरमपत्यमनुप्रविष्टां\nतुल्यव्यथाः समनुगृह्य शुचः स्रवन्त्यः ।\nतास्ता व्रजप्रियकथाः कथयन्त्य आसन्\nकृष्णाननेऽर्पितदृशो मृतकप्रतीकाः ॥",
+   "hi": "पुत्र के पीछे कुंड में जाती हुई कृष्ण की माता को उन्होंने पकड़ लिया। वे भी उतनी ही व्यथित थीं और आँसू बहा रही थीं। व्रज के प्रिय कृष्ण की कथाएँ कहती हुई, उनके मुख पर दृष्टि टिकाए, वे मृतक-सी खड़ी रहीं।",
+   "en": "They held back Krishna's mother, who was going into the water after her child, though they suffered as much as she did and their tears streamed down. Telling stories of the darling of Vraja, their eyes on Krishna's face, they stood like the dead."
+  },
+  {
+   "n": 22,
+   "sa": "कृष्णप्राणान्निर्विशतो नन्दादीन्वीक्ष्य तं ह्रदम् ।\nप्रत्यषेधत्स भगवान्रामः कृष्णानुभाववित् ॥",
+   "hi": "नंद आदि, जिनके प्राण कृष्ण ही थे, कुंड में प्रवेश करने लगे। कृष्ण का प्रभाव जानने वाले भगवान बलराम ने उन्हें रोक लिया।",
+   "en": "Nanda and the others, whose very life was Krishna, started into the pool. Lord Rama, who knew Krishna's power, held them back."
+  },
+  {
+   "n": 23,
+   "sa": "इत्थम्स्वगोकुलमनन्यगतिं निरीक्ष्य\nसस्त्रीकुमारमतिदुःखितमात्महेतोः ।\nआज्ञाय मर्त्यपदवीमनुवर्तमानः\nस्थित्वा मुहूर्तमुदतिष्ठदुरङ्गबन्धात् ॥",
+   "hi": "कृष्ण ने देखा कि उनके सिवा कोई सहारा न रखने वाला सारा गोकुल स्त्रियों और बालकों सहित उन्हीं के कारण बहुत दुखी है। मनुष्य की रीति का अनुकरण करते हुए वे मुहूर्त भर वैसे ही रहे, फिर सर्प के बंधन से उठ खड़े हुए।",
+   "en": "Krishna saw his own Gokula, which had no refuge but him, its women and children in such grief for his sake. He had stayed so for a while, imitating the way of mortals. Now he rose up out of the serpent's bonds."
+  },
+  {
+   "n": 24,
+   "sa": "तत्प्रथ्यमानवपुषा व्यथितात्मभोगस्\nत्यक्त्वोन्नमय्य कुपितः स्वफणान्भुजङ्गः ।\nतस्थौ श्वसञ्छ्वसनरन्ध्रविषाम्बरीष\nस्तब्धेक्षणोल्मुकमुखो हरिमीक्षमाणः ॥",
+   "hi": "उनका शरीर बढ़ने लगा, जिससे सर्प का शरीर दुखने लगा और उसने उन्हें छोड़ दिया। क्रोधित होकर वह फन उठाए, फुफकारता हुआ हरि को देखने लगा। उसके नथुने विष के तपे पात्र जैसे थे, आँखें स्थिर और मुख जलती लकड़ी जैसा।",
+   "en": "His body swelled, and the serpent, its coils racked with pain, let him go. Furious, it raised its hoods and stood hissing, staring at Hari, its nostrils like vessels of cooking poison, its eyes fixed, its faces like firebrands."
+  },
+  {
+   "n": 25,
+   "sa": "तं जिह्वया द्विशिखया परिलेलिहानं\nद्वे सृक्वणी ह्यतिकरालविषाग्निदृष्टिम् ।\nक्रीडन्नमुं परिससार यथा खगेन्द्रो\nबभ्राम सोऽप्यवसरं प्रसमीक्षमाणः ॥",
+   "hi": "वह दो नोक वाली जीभ से अपने मुख के कोने चाट रहा था, और उसकी दृष्टि में भयंकर विष की आग थी। गरुड़ की तरह खेलते हुए कृष्ण उसके चारों ओर घूमने लगे, और वह भी अवसर देखता हुआ घूमने लगा।",
+   "en": "Again and again it licked the corners of its mouths with forked tongues, and its look was a terrible fire of poison. Krishna circled round it in play, like Garuda, and the serpent too turned round and round, watching for its chance."
+  },
+  {
+   "n": 26,
+   "sa": "एवं परिभ्रमहतौजसमुन्नतांसम्\nआनम्य तत्पृथुशिरःस्वधिरूढ आद्यः ।\nतन्मूर्धरत्ननिकरस्पर्शातिताम्र\nपादाम्बुजोऽखिलकलादिगुरुर्ननर्त ॥",
+   "hi": "इस प्रकार घूमते-घूमते नाग का बल क्षीण हो गया। तब आदिपुरुष कृष्ण उसके उठे हुए कंधों को झुकाकर उसके चौड़े फनों पर चढ़ गए। नाग के सिर की मणियों के स्पर्श से उनके चरण-कमल और लाल हो गए, और सब कलाओं के आदि गुरु नाचने लगे।",
+   "en": "Circling like this wore out the serpent's strength. Then Krishna, the first of beings, bent down its raised shoulders and climbed onto its broad heads. His lotus feet glowed deep red from the jewels on those heads, and the first master of all the arts began to dance."
+  },
+  {
+   "n": 27,
+   "sa": "तं नर्तुमुद्यतमवेक्ष्य तदा तदीय\nगन्धर्वसिद्धमुनिचारणदेववध्वः ।\nप्रीत्या मृदङ्गपणवानकवाद्यगीत\nपुष्पोपहारनुतिभिः सहसोपसेदुः ॥",
+   "hi": "उन्हें नाचने को तैयार देखकर उनके सेवक गंधर्व, सिद्ध, मुनि, चारण और देवांगनाएँ प्रेम से मृदंग, पणव और नगाड़े बजाते, गाते, फूलों की भेंट और स्तुति लिए तुरंत आ पहुँचे।",
+   "en": "Seeing him ready to dance, his own gandharvas, siddhas, sages, charanas and the wives of the gods came at once, in love, with drums of every kind, music and song, flowers, gifts and praise."
+  },
+  {
+   "n": 28,
+   "sa": "यद्यच्छिरो न नमतेऽङ्ग शतैकशीर्ष्णस्\nतत्तन्ममर्द खरदण्डधरोऽङ्घ्रिपातैः ।\nक्षीणायुषो भ्रमत उल्बणमास्यतोऽसृङ्\nनस्तो वमन्परमकश्मलमाप नागः ॥",
+   "hi": "हे राजन्! सौ मुख्य सिरों वाले उस सर्प का जो-जो सिर नहीं झुकता था, दुष्टों को दंड देने वाले भगवान उसे अपने पैरों की चोट से कुचल देते थे। क्षीण होते प्राण वाला, चक्कर खाता वह नाग मुख और नाक से बहुत रक्त उगलने लगा और घोर कष्ट में पड़ गया।",
+   "en": "Dear king, the serpent had a hundred and one chief heads. Whichever would not bow, he who punishes the wicked crushed with the blows of his feet. Its life ebbing, reeling, it poured out blood from mouths and nostrils and sank into deep distress."
+  },
+  {
+   "n": 29,
+   "sa": "तस्याक्षिभिर्गरलमुद्वमतः शिरःसु\nयद्यत्समुन्नमति निःश्वसतो रुषोच्चैः ।\nनृत्यन्पदानुनमयन्दमयां बभूव\nपुष्पैः प्रपूजित इवेह पुमान्पुराणः ॥",
+   "hi": "आँखों से विष उगलता और क्रोध से ज़ोर-ज़ोर से फुफकारता वह जो भी सिर उठाता, कृष्ण नाचते हुए उसे पैर से झुका देते और वश में कर लेते। देवता और मुनि फूलों से उन पुराण पुरुष की पूजा कर रहे थे।",
+   "en": "Venom flowed from its eyes, and it hissed loudly in rage. Each head it raised he bent down again with his foot as he danced, and tamed. And as he did so he was honoured with flowers, the ancient Person himself."
+  },
+  {
+   "n": 30,
+   "sa": "तच्चित्रताण्डवविरुग्नफणासहस्रो\nरक्तं मुखैरुरु वमन्नृप भग्नगात्रः ।\nस्मृत्वा चराचरगुरुं पुरुषं पुराणं\nनारायणं तमरणं मनसा जगाम ॥",
+   "hi": "हे राजन्! उस अद्भुत तांडव से नाग के हज़ार फन टूट गए, उसका शरीर चूर हो गया और वह मुखों से बहुत रक्त उगलने लगा। तब उसने चर-अचर के गुरु, पुराण पुरुष नारायण को स्मरण किया और मन से उनकी शरण ली।",
+   "en": "O king, that wondrous dance broke his thousand hoods and crushed his body, and blood poured from his mouths. Then he remembered Narayana, the ancient Person, guru of all that moves and does not move, and took refuge in him with his mind."
+  },
+  {
+   "n": 31,
+   "sa": "कृष्णस्य गर्भजगतोऽतिभरावसन्नं\nपार्ष्णिप्रहारपरिरुग्नफणातपत्रम् ।\nदृष्ट्वाहिमाद्यमुपसेदुरमुष्य पत्न्य\nआर्ताः श्लथद्वसनभूषणकेशबन्धाः ॥",
+   "hi": "जिनके गर्भ में सारा जगत है, उन कृष्ण के भारी बोझ से दबे और एड़ियों की चोट से टूटे फन-छत्र वाले सर्प को देखकर उसकी पत्नियाँ व्याकुल होकर आदिपुरुष के पास आईं। उनके वस्त्र, आभूषण और केश-बंधन ढीले हो रहे थे।",
+   "en": "The serpent was sinking under the great weight of Krishna, in whose belly the universe rests, its canopy of hoods broken by his heels. Seeing this, its wives came in distress to the first of beings, their clothes, ornaments and braids falling loose."
+  },
+  {
+   "n": 32,
+   "sa": "तास्तं सुविग्नमनसोऽथ पुरस्कृतार्भाः\nकायं निधाय भुवि भूतपतिं प्रणेमुः ।\nसाध्व्यः कृताञ्जलिपुटाः शमलस्य भर्तुर्\nमोक्षेप्सवः शरणदं शरणं प्रपन्नाः ॥",
+   "hi": "अत्यंत व्याकुल मन वाली उन साध्वियों ने अपने बालकों को आगे करके, पृथ्वी पर लेटकर प्राणियों के स्वामी को प्रणाम किया। हाथ जोड़कर, अपने पापी पति को छुड़ाने की इच्छा से वे शरण देने वाले की शरण में आईं।",
+   "en": "In great agitation those good wives put their children before them, laid their bodies on the ground, and bowed to the lord of beings. With joined palms, wishing to free their sinful husband, they came for refuge to him who gives refuge."
+  },
+  {
+   "n": 33,
+   "sa": "न्याय्यो हि दण्डः कृतकिल्बिषेऽस्मिंस्\nतवावतारः खलनिग्रहाय ।\nरिपोः सुतानामपि तुल्यदृष्टिर्\nधत्से दमं फलमेवानुशंसन् ॥",
+   "hi": "“इस अपराधी को दंड देना न्याय ही है। आपका अवतार दुष्टों के दमन के लिए हुआ है। शत्रु और पुत्र पर आपकी समान दृष्टि है, और आप फल का विचार करके ही दंड देते हैं।",
+   "en": "“The punishment is just, for he has done wrong. You came down to subdue the wicked. You look on an enemy and on your own sons with the same eye, and you punish with thought for the good it will bring.",
+   "speaker_sa": "नागपत्न्य ऊचुः",
+   "speaker_hi": "नाग की पत्नियों ने कहा",
+   "speaker_en": "The serpent's wives said"
+  },
+  {
+   "n": 34,
+   "sa": "अनुग्रहोऽयं भवतः कृतो हि नो दण्डोऽसतां ते खलु कल्मषापहः ।\nयद्दन्दशूकत्वममुष्य देहिनः क्रोधोऽपि तेऽनुग्रह एव सम्मतः ॥",
+   "hi": "यह तो आपने हम पर कृपा ही की है, क्योंकि दुष्टों को दिया आपका दंड उनके पाप नष्ट कर देता है। इस जीव को सर्प की योनि पाप से ही मिली है, इसलिए आपका क्रोध भी हम कृपा ही मानती हैं।",
+   "en": "What you have done is a kindness to us, for the punishment you give the wicked destroys their sins. This soul became a serpent through sin, and so we hold even your anger to be grace."
+  },
+  {
+   "n": 35,
+   "sa": "तपः सुतप्तं किमनेन पूर्वं निरस्तमानेन च मानदेन ।\nधर्मोऽथ वा सर्वजनानुकम्पया यतो भवांस्तुष्यति सर्वजीवः ॥",
+   "hi": "इसने पूर्वजन्म में मान छोड़कर और दूसरों को मान देकर कौन सा उत्तम तप किया था? या सब जीवों पर दया करके कौन सा धर्म किया था, जिससे सबके जीवन आप इस पर प्रसन्न हुए?",
+   "en": "What great penance did he perform before, free of pride and giving honour to others? Or what dharma, with compassion for all people, that you, the life of all, are pleased with him?"
+  },
+  {
+   "n": 36,
+   "sa": "कस्यानुभावोऽस्य न देव विद्महे तवाङ्घ्रिरेणुस्परशाधिकारः ।\nयद्वाञ्छया श्रीर्ललनाचरत्तपो विहाय कामान्सुचिरं धृतव्रता ॥",
+   "hi": "हे देव! हम नहीं जानतीं कि किस पुण्य के प्रभाव से इसे आपके चरणों की धूल छूने का अधिकार मिला, जिसकी इच्छा से लक्ष्मी ने भी सब कामनाएँ छोड़कर, व्रत लेकर, बहुत समय तक तप किया था।",
+   "en": "God, we do not know what earned him the right to touch the dust of your feet. Longing for that, the lady Shri herself gave up her desires, kept her vows, and did penance for a very long time."
+  },
+  {
+   "n": 37,
+   "sa": "न नाकपृष्ठं न च सार्वभौमं\nन पारमेष्ठ्यं न रसाधिपत्यम् ।\nन योगसिद्धीरपुनर्भवं वा\nवाञ्छन्ति यत्पादरजःप्रपन्नाः ॥",
+   "hi": "जिन्होंने आपके चरणों की धूल पा ली, वे न स्वर्ग चाहते हैं, न सारी पृथ्वी का राज्य, न ब्रह्मा का पद, न पाताल का स्वामित्व, न योग की सिद्धियाँ और न मोक्ष।",
+   "en": "Those who have reached the dust of your feet do not want heaven, or rule over all the earth, or the place of Brahma, or lordship of the lower world, or the powers of yoga, or even freedom from rebirth."
+  },
+  {
+   "n": 38,
+   "sa": "तदेष नाथाप दुरापमन्यैस्तमोजनिः क्रोधवशोऽप्यहीशः ।\nसंसारचक्रे भ्रमतः शरीरिणो यदिच्छतः स्याद्विभवः समक्षः ॥",
+   "hi": "हे नाथ! तमोगुण से जन्मा और क्रोध के वश रहने वाला यह सर्पराज वही धूल पा गया, जो दूसरों के लिए दुर्लभ है और जिसकी इच्छा मात्र से संसार-चक्र में भटकते जीव के सामने ऐश्वर्य प्रकट हो जाता है।",
+   "en": "Lord, this king of snakes, born of darkness and ruled by anger, has gained what others can hardly gain. Merely by wishing for it, a soul wandering in the wheel of existence sees every fortune come before him."
+  },
+  {
+   "n": 39,
+   "sa": "नमस्तुभ्यं भगवते पुरुषाय महात्मने ।\nभूतावासाय भूताय पराय परमात्मने ॥",
+   "hi": "आप भगवान हैं, अंतर्यामी पुरुष हैं, महात्मा हैं। आप प्राणियों के निवास हैं, सब कुछ आप ही हैं, और सबसे परे परमात्मा भी हैं। आपको नमस्कार।",
+   "en": "Homage to you, the Lord, the Person, the great self, the dwelling of beings and all that has come to be, the highest, the supreme self."
+  },
+  {
+   "n": 40,
+   "sa": "ज्ञानविज्ञाननिधये ब्रह्मणेऽनन्तशक्तये ।\nअगुणायाविकाराय नमस्ते प्राकृताय च ॥",
+   "hi": "आप ज्ञान और अनुभव के भंडार हैं, अनंत शक्ति वाले ब्रह्म हैं, गुण और विकार से रहित हैं, और प्रकृति को चलाने वाले भी हैं। आपको नमस्कार।",
+   "en": "Homage to you, treasury of knowledge and understanding, Brahman of infinite power, without qualities and without change, and the mover of nature."
+  },
+  {
+   "n": 41,
+   "sa": "कालाय कालनाभाय कालावयवसाक्षिणे ।\nविश्वाय तदुपद्रष्ट्रे तत्कर्त्रे विश्वहेतवे ॥",
+   "hi": "आप काल हैं, काल के आश्रय हैं और काल के विभागों के साक्षी हैं। आप विश्व हैं, उसके द्रष्टा, कर्ता और कारण भी आप ही हैं।",
+   "en": "You are Time, the hub of Time, the witness of Time's divisions. You are the universe, its onlooker, its maker and its cause."
+  },
+  {
+   "n": 42,
+   "sa": "भूतमात्रेन्द्रियप्राणमनोबुद्ध्याशयात्मने ।\nत्रिगुणेनाभिमानेन गूढस्वात्मानुभूतये ॥",
+   "hi": "आप पंचभूत, सूक्ष्म विषय, इंद्रियाँ, प्राण, मन, बुद्धि और चित्त के आत्मा हैं। तीन गुणों से बने अहंकार के द्वारा आपने जीवों से अपना आत्म-अनुभव छिपा रखा है।",
+   "en": "You are the self of the elements, their subtle forms, the senses, breath, mind, understanding and heart. By the ego made of the three gunas you hide from beings their knowledge of you as their own self."
+  },
+  {
+   "n": 43,
+   "sa": "नमोऽनन्ताय सूक्ष्माय कूटस्थाय विपश्चिते ।\nनानावादानुरोधाय वाच्यवाचकशक्तये ॥",
+   "hi": "आप अनंत, सूक्ष्म, अटल और सर्वज्ञ हैं। आप अनेक मतों के अनुसार दिखाई देते हैं, और शब्द तथा अर्थ दोनों की शक्ति आप हैं। आपको नमस्कार।",
+   "en": "Homage to you, infinite, subtle, unmoving and all-knowing. You allow for the many different views, and yours is the power both of the word and of what it means."
+  },
+  {
+   "n": 44,
+   "sa": "नमः प्रमाणमूलाय कवये शास्त्रयोनये ।\nप्रवृत्ताय निवृत्ताय निगमाय नमो नमः ॥",
+   "hi": "आप सब प्रमाणों के मूल हैं, कवि हैं, शास्त्रों के स्रोत हैं। प्रवृत्ति और निवृत्ति के मार्ग वाले वेद भी आप ही हैं। आपको बार-बार नमस्कार।",
+   "en": "Homage, homage to you, the root of all proof, the seer, the source of scripture, the Veda with its paths of action and of withdrawal."
+  },
+  {
+   "n": 45,
+   "sa": "नमः कृष्णाय रामाय वसुदेवसुताय च ।\nप्रद्युम्नायानिरुद्धाय सात्वतां पतये नमः ॥",
+   "hi": "वसुदेव के पुत्र कृष्ण, राम, प्रद्युम्न और अनिरुद्ध, भक्तों के स्वामी आपको नमस्कार।",
+   "en": "Homage to Krishna and to Rama, to Vasudeva's son, to Pradyumna and Aniruddha, to the lord of the Satvatas."
+  },
+  {
+   "n": 46,
+   "sa": "नमो गुणप्रदीपाय गुणात्मच्छादनाय च ।\nगुणवृत्त्युपलक्ष्याय गुणद्रष्ट्रे स्वसंविदे ॥",
+   "hi": "आप गुणों के प्रकाशक हैं और गुणों से अपने को ढक लेते हैं। गुणों के व्यापार से आपका अनुमान होता है, आप गुणों के द्रष्टा और स्वयं अपने ज्ञाता हैं। आपको नमस्कार।",
+   "en": "Homage to you who light up the gunas and cover yourself with them, who are inferred from their workings, who watch them and are known only to yourself."
+  },
+  {
+   "n": 47,
+   "sa": "अव्याकृतविहाराय सर्वव्याकृतसिद्धये ।\nहृषीकेश नमस्तेऽस्तु मुनये मौनशीलिने ॥",
+   "hi": "आपकी लीला समझ से परे है, और सब व्यक्त वस्तुओं की सिद्धि आपसे है। हे हृषीकेश! आप मौन रहने वाले मुनि हैं। आपको नमस्कार।",
+   "en": "Your play is beyond telling, and by you all that is manifest is made real. Hrishikesha, silent sage whose way is silence, homage to you."
+  },
+  {
+   "n": 48,
+   "sa": "परावरगतिज्ञाय सर्वाध्यक्षाय ते नमः ।\nअविश्वाय च विश्वाय तद्द्रष्ट्रेऽस्य च हेतवे ॥",
+   "hi": "आप ऊँची-नीची सब गतियों को जानते हैं और सबके अधिष्ठाता हैं। आप विश्व नहीं हैं और विश्व भी हैं, उसके द्रष्टा और कारण हैं। आपको नमस्कार।",
+   "en": "You know every course, high and low, and preside over all. You are not the universe and you are the universe, its seer and its cause. Homage to you."
+  },
+  {
+   "n": 49,
+   "sa": "त्वं ह्यस्य जन्मस्थितिसंयमान्विभो\nगुणैरनीहोऽकृतकालशक्तिधृक् ।\nतत्तत्स्वभावान्प्रतिबोधयन्सतः\nसमीक्षयामोघविहार ईहसे ॥",
+   "hi": "हे विभो! आप इच्छारहित और अकर्ता हैं, फिर भी काल-शक्ति धारण करके गुणों से इस जगत का जन्म, स्थिति और अंत करते हैं। आपकी लीला अमोघ है। अपनी दृष्टि से आप जीवों के सोए हुए स्वभावों को जगाते हुए क्रीड़ा करते हैं।",
+   "en": "Lord, you are without desire and do nothing, and yet, holding the power of Time, by the gunas you bring about this world's birth, life and end. Your play is never in vain. With your glance you awaken each being's own nature, and so you act."
+  },
+  {
+   "n": 50,
+   "sa": "तस्यैव तेऽमूस्तनवस्त्रिलोक्यां\nशान्ता अशान्ता उत मूढयोनयः ।\nशान्ताः प्रियास्ते ह्यधुनावितुं सतां\nस्थातुश्च ते धर्मपरीप्सयेहतः ॥",
+   "hi": "तीनों लोकों में शांत, अशांत और मूढ़ योनि के जो भी जीव हैं, वे सब आपके ही शरीर हैं। पर इस समय आपको शांत जन प्रिय हैं, क्योंकि आप धर्म की रक्षा की इच्छा से सज्जनों के पालन के लिए यहाँ हैं।",
+   "en": "All the forms in the three worlds, peaceful, restless or born in dullness, are bodies of yours. But now the peaceful are dear to you, for you are here to protect the good, wishing to guard dharma."
+  },
+  {
+   "n": 51,
+   "sa": "अपराधः सकृद्भर्त्रा सोढव्यः स्वप्रजाकृतः ।\nक्षन्तुमर्हसि शान्तात्मन्मूढस्य त्वामजानतः ॥",
+   "hi": "स्वामी को अपनी प्रजा का किया अपराध एक बार सह लेना चाहिए। हे शांतस्वरूप! यह मूढ़ आपको नहीं जानता। इसे क्षमा कीजिए।",
+   "en": "A master should bear once with the offence of his own creature. You whose self is peace, please forgive this fool, who does not know you."
+  },
+  {
+   "n": 52,
+   "sa": "अनुगृह्णीष्व भगवन्प्राणांस्त्यजति पन्नगः ।\nस्त्रीणां नः साधुशोच्यानां पतिः प्राणः प्रदीयताम् ॥",
+   "hi": "हे भगवन्! कृपा कीजिए, यह सर्प प्राण छोड़ रहा है। हम स्त्रियों पर सज्जन दया करते हैं। पति ही हमारे प्राण हैं, उन्हें हमें दे दीजिए।",
+   "en": "Be gracious, Lord! The serpent is giving up his life. We are women, whom the good should pity. Give us back our husband, our very life."
+  },
+  {
+   "n": 53,
+   "sa": "विधेहि ते किङ्करीणामनुष्ठेयं तवाज्ञया ।\nयच्छ्रद्धयानुतिष्ठन्वै मुच्यते सर्वतो भयात् ॥",
+   "hi": "हम आपकी दासियाँ हैं। बताइए, आपकी आज्ञा से हम क्या करें। जो श्रद्धा से आपकी आज्ञा का पालन करता है, वह सब प्रकार के भय से मुक्त हो जाता है।”",
+   "en": "We are your servants. Tell us what we should do at your command. One who carries it out with faith is freed from every fear.”"
+  },
+  {
+   "n": 54,
+   "sa": "इत्थं स नागपत्नीभिर्भगवान्समभिष्टुतः ।\nमूर्च्छितं भग्नशिरसं विससर्जाङ्घ्रिकुट्टनैः ॥",
+   "hi": "नाग-पत्नियों ने जब इस प्रकार स्तुति की, तब भगवान ने पैरों की चोट से टूटे सिर वाले मूर्छित कालिय को छोड़ दिया।",
+   "en": "Praised in this way by the serpent's wives, the Lord released Kaliya, who lay senseless, his heads broken by the blows of his feet.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 55,
+   "sa": "प्रतिलब्धेन्द्रियप्राणः कालियः शनकैर्हरिम् ।\nकृच्छ्रात्समुच्छ्वसन्दीनः कृष्णं प्राह कृताञ्जलिः ॥",
+   "hi": "धीरे-धीरे कालिय की इंद्रियाँ और प्राण लौटे। कष्ट से साँस लेता हुआ वह दीन होकर, हाथ जोड़कर हरि कृष्ण से बोला:",
+   "en": "Slowly Kaliya recovered his senses and breath. Breathing with difficulty, wretched, his palms joined, he said to Hari, to Krishna:"
+  },
+  {
+   "n": 56,
+   "sa": "वयं खलाः सहोत्पत्त्या तमसा दीर्घमन्यवः ।\nस्वभावो दुस्त्यजो नाथ लोकानां यदसद्ग्रहः ॥",
+   "hi": "“हम जन्म से ही दुष्ट हैं, तमोगुणी हैं और हमारा क्रोध देर तक रहता है। हे नाथ! लोगों के लिए अपना स्वभाव छोड़ना कठिन है, उसी से असत् का आग्रह होता है।",
+   "en": "“We are wicked from birth, creatures of darkness, slow to let go of anger. Lord, their own nature is hard for beings to give up, and it holds them to what is false.",
+   "speaker_sa": "कालिय उवाच",
+   "speaker_hi": "कालिय ने कहा",
+   "speaker_en": "Kaliya said"
+  },
+  {
+   "n": 57,
+   "sa": "त्वया सृष्टमिदं विश्वं धातर्गुणविसर्जनम् ।\nनानास्वभाववीर्यौजोयोनिबीजाशयाकृति ॥",
+   "hi": "हे विधाता! गुणों के भेद से यह विश्व आपने ही रचा है, जिसमें अनेक स्वभाव, शक्ति, बल, योनि, बीज, वासना और आकार हैं।",
+   "en": "Creator, you made this universe out of the varied gunas, with its many natures, powers and strengths, its many wombs, seeds, dispositions and shapes."
+  },
+  {
+   "n": 58,
+   "sa": "वयं च तत्र भगवन्सर्पा जात्युरुमन्यवः ।\nकथं त्यजामस्त्वन्मायां दुस्त्यजां मोहिताः स्वयम् ॥",
+   "hi": "हे भगवन्! उसमें हम सर्प जाति से ही बहुत क्रोधी हैं। आपकी माया से मोहित हम उस दुस्त्यज माया को स्वयं कैसे छोड़ सकते हैं?",
+   "en": "And in it, Lord, we snakes are by birth full of wrath. Bewildered by your maya, which is so hard to leave, how can we give it up by ourselves?"
+  },
+  {
+   "n": 59,
+   "sa": "भवान्हि कारणं तत्र सर्वज्ञो जगदीश्वरः ।\nअनुग्रहं निग्रहं वा मन्यसे तद्विधेहि नः ॥",
+   "hi": "इसका कारण भी आप ही हैं, सर्वज्ञ जगदीश्वर! अब कृपा या दंड, जो आप उचित समझें, वह कीजिए।”",
+   "en": "You, the all-knowing lord of the world, are the cause of that. Favour or punishment, do to us whatever you think right.”"
+  },
+  {
+   "n": 60,
+   "sa": "इत्याकर्ण्य वचः प्राह भगवान्कार्यमानुषः ।\nनात्र स्थेयं त्वया सर्प समुद्रं याहि मा चिरम् ।\nस्वज्ञात्यपत्यदाराढ्यो गोनृभिर्भुज्यते नदी ॥",
+   "hi": "यह सुनकर, कार्य के लिए मनुष्य बने भगवान ने कहा, “सर्प! तुम्हें यहाँ नहीं रहना चाहिए। अपने कुटुंब, संतान और पत्नियों के साथ तुरंत समुद्र में चले जाओ। इस नदी का उपयोग गायें और मनुष्य करें।",
+   "en": "Hearing this, the Lord, who had become human for a purpose, said: “Serpent, you must not stay here. Go to the ocean at once with your kin, your children and your wives. Let cows and people use this river.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 61,
+   "sa": "य एतत्संस्मरेन्मर्त्यस्तुभ्यं मदनुशासनम् ।\nकीर्तयन्नुभयोः सन्ध्योर्न युष्मद्भयमाप्नुयात् ॥",
+   "hi": "जो मनुष्य तुम्हें दी हुई मेरी इस आज्ञा को दोनों संध्याओं में स्मरण करे और कहे, उसे तुम सर्पों से भय न हो।",
+   "en": "Any mortal who remembers and recites, at dawn and dusk, this command that I have given you should have nothing to fear from your kind."
+  },
+  {
+   "n": 62,
+   "sa": "योऽस्मिन्स्नात्वा मदाक्रीडे देवादींस्तर्पयेज्जलैः ।\nउपोष्य मां स्मरन्नर्चेत्सर्वपापैः प्रमुच्यते ॥",
+   "hi": "जो मेरी क्रीड़ा के इस स्थान में स्नान करके जल से देवताओं आदि का तर्पण करे, उपवास करके मुझे स्मरण करते हुए पूजा करे, वह सब पापों से मुक्त हो जाता है।",
+   "en": "One who bathes in this place where I have played, offers its water to the gods and others, fasts, and worships me with his mind on me, is freed from all sins."
+  },
+  {
+   "n": 63,
+   "sa": "द्वीपं रमणकं हित्वा ह्रदमेतमुपाश्रितः ।\nयद्भयात्स सुपर्णस्त्वां नाद्यान्मत्पादलाञ्छितम् ॥",
+   "hi": "तुम जिस गरुड़ के भय से रमणक द्वीप छोड़कर इस कुंड में आए थे, वह अब तुम्हें नहीं खाएगा, क्योंकि तुम पर मेरे चरणों के चिह्न हैं।”",
+   "en": "You left the island of Ramanaka and sheltered in this pool for fear of Garuda. He will not eat you now, for you bear the marks of my feet.”"
+  },
+  {
+   "n": 64,
+   "sa": "मुक्तो भगवता राजन्कृष्णेनाद्भुतकर्मणा ।\nतं पूजयामास मुदा नागपत्न्यश्च सादरम् ॥",
+   "hi": "हे राजन्! अद्भुत कर्म करने वाले भगवान कृष्ण ने उसे मुक्त कर दिया। तब कालिय और उसकी पत्नियों ने आनंद और आदर से उनकी पूजा की।",
+   "en": "O king, set free by Lord Krishna, whose deeds are wonderful, Kaliya and his wives worshipped him with joy and reverence.",
+   "speaker_sa": "श्रीऋषिरुवाच",
+   "speaker_hi": "ऋषि ने कहा",
+   "speaker_en": "The sage said"
+  },
+  {
+   "n": 65,
+   "sa": "दिव्याम्बरस्रङ्मणिभिः परार्ध्यैरपि भूषणैः ।\nदिव्यगन्धानुलेपैश्च महत्योत्पलमालया ॥",
+   "hi": "दिव्य वस्त्र, माला, मणि, बहुमूल्य आभूषण, दिव्य सुगंध, चंदन और बड़ी कमल-माला से",
+   "en": "With divine robes, garlands and gems, with priceless ornaments, heavenly scents and ointments, and a great garland of lotuses,"
+  },
+  {
+   "n": 66,
+   "sa": "पूजयित्वा जगन्नाथं प्रसाद्य गरुडध्वजम् ।\nततः प्रीतोऽभ्यनुज्ञातः परिक्रम्याभिवन्द्य तम् ॥",
+   "hi": "उन्होंने गरुड़ध्वज जगन्नाथ की पूजा करके उन्हें प्रसन्न किया। फिर आज्ञा पाकर, प्रसन्न होकर, परिक्रमा और प्रणाम करके,",
+   "en": "they worshipped the lord of the world, whose banner bears Garuda, and pleased him. Then, glad and with his leave, Kaliya walked round him, bowed to him,"
+  },
+  {
+   "n": 67,
+   "sa": "सकलत्रसुहृत्पुत्रो द्वीपमब्धेर्जगाम ह ।\nतदैव सामृतजला यमुना निर्विषाभवत् ।\nअनुग्रहाद्भगवतः क्रीडामानुषरूपिणः ॥",
+   "hi": "कालिय अपनी पत्नियों, मित्रों और पुत्रों के साथ समुद्र के द्वीप को चला गया। उसी समय लीला से मनुष्य रूप धारण करने वाले भगवान की कृपा से यमुना विष से मुक्त हो गई और उसका जल अमृत जैसा हो गया।”",
+   "en": "and went with his wives, friends and sons to the island in the sea. At that very moment, by the grace of the Lord who in play had taken human form, the Yamuna was free of poison and her water was like nectar.”"
+  }
+ ]
+}
