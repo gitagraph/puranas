@@ -1,0 +1,385 @@
+{
+ "skandha": 10,
+ "chapter": 54,
+ "title_hi": "रुक्मी की हार और रुक्मिणी विवाह",
+ "title_en": "Rukmi's defeat and Rukmini's marriage",
+ "summary_hi": "यादव पीछा करने वाले राजाओं को हरा देते हैं। रुक्मी अकेला कृष्ण को ललकारता है और हार जाता है। रुक्मिणी की प्रार्थना पर कृष्ण उसे मारते नहीं, पर उसके केश और मूँछें मूँड़कर उसे कुरूप कर देते हैं। बलराम उसे छुड़ाते हैं और रुक्मिणी को समझाते हैं। द्वारका में कृष्ण और रुक्मिणी का विवाह बड़े उत्सव के साथ होता है।",
+ "summary_en": "The Yadavas defeat the kings who give chase. Rukmi challenges Krishna alone and loses. At Rukmini's plea Krishna spares his life, but shaves his hair and moustache to disgrace him. Balarama sets him free and consoles Rukmini. In Dwarka, Krishna and Rukmini are married amid great celebration.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "इति सर्वे सुसंरब्धा वाहानारुह्य दंशिताः ।\nस्वैः स्वैर्बलैः परिक्रान्ता अन्वीयुर्धृतकार्मुकाः ॥",
+   "hi": "यह कहकर क्रोध से भरे सब राजा कवच पहनकर वाहनों पर चढ़े और अपनी-अपनी सेना के साथ धनुष लिए पीछे दौड़े।",
+   "en": "With these words all the kings, in great anger, put on armour, mounted, and went after them, bows in hand, each surrounded by his own troops.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 2,
+   "sa": "तानापतत आलोक्य यादवानीकयूथपाः ।\nतस्थुस्तत्सम्मुखा राजन्विस्फूर्ज्य स्वधनूंषि ते ॥",
+   "hi": "हे राजन्! उन्हें आते देखकर यादव सेना के सेनापति अपने धनुष टंकारकर उनके सामने डट गए।",
+   "en": "O king, when the commanders of the Yadava army saw them coming, they twanged their bows and stood to face them."
+  },
+  {
+   "n": 3,
+   "sa": "अश्वपृष्ठे गजस्कन्धे रथोपस्थेऽस्त्र कोविदाः ।\nमुमुचुः शरवर्षाणि मेघा अद्रिष्वपो यथा ॥",
+   "hi": "घोड़ों की पीठ पर, हाथियों के कंधों पर और रथों में बैठे अस्त्र-कुशल शत्रु ऐसे बाण बरसाने लगे जैसे मेघ पर्वतों पर जल।",
+   "en": "On horseback, on the necks of elephants and in chariots, the skilled enemy archers poured down arrows as clouds pour rain on mountains."
+  },
+  {
+   "n": 4,
+   "sa": "पत्युर्बलं शरासारैश्छन्नं वीक्ष्य सुमध्यमा ।\nसव्रीडमैक्षत्तद्वक्त्रं भयविह्वललोचना ॥",
+   "hi": "पति की सेना को बाणों की वर्षा से ढका देखकर सुंदरी रुक्मिणी ने लजाते हुए, भय से व्याकुल नेत्रों से उनके मुख की ओर देखा।",
+   "en": "Seeing her husband's army covered by showers of arrows, the slender-waisted Rukmini looked shyly at his face, her eyes troubled with fear."
+  },
+  {
+   "n": 5,
+   "sa": "प्रहस्य भगवानाह मा स्म भैर्वामलोचने ।\nविनङ्क्ष्यत्यधुनैवैतत्तावकैः शात्रवं बलम् ॥",
+   "hi": "भगवान ने हँसकर कहा, “हे सुंदर नेत्रों वाली! डरो मत। तुम्हारे ये सैनिक अभी शत्रु की सेना को नष्ट कर देंगे।”",
+   "en": "The Lord laughed and said, “Do not be afraid, lady of the lovely eyes. Your own men will destroy this enemy force at once.”"
+  },
+  {
+   "n": 6,
+   "sa": "तेषां तद्विक्रमं वीरा गदसङ्कर्षणादयः ।\nअमृष्यमाणा नाराचैर्जघ्नुर्हयगजान्रथान् ॥",
+   "hi": "गद, संकर्षण आदि वीर शत्रुओं का वह पराक्रम सह न सके और लोहे के बाणों से घोड़ों, हाथियों और रथों को मारने लगे।",
+   "en": "Gada, Sankarshana and the other heroes would not endure this show of force, and with iron arrows they struck down horses, elephants and chariots."
+  },
+  {
+   "n": 7,
+   "sa": "पेतुः शिरांसि रथिनामश्विनां गजिनां भुवि ।\nसकुण्डलकिरीटानि सोष्णीषाणि च कोटिशः ॥",
+   "hi": "रथ, घोड़े और हाथी पर बैठे योद्धाओं के कुंडल, मुकुट और पगड़ी सहित करोड़ों सिर धरती पर गिरे।",
+   "en": "The heads of men in chariots, on horses and on elephants fell to the ground by the million, with their earrings, crowns and turbans."
+  },
+  {
+   "n": 8,
+   "sa": "हस्ताः सासिगदेष्वासाः करभा ऊरवोऽङ्घ्रयः ।\nअश्वाश्वतरनागोष्ट्रखरमर्त्यशिरांसि च ॥",
+   "hi": "तलवार, गदा और धनुष सहित हाथ, जाँघें और पैर, और घोड़ों, खच्चरों, हाथियों, ऊँटों, गधों और मनुष्यों के सिर गिरे।",
+   "en": "Hands fell with their swords, clubs and bows, and arms, thighs and feet, and the heads of horses, mules, elephants, camels, donkeys and men."
+  },
+  {
+   "n": 9,
+   "sa": "हन्यमानबलानीका वृष्णिभिर्जयकाङ्क्षिभिः ।\nराजानो विमुखा जग्मुर्जरासन्धपुरःसराः ॥",
+   "hi": "विजय चाहने वाले वृष्णियों ने सेनाएँ नष्ट कर दीं तो जरासंध आदि राजा पीठ दिखाकर भाग गए।",
+   "en": "As the Vrishnis, eager for victory, cut down their armies, the kings led by Jarasandha turned and went away."
+  },
+  {
+   "n": 10,
+   "sa": "शिशुपालं समभ्येत्य हृतदारमिवातुरम् ।\nनष्टत्विषं गतोत्साहं शुष्यद्वदनमब्रुवन् ॥",
+   "hi": "वे शिशुपाल के पास गए, जो ऐसे व्याकुल था मानो उसकी पत्नी छीन ली गई हो। उसकी कांति नष्ट हो गई थी, उत्साह चला गया था और मुख सूख रहा था। वे उससे बोले:",
+   "en": "They went to Shishupala, who was as distressed as if his wife had been taken from him. His colour was gone, his spirit broken, his mouth dry. They said to him:"
+  },
+  {
+   "n": 11,
+   "sa": "भो भोः पुरुषशार्दूल दौर्मनस्यमिदं त्यज ।\nन प्रियाप्रिययो राजन्निष्ठा देहिषु दृश्यते ॥",
+   "hi": "“हे पुरुषसिंह! यह उदासी छोड़िए। हे राजन्! देहधारियों के लिए प्रिय और अप्रिय कभी स्थिर नहीं देखे जाते।",
+   "en": "“Tiger among men, give up this gloom. O king, for embodied beings neither what is pleasant nor what is unpleasant is ever seen to last."
+  },
+  {
+   "n": 12,
+   "sa": "यथा दारुमयी योषित्नृत्यते कुहकेच्छया ।\nएवमीश्वरतन्त्रोऽयमीहते सुखदुःखयोः ॥",
+   "hi": "जैसे काठ की पुतली नचाने वाले की इच्छा से नाचती है, वैसे ही ईश्वर के अधीन यह जीव सुख-दुख में चेष्टा करता है।",
+   "en": "As a wooden doll dances at the puppeteer's wish, so a person moves through joy and sorrow under the Lord's control."
+  },
+  {
+   "n": 13,
+   "sa": "शौरेः सप्तदशाहं वै संयुगानि पराजितः ।\nत्रयोविंशतिभिः सैन्यैर्जिग्ये एकमहं परम् ॥",
+   "hi": "मैं तेईस-तेईस सेनाओं के साथ कृष्ण से सत्रह बार युद्ध में हारा, और केवल एक बार, अंतिम युद्ध में, जीता।",
+   "en": "With twenty-three armies I lost seventeen battles to Krishna, and won only one, the last."
+  },
+  {
+   "n": 14,
+   "sa": "तथाप्यहं न शोचामि न प्रहृष्यामि कर्हिचित् ।\nकालेन दैवयुक्तेन जानन्विद्रावितं जगत् ॥",
+   "hi": "फिर भी मैं न कभी शोक करता हूँ, न हर्ष। मैं जानता हूँ कि दैव से जुड़ा काल ही जगत को चलाता है।",
+   "en": "Yet I never grieve and never rejoice, for I know that the world is driven on by time, joined with fate."
+  },
+  {
+   "n": 15,
+   "sa": "अधुनापि वयं सर्वे वीरयूथपयूथपाः ।\nपराजिताः फल्गुतन्त्रैर्यदुभिः कृष्णपालितैः ॥",
+   "hi": "अब भी हम सब, जो वीर सेनापतियों के भी नायक हैं, कृष्ण से रक्षित थोड़े से यादवों से हार गए।",
+   "en": "Now too all of us, leaders of the leaders of heroes, have been beaten by the Yadus with their small force, protected by Krishna."
+  },
+  {
+   "n": 16,
+   "sa": "रिपवो जिग्युरधुना काल आत्मानुसारिणि ।\nतदा वयं विजेष्यामो यदा कालः प्रदक्षिणः ॥",
+   "hi": "इस समय काल शत्रुओं के अनुकूल है, इसलिए वे जीते। जब काल हमारे अनुकूल होगा, तब हम जीतेंगे।”",
+   "en": "Our enemies have won now because time is on their side. When time turns in our favour, we will win.”"
+  },
+  {
+   "n": 17,
+   "sa": "एवं प्रबोधितो मित्रैश्चैद्योऽगात्सानुगः पुरम् ।\nहतशेषाः पुनस्तेऽपि ययुः स्वं स्वं पुरं नृपाः ॥",
+   "hi": "मित्रों के इस प्रकार समझाने पर शिशुपाल अपने साथियों के साथ अपनी नगरी को गया, और मरने से बचे राजा भी अपने-अपने नगर लौट गए।",
+   "en": "Persuaded in this way by his friends, Shishupala went back to his city with his followers, and the kings who had survived went each to his own.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 18,
+   "sa": "रुक्मी तु राक्षसोद्वाहं कृष्णद्विडसहन्स्वसुः ।\nपृष्ठतोऽन्वगमत्कृष्णमक्षौहिण्या वृतो बली ॥",
+   "hi": "पर कृष्ण से द्वेष रखने वाला बलवान रुक्मी अपनी बहन का इस प्रकार हरण सह न सका। वह एक अक्षौहिणी सेना लेकर कृष्ण के पीछे चला।",
+   "en": "But the strong Rukmi, who hated Krishna, could not bear that his sister had been carried off in marriage. With a full army round him he went after Krishna."
+  },
+  {
+   "n": 19,
+   "sa": "रुक्म्यमर्षी सुसंरब्धः शृण्वतां सर्वभूभुजाम् ।\nप्रतिजज्ञे महाबाहुर्दंशितः सशरासनः ॥",
+   "hi": "महाबाहु रुक्मी ने अत्यंत क्रोध में कवच पहना, धनुष लिया और सब राजाओं के सुनते हुए प्रतिज्ञा की:",
+   "en": "Mighty-armed Rukmi, indignant and enraged, in armour and holding his bow, swore in the hearing of all the kings:"
+  },
+  {
+   "n": 20,
+   "sa": "अहत्वा समरे कृष्णमप्रत्यूह्य च रुक्मिणीम् ।\nकुण्डिनं न प्रवेक्ष्यामि सत्यमेतद्ब्रवीमि वः ॥",
+   "hi": "“युद्ध में कृष्ण को मारे बिना और रुक्मिणी को लौटाए बिना मैं कुंडिनपुर में प्रवेश नहीं करूँगा। यह मैं आप सबसे सत्य कहता हूँ।”",
+   "en": "“Unless I kill Krishna in battle and bring Rukmini back, I will not enter Kundina. I tell you this in truth.”"
+  },
+  {
+   "n": 21,
+   "sa": "इत्युक्त्वा रथमारुह्य सारथिं प्राह सत्त्वरः ।\nचोदयाश्वान्यतः कृष्णः तस्य मे संयुगं भवेत् ॥",
+   "hi": "यह कहकर वह रथ पर चढ़ा और सारथी से बोला, “जहाँ कृष्ण है, वहीं शीघ्र घोड़े हाँको। मेरा उससे युद्ध हो।",
+   "en": "With these words he mounted his chariot and told his driver, “Hurry, drive the horses to where Krishna is. I must fight him."
+  },
+  {
+   "n": 22,
+   "sa": "अद्याहं निशितैर्बाणैर्गोपालस्य सुदुर्मतेः ।\nनेष्ये वीर्यमदं येन स्वसा मे प्रसभं हृता ॥",
+   "hi": "आज मैं तीखे बाणों से उस दुर्बुद्धि ग्वाले के पराक्रम का घमंड चूर करूँगा, जो मेरी बहन को बलपूर्वक हर ले गया है।”",
+   "en": "Today with sharp arrows I will take away the pride of that evil-minded cowherd, who carried off my sister by force.”"
+  },
+  {
+   "n": 23,
+   "sa": "विकत्थमानः कुमतिरीश्वरस्याप्रमाणवित् ।\nरथेनैकेन गोविन्दं तिष्ठ तिष्ठेत्यथाह्वयत् ॥",
+   "hi": "ईश्वर की महिमा न जानने वाला वह दुर्बुद्धि डींग मारता हुआ अकेले रथ से गोविंद के पास पहुँचा और ललकारा, “ठहर! ठहर!”",
+   "en": "Boasting foolishly, not knowing the measure of the Lord, he came up with a single chariot and called to Govinda, “Stand! Stand!”"
+  },
+  {
+   "n": 24,
+   "sa": "धनुर्विकृष्य सुदृढं जघ्ने कृष्णं त्रिभिः शरैः ।\nआह चात्र क्षणं तिष्ठ यदूनां कुलपांसन ॥",
+   "hi": "उसने बहुत दृढ़ धनुष खींचकर कृष्ण को तीन बाण मारे और कहा, “अरे यदुकुल के कलंक! यहाँ क्षण भर ठहर!",
+   "en": "He drew his very strong bow, hit Krishna with three arrows, and said, “Stay here a moment, you disgrace to the line of the Yadus!"
+  },
+  {
+   "n": 25,
+   "sa": "यत्र यासि स्वसारं मे मुषित्वा ध्वाङ्क्षवद्धविः ।\nहरिष्येऽद्य मदं मन्द मायिनः कूटयोधिनः ॥",
+   "hi": "यज्ञ की हवि चुराने वाले कौए की तरह मेरी बहन को चुराकर तू कहाँ जाता है? अरे मूर्ख! तू मायावी और कपट से लड़ने वाला है। आज मैं तेरा घमंड उतार दूँगा।",
+   "en": "Where are you going with my stolen sister, like a crow with the sacrificial offering? Fool, trickster, cheating fighter, today I will take away your pride!"
+  },
+  {
+   "n": 26,
+   "sa": "यावन्न मे हतो बाणैः शयीथा मुञ्च दारिकाम् ।\nस्मयन्कृष्णो धनुश्छित्त्वा षड्भिर्विव्याध रुक्मिणम् ॥",
+   "hi": "मेरे बाणों से मरकर सोने से पहले ही इस कन्या को छोड़ दे।” कृष्ण मुस्कुराए, उसका धनुष काट दिया और छह बाणों से रुक्मी को बींधा।",
+   "en": "Let the girl go before my arrows lay you down dead!” Krishna smiled, cut his bow, and pierced Rukmi with six arrows."
+  },
+  {
+   "n": 27,
+   "sa": "अष्टभिश्चतुरो वाहान्द्वाभ्यां सूतं ध्वजं त्रिभिः ।\nस चान्यद्धनुराधाय कृष्णं विव्याध पञ्चभिः ॥",
+   "hi": "आठ बाणों से उसके चारों घोड़े, दो से सारथी और तीन से ध्वजा को मारा। रुक्मी ने दूसरा धनुष लेकर कृष्ण को पाँच बाण मारे।",
+   "en": "He hit the four horses with eight, the driver with two and the flag with three. Rukmi took another bow and struck Krishna with five."
+  },
+  {
+   "n": 28,
+   "sa": "तैस्ताडितः शरौघैस्तु चिच्छेद धनुरच्युतः ।\nपुनरन्यदुपादत्त तदप्यच्छिनदव्ययः ॥",
+   "hi": "उन बाणों से चोट खाकर भी अच्युत ने उसका धनुष काट दिया। उसने फिर दूसरा लिया, अविनाशी कृष्ण ने उसे भी काट डाला।",
+   "en": "Struck by these many arrows, Achyuta cut his bow. Rukmi took up yet another, and the imperishable one cut that too."
+  },
+  {
+   "n": 29,
+   "sa": "परिघं पट्टिशं शूलं चर्मासी शक्तितोमरौ ।\nयद्यदायुधमादत्त तत्सर्वं सोऽच्छिनद्धरिः ॥",
+   "hi": "परिघ, पट्टिश, शूल, ढाल-तलवार, शक्ति और तोमर, जो-जो शस्त्र उसने उठाया, हरि ने वह सब काट दिया।",
+   "en": "Club, spear, trident, shield and sword, lance or javelin, whatever weapon he picked up, Hari cut it to pieces."
+  },
+  {
+   "n": 30,
+   "sa": "ततो रथादवप्लुत्य खड्गपाणिर्जिघांसया ।\nकृष्णमभ्यद्रवत्क्रुद्धः पतङ्ग इव पावकम् ॥",
+   "hi": "तब क्रोधित रुक्मी रथ से कूदा और कृष्ण को मारने के लिए तलवार हाथ में लिए ऐसे दौड़ा जैसे पतंगा आग की ओर।",
+   "en": "Then Rukmi leaped down from his chariot, sword in hand, and ran at Krishna in rage, wanting to kill him, like a moth into the fire."
+  },
+  {
+   "n": 31,
+   "sa": "तस्य चापततः खड्गं तिलशश्चर्म चेषुभिः ।\nछित्त्वासिमाददे तिग्मं रुक्मिणं हन्तुमुद्यतः ॥",
+   "hi": "उसके झपटते ही कृष्ण ने बाणों से उसकी तलवार और ढाल के तिल-तिल टुकड़े कर दिए और अपनी तीखी तलवार लेकर रुक्मी को मारने को तैयार हुए।",
+   "en": "As he attacked, Krishna's arrows broke his sword and shield into tiny pieces. Then Krishna took up his own sharp sword, ready to kill Rukmi."
+  },
+  {
+   "n": 32,
+   "sa": "दृष्ट्वा भ्रातृवधोद्योगं रुक्मिणी भयविह्वला ।\nपतित्वा पादयोर्भर्तुरुवाच करुणं सती ॥",
+   "hi": "भाई को मारने का यह उद्योग देखकर भय से व्याकुल सती रुक्मिणी पति के चरणों में गिर पड़ी और करुण स्वर में बोली:",
+   "en": "Seeing him about to kill her brother, the good Rukmini, wild with fear, fell at her husband's feet and pleaded:"
+  },
+  {
+   "n": 33,
+   "sa": "योगेश्वराप्रमेयात्मन्देवदेव जगत्पते ।\nहन्तुं नार्हसि कल्याण भ्रातरं मे महाभुज ॥",
+   "hi": "“हे योगेश्वर! हे अपार आत्मा! हे देवों के देव! हे जगत्पति! हे कल्याणमय महाबाहु! आपको मेरे भाई को नहीं मारना चाहिए।”",
+   "en": "“Master of yoga, immeasurable one, god of gods, lord of the world! Kind, mighty-armed one, please do not kill my brother.”",
+   "speaker_sa": "श्रीरुक्मिण्युवाच",
+   "speaker_hi": "रुक्मिणी ने कहा",
+   "speaker_en": "Rukmini said"
+  },
+  {
+   "n": 34,
+   "sa": "तया परित्रासविकम्पिताङ्गया शुचावशुष्यन्मुखरुद्धकण्ठया ।\nकातर्यविस्रंसितहेममालया गृहीतपादः करुणो न्यवर्तत ॥",
+   "hi": "उसके अंग भय से काँप रहे थे, शोक से मुख सूख रहा था, गला रुँध गया था और व्याकुलता में सोने की माला खिसक गई थी। उसने चरण पकड़ लिए तो दयालु कृष्ण रुक गए।",
+   "en": "Her limbs shook with terror, her mouth was dry and her throat choked with grief, and in her distress her golden necklace slipped. She clasped his feet, and he, in compassion, stopped.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 35,
+   "sa": "चैलेन बद्ध्वा तमसाधुकारिणं सश्मश्रुकेशं प्रवपन्व्यरूपयत् ।\nतावन्ममर्दुः परसैन्यमद्भुतं यदुप्रवीरा नलिनीं यथा गजाः ॥",
+   "hi": "उन्होंने उस अपराधी को वस्त्र से बाँधा और जगह-जगह उसके केश, दाढ़ी और मूँछ मूँड़कर उसे कुरूप कर दिया। तब तक यदुवीरों ने शत्रु की अद्भुत सेना को ऐसे रौंद डाला जैसे हाथी कमल-वन को।",
+   "en": "He tied up the wrongdoer with a strip of cloth and disfigured him, shaving off his beard and hair in patches. Meanwhile the Yadu heroes crushed the enemy's astonishing army, as elephants crush a bed of lotuses."
+  },
+  {
+   "n": 36,
+   "sa": "कृष्णान्तिकमुपव्रज्य ददृशुस्तत्र रुक्मिणम् ।\nतथाभूतं हतप्रायं दृष्ट्वा सङ्कर्षणो विभुः ।\nविमुच्य बद्धं करुणो भगवान्कृष्णमब्रवीत् ॥",
+   "hi": "वे कृष्ण के पास लौटे तो रुक्मी को वैसी दशा में, अधमरा सा देखा। समर्थ और दयालु भगवान बलराम ने उसके बंधन खोले और कृष्ण से कहा:",
+   "en": "When they came to Krishna they saw Rukmi in that state, all but dead. The mighty Lord Sankarshana took pity, untied him, and said to Krishna:"
+  },
+  {
+   "n": 37,
+   "sa": "असाध्विदं त्वया कृष्ण कृतमस्मज्जुगुप्सितम् ।\nवपनं श्मश्रुकेशानां वैरूप्यं सुहृदो वधः ॥",
+   "hi": "“कृष्ण! तुमने यह अच्छा नहीं किया। यह हमारे लिए निंदनीय है। संबंधी की दाढ़ी, मूँछ और केश मूँड़कर उसे कुरूप करना उसका वध ही है।",
+   "en": "“Krishna, this was not well done, and it brings blame on us. To disfigure a relative by shaving his beard and hair is the same as killing him.”"
+  },
+  {
+   "n": 38,
+   "sa": "मैवास्मान्साध्व्यसूयेथा भ्रातुर्वैरूप्यचिन्तया ।\nसुखदुःखदो न चान्योऽस्ति यतः स्वकृतभुक्पुमान् ॥",
+   "hi": "हे साध्वी! भाई के कुरूप होने की चिंता से हमें दोष मत देना। सुख-दुख देने वाला कोई दूसरा नहीं है। मनुष्य अपने ही किए का फल भोगता है।",
+   "en": "To Rukmini he said, “Good lady, do not think ill of us from worry over your brother's disfigurement. No one else gives us joy or sorrow. A person meets the results of his own acts.”"
+  },
+  {
+   "n": 39,
+   "sa": "बन्धुर्वधार्हदोषोऽपि न बन्धोर्वधमर्हति ।\nत्याज्यः स्वेनैव दोषेण हतः किं हन्यते पुनः ॥",
+   "hi": "वध के योग्य अपराध करने पर भी संबंधी को संबंधी के हाथों नहीं मारना चाहिए, उसे छोड़ देना चाहिए। वह अपने ही अपराध से मर चुका है। मरे हुए को फिर क्या मारना?",
+   "en": "To Krishna: “Even if a relative's offence deserves death, he should not die at the hands of his own kin. He should be let go. His own guilt has killed him already. Why kill the dead again?”"
+  },
+  {
+   "n": 40,
+   "sa": "क्षत्रियाणामयं धर्मः प्रजापतिविनिर्मितः ।\nभ्रातापि भ्रातरं हन्याद्येन घोरतमस्ततः ॥",
+   "hi": "प्रजापति ने क्षत्रियों का धर्म ऐसा बनाया है कि भाई भी भाई को मार सकता है। इसलिए यह बहुत घोर है।",
+   "en": "To Rukmini: “This is the dharma of warriors, laid down by the Prajapati, that even a brother may kill his brother. And so it is most terrible.”"
+  },
+  {
+   "n": 41,
+   "sa": "राज्यस्य भूमेर्वित्तस्य स्त्रियो मानस्य तेजसः ।\nमानिनोऽन्यस्य वा हेतोः श्रीमदान्धाः क्षिपन्ति हि ॥",
+   "hi": "राज्य, भूमि, धन, स्त्री, मान, तेज या किसी और कारण से, लक्ष्मी के मद में अंधे घमंडी लोग दूसरों का तिरस्कार करते हैं।",
+   "en": "To Krishna: “For a kingdom, for land, wealth, a woman, honour, power or some other cause, proud men, blinded by the drunkenness of fortune, insult others.”"
+  },
+  {
+   "n": 42,
+   "sa": "तवेयं विषमा बुद्धिः सर्वभूतेषु दुर्हृदाम् ।\nयन्मन्यसे सदाभद्रं सुहृदां भद्रमज्ञवत् ॥",
+   "hi": "हे देवी! सब प्राणियों से बैर रखने वाले अपने बंधुओं का तुम अज्ञानी की तरह सदा भला ही चाहती हो। तुम्हारी यह बुद्धि सम नहीं है।",
+   "en": "To Rukmini: “Your judgement here is not even. Like one who does not know, you always wish well to your own kin, though they are ill-disposed to all beings."
+  },
+  {
+   "n": 43,
+   "sa": "आत्ममोहो नृणामेव कल्पते देवमायया ।\nसुहृद्दुर्हृदुदासीन इति देहात्ममानिनाम् ॥",
+   "hi": "यह मित्र है, यह शत्रु है, यह उदासीन है, ऐसा आत्मा का मोह भगवान की माया से उन्हीं मनुष्यों को होता है जो देह को ही आत्मा मानते हैं।",
+   "en": "‘This is a friend, this an enemy, this one is neither.’ Such confusion about the self is made by the Lord's maya, in people who take the body to be the self."
+  },
+  {
+   "n": 44,
+   "sa": "एक एव परो ह्यात्मा सर्वेषामपि देहिनाम् ।\nनानेव गृह्यते मूढैर्यथा ज्योतिर्यथा नभः ॥",
+   "hi": "सब देहधारियों का परम आत्मा एक ही है। मूढ़ लोग उसे अनेक समझते हैं, जैसे जल में चंद्रमा या घड़ों में आकाश।",
+   "en": "There is only one supreme self in all embodied beings. The deluded see it as many, as they do a light in its reflections, or the sky in separate spaces."
+  },
+  {
+   "n": 45,
+   "sa": "देह आद्यन्तवानेष द्रव्यप्राणगुणात्मकः ।\nआत्मन्यविद्यया कॢप्तः संसारयति देहिनम् ॥",
+   "hi": "यह देह आदि और अंत वाली है, और पंचभूत, प्राण तथा गुणों से बनी है। अज्ञान से आत्मा में कल्पित होकर यही जीव को जन्म-मरण में घुमाती है।",
+   "en": "This body has a beginning and an end, and is made of matter, breath and the qualities. Imagined upon the self through ignorance, it takes the embodied one through birth after birth."
+  },
+  {
+   "n": 46,
+   "sa": "नात्मनोऽन्येन संयोगो वियोगश्चसतः सति ।\nतद्धेतुत्वात्तत्प्रसिद्धेर्दृग्रूपाभ्यां यथा रवेः ॥",
+   "hi": "हे सती! असत् वस्तु से आत्मा का न संयोग है, न वियोग, क्योंकि वह आत्मा से ही प्रकाशित होती है, जैसे सूर्य से नेत्र और रूप।",
+   "en": "Good lady, the self has no union with anything else, and no parting, for all else is unreal, and has its cause and its light in the self, as sight and form have in the sun."
+  },
+  {
+   "n": 47,
+   "sa": "जन्मादयस्तु देहस्य विक्रिया नात्मनः क्वचित् ।\nकलानामिव नैवेन्दोर्मृतिर्ह्यस्य कुहूरिव ॥",
+   "hi": "जन्म आदि विकार देह के हैं, आत्मा के कभी नहीं, जैसे घटना-बढ़ना कलाओं का है, चंद्रमा का नहीं। देह की मृत्यु को आत्मा की मृत्यु कहना अमावस्या को चंद्रमा का नाश कहने जैसा है।",
+   "en": "Birth and the other changes belong to the body, never to the self, as waxing and waning belong to the phases, not to the moon. Its so-called death is like the night of no moon."
+  },
+  {
+   "n": 48,
+   "sa": "यथा शयान आत्मानं विषयान्फलमेव च ।\nअनुभुङ्क्तेऽप्यसत्यर्थे तथाप्नोत्यबुधो भवम् ॥",
+   "hi": "जैसे सोया हुआ मनुष्य वस्तु न होने पर भी स्वप्न में भोक्ता, भोग और फल का अनुभव करता है, वैसे ही अज्ञानी संसार का।",
+   "en": "As a sleeper experiences himself, objects and their results though none of it is real, so one who is not awake goes through worldly existence."
+  },
+  {
+   "n": 49,
+   "sa": "तस्मादज्ञानजं शोकमात्मशोषविमोहनम् ।\nतत्त्वज्ञानेन निर्हृत्य स्वस्था भव शुचिस्मिते ॥",
+   "hi": "इसलिए, हे पवित्र मुस्कान वाली! अज्ञान से उत्पन्न इस शोक को, जो मन को सुखाता और मोहित करता है, तत्त्वज्ञान से दूर करके स्वस्थ हो जाओ।”",
+   "en": "Therefore, lady of the pure smile, let knowledge of the truth remove this grief, which is born of ignorance and withers and confuses the mind, and be yourself again.”"
+  },
+  {
+   "n": 50,
+   "sa": "एवं भगवता तन्वी रामेण प्रतिबोधिता ।\nवैमनस्यं परित्यज्य मनो बुद्ध्या समादधे ॥",
+   "hi": "भगवान बलराम के इस प्रकार समझाने पर सुकुमारी रुक्मिणी ने मन की उदासी छोड़ दी और बुद्धि से मन को स्थिर किया।",
+   "en": "Brought to understanding in this way by Lord Rama, the slender Rukmini gave up her sadness and steadied her mind with reason.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 51,
+   "sa": "प्राणावशेष उत्सृष्टो द्विड्भिर्हतबलप्रभः ।\nस्मरन्विरूपकरणं वितथात्ममनोरथः ।\nचक्रे भोजकटं नाम निवासाय महत्पुरम् ॥",
+   "hi": "शत्रुओं ने रुक्मी को केवल प्राण शेष रखकर छोड़ा था। उसका बल और तेज नष्ट हो गया था और मनोरथ विफल हुआ था। अपने कुरूप किए जाने को याद करते हुए उसने रहने के लिए भोजकट नामक बड़ा नगर बसाया।",
+   "en": "Rukmi was let go by his enemies with only his life, his strength and splendour destroyed and his hopes in ruins. Remembering how he had been disfigured, he built a great city named Bhojakata to live in."
+  },
+  {
+   "n": 52,
+   "sa": "अहत्वा दुर्मतिं कृष्णमप्रत्यूह्य यवीयसीम् ।\nकुण्डिनं न प्रवेक्ष्यामीत्युक्त्वा तत्रावसद्रुषा ॥",
+   "hi": "“दुर्बुद्धि कृष्ण को मारे बिना और छोटी बहन को लौटाए बिना कुंडिनपुर नहीं जाऊँगा,” यह कह चुका था, इसलिए वह क्रोध में वहीं रहने लगा।",
+   "en": "He had said, “I will not enter Kundina unless I kill the evil Krishna and bring back my younger sister.” So he lived there, in anger."
+  },
+  {
+   "n": 53,
+   "sa": "भगवान्भीष्मकसुतामेवं निर्जित्य भूमिपान् ।\nपुरमानीय विधिवदुपयेमे कुरूद्वह ॥",
+   "hi": "हे कुरुवंशी! इस प्रकार राजाओं को जीतकर भगवान भीष्मक की पुत्री को अपनी नगरी में लाए और विधिपूर्वक उससे विवाह किया।",
+   "en": "O descendant of Kuru, having defeated the kings in this way, the Lord brought Bhishmaka's daughter to his city and married her with the proper rites."
+  },
+  {
+   "n": 54,
+   "sa": "तदा महोत्सवो नॄणां यदुपुर्यां गृहे गृहे ।\nअभूदनन्यभावानां कृष्णे यदुपतौ नृप ॥",
+   "hi": "हे राजन्! तब यदुपति कृष्ण में अनन्य भाव रखने वाले लोगों की उस यदुपुरी में घर-घर बड़ा उत्सव हुआ।",
+   "en": "O king, there was a great festival then in every house in the city of the Yadus, whose people loved only Krishna, their lord."
+  },
+  {
+   "n": 55,
+   "sa": "नरा नार्यश्च मुदिताः प्रमृष्टमणिकुण्डलाः ।\nपारिबर्हमुपाजह्रुर्वरयोश्चित्रवाससोः ॥",
+   "hi": "चमकते मणि-कुंडल पहने स्त्री-पुरुष आनंद से विचित्र वस्त्रों वाले वर-वधू के लिए उपहार लाए।",
+   "en": "Happy men and women, with polished jewelled earrings, brought wedding gifts for the bride and groom in their many-coloured clothes."
+  },
+  {
+   "n": 56,
+   "sa": "सा वृष्णिपुर्युत्तम्भितेन्द्रकेतुभिर्\nविचित्रमाल्याम्बररत्नतोरणैः ।\nबभौ प्रतिद्वार्युपकॢप्तमङ्गलैर्\nआपूर्णकुम्भागुरुधूपदीपकैः ॥",
+   "hi": "ऊँचे उठे इंद्रध्वजों, रंग-बिरंगी मालाओं, वस्त्रों और रत्नों के तोरणों से, और द्वार-द्वार पर रखी मंगल-सामग्री, भरे कलश, अगुरु, धूप और दीपों से वृष्णियों की नगरी शोभित हुई।",
+   "en": "The city of the Vrishnis was beautiful, with tall festive banners and arches of many kinds of garlands, cloth and gems, and at every door auspicious things, full pots, aguru, incense and lamps."
+  },
+  {
+   "n": 57,
+   "sa": "सिक्तमार्गा मदच्युद्भिराहूतप्रेष्ठभूभुजाम् ।\nगजैर्द्वाःसु परामृष्टरम्भापूगोपशोभिता ॥",
+   "hi": "बुलाए गए प्रिय राजाओं के मद बहाते हाथियों से उसके मार्ग सिंच गए, और द्वारों पर लगे केले और सुपारी के वृक्षों से वह सजी थी।",
+   "en": "Its roads were sprinkled by the rut of elephants belonging to the beloved kings who had been invited, and at its gates stood plantain and areca trees."
+  },
+  {
+   "n": 58,
+   "sa": "कुरुसृञ्जयकैकेयविदर्भयदुकुन्तयः ।\nमिथो मुमुदिरे तस्मिन्सम्भ्रमात्परिधावताम् ॥",
+   "hi": "उत्सुकता से इधर-उधर दौड़ते लोगों के बीच कुरु, सृंजय, कैकेय, विदर्भ, यदु और कुंति वंश के लोग आपस में मिलकर आनंदित हुए।",
+   "en": "Among people running here and there in excitement, the Kurus, Srinjayas, Kaikeyas, Vidarbhas, Yadus and Kuntis rejoiced to meet one another."
+  },
+  {
+   "n": 59,
+   "sa": "रुक्मिण्या हरणं श्रुत्वा गीयमानं ततस्ततः ।\nराजानो राजकन्याश्च बभूवुर्भृशविस्मिताः ॥",
+   "hi": "जहाँ-तहाँ गाई जाती रुक्मिणी-हरण की कथा सुनकर राजा और राजकन्याएँ बहुत चकित हुए।",
+   "en": "Kings and the daughters of kings heard the carrying away of Rukmini being sung everywhere, and were filled with wonder."
+  },
+  {
+   "n": 60,
+   "sa": "द्वारकायामभूद्राजन्महामोदः पुरौकसाम् ।\nरुक्मिण्या रमयोपेतं दृष्ट्वा कृष्णं श्रियः पतिम् ॥",
+   "hi": "हे राजन्! लक्ष्मी रूप रुक्मिणी के साथ लक्ष्मीपति कृष्ण को देखकर द्वारका के नगरवासियों को महान आनंद हुआ।",
+   "en": "O king, great was the joy of the people of Dwarka when they saw Krishna, the lord of Shri, united with Rukmini, who was Rama herself."
+  }
+ ]
+}

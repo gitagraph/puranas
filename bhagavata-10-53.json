@@ -1,0 +1,361 @@
+{
+ "skandha": 10,
+ "chapter": 53,
+ "title_hi": "रुक्मिणी हरण",
+ "title_en": "Krishna carries off Rukmini",
+ "summary_hi": "रुक्मिणी का संदेश सुनकर कृष्ण उसी ब्राह्मण के साथ रथ पर एक रात में विदर्भ पहुँचते हैं, और बलराम सेना लेकर पीछे आते हैं। कुंडिनपुर में शिशुपाल से विवाह की तैयारी है। रुक्मिणी चिंता से प्रतीक्षा करती है, फिर अंबिका के मंदिर में पूजा करके बाहर आती है। सब राजाओं के देखते-देखते कृष्ण उसे रथ पर हर ले जाते हैं।",
+ "summary_en": "On hearing Rukmini's message, Krishna drives to Vidarbha in a single night with the brahmin, and Balarama follows with an army. Kundina is preparing for her wedding to Shishupala. Rukmini waits anxiously, then worships at the temple of Ambika. As she comes out, Krishna carries her off in his chariot before the eyes of all the kings.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "वैदर्भ्याः स तु सन्देशं निशम्य यदुनन्दनः ।\nप्रगृह्य पाणिना पाणिं प्रहसन्निदमब्रवीत् ॥",
+   "hi": "विदर्भ-कुमारी का संदेश सुनकर यदुनंदन कृष्ण ने ब्राह्मण का हाथ अपने हाथ में लिया और हँसते हुए यह कहा:",
+   "en": "When he heard the message of the princess of Vidarbha, the joy of the Yadus took the brahmin's hand in his own, smiled, and said:",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 2,
+   "sa": "तथाहमपि तच्चित्तो निद्रां च न लभे निशि ।\nवेदाहं रुक्मिणा द्वेषान्ममोद्वाहो निवारितः ॥",
+   "hi": "“मेरा मन भी वैसे ही उसी में लगा है और रात को मुझे नींद नहीं आती। मैं जानता हूँ कि रुक्मी ने द्वेष के कारण मेरा विवाह रोका है।",
+   "en": "“My mind too is fixed on her, and I cannot sleep at night. I know that Rukmi, out of hatred, has prevented my marriage.",
+   "speaker_sa": "श्रीभगवानुवाच",
+   "speaker_hi": "भगवान ने कहा",
+   "speaker_en": "The Lord said"
+  },
+  {
+   "n": 3,
+   "sa": "तामानयिष्य उन्मथ्य राजन्यापसदान्मृधे ।\nमत्परामनवद्याङ्गीमेधसोऽग्निशिखामिव ॥",
+   "hi": "मैं उन नीच क्षत्रियों को युद्ध में मथकर, मुझे ही चाहने वाली उस निर्दोष सुंदरी को ऐसे ले आऊँगा जैसे लकड़ी से अग्नि की शिखा।”",
+   "en": "I will churn those worthless kings in battle and bring her here, the faultless one who is devoted to me, as fire is drawn from wood.”"
+  },
+  {
+   "n": 4,
+   "sa": "उद्वाहर्क्षं च विज्ञाय रुक्मिण्या मधुसूदनः ।\nरथः संयुज्यतामाशु दारुकेत्याह सारथिम् ॥",
+   "hi": "रुक्मिणी के विवाह का नक्षत्र जानकर मधुसूदन ने सारथी से कहा, “दारुक! शीघ्र रथ जोतो।”",
+   "en": "Madhusudana learned under what star Rukmini's wedding was to be, and said to his charioteer, “Daruka, get the chariot ready at once!”",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 5,
+   "sa": "स चाश्वैः शैब्यसुग्रीवमेघपुष्पबलाहकैः ।\nयुक्तं रथमुपानीय तस्थौ प्राञ्जलिरग्रतः ॥",
+   "hi": "दारुक शैब्य, सुग्रीव, मेघपुष्प और बलाहक नामक घोड़ों से जुता रथ लाकर हाथ जोड़े सामने खड़ा हो गया।",
+   "en": "He brought the chariot, yoked with the horses Shaibya, Sugriva, Meghapushpa and Balahaka, and stood before him with joined palms."
+  },
+  {
+   "n": 6,
+   "sa": "आरुह्य स्यन्दनं शौरिर्द्विजमारोप्य तूर्णगैः ।\nआनर्तादेकरात्रेण विदर्भानगमद्धयैः ॥",
+   "hi": "शौरि रथ पर चढ़े, ब्राह्मण को भी बैठाया, और तेज़ घोड़ों से एक ही रात में आनर्त से विदर्भ पहुँच गए।",
+   "en": "Shauri mounted, helped the brahmin up, and with those swift horses went from Anarta to Vidarbha in a single night."
+  },
+  {
+   "n": 7,
+   "sa": "राजा स कुण्डिनपतिः पुत्रस्नेहवशानुगः ।\nशिशुपालाय स्वां कन्यां दास्यन्कर्माण्यकारयत् ॥",
+   "hi": "कुंडिनपुर के राजा भीष्मक पुत्र के स्नेह के वश में होकर अपनी कन्या शिशुपाल को देने वाले थे और विवाह के काम करवा रहे थे।",
+   "en": "The king of Kundina, ruled by love for his son, was about to give his daughter to Shishupala, and was having the rites prepared."
+  },
+  {
+   "n": 8,
+   "sa": "पुरं सम्मृष्टसंसिक्तमार्गरथ्याचतुष्पथम् ।\nचित्रध्वजपताकाभिस्तोरणैः समलङ्कृतम् ॥",
+   "hi": "नगर के मार्ग, गलियाँ और चौराहे झाड़े और सींचे गए, और उसे रंग-बिरंगी ध्वजाओं, पताकाओं और तोरणों से सजाया गया।",
+   "en": "The city's highways, streets and crossroads were swept and sprinkled, and it was decorated with many-coloured banners, flags and arches."
+  },
+  {
+   "n": 9,
+   "sa": "स्रग्गन्धमाल्याभरणैर्विरजोऽम्बरभूषितैः ।\nजुष्टं स्त्रीपुरुषैः श्रीमद्गृहैरगुरुधूपितैः ॥",
+   "hi": "वहाँ के स्त्री-पुरुष माला, सुगंध, आभूषण और निर्मल वस्त्रों से सजे थे, और सुंदर घर अगुरु की धूप से महक रहे थे।",
+   "en": "It was full of men and women decked in garlands, perfume, ornaments and spotless clothes, and its fine houses were scented with aguru."
+  },
+  {
+   "n": 10,
+   "sa": "पितॄन्देवान्समभ्यर्च्य विप्रांश्च विधिवन्नृप ।\nभोजयित्वा यथान्यायं वाचयामास मङ्गलम् ॥",
+   "hi": "हे राजन्! भीष्मक ने पितरों, देवताओं और ब्राह्मणों की विधिपूर्वक पूजा की, उन्हें यथोचित भोजन कराया और मंगल-पाठ करवाया।",
+   "en": "O king, Bhishmaka duly worshipped the ancestors, the gods and the brahmins, fed them as was right, and had the blessings recited."
+  },
+  {
+   "n": 11,
+   "sa": "सुस्नातां सुदतीं कन्यां कृतकौतुकमङ्गलाम् ।\nआहतांशुकयुग्मेन भूषितां भूषणोत्तमैः ॥",
+   "hi": "सुंदर दाँतों वाली कन्या को अच्छी तरह स्नान कराया गया, मंगल-सूत्र बाँधने की विधि हुई, और नए वस्त्रों के जोड़े तथा उत्तम आभूषणों से सजाया गया।",
+   "en": "The princess with the fine teeth was carefully bathed, the auspicious thread was tied, and she was dressed in a pair of new garments and the best of jewels."
+  },
+  {
+   "n": 12,
+   "sa": "चक्रुः सामर्ग्यजुर्मन्त्रैर्वध्वा रक्षां द्विजोत्तमाः ।\nपुरोहितोऽथर्वविद्वै जुहाव ग्रहशान्तये ॥",
+   "hi": "श्रेष्ठ ब्राह्मणों ने साम, ऋग् और यजुर्वेद के मंत्रों से वधू की रक्षा की, और अथर्ववेद जानने वाले पुरोहित ने ग्रह-शांति के लिए हवन किया।",
+   "en": "The best of brahmins protected the bride with mantras of the Sama, Rig and Yajur Vedas, and a priest learned in the Atharva made offerings to calm the planets."
+  },
+  {
+   "n": 13,
+   "sa": "हिरण्यरूप्य वासांसि तिलांश्च गुडमिश्रितान् ।\nप्रादाद्धेनूश्च विप्रेभ्यो राजा विधिविदां वरः ॥",
+   "hi": "विधि जानने वालों में श्रेष्ठ राजा ने ब्राह्मणों को सोना, चाँदी, वस्त्र, गुड़ मिले तिल और गायें दीं।",
+   "en": "The king, foremost of those who know the rules, gave the brahmins gold, silver, clothes, sesame mixed with jaggery, and cows."
+  },
+  {
+   "n": 14,
+   "sa": "एवं चेदिपती राजा दमघोषः सुताय वै ।\nकारयामास मन्त्रज्ञैः सर्वमभ्युदयोचितम् ॥",
+   "hi": "इसी प्रकार चेदि के राजा दमघोष ने भी मंत्र जानने वालों से अपने पुत्र के अभ्युदय के योग्य सब कर्म करवाए।",
+   "en": "In the same way Damaghosha, king of Chedi, had experts in mantras do for his son everything that was fitting for his good fortune."
+  },
+  {
+   "n": 15,
+   "sa": "मदच्युद्भिर्गजानीकैः स्यन्दनैर्हेममालिभिः ।\nपत्त्यश्वसङ्कुलैः सैन्यैः परीतः कुण्डिनं ययौ ॥",
+   "hi": "मद बहाते हाथियों, सोने की मालाओं वाले रथों, पैदलों और घोड़ों की सेनाओं से घिरा वह कुंडिनपुर पहुँचा।",
+   "en": "He travelled to Kundina with armies of elephants streaming with rut, chariots hung with gold, and crowds of foot soldiers and horses."
+  },
+  {
+   "n": 16,
+   "sa": "तं वै विदर्भाधिपतिः समभ्येत्याभिपूज्य च ।\nनिवेशयामास मुदा कल्पितान्यनिवेशने ॥",
+   "hi": "विदर्भ के राजा ने आगे आकर उसका सत्कार किया और उसे प्रसन्नता से उसके लिए बनवाए निवास में ठहराया।",
+   "en": "The king of Vidarbha came to meet him, honoured him, and gladly settled him in a residence built for the purpose."
+  },
+  {
+   "n": 17,
+   "sa": "तत्र शाल्वो जरासन्धो दन्तवक्रो विदूरथः ।\nआजग्मुश्चैद्यपक्षीयाः पौण्ड्रकाद्याः सहस्रशः ॥",
+   "hi": "वहाँ शाल्व, जरासंध, दंतवक्र, विदूरथ और पौंड्रक आदि शिशुपाल के पक्ष के हज़ारों राजा आए।",
+   "en": "Shalva, Jarasandha, Dantavakra, Viduratha, Paundraka and others of Shishupala's side came there by the thousand."
+  },
+  {
+   "n": 18,
+   "sa": "कृष्णरामद्विषो यत्ताः कन्यां चैद्याय साधितुम् ।\nयद्यागत्य हरेत्कृष्नो रामाद्यैर्यदुभिर्वृतः ॥",
+   "hi": "कृष्ण और बलराम से द्वेष रखने वाले वे शिशुपाल को कन्या दिलाने के लिए तैयार थे। उन्होंने सोचा, “यदि बलराम आदि यादवों के साथ आकर कृष्ण उसे हरेगा,",
+   "en": "Hating Krishna and Rama, they were ready to secure the princess for Shishupala. They had resolved: “If Krishna comes with Rama and the other Yadus and tries to take her,"
+  },
+  {
+   "n": 19,
+   "sa": "योत्स्यामः संहतास्तेन इति निश्चितमानसाः ।\nआजग्मुर्भूभुजः सर्वे समग्रबलवाहनाः ॥",
+   "hi": "तो हम सब मिलकर उससे लड़ेंगे।” मन में यह निश्चय करके सब राजा अपनी पूरी सेना और वाहनों के साथ आए।",
+   "en": "we will join together and fight him.” With their minds made up, all the kings came with their full forces and mounts."
+  },
+  {
+   "n": 20,
+   "sa": "श्रुत्वैतद्भगवान्रामो विपक्षीय नृपोद्यमम् ।\nकृष्णं चैकं गतं हर्तुं कन्यां कलहशङ्कितः ॥",
+   "hi": "शत्रु राजाओं की यह तैयारी और कृष्ण के अकेले कन्या को हरने जाने की बात सुनकर भगवान बलराम को युद्ध की आशंका हुई।",
+   "en": "Lord Rama heard of these preparations by the hostile kings, and that Krishna had gone alone to carry off the princess, and he feared a fight."
+  },
+  {
+   "n": 21,
+   "sa": "बलेन महता सार्धं भ्रातृस्नेहपरिप्लुतः ।\nत्वरितः कुण्डिनं प्रागाद्गजाश्वरथपत्तिभिः ॥",
+   "hi": "भाई के स्नेह से भरकर वे हाथी, घोड़े, रथ और पैदलों की बड़ी सेना लेकर तुरंत कुंडिनपुर चल पड़े।",
+   "en": "Filled with love for his brother, he set out quickly for Kundina with a great force of elephants, horses, chariots and foot soldiers."
+  },
+  {
+   "n": 22,
+   "sa": "भीष्मकन्या वरारोहा काङ्क्षन्त्यागमनं हरेः ।\nप्रत्यापत्तिमपश्यन्ती द्विजस्याचिन्तयत्तदा ॥",
+   "hi": "इधर सुंदरी भीष्मक-कुमारी हरि के आने की बाट जोह रही थी। ब्राह्मण को लौटा न देखकर वह सोचने लगी:",
+   "en": "Meanwhile Bhishmaka's lovely daughter longed for Hari's coming. Not seeing the brahmin return, she thought:"
+  },
+  {
+   "n": 23,
+   "sa": "अहो त्रियामान्तरित उद्वाहो मेऽल्पराधसः ।\nनागच्छत्यरविन्दाक्षो नाहं वेद्म्यत्र कारणम् ।\nसोऽपि नावर्ततेऽद्यापि मत्सन्देशहरो द्विजः ॥",
+   "hi": "“हाय! मुझ अभागिन के विवाह में केवल एक रात बची है। कमलनयन नहीं आए, और मैं कारण नहीं जानती। मेरा संदेश ले जाने वाला ब्राह्मण भी अब तक नहीं लौटा।",
+   "en": "“Alas, only one night is left before the wedding, and I am so unlucky! The lotus-eyed one has not come, and I do not know why. Even the brahmin who took my message has not come back."
+  },
+  {
+   "n": 24,
+   "sa": "अपि मय्यनवद्यात्मा दृष्ट्वा किञ्चिज्जुगुप्सितम् ।\nमत्पाणिग्रहणे नूनं नायाति हि कृतोद्यमः ॥",
+   "hi": "क्या उन निर्दोष प्रभु ने मुझमें कोई निंदनीय बात देखी, कि मेरा हाथ पकड़ने के लिए तैयार होकर भी वे नहीं आ रहे?",
+   "en": "Perhaps he, who is without fault, has seen something in me to dislike, and so does not come to take my hand, though he had made ready to."
+  },
+  {
+   "n": 25,
+   "sa": "दुर्भगाया न मे धाता नानुकूलो महेश्वरः ।\nदेवी वा विमुखी गौरी रुद्राणी गिरिजा सती ॥",
+   "hi": "मुझ अभागिन के अनुकूल न विधाता हैं, न महेश्वर। या फिर रुद्र की पत्नी, गिरिराज की पुत्री सती गौरी देवी मुझसे विमुख हैं।”",
+   "en": "I am unfortunate. The creator is not on my side, nor is the great Lord Shiva. Or perhaps the goddess Gauri has turned from me, Rudra's wife, the mountain's daughter, Sati.”"
+  },
+  {
+   "n": 26,
+   "sa": "एवं चिन्तयती बाला गोविन्दहृतमानसा ।\nन्यमीलयत कालज्ञा नेत्रे चाश्रुकलाकुले ॥",
+   "hi": "गोविंद ने जिसका मन हर लिया था, वह बाला इस प्रकार सोचती रही। अभी समय है, यह जानकर उसने आँसुओं से भरे नेत्र बंद कर लिए।",
+   "en": "So thought the young girl whose heart Govinda had stolen. Knowing that there was still time, she closed her eyes, which were filled with tears."
+  },
+  {
+   "n": 27,
+   "sa": "एवं वध्वाः प्रतीक्षन्त्या गोविन्दागमनं नृप ।\nवाम ऊरुर्भुजो नेत्रमस्फुरन्प्रियभाषिणः ॥",
+   "hi": "हे राजन्! इस प्रकार गोविंद के आने की प्रतीक्षा करती वधू की बाईं जाँघ, भुजा और आँख फड़कने लगी, जो शुभ का संकेत था।",
+   "en": "O king, as the bride waited like this for Govinda, her left thigh, arm and eye trembled, telling of something dear."
+  },
+  {
+   "n": 28,
+   "sa": "अथ कृष्णविनिर्दिष्टः स एव द्विजसत्तमः ।\nअन्तःपुरचरीं देवीं राजपुत्रीं ददर्श ह ॥",
+   "hi": "तभी कृष्ण का भेजा हुआ वही श्रेष्ठ ब्राह्मण आया और उसने अंतःपुर में रहने वाली राजकुमारी को देखा।",
+   "en": "Then that same excellent brahmin, sent by Krishna, came and saw the princess in the inner rooms of the palace."
+  },
+  {
+   "n": 29,
+   "sa": "सा तं प्रहृष्टवदनमव्यग्रात्मगतिं सती ।\nआलक्ष्य लक्षणाभिज्ञा समपृच्छच्छुचिस्मिता ॥",
+   "hi": "उसका प्रसन्न मुख और शांत चाल देखकर, लक्षण पहचानने वाली सती ने पवित्र मुस्कान के साथ उससे पूछा।",
+   "en": "She saw his joyful face and unhurried walk, and, being good at reading signs, she questioned him with a pure smile."
+  },
+  {
+   "n": 30,
+   "sa": "तस्या आवेदयत्प्राप्तं शशंस यदुनन्दनम् ।\nउक्तं च सत्यवचनमात्मोपनयनं प्रति ॥",
+   "hi": "उसने बताया कि यदुनंदन आ गए हैं, और उसे ले जाने के विषय में उनका कहा सत्य वचन सुनाया।",
+   "en": "He told her that the joy of the Yadus had come, and repeated the true promise he had made to take her away."
+  },
+  {
+   "n": 31,
+   "sa": "तमागतं समाज्ञाय वैदर्भी हृष्टमानसा ।\nन पश्यन्ती ब्राह्मणाय प्रियमन्यन्ननाम सा ॥",
+   "hi": "कृष्ण को आया जानकर विदर्भ-कुमारी का मन हर्ष से भर गया। ब्राह्मण को देने योग्य कोई और प्रिय वस्तु न देखकर उसने उसे प्रणाम किया।",
+   "en": "The princess was overjoyed to know that he had come. Seeing nothing else dear enough to give the brahmin, she bowed to him."
+  },
+  {
+   "n": 32,
+   "sa": "प्राप्तौ श्रुत्वा स्वदुहितुरुद्वाहप्रेक्षणोत्सुकौ ।\nअभ्ययात्तूर्यघोषेण रामकृष्णौ समर्हणैः ॥",
+   "hi": "बलराम और कृष्ण मेरी पुत्री का विवाह देखने आए हैं, यह सुनकर भीष्मक बाजों के साथ पूजा की सामग्री लेकर उनके स्वागत को गए।",
+   "en": "Bhishmaka heard that Rama and Krishna had come, eager to see his daughter's wedding, and went out to meet them with music and offerings."
+  },
+  {
+   "n": 33,
+   "sa": "मधुपर्कमुपानीय वासांसि विरजांसि सः ।\nउपायनान्यभीष्टानि विधिवत्समपूजयत् ॥",
+   "hi": "उन्होंने मधुपर्क, निर्मल वस्त्र और मनचाही भेंट देकर विधिपूर्वक उनकी पूजा की।",
+   "en": "He brought them honey and curds, spotless clothes and pleasing gifts, and honoured them with due rites."
+  },
+  {
+   "n": 34,
+   "sa": "तयोर्निवेशनं श्रीमदुपाकल्प्य महामतिः ।\nससैन्ययोः सानुगयोरातिथ्यं विदधे यथा ॥",
+   "hi": "बुद्धिमान राजा ने दोनों के लिए सुंदर निवास की व्यवस्था की और सेना तथा साथियों सहित उनका उचित आतिथ्य किया।",
+   "en": "The wise king arranged a splendid residence for them and gave them, with their troops and followers, the hospitality that was right."
+  },
+  {
+   "n": 35,
+   "sa": "एवं राज्ञां समेतानां यथावीर्यं यथावयः ।\nयथाबलं यथावित्तं सर्वैः कामैः समर्हयत् ॥",
+   "hi": "इसी प्रकार उन्होंने वहाँ आए सब राजाओं का उनके पराक्रम, आयु, बल और धन के अनुसार मनचाही वस्तुओं से सत्कार किया।",
+   "en": "In the same way he honoured all the assembled kings with everything they could wish, according to their valour, age, strength and wealth."
+  },
+  {
+   "n": 36,
+   "sa": "कृष्णमागतमाकर्ण्य विदर्भपुरवासिनः ।\nआगत्य नेत्राञ्जलिभिः पपुस्तन्मुखपङ्कजम् ॥",
+   "hi": "कृष्ण का आना सुनकर विदर्भ के नगरवासी आए और नेत्रों की अंजलि से उनके मुख-कमल का पान करने लगे।",
+   "en": "Hearing that Krishna had come, the people of the city of Vidarbha came and drank in his lotus face with the cupped palms of their eyes."
+  },
+  {
+   "n": 37,
+   "sa": "अस्यैव भार्या भवितुं रुक्मिण्यर्हति नापरा ।\nअसावप्यनवद्यात्मा भैष्म्याः समुचितः पतिः ॥",
+   "hi": "वे कहने लगे, “रुक्मिणी ही इनकी पत्नी होने योग्य है, दूसरी नहीं, और ये निर्दोष पुरुष ही रुक्मिणी के योग्य पति हैं।",
+   "en": "They said, “Rukmini alone deserves to be his wife, and no other. And he, who has no flaw, is the right husband for her."
+  },
+  {
+   "n": 38,
+   "sa": "किञ्चित्सुचरितं यन्नस्तेन तुष्टस्त्रिलोककृत् ।\nअनुगृह्णातु गृह्णातु वैदर्भ्याः पाणिमच्युतः ॥",
+   "hi": "यदि हमने कुछ भी पुण्य किया है, तो तीनों लोकों के रचयिता प्रसन्न होकर कृपा करें, और अच्युत विदर्भ-कुमारी का हाथ पकड़ें।”",
+   "en": "If we have done any good deeds at all, may the maker of the three worlds be pleased with them and grant that Achyuta take the hand of our princess.”"
+  },
+  {
+   "n": 39,
+   "sa": "एवं प्रेमकलाबद्धा वदन्ति स्म पुरौकसः ।\nकन्या चान्तःपुरात्प्रागाद्भटैर्गुप्ताम्बिकालयम् ॥",
+   "hi": "प्रेम से भरे नगरवासी ऐसा कह रहे थे, तभी योद्धाओं से रक्षित कन्या अंतःपुर से अंबिका के मंदिर को चली।",
+   "en": "While the people, moved by love, were saying this, the princess came out of the inner palace, guarded by soldiers, to go to the temple of Ambika."
+  },
+  {
+   "n": 40,
+   "sa": "पद्भ्यां विनिर्ययौ द्रष्टुं भवान्याः पादपल्लवम् ।\nसा चानुध्यायती सम्यङ्मुकुन्दचरणाम्बुजम् ॥",
+   "hi": "वह भवानी के चरण-पल्लव का दर्शन करने पैदल निकली, और मन में मुकुंद के चरण-कमलों का ही ध्यान करती रही।",
+   "en": "She went on foot to see the tender feet of Bhavani, with her thoughts wholly on the lotus feet of Mukunda."
+  },
+  {
+   "n": 41,
+   "sa": "यतवाङ्मातृभिः सार्धं सखीभिः परिवारिता ।\nगुप्ता राजभटैः शूरैः सन्नद्धैरुद्यतायुधैः ।\nमृदङ्गशङ्खपणवास्तूर्यभेर्यश्च जघ्निरे ॥",
+   "hi": "वह मौन थी, माताओं और सखियों से घिरी थी, और कवच पहने, शस्त्र उठाए वीर राजसैनिक उसकी रक्षा कर रहे थे। मृदंग, शंख, पणव, तुरही और भेरी बज रहे थे।",
+   "en": "She kept silence, with her mothers beside her and her friends around her, guarded by the king's brave men in armour with weapons raised. Drums, conches, cymbals and horns were sounded."
+  },
+  {
+   "n": 42,
+   "sa": "नानोपहार बलिभिर्वारमुख्याः सहस्रशः ।\nस्रग्गन्धवस्त्राभरणैर्द्विजपत्न्यः स्वलङ्कृताः ॥",
+   "hi": "तरह-तरह की भेंट और पूजा-सामग्री लिए हज़ारों श्रेष्ठ गणिकाएँ, और माला, चंदन, वस्त्र तथा आभूषणों से सजी ब्राह्मणों की पत्नियाँ साथ थीं।",
+   "en": "With her were thousands of leading courtesans carrying various gifts and offerings, and wives of brahmins, finely adorned, with garlands, sandal, clothes and ornaments."
+  },
+  {
+   "n": 43,
+   "sa": "गायन्त्यश्च स्तुवन्तश्च गायका वाद्यवादकाः ।\nपरिवार्य वधूं जग्मुः सूतमागधवन्दिनः ॥",
+   "hi": "गाने वाले, स्तुति करने वाले, बाजे बजाने वाले और सूत, मागध तथा बंदीजन वधू को घेरकर चल रहे थे।",
+   "en": "Singers and musicians, bards, chroniclers and heralds went along on all sides of the bride, singing and praising."
+  },
+  {
+   "n": 44,
+   "sa": "आसाद्य देवीसदनं धौतपादकराम्बुजा ।\nउपस्पृश्य शुचिः शान्ता प्रविवेशाम्बिकान्तिकम् ॥",
+   "hi": "देवी के मंदिर पहुँचकर उसने अपने कमल जैसे हाथ-पैर धोए, आचमन किया, और पवित्र तथा शांत होकर अंबिका के पास गई।",
+   "en": "At the goddess's temple she washed her lotus feet and hands, sipped water, and, pure and calm, went into Ambika's presence."
+  },
+  {
+   "n": 45,
+   "sa": "तां वै प्रवयसो बालां विधिज्ञा विप्रयोषितः ।\nभवानीं वन्दयां चक्रुर्भवपत्नीं भवान्विताम् ॥",
+   "hi": "विधि जानने वाली ब्राह्मणों की वृद्ध पत्नियों ने उस बाला से शिव सहित उनकी पत्नी भवानी की वंदना करवाई।",
+   "en": "The elderly wives of brahmins, who knew the rites, led the young girl in worship of Bhavani, the wife of Bhava, who stood with her lord."
+  },
+  {
+   "n": 46,
+   "sa": "नमस्ये त्वाम्बिकेऽभीक्ष्णं स्वसन्तानयुतां शिवाम् ।\nभूयात्पतिर्मे भगवान्कृष्णस्तदनुमोदताम् ॥",
+   "hi": "“हे अंबिका! आपकी संतान सहित आप मंगलमयी को मैं बार-बार प्रणाम करती हूँ। भगवान कृष्ण मेरे पति हों, आप इसकी अनुमति दें।”",
+   "en": "“Ambika, again and again I bow to you, the gracious one, and to your children. May Lord Krishna be my husband. Please grant this.”"
+  },
+  {
+   "n": 47,
+   "sa": "अद्भिर्गन्धाक्षतैर्धूपैर्वासःस्रङ्माल्य भूषणैः ।\nनानोपहारबलिभिः प्रदीपावलिभिः पृथक् ॥",
+   "hi": "जल, चंदन, अक्षत, धूप, वस्त्र, माला, आभूषण, अनेक भेंट-सामग्री और दीपों की पंक्तियों से उसने अलग-अलग पूजा की।",
+   "en": "She worshipped with water, sandal, whole grains, incense, clothes, garlands, ornaments, various offerings and rows of lamps, each in turn."
+  },
+  {
+   "n": 48,
+   "sa": "विप्रस्त्रियः पतिमतीस्तथा तैः समपूजयत् ।\nलवणापूपताम्बूलकण्ठसूत्रफलेक्षुभिः ॥",
+   "hi": "वैसे ही सुहागिन ब्राह्मणियों ने भी इन वस्तुओं से, और नमक, पूए, पान, कंठसूत्र, फल और गन्ने से पूजा की।",
+   "en": "The brahmin women whose husbands were living worshipped with the same things, and with salt, cakes, betel, neck threads, fruit and sugar cane."
+  },
+  {
+   "n": 49,
+   "sa": "तस्यै स्त्रियस्ताः प्रददुः शेषां युयुजुराशिषः ।\nताभ्यो देव्यै नमश्चक्रे शेषां च जगृहे वधूः ॥",
+   "hi": "उन स्त्रियों ने उसे प्रसाद और आशीर्वाद दिए। वधू ने उन्हें और देवी को प्रणाम किया और प्रसाद लिया।",
+   "en": "The women gave her what remained of the offerings, and their blessings. The bride bowed to them and to the goddess, and accepted it."
+  },
+  {
+   "n": 50,
+   "sa": "मुनिव्रतमथ त्यक्त्वा निश्चक्रामाम्बिकागृहात् ।\nप्रगृह्य पाणिना भृत्यां रत्नमुद्रोपशोभिना ॥",
+   "hi": "फिर मौन व्रत छोड़कर, रत्नों की अँगूठी से शोभित हाथ से एक दासी का हाथ पकड़े वह अंबिका के मंदिर से बाहर निकली।",
+   "en": "Then she ended her vow of silence and came out of Ambika's temple, holding a maid by the hand, her own hand bright with a jewelled ring."
+  },
+  {
+   "n": 51,
+   "sa": "तां देवमायामिव धीरमोहिनीं सुमध्यमां कुण्डलमण्डिताननाम् ।\nश्यामां नितम्बार्पितरत्नमेखलां व्यञ्जत्स्तनीं कुन्तलशङ्कितेक्षणाम् ॥",
+   "hi": "वह देवमाया जैसी थी, जो धीरों को भी मोह ले। उसकी कमर सुंदर थी, मुख कुंडलों से सजा, कटि पर रत्नों की करधनी, यौवन खिलता हुआ, और केशों के बीच चंचल नेत्र थे।",
+   "en": "She was like the Lord's own maya, which bewilders even the steady. Her waist was graceful, her face adorned with earrings. She was in the first bloom of youth, a jewelled belt on her hips, her eyes darting beneath her curls."
+  },
+  {
+   "n": 52,
+   "sa": "शुचिस्मितां बिम्बफलाधरद्युतिशोणायमानद्विजकुन्दकुड्मलाम् ।\nपदा चलन्तीं कलहंसगामिनीं सिञ्जत्कलानूपुरधामशोभिना ॥",
+   "hi": "उसकी मुस्कान पवित्र थी, और बिंबाफल जैसे अधरों की कांति से कुंद की कली जैसे दाँत लाल झलक रहे थे। झनकती पायल की कांति से शोभित पैरों से वह राजहंस की चाल से चल रही थी।",
+   "en": "Her smile was pure, and her teeth, like jasmine buds, were tinged with the red of her bimba-fruit lips. She walked with the gait of a swan, on feet made lovely by the glow of finely worked, tinkling anklets."
+  },
+  {
+   "n": 53,
+   "sa": "विलोक्य वीरा मुमुहुः समागता यशस्विनस्तत्कृतहृच्छयार्दिताः ।\nयां वीक्ष्य ते नृपतयस्तदुदारहासव्रीडावलोकहृतचेतस उज्झितास्त्राः ॥",
+   "hi": "उसे देखकर वहाँ आए यशस्वी वीर मोहित हो गए और उससे उठी कामना से पीड़ित हुए। उसकी उदार हँसी और लजीली चितवन ने राजाओं का मन हर लिया और उनके अस्त्र हाथ से छूट गए।",
+   "en": "The famous heroes gathered there saw her and were spellbound, tormented by the desire that she stirred. Her generous smile and shy glance stole the kings' hearts, and their weapons dropped from their hands."
+  },
+  {
+   "n": 54,
+   "sa": "पेतुः क्षितौ गजरथाश्वगता विमूढा यात्राच्छलेन हरयेऽर्पयतीं स्वशोभाम् ।\nसैवं शनैश्चलयती चलपद्मकोशौ प्राप्तिं तदा भगवतः प्रसमीक्षमाणा ॥",
+   "hi": "हाथी, रथ और घोड़ों पर बैठे वे मूर्च्छित होकर धरती पर गिर पड़े। यात्रा के बहाने वह अपनी शोभा हरि को ही अर्पित कर रही थी। चलते हुए कमल-कोश जैसे चरणों को धीरे-धीरे बढ़ाती वह भगवान के आने की बाट देख रही थी।",
+   "en": "Senseless, they fell to the ground from elephants, chariots and horses, as she, under cover of the procession, offered her beauty to Hari. Slowly she moved forward the two lotus buds of her feet, looking for the Lord to come."
+  },
+  {
+   "n": 55,
+   "sa": "उत्सार्य वामकरजैरलकानपङ्गैः प्राप्तान्ह्रियैक्षत नृपान्ददृशेऽच्युतं च ।\nतां राजकन्यां रथमारुरक्षतीं जहार कृष्णो द्विषतां समीक्षताम् ॥",
+   "hi": "बाएँ हाथ के नखों से केश हटाकर उसने लजाते हुए तिरछी दृष्टि से आए हुए राजाओं को देखा, और वहीं अच्युत दिखाई दिए। राजकुमारी रथ पर चढ़ने ही वाली थी कि शत्रुओं के देखते-देखते कृष्ण उसे हर ले गए।",
+   "en": "Pushing back her hair with the nails of her left hand, she glanced shyly at the kings who had come, and there she saw Achyuta. As the princess was about to mount her chariot, Krishna carried her away before his enemies' eyes."
+  },
+  {
+   "n": 56,
+   "sa": "रथं समारोप्य सुपर्णलक्षणं राजन्यचक्रं परिभूय माधवः ।\nततो ययौ रामपुरोगमः शनैः शृगालमध्यादिव भागहृद्धरिः ॥",
+   "hi": "उसे गरुड़ के चिह्न वाले रथ पर बैठाकर, राजाओं के घेरे को तुच्छ करके, माधव बलराम आदि के साथ धीरे-धीरे चले गए, जैसे सियारों के बीच से सिंह अपना भाग ले जाए।",
+   "en": "He set her on his chariot with its sign of Garuda, brushed aside the ring of kings, and went slowly away with Balarama and the others, like a lion taking its share from among jackals."
+  },
+  {
+   "n": 57,
+   "sa": "तं मानिनः स्वाभिभवं यशःक्षयं\nपरे जरासन्धमुखा न सेहिरे ।\nअहो धिगस्मान्यश आत्तधन्वनां\nगोपैर्हृतं केशरिणां मृगैरिव ॥",
+   "hi": "जरासंध आदि घमंडी शत्रु अपनी इस हार और यश के नाश को सह न सके। वे बोले, “हाय, हमें धिक्कार है! धनुष हाथ में लिए रहते भी गोप हमारा यश हर ले गए, जैसे हिरण सिंहों का।”",
+   "en": "The proud enemies led by Jarasandha could not bear this defeat and the ruin of their fame. “Shame on us!” they said. “We stood with bows in hand, and cowherds have carried off our honour, as if deer had robbed lions!”"
+  }
+ ]
+}
