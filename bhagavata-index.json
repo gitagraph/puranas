@@ -1304,17 +1304,20 @@
     {
      "n": 42,
      "title_hi": "कुब्जा पर कृपा और धनुष-भंग",
-     "title_en": "Kubja's blessing and the breaking of the bow"
+     "title_en": "Kubja's blessing and the breaking of the bow",
+     "ready": true
     },
     {
      "n": 43,
      "title_hi": "कुवलयापीड वध",
-     "title_en": "The slaying of the elephant Kuvalayapida"
+     "title_en": "The slaying of the elephant Kuvalayapida",
+     "ready": true
     },
     {
      "n": 44,
      "title_hi": "पहलवानों और कंस का वध",
-     "title_en": "The wrestlers and Kansa slain"
+     "title_en": "The wrestlers and Kansa slain",
+     "ready": true
     },
     {
      "n": 45,
@@ -1324,12 +1327,14 @@
     {
      "n": 46,
      "title_hi": "उद्धव की व्रज-यात्रा",
-     "title_en": "Uddhava travels to Vraja"
+     "title_en": "Uddhava travels to Vraja",
+     "ready": true
     },
     {
      "n": 47,
      "title_hi": "उद्धव-गोपी संवाद और भ्रमर गीत",
-     "title_en": "Uddhava and the gopis; the Bee Song"
+     "title_en": "Uddhava and the gopis; the Bee Song",
+     "ready": true
     },
     {
      "n": 48,

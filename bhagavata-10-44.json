@@ -1,0 +1,322 @@
+{
+ "skandha": 10,
+ "chapter": 44,
+ "title_hi": "पहलवानों और कंस का वध",
+ "title_en": "The wrestlers and Kansa slain",
+ "summary_hi": "कृष्ण चाणूर से और बलराम मुष्टिक से लड़ते हैं। नगर की स्त्रियाँ इस असमान युद्ध को अधर्म कहती हैं। दोनों भाई पहलवानों को मार डालते हैं। क्रोधित कंस उन्हें निकालने और नंद, वसुदेव तथा उग्रसेन को दंड देने की आज्ञा देता है। तब कृष्ण मंच पर उछलकर कंस को मार डालते हैं और अपने माता-पिता को बंधन से छुड़ाते हैं।",
+ "summary_en": "Krishna fights Chanura and Balarama fights Mushtika, and the women of the city call the unequal match unjust. The brothers kill the wrestlers. The furious Kansa orders them driven out and Nanda, Vasudeva and Ugrasena punished. Then Krishna leaps onto the platform and kills him, and frees his own parents from their chains.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "एवं चर्चितसङ्कल्पो भगवान्मधुसूदनः ।\nआससादाथ चाणूरं मुष्टिकं रोहिणीसुतः ॥",
+   "hi": "इस प्रकार निश्चय करके भगवान मधुसूदन चाणूर से और रोहिणी के पुत्र बलराम मुष्टिक से भिड़ गए।",
+   "en": "So it was decided. Lord Madhusudana closed with Chanura, and Rohini's son with Mushtika.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 2,
+   "sa": "हस्ताभ्यां हस्तयोर्बद्ध्वा पद्भ्यामेव च पादयोः ।\nविचकर्षतुरन्योन्यं प्रसह्य विजिगीषया ॥",
+   "hi": "जीतने की इच्छा से वे हाथों से हाथ और पैरों से पैर बाँधकर एक-दूसरे को बलपूर्वक खींचने लगे।",
+   "en": "Locking hands with hands and feet with feet, they dragged each other by force, each wanting to win."
+  },
+  {
+   "n": 3,
+   "sa": "अरत्नी द्वे अरत्निभ्यां जानुभ्यां चैव जानुनी ।\nशिरः शीर्ष्णोरसोरस्तावन्योन्यमभिजघ्नतुः ॥",
+   "hi": "वे मुट्ठियों से मुट्ठियाँ, घुटनों से घुटने, सिर से सिर और छाती से छाती टकराने लगे।",
+   "en": "They struck fists against fists, knees against knees, head against head, and chest against chest."
+  },
+  {
+   "n": 4,
+   "sa": "परिभ्रामणविक्षेपपरिरम्भावपातनैः ।\nउत्सर्पणापसर्पणैश्चान्योन्यं प्रत्यरुन्धताम् ॥",
+   "hi": "घुमाना, धकेलना, जकड़ना, गिराना, आगे बढ़ना और पीछे हटना, इन दाँवों से वे एक-दूसरे को रोकने लगे।",
+   "en": "By whirling, shoving, clasping, throwing down, running at and running back, they blocked one another."
+  },
+  {
+   "n": 5,
+   "sa": "उत्थापनैरुन्नयनैश्चालनैः स्थापनैरपि ।\nपरस्परं जिगीषन्तावपचक्रतुरात्मनः ॥",
+   "hi": "उठाना, ऊपर उछालना, दूर हटाना और जकड़कर रोकना, इन दाँवों से जीतने की इच्छा वाले वे एक-दूसरे को चोट पहुँचाने लगे।",
+   "en": "By raising, lifting high, pushing away and pinning down, the fighters hurt even their own bodies in their wish to win."
+  },
+  {
+   "n": 6,
+   "sa": "तद्बलाबलवद्युद्धं समेताः सर्वयोषितः ।\nऊचुः परस्परं राजन्सानुकम्पा वरूथशः ॥",
+   "hi": "हे राजन्! बलवान और निर्बल का यह युद्ध देखकर वहाँ इकट्ठी हुई सब स्त्रियाँ दया से भरकर झुंडों में आपस में कहने लगीं:",
+   "en": "O king, all the women gathered there saw it as a fight of the strong against the weak. Full of pity, they said to one another in groups:"
+  },
+  {
+   "n": 7,
+   "sa": "महानयं बताधर्म एषां राजसभासदाम् ।\nये बलाबलवद्युद्धं राज्ञोऽन्विच्छन्ति पश्यतः ॥",
+   "hi": "“हाय! राजसभा के ये सभासद बड़ा अधर्म कर रहे हैं कि राजा के सामने बलवान और निर्बल का युद्ध देखना चाहते हैं।",
+   "en": "“Alas, what a great wrong is being done by these men of the king's assembly! They want to see a fight between strong and weak, while the king looks on."
+  },
+  {
+   "n": 8,
+   "sa": "क्व वज्रसारसर्वाङ्गौ मल्लौ शैलेन्द्रसन्निभौ ।\nक्व चातिसुकुमाराङ्गौ किशोरौ नाप्तयौवनौ ॥",
+   "hi": "कहाँ वज्र जैसे कठोर अंगों वाले, पर्वत जैसे ये पहलवान, और कहाँ अत्यंत कोमल अंगों वाले ये किशोर, जो अभी युवा भी नहीं हुए!",
+   "en": "Where are these two wrestlers, with limbs hard as the thunderbolt, huge as mountains, and where these two tender-limbed boys, not yet grown to manhood?"
+  },
+  {
+   "n": 9,
+   "sa": "धर्मव्यतिक्रमो ह्यस्य समाजस्य ध्रुवं भवेत् ।\nयत्राधर्मः समुत्तिष्ठेन्न स्थेयं तत्र कर्हिचित् ॥",
+   "hi": "इस सभा में अवश्य धर्म का उल्लंघन हो रहा है। जहाँ अधर्म उठ खड़ा हो, वहाँ कभी नहीं ठहरना चाहिए।",
+   "en": "Surely this gathering is breaking dharma. One should never stay in a place where wrong rises up."
+  },
+  {
+   "n": 10,
+   "sa": "न सभां प्रविशेत्प्राज्ञः सभ्यदोषाननुस्मरन् ।\nअब्रुवन्विब्रुवन्नज्ञो नरः किल्बिषमश्नुते ॥",
+   "hi": "सभासदों के दोष जानकर बुद्धिमान को ऐसी सभा में जाना ही नहीं चाहिए। जो वहाँ चुप रहे, उलटा कहे या अनजान बने, वह पाप का भागी होता है।",
+   "en": "A wise person, mindful of the faults of those who sit there, should not enter such an assembly. One who stays silent, speaks falsely or pleads ignorance shares the guilt."
+  },
+  {
+   "n": 11,
+   "sa": "वल्गतः शत्रुमभितः कृष्णस्य वदनाम्बुजम् ।\nवीक्ष्यतां श्रमवार्युप्तं पद्मकोशमिवाम्बुभिः ॥",
+   "hi": "शत्रु के चारों ओर घूमते कृष्ण का मुख-कमल देखो। वह परिश्रम के पसीने से ऐसा भरा है जैसे जल की बूँदों से कमल का कोश।",
+   "en": "Look at Krishna's lotus face as he darts around his enemy. It is covered with the sweat of effort, like the heart of a lotus with drops of water."
+  },
+  {
+   "n": 12,
+   "sa": "किं न पश्यत रामस्य मुखमाताम्रलोचनम् ।\nमुष्टिकं प्रति सामर्षं हाससंरम्भशोभितम् ॥",
+   "hi": "क्या तुम बलराम का मुख नहीं देखतीं? मुष्टिक पर क्रोध से उनकी आँखें लाल हैं, और हँसी तथा आवेश से वह मुख शोभित है।",
+   "en": "Do you not see Rama's face, its eyes reddened with anger at Mushtika, made lovely by his laughter and his ardour?"
+  },
+  {
+   "n": 13,
+   "sa": "पुण्या बत व्रजभुवो यदयं नृलिङ्ग\nगूढः पुराणपुरुषो वनचित्रमाल्यः ।\nगाः पालयन्सहबलः क्वणयंश्च वेणुं\nविक्रीडयाञ्चति गिरित्ररमार्चिताङ्घ्रिः ॥",
+   "hi": "धन्य है व्रज की भूमि! वहाँ मनुष्य रूप में छिपे ये पुराण पुरुष, जिनके चरणों की पूजा शिव और लक्ष्मी करते हैं, वन के रंग-बिरंगे फूलों की माला पहने, बलराम के साथ गायें चराते और बाँसुरी बजाते हुए खेलते फिरते हैं।",
+   "en": "How blessed is the land of Vraja! There this ancient Person, hidden under human signs, whose feet Shiva and Lakshmi worship, roams at play in garlands of many forest flowers, tending the cows with Bala and sounding his flute."
+  },
+  {
+   "n": 14,
+   "sa": "गोप्यस्तपः किमचरन्यदमुष्य रूपं\nलावण्यसारमसमोर्ध्वमनन्यसिद्धम् ।\nदृग्भिः पिबन्त्यनुसवाभिनवं दुरापम्\nएकान्तधाम यशसः श्रिय ऐश्वरस्य ॥",
+   "hi": "गोपियों ने कौन सा तप किया था कि वे अपने नेत्रों से इनका वह रूप पीती हैं, जो सुंदरता का सार है, जिसके समान या जिससे बढ़कर कुछ नहीं, जो स्वयंसिद्ध, क्षण-क्षण नया, दुर्लभ, और यश, लक्ष्मी तथा ऐश्वर्य का एकमात्र धाम है?",
+   "en": "What penance did the gopis do, that with their eyes they drink his form? It is the essence of beauty, with no equal and nothing above it, perfect in itself, new at every moment, hard to reach, the one home of glory, splendour and power."
+  },
+  {
+   "n": 15,
+   "sa": "या दोहनेऽवहनने मथनोपलेप प्रेङ्खेङ्खनार्भरुदितोक्षणमार्जनादौ ।\nगायन्ति चैनमनुरक्तधियोऽश्रुकण्ठ्यो धन्या व्रजस्त्रिय उरुक्रमचित्तयानाः ॥",
+   "hi": "दुहते, कूटते, मथते, लीपते, झूला झुलाते, रोते बालकों को चुप कराते, जल छिड़कते और झाड़ते समय प्रेम से भरे मन और आँसुओं से रुँधे कंठ से जो इन्हें गाती हैं, वे व्रज की स्त्रियाँ धन्य हैं। कृष्ण में लगे मन से ही उन्हें सब मिल जाता है।",
+   "en": "Blessed are the women of Vraja! Milking, threshing, churning, smearing floors, rocking swings, soothing crying babies, sprinkling and sweeping, they sing of him with loving minds and throats choked with tears. Their thought of Urukrama carries them everywhere."
+  },
+  {
+   "n": 16,
+   "sa": "प्रातर्व्रजाद्व्रजत आविशतश्च सायं\nगोभिः समं क्वणयतोऽस्य निशम्य वेणुम् ।\nनिर्गम्य तूर्णमबलाः पथि भूरिपुण्याः\nपश्यन्ति सस्मितमुखं सदयावलोकम् ॥",
+   "hi": "सवेरे गायों के साथ व्रज से निकलते और साँझ को लौटते कृष्ण की बाँसुरी सुनकर, बहुत पुण्य वाली वे स्त्रियाँ झट घर से निकलकर मार्ग में दया भरी चितवन वाला उनका मुस्कुराता मुख देखती हैं।”",
+   "en": "When they hear him play his flute as he leaves Vraja with the cows at dawn and comes back at evening, those women of great merit hurry out and see on the road his smiling face with its kindly glance.”"
+  },
+  {
+   "n": 17,
+   "sa": "एवं प्रभाषमाणासु स्त्रीषु योगेश्वरो हरिः ।\nशत्रुं हन्तुं मनश्चक्रे भगवान्भरतर्षभ ॥",
+   "hi": "हे भरतश्रेष्ठ! स्त्रियाँ इस प्रकार बातें कर रही थीं कि योगेश्वर भगवान हरि ने शत्रु को मारने का निश्चय किया।",
+   "en": "Best of the Bharatas, while the women were speaking like this, Lord Hari, master of yoga, made up his mind to kill his enemy."
+  },
+  {
+   "n": 18,
+   "sa": "सभयाः स्त्रीगिरः श्रुत्वा पुत्रस्नेहशुचातुरौ ।\nपितरावन्वतप्येतां पुत्रयोरबुधौ बलम् ॥",
+   "hi": "स्त्रियों की भय भरी बातें सुनकर, अपने पुत्रों का बल न जानने वाले माता-पिता पुत्र-स्नेह और शोक से व्याकुल होकर जलने लगे।",
+   "en": "Hearing the women's fearful words, his parents, who did not know their sons' strength, burned with grief, sick with love for them."
+  },
+  {
+   "n": 19,
+   "sa": "तैस्तैर्नियुद्धविधिभिर्विविधैरच्युतेतरौ ।\nयुयुधाते यथान्योन्यं तथैव बलमुष्टिकौ ॥",
+   "hi": "कुश्ती के तरह-तरह के दाँवों से जैसे अच्युत और चाणूर लड़ रहे थे, वैसे ही बलराम और मुष्टिक भी।",
+   "en": "As Achyuta and his opponent fought with all the different moves of wrestling, so too did Bala and Mushtika."
+  },
+  {
+   "n": 20,
+   "sa": "भगवद्गात्रनिष्पातैर्वज्रनीष्पेषनिष्ठुरैः ।\nचाणूरो भज्यमानाङ्गो मुहुर्ग्लानिमवाप ह ॥",
+   "hi": "भगवान के अंगों की वज्र जैसी कठोर चोटों से चाणूर का शरीर टूटने लगा और वह बार-बार शिथिल होने लगा।",
+   "en": "Under the blows of the Lord's limbs, hard as crashing thunderbolts, Chanura's body was breaking, and he grew weaker and weaker."
+  },
+  {
+   "n": 21,
+   "sa": "स श्येनवेग उत्पत्य मुष्टीकृत्य करावुभौ ।\nभगवन्तं वासुदेवं क्रुद्धो वक्षस्यबाधत ॥",
+   "hi": "बाज के वेग से उछलकर उसने क्रोध में दोनों हाथों की मुट्ठियाँ बाँधीं और भगवान वासुदेव की छाती पर मारीं।",
+   "en": "In fury he sprang with the speed of a hawk, clenched both hands into fists, and struck Lord Vasudeva on the chest."
+  },
+  {
+   "n": 22,
+   "sa": "नाचलत्तत्प्रहारेण मालाहत इव द्विपः ।\nबाह्वोर्निगृह्य चाणूरं बहुशो भ्रामयन्हरिः ॥",
+   "hi": "उस प्रहार से हरि वैसे ही नहीं हिले जैसे फूलों की माला से मारा हाथी। उन्होंने चाणूर को भुजाओं से पकड़कर बहुत बार घुमाया",
+   "en": "Hari was no more moved by the blow than an elephant struck with a garland. He seized Chanura by the arms, whirled him round many times,"
+  },
+  {
+   "n": 23,
+   "sa": "भूपृष्ठे पोथयामास तरसा क्षीण जीवितम् ।\nविस्रस्ताकल्पकेशस्रगिन्द्रध्वज इवापतत् ॥",
+   "hi": "और वेग से धरती पर दे मारा। उसके प्राण निकल गए, और वस्त्र, केश और माला बिखर गए। वह इंद्रध्वज की तरह गिर पड़ा।",
+   "en": "and hurled him to the ground with great force. His life gone, his clothes, hair and garland scattered, he fell like Indra's banner-pole."
+  },
+  {
+   "n": 24,
+   "sa": "तथैव मुष्टिकः पूर्वं स्वमुष्ट्याभिहतेन वै ।\nबलभद्रेण बलिना तलेनाभिहतो भृशम् ॥",
+   "hi": "इसी प्रकार मुष्टिक ने पहले बलराम को मुट्ठी से मारा, तो बलवान बलभद्र ने उसे हथेली से ज़ोर का तमाचा मारा।",
+   "en": "In the same way Mushtika first struck Balabhadra with his fist, and was hit hard by the mighty one with the palm of his hand."
+  },
+  {
+   "n": 25,
+   "sa": "प्रवेपितः स रुधिरमुद्वमन्मुखतोऽर्दितः ।\nव्यसुः पपातोर्व्युपस्थे वाताहत इवाङ्घ्रिपः ॥",
+   "hi": "वह काँपता हुआ, पीड़ा से मुख से रक्त उगलता, प्राणहीन होकर धरती पर ऐसे गिरा जैसे आँधी से उखड़ा वृक्ष।",
+   "en": "Shaking, in pain, vomiting blood, he fell lifeless to the earth like a tree struck down by the wind."
+  },
+  {
+   "n": 26,
+   "sa": "ततः कूटमनुप्राप्तं रामः प्रहरतां वरः ।\nअवधील्लीलया राजन्सावज्ञं वाममुष्टिना ॥",
+   "hi": "हे राजन्! फिर सामने आए कूट को, प्रहार करने वालों में श्रेष्ठ बलराम ने खेल-खेल में, तुच्छ समझते हुए, बाईं मुट्ठी से मार डाला।",
+   "en": "O king, next came Kuta, and Rama, the best of fighters, killed him in play, carelessly, with his left fist."
+  },
+  {
+   "n": 27,
+   "sa": "तर्ह्येव हि शलः कृष्णप्रपदाहतशीर्षकः ।\nद्विधा विदीर्णस्तोशलक उभावपि निपेततुः ॥",
+   "hi": "उसी समय कृष्ण ने पैर की नोक से शल का सिर तोड़ा और तोशल को दो टुकड़ों में चीर दिया। दोनों गिर पड़े।",
+   "en": "At that same moment Krishna broke Shala's head with his toes and tore Toshala in two, and both of them fell."
+  },
+  {
+   "n": 28,
+   "sa": "चाणूरे मुष्टिके कूटे शले तोशलके हते ।\nशेषाः प्रदुद्रुवुर्मल्लाः सर्वे प्राणपरीप्सवः ॥",
+   "hi": "चाणूर, मुष्टिक, कूट, शल और तोशल के मारे जाने पर शेष सब पहलवान प्राण बचाने के लिए भाग गए।",
+   "en": "When Chanura, Mushtika, Kuta, Shala and Toshala were dead, the rest of the wrestlers all fled, wanting to save their lives."
+  },
+  {
+   "n": 29,
+   "sa": "गोपान्वयस्यानाकृष्य तैः संसृज्य विजह्रतुः ।\nवाद्यमानेषु तूर्येषु वल्गन्तौ रुतनूपुरौ ॥",
+   "hi": "तब दोनों भाई अपने साथी गोपों को खींचकर उनके साथ खेलने और नाचने लगे। बाजे बज रहे थे और उनकी पायलें झनक रही थीं।",
+   "en": "Then the two brothers pulled in their cowherd friends and danced and played with them, while the instruments sounded and their anklets rang."
+  },
+  {
+   "n": 30,
+   "sa": "जनाः प्रजहृषुः सर्वे कर्मणा रामकृष्णयोः ।\nऋते कंसं विप्रमुख्याः साधवः साधु साध्विति ॥",
+   "hi": "कंस को छोड़कर सब लोग बलराम और कृष्ण के इस कर्म से आनंदित हुए। श्रेष्ठ ब्राह्मण और सज्जन “साधु! साधु!” कहने लगे।",
+   "en": "Everyone except Kansa rejoiced at what Rama and Krishna had done. The leading brahmins and the good people cried, “Well done, well done!”"
+  },
+  {
+   "n": 31,
+   "sa": "हतेषु मल्लवर्येषु विद्रुतेषु च भोजराट् ।\nन्यवारयत्स्वतूर्याणि वाक्यं चेदमुवाच ह ॥",
+   "hi": "जब श्रेष्ठ पहलवान मारे गए और बाकी भाग गए, तब भोजराज कंस ने अपने बाजे बंद कराए और यह कहा:",
+   "en": "When his best wrestlers were dead or had fled, the king of the Bhojas stopped his own music and said:"
+  },
+  {
+   "n": 32,
+   "sa": "निःसारयत दुर्वृत्तौ वसुदेवात्मजौ पुरात् ।\nधनं हरत गोपानां नन्दं बध्नीत दुर्मतिम् ॥",
+   "hi": "“वसुदेव के इन दोनों दुराचारी पुत्रों को नगर से निकाल दो। गोपों का धन छीन लो और दुर्बुद्धि नंद को बाँध लो।",
+   "en": "“Drive the two badly behaved sons of Vasudeva out of the city! Seize the wealth of the cowherds, and tie up that fool Nanda."
+  },
+  {
+   "n": 33,
+   "sa": "वसुदेवस्तु दुर्मेधा हन्यतामाश्वसत्तमः ।\nउग्रसेनः पिता चापि सानुगः परपक्षगः ॥",
+   "hi": "दुष्ट बुद्धि वाले नीच वसुदेव को तुरंत मार डालो, और शत्रु का पक्ष लेने वाले मेरे पिता उग्रसेन को भी उसके साथियों सहित।”",
+   "en": "Kill at once Vasudeva, that evil-minded wretch, and my father Ugrasena too, with his followers, for he sides with our enemies.”"
+  },
+  {
+   "n": 34,
+   "sa": "एवं विकत्थमाने वै कंसे प्रकुपितोऽव्ययः ।\nलघिम्नोत्पत्य तरसा मञ्चमुत्तुङ्गमारुहत् ॥",
+   "hi": "कंस इस प्रकार बढ़-चढ़कर बोल ही रहा था कि अविनाशी कृष्ण क्रोधित होकर फुर्ती से उछले और उस ऊँचे मंच पर चढ़ गए।",
+   "en": "While Kansa was still ranting, the imperishable Krishna, in anger, sprang up lightly and swiftly and mounted the high platform."
+  },
+  {
+   "n": 35,
+   "sa": "तमाविशन्तमालोक्य मृत्युमात्मन आसनात् ।\nमनस्वी सहसोत्थाय जगृहे सोऽसिचर्मणी ॥",
+   "hi": "अपनी मृत्यु को सामने आया देखकर साहसी कंस झट आसन से उठा और उसने तलवार और ढाल उठा ली।",
+   "en": "Seeing his own death come before him, the bold Kansa rose quickly from his seat and took up his sword and shield."
+  },
+  {
+   "n": 36,
+   "sa": "तं खड्गपाणिं विचरन्तमाशु श्येनं यथा दक्षिणसव्यमम्बरे ।\nसमग्रहीद्दुर्विषहोग्रतेजा यथोरगं तार्क्ष्यसुतः प्रसह्य ॥",
+   "hi": "हाथ में तलवार लिए वह बाज की तरह आकाश में दाएँ-बाएँ पैंतरे बदलने लगा। असह्य और उग्र तेज वाले कृष्ण ने उसे बलपूर्वक ऐसे पकड़ लिया जैसे गरुड़ सर्प को।",
+   "en": "Sword in hand, he moved swiftly left and right like a hawk in the sky. But Krishna, whose fierce power none can withstand, seized him by force, as Tarkshya's son seizes a snake."
+  },
+  {
+   "n": 37,
+   "sa": "प्रगृह्य केशेषु चलत्किरीटं निपात्य रङ्गोपरि तुङ्गमञ्चात् ।\nतस्योपरिष्टात्स्वयमब्जनाभः पपात विश्वाश्रय आत्मतन्त्रः ॥",
+   "hi": "उसके केश पकड़ते ही मुकुट खिसक गया। कृष्ण ने उसे ऊँचे मंच से रंगभूमि में पटका, और सारे विश्व के आश्रय, स्वतंत्र पद्मनाभ स्वयं उसके ऊपर कूद पड़े।",
+   "en": "He seized him by the hair, his crown slipping, and threw him from the high platform into the arena. Then the lotus-naveled one, support of the universe and dependent on none, leaped down upon him."
+  },
+  {
+   "n": 38,
+   "sa": "तं सम्परेतं विचकर्ष भूमौ हरिर्यथेभं जगतो विपश्यतः ।\nहा हेति शब्दः सुमहांस्तदाभूदुदीरितः सर्वजनैर्नरेन्द्र ॥",
+   "hi": "सब लोगों के देखते-देखते कृष्ण ने मरे हुए कंस को धरती पर ऐसे घसीटा जैसे सिंह हाथी को। हे राजन्! तब सब लोगों के मुख से “हाय! हाय!” की बड़ी ध्वनि उठी।",
+   "en": "As all the world watched, he dragged the dead man along the ground, as a lion drags an elephant. O king, a great cry of “Alas, alas!” went up then from all the people."
+  },
+  {
+   "n": 39,
+   "sa": "स नित्यदोद्विग्नधिया तमीश्वरं पिबन्नदन्वा विचरन्स्वपन्श्वसन् ।\nददर्श चक्रायुधमग्रतो यतस्तदेव रूपं दुरवापमाप ॥",
+   "hi": "कंस सदा भयभीत मन से पीते, खाते, चलते, सोते और साँस लेते हुए चक्रधारी भगवान को ही अपने सामने देखता था। इसलिए उसे वही रूप प्राप्त हुआ जो पाना कठिन है।",
+   "en": "Always, in dread, while drinking, eating, walking, sleeping and breathing, Kansa had seen before him the Lord with the discus in his hand. And so he attained that very form, so hard to reach."
+  },
+  {
+   "n": 40,
+   "sa": "तस्यानुजा भ्रातरोऽष्टौ कङ्कन्यग्रोधकादयः ।\nअभ्यधावन्नतिक्रुद्धा भ्रातुर्निर्वेशकारिणः ॥",
+   "hi": "कंक, न्यग्रोधक आदि उसके आठ छोटे भाई भाई का बदला लेने के लिए अत्यंत क्रोधित होकर दौड़े।",
+   "en": "His eight younger brothers, Kanka, Nyagrodhaka and the rest, rushed forward in a great rage to avenge him."
+  },
+  {
+   "n": 41,
+   "sa": "तथातिरभसांस्तांस्तु संयत्तान्रोहिणीसुतः ।\nअहन्परिघमुद्यम्य पशूनिव मृगाधिपः ॥",
+   "hi": "वेग से आते हुए उन सबको रोहिणी के पुत्र बलराम ने परिघ उठाकर ऐसे मार डाला जैसे सिंह पशुओं को।",
+   "en": "As they came on, armed and at full speed, Rohini's son lifted a club and killed them, as the king of beasts kills cattle."
+  },
+  {
+   "n": 42,
+   "sa": "नेदुर्दुन्दुभयो व्योम्नि ब्रह्मेशाद्या विभूतयः ।\nपुष्पैः किरन्तस्तं प्रीताः शशंसुर्ननृतुः स्त्रियः ॥",
+   "hi": "आकाश में दुंदुभियाँ बज उठीं। ब्रह्मा, शिव आदि भगवान की विभूतियाँ प्रसन्न होकर फूल बरसाने और स्तुति करने लगीं, और देवांगनाएँ नाचने लगीं।",
+   "en": "Kettledrums sounded in the sky. Brahma, Shiva and the other powers of the Lord, delighted, showered him with flowers and praised him, and their wives danced."
+  },
+  {
+   "n": 43,
+   "sa": "तेषां स्त्रियो महाराज सुहृन्मरणदुःखिताः ।\nतत्राभीयुर्विनिघ्नन्त्यः शीर्षाण्यश्रुविलोचनाः ॥",
+   "hi": "हे महाराज! अपने प्रियजनों की मृत्यु से दुखी उनकी स्त्रियाँ सिर पीटती और आँसू बहाती हुई वहाँ आईं।",
+   "en": "Great king, the wives of the dead men, grieving for those they loved, came there beating their heads, their eyes full of tears."
+  },
+  {
+   "n": 44,
+   "sa": "शयानान्वीरशयायां पतीनालिङ्ग्य शोचतीः ।\nविलेपुः सुस्वरं नार्यो विसृजन्त्यो मुहुः शुचः ॥",
+   "hi": "वीरों की शय्या पर पड़े पतियों को गले लगाकर, बार-बार आँसू बहाती वे स्त्रियाँ ऊँचे स्वर में विलाप करने लगीं।",
+   "en": "Embracing their husbands, who lay on the bed of heroes, the sorrowing women wept aloud, shedding tears again and again:"
+  },
+  {
+   "n": 45,
+   "sa": "हा नाथ प्रिय धर्मज्ञ करुणानाथवत्सल ।\nत्वया हतेन निहता वयं ते सगृहप्रजाः ॥",
+   "hi": "“हा नाथ! हा प्रिय! हे धर्म के ज्ञाता! हे दयालु! हे अनाथों पर स्नेह करने वाले! तुम्हारे मारे जाने से घर और संतान सहित हम भी मारी गईं।",
+   "en": "“O lord, dear one, knower of dharma, so kind, who loved those with no protector! With your death we too are slain, along with our homes and our children."
+  },
+  {
+   "n": 46,
+   "sa": "त्वया विरहिता पत्या पुरीयं पुरुषर्षभ ।\nन शोभते वयमिव निवृत्तोत्सवमङ्गला ॥",
+   "hi": "हे पुरुषश्रेष्ठ! तुम जैसे स्वामी के बिना यह नगरी हमारी ही तरह शोभाहीन है। इसके उत्सव और मंगल समाप्त हो गए।",
+   "en": "Best of men, bereft of you, its master, this city has lost its beauty, as we have. Its festivals and its joys are over."
+  },
+  {
+   "n": 47,
+   "sa": "अनागसां त्वं भूतानां कृतवान्द्रोहमुल्बणम् ।\nतेनेमां भो दशां नीतो भूतध्रुक्को लभेत शम् ॥",
+   "hi": "हे स्वामी! तुमने निरपराध प्राणियों से घोर द्रोह किया, इसीलिए तुम इस दशा को पहुँचे। प्राणियों से द्रोह करने वाला कौन शांति पा सकता है?",
+   "en": "You did terrible harm to beings who had done no wrong, and that has brought you to this state. Who that harms living beings could find peace?"
+  },
+  {
+   "n": 48,
+   "sa": "सर्वेषामिह भूतानामेष हि प्रभवाप्ययः ।\nगोप्ता च तदवध्यायी न क्वचित्सुखमेधते ॥",
+   "hi": "ये कृष्ण ही यहाँ सब प्राणियों की उत्पत्ति, अंत और रक्षा करने वाले हैं। जो इनका अनादर करता है, वह कहीं सुख से नहीं फलता।”",
+   "en": "He is the source and the end of all beings here, and their protector. One who scorns him never prospers in happiness.”"
+  },
+  {
+   "n": 49,
+   "sa": "राजयोषित आश्वास्य भगवांल्लोकभावनः ।\nयामाहुर्लौकिकीं संस्थां हतानां समकारयत् ॥",
+   "hi": "लोकों के पालक भगवान ने राजा की स्त्रियों को सांत्वना दी और मृतकों की जो लौकिक क्रिया कही गई है, वह सब करवाई।",
+   "en": "The Lord, who sustains the worlds, comforted the royal women and had the rites performed that custom lays down for the dead.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 50,
+   "sa": "मातरं पितरं चैव मोचयित्वाथ बन्धनात् ।\nकृष्णरामौ ववन्दाते शिरसा स्पृश्य पादयोः ॥",
+   "hi": "फिर कृष्ण और बलराम ने माता-पिता को बंधन से छुड़ाया और उनके चरणों को सिर से छूकर प्रणाम किया।",
+   "en": "Then Krishna and Balarama freed their mother and father from their bonds and bowed, touching their feet with their heads."
+  },
+  {
+   "n": 51,
+   "sa": "देवकी वसुदेवश्च विज्ञाय जगदीश्वरौ ।\nकृतसंवन्दनौ पुत्रौ सस्वजाते न शङ्कितौ ॥",
+   "hi": "देवकी और वसुदेव ने जान लिया कि प्रणाम करते हुए उनके दोनों पुत्र जगत के ईश्वर हैं। संकोच के कारण उन्होंने उन्हें गले नहीं लगाया।",
+   "en": "But Devaki and Vasudeva, knowing the two sons who bowed before them to be the lords of the world, were filled with awe and did not embrace them."
+  }
+ ]
+}

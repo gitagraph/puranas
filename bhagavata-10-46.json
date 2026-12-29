@@ -1,0 +1,316 @@
+{
+ "skandha": 10,
+ "chapter": 46,
+ "title_hi": "उद्धव की व्रज-यात्रा",
+ "title_en": "Uddhava travels to Vraja",
+ "summary_hi": "कृष्ण अपने प्रिय सखा उद्धव को माता-पिता और गोपियों के लिए संदेश देकर व्रज भेजते हैं। साँझ को उद्धव नंद के गोकुल पहुँचते हैं। नंद और यशोदा कृष्ण की बातें याद करके प्रेम से व्याकुल हो जाते हैं और उद्धव उन्हें सांत्वना देते हैं। सवेरे गोपियाँ नंद के द्वार पर सोने का रथ देखकर सोचती हैं कि यह किसका है।",
+ "summary_en": "Krishna sends his dear friend Uddhava to Vraja with messages for his parents and the gopis. Uddhava reaches Nanda's Gokula at dusk. Nanda and Yashoda are overcome with love as they recall Krishna, and Uddhava comforts them. In the morning the gopis see a golden chariot at Nanda's door and wonder whose it is.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "वृष्णीनां प्रवरो मन्त्री कृष्णस्य दयितः सखा ।\nशिष्यो बृहस्पतेः साक्षादुद्धवो बुद्धिसत्तमः ॥",
+   "hi": "वृष्णियों में श्रेष्ठ मंत्री, कृष्ण के प्रिय सखा और साक्षात् बृहस्पति के शिष्य उद्धव बुद्धिमानों में सबसे श्रेष्ठ थे।",
+   "en": "Uddhava, the foremost counsellor of the Vrishnis, was Krishna's beloved friend, a direct pupil of Brihaspati, and the best of the wise.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 2,
+   "sa": "तमाह भगवान्प्रेष्ठं भक्तमेकान्तिनं क्वचित् ।\nगृहीत्वा पाणिना पाणिं प्रपन्नार्तिहरो हरिः ॥",
+   "hi": "शरणागतों का दुख हरने वाले भगवान हरि ने एक बार अपने उस अत्यंत प्रिय, अनन्य भक्त का हाथ अपने हाथ में लेकर कहा:",
+   "en": "One day Lord Hari, who takes away the pain of those who seek shelter, took the hand of this dearest and most single-minded devotee in his own and said:"
+  },
+  {
+   "n": 3,
+   "sa": "गच्छोद्धव व्रजं सौम्य पित्रोर्नौ प्रीतिमावह ।\nगोपीनां मद्वियोगाधिं मत्सन्देशैर्विमोचय ॥",
+   "hi": "“सौम्य उद्धव! व्रज जाओ। हमारे माता-पिता को प्रसन्न करो, और मेरे संदेश से गोपियों को मेरे वियोग की पीड़ा से छुड़ाओ।",
+   "en": "“Gentle Uddhava, go to Vraja. Bring joy to our mother and father, and with my messages free the gopis from the pain of being parted from me."
+  },
+  {
+   "n": 4,
+   "sa": "ता मन्मनस्का तृष्ट्प्राणा मदर्थे त्यक्तदैहिकाः ।\nमामेव दयितं प्रेष्ठमात्मानं मनसा गताः ।\nये त्यक्तलोकधर्माश्च मदर्थे तान्बिभर्म्यहम् ॥",
+   "hi": "उनका मन मुझमें है, उनके प्राण मैं हूँ, मेरे लिए उन्होंने शरीर के सब काम छोड़ दिए हैं। मन से वे मुझ प्रियतम, अपने आत्मा को ही प्राप्त हैं। जो मेरे लिए लोक और धर्म छोड़ देते हैं, उनका पालन मैं करता हूँ।",
+   "en": "Their minds are in me, I am their very life, and for me they have given up the body's cares. In their hearts they have come to me alone, their dearest, their own self. Those who leave the world and its duties for my sake, I sustain."
+  },
+  {
+   "n": 5,
+   "sa": "मयि ताः प्रेयसां प्रेष्ठे दूरस्थे गोकुलस्त्रियः ।\nस्मरन्त्योऽङ्ग विमुह्यन्ति विरहौत्कण्ठ्यविह्वलाः ॥",
+   "hi": "प्रियजनों में भी सबसे प्रिय मैं दूर हूँ, तो गोकुल की स्त्रियाँ मुझे याद करके विरह की उत्कंठा से व्याकुल होकर सुध-बुध खो देती हैं।",
+   "en": "Now that I, dearest of all to them, am far away, the women of Gokula remember me and lose themselves, helpless with the longing of separation."
+  },
+  {
+   "n": 6,
+   "sa": "धारयन्त्यतिकृच्छ्रेण प्रायः प्राणान्कथञ्चन ।\nप्रत्यागमनसन्देशैर्बल्लव्यो मे मदात्मिकाः ॥",
+   "hi": "मेरी वे गोपियाँ, जिनका आत्मा मैं हूँ, मेरे लौटने के संदेश के सहारे किसी प्रकार बड़े कष्ट से प्राण धारण किए हुए हैं।”",
+   "en": "My cowherd women, whose very self is in me, somehow hold on to life with great difficulty, on the strength of my word that I would return.”"
+  },
+  {
+   "n": 7,
+   "sa": "इत्युक्त उद्धवो राजन्सन्देशं भर्तुरादृतः ।\nआदाय रथमारुह्य प्रययौ नन्दगोकुलम् ॥",
+   "hi": "हे राजन्! यह सुनकर उद्धव ने आदर से स्वामी का संदेश लिया और रथ पर चढ़कर नंद के गोकुल को चले।",
+   "en": "O king, so addressed, Uddhava respectfully took his master's message, mounted his chariot, and set out for Nanda's Gokula.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 8,
+   "sa": "प्राप्तो नन्दव्रजं श्रीमान्निम्लोचति विभावसौ ।\nछन्नयानः प्रविशतां पशूनां खुररेणुभिः ॥",
+   "hi": "सूर्य अस्त हो रहा था जब श्रीमान उद्धव नंद के व्रज पहुँचे। लौटते पशुओं के खुरों की धूल से उनका रथ ढक गया।",
+   "en": "The sun was setting when the noble Uddhava reached Nanda's Vraja, and the dust from the hooves of the cattle coming home hid his chariot."
+  },
+  {
+   "n": 9,
+   "sa": "वासितार्थेऽभियुध्यद्भिर्नादितं शुश्मिभिर्वृषैः ।\nधावन्तीभिश्च वास्राभिरुधोभारैः स्ववत्सकान् ॥",
+   "hi": "वहाँ गायों के लिए लड़ते मतवाले साँड़ों की गर्जना गूँज रही थी, और थनों के भार वाली गायें अपने बछड़ों की ओर दौड़ रही थीं।",
+   "en": "The place rang with the bellowing of rutting bulls that fought over the cows in season, while cows weighed down by their udders ran to their calves."
+  },
+  {
+   "n": 10,
+   "sa": "इतस्ततो विलङ्घद्भिर्गोवत्सैर्मण्डितं सितैः ।\nगोदोहशब्दाभिरवं वेणूनां निःस्वनेन च ॥",
+   "hi": "इधर-उधर कूदते सफ़ेद बछड़ों से वह शोभित था, और गाय दुहने तथा बाँसुरी की ध्वनि से गूँज रहा था।",
+   "en": "White calves leaping here and there made it lovely, and it sounded with the milking of cows and the notes of flutes."
+  },
+  {
+   "n": 11,
+   "sa": "गायन्तीभिश्च कर्माणि शुभानि बलकृष्णयोः ।\nस्वलङ्कृताभिर्गोपीभिर्गोपैश्च सुविराजितम् ॥",
+   "hi": "सुंदर सजी हुई गोपियाँ और गोप बलराम और कृष्ण के शुभ कर्म गा रहे थे, और उनसे वह स्थान शोभित था।",
+   "en": "It was bright with finely dressed gopis and cowherds, who sang of the blessed deeds of Bala and Krishna."
+  },
+  {
+   "n": 12,
+   "sa": "अग्न्यर्कातिथिगोविप्रपितृदेवार्चनान्वितैः ।\nधूपदीपैश्च माल्यैश्च गोपावासैर्मनोरमम् ॥",
+   "hi": "गोपों के घर, जहाँ अग्नि, सूर्य, अतिथि, गाय, ब्राह्मण, पितर और देवताओं की पूजा होती थी, धूप, दीप और मालाओं से मनोहर थे।",
+   "en": "The cowherds' homes were charming with incense, lamps and garlands, and in them fire, sun, guests, cows, brahmins, ancestors and gods were worshipped."
+  },
+  {
+   "n": 13,
+   "sa": "सर्वतः पुष्पितवनं द्विजालिकुलनादितम् ।\nहंसकारण्डवाकीर्णैः पद्मषण्डैश्च मण्डितम् ॥",
+   "hi": "चारों ओर फूलों से भरे वन थे, जिनमें पक्षी और भौंरे गूँजते थे, और हंसों तथा कारंडवों से भरे कमल-वन उसे सजाते थे।",
+   "en": "On every side were woods in flower, humming with birds and bees, and beds of lotus full of swans and karandava ducks."
+  },
+  {
+   "n": 14,
+   "sa": "तमागतं समागम्य कृष्णस्यानुचरं प्रियम् ।\nनन्दः प्रीतः परिष्वज्य वासुदेवधियार्चयत् ॥",
+   "hi": "कृष्ण के प्रिय अनुचर उद्धव के आने पर नंद उनसे मिले, प्रसन्न होकर गले लगाया और उन्हें वासुदेव ही मानकर उनका सत्कार किया।",
+   "en": "When Krishna's dear companion arrived, Nanda came to meet him, embraced him with joy, and honoured him as if he were Vasudeva himself."
+  },
+  {
+   "n": 15,
+   "sa": "भोजितं परमान्नेन संविष्टं कशिपौ सुखम् ।\nगतश्रमं पर्यपृच्छत्पादसंवाहनादिभिः ॥",
+   "hi": "उत्तम भोजन कराकर, सुख से शय्या पर बिठाकर, पैर दबाने आदि से उनकी थकान दूर करके नंद ने पूछा:",
+   "en": "When he had been fed on the best of food, was comfortably seated on a couch, and had lost his tiredness with foot massage and other care, Nanda asked him:"
+  },
+  {
+   "n": 16,
+   "sa": "कच्चिदङ्ग महाभाग सखा नः शूरनन्दनः ।\nआस्ते कुशल्यपत्याद्यैर्युक्तो मुक्तः सुहृद्व्रतः ॥",
+   "hi": "“हे महाभाग! हमारे सखा, शूर के पुत्र वसुदेव, बंधन से छूटकर पुत्र आदि के साथ और मित्रों की सेवा में लगे हुए कुशल से तो हैं?",
+   "en": "“Dear and fortunate one, is our friend, the son of Shura, well? Is he free now, together with his children and the rest, and devoted to his friends?"
+  },
+  {
+   "n": 17,
+   "sa": "दिष्ट्या कंसो हतः पापः सानुगः स्वेन पाप्मना ।\nसाधूनां धर्मशीलानां यदूनां द्वेष्टि यः सदा ॥",
+   "hi": "सौभाग्य से पापी कंस अपने ही पाप से साथियों सहित मारा गया। वह सज्जन और धर्मशील यादवों से सदा द्वेष करता था।",
+   "en": "By good fortune the wicked Kansa has been killed with his followers by his own sin. He always hated the Yadus, who are good and keep to dharma."
+  },
+  {
+   "n": 18,
+   "sa": "अपि स्मरति नः कृष्णो मातरं सुहृदः सखीन् ।\nगोपान्व्रजं चात्मनाथं गावो वृन्दावनं गिरिम् ॥",
+   "hi": "क्या कृष्ण हमें याद करते हैं? अपनी माता को, हितैषियों को, सखाओं को, गोपों को, उस व्रज को जिसके स्वामी वे ही हैं, गायों को, वृंदावन को और गोवर्धन को?",
+   "en": "Does Krishna remember us? His mother, his well-wishers and friends, the cowherds, and Vraja, whose lord he is? The cows, Vrindavan, and the hill?"
+  },
+  {
+   "n": 19,
+   "sa": "अप्यायास्यति गोविन्दः स्वजनान्सकृदीक्षितुम् ।\nतर्हि द्रक्ष्याम तद्वक्त्रं सुनसं सुस्मितेक्षणम् ॥",
+   "hi": "क्या गोविंद अपने स्वजनों को देखने एक बार भी आएँगे? तब हम सुंदर नासिका और मुस्कुराती चितवन वाला उनका मुख देखेंगे।",
+   "en": "Will Govinda come even once to see his own people? Then we would look on his face, with its fine nose and smiling glance."
+  },
+  {
+   "n": 20,
+   "sa": "दावाग्नेर्वातवर्षाच्च वृषसर्पाच्च रक्षिताः ।\nदुरत्ययेभ्यो मृत्युभ्यः कृष्णेन सुमहात्मना ॥",
+   "hi": "अत्यंत महान उन कृष्ण ने हमें दावानल, आँधी-वर्षा, वृषासुर और सर्प से, उन मृत्युओं से बचाया जिनसे बचना कठिन था।",
+   "en": "From the forest fire, from wind and rain, from the bull and from the serpent, from deaths that none could escape, Krishna, that very great soul, protected us."
+  },
+  {
+   "n": 21,
+   "sa": "स्मरतां कृष्णवीर्याणि लीलापाङ्गनिरीक्षितम् ।\nहसितं भाषितं चाङ्ग सर्वा नः शिथिलाः क्रियाः ॥",
+   "hi": "कृष्ण के पराक्रम, खेल भरी तिरछी चितवन, हँसी और बोल याद करके, हे प्रिय, हमारे सब काम शिथिल हो जाते हैं।",
+   "en": "When we remember Krishna's brave deeds, his playful sidelong looks, his laughter and his words, dear Uddhava, all our work falls slack."
+  },
+  {
+   "n": 22,
+   "sa": "सरिच्छैलवनोद्देशान्मुकुन्दपदभूषितान् ।\nआक्रीडानीक्ष्यमाणानां मनो याति तदात्मताम् ॥",
+   "hi": "मुकुंद के चरण-चिह्नों से सजी नदी, पर्वत, वन और उनके खेलने के स्थान देखते हुए हमारा मन उन्हीं में लीन हो जाता है।",
+   "en": "When we look at the rivers, hills and woods marked with Mukunda's feet, and the places where he played, our minds become wholly his."
+  },
+  {
+   "n": 23,
+   "sa": "मन्ये कृष्णं च रामं च प्राप्ताविह सुरोत्तमौ ।\nसुराणां महदर्थाय गर्गस्य वचनं यथा ॥",
+   "hi": "गर्ग के वचन के अनुसार मैं मानता हूँ कि कृष्ण और बलराम देवताओं में श्रेष्ठ हैं, जो देवताओं के किसी बड़े कार्य के लिए यहाँ आए हैं।",
+   "en": "I believe that Krishna and Rama are the highest of the gods, come here for some great purpose of the gods, just as Garga said."
+  },
+  {
+   "n": 24,
+   "sa": "कंसं नागायुतप्राणं मल्लौ गजपतिं यथा ।\nअवधिष्टां लीलयैव पशूनिव मृगाधिपः ॥",
+   "hi": "दस हज़ार हाथियों के बल वाले कंस को, दोनों पहलवानों को और गजराज को उन्होंने खेल-खेल में ऐसे मारा जैसे सिंह पशुओं को।",
+   "en": "Kansa, strong as ten thousand elephants, the two wrestlers and the king of elephants they killed in play, as a lion kills cattle."
+  },
+  {
+   "n": 25,
+   "sa": "तालत्रयं महासारं धनुर्यष्टिमिवेभराट् ।\nबभञ्जैकेन हस्तेन सप्ताहमदधाद्गिरिम् ॥",
+   "hi": "तीन ताल लंबा, अत्यंत मज़बूत धनुष उन्होंने ऐसे तोड़ा जैसे गजराज छड़ी को, और सात दिन एक हाथ से पर्वत उठाए रखा।",
+   "en": "He broke a bow three palm trees long and very strong, as a royal elephant breaks a stick, and for seven days he held up the hill with one hand."
+  },
+  {
+   "n": 26,
+   "sa": "प्रलम्बो धेनुकोऽरिष्टस्तृणावर्तो बकादयः ।\nदैत्याः सुरासुरजितो हता येनेह लीलया ॥",
+   "hi": "प्रलंब, धेनुक, अरिष्ट, तृणावर्त और बक आदि देवों और असुरों को जीतने वाले दैत्य भी यहाँ उन्होंने सहज ही मार डाले।”",
+   "en": "Pralamba, Dhenuka, Arishta, Trinavarta, Baka and others, daityas who had conquered gods and asuras, he killed here with ease.”"
+  },
+  {
+   "n": 27,
+   "sa": "इति संस्मृत्य संस्मृत्य नन्दः कृष्णानुरक्तधीः ।\nअत्युत्कण्ठोऽभवत्तूष्णीं प्रेमप्रसरविह्वलः ॥",
+   "hi": "इस प्रकार बार-बार याद करते हुए, कृष्ण में अनुरक्त मन वाले नंद बहुत उत्कंठित हो गए और प्रेम के वेग से व्याकुल होकर चुप हो गए।",
+   "en": "Remembering again and again like this, Nanda, whose heart was given to Krishna, was filled with longing. Overwhelmed by the flood of love, he fell silent.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 28,
+   "sa": "यशोदा वर्ण्यमानानि पुत्रस्य चरितानि च ।\nशृण्वन्त्यश्रूण्यवास्राक्षीत्स्नेहस्नुतपयोधरा ॥",
+   "hi": "पुत्र के चरित्रों का वर्णन सुनकर यशोदा के आँसू बहने लगे और स्नेह से उनके स्तनों से दूध झरने लगा।",
+   "en": "As Yashoda listened to the deeds of her son being told, she shed tears, and out of love milk flowed from her breasts."
+  },
+  {
+   "n": 29,
+   "sa": "तयोरित्थं भगवति कृष्णे नन्दयशोदयोः ।\nवीक्ष्यानुरागं परमं नन्दमाहोद्धवो मुदा ॥",
+   "hi": "भगवान कृष्ण में नंद और यशोदा का ऐसा परम अनुराग देखकर उद्धव ने आनंद से नंद से कहा:",
+   "en": "Seeing the supreme love that Nanda and Yashoda had for Lord Krishna, Uddhava spoke to Nanda with joy:"
+  },
+  {
+   "n": 30,
+   "sa": "युवां श्लाघ्यतमौ नूनं देहिनामिह मानद ।\nनारायणेऽखिलगुरौ यत्कृता मतिरीदृशी ॥",
+   "hi": "“हे मान देने वाले! इस लोक के देहधारियों में आप दोनों निश्चय ही सबसे प्रशंसनीय हैं, क्योंकि सबके गुरु नारायण में आपकी ऐसी बुद्धि है।",
+   "en": "“Giver of honour, of all embodied beings in this world you two are surely the most worthy of praise, for such is the love you have formed for Narayana, the guru of all.",
+   "speaker_sa": "श्रीउद्धव उवाच",
+   "speaker_hi": "उद्धव ने कहा",
+   "speaker_en": "Uddhava said"
+  },
+  {
+   "n": 31,
+   "sa": "एतौ हि विश्वस्य च बीजयोनी रामो मुकुन्दः पुरुषः प्रधानम् ।\nअन्वीय भूतेषु विलक्षणस्य ज्ञानस्य चेशात इमौ पुराणौ ॥",
+   "hi": "ये बलराम और मुकुंद ही विश्व के बीज और योनि हैं, पुरुष और प्रकृति। ये पुराण पुरुष प्राणियों में प्रवेश करके जीव के विलक्षण ज्ञान का नियमन करते हैं।",
+   "en": "These two, Rama and Mukunda, are the seed and the womb of the universe, spirit and nature. Ancient ones, they enter all beings and govern the varied knowledge that lies in them."
+  },
+  {
+   "n": 32,
+   "sa": "यस्मिन्जनः प्राणवियोगकाले क्षणं समावेश्य मनोऽविशुद्धम् ।\nनिर्हृत्य कर्माशयमाशु याति परां गतिं ब्रह्ममयोऽर्कवर्णः ॥",
+   "hi": "प्राण छूटते समय जो मनुष्य क्षण भर भी अपना अशुद्ध मन उनमें लगा दे, वह कर्म की वासना को मिटाकर तुरंत सूर्य जैसे वर्ण वाला, ब्रह्ममय होकर परम गति पाता है।",
+   "en": "If at the time of parting from life a person fixes even an impure mind on him for a moment, he sweeps away his store of karma and goes at once to the highest state, one with Brahman and bright as the sun."
+  },
+  {
+   "n": 33,
+   "sa": "तस्मिन्भवन्तावखिलात्महेतौ नारायणे कारणमर्त्यमूर्तौ ।\nभावं विधत्तां नितरां महात्मन्किं वावशिष्टं युवयोः सुकृत्यम् ॥",
+   "hi": "सबके आत्मा और कारण, किसी हेतु से मनुष्य रूप लेने वाले उन महात्मा नारायण में आप दोनों का परम भाव है। अब आपके लिए कौन सा पुण्य कर्म शेष है?",
+   "en": "He is Narayana, the self and cause of everything, who took a mortal form for a purpose. You both give your deepest love to that great soul. What good deed is left for you to do?"
+  },
+  {
+   "n": 34,
+   "sa": "आगमिष्यत्यदीर्घेण कालेन व्रजमच्युतः ।\nप्रियं विधास्यते पित्रोर्भगवान्सात्वतां पतिः ॥",
+   "hi": "भक्तों के स्वामी भगवान अच्युत थोड़े ही समय में व्रज आएँगे और अपने माता-पिता का प्रिय करेंगे।",
+   "en": "Before long Achyuta, the Lord and master of the Satvatas, will come to Vraja and do what gladdens his parents."
+  },
+  {
+   "n": 35,
+   "sa": "हत्वा कंसं रङ्गमध्ये प्रतीपं सर्वसात्वताम् ।\nयदाह वः समागत्य कृष्णः सत्यं करोति तत् ॥",
+   "hi": "सब यादवों के शत्रु कंस को रंगभूमि में मारकर कृष्ण ने आपके पास आकर जो कहा था, उसे वे सत्य करेंगे।",
+   "en": "After killing Kansa, the enemy of all the Satvatas, in the arena, Krishna came to you and gave his word. He will make it true."
+  },
+  {
+   "n": 36,
+   "sa": "मा खिद्यतं महाभागौ द्रक्ष्यथः कृष्णमन्तिके ।\nअन्तर्हृदि स भूतानामास्ते ज्योतिरिवैधसि ॥",
+   "hi": "हे महाभागो! दुखी न हों। आप कृष्ण को अपने पास देखेंगे। वे प्राणियों के हृदय में ऐसे रहते हैं जैसे ईंधन में अग्नि।",
+   "en": "Do not grieve, most fortunate ones. You will see Krishna near you. He is within the hearts of beings, as fire is within wood."
+  },
+  {
+   "n": 37,
+   "sa": "न ह्यस्यास्ति प्रियः कश्चिन्नाप्रियो वास्त्यमानिनः ।\nनोत्तमो नाधमो वापि समानस्यासमोऽपि वा ॥",
+   "hi": "उन्हें न अभिमान है, न उनका कोई प्रिय है, न अप्रिय। सबके प्रति समान रहने वाले उनके लिए न कोई उत्तम है, न अधम, न असमान।",
+   "en": "He has no pride, and for him no one is dear and no one is hateful. He is equal to all, and none is to him high or low or unequal."
+  },
+  {
+   "n": 38,
+   "sa": "न माता न पिता तस्य न भार्या न सुतादयः ।\nनात्मीयो न परश्चापि न देहो जन्म एव च ॥",
+   "hi": "न उनकी कोई माता है, न पिता, न पत्नी, न पुत्र आदि। न कोई अपना है, न पराया, न देह है, न जन्म।",
+   "en": "He has no mother, no father, no wife, no children or other kin. No one is his own and no one a stranger. He has no body, and no birth."
+  },
+  {
+   "n": 39,
+   "sa": "न चास्य कर्म वा लोके सदसन्मिश्रयोनिषु ।\nक्रीडार्थं सोऽपि साधूनां परित्राणाय कल्पते ॥",
+   "hi": "इस लोक में उन्हें कोई कर्म नहीं करना। फिर भी सज्जनों की रक्षा और लीला के लिए वे देव, पशु और मनुष्य आदि योनियों में प्रकट होते हैं।",
+   "en": "He has no deeds that he must do in this world. Yet for play, and to protect the good, he appears in births that are high, low and mixed."
+  },
+  {
+   "n": 40,
+   "sa": "सत्त्वं रजस्तम इति भजते निर्गुणो गुणान् ।\nक्रीडन्नतीतोऽपि गुणैः सृजत्यवन्हन्त्यजः ॥",
+   "hi": "वे अजन्मा, निर्गुण होते हुए भी सत्त्व, रज और तम को धारण करते हैं। गुणों से परे रहकर भी लीला करते हुए वे गुणों से सृष्टि, पालन और संहार करते हैं।",
+   "en": "Though without qualities, the unborn one takes on the qualities of sattva, rajas and tamas. Though beyond them, he plays, and through them creates, protects and destroys."
+  },
+  {
+   "n": 41,
+   "sa": "यथा भ्रमरिकादृष्ट्या भ्राम्यतीव महीयते ।\nचित्ते कर्तरि तत्रात्मा कर्तेवाहंधिया स्मृतः ॥",
+   "hi": "जैसे घूमते हुए मनुष्य की दृष्टि को पृथ्वी घूमती सी लगती है, वैसे ही कर्ता चित्त है, पर उसे ‘मैं’ मान लेने से आत्मा कर्ता सा जान पड़ता है।",
+   "en": "To the eyes of one who is spinning, the earth itself seems to spin. In the same way it is the mind that acts, but because it is taken as ‘I’, the self is thought to be the doer."
+  },
+  {
+   "n": 42,
+   "sa": "युवयोरेव नैवायमात्मजो भगवान्हरिः ।\nसर्वेषामात्मजो ह्यात्मा पिता माता स ईश्वरः ॥",
+   "hi": "ये भगवान हरि केवल आप दोनों के ही पुत्र नहीं हैं। ये सबके पुत्र, आत्मा, पिता, माता और ईश्वर हैं।",
+   "en": "This Lord Hari is not the son of you two alone. He is the son of all, and their self, father, mother and ruler."
+  },
+  {
+   "n": 43,
+   "sa": "दृष्टं श्रुतं भूतभवद्भविष्यत्\nस्थास्नुश्चरिष्णुर्महदल्पकं च ।\nविनाच्युताद्वस्तु तरां न वाच्यं\nस एव सर्वं परमात्मभूतः ॥",
+   "hi": "देखा या सुना, भूत, वर्तमान या भविष्य, स्थावर या जंगम, बड़ा या छोटा, ऐसी कोई वस्तु नहीं जो अच्युत से अलग कही जा सके। वही परमात्मा रूप से सब कुछ हैं।”",
+   "en": "Whatever is seen or heard, past, present or to come, still or moving, large or small, nothing at all can be named apart from Achyuta. He alone is everything, the supreme self.”"
+  },
+  {
+   "n": 44,
+   "sa": "एवं निशा सा ब्रुवतोर्व्यतीता नन्दस्य कृष्णानुचरस्य राजन् ।\nगोप्यः समुत्थाय निरूप्य दीपान्वास्तून्समभ्यर्च्य दौधीन्यमन्थुन् ॥",
+   "hi": "हे राजन्! नंद और कृष्ण के अनुचर उद्धव के इस प्रकार बातें करते हुए वह रात बीत गई। गोपियाँ उठीं, दीप जलाए, घर की देहली आदि का पूजन किया और दही मथने लगीं।",
+   "en": "O king, while Nanda and Krishna's companion were talking like this, the night passed. The gopis rose, lit the lamps, worshipped at their thresholds, and began to churn the curds."
+  },
+  {
+   "n": 45,
+   "sa": "ता दीपदीप्तैर्मणिभिर्विरेजू रज्जूर्विकर्षद्भुजकङ्कणस्रजः ।\nचलन्नितम्बस्तनहारकुण्डलत्विषत्कपोलारुणकुङ्कुमाननाः ॥",
+   "hi": "कंगनों वाली भुजाओं से रस्सी खींचती वे दीपों से चमकती मणियों से शोभित थीं। उनके हार, कुंडल और अंग हिल रहे थे, और कुंडलों से चमकते कपोल तथा लाल कुमकुम वाले उनके मुख दमक रहे थे।",
+   "en": "As they pulled the ropes with arms ringed by bangles, their jewels caught the lamplight. Their hips and breasts, necklaces and earrings moved, and their faces glowed, the cheeks bright with earrings and red with kumkum."
+  },
+  {
+   "n": 46,
+   "sa": "उद्गायतीनामरविन्दलोचनं व्रजाङ्गनानां दिवमस्पृशद्ध्वनिः ।\nदध्नश्च निर्मन्थनशब्दमिश्रितो निरस्यते येन दिशाममङ्गलम् ॥",
+   "hi": "कमलनयन कृष्ण का ऊँचे स्वर में गान करती व्रज की स्त्रियों की ध्वनि, दही मथने की ध्वनि से मिलकर आकाश तक पहुँची। वह दिशाओं का अमंगल मिटा देती है।",
+   "en": "The women of Vraja sang aloud of the lotus-eyed one, and their song, mixed with the sound of churning curds, touched the sky and drove misfortune from every direction."
+  },
+  {
+   "n": 47,
+   "sa": "भगवत्युदिते सूर्ये नन्दद्वारि व्रजौकसः ।\nदृष्ट्वा रथं शातकौम्भं कस्यायमिति चाब्रुवन् ॥",
+   "hi": "भगवान सूर्य के उदय होने पर व्रजवासियों ने नंद के द्वार पर सोने का रथ देखा और कहा, “यह किसका है?”",
+   "en": "When the blessed sun had risen, the people of Vraja saw a golden chariot at Nanda's door. “Whose is this?” they asked."
+  },
+  {
+   "n": 48,
+   "sa": "अक्रूर आगतः किं वा यः कंसस्यार्थसाधकः ।\nयेन नीतो मधुपुरीं कृष्णः कमललोचनः ॥",
+   "hi": "“क्या अक्रूर आया है, जिसने कंस का काम पूरा किया था और कमलनयन कृष्ण को मथुरा ले गया था?",
+   "en": "“Has Akrura come, who served Kansa's purpose and took lotus-eyed Krishna away to Mathura?"
+  },
+  {
+   "n": 49,
+   "sa": "किं साधयिष्यत्यस्माभिर्भर्तुः प्रीतस्य निष्कृतिम् ।\nततः स्त्रीणां वदन्तीनामुद्धवोऽगात्कृताह्निकः ॥",
+   "hi": "क्या अब वह हमें ले जाकर अपने प्रसन्न हुए स्वामी का पिंडदान करेगा?” स्त्रियाँ यह कह ही रही थीं कि नित्यकर्म करके उद्धव आ गए।",
+   "en": "Will he now use us to make the funeral offering for the master he pleased so well?” While the women were saying this, Uddhava arrived, his morning rites done."
+  }
+ ]
+}
