@@ -1,0 +1,165 @@
+{
+ "note": "Bhagavata Purana story pages (29 Dec 2026). chapters: [skandha, first, last]. Sanskrit checked against GRETIL and the sanskritdocuments.org text. art: our own drawings.",
+ "stories": [
+  {
+   "slug": "krishna-janm",
+   "title_hi": "श्रीकृष्ण जन्म कथा",
+   "title_en": "Krishna Janm: The Birth of Krishna",
+   "seo_hi": "श्रीकृष्ण जन्म कथा",
+   "seo_en": "Krishna Janm Katha",
+   "intro_hi": "विवाह के बाद कंस अपनी बहन देवकी का रथ हाँक रहा था, तभी आकाशवाणी हुई कि देवकी की आठवीं संतान उसे मारेगी। कंस ने देवकी और वसुदेव को बंदी बनाया और उनके पुत्रों को एक-एक कर मार डाला। आधी रात को कृष्ण चार भुजाओं वाले विष्णु रूप में प्रकट हुए और फिर साधारण शिशु बन गए। वसुदेव उन्हें लेकर यमुना पार गोकुल पहुँचे, यशोदा के पास सुलाया और उनकी नवजात कन्या को ले आए। कंस ने उस कन्या को मारना चाहा, पर वह देवी योगमाया थी। वह उसके हाथ से छूटकर आकाश में गई और बोली कि उसे मारने वाला जन्म ले चुका है।",
+   "intro_en": "Kansa was driving his sister Devaki's chariot after her wedding when a voice from the sky said her eighth child would kill him. He imprisoned Devaki and Vasudeva and killed their sons one by one. At midnight Krishna appeared in the four-armed form of Vishnu, then became an ordinary baby. Vasudeva carried him across the Yamuna to Gokula, laid him beside Yashoda, and brought back her newborn daughter. Kansa tried to kill the girl, but she was the goddess Yogamaya. She slipped from his hands, rose into the sky, and told him that the one who would kill him had already been born.",
+   "chapters": [
+    [
+     10,
+     1,
+     5
+    ]
+   ],
+   "color": "#1f3f6b",
+   "art": "<path d=\"M42 14a15 15 0 1 0 12 25a13 13 0 0 1-12-25z\"/><path d=\"M136 94C164 82 168 44 142 20\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"7\" opacity=\".55\"/><path d=\"M148 28C132 26 104 20 92 6C112 0 142 2 154 16z\" opacity=\".55\"/><path d=\"M74 36H126C122 48 112 52 100 52S78 48 74 36z\"/><circle cx=\"88\" cy=\"29\" r=\"6\"/><path d=\"M95 36C98 26 114 26 118 36z\"/><circle cx=\"100\" cy=\"62\" r=\"7\"/><path d=\"M92 76C82 70 78 60 82 48M108 76C118 70 122 60 118 48\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><path d=\"M90 73C94 71 106 71 110 73L116 95H84z\"/><path d=\"M12 98q11-9 22 0t22 0 22 0 22 0 22 0 22 0 22 0 22 0\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><path d=\"M12 110q11-9 22 0t22 0 22 0 22 0 22 0 22 0 22 0 22 0\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\" opacity=\".55\"/>",
+   "verses": [
+    {
+     "ref": [
+      10,
+      1,
+      34
+     ],
+     "sa": "पथि प्रग्रहिणं कंसमाभाष्याहाशरीरवाक् ।\nअस्यास्त्वामष्टमो गर्भो हन्ता यां वहसेऽबुध ॥",
+     "hi": "मार्ग में घोड़ों की लगाम थामे कंस को पुकारकर आकाशवाणी ने कहा, “अरे मूर्ख! जिसे तू रथ में लिए जा रहा है, उसी की आठवीं संतान तुझे मारेगी।”",
+     "en": "On the road, a bodiless voice called out to Kansa as he held the reins: “Fool! The eighth child of the woman you are driving will kill you.”"
+    },
+    {
+     "ref": [
+      10,
+      3,
+      8
+     ],
+     "sa": "निशीथे तम उद्भूते जायमाने जनार्दने ।\nदेवक्यां देवरूपिण्यां विष्णुः सर्वगुहाशयः ।\nआविरासीद्यथा प्राच्यां दिशीन्दुरिव पुष्कलः ॥",
+     "hi": "आधी रात को, जब घना अंधकार छाया था और जनार्दन जन्म ले रहे थे, सबके हृदय में रहने वाले विष्णु देवी-स्वरूपा देवकी से ऐसे प्रकट हुए जैसे पूर्व दिशा में पूर्ण चंद्रमा।",
+     "en": "At midnight, in deep darkness, as Janardana was being born, Vishnu, who dwells in the hearts of all, appeared from the goddess-like Devaki, like the full moon in the eastern sky."
+    },
+    {
+     "ref": [
+      10,
+      3,
+      9
+     ],
+     "sa": "तमद्भुतं बालकमम्बुजेक्षणं\nचतुर्भुजं शङ्खगदाद्युदायुधम् ।\nश्रीवत्सलक्ष्मं गलशोभिकौस्तुभं\nपीताम्बरं सान्द्रपयोदसौभगम् ॥",
+     "hi": "[वसुदेव ने देखा] उस अद्भुत बालक को, जिसके नेत्र कमल जैसे थे, चार भुजाओं में शंख, गदा आदि आयुध उठे थे, वक्ष पर श्रीवत्स का चिह्न था, गले में कौस्तुभ मणि शोभित थी, वस्त्र पीले थे और सुंदरता घने मेघ जैसी थी।",
+     "en": "[Vasudeva saw] that wondrous child, lotus-eyed and four-armed, holding up the conch, the mace and other weapons, with the Shrivatsa mark, the Kaustubha gem bright at his throat, dressed in yellow, and beautiful as a dense rain cloud."
+    },
+    {
+     "ref": [
+      10,
+      3,
+      50
+     ],
+     "sa": "मघोनि वर्षत्यसकृद्यमानुजा\nगम्भीरतोयौघजवोर्मिफेनिला ।\nभयानकावर्तशताकुला नदी\nमार्गं ददौ सिन्धुरिव श्रियः पतेः ॥",
+     "hi": "इंद्र बार-बार वर्षा कर रहे थे। यम की छोटी बहन यमुना गहरे जल के वेग से उठती लहरों से फेनिल और सैकड़ों भयानक भँवरों से भरी थी। फिर भी उस नदी ने मार्ग दे दिया, जैसे समुद्र ने लक्ष्मीपति को दिया था।",
+     "en": "Indra's rain poured down again and again. The Yamuna, younger sister of Yama, foamed with waves driven by her deep, rushing water and churned with hundreds of fearful whirlpools. Yet the river gave way, as the ocean once did for the lord of Lakshmi."
+    },
+    {
+     "ref": [
+      10,
+      3,
+      51
+     ],
+     "sa": "नन्दव्रजं शौरिरुपेत्य तत्र तान्\nगोपान्प्रसुप्तानुपलभ्य निद्रया ।\nसुतं यशोदाशयने निधाय तत्\nसुतामुपादाय पुनर्गृहानगात् ॥",
+     "hi": "नंद के व्रज में पहुँचकर वसुदेव ने वहाँ गोपों को गहरी नींद में सोया पाया। उन्होंने पुत्र को यशोदा की शय्या पर लिटाया, उनकी कन्या को उठाया और फिर घर लौट आए।",
+     "en": "Reaching Nanda's settlement, Vasudeva found the cowherds there fast asleep. He laid his son on Yashoda's bed, took up her daughter, and went back home."
+    },
+    {
+     "ref": [
+      10,
+      4,
+      12
+     ],
+     "sa": "किं मया हतया मन्द जातः खलु तवान्तकृत् ।\nयत्र क्व वा पूर्वशत्रुर्मा हिंसीः कृपणान्वृथा ॥",
+     "hi": "“अरे मूर्ख! मुझे मारने से तुझे क्या मिलेगा? तेरा अंत करने वाला, तेरा पूर्व का शत्रु, कहीं जन्म ले चुका है। असहायों को व्यर्थ मत मार।”",
+     "en": "“Fool, what would you gain by killing me? The one who will end you, your enemy from before, has already been born somewhere. Do not harm the helpless for nothing.”"
+    }
+   ]
+  },
+  {
+   "slug": "putana-vadh",
+   "title_hi": "पूतना वध कथा",
+   "title_en": "Putana Vadh: The Slaying of Putana",
+   "seo_hi": "पूतना वध कथा",
+   "seo_en": "Putana Vadh Katha",
+   "intro_hi": "कंस ने बालकों को मारने वाली राक्षसी पूतना को भेजा। वह सुंदर स्त्री का रूप धरकर गोकुल में नंद के घर आई, शिशु कृष्ण को गोद में उठाया और अपना विष लगा स्तन उनके मुँह में दिया। कृष्ण ने दूध के साथ उसके प्राण भी पी लिए। वह अपने विशाल असली रूप में लौटकर गिर पड़ी, और गोपियों ने कृष्ण को उसकी छाती पर निडर खेलते पाया। भागवत कहता है कि मारने की इच्छा से आई पूतना को भी, कृष्ण को दूध पिलाने के कारण, सद्गति मिली।",
+   "intro_en": "Kansa sent Putana, a rakshasi who killed infants. Disguised as a beautiful woman, she entered Nanda's house in Gokula, lifted the baby Krishna onto her lap and gave him her poisoned breast. Krishna drank out her life along with the milk. She fell dead in her own vast form, and the gopis found him playing on her chest, unafraid. The Bhagavata says that even Putana, who came to kill him, reached a blessed end because she had offered him her milk.",
+   "chapters": [
+    [
+     10,
+     6,
+     6
+    ]
+   ],
+   "color": "#4a2350",
+   "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><path d=\"M62 18H138M72 18L60 74M128 18L140 74\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><path d=\"M50 72H150C148 92 132 102 100 102S52 92 50 72z\"/><circle cx=\"82\" cy=\"62\" r=\"10\"/><path d=\"M92 72C96 58 122 58 130 72z\"/><path d=\"M84 52C88 42 96 38 102 40C100 48 94 54 86 54z\" opacity=\".8\"/><path d=\"M168 112C166 84 172 66 180 58C192 68 194 90 194 112z\" opacity=\".5\"/><circle cx=\"180\" cy=\"48\" r=\"11\" opacity=\".5\"/><path d=\"M170 44C164 58 164 70 158 80M190 44C197 56 196 66 198 78\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\" opacity=\".5\"/>",
+   "verses": [
+    {
+     "ref": [
+      10,
+      6,
+      2
+     ],
+     "sa": "कंसेन प्रहिता घोरा पूतना बालघातिनी ।\nशिशूंश्चचार निघ्नन्ती पुरग्रामव्रजादिषु ॥",
+     "hi": "कंस की भेजी हुई, बालकों को मारने वाली भयंकर पूतना नगरों, गाँवों और व्रज की बस्तियों में शिशुओं को मारती हुई घूम रही थी।",
+     "en": "Sent by Kansa, the terrible Putana, killer of children, roamed the towns, villages and cowherd settlements, killing infants."
+    },
+    {
+     "ref": [
+      10,
+      6,
+      4
+     ],
+     "sa": "सा खेचर्येकदोत्पत्य पूतना नन्दगोकुलम् ।\nयोषित्वा माययात्मानं प्राविशत्कामचारिणी ॥",
+     "hi": "आकाश में उड़ने वाली और इच्छानुसार विचरने वाली वह पूतना एक दिन उड़कर नंद के गोकुल आई और माया से स्वयं को सुंदर स्त्री बनाकर भीतर घुसी।",
+     "en": "One day Putana, who flew through the sky and went wherever she wished, came flying to Nanda's Gokula, turned herself into a lovely woman by her magic, and went in."
+    },
+    {
+     "ref": [
+      10,
+      6,
+      10
+     ],
+     "sa": "तस्मिन्स्तनं दुर्जरवीर्यमुल्बणं\nघोराङ्कमादाय शिशोर्ददावथ ।\nगाढं कराभ्यां भगवान्प्रपीड्य तत्\nप्राणैः समं रोषसमन्वितोऽपिबत् ॥",
+     "hi": "वहाँ उस भयंकर स्त्री ने शिशु को गोद में लेकर उसे घातक विष वाला अपना स्तन दिया। भगवान ने उसे दोनों हाथों से कसकर दबाया और क्रोध से भरकर उसके प्राणों सहित पी लिया।",
+     "en": "There the dreadful woman took the child on her lap and gave him her breast, deadly with a poison none could survive. The Lord pressed it hard with both hands and, full of anger, drank it along with her life."
+    },
+    {
+     "ref": [
+      10,
+      6,
+      13
+     ],
+     "sa": "निशाचरीत्थं व्यथितस्तना व्यसुर्\nव्यादाय केशांश्चरणौ भुजावपि ।\nप्रसार्य गोष्ठे निजरूपमास्थिता\nवज्राहतो वृत्र इवापतन्नृप ॥",
+     "hi": "हे राजन्! इस प्रकार स्तन की पीड़ा से व्याकुल उस राक्षसी के प्राण निकल गए। मुँह खोले, केश, पैर और भुजाएँ फैलाए, अपने असली रूप में आकर वह गोष्ठ में ऐसे गिरी जैसे वज्र की चोट से वृत्र गिरा था।",
+     "en": "So, O king, in agony at her breast, the night-wanderer died. Her mouth gaping, her hair, legs and arms flung wide, she took back her own form and fell in the cattle yard, as Vritra fell when the thunderbolt struck him."
+    },
+    {
+     "ref": [
+      10,
+      6,
+      18
+     ],
+     "sa": "बालं च तस्या उरसि क्रीडन्तमकुतोभयम् ।\nगोप्यस्तूर्णं समभ्येत्य जगृहुर्जातसम्भ्रमाः ॥",
+     "hi": "बालक उसकी छाती पर निडर होकर खेल रहा था। घबराई हुई गोपियाँ तुरंत वहाँ पहुँचीं और उसे उठा लिया।",
+     "en": "The child was playing on her chest, afraid of nothing. The gopis, in alarm, ran up and quickly took him in their arms."
+    },
+    {
+     "ref": [
+      10,
+      6,
+      35
+     ],
+     "sa": "पूतना लोकबालघ्नी राक्षसी रुधिराशना ।\nजिघांसयापि हरये स्तनं दत्त्वाप सद्गतिम् ॥",
+     "hi": "लोगों के बालकों को मारने वाली, रक्त पीने वाली राक्षसी पूतना ने मारने की इच्छा से ही हरि को स्तन दिया था, फिर भी उसे सद्गति मिली।",
+     "en": "Putana was a rakshasi who killed people's children and drank blood. She gave Hari her breast wishing to kill him, and even so she reached a blessed end."
+    }
+   ]
+  }
+ ]
+}

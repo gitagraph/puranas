@@ -111,3 +111,5 @@ html[lang=hi] .note .tag{text-transform:none;letter-spacing:0;font-size:13px}
 .khandas b{font:600 16px/1.35 var(--ui)}
 .khandas small{font:400 14px var(--ui);color:var(--mute);white-space:nowrap}
 .khandas .go{font:600 14px var(--ui);color:var(--teal);white-space:nowrap}
+.khandas .soon{pointer-events:none}
+.khandas .soon .go{color:var(--mute);font-weight:400}

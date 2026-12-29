@@ -69,7 +69,7 @@ ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width=
 
 
 def page(lang, path, other_path, title, desc, body, crumbs, extra_ld=None):
-    if len(desc) < 110:   # short search snippets get one sentence about the text (Bing, 28 Dec)
+    if len(desc) < 110 and "bhagavata" not in path:   # short search snippets get one sentence about the text (Bing, 28 Dec)
         desc = desc.rstrip(" .।") + ("। शिव पुराण, संस्कृत श्लोक और हिंदी अर्थ के साथ।" if lang == "hi" else ". The Shiv Purana in Sanskrit with English meaning.")
     depth = path.count("/")
     up = "../" * depth
@@ -193,6 +193,54 @@ def katha_pages(idx, urls):
         urls.append(ip)
 
 
+def bhagavata_pages(urls):
+    """Bhagavata Purana, stories first (29 Dec 2026): a home page and one page per story in bhagavata-katha.json.
+    A chapter is live when bhagavata-index.json marks it "ready"; until then it shows "complete text coming"."""
+    BP = "bhagavata-purana"
+    idx = json.loads((ROOT / "bhagavata-index.json").read_text(encoding="utf-8"))
+    K = json.loads((ROOT / "bhagavata-katha.json").read_text(encoding="utf-8"))["stories"]
+    sk = {k["n"]: k for k in idx["skandhas"]}
+    for lang in ("hi", "en"):
+        hi, oth = lang == "hi", ("en" if lang == "hi" else "hi")
+        name, ch_w, sk_w, v_w = ("भागवत पुराण", "अध्याय", "स्कंध", "श्लोक") if hi else ("Bhagavata Purana", "Chapter", "Skandha", "Verse")
+        soon = "सम्पूर्ण पाठ जल्द" if hi else "Complete text coming"
+        hp = rel(lang, BP)
+        for st in K:
+            sp = rel(lang, BP, "katha", st["slug"])
+            t = T(st, "title", lang)
+            svg = f'<svg viewBox="0 0 200 120" fill="currentColor" aria-hidden="true">{st["art"]}</svg>'
+            verses = "".join(f'<div class="v"><div class="no">{sk_w} {a} · {ch_w} {b} · {v_w} {c}</div><div class="sa" lang="sa">{e(v["sa"])}</div><div class="tr">{e(v[lang])}</div></div>'
+                             for v in st["verses"] for a, b, c in [v["ref"]])
+            items = ""
+            for s, a, b in st["chapters"]:
+                for c in sk[s]["chapters"]:
+                    if a <= c["n"] <= b:
+                        tag, small = (f'a href="../../skandha-{s}/{c["n"]}/"', "") if c.get("ready") else ('a class="soon"', f" · {soon}")
+                        items += f'<{tag}><span class="num">{c["n"]}</span><span class="t">{e(T(c, "title", lang))}</span><span></span><small>{e(T(sk[s], "title", lang))}{small}</small></a>'
+            body = (f'<div class="crumb"><a href="../../">{name}</a></div><div class="khero" style="--c:{st["color"]}">{svg}</div><p class="eyebrow">{name}</p>'
+                    f'<h1>{e(t)}</h1><p class="lede">{e(T(st, "intro", lang))}</p>'
+                    f'<p class="label">{"मुख्य श्लोक" if hi else "Key verses"}</p>{verses}'
+                    f'<p class="label">{"यह कथा इन अध्यायों में है" if hi else "The chapters that tell it"}</p><div class="toc">{items}</div>')
+            (ROOT / sp).mkdir(parents=True, exist_ok=True)
+            (ROOT / sp / "index.html").write_text(page(lang, sp, rel(oth, BP, "katha", st["slug"]), f'{T(st, "seo", lang)} | {name}',
+                clip(T(st, "intro", lang), 158), body, [(name, hp), (t, sp)]), encoding="utf-8")
+            urls.append(sp)
+        cards = "".join(kcard(st, lang, f'katha/{st["slug"]}/') for st in K)
+        rows = ""
+        for k in idx["skandhas"]:
+            live = any(c.get("ready") for c in k["chapters"])
+            tag, go = (f'a href="skandha-{k["n"]}/"', ("पढ़ें" if hi else "Read") + " →") if live else ('a class="soon"', "जल्द" if hi else "soon")
+            rows += f'<{tag}><b>{e(T(k, "title", lang))}</b><small>{len(k["chapters"])} {"अध्याय" if hi else "chapters"}</small><span class="go">{go}</span></a>'
+        body = (f'<p class="eyebrow">{UI[lang]["eyebrow"]}</p><h1>{e(T(idx, "title", lang))}</h1><p class="lede">{e(T(idx, "about", lang))}</p>'
+                f'<div class="kgrid">{cards}</div><h2 class="label">{UI[lang]["all"]}</h2><div class="khandas">{rows}</div>')
+        title = "भागवत पुराण की कथाएँ: श्रीकृष्ण जन्म, पूतना वध और भी | मूल श्लोक और हिंदी अर्थ" if hi else "Bhagavata Purana stories: the birth of Krishna, Putana and more | Sanskrit with English"
+        desc = ("श्रीमद्भागवत महापुराण की प्रसिद्ध कथाएँ: हर कथा का सार, मुख्य संस्कृत श्लोक हिंदी अर्थ के साथ, और वह स्कंध और अध्याय जहाँ वह आती है।" if hi
+                else "The great stories of the Bhagavata Purana, each with a summary, key Sanskrit verses with English meaning, and the skandha and chapter it comes from.")
+        (ROOT / hp).mkdir(parents=True, exist_ok=True)
+        (ROOT / hp / "index.html").write_text(page(lang, hp, rel(oth, BP), title, desc, body, [(name, hp)]), encoding="utf-8")
+        urls.append(hp)
+
+
 def main():
     idx = json.loads((ROOT / "shiv-index.json").read_text(encoding="utf-8"))
     urls, n_ch = [], 0
@@ -286,6 +334,7 @@ def main():
                 urls.append(cp)
                 n_ch += 1
     katha_pages(idx, urls)
+    bhagavata_pages(urls)
     urls.append("tirth/")
     today = time.strftime("%Y-%m-%d")
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
