@@ -1,0 +1,469 @@
+{
+ "skandha": 7,
+ "chapter": 10,
+ "title_hi": "प्रह्लाद का राज्याभिषेक और त्रिपुर-दहन",
+ "title_en": "Prahlada is crowned; the burning of Tripura",
+ "summary_hi": "प्रह्लाद कोई भोग नहीं माँगता, केवल यह कि उसके हृदय में कामना उत्पन्न ही न हो, और उसके पिता पाप से शुद्ध हो जाएँ। भगवान उसे राज्य करने की आज्ञा देकर अंतर्धान हो जाते हैं। नारद बताते हैं कि वही पार्षद रावण-कुंभकर्ण और शिशुपाल-दंतवक्र बने। अंत में शिव के त्रिपुर जलाने की कथा है।",
+ "summary_en": "Prahlada asks for no pleasures, only that desire may never grow in his heart, and that his father be cleansed of sin. The Lord tells him to rule, and vanishes. Narada explains that the same two attendants later became Ravana and Kumbhakarna, and Shishupala and Dantavakra. The chapter ends with Shiva's burning of the three cities.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "भक्तियोगस्य तत्सर्वमन्तरायतयार्भकः ।\nमन्यमानो हृषीकेशं स्मयमान उवाच ह ॥",
+   "hi": "बालक प्रह्लाद ने इन सब वरों को भक्तियोग में बाधा माना और मुस्कुराते हुए हृषीकेश से कहा।",
+   "en": "The boy saw all this as an obstacle to the way of devotion, and smiling he said to Hrishikesha:",
+   "speaker_sa": "श्रीनारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 2,
+   "sa": "मा मां प्रलोभयोत्पत्त्या सक्तं कामेषु तैर्वरैः ।\nतत्सङ्गभीतो निर्विण्णो मुमुक्षुस्त्वामुपाश्रितः ॥",
+   "hi": "“मैं जन्म से ही भोगों में आसक्त हूँ। इन वरों से मुझे मत लुभाइए। उनके संग से डरकर, विरक्त होकर, मोक्ष की इच्छा से मैं आपकी शरण आया हूँ।",
+   "en": "“Do not tempt me with these boons. By birth I am drawn to pleasures. Afraid of clinging to them, weary of them, longing for freedom, I have come to you for refuge.",
+   "speaker_sa": "श्रीप्रह्राद उवाच",
+   "speaker_hi": "प्रह्लाद ने कहा",
+   "speaker_en": "Prahlada said"
+  },
+  {
+   "n": 3,
+   "sa": "भृत्यलक्षणजिज्ञासुर्भक्तं कामेष्वचोदयत् ।\nभवान्संसारबीजेषु हृदयग्रन्थिषु प्रभो ॥",
+   "hi": "हे प्रभो! भक्त का लक्षण जानने के लिए ही आपने अपने सेवक को उन कामनाओं की ओर प्रेरित किया, जो संसार के बीज और हृदय की गाँठ हैं।",
+   "en": "Lord, it must be to find out the true mark of a servant that you urge your devotee toward desires, which are the seeds of existence and the knots of the heart."
+  },
+  {
+   "n": 4,
+   "sa": "नान्यथा तेऽखिलगुरो घटेत करुणात्मनः ।\nयस्त आशिष आशास्ते न स भृत्यः स वै वणिक् ॥",
+   "hi": "हे सबके गुरु! आप दयालु हैं, इसलिए दूसरा कोई कारण नहीं हो सकता। जो आपसे भोग चाहता है, वह सेवक नहीं, वह तो व्यापारी है।",
+   "en": "Guru of all, it cannot be otherwise, for you are compassion itself. One who wants blessings from you is not a servant. He is a merchant."
+  },
+  {
+   "n": 5,
+   "sa": "आशासानो न वै भृत्यः स्वामिन्याशिष आत्मनः ।\nन स्वामी भृत्यतः स्वाम्यमिच्छन्यो राति चाशिषः ॥",
+   "hi": "जो स्वामी से अपने लिए लाभ चाहे, वह सेवक नहीं। और जो सेवक से स्वामित्व चाहकर उसे लाभ दे, वह स्वामी नहीं।",
+   "en": "One who hopes for benefits from his master is no servant. And one who gives benefits because he wants mastery over a servant is no master."
+  },
+  {
+   "n": 6,
+   "sa": "अहं त्वकामस्त्वद्भक्तस्त्वं च स्वाम्यनपाश्रयः ।\nनान्यथेहावयोरर्थो राजसेवकयोरिव ॥",
+   "hi": "मैं आपका निष्काम भक्त हूँ और आप किसी वस्तु पर निर्भर न रहने वाले स्वामी हैं। हमारे बीच राजा और सेवक जैसा कोई प्रयोजन नहीं है।",
+   "en": "I am your devotee without desire, and you are a master who depends on nothing. There is no other purpose between us two, as there is between a king and his servant."
+  },
+  {
+   "n": 7,
+   "sa": "यदि दास्यसि मे कामान्वरांस्त्वं वरदर्षभ ।\nकामानां हृद्यसंरोहं भवतस्तु वृणे वरम् ॥",
+   "hi": "हे वर देने वालों में श्रेष्ठ! यदि आप मुझे मनचाहा वर देना ही चाहते हैं, तो मैं यही वर माँगता हूँ कि मेरे हृदय में कामनाएँ कभी न उगें।",
+   "en": "Best of givers, if you will grant me the boon I want, then I choose this from you: may desires never take root in my heart."
+  },
+  {
+   "n": 8,
+   "sa": "इन्द्रियाणि मनः प्राण आत्मा धर्मो धृतिर्मतिः ।\nह्रीः श्रीस्तेजः स्मृतिः सत्यं यस्य नश्यन्ति जन्मना ॥",
+   "hi": "कामना उत्पन्न होते ही इंद्रिय, मन, प्राण, देह, धर्म, धैर्य, बुद्धि, लज्जा, लक्ष्मी, तेज, स्मृति और सत्य नष्ट हो जाते हैं।",
+   "en": "When desire is born, senses, mind, breath, body, dharma, patience, understanding, modesty, fortune, vigour, memory and truth are all destroyed."
+  },
+  {
+   "n": 9,
+   "sa": "विमुञ्चति यदा कामान्मानवो मनसि स्थितान् ।\nतर्ह्येव पुण्डरीकाक्ष भगवत्त्वाय कल्पते ॥",
+   "hi": "हे कमलनयन! जब मनुष्य मन में बसी सब कामनाएँ छोड़ देता है, तभी वह आपके स्वरूप के योग्य होता है।",
+   "en": "When a person lets go of all the desires that live in his mind, then, lotus-eyed one, he is fit for your own state."
+  },
+  {
+   "n": 10,
+   "sa": "ॐ नमो भगवते तुभ्यं पुरुषाय महात्मने ।\nहरयेऽद्भुतसिंहाय ब्रह्मणे परमात्मने ॥",
+   "hi": "ॐ, भगवान, परम पुरुष, महात्मा, हरि, अद्भुत सिंह, ब्रह्म, परमात्मा, आपको नमस्कार।”",
+   "en": "Om, homage to you, Lord, supreme Person, great soul, Hari, wondrous lion, Brahman, highest self.”"
+  },
+  {
+   "n": 11,
+   "sa": "नैकान्तिनो मे मयि जात्विहाशिष आशासतेऽमुत्र च ये भवद्विधाः ।\nतथापि मन्वन्तरमेतदत्र दैत्येश्वराणामनुभुङ्क्ष्व भोगान् ॥",
+   "hi": "“तुम जैसे मेरे अनन्य भक्त न इस लोक के भोग चाहते हैं, न परलोक के। फिर भी इस मन्वंतर तक यहाँ दैत्यराजों के भोग भोगो।",
+   "en": "“Those who are wholly mine, as you are, never want blessings from me, here or hereafter. Even so, for this age of Manu, enjoy here the pleasures of the daitya kings.",
+   "speaker_sa": "श्रीभगवानुवाच",
+   "speaker_hi": "भगवान ने कहा",
+   "speaker_en": "The Lord said"
+  },
+  {
+   "n": 12,
+   "sa": "कथा मदीया जुषमाणः प्रियास्त्वमावेश्य मामात्मनि सन्तमेकम् ।\nसर्वेषु भूतेष्वधियज्ञमीशं यजस्व योगेन च कर्म हिन्वन् ॥",
+   "hi": "मेरी प्रिय कथाओं में रस लेते हुए, सब प्राणियों में रहने वाले, यज्ञों के स्वामी, एक ईश्वर मुझको हृदय में बैठाओ। योग से कर्मों को त्यागते हुए मेरी पूजा करो।",
+   "en": "Delight in the stories of me that you love. Set me in your heart, the one who is in all beings, the lord of sacrifice, the ruler, and worship me, giving up action through yoga."
+  },
+  {
+   "n": 13,
+   "sa": "भोगेन पुण्यं कुशलेन पापं कलेवरं कालजवेन हित्वा ।\nकीर्तिं विशुद्धां सुरलोकगीतां विताय मामेष्यसि मुक्तबन्धः ॥",
+   "hi": "भोग से पुण्य को, सत्कर्म से पाप को, और काल के वेग से शरीर को छोड़कर, देवलोक में गाई जाने वाली शुद्ध कीर्ति फैलाकर, बंधन से मुक्त होकर तुम मेरे पास आओगे।",
+   "en": "You will use up your merit by enjoyment, your sin by good deeds, and your body by the speed of time. You will spread a pure fame that is sung in the world of the gods, and then, freed from bondage, come to me."
+  },
+  {
+   "n": 14,
+   "sa": "य एतत्कीर्तयेन्मह्यं त्वया गीतमिदं नरः ।\nत्वां च मां च स्मरन्काले कर्मबन्धात्प्रमुच्यते ॥",
+   "hi": "जो मनुष्य तुम्हारी गाई मेरी इस स्तुति का कीर्तन करेगा और तुम्हारा तथा मेरा स्मरण करेगा, वह समय आने पर कर्म के बंधन से मुक्त हो जाएगा।”",
+   "en": "A person who recites this hymn that you have sung to me, and remembers you and me, will in time be freed from the bondage of karma.”"
+  },
+  {
+   "n": 15,
+   "sa": "वरं वरय एतत्ते वरदेशान्महेश्वर ।\nयदनिन्दत्पिता मे त्वामविद्वांस्तेज ऐश्वरम् ॥",
+   "hi": "“हे महेश्वर! हे वर देने वालों के स्वामी! मैं आपसे यह वर माँगता हूँ। मेरे पिता ने आपके ईश्वरीय तेज को न जानकर आपकी निंदा की।",
+   "en": "“Great Lord, master of those who give boons, I ask you for this one. My father did not know your divine splendour, and he reviled you.",
+   "speaker_sa": "श्रीप्रह्राद उवाच",
+   "speaker_hi": "प्रह्लाद ने कहा",
+   "speaker_en": "Prahlada said"
+  },
+  {
+   "n": 16,
+   "sa": "विद्धामर्षाशयः साक्षात्सर्वलोकगुरुं प्रभुम् ।\nभ्रातृहेति मृषादृष्टिस्त्वद्भक्ते मयि चाघवान् ॥",
+   "hi": "उनका मन असहनीय क्रोध से बिंधा था। सब लोकों के गुरु साक्षात् प्रभु को उन्होंने झूठी दृष्टि से भाई का हत्यारा माना, और आपके भक्त मुझसे भी पाप किया।",
+   "en": "His heart was pierced by resentment. He saw falsely, and took the lord and guru of all the worlds for his brother's killer. And he did wrong to me, your devotee."
+  },
+  {
+   "n": 17,
+   "sa": "तस्मात्पिता मे पूयेत दुरन्ताद्दुस्तरादघात् ।\nपूतस्तेऽपाङ्गसंदृष्टस्तदा कृपणवत्सल ॥",
+   "hi": "हे दीनवत्सल! आपकी दृष्टि पड़ते ही वे पवित्र हो गए थे। फिर भी मेरे पिता उस कठिन और अपार पाप से शुद्ध हो जाएँ।”",
+   "en": "He was made pure when your glance fell on him, you who love the poor. Still, may my father be cleansed of that endless sin, so hard to cross.”"
+  },
+  {
+   "n": 18,
+   "sa": "त्रिःसप्तभिः पिता पूतः पितृभिः सह तेऽनघ ।\nयत्साधोऽस्य कुले जातो भवान्वै कुलपावनः ॥",
+   "hi": "“हे निष्पाप! हे साधु! तुम्हारे पिता इक्कीस पीढ़ियों के पितरों सहित पवित्र हो गए, क्योंकि उनके कुल में कुल को पवित्र करने वाले तुम जन्मे।",
+   "en": "“Sinless one, your father has been made pure, along with twenty-one generations of his forefathers, for in his house, good child, you were born, who purify the family.",
+   "speaker_sa": "श्रीभगवानुवाच",
+   "speaker_hi": "भगवान ने कहा",
+   "speaker_en": "The Lord said"
+  },
+  {
+   "n": 19,
+   "sa": "यत्र यत्र च मद्भक्ताः प्रशान्ताः समदर्शिनः ।\nसाधवः समुदाचारास्ते पूयन्तेऽपि कीकटाः ॥",
+   "hi": "जहाँ-जहाँ मेरे शांत, समदर्शी, साधु और सदाचारी भक्त रहते हैं, वे कीकट जैसे देश भी पवित्र हो जाते हैं।",
+   "en": "Wherever my devotees live, peaceful, seeing all alike, good and of right conduct, those places become pure, even the land of the Kikatas."
+  },
+  {
+   "n": 20,
+   "sa": "सर्वात्मना न हिंसन्ति भूतग्रामेषु किञ्चन ।\nउच्चावचेषु दैत्येन्द्र मद्भावविगतस्पृहाः ॥",
+   "hi": "हे दैत्यराज! वे मेरे भाव से इच्छा रहित हो जाते हैं और छोटे-बड़े प्राणियों में से किसी को किसी प्रकार कष्ट नहीं देते।",
+   "en": "Lord of daityas, their longings are gone through love for me, and they do no harm of any kind to any of the many beings, high or low."
+  },
+  {
+   "n": 21,
+   "sa": "भवन्ति पुरुषा लोके मद्भक्तास्त्वामनुव्रताः ।\nभवान्मे खलु भक्तानां सर्वेषां प्रतिरूपधृक् ॥",
+   "hi": "लोक में मेरे भक्त तुम्हारे मार्ग पर चलने वाले होंगे। तुम मेरे सब भक्तों के आदर्श हो।",
+   "en": "People in the world who are my devotees will follow you. You are the model for all who love me."
+  },
+  {
+   "n": 22,
+   "sa": "कुरु त्वं प्रेतकृत्यानि पितुः पूतस्य सर्वशः ।\nमदङ्गस्पर्शनेनाङ्ग लोकान्यास्यति सुप्रजाः ॥",
+   "hi": "हे प्रिय! मेरे अंगों के स्पर्श से तुम्हारे पिता सब प्रकार पवित्र हो गए हैं। अब उनकी अंत्येष्टि करो। अच्छी संतान वाले वे उत्तम लोकों को जाएँगे।",
+   "en": "Dear one, perform the funeral rites for your father, who was made wholly pure by the touch of my body. Blessed in his child, he will go to the good worlds."
+  },
+  {
+   "n": 23,
+   "sa": "पित्र्यं च स्थानमातिष्ठ यथोक्तं ब्रह्मवादिभिः ।\nमय्यावेश्य मनस्तात कुरु कर्माणि मत्परः ॥",
+   "hi": "हे प्रिय! पिता के आसन पर बैठो, और मुझमें मन लगाकर, मेरे ही आश्रित रहकर, वेद के ज्ञाताओं के कहे अनुसार कर्म करो।”",
+   "en": "Take your father's place, dear child, fix your mind on me, and, given wholly to me, do your duties as those who speak the Vedas have said.”"
+  },
+  {
+   "n": 24,
+   "sa": "प्रह्रादोऽपि तथा चक्रे पितुर्यत्साम्परायिकम् ।\nयथाह भगवान्राजन्नभिषिक्तो द्विजातिभिः ॥",
+   "hi": "हे राजन्! भगवान के कहे अनुसार प्रह्लाद ने पिता की अंत्येष्टि की और ब्राह्मणों ने उसका राज्याभिषेक किया।",
+   "en": "O king, Prahlada did just as the Lord had said. He performed his father's funeral rites and was consecrated by the twice-born.",
+   "speaker_sa": "श्रीनारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 25,
+   "sa": "प्रसादसुमुखं दृष्ट्वा ब्रह्मा नरहरिं हरिम् ।\nस्तुत्वा वाग्भिः पवित्राभिः प्राह देवादिभिर्वृतः ॥",
+   "hi": "नरहरि हरि का मुख प्रसन्नता से सुंदर देखकर, देवताओं आदि से घिरे ब्रह्मा ने पवित्र वचनों से उनकी स्तुति की और कहा।",
+   "en": "Brahma saw that the man-lion Hari's face was bright with grace. With the gods and others round him he praised him in holy words, and said:"
+  },
+  {
+   "n": 26,
+   "sa": "देवदेवाखिलाध्यक्ष भूतभावन पूर्वज ।\nदिष्ट्या ते निहतः पापो लोकसन्तापनोऽसुरः ॥",
+   "hi": "“हे देवों के देव! हे सबके अध्यक्ष! हे प्राणियों के पालक! हे आदि! सौभाग्य से लोकों को सताने वाला पापी असुर आपके हाथों मारा गया।",
+   "en": "“God of gods, overseer of all, keeper of beings, firstborn! By good fortune you have killed the wicked asura who tormented the world.",
+   "speaker_sa": "श्रीब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 27,
+   "sa": "योऽसौ लब्धवरो मत्तो न वध्यो मम सृष्टिभिः ।\nतपोयोगबलोन्नद्धः समस्तनिगमानहन् ॥",
+   "hi": "मुझसे वर पाकर, मेरी सृष्टि के प्राणियों से न मरने वाला, तप, योग और बल के घमंड में मतवाला यह सब वैदिक धर्मों का नाश कर रहा था।",
+   "en": "He had received a boon from me, and could not be killed by the beings of my creation. Mad with pride, swollen with the power of penance and yoga, he was destroying all the rules of the Veda."
+  },
+  {
+   "n": 28,
+   "sa": "दिष्ट्या तत्तनयः साधुर्महाभागवतोऽर्भकः ।\nत्वया विमोचितो मृत्योर्दिष्ट्या त्वां समितोऽधुना ॥",
+   "hi": "सौभाग्य से आपने उसके साधु पुत्र, इस महान भक्त बालक को मृत्यु से बचाया, और सौभाग्य से अब यह आपकी शरण में है।",
+   "en": "By good fortune you saved from death his son, this good child, so great a devotee, and by good fortune he has now come to you."
+  },
+  {
+   "n": 29,
+   "sa": "एतद्वपुस्ते भगवन्ध्यायतः परमात्मनः ।\nसर्वतो गोप्तृ सन्त्रासान्मृत्योरपि जिघांसतः ॥",
+   "hi": "हे भगवन्! हे परमात्मन्! जो आपके इस रूप का ध्यान करेगा, उसकी यह सब भयों से, मारने आई मृत्यु से भी, रक्षा करेगा।”",
+   "en": "Lord, highest self, this form of yours will protect one who meditates on it from fear on every side, even from Death come to kill him.”"
+  },
+  {
+   "n": 30,
+   "sa": "मैवं विभोऽसुराणां ते प्रदेयः पद्मसम्भव ।\nवरः क्रूरनिसर्गाणामहीनाममृतं यथा ॥",
+   "hi": "“हे समर्थ! हे कमल से जन्मे ब्रह्मा! असुरों को ऐसा वर मत दिया कीजिए। क्रूर स्वभाव वालों को वर देना साँपों को अमृत देने जैसा है।”",
+   "en": "“Lotus-born lord, you must not give such boons to asuras. A boon to those who are cruel by nature is like nectar given to snakes.”",
+   "speaker_sa": "श्रीभगवानुवाच",
+   "speaker_hi": "भगवान ने कहा",
+   "speaker_en": "The Lord said"
+  },
+  {
+   "n": 31,
+   "sa": "इत्युक्त्वा भगवान्राजंस्ततश्चान्तर्दधे हरिः ।\nअदृश्यः सर्वभूतानां पूजितः परमेष्ठिना ॥",
+   "hi": "हे राजन्! यह कहकर, ब्रह्मा से पूजित भगवान हरि सब प्राणियों की दृष्टि से ओझल होकर वहीं अंतर्धान हो गए।",
+   "en": "O king, with these words, honoured by the highest god, the Lord Hari vanished from there, unseen by any being.",
+   "speaker_sa": "श्रीनारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 32,
+   "sa": "ततः सम्पूज्य शिरसा ववन्दे परमेष्ठिनम् ।\nभवं प्रजापतीन्देवान्प्रह्रादो भगवत्कलाः ॥",
+   "hi": "तब प्रह्लाद ने ब्रह्मा, शिव, प्रजापतियों और देवताओं की, जो भगवान की कलाएँ हैं, पूजा की और सिर झुकाकर प्रणाम किया।",
+   "en": "Then Prahlada worshipped and bowed his head to Brahma, Shiva, the lords of creatures and the gods, who are parts of the Lord."
+  },
+  {
+   "n": 33,
+   "sa": "ततः काव्यादिभिः सार्धं मुनिभिः कमलासनः ।\nदैत्यानां दानवानां च प्रह्रादमकरोत्पतिम् ॥",
+   "hi": "शुक्राचार्य आदि मुनियों के साथ कमलासन ब्रह्मा ने प्रह्लाद को दैत्यों और दानवों का स्वामी बनाया।",
+   "en": "Then, together with Shukracharya and other sages, the lotus-seated Brahma made Prahlada lord of the daityas and danavas."
+  },
+  {
+   "n": 34,
+   "sa": "प्रतिनन्द्य ततो देवाः प्रयुज्य परमाशिषः ।\nस्वधामानि ययू राजन्ब्रह्माद्याः प्रतिपूजिताः ॥",
+   "hi": "हे राजन्! फिर ब्रह्मा आदि देवता उनका अभिनंदन करके, परम आशीर्वाद देकर, सम्मान पाकर अपने-अपने धाम को गए।",
+   "en": "O king, the gods, Brahma and the rest, wished him joy, gave him the best of blessings, were honoured in return, and went to their own homes."
+  },
+  {
+   "n": 35,
+   "sa": "एवं च पार्षदौ विष्णोः पुत्रत्वं प्रापितौ दितेः ।\nहृदि स्थितेन हरिणा वैरभावेन तौ हतौ ॥",
+   "hi": "इस प्रकार विष्णु के वे दोनों पार्षद दिति के पुत्र बने और हृदय में रहने वाले हरि के हाथों वैर-भाव से मारे गए।",
+   "en": "So the two attendants of Vishnu, who had come to be Diti's sons, were killed by Hari, who stood in their hearts through hatred."
+  },
+  {
+   "n": 36,
+   "sa": "पुनश्च विप्रशापेन राक्षसौ तौ बभूवतुः ।\nकुम्भकर्णदशग्रीवौ हतौ तौ रामविक्रमैः ॥",
+   "hi": "ब्राह्मणों के शाप से वे फिर कुंभकर्ण और दशग्रीव रावण नामक राक्षस हुए और राम के पराक्रम से मारे गए।",
+   "en": "Again, by the brahmins' curse, they became two rakshasas, Kumbhakarna and the ten-necked Ravana, and were killed by the valour of Rama."
+  },
+  {
+   "n": 37,
+   "sa": "शयानौ युधि निर्भिन्न हृदयौ रामशायकैः ।\nतच्चित्तौ जहतुर्देहं यथा प्राक्तनजन्मनि ॥",
+   "hi": "राम के बाणों से हृदय बिंधने पर युद्धभूमि में पड़े हुए, उन्हीं में मन लगाए, उन्होंने पूर्वजन्म की तरह शरीर छोड़ा।",
+   "en": "Lying on the battlefield, their hearts pierced by Rama's arrows, they left their bodies with their minds on him, as in their former birth."
+  },
+  {
+   "n": 38,
+   "sa": "ताविहाथ पुनर्जातौ शिशुपालकरूषजौ ।\nहरौ वैरानुबन्धेन पश्यतस्ते समीयतुः ॥",
+   "hi": "वे ही यहाँ फिर शिशुपाल और करूष के राजा दंतवक्र के रूप में जन्मे। हरि से वैर में बँधे हुए वे आपके देखते-देखते उनमें मिल गए।",
+   "en": "The two were born again here as Shishupala and Dantavakra of Karusha. Bound to Hari by their hatred, they became one with him before your eyes."
+  },
+  {
+   "n": 39,
+   "sa": "एनः पूर्वकृतं यत्तद्राजानः कृष्णवैरिणः ।\nजहुस्तेऽन्ते तदात्मानः कीटः पेशस्कृतो यथा ॥",
+   "hi": "कृष्ण से वैर रखने वाले राजाओं ने अपने पुराने पाप अंत में छोड़ दिए और उन्हीं के रूप हो गए, जैसे भृंगी का चिंतन करने वाला कीड़ा भृंगी बन जाता है।",
+   "en": "The kings who were Krishna's enemies left behind at the end all the sin they had done, and became one in nature with him, as a grub becomes the wasp it dwells on."
+  },
+  {
+   "n": 40,
+   "sa": "यथा यथा भगवतो भक्त्या परमयाभिदा ।\nनृपाश्चैद्यादयः सात्म्यं हरेस्तच्चिन्तया ययुः ॥",
+   "hi": "जैसे भक्त भेद रहित परम भक्ति से भगवान का रूप पाते हैं, वैसे ही शिशुपाल आदि राजा उनके चिंतन से हरि के स्वरूप को प्राप्त हुए।",
+   "en": "As devotees reach the Lord's own form by supreme and undivided devotion, so did kings like Shishupala reach likeness to Hari by thinking of him."
+  },
+  {
+   "n": 41,
+   "sa": "आख्यातं सर्वमेतत्ते यन्मां त्वं परिपृष्टवान् ।\nदमघोषसुतादीनां हरेः सात्म्यमपि द्विषाम् ॥",
+   "hi": "तुमने मुझसे जो पूछा था, वह सब मैंने बता दिया, कि दमघोष के पुत्र शिशुपाल आदि द्वेष करके भी हरि से एकरूपता कैसे पा गए।",
+   "en": "I have told you everything you asked me: how Damaghosha's son and others, though they hated Hari, came to be one with him."
+  },
+  {
+   "n": 42,
+   "sa": "एषा ब्रह्मण्यदेवस्य कृष्णस्य च महात्मनः ।\nअवतारकथा पुण्या वधो यत्रादिदैत्ययोः ॥",
+   "hi": "ब्राह्मणों के हितैषी महात्मा कृष्ण के अवतार की यह पवित्र कथा है, जिसमें आदि दैत्यों का वध है।",
+   "en": "This is the holy story of a descent of the great soul Krishna, who honours brahmins. In it the first two daityas are killed."
+  },
+  {
+   "n": 43,
+   "sa": "प्रह्रादस्यानुचरितं महाभागवतस्य च ।\nभक्तिर्ज्ञानं विरक्तिश्च याथार्थ्यं चास्य वै हरेः ॥",
+   "hi": "इसमें महान भक्त प्रह्लाद का चरित्र, भक्ति, ज्ञान, वैराग्य, और सृष्टि, पालन तथा संहार के स्वामी हरि का यथार्थ स्वरूप,",
+   "en": "It tells the life of the great devotee Prahlada, his devotion, knowledge and detachment, and the true nature of Hari,"
+  },
+  {
+   "n": 44,
+   "sa": "सर्गस्थित्यप्ययेशस्य गुणकर्मानुवर्णनम् ।\nपरावरेषां स्थानानां कालेन व्यत्ययो महान् ॥",
+   "hi": "उनके गुण और कर्मों का वर्णन, और काल से देवताओं तथा दैत्यों के स्थानों का महान परिवर्तन कहा गया है।",
+   "en": "the lord of creation, preservation and end. It describes his virtues and deeds, and the great overturning by time of the places of gods and demons."
+  },
+  {
+   "n": 45,
+   "sa": "धर्मो भागवतानां च भगवान्येन गम्यते ।\nआख्यानेऽस्मिन्समाम्नातमाध्यात्मिकमशेषतः ॥",
+   "hi": "इस आख्यान में भागवतों का वह धर्म भी है जिससे भगवान मिलते हैं, और अध्यात्म का सम्पूर्ण ज्ञान है।",
+   "en": "It holds the dharma of the Lord's devotees, by which he is reached. All that concerns the self has been set down in this story without omission."
+  },
+  {
+   "n": 46,
+   "sa": "य एतत्पुण्यमाख्यानं विष्णोर्वीर्योपबृंहितम् ।\nकीर्तयेच्छ्रद्धया श्रुत्वा कर्मपाशैर्विमुच्यते ॥",
+   "hi": "विष्णु के पराक्रम से भरे इस पवित्र आख्यान को जो श्रद्धा से सुनकर इसका कीर्तन करता है, वह कर्म के फंदों से मुक्त हो जाता है।",
+   "en": "One who hears this holy story, full of Vishnu's might, and recites it with faith, is freed from the nooses of karma."
+  },
+  {
+   "n": 47,
+   "sa": "एतद्य आदिपुरुषस्य मृगेन्द्रलीलां\nदैत्येन्द्रयूथपवधं प्रयतः पठेत ।\nदैत्यात्मजस्य च सतां प्रवरस्य पुण्यं\nश्रुत्वानुभावमकुतोभयमेति लोकम् ॥",
+   "hi": "जो पवित्र होकर आदिपुरुष की इस नृसिंह-लीला, दैत्यराज के वध, को पढ़ता है और सज्जनों में श्रेष्ठ दैत्यपुत्र प्रह्लाद का पवित्र प्रभाव सुनता है, वह उस लोक को जाता है जहाँ कोई भय नहीं।",
+   "en": "One who with a pure mind reads of this lion's play of the first Person, the killing of the mighty daitya king, and hears of the holy power of the daitya's son, best of the good, goes to a world where there is no fear from anywhere."
+  },
+  {
+   "n": 48,
+   "sa": "यूयं नृलोके बत भूरिभागा लोकं पुनाना मुनयोऽभियन्ति ।\nयेषां गृहानावसतीति साक्षाद्गूढं परं ब्रह्म मनुष्यलिङ्गम् ॥",
+   "hi": "अहो! मनुष्य-लोक में आप लोग बड़े भाग्यशाली हैं। लोकों को पवित्र करने वाले मुनि आपके घर आते हैं, क्योंकि वहाँ मनुष्य रूप में छिपे साक्षात् परब्रह्म रहते हैं।",
+   "en": "Ah, how greatly blessed you are in the world of men! Sages who purify the world come to your home, for the supreme Brahman himself lives there, hidden in a human form."
+  },
+  {
+   "n": 49,
+   "sa": "स वा अयं ब्रह्म महद्विमृग्य कैवल्यनिर्वाणसुखानुभूतिः ।\nप्रियः सुहृद्वः खलु मातुलेय आत्मार्हणीयो विधिकृद्गुरुश्च ॥",
+   "hi": "ये वही ब्रह्म हैं जिन्हें महापुरुष खोजते हैं, जो कैवल्य और निर्वाण के सुख का अनुभव हैं। वे ही आपके प्रिय, मित्र, मामा के पुत्र, आत्मा, पूजनीय, आज्ञाकारी और गुरु हैं।",
+   "en": "He is that Brahman whom the great seek, the very experience of the bliss of freedom and nirvana. And he is your dear friend and cousin, your self, the one you honour, the one who does your bidding, and your guru."
+  },
+  {
+   "n": 50,
+   "sa": "न यस्य साक्षाद्भवपद्मजादिभी रूपं धिया वस्तुतयोपवर्णितम् ।\nमौनेन भक्त्योपशमेन पूजितः प्रसीदतामेष स सात्वतां पतिः ॥",
+   "hi": "शिव, ब्रह्मा आदि भी अपनी बुद्धि से जिनके रूप का यथार्थ वर्णन नहीं कर सके, मौन, भक्ति और शांति से पूजित वे भक्तों के स्वामी हम पर प्रसन्न हों।",
+   "en": "Not even Shiva, Brahma and the others have been able with their understanding to describe his form as it truly is. We worship him with silence, devotion and calm. May he, the lord of the Satvatas, be pleased with us."
+  },
+  {
+   "n": 51,
+   "sa": "स एष भगवान्राजन्व्यतनोद्विहतं यशः ।\nपुरा रुद्रस्य देवस्य मयेनानन्तमायिना ॥",
+   "hi": "हे राजन्! इन्हीं भगवान ने पहले अपार माया वाले मय दानव के हाथों नष्ट हुए रुद्र देव के यश को फिर फैलाया था।",
+   "en": "O king, it was this Lord who once restored the fame of the god Rudra, when it had been harmed by Maya, whose magic has no end."
+  },
+  {
+   "n": 52,
+   "sa": "कस्मिन्कर्मणि देवस्य मयोऽहञ्जगदीशितुः ।\nयथा चोपचिता कीर्तिः कृष्णेनानेन कथ्यताम् ॥",
+   "hi": "“मय ने किस काम में जगदीश्वर शिव का यश नष्ट किया, और इन कृष्ण ने उसे कैसे बढ़ाया? यह बताइए।”",
+   "en": "“In what deed did Maya harm the fame of the god who rules the world? And how was it built up by this Krishna? Please tell us.”",
+   "speaker_sa": "राजोवाच",
+   "speaker_hi": "राजा युधिष्ठिर ने कहा",
+   "speaker_en": "King Yudhishthira said"
+  },
+  {
+   "n": 53,
+   "sa": "निर्जिता असुरा देवैर्युध्यनेनोपबृंहितैः ।\nमायिनां परमाचार्यं मयं शरणमाययुः ॥",
+   "hi": "इन भगवान की सहायता से बढ़े हुए देवताओं ने युद्ध में असुरों को हराया, तो वे मायावियों के परम आचार्य मय की शरण गए।",
+   "en": "The gods, strengthened by him, had defeated the asuras in battle, and the asuras went for refuge to Maya, the greatest master of those who work magic.",
+   "speaker_sa": "श्रीनारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 54,
+   "sa": "स निर्माय पुरस्तिस्रो हैमीरौप्यायसीर्विभुः ।\nदुर्लक्ष्यापायसंयोगा दुर्वितर्क्यपरिच्छदाः ॥",
+   "hi": "समर्थ मय ने सोने, चाँदी और लोहे की तीन नगरियाँ बनाईं। उनका आना-जाना दिखाई नहीं देता था और उनकी सामग्री समझ से परे थी।",
+   "en": "The able Maya built three cities, of gold, silver and iron. Their comings and goings could not be seen, and what they held was beyond guessing."
+  },
+  {
+   "n": 55,
+   "sa": "ताभिस्तेऽसुरसेनान्यो लोकांस्त्रीन्सेश्वरान्नृप ।\nस्मरन्तो नाशयां चक्रुः पूर्ववैरमलक्षिताः ॥",
+   "hi": "हे राजन्! पुराने वैर को याद करके असुर-सेनापति उनमें छिपे रहकर लोकपालों सहित तीनों लोकों का नाश करने लगे।",
+   "en": "O king, in these the commanders of the asuras, remembering the old hatred, set about destroying the three worlds and their lords, unseen."
+  },
+  {
+   "n": 56,
+   "sa": "ततस्ते सेश्वरा लोका उपासाद्येश्वरं नताः ।\nत्राहि नस्तावकान्देव विनष्टांस्त्रिपुरालयैः ॥",
+   "hi": "तब लोकपालों सहित सब लोक शिव के पास गए और प्रणाम करके बोले, “हे देव! त्रिपुर में रहने वाले असुर हमारा नाश कर रहे हैं। हम आपके हैं, हमारी रक्षा कीजिए।”",
+   "en": "Then the worlds and their guardians went to the Lord Shiva and bowed. “God, save us, for we are yours! Those who live in Tripura are destroying us.”"
+  },
+  {
+   "n": 57,
+   "sa": "अथानुगृह्य भगवान्मा भैष्टेति सुरान्विभुः ।\nशरं धनुषि सन्धाय पुरेष्वस्त्रं व्यमुञ्चत ॥",
+   "hi": "भगवान शिव ने कृपा करके देवताओं से कहा, “डरो मत।” फिर धनुष पर बाण चढ़ाकर उन्होंने नगरियों पर अस्त्र छोड़ा।",
+   "en": "The mighty Lord Shiva was kind to the gods and told them, “Do not be afraid.” He set an arrow on his bow and let his weapon fly at the cities."
+  },
+  {
+   "n": 58,
+   "sa": "ततोऽग्निवर्णा इषव उत्पेतुः सूर्यमण्डलात् ।\nयथा मयूखसन्दोहा नादृश्यन्त पुरो यतः ॥",
+   "hi": "उससे अग्नि जैसे वर्ण के बाण ऐसे निकले जैसे सूर्यमंडल से किरणों के समूह, और उनसे ढककर नगरियाँ दिखना बंद हो गईं।",
+   "en": "From it arrows the colour of fire flew up, like masses of rays from the sun's disc, so that the cities could no longer be seen."
+  },
+  {
+   "n": 59,
+   "sa": "तैः स्पृष्टा व्यसवः सर्वे निपेतुः स्म पुरौकसः ।\nतानानीय महायोगी मयः कूपरसेऽक्षिपत् ॥",
+   "hi": "उनका स्पर्श होते ही सब नगरवासी प्राणहीन होकर गिर पड़े। महायोगी मय उन्हें लाकर अमृत रस के कुएँ में डाल देता था।",
+   "en": "Touched by them, all who lived in the cities fell lifeless. Maya, the great yogi, brought them and threw them into a well of nectar."
+  },
+  {
+   "n": 60,
+   "sa": "सिद्धामृतरसस्पृष्टा वज्रसारा महौजसः ।\nउत्तस्थुर्मेघदलना वैद्युता इव वह्नयः ॥",
+   "hi": "सिद्ध अमृत रस का स्पर्श पाकर वे वज्र जैसे दृढ़ और महातेजस्वी होकर मेघों को चीरने वाली बिजली की आग की तरह उठ खड़े हुए।",
+   "en": "Touched by that perfected nectar they rose up, hard as the thunderbolt and mighty in strength, like the fire of lightning that splits the clouds."
+  },
+  {
+   "n": 61,
+   "sa": "विलोक्य भग्नसङ्कल्पं विमनस्कं वृषध्वजम् ।\nतदायं भगवान्विष्णुस्तत्रोपायमकल्पयत् ॥",
+   "hi": "संकल्प विफल होने से शिव को उदास देखकर इन्हीं भगवान विष्णु ने तब एक उपाय किया।",
+   "en": "Seeing Shiva, whose banner is the bull, downcast at the failure of his purpose, this Lord Vishnu then devised a means."
+  },
+  {
+   "n": 62,
+   "sa": "वत्सश्चासीत्तदा ब्रह्मा स्वयं विष्णुरयं हि गौः ।\nप्रविश्य त्रिपुरं काले रसकूपामृतं पपौ ॥",
+   "hi": "ब्रह्मा बछड़ा बने और ये विष्णु स्वयं गाय। समय पर त्रिपुर में प्रवेश करके उन्होंने कुएँ का सारा अमृत रस पी लिया।",
+   "en": "Brahma became a calf, and this Vishnu himself a cow. At the right time he went into Tripura and drank up the nectar of the well."
+  },
+  {
+   "n": 63,
+   "sa": "तेऽसुरा ह्यपि पश्यन्तो न न्यषेधन्विमोहिताः ।\nतद्विज्ञाय महायोगी रसपालानिदं जगौ ॥",
+   "hi": "असुरों ने यह देखा, पर मोहित होकर उन्हें रोका नहीं। यह जानकर महायोगी मय ने रस की रखवाली करने वालों से कहा,",
+   "en": "The asuras saw it, but they were bewildered and did not stop them. When the great yogi Maya learned of it, he spoke to those who guarded the nectar."
+  },
+  {
+   "n": 64,
+   "sa": "स्मयन्विशोकः शोकार्तान्स्मरन्दैवगतिं च ताम् ।\nदेवोऽसुरो नरोऽन्यो वा नेश्वरोऽस्तीह कश्चन ॥",
+   "hi": "जो शोक से व्याकुल थे। वह स्वयं दैव की गति को याद करके, शोक किए बिना, मुस्कुराते हुए बोला, “देवता, असुर, मनुष्य या कोई और,",
+   "en": "They were sick with grief, but he did not grieve, remembering that this was the course of fate, and said with a smile, “No god, asura, man or other"
+  },
+  {
+   "n": 65,
+   "sa": "आत्मनोऽन्यस्य वा दिष्टं दैवेनापोहितुं द्वयोः ।\nअथासौ शक्तिभिः स्वाभिः शम्भोः प्राधानिकं व्यधात् ॥",
+   "hi": "कोई भी अपने, दूसरे या दोनों के लिए दैव के रचे हुए को मिटाने में समर्थ नहीं है।” फिर भगवान कृष्ण ने अपनी शक्तियों से शिव के लिए युद्ध की सामग्री बनाई।",
+   "en": "has the power to undo what fate has decreed for himself, for another or for both.” Then this Lord, with his own powers, made for Shiva the things needed for battle."
+  },
+  {
+   "n": 66,
+   "sa": "धर्मज्ञानविरक्त्यृद्धि तपोविद्याक्रियादिभिः ।\nरथं सूतं ध्वजं वाहान्धनुर्वर्मशरादि यत् ॥",
+   "hi": "धर्म, ज्ञान, वैराग्य, ऐश्वर्य, तप, विद्या और क्रिया आदि से उन्होंने रथ, सारथी, ध्वजा, घोड़े, धनुष, कवच, बाण आदि बनाए।",
+   "en": "Out of dharma, knowledge, detachment, wealth, penance, learning, action and the like, he made the chariot, driver, banner, horses, bow, armour, arrows and all else."
+  },
+  {
+   "n": 67,
+   "sa": "सन्नद्धो रथमास्थाय शरं धनुरुपाददे ।\nशरं धनुषि सन्धाय मुहूर्तेऽभिजितीश्वरः ॥",
+   "hi": "कवच पहनकर, रथ पर बैठकर शिव ने धनुष और बाण लिया। अभिजित मुहूर्त में ईश्वर ने धनुष पर बाण चढ़ाया",
+   "en": "In armour, seated in the chariot, the Lord Shiva took up bow and arrow. At the hour of Abhijit he set the arrow on the bow,"
+  },
+  {
+   "n": 68,
+   "sa": "ददाह तेन दुर्भेद्या हरोऽथ त्रिपुरो नृप ।\nदिवि दुन्दुभयो नेदुर्विमानशतसङ्कुलाः ॥",
+   "hi": "और उससे तीनों दुर्भेद्य नगरियाँ जला दीं। हे राजन्! आकाश में दुंदुभियाँ बज उठीं और सैकड़ों विमानों की भीड़ लग गई।",
+   "en": "and with it, O king, Hara burned the three impregnable cities. Drums sounded in heaven, and hundreds of heavenly chariots crowded there."
+  },
+  {
+   "n": 69,
+   "sa": "देवर्षिपितृसिद्धेशा जयेति कुसुमोत्करैः ।\nअवाकिरञ्जगुर्हृष्टा ननृतुश्चाप्सरोगणाः ॥",
+   "hi": "देवता, ऋषि, पितर और सिद्धों के स्वामी “जय हो!” कहकर फूल बरसाने और हर्ष से गाने लगे, और अप्सराएँ नाचने लगीं।",
+   "en": "Gods, sages, ancestors and lords of siddhas cried “Victory!” and scattered heaps of flowers. They sang for joy, and troops of apsaras danced."
+  },
+  {
+   "n": 70,
+   "sa": "एवं दग्ध्वा पुरस्तिस्रो भगवान्पुरहा नृप ।\nब्रह्मादिभिः स्तूयमानः स्वं धाम प्रत्यपद्यत ॥",
+   "hi": "हे राजन्! इस प्रकार तीनों नगरियों को जलाकर त्रिपुरारि भगवान शिव ब्रह्मा आदि की स्तुति सुनते हुए अपने धाम को गए।",
+   "en": "O king, when he had burned the three cities like this, the blessed destroyer of cities, praised by Brahma and the others, went back to his own abode."
+  },
+  {
+   "n": 71,
+   "sa": "एवं विधान्यस्य हरेः स्वमायया विडम्बमानस्य नृलोकमात्मनः ।\nवीर्याणि गीतान्यृषिभिर्जगद्गुरोर्लोकं पुनानान्यपरं वदामि किम् ॥",
+   "hi": "जगद्गुरु हरि अपनी माया से मनुष्य-लोक का अनुकरण करते हैं। ऋषियों के गाए उनके ऐसे पराक्रम लोक को पवित्र करते हैं। अब मैं और क्या कहूँ?",
+   "en": "Such are the deeds of Hari, guru of the world, who by his own maya plays at the ways of men. Sung by the sages, they purify the world. What else shall I tell you?"
+  }
+ ]
+}

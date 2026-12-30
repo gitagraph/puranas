@@ -37,8 +37,8 @@ SPK = {"राजोवाच": ("राजा परीक्षित ने �
        "देवा ऊचुः": ("देवताओं ने कहा", "The gods said"), "मुनय ऊचुः": ("मुनियों ने कहा", "The sages said"), "नारद उवाच": ("नारद ने कहा", "Narada said"),
        "ध्रुव उवाच": ("ध्रुव ने कहा", "Dhruva said"), "मनुरुवाच": ("मनु ने कहा", "Manu said"), "धनद उवाच": ("कुबेर ने कहा", "Kubera said"),
        "सुनन्दनन्दावूचतुः": ("सुनंद और नंद ने कहा", "Sunanda and Nanda said"),
-       "ब्रह्मोवाच": ("ब्रह्मा ने कहा", "Brahma said"), "युधिष्ठिर उवाच": ("युधिष्ठिर ने कहा", "Yudhishthira said"), "प्रह्लाद उवाच": ("प्रह्लाद ने कहा", "Prahlada said"), "प्रह्राद उवाच": ("प्रह्लाद ने कहा", "Prahlada said"), "हिरण्यकशिपुरुवाच": ("हिरण्यकशिपु ने कहा", "Hiranyakashipu said"), "गुरुपुत्र उवाच": ("गुरु के पुत्र ने कहा", "The guru's son said"), "रुद्र उवाच": ("रुद्र ने कहा", "Rudra said"), "ऋषय ऊचुः": ("ऋषियों ने कहा", "The sages said"), "पितर ऊचुः": ("पितरों ने कहा", "The ancestors said"), "सिद्धा ऊचुः": ("सिद्धों ने कहा", "The siddhas said"), "विद्याधरा ऊचुः": ("विद्याधरों ने कहा", "The vidyadharas said"), "नागा ऊचुः": ("नागों ने कहा", "The serpents said"), "मनव ऊचुः": ("मनुओं ने कहा", "The Manus said"), "प्रजापतय ऊचुः": ("प्रजापतियों ने कहा", "The lords of creatures said"), "गन्धर्वा ऊचुः": ("गंधर्वों ने कहा", "The gandharvas said"), "चारणा ऊचुः": ("चारणों ने कहा", "The charanas said"), "यक्षा ऊचुः": ("यक्षों ने कहा", "The yakshas said"), "किम्पुरुषा ऊचुः": ("किंपुरुषों ने कहा", "The kimpurushas said"), "वैतालिका ऊचुः": ("वैतालिकों ने कहा", "The bards said"), "किन्नरा ऊचुः": ("किन्नरों ने कहा", "The kinnaras said"), "विष्णुपार्षदा ऊचुः": ("विष्णु के पार्षदों ने कहा", "Vishnu's attendants said")}
-SPV = {(4, 8, 65): ("राजा उत्तानपाद ने कहा", "King Uttanapada said")}   # speaker names that depend on the verse
+       "ब्रह्मोवाच": ("ब्रह्मा ने कहा", "Brahma said"), "युधिष्ठिर उवाच": ("युधिष्ठिर ने कहा", "Yudhishthira said"), "प्रह्लाद उवाच": ("प्रह्लाद ने कहा", "Prahlada said"), "प्रह्राद उवाच": ("प्रह्लाद ने कहा", "Prahlada said"), "हिरण्यकशिपुरुवाच": ("हिरण्यकशिपु ने कहा", "Hiranyakashipu said"), "गुरुपुत्र उवाच": ("गुरु के पुत्र ने कहा", "The guru's son said"), "रुद्र उवाच": ("रुद्र ने कहा", "Rudra said"), "ऋषय ऊचुः": ("ऋषियों ने कहा", "The sages said"), "पितर ऊचुः": ("पितरों ने कहा", "The ancestors said"), "सिद्धा ऊचुः": ("सिद्धों ने कहा", "The siddhas said"), "विद्याधरा ऊचुः": ("विद्याधरों ने कहा", "The vidyadharas said"), "नागा ऊचुः": ("नागों ने कहा", "The serpents said"), "मनव ऊचुः": ("मनुओं ने कहा", "The Manus said"), "प्रजापतय ऊचुः": ("प्रजापतियों ने कहा", "The lords of creatures said"), "गन्धर्वा ऊचुः": ("गंधर्वों ने कहा", "The gandharvas said"), "चारणा ऊचुः": ("चारणों ने कहा", "The charanas said"), "यक्षा ऊचुः": ("यक्षों ने कहा", "The yakshas said"), "किम्पुरुषा ऊचुः": ("किंपुरुषों ने कहा", "The kimpurushas said"), "वैतालिका ऊचुः": ("वैतालिकों ने कहा", "The bards said"), "किन्नरा ऊचुः": ("किन्नरों ने कहा", "The kinnaras said"), "विष्णुपार्षदा ऊचुः": ("विष्णु के पार्षदों ने कहा", "Vishnu's attendants said"), "यम उवाच": ("यमराज ने कहा", "Yama said"), "दैत्यपुत्रा ऊचुः": ("दैत्य बालकों ने कहा", "The daitya boys said"), "शिव उवाच": ("शिव ने कहा", "Shiva said")}
+SPV = {(4, 8, 65): ("राजा उत्तानपाद ने कहा", "King Uttanapada said"), (7, 10, 52): ("राजा युधिष्ठिर ने कहा", "King Yudhishthira said")}   # speaker names that depend on the verse
 MAP = [("R^i", "ṛ"), ("R^I", "ṝ"), ("L^i", "ḷ"), ("~N", "ṅ"), ("~n", "ñ"), ("Sh", "ṣ"), ("sh", "ś"), ("Th", "ṭh"), ("T", "ṭ"), ("Dh", "ḍh"), ("D", "ḍ"), ("N", "ṇ"),
        ("A", "ā"), ("I", "ī"), ("U", "ū"), ("M", "ṃ"), ("H", "ḥ"), (".a", "")]
 def iast(s):
@@ -56,7 +56,7 @@ def sanskrit(ref):
     for ch in g:
         if ch == "-": hy.add(n)
         elif ch != " ": n += 1
-    odd, pos, out = all(p % 2 for p, _, _ in L), 0, []
+    odd, pos, out = len(L) < 4 or all(p % 2 for p, _, _ in L), 0, []
     for i, (p, t, d) in enumerate(L):
         tw, dw = t.split(), d.split(); s = ""
         for j, x in enumerate(dw):
