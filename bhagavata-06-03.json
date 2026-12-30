@@ -1,0 +1,235 @@
+{
+ "skandha": 6,
+ "chapter": 3,
+ "title_hi": "यम और यमदूतों का संवाद",
+ "title_en": "Yama speaks with his messengers",
+ "summary_hi": "हारे हुए यमदूत यमराज से पूछते हैं कि क्या संसार में उनसे ऊपर भी कोई शासक है। यमराज बताते हैं कि सबके स्वामी हरि हैं, भागवत धर्म को बारह जन ही जानते हैं, और भगवान के भक्तों के पास न जाना। वे अपने दूतों की भूल के लिए नारायण से क्षमा माँगते हैं।",
+ "summary_en": "Yama's defeated messengers ask him whether there is a ruler above him. Yama tells them that Hari is lord of all, that only twelve know the dharma of his devotees, and that they must not go near those devotees. He asks Narayana's forgiveness for what his servants did.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "निशम्य देवः स्वभटोपवर्णितं प्रत्याह किं तानपि धर्मराजः ।\nएवं हताज्ञो विहतान्मुरारेर्नैदेशिकैर्यस्य वशे जनोऽयम् ॥",
+   "hi": "“अपने दूतों की बात सुनकर धर्मराज देव ने उनसे क्या कहा? सारा संसार जिनके वश में है, उनकी आज्ञा को मुरारि के सेवकों ने इस प्रकार रोक दिया था।",
+   "en": "“What did the god, king of dharma, answer when he had heard his own men's account? All people are under his rule, and yet his command had been struck down by Murari's servants.",
+   "speaker_sa": "श्रीराजोवाच",
+   "speaker_hi": "राजा परीक्षित ने कहा",
+   "speaker_en": "King Parikshit said"
+  },
+  {
+   "n": 2,
+   "sa": "यमस्य देवस्य न दण्डभङ्गः कुतश्चनर्षे श्रुतपूर्व आसीत् ।\nएतन्मुने वृश्चति लोकसंशयं न हि त्वदन्य इति मे विनिश्चितम् ॥",
+   "hi": "हे ऋषि! यमराज का दंड कहीं टला हो, ऐसा पहले कभी नहीं सुना गया। हे मुने! लोगों का यह संशय आपके सिवा कोई दूर नहीं कर सकता, यह मेरा निश्चय है।”",
+   "en": "Sage, it was never heard before that the punishment of the god Yama was broken by anyone. No one but you, O sage, can cut away this doubt of the world. Of this I am certain.”"
+  },
+  {
+   "n": 3,
+   "sa": "भगवत्पुरुषै राजन्याम्याः प्रतिहतोद्यमाः ।\nपतिं विज्ञापयामासुर्यमं संयमनीपतिम् ॥",
+   "hi": "हे राजन्! भगवान के पार्षदों से अपना प्रयास रोके जाने पर यमदूतों ने अपने स्वामी, संयमनीपुरी के राजा यम से निवेदन किया।",
+   "en": "O king, Yama's men, whose efforts had been stopped by the Lord's attendants, reported to their master Yama, lord of the city of Samyamani.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 4,
+   "sa": "कति सन्तीह शास्तारो जीवलोकस्य वै प्रभो ।\nत्रैविध्यं कुर्वतः कर्म फलाभिव्यक्तिहेतवः ॥",
+   "hi": "“हे प्रभो! तीन प्रकार के कर्म करने वाले जीवों के शासक, जो उन्हें कर्मों का फल देते हैं, कितने हैं?",
+   "en": "“Lord, how many rulers are there in this world of living beings, who act in three ways? How many bring about the fruit of their deeds?",
+   "speaker_sa": "यमदूता ऊचुः",
+   "speaker_hi": "यमदूतों ने कहा",
+   "speaker_en": "Yama's messengers said"
+  },
+  {
+   "n": 5,
+   "sa": "यदि स्युर्बहवो लोके शास्तारो दण्डधारिणः ।\nकस्य स्यातां न वा कस्य मृत्युश्चामृतमेव वा ॥",
+   "hi": "यदि संसार में दंड देने वाले बहुत से शासक हों, तो किसे सुख मिले और किसे दुख, यह निश्चित न हो।",
+   "en": "If there are many rulers in the world who hold the rod, for whom will there be death or immortality, and for whom not?"
+  },
+  {
+   "n": 6,
+   "sa": "किन्तु शास्तृबहुत्वे स्याद्बहूनामिह कर्मिणाम् ।\nशास्तृत्वमुपचारो हि यथा मण्डलवर्तिनाम् ॥",
+   "hi": "बहुत से कर्म करने वालों के बहुत से शासक हों, तो उनका शासन नाममात्र का होगा, जैसे मंडल के अधीन राजाओं का।",
+   "en": "If there were many rulers for the many who act here, their rule would be one in name only, like that of vassal kings."
+  },
+  {
+   "n": 7,
+   "sa": "अतस्त्वमेको भूतानां सेश्वराणामधीश्वरः ।\nशास्ता दण्डधरो नॄणां शुभाशुभविवेचनः ॥",
+   "hi": "इसलिए हम मानते थे कि प्राणियों और उनके स्वामियों के भी एकमात्र अधीश्वर आप हैं, जो मनुष्यों के शुभ-अशुभ का विचार करके दंड देते हैं।",
+   "en": "So you alone are the overlord of beings and of their lords, the ruler who holds the rod and judges the good and evil of people."
+  },
+  {
+   "n": 8,
+   "sa": "तस्य ते विहितो दण्डो न लोके वर्ततेऽधुना ।\nचतुर्भिरद्भुतैः सिद्धैराज्ञा ते विप्रलम्भिता ॥",
+   "hi": "पर अब आपका दिया दंड संसार में नहीं चलता। चार अद्भुत सिद्धों ने आपकी आज्ञा का उल्लंघन कर दिया।",
+   "en": "But now the punishment you lay down no longer holds in the world. Four wondrous siddhas have set your command aside."
+  },
+  {
+   "n": 9,
+   "sa": "नीयमानं तवादेशादस्माभिर्यातनागृहान् ।\nव्यामोचयन्पातकिनं छित्त्वा पाशान्प्रसह्य ते ॥",
+   "hi": "आपकी आज्ञा से हम एक पापी को यातनागृह ले जा रहे थे। उन्होंने बलपूर्वक आपके पाश काटकर उसे छुड़ा दिया।",
+   "en": "By your order we were taking a sinner to the houses of torment, and they cut your nooses by force and set him free."
+  },
+  {
+   "n": 10,
+   "sa": "तांस्ते वेदितुमिच्छामो यदि नो मन्यसे क्षमम् ।\nनारायणेत्यभिहिते मा भैरित्याययुर्द्रुतम् ॥",
+   "hi": "यदि आप हमें योग्य समझें, तो हम उन्हें जानना चाहते हैं। उसके ‘नारायण’ कहते ही वे ‘डरो मत’ कहते हुए तुरंत आ पहुँचे।”",
+   "en": "If you think us fit to hear, we wish to know who they are. When he said ‘Narayana’, they came at once, saying, ‘Do not be afraid.’”"
+  },
+  {
+   "n": 11,
+   "sa": "इति देवः स आपृष्टः प्रजासंयमनो यमः ।\nप्रीतः स्वदूतान्प्रत्याह स्मरन्पादाम्बुजं हरेः ॥",
+   "hi": "यह पूछे जाने पर प्रजा का शासन करने वाले यमदेव प्रसन्न हुए और हरि के चरण-कमलों का स्मरण करते हुए अपने दूतों से बोले।",
+   "en": "Asked this, the god Yama, who restrains all creatures, was pleased. Remembering Hari's lotus feet, he answered his messengers.",
+   "speaker_sa": "श्रीबादरायणिरुवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 12,
+   "sa": "परो मदन्यो जगतस्तस्थुषश्च ओतं प्रोतं पटवद्यत्र विश्वम् ।\nयदंशतोऽस्य स्थितिजन्मनाशा नस्योतवद्यस्य वशे च लोकः ॥",
+   "hi": "“मुझसे परे चराचर जगत का एक और स्वामी है, जिसमें यह विश्व वस्त्र में सूत की तरह ओत-प्रोत है। उसके अंशों से जगत की उत्पत्ति, पालन और नाश होते हैं, और सारा संसार नथे हुए बैल की तरह उसके वश में है।",
+   "en": "“There is another, higher than I, lord of all that moves and does not move. In him the universe is woven warp and weft, like cloth. From parts of him come its staying, birth and end, and the world is in his power like an ox with a rope through its nose.",
+   "speaker_sa": "यम उवाच",
+   "speaker_hi": "यमराज ने कहा",
+   "speaker_en": "Yama said"
+  },
+  {
+   "n": 13,
+   "sa": "यो नामभिर्वाचि जनं निजायां बध्नाति तन्त्र्यामिव दामभिर्गाः ।\nयस्मै बलिं त इमे नामकर्म निबन्धबद्धाश्चकिता वहन्ति ॥",
+   "hi": "जैसे किसान बैलों को रस्सियों से एक बड़ी रस्सी में बाँधता है, वैसे ही वह लोगों को नामों से अपनी वेदवाणी में बाँधता है। नाम और कर्म के बंधन में बँधे वे डरते हुए उसे भेंट अर्पित करते हैं।",
+   "en": "As one ties cattle by cords to a long rope, he ties people by their names to his own word, the Veda. Bound by the ties of name and duty, they bring him offerings in awe."
+  },
+  {
+   "n": 14,
+   "sa": "अहं महेन्द्रो निरृतिः प्रचेताः सोमोऽग्निरीशः पवनो विरिञ्चिः ।\nआदित्यविश्वे वसवोऽथ साध्या मरुद्गणा रुद्रगणाः ससिद्धाः ॥",
+   "hi": "मैं, महेंद्र, निर्ऋति, वरुण, चंद्र, अग्नि, शिव, वायु, ब्रह्मा, आदित्य, विश्वेदेव, वसु, साध्य, मरुद्गण, रुद्रगण और सिद्ध,",
+   "en": "I, great Indra, Nirriti, Varuna, Soma, Agni, Shiva, the wind, Brahma, the Adityas, Vishvadevas and Vasus, the Sadhyas, the hosts of Maruts and Rudras, the siddhas,"
+  },
+  {
+   "n": 15,
+   "sa": "अन्ये च ये विश्वसृजोऽमरेशा भृग्वादयोऽस्पृष्टरजस्तमस्काः ।\nयस्येहितं न विदुः स्पृष्टमायाः सत्त्वप्रधाना अपि किं ततोऽन्ये ॥",
+   "hi": "और भृगु आदि दूसरे प्रजापति तथा देवों के स्वामी, जिन्हें रज और तम नहीं छूते और जिनमें सत्त्व प्रधान है, वे भी माया के प्रभाव से उसकी इच्छा को नहीं जानते। फिर दूसरे कैसे जानें?",
+   "en": "and other creators of the world and lords of the gods, Bhrigu and the rest, untouched by rajas and tamas: even they, in whom sattva is foremost, are touched by maya and do not know what he intends. How then could others?"
+  },
+  {
+   "n": 16,
+   "sa": "यं वै न गोभिर्मनसासुभिर्वा हृदा गिरा वासुभृतो विचक्षते ।\nआत्मानमन्तर्हृदि सन्तमात्मनां चक्षुर्यथैवाकृतयस्ततः परम् ॥",
+   "hi": "जैसे शरीर के अंग देखने वाले नेत्र को नहीं देख सकते, वैसे ही प्राणी हृदय के भीतर रहने वाले, अपने आत्मा, उस परमात्मा को इंद्रियों, मन, प्राण, हृदय या वाणी से नहीं देख सकते।",
+   "en": "As the forms of the body cannot see the eye that is beyond them, living beings do not perceive him by senses, mind, breath, heart or speech, though he is within their hearts as the self of selves."
+  },
+  {
+   "n": 17,
+   "sa": "तस्यात्मतन्त्रस्य हरेरधीशितुः परस्य मायाधिपतेर्महात्मनः ।\nप्रायेण दूता इह वै मनोहराश्चरन्ति तद्रूपगुणस्वभावाः ॥",
+   "hi": "उन स्वतंत्र, सबके स्वामी, माया के अधिपति, परम महात्मा हरि के मनोहर दूत प्रायः इस लोक में विचरते हैं। उनका रूप, गुण और स्वभाव भगवान जैसा ही होता है।",
+   "en": "He is free, the ruler, the highest, master of maya, the great soul Hari. His charming messengers often move about here, like him in form, virtue and nature."
+  },
+  {
+   "n": 18,
+   "sa": "भूतानि विष्णोः सुरपूजितानि दुर्दर्शलिङ्गानि महाद्भुतानि ।\nरक्षन्ति तद्भक्तिमतः परेभ्यो मत्तश्च मर्त्यानथ सर्वतश्च ॥",
+   "hi": "देवताओं से पूजित, अत्यंत अद्भुत और कठिनाई से दिखाई देने वाले विष्णु के ये पार्षद भगवान के भक्तों की शत्रुओं से, मुझसे और सब ओर से रक्षा करते हैं।",
+   "en": "These beings of Vishnu's, honoured by gods, hard to see and most wondrous, protect mortals devoted to him from enemies, from me, and from every side."
+  },
+  {
+   "n": 19,
+   "sa": "धर्मं तु साक्षाद्भगवत्प्रणीतं न वै विदुरृषयो नापि देवाः ।\nन सिद्धमुख्या असुरा मनुष्याः कुतो नु विद्याधरचारणादयः ॥",
+   "hi": "धर्म तो स्वयं भगवान का बनाया है। उसे न ऋषि जानते हैं, न देवता, न सिद्धों के प्रमुख, न असुर और न मनुष्य। फिर विद्याधर, चारण आदि कैसे जानें?",
+   "en": "Dharma was laid down by the Lord himself. The sages do not know it, nor the gods, nor the chief siddhas, nor asuras, nor men. How then would vidyadharas, charanas and others?"
+  },
+  {
+   "n": 20,
+   "sa": "स्वयम्भूर्नारदः शम्भुः कुमारः कपिलो मनुः ।\nप्रह्लादो जनको भीष्मो बलिर्वैयासकिर्वयम् ॥",
+   "hi": "ब्रह्मा, नारद, शिव, सनत्कुमार, कपिल, मनु, प्रह्लाद, जनक, भीष्म, बलि, शुकदेव और मैं,",
+   "en": "Brahma, Narada, Shiva, Kumara, Kapila, Manu, Prahlada, Janaka, Bhishma, Bali, Vyasa's son and I:"
+  },
+  {
+   "n": 21,
+   "sa": "द्वादशैते विजानीमो धर्मं भागवतं भटाः ।\nगुह्यं विशुद्धं दुर्बोधं यं ज्ञात्वामृतमश्नुते ॥",
+   "hi": "हे दूतो! हम ये बारह ही भागवत धर्म को जानते हैं, जो गोपनीय, शुद्ध और कठिनाई से समझ में आने वाला है। उसे जानकर मनुष्य अमृत पद पाता है।",
+   "en": "we twelve, my men, know the dharma of the Lord's devotees. It is secret, pure and hard to grasp, and one who knows it gains immortality."
+  },
+  {
+   "n": 22,
+   "sa": "एतावानेव लोकेऽस्मिन्पुंसां धर्मः परः स्मृतः ।\nभक्तियोगो भगवति तन्नामग्रहणादिभिः ॥",
+   "hi": "इस संसार में मनुष्यों का परम धर्म इतना ही माना गया है: भगवान का नाम लेने आदि से उनमें भक्तियोग।",
+   "en": "This alone is held to be the highest dharma of people in this world: the yoga of devotion to the Lord, through taking his name and other such acts."
+  },
+  {
+   "n": 23,
+   "sa": "नामोच्चारणमाहात्म्यं हरेः पश्यत पुत्रकाः ।\nअजामिलोऽपि येनैव मृत्युपाशादमुच्यत ॥",
+   "hi": "हे पुत्रो! हरि के नाम के उच्चारण की महिमा देखो, जिससे अजामिल भी मृत्यु के पाश से छूट गया।",
+   "en": "My sons, see the greatness of speaking Hari's name, by which even Ajamila was freed from the noose of death."
+  },
+  {
+   "n": 24,
+   "sa": "एतावतालमघनिर्हरणाय पुंसां\nसङ्कीर्तनं भगवतो गुणकर्मनाम्नाम् ।\nविक्रुश्य पुत्रमघवान्यदजामिलोऽपि\nनारायणेति म्रियमाण इयाय मुक्तिम् ॥",
+   "hi": "भगवान के गुण, कर्म और नामों का कीर्तन मनुष्यों के पाप मिटाने के लिए पर्याप्त से भी अधिक है। पापी अजामिल ने तो मरते समय पुत्र को ‘नारायण’ कहकर पुकारा, और मुक्ति पा गया।",
+   "en": "To sing the Lord's virtues, deeds and names is more than is needed to remove people's sins. Sinful Ajamila, dying, only cried to his son, ‘Narayana’, and he reached freedom."
+  },
+  {
+   "n": 25,
+   "sa": "प्रायेण वेद तदिदं न महाजनोऽयं\nदेव्या विमोहितमतिर्बत माययालम् ।\nत्रय्यां जडीकृतमतिर्मधुपुष्पितायां\nवैतानिके महति कर्मणि युज्यमानः ॥",
+   "hi": "प्रायः बड़े लोग भी यह नहीं जानते, क्योंकि उनकी बुद्धि माया देवी से बहुत मोहित है। वेदों के मीठे, फूलों जैसे वचनों से जड़ हुई बुद्धि के कारण वे बड़े-बड़े यज्ञ-कर्मों में लगे रहते हैं।",
+   "en": "Often great men do not know this, for the goddess Maya has greatly bewildered their minds. Dulled by the honeyed, flowery words of the three Vedas, they are busy with vast sacrificial rites."
+  },
+  {
+   "n": 26,
+   "sa": "एवं विमृश्य सुधियो भगवत्यनन्ते\nसर्वात्मना विदधते खलु भावयोगम् ।\nते मे न दण्डमर्हन्त्यथ यद्यमीषां\nस्यात्पातकं तदपि हन्त्युरुगायवादः ॥",
+   "hi": "ऐसा विचार करके बुद्धिमान लोग पूरे मन से अनंत भगवान में भक्ति करते हैं। वे मेरे दंड के योग्य नहीं। उनसे कोई पाप हो भी जाए, तो भगवान का कीर्तन उसे मिटा देता है।",
+   "en": "Reflecting on this, the wise give their love with their whole being to the endless Lord. They do not deserve punishment from me. Even if there should be some sin in them, singing of the widely praised one destroys it."
+  },
+  {
+   "n": 27,
+   "sa": "ते देवसिद्धपरिगीतपवित्रगाथा\nये साधवः समदृशो भगवत्प्रपन्नाः ।\nतान्नोपसीदत हरेर्गदयाभिगुप्तान्\nनैषां वयं न च वयः प्रभवाम दण्डे ॥",
+   "hi": "जो समदर्शी साधु भगवान के शरणागत हैं, उनकी पवित्र गाथाएँ देवता और सिद्ध गाते हैं। हरि की गदा उनकी रक्षा करती है। उनके पास मत जाना। उन्हें दंड देने में न हम समर्थ हैं, न काल।",
+   "en": "Good people who see all alike and have taken refuge in the Lord have their holy stories sung by gods and siddhas. Do not go near them, for Hari's mace protects them. Neither we nor Time have power to punish them."
+  },
+  {
+   "n": 28,
+   "sa": "तानानयध्वमसतो विमुखान्मुकुन्द\nपादारविन्दमकरन्दरसादजस्रम् ।\nनिष्किञ्चनैः परमहंसकुलैरसङ्गैर्\nजुष्टाद्गृहे निरयवर्त्मनि बद्धतृष्णान् ॥",
+   "hi": "जो परमहंस सब कुछ छोड़कर मुकुंद के चरण-कमलों के रस का निरंतर सेवन करते हैं, उस रस से विमुख होकर जो दुष्ट नरक के मार्ग रूपी घर की तृष्णा में बँधे हैं, उन्हें मेरे पास लाओ।",
+   "en": "Bring me the wicked who turn away from the nectar of Mukunda's lotus feet, which the paramahamsas, owning nothing and free of attachment, enjoy without end, and who are tied by craving to the home, a road to hell."
+  },
+  {
+   "n": 29,
+   "sa": "जिह्वा न वक्ति भगवद्गुणनामधेयं\nचेतश्च न स्मरति तच्चरणारविन्दम् ।\nकृष्णाय नो नमति यच्छिर एकदापि\nतानानयध्वमसतोऽकृतविष्णुकृत्यान् ॥",
+   "hi": "जिनकी जीभ भगवान के गुण और नाम नहीं कहती, जिनका मन उनके चरण-कमलों का स्मरण नहीं करता, जिनका सिर एक बार भी कृष्ण के आगे नहीं झुकता, और जो विष्णु का कोई कार्य नहीं करते, उन दुष्टों को लाओ।",
+   "en": "Bring the wicked whose tongues do not speak the Lord's virtues and names, whose minds do not remember his lotus feet, whose heads have not once bowed to Krishna, and who do nothing for Vishnu."
+  },
+  {
+   "n": 30,
+   "sa": "तत्क्षम्यतां स भगवान्पुरुषः पुराणो\nनारायणः स्वपुरुषैर्यदसत्कृतं नः ।\nस्वानामहो न विदुषां रचिताञ्जलीनां\nक्षान्तिर्गरीयसि नमः पुरुषाय भूम्ने ॥",
+   "hi": "मेरे सेवकों ने जो अपराध किया, उसे वे पुराण पुरुष भगवान नारायण क्षमा करें। हम उनके अपने हैं, अनजान हैं और हाथ जोड़े खड़े हैं। अत्यंत महान प्रभु में क्षमा ही शोभा देती है। उन सर्वव्यापी पुरुष को नमस्कार।”",
+   "en": "May the Lord Narayana, the ancient Person, forgive the wrong done by my men. We are his own, without knowledge, standing with joined hands, and forgiveness is found in the greatest. Homage to the all-pervading Person.”"
+  },
+  {
+   "n": 31,
+   "sa": "तस्मात्सङ्कीर्तनं विष्णोर्जगन्मङ्गलमंहसाम् ।\nमहतामपि कौरव्य विद्ध्यैकान्तिकनिष्कृतम् ॥",
+   "hi": "हे कौरव! इसलिए जानो कि विष्णु का कीर्तन, जो जगत का मंगल है, बड़े-बड़े पापों का भी पूर्ण प्रायश्चित है।",
+   "en": "So know, descendant of Kuru, that singing of Vishnu, the blessing of the world, is complete atonement even for great sins."
+  },
+  {
+   "n": 32,
+   "sa": "शृण्वतां गृणतां वीर्याण्युद्दामानि हरेर्मुहुः ।\nयथा सुजातया भक्त्या शुद्ध्येन्नात्मा व्रतादिभिः ॥",
+   "hi": "हरि के उदार पराक्रमों को बार-बार सुनने और कहने वालों का चित्त सहज उत्पन्न हुई भक्ति से जैसा शुद्ध होता है, वैसा व्रत आदि से नहीं होता।",
+   "en": "The heart is not purified by vows and the rest as it is by the true devotion that arises in those who hear and tell again and again of Hari's boundless deeds."
+  },
+  {
+   "n": 33,
+   "sa": "कृष्णाङ्घ्रिपद्ममधुलिण्न पुनर्विसृष्ट\nमायागुणेषु रमते वृजिनावहेषु ।\nअन्यस्तु कामहत आत्मरजः प्रमार्ष्टुम्\nईहेत कर्म यत एव रजः पुनः स्यात् ॥",
+   "hi": "कृष्ण के चरण-कमलों का मधु चखने वाला, छोड़े हुए दुखदायी माया के विषयों में फिर नहीं रमता। पर कामना का मारा दूसरा मनुष्य अपना मैल धोने के लिए कर्म ही करता है, जिससे मैल फिर हो जाता है।",
+   "en": "One who tastes the honey of Krishna's lotus feet takes no more delight in the things of maya that he has left, which bring trouble. But another, struck by desire, tries to wipe off his stain with action alone, from which the stain comes back again."
+  },
+  {
+   "n": 34,
+   "sa": "इत्थं स्वभर्तृगदितं भगवन्महित्वं\nसंस्मृत्य विस्मितधियो यमकिङ्करास्ते ।\nनैवाच्युताश्रयजनं प्रतिशङ्कमाना\nद्रष्टुं च बिभ्यति ततः प्रभृति स्म राजन् ॥",
+   "hi": "हे राजन्! अपने स्वामी की कही भगवान की यह महिमा सुनकर यमदूत चकित रह गए। तब से वे अच्युत की शरण में रहने वाले मनुष्य से शंकित रहते हैं और उसे देखने से भी डरते हैं।",
+   "en": "O king, when Yama's servants had taken in the greatness of the Lord as told by their own master, they were amazed. From that time they are wary of a person who depends on Achyuta, and fear even to look at him."
+  },
+  {
+   "n": 35,
+   "sa": "इतिहासमिमं गुह्यं भगवान्कुम्भसम्भवः ।\nकथयामास मलय आसीनो हरिमर्चयन् ॥",
+   "hi": "यह गोपनीय इतिहास भगवान अगस्त्य ने मलय पर्वत पर बैठकर हरि की पूजा करते हुए सुनाया था।",
+   "en": "This secret story was told by the revered jar-born sage Agastya, seated on Mount Malaya and worshipping Hari."
+  }
+ ]
+}

@@ -97,12 +97,14 @@
     {
      "n": 18,
      "title_hi": "परीक्षित को शृंगी का शाप",
-     "title_en": "Shringi curses Parikshit"
+     "title_en": "Shringi curses Parikshit",
+     "ready": true
     },
     {
      "n": 19,
      "title_hi": "गंगा तट पर शुकदेव का आगमन",
-     "title_en": "Shukadeva arrives by the Ganga"
+     "title_en": "Shukadeva arrives by the Ganga",
+     "ready": true
     }
    ]
   },
@@ -647,17 +649,20 @@
     {
      "n": 1,
      "title_hi": "अजामिल की कथा का आरम्भ",
-     "title_en": "The story of Ajamila begins"
+     "title_en": "The story of Ajamila begins",
+     "ready": true
     },
     {
      "n": 2,
      "title_hi": "विष्णुदूतों का उत्तर और अजामिल की मुक्ति",
-     "title_en": "Vishnu's messengers reply; Ajamila is saved"
+     "title_en": "Vishnu's messengers reply; Ajamila is saved",
+     "ready": true
     },
     {
      "n": 3,
      "title_hi": "यम और यमदूतों का संवाद",
-     "title_en": "Yama speaks with his messengers"
+     "title_en": "Yama speaks with his messengers",
+     "ready": true
     },
     {
      "n": 4,
@@ -972,7 +977,8 @@
     {
      "n": 24,
      "title_hi": "मत्स्य अवतार",
-     "title_en": "The Matsya avatar"
+     "title_en": "The Matsya avatar",
+     "ready": true
     }
    ]
   },
@@ -999,12 +1005,14 @@
     {
      "n": 4,
      "title_hi": "नाभाग और अम्बरीष की कथा",
-     "title_en": "The stories of Nabhaga and Ambarisha"
+     "title_en": "The stories of Nabhaga and Ambarisha",
+     "ready": true
     },
     {
      "n": 5,
      "title_hi": "दुर्वासा की रक्षा",
-     "title_en": "Durvasa is saved"
+     "title_en": "Durvasa is saved",
+     "ready": true
     },
     {
      "n": 6,

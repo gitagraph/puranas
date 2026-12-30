@@ -1,0 +1,439 @@
+{
+ "skandha": 6,
+ "chapter": 1,
+ "title_hi": "अजामिल की कथा का आरम्भ",
+ "title_en": "The story of Ajamila begins",
+ "summary_hi": "राजा परीक्षित पूछते हैं कि मनुष्य नरक से कैसे बच सकता है। शुकदेव कहते हैं कि प्रायश्चित से भी बढ़कर भगवान की भक्ति है, और अजामिल की कथा आरम्भ करते हैं। एक दासी के मोह में धर्म छोड़ चुका यह ब्राह्मण मरते समय अपने पुत्र नारायण को पुकारता है। विष्णु के दूत यमदूतों को रोकते हैं और उनसे धर्म का तत्त्व पूछते हैं।",
+ "summary_en": "King Parikshit asks how a person can be saved from hell. Shukadeva says that devotion to the Lord does more than any atonement, and begins the story of Ajamila. This brahmin, who had left dharma for love of a servant woman, calls out at death to his son Narayana. Vishnu's messengers stop the servants of Yama and ask them what dharma is.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "निवृत्तिमार्गः कथित आदौ भगवता यथा ।\nक्रमयोगोपलब्धेन ब्रह्मणा यदसंसृतिः ॥",
+   "hi": "“आपने पहले निवृत्ति का मार्ग बताया, जिससे क्रम से योग द्वारा ब्रह्मा के साथ मनुष्य जन्म-मरण से छूट जाता है।",
+   "en": "“Holy one, you first described the path of withdrawal, by which, step by step through yoga, one is freed from rebirth along with Brahma.",
+   "speaker_sa": "श्रीपरीक्षिदुवाच",
+   "speaker_hi": "राजा परीक्षित ने कहा",
+   "speaker_en": "King Parikshit said"
+  },
+  {
+   "n": 2,
+   "sa": "प्रवृत्तिलक्षणश्चैव त्रैगुण्यविषयो मुने ।\nयोऽसावलीनप्रकृतेर्गुणसर्गः पुनः पुनः ॥",
+   "hi": "हे मुने! आपने प्रवृत्ति का मार्ग भी बताया, जो तीन गुणों के क्षेत्र का है और जिसमें प्रकृति से न छूटे मनुष्य को बार-बार शरीर मिलता है।",
+   "en": "Sage, you also described the path of activity, whose field is the three qualities. On it one who has not passed beyond nature receives bodies again and again."
+  },
+  {
+   "n": 3,
+   "sa": "अधर्मलक्षणा नाना नरकाश्चानुवर्णिताः ।\nमन्वन्तरश्च व्याख्यात आद्यः स्वायम्भुवो यतः ॥",
+   "hi": "अधर्म के फल अनेक नरकों का और उस प्रथम मन्वंतर का भी आपने वर्णन किया, जिसके मनु स्वायंभुव थे।",
+   "en": "You described the many hells, the marks of adharma, and explained the first age of Manu, that of Svayambhuva,"
+  },
+  {
+   "n": 4,
+   "sa": "प्रियव्रतोत्तानपदोर्वंशस्तच्चरितानि च ।\nद्वीपवर्षसमुद्राद्रि नद्युद्यानवनस्पतीन् ॥",
+   "hi": "प्रियव्रत और उत्तानपाद के वंश और चरित्र, द्वीप, खंड, समुद्र, पर्वत, नदियाँ, उद्यान और वृक्ष,",
+   "en": "the lines and deeds of Priyavrata and Uttanapada, and continents, lands, oceans, mountains, rivers, gardens and trees,"
+  },
+  {
+   "n": 5,
+   "sa": "धरामण्डलसंस्थानं भागलक्षणमानतः ।\nज्योतिषां विवराणां च यथेदमसृजद्विभुः ॥",
+   "hi": "भूमंडल की रचना, उसके विभाग, लक्षण और माप, और ज्योतिर्लोक तथा पाताल, जैसे भगवान ने रचे, सब बताया।",
+   "en": "the layout of the earth with its divisions, features and measure, and the heavenly lights and lower worlds, as the Lord created them."
+  },
+  {
+   "n": 6,
+   "sa": "अधुनेह महाभाग यथैव नरकान्नरः ।\nनानोग्रयातनान्नेयात्तन्मे व्याख्यातुमर्हसि ॥",
+   "hi": "हे महाभाग! अब यह बताइए कि मनुष्य अनेक उग्र यातनाओं वाले नरकों में जाने से कैसे बच सकता है।”",
+   "en": "Now, most fortunate one, please explain to me how a person here may avoid going to the hells, with their many fierce torments.”"
+  },
+  {
+   "n": 7,
+   "sa": "न चेदिहैवापचितिं यथांहसः कृतस्य कुर्यान्मनौक्तपाणिभिः ।\nध्रुवं स वै प्रेत्य नरकानुपैति ये कीर्तिता मे भवतस्तिग्मयातनाः ॥",
+   "hi": "यदि मनुष्य मन, वाणी और हाथों से किए पाप का यहीं उचित प्रायश्चित न करे, तो मरकर वह अवश्य उन तीखी यातनाओं वाले नरकों में जाता है जिनका मैंने वर्णन किया।",
+   "en": "If a person does not here make proper amends for the sin done by mind, speech and hand, then after death he surely goes to the hells of sharp torment that I have told you of.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 8,
+   "sa": "तस्मात्पुरैवाश्विह पापनिष्कृतौ यतेत मृत्योरविपद्यतात्मना ।\nदोषस्य दृष्ट्वा गुरुलाघवं यथा भिषक्चिकित्सेत रुजां निदानवित् ॥",
+   "hi": "इसलिए मृत्यु से पहले, जब तक शरीर समर्थ है, पाप की गंभीरता देखकर शीघ्र प्रायश्चित का यत्न करना चाहिए, जैसे निदान जानने वाला वैद्य रोग की चिकित्सा करता है।",
+   "en": "So before death, while one still has strength, one should quickly strive to atone, looking at how heavy or light the fault is, as a physician who knows the cause treats a disease."
+  },
+  {
+   "n": 9,
+   "sa": "दृष्टश्रुताभ्यां यत्पापं जानन्नप्यात्मनोऽहितम् ।\nकरोति भूयो विवशः प्रायश्चित्तमथो कथम् ॥",
+   "hi": "“मनुष्य देखकर और सुनकर जानता है कि पाप उसका अहित करता है, फिर भी विवश होकर उसे बार-बार करता है। तब प्रायश्चित से क्या होगा?",
+   "en": "“A person knows from what he sees and hears that sin harms him, and yet, helpless, he does it again. What then is the use of atonement?",
+   "speaker_sa": "श्रीराजोवाच",
+   "speaker_hi": "राजा परीक्षित ने कहा",
+   "speaker_en": "King Parikshit said"
+  },
+  {
+   "n": 10,
+   "sa": "क्वचिन्निवर्ततेऽभद्रात्क्वचिच्चरति तत्पुनः ।\nप्रायश्चित्तमथोऽपार्थं मन्ये कुञ्जरशौचवत् ॥",
+   "hi": "वह कभी पाप से रुकता है और कभी फिर वही करता है। ऐसे प्रायश्चित को मैं हाथी के स्नान की तरह व्यर्थ मानता हूँ।”",
+   "en": "Sometimes he turns from wrong, and sometimes he does it again. I think that such atonement is useless, like an elephant's bath.”"
+  },
+  {
+   "n": 11,
+   "sa": "कर्मणा कर्मनिर्हारो न ह्यात्यन्तिक इष्यते ।\nअविद्वदधिकारित्वात्प्रायश्चित्तं विमर्शनम् ॥",
+   "hi": "कर्म से कर्म का पूरा नाश नहीं होता, क्योंकि वह अज्ञानी के लिए है। सच्चा प्रायश्चित विचार, अर्थात ज्ञान, है।",
+   "en": "Action is not held to do away with action completely, for it belongs to those without knowledge. True atonement is reflection.",
+   "speaker_sa": "श्रीबादरायणिरुवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 12,
+   "sa": "नाश्नतः पथ्यमेवान्नं व्याधयोऽभिभवन्ति हि ।\nएवं नियमकृद्राजन्शनैः क्षेमाय कल्पते ॥",
+   "hi": "हे राजन्! केवल पथ्य भोजन करने वाले को रोग नहीं दबाते। वैसे ही नियम से रहने वाला धीरे-धीरे कल्याण के योग्य होता है।",
+   "en": "O king, diseases do not overcome one who eats only wholesome food. So one who keeps to discipline slowly becomes fit for well-being."
+  },
+  {
+   "n": 13,
+   "sa": "तपसा ब्रह्मचर्येण शमेन च दमेन च ।\nत्यागेन सत्यशौचाभ्यां यमेन नियमेन वा ॥",
+   "hi": "तप, ब्रह्मचर्य, मन और इंद्रियों के संयम, त्याग, सत्य, पवित्रता, यम और नियम से",
+   "en": "By penance, celibacy, calm of mind, control of the senses, giving, truth, purity, restraints and observances,"
+  },
+  {
+   "n": 14,
+   "sa": "देहवाग्बुद्धिजं धीरा धर्मज्ञाः श्रद्धयान्विताः ।\nक्षिपन्त्यघं महदपि वेणुगुल्ममिवानलः ॥",
+   "hi": "श्रद्धा वाले, धर्म जानने वाले धीर पुरुष शरीर, वाणी और मन से हुए बड़े पाप को भी ऐसे नष्ट करते हैं जैसे अग्नि बाँस के झुरमुट को।",
+   "en": "steadfast people of faith, who know dharma, destroy even great sin born of body, speech and mind, as fire destroys a thicket of bamboo."
+  },
+  {
+   "n": 15,
+   "sa": "केचित्केवलया भक्त्या वासुदेवपरायणाः ।\nअघं धुन्वन्ति कार्त्स्न्येन नीहारमिव भास्करः ॥",
+   "hi": "और कुछ लोग वासुदेव के शरणागत होकर केवल भक्ति से सारे पापों को वैसे ही मिटा देते हैं जैसे सूर्य कुहरे को।",
+   "en": "Some, devoted wholly to Vasudeva, by devotion alone clear away sin completely, as the sun clears away mist."
+  },
+  {
+   "n": 16,
+   "sa": "न तथा ह्यघवान्राजन्पूयेत तपआदिभिः ।\nयथा कृष्णार्पितप्राणस्तत्पुरुषनिषेवया ॥",
+   "hi": "हे राजन्! पापी मनुष्य तप आदि से उतना पवित्र नहीं होता जितना कृष्ण को प्राण अर्पित करके उनके भक्तों की सेवा से।",
+   "en": "O king, a sinner is not made as pure by penance and the rest as by giving his life to Krishna and serving his people."
+  },
+  {
+   "n": 17,
+   "sa": "सध्रीचीनो ह्ययं लोके पन्थाः क्षेमोऽकुतोभयः ।\nसुशीलाः साधवो यत्र नारायणपरायणाः ॥",
+   "hi": "संसार में यही सीधा, कल्याणकारी और निर्भय मार्ग है, जिस पर नारायण के शरणागत सुशील साधु चलते हैं।",
+   "en": "This is the straight path in the world, safe and with no fear from anywhere, walked by good people of fine character who are devoted to Narayana."
+  },
+  {
+   "n": 18,
+   "sa": "प्रायश्चित्तानि चीर्णानि नारायणपराङ्मुखम् ।\nन निष्पुनन्ति राजेन्द्र सुराकुम्भमिवापगाः ॥",
+   "hi": "हे राजेंद्र! नारायण से विमुख मनुष्य को किए हुए प्रायश्चित वैसे ही पवित्र नहीं करते जैसे नदियाँ मदिरा के घड़े को।",
+   "en": "Great king, atonements performed do not cleanse one who has turned from Narayana, as rivers do not cleanse a jar of liquor."
+  },
+  {
+   "n": 19,
+   "sa": "सकृन्मनः कृष्णपदारविन्दयोर्निवेशितं तद्गुणरागि यैरिह ।\nन ते यमं पाशभृतश्च तद्भटान्स्वप्नेऽपि पश्यन्ति हि चीर्णनिष्कृताः ॥",
+   "hi": "जिन्होंने एक बार भी कृष्ण के गुणों में अनुरक्त मन उनके चरण-कमलों में लगाया, उनका प्रायश्चित हो चुका। वे स्वप्न में भी यमराज और उनके पाशधारी दूतों को नहीं देखते।",
+   "en": "Those who have even once set on Krishna's lotus feet a mind that loves his virtues have made their amends. Not even in a dream do they see Yama or his soldiers with their nooses."
+  },
+  {
+   "n": 20,
+   "sa": "अत्र चोदाहरन्तीममितिहासं पुरातनम् ।\nदूतानां विष्णुयमयोः संवादस्तं निबोध मे ॥",
+   "hi": "इस विषय में एक पुरानी कथा कही जाती है, विष्णु और यम के दूतों का संवाद। वह मुझसे सुनो।",
+   "en": "On this they tell an old story, a talk between the messengers of Vishnu and of Yama. Hear it from me."
+  },
+  {
+   "n": 21,
+   "sa": "कान्यकुब्जे द्विजः कश्चिद्दासीपतिरजामिलः ।\nनाम्ना नष्टसदाचारो दास्याः संसर्गदूषितः ॥",
+   "hi": "कान्यकुब्ज में अजामिल नाम का एक ब्राह्मण था, जो एक दासी का पति था। दासी की संगति से दूषित होकर उसका सदाचार नष्ट हो गया था।",
+   "en": "In Kanyakubja there was a brahmin named Ajamila, husband of a servant woman. Corrupted by his association with her, he had lost all right conduct."
+  },
+  {
+   "n": 22,
+   "sa": "बन्द्यक्षैः कैतवैश्चौर्यैर्गर्हितां वृत्तिमास्थितः ।\nबिभ्रत्कुटुम्बमशुचिर्यातयामास देहिनः ॥",
+   "hi": "वह लोगों को बंदी बनाकर, जुए, ठगी और चोरी की निंदित जीविका से कुटुंब पालता था और अपवित्र रहकर प्राणियों को कष्ट देता था।",
+   "en": "He lived by shameful means, holding people captive, dice, cheating and theft. So he fed his family, unclean, and tormented living beings."
+  },
+  {
+   "n": 23,
+   "sa": "एवं निवसतस्तस्य लालयानस्य तत्सुतान् ।\nकालोऽत्यगान्महान्राजन्नष्टाशीत्यायुषः समाः ॥",
+   "hi": "हे राजन्! इस प्रकार रहते और उसके पुत्रों को पालते हुए उसकी अट्ठासी वर्ष की लंबी आयु बीत गई।",
+   "en": "O king, as he lived like this, fondling her sons, a long time went by, eighty-eight years of his life."
+  },
+  {
+   "n": 24,
+   "sa": "तस्य प्रवयसः पुत्रा दश तेषां तु योऽवमः ।\nबालो नारायणो नाम्ना पित्रोश्च दयितो भृशम् ॥",
+   "hi": "उस वृद्ध के दस पुत्र थे। उनमें सबसे छोटा नारायण नाम का बालक था, जो माता-पिता को बहुत प्यारा था।",
+   "en": "The old man had ten sons. The youngest, a little boy named Narayana, was very dear to his parents."
+  },
+  {
+   "n": 25,
+   "sa": "स बद्धहृदयस्तस्मिन्नर्भके कलभाषिणि ।\nनिरीक्षमाणस्तल्लीलां मुमुदे जरठो भृशम् ॥",
+   "hi": "वृद्ध का हृदय उस तोतली बोली वाले बालक में बँधा था। उसका खेल देखकर वह बहुत प्रसन्न होता।",
+   "en": "The old man's heart was bound to that child with his sweet, lisping talk, and he delighted greatly in watching him play."
+  },
+  {
+   "n": 26,
+   "sa": "भुञ्जानः प्रपिबन्खादन्बालकं स्नेहयन्त्रितः ।\nभोजयन्पाययन्मूढो न वेदागतमन्तकम् ॥",
+   "hi": "स्नेह के वश होकर वह खाते-पीते समय बालक को भी खिलाता-पिलाता। वह मूढ़ यह न जान सका कि काल आ पहुँचा है।",
+   "en": "Ruled by affection, whenever he ate, drank or chewed something he fed the child and gave him drink too. The fool did not notice that Death had come."
+  },
+  {
+   "n": 27,
+   "sa": "स एवं वर्तमानोऽज्ञो मृत्युकाल उपस्थिते ।\nमतिं चकार तनये बाले नारायणाह्वये ॥",
+   "hi": "ऐसे ही रहते हुए मृत्यु का समय आने पर उस अज्ञानी का मन नारायण नाम के बालक पुत्र में ही लगा था।",
+   "en": "Living like this, when the hour of death was near, the ignorant man fixed his thoughts on his young son named Narayana."
+  },
+  {
+   "n": 28,
+   "sa": "स पाशहस्तांस्त्रीन्दृष्ट्वा पुरुषानतिदारुणान् ।\nवक्रतुण्डानूर्ध्वरोम्ण आत्मानं नेतुमागतान् ॥",
+   "hi": "उसने तीन अत्यंत भयंकर पुरुषों को देखा, जिनके हाथों में पाश, मुख टेढ़े और रोम खड़े थे। वे उसे लेने आए थे।",
+   "en": "He saw three most frightful men with nooses in their hands, twisted faces and hair standing on end, who had come to take him away."
+  },
+  {
+   "n": 29,
+   "sa": "दूरे क्रीडनकासक्तं पुत्रं नारायणाह्वयम् ।\nप्लावितेन स्वरेणोच्चैराजुहावाकुलेन्द्रियः ॥",
+   "hi": "दूर खेल में लगे अपने नारायण नाम के पुत्र को उसने व्याकुल होकर ऊँचे और लंबे स्वर में पुकारा।",
+   "en": "His senses in turmoil, he called in a loud, long-drawn cry to his son named Narayana, who was busy playing some way off."
+  },
+  {
+   "n": 30,
+   "sa": "निशम्य म्रियमाणस्य मुखतो हरिकीर्तनम् ।\nभर्तुर्नाम महाराज पार्षदाः सहसापतन् ॥",
+   "hi": "हे महाराज! मरते हुए मनुष्य के मुख से हरि का नाम, अपने स्वामी का नाम, सुनकर भगवान के पार्षद तुरंत आ पहुँचे।",
+   "en": "Great king, the Lord's attendants heard Hari's name, their master's name, from the mouth of the dying man, and at once they came down."
+  },
+  {
+   "n": 31,
+   "sa": "विकर्षतोऽन्तर्हृदयाद्दासीपतिमजामिलम् ।\nयमप्रेष्यान्विष्णुदूता वारयामासुरोजसा ॥",
+   "hi": "यमदूत दासी के पति अजामिल को उसके हृदय के भीतर से खींच रहे थे। विष्णु के दूतों ने उन्हें बलपूर्वक रोक दिया।",
+   "en": "Yama's servants were dragging Ajamila, the servant woman's husband, out from within his heart, when Vishnu's messengers stopped them by force."
+  },
+  {
+   "n": 32,
+   "sa": "ऊचुर्निषेधितास्तांस्ते वैवस्वतपुरःसराः ।\nके यूयं प्रतिषेद्धारो धर्मराजस्य शासनम् ॥",
+   "hi": "रोके जाने पर यमराज के उन सेवकों ने कहा, “धर्मराज की आज्ञा को रोकने वाले तुम कौन हो?",
+   "en": "Checked like this, the servants of Vivasvan's son said to them, “Who are you, who hinder the command of the king of dharma?"
+  },
+  {
+   "n": 33,
+   "sa": "कस्य वा कुत आयाताः कस्मादस्य निषेधथ ।\nकिं देवा उपदेवा या यूयं किं सिद्धसत्तमाः ॥",
+   "hi": "किसके हो? कहाँ से आए हो? इसे ले जाने से क्यों रोकते हो? क्या तुम देवता हो, उपदेवता हो या श्रेष्ठ सिद्ध?",
+   "en": "Whose are you, and where have you come from? Why do you forbid us to take this man? Are you gods, demigods, or the best of siddhas?"
+  },
+  {
+   "n": 34,
+   "sa": "सर्वे पद्मपलाशाक्षाः पीतकौशेयवाससः ।\nकिरीटिनः कुण्डलिनो लसत्पुष्करमालिनः ॥",
+   "hi": "तुम सबके नेत्र कमल की पंखुड़ी जैसे हैं। तुम पीले रेशमी वस्त्र, मुकुट, कुंडल और चमकती कमल-मालाएँ पहने हो।",
+   "en": "You all have eyes like lotus petals, and wear yellow silk, crowns, earrings and shining garlands of lotus."
+  },
+  {
+   "n": 35,
+   "sa": "सर्वे च नूत्नवयसः सर्वे चारुचतुर्भुजाः ।\nधनुर्निषङ्गासिगदा शङ्खचक्राम्बुजश्रियः ॥",
+   "hi": "सब नवयुवक हो, सबकी चार सुंदर भुजाएँ हैं, और धनुष, तरकश, तलवार, गदा, शंख, चक्र और कमल से शोभित हो।",
+   "en": "You are all in fresh youth, all with four beautiful arms, and are splendid with bow, quiver, sword, mace, conch, discus and lotus."
+  },
+  {
+   "n": 36,
+   "sa": "दिशो वितिमिरालोकाः कुर्वन्तः स्वेन तेजसा ।\nकिमर्थं धर्मपालस्य किङ्करान्नो निषेधथ ॥",
+   "hi": "अपने तेज से दिशाओं का अंधकार मिटाकर उन्हें प्रकाशित कर रहे हो। हम धर्मपाल के सेवकों को क्यों रोकते हो?”",
+   "en": "With your own radiance you drive darkness from the directions and fill them with light. Why do you hinder us, servants of the guardian of dharma?”"
+  },
+  {
+   "n": 37,
+   "sa": "इत्युक्ते यमदूतैस्ते वासुदेवोक्तकारिणः ।\nतान्प्रत्यूचुः प्रहस्येदं मेघनिर्ह्रादया गिरा ॥",
+   "hi": "यमदूतों के ऐसा कहने पर वासुदेव की आज्ञा का पालन करने वाले उन पार्षदों ने हँसकर मेघ जैसी गंभीर वाणी में उत्तर दिया:",
+   "en": "When Yama's messengers had said this, those who do Vasudeva's bidding laughed, and answered them in voices like the rumble of clouds:",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 38,
+   "sa": "यूयं वै धर्मराजस्य यदि निर्देशकारिणः ।\nब्रूत धर्मस्य नस्तत्त्वं यच्चाधर्मस्य लक्षणम् ॥",
+   "hi": "“यदि तुम सचमुच धर्मराज के आज्ञाकारी हो, तो हमें धर्म का तत्त्व और अधर्म का लक्षण बताओ।",
+   "en": "“If you truly carry out the orders of the king of dharma, tell us the truth of dharma, and what marks adharma.",
+   "speaker_sa": "श्रीविष्णुदूता ऊचुः",
+   "speaker_hi": "विष्णु के दूतों ने कहा",
+   "speaker_en": "Vishnu's messengers said"
+  },
+  {
+   "n": 39,
+   "sa": "कथं स्विद्ध्रियते दण्डः किं वास्य स्थानमीप्सितम् ।\nदण्ड्याः किं कारिणः सर्वे आहो स्वित्कतिचिन्नृणाम् ॥",
+   "hi": "दंड कैसे दिया जाता है? उसका उचित पात्र कौन है? क्या सब कर्म करने वाले दंड के योग्य हैं, या मनुष्यों में कुछ ही?”",
+   "en": "How is punishment to be given? Who is its proper object? Are all who act to be punished, or only some among people?”"
+  },
+  {
+   "n": 40,
+   "sa": "वेदप्रणिहितो धर्मो ह्यधर्मस्तद्विपर्ययः ।\nवेदो नारायणः साक्षात्स्वयम्भूरिति शुश्रुम ॥",
+   "hi": "“वेद ने जो कहा है, वह धर्म है, और उसके विपरीत अधर्म। हमने सुना है कि वेद स्वयंभू और साक्षात् नारायण हैं।",
+   "en": "“Dharma is what the Veda has laid down, and adharma is its opposite. The Veda, we have heard, is Narayana himself, the self-born.",
+   "speaker_sa": "यमदूता ऊचुः",
+   "speaker_hi": "यमदूतों ने कहा",
+   "speaker_en": "Yama's messengers said"
+  },
+  {
+   "n": 41,
+   "sa": "येन स्वधाम्न्यमी भावा रजःसत्त्वतमोमयाः ।\nगुणनामक्रियारूपैर्विभाव्यन्ते यथातथम् ॥",
+   "hi": "उन्हीं के द्वारा, उन्हीं के स्वरूप में, रज, सत्त्व और तम से बने ये सब पदार्थ अपने-अपने गुण, नाम, कर्म और रूप से ठीक-ठीक अलग किए गए हैं।",
+   "en": "By him, within his own being, all these things made of rajas, sattva and tamas are properly marked out by their qualities, names, actions and forms."
+  },
+  {
+   "n": 42,
+   "sa": "सूर्योऽग्निः खं मरुद्देवः सोमः सन्ध्याहनी दिशः ।\nकं कुः स्वयं धर्म इति ह्येते दैह्यस्य साक्षिणः ॥",
+   "hi": "सूर्य, अग्नि, आकाश, वायु, देवता, चंद्रमा, संध्या, दिन-रात, दिशाएँ, जल, पृथ्वी और स्वयं धर्म, ये देहधारी के कर्मों के साक्षी हैं।",
+   "en": "Sun, fire, sky, wind, the gods, moon, twilight, day and night, the directions, water, earth and Dharma himself: these are the witnesses of an embodied being."
+  },
+  {
+   "n": 43,
+   "sa": "एतैरधर्मो विज्ञातः स्थानं दण्डस्य युज्यते ।\nसर्वे कर्मानुरोधेन दण्डमर्हन्ति कारिणः ॥",
+   "hi": "इन्हीं से अधर्म का पता चलता है और दंड का पात्र निश्चित होता है। सब कर्म करने वाले अपने कर्म के अनुसार दंड के योग्य हैं।",
+   "en": "By these adharma is known, and the object of punishment is decided. All who act deserve punishment according to their deeds."
+  },
+  {
+   "n": 44,
+   "sa": "सम्भवन्ति हि भद्राणि विपरीतानि चानघाः ।\nकारिणां गुणसङ्गोऽस्ति देहवान्न ह्यकर्मकृत् ॥",
+   "hi": "हे निष्पाप जनो! कर्म करने वालों से भले और बुरे दोनों कर्म होते हैं, क्योंकि उनका गुणों से संग है। कोई देहधारी बिना कर्म के नहीं रहता।",
+   "en": "Sinless ones, good deeds come from doers, and their opposite too, for they are attached to the qualities, and no one with a body is without action."
+  },
+  {
+   "n": 45,
+   "sa": "येन यावान्यथाधर्मो धर्मो वेह समीहितः ।\nस एव तत्फलं भुङ्क्ते तथा तावदमुत्र वै ॥",
+   "hi": "जो जिस प्रकार और जितना धर्म या अधर्म यहाँ करता है, वह परलोक में उसी प्रकार और उतना ही फल भोगता है।",
+   "en": "Whoever does dharma or adharma here, in whatever way and to whatever extent, enjoys its fruit in the next world in the same way and to the same extent."
+  },
+  {
+   "n": 46,
+   "sa": "यथेह देवप्रवरास्त्रैविध्यमुपलभ्यते ।\nभूतेषु गुणवैचित्र्यात्तथान्यत्रानुमीयते ॥",
+   "hi": "हे श्रेष्ठ देवो! जैसे गुणों की विचित्रता से यहाँ प्राणियों में तीन प्रकार के भेद दिखते हैं, वैसे ही परलोक में भी अनुमान किए जाते हैं।",
+   "en": "Best of gods, as three kinds of beings are seen here, from the variety of the qualities, so we infer it to be elsewhere too."
+  },
+  {
+   "n": 47,
+   "sa": "वर्तमानोऽन्ययोः कालो गुणाभिज्ञापको यथा ।\nएवं जन्मान्ययोरेतद्धर्माधर्मनिदर्शनम् ॥",
+   "hi": "जैसे वर्तमान काल बीते और आने वाले काल के गुण बता देता है, वैसे ही यह जन्म पिछले और अगले जन्मों के धर्म-अधर्म को दिखाता है।",
+   "en": "As the present season reveals the qualities of the past and the future, so this birth shows the dharma and adharma of those before and after."
+  },
+  {
+   "n": 48,
+   "sa": "मनसैव पुरे देवः पूर्वरूपं विपश्यति ।\nअनुमीमांसतेऽपूर्वं मनसा भगवानजः ॥",
+   "hi": "अजन्मा भगवान यमराज अपनी नगरी में बैठे हुए मन से ही जीव का पूर्वरूप देख लेते हैं और उसी से उसके भावी रूप का विचार करते हैं।",
+   "en": "The god Yama, the unborn lord, seated in his city, sees with the mind a being's former form, and with the mind considers what is to come."
+  },
+  {
+   "n": 49,
+   "sa": "यथाज्ञस्तमसा युक्त उपास्ते व्यक्तमेव हि ।\nन वेद पूर्वमपरं नष्टजन्मस्मृतिस्तथा ॥",
+   "hi": "जैसे नींद में पड़ा अज्ञानी मनुष्य स्वप्न के शरीर को ही अपना मानता है, वैसे ही पिछले जन्म की स्मृति नष्ट होने से जीव वर्तमान को ही जानता है, पहले या बाद को नहीं।",
+   "en": "As one without knowledge, sunk in the darkness of sleep, takes only what then appears to be himself, so a being whose memory of past birth is lost knows nothing of before or after."
+  },
+  {
+   "n": 50,
+   "sa": "पञ्चभिः कुरुते स्वार्थान्पञ्च वेदाथ पञ्चभिः ।\nएकस्तु षोडशेन त्रीन्स्वयं सप्तदशोऽश्नुते ॥",
+   "hi": "वह पाँच कर्मेंद्रियों से कर्म करता है, पाँच ज्ञानेंद्रियों से पाँच विषय जानता है, और सोलहवें मन के साथ, स्वयं सत्रहवाँ होकर, अकेला ही तीनों के फल भोगता है।",
+   "en": "With five organs he does what he wants, and with five senses he knows five kinds of object. With the mind as sixteenth, he himself, the seventeenth, alone enjoys the three."
+  },
+  {
+   "n": 51,
+   "sa": "तदेतत्षोडशकलं लिङ्गं शक्तित्रयं महत् ।\nधत्तेऽनुसंसृतिं पुंसि हर्षशोकभयार्तिदाम् ॥",
+   "hi": "सोलह अंगों वाला यह सूक्ष्म शरीर तीन गुणों की महान शक्ति है। यही जीव को हर्ष, शोक, भय और पीड़ा देने वाले जन्म-मरण में डालता है।",
+   "en": "This subtle body of sixteen parts, great with the power of the three qualities, lays upon a person rebirth, which gives joy, grief, fear and pain."
+  },
+  {
+   "n": 52,
+   "sa": "देह्यज्ञोऽजितषड्वर्गो नेच्छन्कर्माणि कार्यते ।\nकोशकार इवात्मानं कर्मणाच्छाद्य मुह्यति ॥",
+   "hi": "छह शत्रुओं को न जीतने वाला अज्ञानी देहधारी न चाहते हुए भी कर्म करता है। रेशम के कीड़े की तरह अपने को कर्म से लपेटकर वह मोह में पड़ता है।",
+   "en": "The ignorant embodied one, who has not conquered the six passions, is made to act even against his will. Like a silkworm he wraps himself in deeds, and is bewildered."
+  },
+  {
+   "n": 53,
+   "sa": "न हि कश्चित्क्षणमपि जातु तिष्ठत्यकर्मकृत् ।\nकार्यते ह्यवशः कर्म गुणैः स्वाभाविकैर्बलात् ॥",
+   "hi": "कोई भी कभी क्षण भर भी बिना कर्म किए नहीं रहता। स्वभाव से उत्पन्न गुण उसे विवश करके बलपूर्वक कर्म कराते हैं।",
+   "en": "No one ever stays even for a moment without doing something. Helpless, he is forced to act by the qualities born of his own nature."
+  },
+  {
+   "n": 54,
+   "sa": "लब्ध्वा निमित्तमव्यक्तं व्यक्ताव्यक्तं भवत्युत ।\nयथायोनि यथाबीजं स्वभावेन बलीयसा ॥",
+   "hi": "अदृश्य कर्म को निमित्त पाकर, प्रबल स्वभाव से, योनि और बीज के अनुसार जीव के सूक्ष्म और स्थूल शरीर बनते हैं।",
+   "en": "Taking hold of an unseen cause, bodies subtle and gross come to be, according to womb and seed, through the strong force of one's nature."
+  },
+  {
+   "n": 55,
+   "sa": "एष प्रकृतिसङ्गेन पुरुषस्य विपर्ययः ।\nआसीत्स एव न चिरादीशसङ्गाद्विलीयते ॥",
+   "hi": "प्रकृति के संग से पुरुष की यह उलटी दशा हुई है। ईश्वर के संग से वह शीघ्र ही मिट जाती है।",
+   "en": "This reversal of the person came by association with nature. By association with the Lord it soon dissolves."
+  },
+  {
+   "n": 56,
+   "sa": "अयं हि श्रुतसम्पन्नः शीलवृत्तगुणालयः ।\nधृतव्रतो मृदुर्दान्तः सत्यवाङ्मन्त्रविच्छुचिः ॥",
+   "hi": "यह अजामिल पहले शास्त्रज्ञ, शील, सदाचार और गुणों का घर, व्रती, कोमल, संयमी, सत्यवादी, मंत्रज्ञ और पवित्र था।",
+   "en": "This man was once well versed in scripture, a home of good character, conduct and virtue, true to his vows, gentle, self-controlled, truthful, learned in mantras, and pure."
+  },
+  {
+   "n": 57,
+   "sa": "गुर्वग्न्यतिथिवृद्धानां शुश्रूषुरनहङ्कृतः ।\nसर्वभूतसुहृत्साधुर्मितवागनसूयकः ॥",
+   "hi": "वह गुरु, अग्नि, अतिथि और वृद्धों की सेवा करता, अहंकार रहित, सब प्राणियों का मित्र, साधु, कम बोलने वाला और ईर्ष्या रहित था।",
+   "en": "He served guru, fire, guests and elders. He had no pride, was the friend of all beings, good, sparing in speech, and without envy."
+  },
+  {
+   "n": 58,
+   "sa": "एकदासौ वनं यातः पितृसन्देशकृद्द्विजः ।\nआदाय तत आवृत्तः फलपुष्पसमित्कुशान् ॥",
+   "hi": "एक दिन यह ब्राह्मण पिता की आज्ञा से वन गया और फल, फूल, समिधा तथा कुश लेकर लौट रहा था।",
+   "en": "One day this brahmin went to the forest on his father's errand, and was coming back with fruit, flowers, firewood and kusha grass."
+  },
+  {
+   "n": 59,
+   "sa": "ददर्श कामिनं कञ्चिच्छूद्रं सह भुजिष्यया ।\nपीत्वा च मधु मैरेयं मदाघूर्णितनेत्रया ॥",
+   "hi": "मार्ग में उसने एक कामी शूद्र को एक दासी के साथ देखा। दोनों ने तीखी मदिरा पी थी और दासी के नेत्र मद से घूम रहे थे।",
+   "en": "He saw a shudra, full of desire, with a servant woman. They had drunk strong liquor, and her eyes rolled with drink."
+  },
+  {
+   "n": 60,
+   "sa": "मत्तया विश्लथन्नीव्या व्यपेतं निरपत्रपम् ।\nक्रीडन्तमनुगायन्तं हसन्तमनयान्तिके ॥",
+   "hi": "वह मतवाली थी और उसके वस्त्र खिसक रहे थे। मर्यादा से गिरा वह पुरुष निर्लज्ज होकर उसके पास क्रीड़ा करता, गाता और हँसता था।",
+   "en": "She was drunk, her clothes slipping loose. The man, lost to decency and without shame, played, sang and laughed beside her."
+  },
+  {
+   "n": 61,
+   "sa": "दृष्ट्वा तां कामलिप्तेन बाहुना परिरम्भिताम् ।\nजगाम हृच्छयवशं सहसैव विमोहितः ॥",
+   "hi": "काम से भरी भुजाओं में आलिंगित उस स्त्री को देखकर अजामिल मोहित हो गया और सहसा कामना के वश में हो गया।",
+   "en": "When he saw her clasped in the man's arms, he was suddenly bewildered, and fell under the power of desire."
+  },
+  {
+   "n": 62,
+   "sa": "स्तम्भयन्नात्मनात्मानं यावत्सत्त्वं यथाश्रुतम् ।\nन शशाक समाधातुं मनो मदनवेपितम् ॥",
+   "hi": "अपने धैर्य और शास्त्र-ज्ञान के बल से उसने अपने को रोकना चाहा, पर काम से काँपते मन को स्थिर न कर सका।",
+   "en": "He tried to hold himself back with such firmness and learning as he had, but he could not steady his mind, shaken by love."
+  },
+  {
+   "n": 63,
+   "sa": "तन्निमित्तस्मरव्याज ग्रहग्रस्तो विचेतनः ।\nतामेव मनसा ध्यायन्स्वधर्माद्विरराम ह ॥",
+   "hi": "उस स्त्री के कारण काम रूपी ग्रह ने उसे पकड़ लिया और वह सुध-बुध खो बैठा। मन से उसी का ध्यान करते हुए उसने अपना धर्म छोड़ दिया।",
+   "en": "Because of her he was seized by desire as by a planet, and lost his judgement. Thinking only of her, he gave up his own duty."
+  },
+  {
+   "n": 64,
+   "sa": "तामेव तोषयामास पित्र्येणार्थेन यावता ।\nग्राम्यैर्मनोरमैः कामैः प्रसीदेत यथा तथा ॥",
+   "hi": "पिता का सारा धन लगाकर, मनोहर सांसारिक भोगों से, जैसे भी वह प्रसन्न हो, वह उसी को प्रसन्न करने लगा।",
+   "en": "With all his father's money he set about pleasing her alone, with charming worldly pleasures, in whatever way she would be pleased."
+  },
+  {
+   "n": 65,
+   "sa": "विप्रां स्वभार्यामप्रौढां कुले महति लम्भिताम् ।\nविससर्जाचिरात्पापः स्वैरिण्यापाङ्गविद्धधीः ॥",
+   "hi": "उस स्त्री की चितवन से बिंधी बुद्धि वाले उस पापी ने अपनी ब्राह्मण पत्नी को, जो युवा और बड़े कुल की थी, शीघ्र ही छोड़ दिया।",
+   "en": "His mind pierced by the glances of that loose woman, the sinner soon abandoned his own brahmin wife, young and given to him from a great family."
+  },
+  {
+   "n": 66,
+   "sa": "यतस्ततश्चोपनिन्ये न्यायतोऽन्यायतो धनम् ।\nबभारास्याः कुटुम्बिन्याः कुटुम्बं मन्दधीरयम् ॥",
+   "hi": "वह मूर्ख न्याय या अन्याय से, जहाँ-तहाँ से धन लाकर उस गृहिणी का कुटुंब पालता रहा।",
+   "en": "This foolish man brought in money from here and there, by fair means or foul, and supported that woman's household."
+  },
+  {
+   "n": 67,
+   "sa": "यदसौ शास्त्रमुल्लङ्घ्य स्वैरचार्यतिगर्हितः ।\nअवर्तत चिरं कालमघायुरशुचिर्मलात् ॥",
+   "hi": "इसने शास्त्र का उल्लंघन करके मनमाना और निंदित आचरण किया। अपवित्र, पाप भरे जीवन में इसने बहुत समय बिताया।",
+   "en": "He broke the rules of scripture and lived as he pleased, much blamed by good people. For a long time he lived a sinful life, impure with its filth."
+  },
+  {
+   "n": 68,
+   "sa": "तत एनं दण्डपाणेः सकाशं कृतकिल्बिषम् ।\nनेष्यामोऽकृतनिर्वेशं यत्र दण्डेन शुद्ध्यति ॥",
+   "hi": "इसने पाप का प्रायश्चित नहीं किया। इसलिए हम इस पापी को दंडधारी यमराज के पास ले जाएँगे, जहाँ दंड पाकर यह शुद्ध होगा।”",
+   "en": "So we will take this sinner, who has made no amends, to the holder of the rod, where by punishment he will be made pure.”"
+  }
+ ]
+}
