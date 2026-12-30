@@ -764,12 +764,14 @@
     {
      "n": 4,
      "title_hi": "हिरण्यकशिपु का अत्याचार और प्रह्लाद के गुण",
-     "title_en": "Hiranyakashipu's tyranny and Prahlada's virtues"
+     "title_en": "Hiranyakashipu's tyranny and Prahlada's virtues",
+     "ready": true
     },
     {
      "n": 5,
      "title_hi": "प्रह्लाद को मारने के प्रयत्न",
-     "title_en": "The attempts to kill Prahlada"
+     "title_en": "The attempts to kill Prahlada",
+     "ready": true
     },
     {
      "n": 6,
@@ -784,7 +786,8 @@
     {
      "n": 8,
      "title_hi": "नृसिंह का प्राकट्य और हिरण्यकशिपु वध",
-     "title_en": "Narasimha appears and slays Hiranyakashipu"
+     "title_en": "Narasimha appears and slays Hiranyakashipu",
+     "ready": true
     },
     {
      "n": 9,

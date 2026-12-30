@@ -1,0 +1,409 @@
+{
+ "skandha": 7,
+ "chapter": 8,
+ "title_hi": "नृसिंह का प्राकट्य और हिरण्यकशिपु वध",
+ "title_en": "Narasimha appears and slays Hiranyakashipu",
+ "summary_hi": "प्रह्लाद की बात सुनकर दैत्य बालक भी भक्ति की ओर मुड़ते हैं। क्रोधित हिरण्यकशिपु प्रह्लाद को मारने को तैयार होकर पूछता है कि उसका ईश्वर इस खंभे में क्यों नहीं दिखता, और खंभे पर मुक्का मारता है। नृसिंह प्रकट होते हैं और द्वार पर, अपनी जाँघों पर रखकर, नखों से उसे चीर डालते हैं। फिर देवता, ऋषि और सब गण अलग-अलग उनकी स्तुति करते हैं।",
+ "summary_en": "Hearing Prahlada, the daitya boys too turn to devotion. The enraged Hiranyakashipu, ready to kill him, asks why his Lord is not seen in the pillar, and strikes it with his fist. Narasimha appears and, holding him across his thighs in a doorway, tears him open with his nails. Then the gods, sages and all the hosts praise him one after another.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "अथ दैत्यसुताः सर्वे श्रुत्वा तदनुवर्णितम्\nजगृहुर्निरवद्यत्वान्नैव गुर्वनुशिक्षितम् ॥",
+   "hi": "प्रह्लाद की बात सुनकर सब दैत्य बालकों ने उसे निर्दोष मानकर ग्रहण किया, गुरु की सिखाई बातों को नहीं।",
+   "en": "When all the daitya boys had heard what he explained, they accepted it, since it was without fault, and not what the guru had taught them.",
+   "speaker_sa": "श्रीनारद उवाच",
+   "speaker_hi": "नारद ने कहा",
+   "speaker_en": "Narada said"
+  },
+  {
+   "n": 2,
+   "sa": "अथाचार्यसुतस्तेषां बुद्धिमेकान्तसंस्थिताम्\nआलक्ष्य भीतस्त्वरितो राज्ञ आवेदयद्यथा ॥",
+   "hi": "आचार्य के पुत्र ने देखा कि उनकी बुद्धि एक परम तत्त्व में स्थिर हो गई है। डरकर उसने शीघ्र राजा को सारी बात बता दी।",
+   "en": "The teacher's son saw that their minds had settled on the one goal. He was afraid, and quickly reported it to the king just as it was."
+  },
+  {
+   "n": 3,
+   "sa": "श्रुत्वा तदप्रियं दैत्यो दुःसहं तनयानयम्\nकोपावेशचलद्गात्रः पुत्रं हन्तुं मनो दधे ॥",
+   "hi": "पुत्र की यह अप्रिय और असह्य उद्दंडता सुनकर दैत्य का शरीर क्रोध से काँपने लगा और उसने पुत्र को मारने का निश्चय किया।",
+   "en": "When the daitya heard of his son's misconduct, unwelcome and unbearable to him, his body shook with rage, and he made up his mind to kill his son."
+  },
+  {
+   "n": 4,
+   "sa": "क्षिप्त्वा परुषया वाचा प्रह्रादमतदर्हणम्\nआहेक्षमाणः पापेन तिरश्चीनेन चक्षुषा ॥",
+   "hi": "जो तिरस्कार के योग्य न था, उस प्रह्लाद को कठोर वाणी से धिक्कारकर, पाप भरी टेढ़ी दृष्टि से देखते हुए उसने कहा।",
+   "en": "He abused Prahlada, who did not deserve it, in harsh words, looked at him with an evil, slanting eye, and spoke."
+  },
+  {
+   "n": 5,
+   "sa": "प्रश्रयावनतं दान्तं बद्धाञ्जलिमवस्थितम्\nसर्पः पदाहत इव श्वसन्प्रकृतिदारुणः ॥",
+   "hi": "संयमी प्रह्लाद विनय से झुका, हाथ जोड़े खड़ा था, और स्वभाव से क्रूर हिरण्यकशिपु पैर से दबे साँप की तरह फुफकार रहा था।",
+   "en": "Prahlada stood self-controlled, bowed in humility, with joined palms. The other, cruel by nature, was hissing like a snake struck by a foot."
+  },
+  {
+   "n": 6,
+   "sa": "हे दुर्विनीत मन्दात्मन्कुलभेदकराधम\nस्तब्धं मच्छासनोद्वृत्तं नेष्ये त्वाद्य यमक्षयम् ॥",
+   "hi": "“अरे उद्दंड! मूर्ख! कुल में फूट डालने वाले नीच! तू मेरी आज्ञा का उल्लंघन करने वाला हठी है। आज मैं तुझे यमलोक पहुँचाऊँगा।",
+   "en": "“Insolent, slow-witted wretch, lowest of those who divide a family! You are stubborn and have broken my command. Today I will send you to the house of Yama.",
+   "speaker_sa": "श्रीहिरण्यकशिपुरुवाच",
+   "speaker_hi": "हिरण्यकशिपु ने कहा",
+   "speaker_en": "Hiranyakashipu said"
+  },
+  {
+   "n": 7,
+   "sa": "क्रुद्धस्य यस्य कम्पन्ते त्रयो लोकाः सहेश्वराः\nतस्य मेऽभीतवन्मूढ शासनं किं बलोऽत्यगाः ॥",
+   "hi": "मूर्ख! जिसके क्रोधित होने पर ईश्वरों सहित तीनों लोक काँपते हैं, उस मेरी आज्ञा को तूने निडर होकर किसके बल पर तोड़ा?”",
+   "en": "When I am angry the three worlds tremble, and their lords with them. By whose strength, fool, did you break my command, as if you had no fear?”"
+  },
+  {
+   "n": 8,
+   "sa": "न केवलं मे भवतश्च राजन्स वै बलं बलिनां चापरेषाम्\nपरेऽवरेऽमी स्थिरजङ्गमा ये ब्रह्मादयो येन वशं प्रणीताः ॥",
+   "hi": "“हे राजन्! जिन्होंने ब्रह्मा आदि छोटे-बड़े सब चर-अचर प्राणियों को वश में किया है, वे केवल मेरे और आपके ही नहीं, दूसरे सब बलवानों के भी बल हैं।",
+   "en": "“O king, he is the strength not only of me and of you, but of all others who are strong. By him all beings, high and low, still and moving, from Brahma down, have been brought under control.",
+   "speaker_sa": "श्रीप्रह्राद उवाच",
+   "speaker_hi": "प्रह्लाद ने कहा",
+   "speaker_en": "Prahlada said"
+  },
+  {
+   "n": 9,
+   "sa": "स ईश्वरः काल उरुक्रमोऽसावोजः सहः सत्त्वबलेन्द्रियात्मा\nस एव विश्वं परमः स्वशक्तिभिः सृजत्यवत्यत्ति गुणत्रयेशः ॥",
+   "hi": "वे ही ईश्वर, काल और विशाल पग वाले हैं। वे ही इंद्रियों का बल, मन का बल, धैर्य, शरीर का बल और इंद्रियों के आत्मा हैं। तीनों गुणों के स्वामी वे परमेश्वर अपनी शक्तियों से विश्व को रचते, पालते और समेटते हैं।",
+   "en": "He is the Lord, he is Time, he of the great strides. He is vigour and might, courage, strength and the self of the senses. Master of the three qualities, the supreme one creates this universe by his own powers, protects it and consumes it."
+  },
+  {
+   "n": 10,
+   "sa": "जह्यासुरं भावमिमं त्वमात्मनः समं मनो धत्स्व न सन्ति विद्विषः\nऋतेऽजितादात्मन उत्पथे स्थितात्तद्धि ह्यनन्तस्य महत्समर्हणम् ॥",
+   "hi": "आप अपना यह असुर-भाव छोड़ दीजिए और मन को सबके प्रति समान रखिए। कुमार्ग पर चलने वाले, न जीते हुए अपने मन के सिवा कोई शत्रु नहीं है। सबमें समता ही अनंत भगवान की सबसे बड़ी पूजा है।",
+   "en": "Give up this asura nature of yours, and hold your mind equal toward all. There are no enemies except one's own unconquered mind when it takes the wrong path. That evenness is the greatest worship of the Infinite."
+  },
+  {
+   "n": 11,
+   "sa": "दस्यून्पुरा षण्न विजित्य लुम्पतो मन्यन्त एके स्वजिता दिशो दश\nजितात्मनो ज्ञस्य समस्य देहिनां साधोः स्वमोहप्रभवाः कुतः परे ॥",
+   "hi": "कुछ लोग अपना सब कुछ लूटने वाले छह डाकुओं, इंद्रियों और मन, को जीते बिना ही मानते हैं कि हमने दसों दिशाएँ जीत लीं। जो ज्ञानी साधु अपने को जीत चुका और सब प्राणियों के प्रति समान है, उसके लिए अपने ही मोह से उत्पन्न शत्रु कहाँ?”",
+   "en": "Some people have not first conquered the six robbers who plunder them, the senses and the mind, yet think that they have conquered the ten directions. For a good man who has conquered himself, who is wise and equal to all beings, where are there enemies? They come only from one's own delusion.”"
+  },
+  {
+   "n": 12,
+   "sa": "व्यक्तं त्वं मर्तुकामोऽसि योऽतिमात्रं विकत्थसे\nमुमूर्षूणां हि मन्दात्मन्ननु स्युर्विक्लवा गिरः ॥",
+   "hi": "“मूर्ख! तू अवश्य मरना चाहता है, जो इतनी बढ़-चढ़कर बातें करता है। मरने वालों की वाणी ऐसी ही बहकी हुई होती है।",
+   "en": "“It is plain that you want to die, since you boast beyond all bounds. Fool, the speech of those about to die becomes confused.",
+   "speaker_sa": "श्रीहिरण्यकशिपुरुवाच",
+   "speaker_hi": "हिरण्यकशिपु ने कहा",
+   "speaker_en": "Hiranyakashipu said"
+  },
+  {
+   "n": 13,
+   "sa": "यस्त्वया मन्दभाग्योक्तो मदन्यो जगदीश्वरः\nक्वासौ यदि स सर्वत्र कस्मात्स्तम्भे न दृश्यते ॥",
+   "hi": "अभागे! मेरे सिवा जिस दूसरे जगदीश्वर की तू बात करता है, वह कहाँ है? यदि वह सब जगह है, तो इस खंभे में क्यों नहीं दिखता?",
+   "en": "Wretch, this other lord of the world you speak of, besides me, where is he? If he is everywhere, why is he not seen in this pillar?"
+  },
+  {
+   "n": 14,
+   "sa": "सोऽहं विकत्थमानस्य शिरः कायाद्धरामि ते\nगोपायेत हरिस्त्वाद्य यस्ते शरणमीप्सितम् ॥",
+   "hi": "डींग मारने वाले तेरे सिर को मैं धड़ से अलग करता हूँ। जिसे तू अपनी मनचाही शरण मानता है, वह हरि आज तेरी रक्षा करे।”",
+   "en": "You boast, so I will take your head from your body. Let Hari, the refuge you long for, protect you today!”"
+  },
+  {
+   "n": 15,
+   "sa": "एवं दुरुक्तैर्मुहुरर्दयन्रुषा सुतं महाभागवतं महासुरः\nखड्गं प्रगृह्योत्पतितो वरासनात्स्तम्भं तताडातिबलः स्वमुष्टिना ॥",
+   "hi": "इस प्रकार महान भक्त अपने पुत्र को क्रोध से बार-बार कटु वचनों से पीड़ा देकर वह महाबली असुर तलवार लेकर श्रेष्ठ सिंहासन से कूदा और उसने खंभे पर मुट्ठी मारी।",
+   "en": "So in his rage the great asura tormented his son, that great devotee, again and again with cruel words. Then he took his sword, sprang from his throne, and with huge strength struck the pillar with his fist."
+  },
+  {
+   "n": 16,
+   "sa": "तदैव तस्मिन्निनदोऽतिभीषणो बभूव येनाण्डकटाहमस्फुटत्\nयं वै स्वधिष्ण्योपगतं त्वजादयः श्रुत्वा स्वधामात्ययमङ्ग मेनिरे ॥",
+   "hi": "उसी क्षण उसमें से अत्यंत भयंकर ध्वनि हुई, मानो ब्रह्मांड का कड़ाह फट गया हो। हे प्रिय! अपने-अपने धाम में उसे सुनकर ब्रह्मा आदि ने समझा कि उनके लोकों का नाश आ गया।",
+   "en": "At that very moment a most dreadful sound came from it, as if the shell of the universe had cracked. When it reached Brahma and the other gods in their own homes, dear king, they thought that the end of their worlds had come."
+  },
+  {
+   "n": 17,
+   "sa": "स विक्रमन्पुत्रवधेप्सुरोजसा निशम्य निर्ह्रादमपूर्वमद्भुतम्\nअन्तःसभायां न ददर्श तत्पदं वितत्रसुर्येन सुरारियूथपाः ॥",
+   "hi": "पुत्र को मारने के लिए बल से झपटते हुए उसने वह अनोखी, अद्भुत ध्वनि सुनी, जिससे दैत्यों के सेनापति डर गए थे। पर सभा के भीतर उसे उसका स्थान न दिखा।",
+   "en": "As he strode forward to kill his son he heard that strange, amazing roar, which terrified the leaders of the asuras. But within the hall he could not see where it came from."
+  },
+  {
+   "n": 18,
+   "sa": "सत्यं विधातुं निजभृत्यभाषितं व्याप्तिं च भूतेष्वखिलेषु चात्मनः\nअदृश्यतात्यद्भुतरूपमुद्वहन्स्तम्भे सभायां न मृगं न मानुषम् ॥",
+   "hi": "अपने सेवक के वचन को और सब प्राणियों में अपनी व्यापकता को सत्य करने के लिए हरि सभा के उस खंभे में अत्यंत अद्भुत रूप में प्रकट हुए, जो न पशु का था न मनुष्य का।",
+   "en": "To make true his servant's words, and his own presence in all beings, he appeared in the pillar of that hall in a most wondrous form, neither beast nor man."
+  },
+  {
+   "n": 19,
+   "sa": "स सत्त्वमेनं परितो विपश्यन्स्तम्भस्य मध्यादनुनिर्जिहानम्\nनायं मृगो नापि नरो विचित्रमहो किमेतन्नृमृगेन्द्ररूपम् ॥",
+   "hi": "वह चारों ओर उस प्राणी को खोज रहा था कि खंभे के बीच से उसे निकलते देखा। वह सोचने लगा, “अहो! यह न पशु है, न मनुष्य। यह विचित्र मनुष्य-सिंह का रूप क्या है?”",
+   "en": "He was looking all round for that being when he saw it coming out of the middle of the pillar. “This is no beast, and no man either. Ah, how strange! What is this form of a man and a lion?”"
+  },
+  {
+   "n": 20,
+   "sa": "मीमांसमानस्य समुत्थितोऽग्रतो नृसिंहरूपस्तदलं भयानकम्\nप्रतप्तचामीकरचण्डलोचनं स्फुरत्सटाकेशरजृम्भिताननम् ॥",
+   "hi": "वह सोच ही रहा था कि नृसिंह उसके सामने उठ खड़े हुए। वह रूप अत्यंत भयानक था, नेत्र तपे सोने जैसे प्रचंड थे, और चमकती जटा तथा केसर से मुख विशाल लगता था।",
+   "en": "While he wondered, the man-lion rose up before him, utterly terrifying, with fierce eyes like molten gold, his face swelling with a flashing mane."
+  },
+  {
+   "n": 21,
+   "sa": "करालदंष्ट्रं करवालचञ्चल क्षुरान्तजिह्वं भ्रुकुटीमुखोल्बणम्\nस्तब्धोर्ध्वकर्णं गिरिकन्दराद्भुत व्यात्तास्यनासं हनुभेदभीषणम् ॥",
+   "hi": "दाढ़ें विकराल थीं, जीभ तलवार सी लपलपाती और छुरे की धार सी तीखी थी, और भौंहें चढ़ी होने से मुख भयंकर था। कान खड़े थे, खुला मुख और नासिका पर्वत की गुफा जैसे अद्भुत थे, और फटे जबड़े डरावने थे।",
+   "en": "His fangs were dreadful, his tongue darted like a sword and was sharp as a razor's edge, and his face was grim with its frown. His ears stood up stiffly, his open mouth and nostrils were like strange mountain caves, and his parted jaws were terrible."
+  },
+  {
+   "n": 22,
+   "sa": "दिविस्पृशत्कायमदीर्घपीवर ग्रीवोरुवक्षःस्थलमल्पमध्यमम्\nचन्द्रांशुगौरैश्छुरितं तनूरुहैर्विष्वग्भुजानीकशतं नखायुधम् ॥",
+   "hi": "उनका शरीर आकाश को छूता था, गर्दन छोटी और मोटी, छाती चौड़ी और कमर पतली थी। शरीर चंद्रमा की किरणों जैसे गोरे रोमों से ढका था, चारों ओर सैकड़ों भुजाएँ फैली थीं और नख ही शस्त्र थे।",
+   "en": "His body touched the sky, his neck was short and thick, his chest broad and his waist slender. He was covered with hair pale as moonbeams, hundreds of arms spread out on all sides, and his nails were his weapons."
+  },
+  {
+   "n": 23,
+   "sa": "दुरासदं सर्वनिजेतरायुध प्रवेकविद्रावितदैत्यदानवम्\nप्रायेण मेऽयं हरिणोरुमायिना वधः स्मृतोऽनेन समुद्यतेन किम् ॥",
+   "hi": "उनके पास पहुँचना कठिन था। अपने और दूसरे सब श्रेष्ठ शस्त्रों से उन्होंने दैत्यों और दानवों को भगा दिया। हिरण्यकशिपु ने सोचा, “संभवतः महामायावी हरि ने मेरी मृत्यु का यही उपाय रचा है। पर इसके प्रयत्न से क्या होगा?”",
+   "en": "No one could come near him, and with his own weapons and all others of the best he put the daityas and danavas to flight. “Probably Hari, that great master of maya, has planned my death in this way. But what can come of this effort of his?”"
+  },
+  {
+   "n": 24,
+   "sa": "एवं ब्रुवंस्त्वभ्यपतद्गदायुधो नदन्नृसिंहं प्रति दैत्यकुञ्जरः\nअलक्षितोऽग्नौ पतितः पतङ्गमो यथा नृसिंहौजसि सोऽसुरस्तदा ॥",
+   "hi": "यह कहते हुए दैत्यों में गजराज जैसा वह गदा लेकर गरजता हुआ नृसिंह पर टूट पड़ा। जैसे आग में गिरा पतंगा दिखाई नहीं देता, वैसे ही वह असुर नृसिंह के तेज में लुप्त हो गया।",
+   "en": "So saying, that elephant among the daityas took his club and rushed roaring at Narasimha. Like a moth that has fallen into fire, the asura was lost to sight in Narasimha's splendour."
+  },
+  {
+   "n": 25,
+   "sa": "न तद्विचित्रं खलु सत्त्वधामनि स्वतेजसा यो नु पुरापिबत्तमः\nततोऽभिपद्याभ्यहनन्महासुरो रुषा नृसिंहं गदयोरुवेगया ॥",
+   "hi": "सत्त्व के धाम भगवान के लिए यह कोई आश्चर्य नहीं, जिन्होंने सृष्टि के आरम्भ में अपने तेज से अंधकार को पी लिया था। फिर वह महान असुर क्रोध से दौड़ा और उसने बड़े वेग से घुमाई गदा से नृसिंह पर प्रहार किया।",
+   "en": "This was no wonder in him, the home of light, who in the beginning drank up the darkness with his own radiance. Then the great asura attacked in fury, and struck Narasimha with his club, whirled with great force."
+  },
+  {
+   "n": 26,
+   "sa": "तं विक्रमन्तं सगदं गदाधरो महोरगं तार्क्ष्यसुतो यथाग्रहीत्\nस तस्य हस्तोत्कलितस्तदासुरो विक्रीडतो यद्वदहिर्गरुत्मतः ॥",
+   "hi": "गदा लेकर पराक्रम दिखाते उस असुर को गदाधारी भगवान ने ऐसे पकड़ लिया जैसे गरुड़ बड़े साँप को। हे भारत! फिर वह उनके हाथ से ऐसे छूट गया जैसे खेलते हुए गरुड़ के हाथ से साँप।",
+   "en": "As he fought with his club, the Lord who bears the mace seized him, as Tarkshya's son seizes a great serpent. Then the asura slipped from his hand, as a snake slips from Garuda when he is playing."
+  },
+  {
+   "n": 27,
+   "sa": "असाध्वमन्यन्त हृतौकसोऽमरा घनच्छदा भारत सर्वधिष्ण्यपाः\nतं मन्यमानो निजवीर्यशङ्कितं यद्धस्तमुक्तो नृहरिं महासुरः ।\nपुनस्तमासज्जत खड्गचर्मणी प्रगृह्य वेगेन गतश्रमो मृधे ॥",
+   "hi": "हे भरतवंशी! अपने स्थानों से निकाले गए, मेघों में छिपे सब देवता और लोकपाल इसे अशुभ मानने लगे। उस असुर ने समझा कि नृसिंह ने उसके बल से डरकर उसे छोड़ा है। थकान मिटाकर, ढाल-तलवार लेकर वह युद्ध में फिर वेग से उन पर झपटा।",
+   "en": "Descendant of Bharata, the gods and guardians of the worlds, whose homes he had seized, watched hidden behind clouds and thought it a bad sign. The great asura believed that the man-lion had let him go in fear of his strength. Rested, he took up sword and shield and quickly attacked him again in the fight."
+  },
+  {
+   "n": 28,
+   "sa": "तं श्येनवेगं शतचन्द्रवर्त्मभिश्चरन्तमच्छिद्रमुपर्यधो हरिः\nकृत्वाट्टहासं खरमुत्स्वनोल्बणं निमीलिताक्षं जगृहे महाजवः ॥",
+   "hi": "बाज के वेग से, ढाल-तलवार के पैंतरे बदलता, बिना कोई छिद्र छोड़े वह ऊपर-नीचे घूम रहा था। महावेग वाले हरि ने तीखी और भयंकर ध्वनि में अट्टहास किया, जिससे उसकी आँखें मुँद गईं, और उसे पकड़ लिया।",
+   "en": "Swift as a hawk, he moved above and below behind his shield of a hundred moons, leaving no opening. Hari let out a loud laugh, harsh and dreadful in sound, and the asura's eyes shut. Then, with great speed, he seized him."
+  },
+  {
+   "n": 29,
+   "sa": "विष्वक्स्फुरन्तं ग्रहणातुरं हरिर्व्यालो यथाखुं कुलिशाक्षतत्वचम्\nद्वार्यूरुमापत्य ददार लीलया नखैर्यथाहिं गरुडो महाविषम् ॥",
+   "hi": "वह पकड़ से व्याकुल होकर चारों ओर छटपटा रहा था। जैसे साँप चूहे को पकड़ता है, वैसे हरि ने उसे पकड़ा और द्वार पर अपनी जाँघों पर गिराकर, जिसकी त्वचा को वज्र भी नहीं काट सका था, उसे नखों से सहज ही चीर डाला, जैसे गरुड़ महाविषैले सर्प को।",
+   "en": "He thrashed on every side, distressed in that grip. Hari held him as a snake holds a mouse, threw him across his thighs in the doorway, and with his nails easily tore open the one whose skin the thunderbolt had not cut, as Garuda tears a deadly snake."
+  },
+  {
+   "n": 30,
+   "sa": "संरम्भदुष्प्रेक्ष्यकराललोचनो व्यात्ताननान्तं विलिहन्स्वजिह्वया\nअसृग्लवाक्तारुणकेशराननो यथान्त्रमाली द्विपहत्यया हरिः ॥",
+   "hi": "क्रोध से भरे उनके विकराल नेत्रों की ओर देखना कठिन था। वे जीभ से अपने खुले मुख के कोने चाट रहे थे। रक्त की बूँदों से मुख और केसर लाल थे, और आँतों की माला पहने हरि हाथी को मारने वाले सिंह जैसे लग रहे थे।",
+   "en": "His dreadful eyes were hard to look at in their fury. He licked the corners of his open mouth with his tongue. With face and mane reddened by drops of blood and a garland of entrails, Hari was like a lion that has killed an elephant."
+  },
+  {
+   "n": 31,
+   "sa": "नखाङ्कुरोत्पाटितहृत्सरोरुहं विसृज्य तस्यानुचरानुदायुधान्\nअहन्समस्तान्नखशस्त्रपाणिभिर्दोर्दण्डयूथोऽनुपथान्सहस्रशः ॥",
+   "hi": "नखों की नोक से उसका हृदय-कमल निकालकर उन्होंने उसे छोड़ दिया। फिर शस्त्र उठाए उसके हज़ारों अनुचरों को अनेक भुजाओं वाले भगवान ने नख रूपी शस्त्रों से मार डाला।",
+   "en": "With the tips of his nails he had torn out the lotus of his heart, and he let him fall. Then with his host of arms, whose weapons were their nails, he killed all the followers who came at him by the thousand with weapons raised."
+  },
+  {
+   "n": 32,
+   "sa": "सटावधूता जलदाः परापतन्ग्रहाश्च तद्दृष्टिविमुष्टरोचिषः\nअम्भोधयः श्वासहता विचुक्षुभुर्निर्ह्रादभीता दिगिभा विचुक्रुशुः ॥",
+   "hi": "उनकी जटा के झटके से मेघ बिखर गए, उनके नेत्रों के तेज से ग्रहों की कांति नष्ट हो गई, श्वास के धक्के से समुद्र क्षुब्ध हुए और गर्जना से डरे दिग्गज चिंघाड़ने लगे।",
+   "en": "Struck by his mane, the clouds scattered. The planets lost their light before his glance. The oceans, beaten by his breath, were churned up, and the elephants of the quarters trumpeted in fear at his roar."
+  },
+  {
+   "n": 33,
+   "sa": "द्यौस्तत्सटोत्क्षिप्तविमानसङ्कुला प्रोत्सर्पत क्ष्मा च पदाभिपीडिता\nशैलाः समुत्पेतुरमुष्य रंहसा तत्तेजसा खं ककुभो न रेजिरे ॥",
+   "hi": "उनकी जटा से उछले विमानों से आकाश भर गया, पैरों से दबी पृथ्वी डगमगा गई, वेग से पर्वत उड़ने लगे और उनके तेज के आगे आकाश तथा दिशाएँ चमकना भूल गए।",
+   "en": "The sky was crowded with heavenly chariots flung up by his mane. The earth, pressed by his feet, slid from its place, mountains flew up from his force, and before his splendour the sky and the quarters no longer shone."
+  },
+  {
+   "n": 34,
+   "sa": "ततः सभायामुपविष्टमुत्तमे नृपासने सम्भृततेजसं विभुम्\nअलक्षितद्वैरथमत्यमर्षणं प्रचण्डवक्त्रं न बभाज कश्चन ॥",
+   "hi": "फिर वे सभा में श्रेष्ठ राजसिंहासन पर बैठे। उनका तेज पूर्ण था, सामने कोई योद्धा नहीं दिखता था, पर वे अत्यंत क्रोध में थे और मुख भयंकर था, इसलिए कोई उनके पास न जा सका।",
+   "en": "Then the Lord sat down on the royal throne in the hall, his splendour gathered in full. No rival was to be seen, yet he was still in great anger, his face terrible, and no one dared to approach and serve him."
+  },
+  {
+   "n": 35,
+   "sa": "निशाम्य लोकत्रयमस्तकज्वरं तमादिदैत्यं हरिणा हतं मृधे\nप्रहर्षवेगोत्कलितानना मुहुः प्रसूनवर्षैर्ववृषुः सुरस्त्रियः ॥",
+   "hi": "तीनों लोकों के सिर की पीड़ा उस आदि दैत्य को हरि के हाथों युद्ध में मरा सुनकर देवांगनाओं के मुख हर्ष से खिल उठे और वे बार-बार फूल बरसाने लगीं।",
+   "en": "When the wives of the gods heard that Hari had killed in battle that first of the daityas, a fever in the head of the three worlds, their faces opened with a rush of joy, and they rained down flowers again and again."
+  },
+  {
+   "n": 36,
+   "sa": "तदा विमानावलिभिर्नभस्तलं दिदृक्षतां सङ्कुलमास नाकिनाम्\nसुरानका दुन्दुभयोऽथ जघ्निरे गन्धर्वमुख्या ननृतुर्जगुः स्त्रियः ॥",
+   "hi": "उस समय दर्शन के इच्छुक देवताओं के विमानों से आकाश भर गया। देवताओं के नगाड़े और दुंदुभियाँ बजीं, श्रेष्ठ गंधर्व गाने लगे और अप्सराएँ नाचने लगीं।",
+   "en": "Then the sky was thronged with rows of chariots of the gods, who wished to see him. Drums and kettledrums of heaven were beaten, the best of the gandharvas sang, and the women danced."
+  },
+  {
+   "n": 37,
+   "sa": "तत्रोपव्रज्य विबुधा ब्रह्मेन्द्रगिरिशादयः\nऋषयः पितरः सिद्धा विद्याधरमहोरगाः ॥",
+   "hi": "हे प्रिय! वहाँ ब्रह्मा, इंद्र, शिव आदि देवता, ऋषि, पितर, सिद्ध, विद्याधर, बड़े नाग,",
+   "en": "Dear king, the gods came there, Brahma, Indra, Shiva and others, with sages, ancestors, siddhas, vidyadharas and great serpents,"
+  },
+  {
+   "n": 38,
+   "sa": "मनवः प्रजानां पतयो गन्धर्वाप्सरचारणाः\nयक्षाः किम्पुरुषास्तात वेतालाः सहकिन्नराः ॥",
+   "hi": "मनु, प्रजापति, गंधर्व, अप्सरा, चारण, यक्ष, किंपुरुष, वेताल और किन्नर,",
+   "en": "Manus, lords of creatures, gandharvas, apsaras, charanas, yakshas, kimpurushas, vetalas and kinnaras,"
+  },
+  {
+   "n": 39,
+   "sa": "ते विष्णुपार्षदाः सर्वे सुनन्दकुमुदादयः\nमूर्ध्नि बद्धाञ्जलिपुटा आसीनं तीव्रतेजसम् ।\nईडिरे नरशार्दुलं नातिदूरचराः पृथक् ॥",
+   "hi": "और सुनंद, कुमुद आदि विष्णु के सब पार्षद आए। सिर पर हाथ जोड़े, थोड़ी दूर खड़े होकर वे सिंहासन पर बैठे तीव्र तेज वाले नृसिंह की अलग-अलग स्तुति करने लगे।",
+   "en": "and all the attendants of Vishnu, Sunanda, Kumuda and the rest. With palms joined above their heads, standing not far off, they praised one by one the lion among men, seated in his fierce splendour."
+  },
+  {
+   "n": 40,
+   "sa": "नतोऽस्म्यनन्ताय दुरन्तशक्तये विचित्रवीर्याय पवित्रकर्मणे\nविश्वस्य सर्गस्थितिसंयमान्गुणैः स्वलीलया सन्दधतेऽव्ययात्मने ॥",
+   "hi": "“अनंत, अपार शक्ति, विचित्र पराक्रम और पवित्र कर्म वाले को मैं प्रणाम करता हूँ। वे अविनाशी आत्मा अपनी लीला से, गुणों द्वारा विश्व की सृष्टि, पालन और संहार करते हैं।”",
+   "en": "“I bow to the Infinite, whose power has no end, whose valour is wonderful and whose deeds purify. Unchanging in himself, by his own play and through the qualities he creates, keeps and withdraws the universe.”",
+   "speaker_sa": "श्रीब्रह्मोवाच",
+   "speaker_hi": "ब्रह्मा ने कहा",
+   "speaker_en": "Brahma said"
+  },
+  {
+   "n": 41,
+   "sa": "कोपकालो युगान्तस्ते हतोऽयमसुरोऽल्पकः\nतत्सुतं पाह्युपसृतं भक्तं ते भक्तवत्सल ॥",
+   "hi": "“आपके क्रोध का समय तो युग का अंत है। यह तुच्छ असुर मारा जा चुका। हे भक्तवत्सल! आपकी शरण आए इसके पुत्र, अपने भक्त की रक्षा कीजिए।”",
+   "en": "“The time for your anger is the end of the age. This small asura is dead. You love your devotees, so protect his son, your devotee, who has come to you.”",
+   "speaker_sa": "श्रीरुद्र उवाच",
+   "speaker_hi": "रुद्र ने कहा",
+   "speaker_en": "Rudra said"
+  },
+  {
+   "n": 42,
+   "sa": "प्रत्यानीताः परम भवता त्रायता नः स्वभागा\nदैत्याक्रान्तं हृदयकमलं तद्गृहं प्रत्यबोधि ।\nकालग्रस्तं कियदिदमहो नाथ शुश्रूषतां ते\nमुक्तिस्तेषां न हि बहुमता नारसिंहापरैः किम् ॥",
+   "hi": "“हे परमेश्वर! हमारी रक्षा करके आपने हमारे यज्ञ-भाग लौटा दिए। हमारा हृदय-कमल, जो आपका घर है और दैत्य के भय से दबा था, उसे आपने खिला दिया। हे नाथ! काल से ग्रसित यह स्वर्ग तो क्या वस्तु है? हे नृसिंह! आपकी सेवा करने वालों को मुक्ति का भी बड़ा आदर नहीं, फिर दूसरी वस्तुओं की क्या बात?”",
+   "en": "“Supreme one, by protecting us you have brought back our shares of the sacrifice. The lotus of our hearts, which is your home, was held by the daitya, and you have made it open. Lord, what is this heaven, swallowed by time? Those who serve you do not think much even of freedom, Narasimha. What then of other things?”",
+   "speaker_sa": "श्रीइन्द्र उवाच",
+   "speaker_hi": "इंद्र ने कहा",
+   "speaker_en": "Indra said"
+  },
+  {
+   "n": 43,
+   "sa": "त्वं नस्तपः परममात्थ यदात्मतेजो\nयेनेदमादिपुरुषात्मगतं ससर्क्थ ।\nतद्विप्रलुप्तममुनाद्य शरण्यपाल\nरक्षागृहीतवपुषा पुनरन्वमंस्थाः ॥",
+   "hi": "“हे आदिपुरुष! आपने हमें उस परम तप का उपदेश दिया जो आपका ही तेज है और जिससे आपने अपने में लीन इस जगत को रचा। इस दैत्य ने उसे मिटा दिया था। हे शरणागतों के रक्षक! आज रक्षा के लिए यह शरीर लेकर आपने उसकी फिर अनुमति दी है।”",
+   "en": "“First Person, you gave us the highest penance, which is your own fire, and by which you brought forth this world that lay within you. This one had destroyed it. Protector of those who seek refuge, by taking this body to save us you have granted it again.”",
+   "speaker_sa": "श्रीऋषय ऊचुः",
+   "speaker_hi": "ऋषियों ने कहा",
+   "speaker_en": "The sages said"
+  },
+  {
+   "n": 44,
+   "sa": "श्राद्धानि नोऽधिबुभुजे प्रसभं तनूजैर्\nदत्तानि तीर्थसमयेऽप्यपिबत्तिलाम्बु ।\nतस्योदरान्नखविदीर्णवपाद्य आर्च्छत्\nतस्मै नमो नृहरयेऽखिलधर्मगोप्त्रे ॥",
+   "hi": "“हमारे पुत्रों के दिए श्राद्ध के पिंड वह बलपूर्वक खा जाता था, और तीर्थ के समय दिया तिल-जल भी पी जाता था। आपने नखों से उसका पेट चीरकर वह सब लौटा दिया। सब धर्मों के रक्षक उन नृसिंह को नमस्कार।”",
+   "en": "“He ate by force the funeral offerings given by our children, and even drank the water with sesame offered at the holy fords. By tearing his belly with your nails you have given it all back. Homage to Narahari, guardian of every dharma.”",
+   "speaker_sa": "श्रीपितर ऊचुः",
+   "speaker_hi": "पितरों ने कहा",
+   "speaker_en": "The ancestors said"
+  },
+  {
+   "n": 45,
+   "sa": "यो नो गतिं योगसिद्धामसाधुरहार्षीद्योगतपोबलेन\nनाना दर्पं तं नखैर्विददार तस्मै तुभ्यं प्रणताः स्मो नृसिंह ॥",
+   "hi": "“हे नृसिंह! जिस दुष्ट ने योग और तप के बल से हमारी योग-सिद्ध गति छीन ली थी, उस तरह-तरह के घमंड वाले को आपने नखों से चीर डाला। हम आपको प्रणाम करते हैं।”",
+   "en": "“This wicked one, by the strength of his yoga and penance, took away the powers we had perfected through yoga. He had pride of many kinds, and you tore him with your nails. Narasimha, we bow to you.”",
+   "speaker_sa": "श्रीसिद्धा ऊचुः",
+   "speaker_hi": "सिद्धों ने कहा",
+   "speaker_en": "The siddhas said"
+  },
+  {
+   "n": 46,
+   "sa": "विद्यां पृथग्धारणयानुराद्धां न्यषेधदज्ञो बलवीर्यदृप्तः\nस येन सङ्ख्ये पशुवद्धतस्तं मायानृसिंहं प्रणताः स्म नित्यम् ॥",
+   "hi": "“अलग-अलग धारणाओं से पाई हमारी विद्या को इस अज्ञानी ने बल और पराक्रम के घमंड में रोक दिया था। जिन्होंने युद्ध में उसे पशु की तरह मारा, उन माया से नृसिंह बने प्रभु को हम सदा प्रणाम करते हैं।”",
+   "en": "“Proud of his strength and valour, this fool put a ban on the arts we had won by different forms of concentration. In battle he was killed like a beast by one who became Narasimha through his own maya. To him we always bow.”",
+   "speaker_sa": "श्रीविद्याधरा ऊचुः",
+   "speaker_hi": "विद्याधरों ने कहा",
+   "speaker_en": "The vidyadharas said"
+  },
+  {
+   "n": 47,
+   "sa": "येन पापेन रत्नानि स्त्रीरत्नानि हृतानि नः\nतद्वक्षःपाटनेनासां दत्तानन्द नमोऽस्तु ते ॥",
+   "hi": "“जिस पापी ने हमारे रत्न और श्रेष्ठ स्त्रियाँ छीन ली थीं, उसकी छाती चीरकर आपने हमारी स्त्रियों को आनंद दिया। आपको नमस्कार।”",
+   "en": "“This sinner carried off our jewels and the best of our women. By tearing open his chest you have given those women joy. Homage to you.”",
+   "speaker_sa": "श्रीनागा ऊचुः",
+   "speaker_hi": "नागों ने कहा",
+   "speaker_en": "The serpents said"
+  },
+  {
+   "n": 48,
+   "sa": "मनवो वयं तव निदेशकारिणो दितिजेन देव परिभूतसेतवः\nभवता खलः स उपसंहृतः प्रभो करवाम ते किमनुशाधि किङ्करान् ॥",
+   "hi": "“हे देव! हम आपकी आज्ञा का पालन करने वाले मनु हैं। इस दैत्य ने हमारी बनाई मर्यादाएँ तोड़ दी थीं। हे प्रभो! आपने उस दुष्ट का अंत किया। हम आपके सेवक हैं, आज्ञा दीजिए, क्या करें?”",
+   "en": "“God, we are the Manus, who carry out your commands. This son of Diti broke the bounds we had set. Lord, you have ended that evil one. What shall we do for you? Instruct your servants.”",
+   "speaker_sa": "श्रीमनव ऊचुः",
+   "speaker_hi": "मनुओं ने कहा",
+   "speaker_en": "The Manus said"
+  },
+  {
+   "n": 49,
+   "sa": "प्रजेशा वयं ते परेशाभिसृष्टा न येन प्रजा वै सृजामो निषिद्धाः\nस एष त्वया भिन्नवक्षा नु शेते जगन्मङ्गलं सत्त्वमूर्तेऽवतारः ॥",
+   "hi": "“हे परमेश्वर! हम आपके रचे हुए प्रजापति हैं। इसके रोकने से हम प्रजा की सृष्टि नहीं कर पाते थे। वही अब आपके हाथों छाती चिरने से पड़ा सो रहा है। हे सत्त्वमूर्ति! आपका यह अवतार जगत का मंगल है।”",
+   "en": "“Highest Lord, we are the lords of creatures whom you made. Forbidden by him, we did not bring forth creatures. Now he lies here with his chest broken by you. You whose form is pure being, your descent is a blessing to the world.”",
+   "speaker_sa": "श्रीप्रजापतय ऊचुः",
+   "speaker_hi": "प्रजापतियों ने कहा",
+   "speaker_en": "The lords of creatures said"
+  },
+  {
+   "n": 50,
+   "sa": "वयं विभो ते नटनाट्यगायका येनात्मसाद्वीर्यबलौजसा कृताः\nस एष नीतो भवता दशामिमां किमुत्पथस्थः कुशलाय कल्पते ॥",
+   "hi": "“हे प्रभो! हम आपके नाटक में नाचने और गाने वाले हैं। अपने पराक्रम, बल और तेज से इसने हमें अपना दास बना लिया था। आपने इसे इस दशा को पहुँचाया। कुमार्ग पर चलने वाला क्या कभी कुशल पा सकता है?”",
+   "en": "“Lord, we are your dancers, and singers in your plays. He made us his own by his valour, strength and power, and you have brought him to this state. Can one who walks the wrong path ever come to good?”",
+   "speaker_sa": "श्रीगन्धर्वा ऊचुः",
+   "speaker_hi": "गंधर्वों ने कहा",
+   "speaker_en": "The gandharvas said"
+  },
+  {
+   "n": 51,
+   "sa": "हरे तवाङ्घ्रिपङ्कजं भवापवर्गमाश्रिताः\nयदेष साधुहृच्छयस्त्वयासुरः समापितः ॥",
+   "hi": "“हे हरि! सज्जनों के हृदय में काँटे की तरह चुभने वाले इस असुर का आपने अंत किया, इसलिए हम संसार से मुक्ति देने वाले आपके चरण-कमलों की शरण में आए हैं।”",
+   "en": "“Hari, we have taken shelter at your lotus feet, which bring freedom from existence, for you have finished this asura who lay heavy on the hearts of the good.”",
+   "speaker_sa": "श्रीचारणा ऊचुः",
+   "speaker_hi": "चारणों ने कहा",
+   "speaker_en": "The charanas said"
+  },
+  {
+   "n": 52,
+   "sa": "वयमनुचरमुख्याः कर्मभिस्ते मनोज्ञैस्\nत इह दितिसुतेन प्रापिता वाहकत्वम् ।\nस तु जनपरितापं तत्कृतं जानता ते\nनरहर उपनीतः पञ्चतां पञ्चविंश ॥",
+   "hi": "“हम अपने मनोहर कर्मों से आपके मुख्य सेवक थे, पर इस दिति-पुत्र ने हमें अपना वाहक बना लिया था। हे नरहरि! हे पच्चीसवें तत्त्व! इससे लोगों को हो रहे कष्ट को जानकर आपने इसे मृत्यु दी।”",
+   "en": "“By our pleasing work we were the foremost of your servants, but the son of Diti made us his bearers here. Narahari, twenty-fifth principle, you knew the suffering he caused to people, and you have brought him to his death.”",
+   "speaker_sa": "श्रीयक्षा ऊचुः",
+   "speaker_hi": "यक्षों ने कहा",
+   "speaker_en": "The yakshas said"
+  },
+  {
+   "n": 53,
+   "sa": "वयं किम्पुरुषास्त्वं तु महापुरुष ईश्वरः\nअयं कुपुरुषो नष्टो धिक्कृतः साधुभिर्यदा ॥",
+   "hi": "“हम तो किंपुरुष, तुच्छ पुरुष हैं और आप महापुरुष, ईश्वर हैं। यह नीच पुरुष तो तभी नष्ट हो गया था जब सज्जनों ने इसे धिक्कारा।”",
+   "en": "“We are kimpurushas, hardly persons at all, and you are the great Person, the Lord. This bad person was already destroyed when the good cried shame on him.”",
+   "speaker_sa": "श्रीकिम्पुरुषा ऊचुः",
+   "speaker_hi": "किंपुरुषों ने कहा",
+   "speaker_en": "The kimpurushas said"
+  },
+  {
+   "n": 54,
+   "sa": "सभासु सत्रेषु तवामलं यशो गीत्वा सपर्यां महतीं लभामहे\nयस्तामनैषीद्वशमेष दुर्जनो दिष्ट्या हतस्ते भगवन्यथामयः ॥",
+   "hi": "“सभाओं और यज्ञों में आपके निर्मल यश को गाकर हम बड़ा सम्मान पाते थे। इस दुष्ट ने उसे अपने वश में कर लिया था। हे भगवन्! सौभाग्य से आपने रोग की तरह इसका अंत किया।”",
+   "en": "“In assemblies and at sacrifices we sang your spotless fame and were greatly honoured. This wicked man took that under his control. Lord, by good fortune you have killed him, like a disease.”",
+   "speaker_sa": "श्रीवैतालिका ऊचुः",
+   "speaker_hi": "वैतालिकों ने कहा",
+   "speaker_en": "The bards said"
+  },
+  {
+   "n": 55,
+   "sa": "वयमीश किन्नरगणास्तवानुगा दितिजेन विष्टिममुनानुकारिताः\nभवता हरे स वृजिनोऽवसादितो नरसिंह नाथ विभवाय नो भव ॥",
+   "hi": "“हे ईश! हम किन्नर आपके सेवक हैं। यह दैत्य हमसे बेगार करवाता था। हे हरि! आपने इस पापी का नाश किया। हे नाथ नृसिंह! हमारा कल्याण कीजिए।”",
+   "en": "“Lord, we kinnaras are your followers, and this son of Diti made us work without pay. Hari, you have destroyed that evil one. Narasimha, master, be the cause of our well-being.”",
+   "speaker_sa": "श्रीकिन्नरा ऊचुः",
+   "speaker_hi": "किन्नरों ने कहा",
+   "speaker_en": "The kinnaras said"
+  },
+  {
+   "n": 56,
+   "sa": "अद्यैतद्धरिनररूपमद्भुतं ते दृष्टं नः शरणद सर्वलोकशर्म\nसोऽयं ते विधिकर ईश विप्रशप्तस्तस्येदं निधनमनुग्रहाय विद्मः ॥",
+   "hi": "“हे शरण देने वाले! सब लोकों को सुख देने वाला आपका यह अद्भुत नृसिंह रूप हमने आज ही देखा। हे ईश! यह वही आपका सेवक है जिसे ब्राह्मणों ने शाप दिया था। हम जानते हैं कि इसका यह वध इस पर आपकी कृपा है।”",
+   "en": "“Giver of refuge, only today have we seen this wonderful form of yours, man and lion, which brings happiness to all the worlds. Lord, this was your own servant, cursed by brahmins. We know that his death is your kindness to him.”",
+   "speaker_sa": "श्रीविष्णुपार्षदा ऊचुः",
+   "speaker_hi": "विष्णु के पार्षदों ने कहा",
+   "speaker_en": "Vishnu's attendants said"
+  }
+ ]
+}
