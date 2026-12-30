@@ -378,12 +378,14 @@
     {
      "n": 8,
      "title_hi": "ध्रुव का वन-गमन और तप",
-     "title_en": "Dhruva's penance in the forest"
+     "title_en": "Dhruva's penance in the forest",
+     "ready": true
     },
     {
      "n": 9,
      "title_hi": "ध्रुव को वरदान और घर लौटना",
-     "title_en": "Dhruva's boon and return home"
+     "title_en": "Dhruva's boon and return home",
+     "ready": true
     },
     {
      "n": 10,
@@ -831,17 +833,20 @@
     {
      "n": 2,
      "title_hi": "गजेंद्र को ग्राह का पकड़ना",
-     "title_en": "The crocodile seizes Gajendra"
+     "title_en": "The crocodile seizes Gajendra",
+     "ready": true
     },
     {
      "n": 3,
      "title_hi": "गजेंद्र की स्तुति और मुक्ति",
-     "title_en": "Gajendra's prayer and rescue"
+     "title_en": "Gajendra's prayer and rescue",
+     "ready": true
     },
     {
      "n": 4,
      "title_hi": "गजेंद्र और ग्राह का पूर्वजन्म",
-     "title_en": "The past lives of Gajendra and the crocodile"
+     "title_en": "The past lives of Gajendra and the crocodile",
+     "ready": true
     },
     {
      "n": 5,

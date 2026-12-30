@@ -32,7 +32,12 @@ SPK = {"राजोवाच": ("राजा परीक्षित ने �
        "गोप्य ऊचुः": ("गोपियों ने कहा", "The gopis said"), "इन्द्र उवाच": ("इंद्र ने कहा", "Indra said"), "सुरभिरुवाच": ("सुरभि ने कहा", "Surabhi said"),
        "सैरन्ध्र्युवाच": ("त्रिवक्रा ने कहा", "Trivakra said"), "चाणूर उवाच": ("चाणूर ने कहा", "Chanura said"), "गोप्युवाच": ("गोपी ने कहा", "The gopi said"),
        "उद्धव उवाच": ("उद्धव ने कहा", "Uddhava said"), "रुक्मिण्युवाच": ("रुक्मिणी ने कहा", "Rukmini said"), "ब्राह्मण उवाच": ("ब्राह्मण ने कहा", "The brahmin said"),
-       "बलराम उवाच": ("बलराम ने कहा", "Balarama said")}
+       "बलराम उवाच": ("बलराम ने कहा", "Balarama said"),
+       "गजेन्द्र उवाच": ("गजेंद्र ने कहा", "Gajendra said"), "मैत्रेय उवाच": ("मैत्रेय ने कहा", "Maitreya said"), "विदुर उवाच": ("विदुर ने कहा", "Vidura said"),
+       "देवा ऊचुः": ("देवताओं ने कहा", "The gods said"), "मुनय ऊचुः": ("मुनियों ने कहा", "The sages said"), "नारद उवाच": ("नारद ने कहा", "Narada said"),
+       "ध्रुव उवाच": ("ध्रुव ने कहा", "Dhruva said"), "मनुरुवाच": ("मनु ने कहा", "Manu said"), "धनद उवाच": ("कुबेर ने कहा", "Kubera said"),
+       "सुनन्दनन्दावूचतुः": ("सुनंद और नंद ने कहा", "Sunanda and Nanda said")}
+SPV = {(4, 8, 65): ("राजा उत्तानपाद ने कहा", "King Uttanapada said")}   # speaker names that depend on the verse
 MAP = [("R^i", "ṛ"), ("R^I", "ṝ"), ("L^i", "ḷ"), ("~N", "ṅ"), ("~n", "ñ"), ("Sh", "ṣ"), ("sh", "ś"), ("Th", "ṭh"), ("T", "ṭ"), ("Dh", "ḍh"), ("D", "ḍ"), ("N", "ṇ"),
        ("A", "ā"), ("I", "ī"), ("U", "ū"), ("M", "ṃ"), ("H", "ḥ"), (".a", "")]
 def iast(s):
@@ -74,7 +79,9 @@ def build(s, c):
     for n in ns:
         v = {"n": n, "sa": sanskrit((s, c, n)), "hi": tr[n][0], "en": tr[n][1]}
         if (s, c, n) in SP:
-            x = SP[s, c, n]; h, e = SPK[re.sub(r"^श्री", "", x)]; v.update(speaker_sa=x, speaker_hi=h, speaker_en=e)
+            x = SP[s, c, n]
+            if x.startswith(("ॐ", "ओं")): v["sa"] = x.replace("ओं", "ॐ") + "\n" + v["sa"]   # a mantra, not a speaker
+            else: h, e = SPV.get((s, c, n)) or SPK[re.sub(r"^श्री", "", x)]; v.update(speaker_sa=x, speaker_hi=h, speaker_en=e)
         V.append(v)
     ip = ROOT / "bhagavata-index.json"; idx = json.loads(ip.read_text(encoding="utf-8"))
     ch = idx["skandhas"][s - 1]["chapters"][c - 1]; ch["ready"] = True
