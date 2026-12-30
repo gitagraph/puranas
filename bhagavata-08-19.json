@@ -1,0 +1,286 @@
+{
+ "skandha": 8,
+ "chapter": 19,
+ "title_hi": "तीन पग भूमि की याचना",
+ "title_en": "The request for three paces of land",
+ "summary_hi": "वामन बलि के कुल की प्रशंसा करके केवल तीन पग भूमि माँगते हैं। बलि और अधिक माँगने को कहता है, पर वामन संतोष का महत्त्व बताते हैं। शुक्राचार्य पहचान लेते हैं कि ये विष्णु हैं। वे बलि को चेतावनी देते हैं कि सब कुछ चला जाएगा, और उसे अपना वचन न निभाने की सलाह देते हैं।",
+ "summary_en": "Vamana praises Bali's family and asks for only three paces of land. Bali urges him to ask for more, but Vamana speaks of contentment. Shukracharya recognizes that this is Vishnu. He warns Bali that he will lose everything, and advises him not to keep his word.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "इति वैरोचनेर्वाक्यं धर्मयुक्तं स सूनृतम् ।\nनिशम्य भगवान्प्रीतः प्रतिनन्द्येदमब्रवीत् ॥",
+   "hi": "विरोचन के पुत्र बलि के ये धर्मयुक्त और मधुर वचन सुनकर भगवान प्रसन्न हुए और उसकी सराहना करके बोले।",
+   "en": "The Lord was pleased to hear these words of Virochana's son, true to dharma and kind. He praised him, and said:",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 2,
+   "sa": "वचस्तवैतज्जनदेव सूनृतं कुलोचितं धर्मयुतं यशस्करम् ।\nयस्य प्रमाणं भृगवः साम्पराये पितामहः कुलवृद्धः प्रशान्तः ॥",
+   "hi": "“हे राजन्! आपके ये वचन मधुर, कुल के योग्य, धर्मयुक्त और यश देने वाले हैं। परलोक के विषय में आप भृगुवंशियों को और अपने कुल के वृद्ध, शांत पितामह प्रह्लाद को प्रमाण मानते हैं।",
+   "en": "“King, these words of yours are kind, worthy of your family, true to dharma, and bring you fame. For matters of the next world your authorities are the Bhrigus, and your grandfather, the peaceful elder of your house.",
+   "speaker_sa": "श्रीभगवानुवाच",
+   "speaker_hi": "भगवान ने कहा",
+   "speaker_en": "The Lord said"
+  },
+  {
+   "n": 3,
+   "sa": "न ह्येतस्मिन्कुले कश्चिन्निःसत्त्वः कृपणः पुमान् ।\nप्रत्याख्याता प्रतिश्रुत्य यो वादाता द्विजातये ॥",
+   "hi": "इस कुल में ऐसा कोई दुर्बल या कृपण पुरुष नहीं हुआ जिसने ब्राह्मण को दान न दिया हो, या वचन देकर मुकर गया हो।",
+   "en": "In this family there has been no man so weak or mean that he refused a brahmin, or promised and then did not give."
+  },
+  {
+   "n": 4,
+   "sa": "न सन्ति तीर्थे युधि चार्थिनार्थिताः पराङ्मुखा ये त्वमनस्विनो नृप ।\nयुष्मत्कुले यद्यशसामलेन प्रह्राद उद्भाति यथोडुपः खे ॥",
+   "hi": "हे राजन्! आपके कुल में ऐसे क्षुद्र मन वाले नहीं हुए जो दान के समय याचक से या युद्ध में ललकारने वाले से मुँह मोड़ें। इसी कुल में प्रह्लाद निर्मल यश से आकाश में चंद्रमा की तरह चमकते हैं।",
+   "en": "King, in your line there are none so small of heart as to turn away when asked, at the time of giving or in battle. In it Prahlada shines with spotless fame, like the moon in the sky."
+  },
+  {
+   "n": 5,
+   "sa": "यतो जातो हिरण्याक्षश्चरन्नेक इमां महीम् ।\nप्रतिवीरं दिग्विजये नाविन्दत गदायुधः ॥",
+   "hi": "इसी कुल में हिरण्याक्ष जन्मा था, जो गदा लेकर दिग्विजय के लिए अकेला पृथ्वी पर घूमा और उसे कोई बराबरी का वीर न मिला।",
+   "en": "From it came Hiranyaksha, who wandered this earth alone, club in hand, to conquer the directions, and found no hero to match him."
+  },
+  {
+   "n": 6,
+   "sa": "यं विनिर्जित्य कृच्छ्रेण विष्णुः क्ष्मोद्धार आगतम् ।\nआत्मानं जयिनं मेने तद्वीर्यं भूर्यनुस्मरन् ॥",
+   "hi": "पृथ्वी का उद्धार करते समय सामने आए उसे विष्णु ने बड़ी कठिनाई से जीता, और उसके पराक्रम को बहुत याद करते हुए अपने को विजयी माना।",
+   "en": "Vishnu met him as he raised up the earth and defeated him only with difficulty. Often recalling his strength, he counted himself the victor."
+  },
+  {
+   "n": 7,
+   "sa": "निशम्य तद्वधं भ्राता हिरण्यकशिपुः पुरा ।\nहन्तुं भ्रातृहणं क्रुद्धो जगाम निलयं हरेः ॥",
+   "hi": "उसके वध का समाचार सुनकर उसका भाई हिरण्यकशिपु क्रोधित होकर भाई के हत्यारे को मारने हरि के धाम गया।",
+   "en": "When his brother Hiranyakashipu heard of his death, he went in anger to Hari's home to kill his brother's slayer."
+  },
+  {
+   "n": 8,
+   "sa": "तमायान्तं समालोक्य शूलपाणिं कृतान्तवत् ।\nचिन्तयामास कालज्ञो विष्णुर्मायाविनां वरः ॥",
+   "hi": "हाथ में शूल लिए उसे काल की तरह आते देखकर, समय को जानने वाले, मायावियों में श्रेष्ठ विष्णु ने सोचा,",
+   "en": "Vishnu saw him coming with trident in hand, like Death. The greatest master of maya, who knows the time for everything, reflected:"
+  },
+  {
+   "n": 9,
+   "sa": "यतो यतोऽहं तत्रासौ मृत्युः प्राणभृतामिव ।\nअतोऽहमस्य हृदयं प्रवेक्ष्यामि पराग्दृशः ॥",
+   "hi": "‘मैं जहाँ-जहाँ जाता हूँ, यह प्राणियों के पीछे मृत्यु की तरह वहीं आता है। यह केवल बाहर देखता है, इसलिए मैं इसके हृदय में प्रवेश कर जाऊँगा।’",
+   "en": "‘Wherever I go, there he is, like death following living beings. He looks only outward, so I will enter his heart.’"
+  },
+  {
+   "n": 10,
+   "sa": "एवं स निश्चित्य रिपोः शरीरमाधावतो निर्विविशेऽसुरेन्द्र ।\nश्वासानिलान्तर्हितसूक्ष्मदेहस्तत्प्राणरन्ध्रेण विविग्नचेताः ॥",
+   "hi": "हे असुरराज! यह निश्चय करके, घबराए हुए मन से, वे श्वास की वायु में सूक्ष्म शरीर छिपाकर दौड़ते हुए शत्रु के शरीर में नासिका के मार्ग से घुस गए।",
+   "en": "King of asuras, having decided this, his heart alarmed, he hid his subtle body in the wind of the breath and entered his charging enemy through the nostril."
+  },
+  {
+   "n": 11,
+   "sa": "स तन्निकेतं परिमृश्य शून्यमपश्यमानः कुपितो ननाद ।\nक्ष्मां द्यां दिशः खं विवरान्समुद्रान्विष्णुं विचिन्वन्न ददर्श वीरः ॥",
+   "hi": "उस वीर ने उनके सूने धाम को खोजा और उन्हें न देखकर क्रोध से गरजा। पृथ्वी, स्वर्ग, दिशाओं, आकाश, पाताल और समुद्रों में खोजकर भी उसे विष्णु न दिखे।",
+   "en": "The hero searched Vishnu's empty home, did not see him, and roared with rage. He looked for him on earth, in heaven, in the directions, the sky, the caverns and the oceans, and did not find him."
+  },
+  {
+   "n": 12,
+   "sa": "अपश्यन्निति होवाच मयान्विष्टमिदं जगत् ।\nभ्रातृहा मे गतो नूनं यतो नावर्तते पुमान् ॥",
+   "hi": "न देखकर उसने कहा, ‘मैंने यह सारा जगत खोज लिया। मेरे भाई का हत्यारा अवश्य वहाँ चला गया जहाँ से कोई लौटता नहीं।’",
+   "en": "Not seeing him, he said, ‘I have searched this whole world. My brother's killer has surely gone where no man returns from.’"
+  },
+  {
+   "n": 13,
+   "sa": "वैरानुबन्ध एतावानामृत्योरिह देहिनाम् ।\nअज्ञानप्रभवो मन्युरहंमानोपबृंहितः ॥",
+   "hi": "इस संसार में देहधारियों का वैर मृत्यु तक ही रहता है। क्रोध अज्ञान से उत्पन्न होता और अहंकार से बढ़ता है।",
+   "en": "In this world the enmity of embodied beings goes only so far as death. Anger is born of ignorance and fed by the sense of ‘I’."
+  },
+  {
+   "n": 14,
+   "sa": "पिता प्रह्रादपुत्रस्ते तद्विद्वान्द्विजवत्सलः ।\nस्वमायुर्द्विजलिङ्गेभ्यो देवेभ्योऽदात्स याचितः ॥",
+   "hi": "आपके पिता, प्रह्लाद के पुत्र विरोचन, ब्राह्मणों से स्नेह करते थे। उन्होंने पहचानते हुए भी ब्राह्मण-वेश में आए देवताओं को माँगने पर अपनी आयु दे दी।",
+   "en": "Your father, Prahlada's son, loved brahmins. When gods in the dress of brahmins asked him for it, he gave them his own life, though he knew who they were."
+  },
+  {
+   "n": 15,
+   "sa": "भवानाचरितान्धर्मानास्थितो गृहमेधिभिः ।\nब्राह्मणैः पूर्वजैः शूरैरन्यैश्चोद्दामकीर्तिभिः ॥",
+   "hi": "आपने भी उन्हीं धर्मों का पालन किया है जिनका आचरण गृहस्थ ब्राह्मणों, आपके पूर्वजों और दूसरे महान कीर्ति वाले वीरों ने किया।",
+   "en": "You too have kept the duties practised by householder brahmins, by heroes who were your forebears, and by others of boundless fame."
+  },
+  {
+   "n": 16,
+   "sa": "तस्मात्त्वत्तो महीमीषद्वृणेऽहं वरदर्षभात् ।\nपदानि त्रीणि दैत्येन्द्र सम्मितानि पदा मम ॥",
+   "hi": "हे दैत्यराज! आप वर देने वालों में श्रेष्ठ हैं। मैं आपसे थोड़ी सी भूमि माँगता हूँ, अपने पैर से नपे हुए केवल तीन पग।",
+   "en": "So from you, best of givers, I ask for a little land, king of the Daityas: three paces, measured by my own foot."
+  },
+  {
+   "n": 17,
+   "sa": "नान्यत्ते कामये राजन्वदान्याज्जगदीश्वरात् ।\nनैनः प्राप्नोति वै विद्वान्यावदर्थप्रतिग्रहः ॥",
+   "hi": "हे राजन्! आप उदार और जगत के स्वामी हैं, पर मैं आपसे और कुछ नहीं चाहता। जो अपनी आवश्यकता भर ही दान लेता है, उस विद्वान को पाप नहीं लगता।”",
+   "en": "King, you are generous and lord of the world, yet I want nothing else from you. A wise man who accepts only as much as he needs takes on no sin.”"
+  },
+  {
+   "n": 18,
+   "sa": "अहो ब्राह्मणदायाद वाचस्ते वृद्धसम्मताः ।\nत्वं बालो बालिशमतिः स्वार्थं प्रत्यबुधो यथा ॥",
+   "hi": "“अहो, ब्राह्मणकुमार! तुम्हारी बातें तो वृद्धों जैसी हैं, पर तुम बालक हो और बुद्धि भी बालकों जैसी है। तुम अपना हित नहीं समझते।",
+   "en": "“Ah, brahmin's son, your words would please the elders! But you are a boy, with a boy's understanding, like one who does not know his own interest.",
+   "speaker_sa": "श्रीबलिरुवाच",
+   "speaker_hi": "बलि ने कहा",
+   "speaker_en": "Bali said"
+  },
+  {
+   "n": 19,
+   "sa": "मां वचोभिः समाराध्य लोकानामेकमीश्वरम् ।\nपदत्रयं वृणीते योऽबुद्धिमान्द्वीपदाशुषम् ॥",
+   "hi": "मैं सब लोकों का एकमात्र स्वामी हूँ और पूरा द्वीप दे सकता हूँ। मुझे वचनों से प्रसन्न करके जो केवल तीन पग माँगे, वह बुद्धिमान नहीं।",
+   "en": "I am the one lord of the worlds, and could give a whole continent. A person who has won me over with his words and then asks for three paces is not wise."
+  },
+  {
+   "n": 20,
+   "sa": "न पुमान्मामुपव्रज्य भूयो याचितुमर्हति ।\nतस्माद्वृत्तिकरीं भूमिं वटो कामं प्रतीच्छ मे ॥",
+   "hi": "जो मेरे पास आ गया, उसे फिर किसी से माँगना नहीं पड़ना चाहिए। इसलिए, हे ब्रह्मचारी! मुझसे इतनी भूमि ले लो जिससे तुम्हारी जीविका भली-भाँति चले।”",
+   "en": "No one who has come to me should need to beg again. So, young student, take from me as you wish enough land to live on.”"
+  },
+  {
+   "n": 21,
+   "sa": "यावन्तो विषयाः प्रेष्ठास्त्रिलोक्यामजितेन्द्रियम् ।\nन शक्नुवन्ति ते सर्वे प्रतिपूरयितुं नृप ॥",
+   "hi": "“हे राजन्! जिसने इंद्रियाँ नहीं जीतीं, तीनों लोकों के सब प्रिय विषय मिलकर भी उसे तृप्त नहीं कर सकते।",
+   "en": "“King, all the most pleasing things in the three worlds together are not able to satisfy a man who has not conquered his senses.",
+   "speaker_sa": "श्रीभगवानुवाच",
+   "speaker_hi": "भगवान ने कहा",
+   "speaker_en": "The Lord said"
+  },
+  {
+   "n": 22,
+   "sa": "त्रिभिः क्रमैरसन्तुष्टो द्वीपेनापि न पूर्यते ।\nनववर्षसमेतेन सप्तद्वीपवरेच्छया ॥",
+   "hi": "जो तीन पग से संतुष्ट नहीं, वह नौ खंडों वाले एक द्वीप से भी तृप्त न होगा, क्योंकि उसे सातों द्वीप पाने की इच्छा होगी।",
+   "en": "One not content with three paces would not be filled even by a continent with its nine lands, for he would want to have all seven continents."
+  },
+  {
+   "n": 23,
+   "sa": "सप्तद्वीपाधिपतयो नृपा वैण्यगयादयः ।\nअर्थैः कामैर्गता नान्तं तृष्णाया इति नः श्रुतम् ॥",
+   "hi": "हमने सुना है कि सातों द्वीपों के स्वामी पृथु और गय आदि राजा भी धन और भोगों से तृष्णा का अंत न पा सके।",
+   "en": "We have heard that kings who ruled seven continents, Prithu, Gaya and others, did not reach the end of craving through wealth and pleasures."
+  },
+  {
+   "n": 24,
+   "sa": "यदृच्छयोपपन्नेन सन्तुष्टो वर्तते सुखम् ।\nनासन्तुष्टस्त्रिभिर्लोकैरजितात्मोपसादितैः ॥",
+   "hi": "जो अपने आप मिल जाए, उससे संतुष्ट मनुष्य सुख से रहता है। जिसने मन नहीं जीता, वह असंतुष्ट मनुष्य तीनों लोक पाकर भी सुखी नहीं।",
+   "en": "A person content with what comes unasked lives happily. One who is discontented and has not mastered himself is not happy even with the three worlds gained."
+  },
+  {
+   "n": 25,
+   "sa": "पुंसोऽयं संसृतेर्हेतुरसन्तोषोऽर्थकामयोः ।\nयदृच्छयोपपन्नेन सन्तोषो मुक्तये स्मृतः ॥",
+   "hi": "धन और भोग में असंतोष ही मनुष्य के जन्म-मरण का कारण है। अपने आप मिले से संतोष को मुक्ति का कारण कहा गया है।",
+   "en": "Discontent with wealth and pleasure is the cause of a person's rebirth. Contentment with what comes of itself is said to lead to freedom."
+  },
+  {
+   "n": 26,
+   "sa": "यदृच्छालाभतुष्टस्य तेजो विप्रस्य वर्धते ।\nतत्प्रशाम्यत्यसन्तोषादम्भसेवाशुशुक्षणिः ॥",
+   "hi": "अपने आप मिले से संतुष्ट ब्राह्मण का तेज बढ़ता है। असंतोष से वह वैसे ही बुझ जाता है जैसे जल से अग्नि।",
+   "en": "The power of a brahmin who is content with what chance brings grows. By discontent it is quenched, as fire is by water."
+  },
+  {
+   "n": 27,
+   "sa": "तस्मात्त्रीणि पदान्येव वृणे त्वद्वरदर्षभात् ।\nएतावतैव सिद्धोऽहं वित्तं यावत्प्रयोजनम् ॥",
+   "hi": "इसलिए, हे श्रेष्ठ वरदाता! मैं आपसे तीन पग ही माँगता हूँ। इतने से ही मेरा काम सिद्ध हो जाएगा। धन उतना ही चाहिए जितने की आवश्यकता हो।”",
+   "en": "So from you, best of givers, I choose three paces only. With just this I have what I need. Wealth should be as much as one has use for.”"
+  },
+  {
+   "n": 28,
+   "sa": "इत्युक्तः स हसन्नाह वाञ्छातः प्रतिगृह्यताम् ।\nवामनाय महीं दातुं जग्राह जलभाजनम् ॥",
+   "hi": "यह सुनकर बलि ने हँसते हुए कहा, “जैसी इच्छा, ले लो।” और वामन को भूमि देने का संकल्प करने के लिए जल का पात्र उठाया।",
+   "en": "At this Bali laughed. “Take what you wish,” he said, and picked up the water vessel to make the gift of land to Vamana.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 29,
+   "sa": "विष्णवे क्ष्मां प्रदास्यन्तमुशना असुरेश्वरम् ।\nजानंश्चिकीर्षितं विष्णोः शिष्यं प्राह विदां वरः ॥",
+   "hi": "असुरराज विष्णु को भूमि देने ही वाला था कि श्रेष्ठ ज्ञानी शुक्राचार्य ने, जो विष्णु का अभिप्राय जानते थे, अपने शिष्य से कहा:",
+   "en": "The lord of asuras was about to give the land to Vishnu. Ushanas, best of the learned, knew what Vishnu meant to do, and spoke to his pupil:"
+  },
+  {
+   "n": 30,
+   "sa": "एष वैरोचने साक्षाद्भगवान्विष्णुरव्ययः ।\nकश्यपाददितेर्जातो देवानां कार्यसाधकः ॥",
+   "hi": "“हे विरोचन के पुत्र! ये साक्षात् अविनाशी भगवान विष्णु हैं, जो देवताओं का काम सिद्ध करने के लिए कश्यप और अदिति से जन्मे हैं।",
+   "en": "“Son of Virochana, this is the undying Lord Vishnu himself, born of Kashyapa and Aditi to do the work of the gods.",
+   "speaker_sa": "श्रीशुक्र उवाच",
+   "speaker_hi": "शुक्राचार्य ने कहा",
+   "speaker_en": "Shukracharya said"
+  },
+  {
+   "n": 31,
+   "sa": "प्रतिश्रुतं त्वयैतस्मै यदनर्थमजानता ।\nन साधु मन्ये दैत्यानां महानुपगतोऽनयः ॥",
+   "hi": "अनर्थ को न जानते हुए तुमने इन्हें वचन दे दिया। मैं इसे ठीक नहीं मानता। दैत्यों पर बड़ा संकट आ गया है।",
+   "en": "You made him a promise without knowing the harm in it. I do not think it well done. A great disaster has come upon the daityas."
+  },
+  {
+   "n": 32,
+   "sa": "एष ते स्थानमैश्वर्यं श्रियं तेजो यशः श्रुतम् ।\nदास्यत्याच्छिद्य शक्राय मायामाणवको हरिः ॥",
+   "hi": "माया से ब्रह्मचारी बने ये हरि तुम्हारा स्थान, ऐश्वर्य, लक्ष्मी, तेज, यश और विद्या छीनकर इंद्र को दे देंगे।",
+   "en": "This is Hari, who by maya appears as a boy. He will tear from you your place, power, fortune, splendour, fame and learning, and give them to Indra."
+  },
+  {
+   "n": 33,
+   "sa": "त्रिभिः क्रमैरिमाल्लोकान्विश्वकायः क्रमिष्यति ।\nसर्वस्वं विष्णवे दत्त्वा मूढ वर्तिष्यसे कथम् ॥",
+   "hi": "ये विश्वरूप होकर तीन पगों में इन लोकों को नाप लेंगे। मूर्ख! सब कुछ विष्णु को देकर तुम कैसे जियोगे?",
+   "en": "His body will become the universe, and in three strides he will cross these worlds. Foolish man, when you have given everything to Vishnu, how will you live?"
+  },
+  {
+   "n": 34,
+   "sa": "क्रमतो गां पदैकेन द्वितीयेन दिवं विभोः ।\nखं च कायेन महता तार्तीयस्य कुतो गतिः ॥",
+   "hi": "एक पग से पृथ्वी, दूसरे से स्वर्ग और विशाल शरीर से आकाश भर जाने पर इनके तीसरे पग के लिए स्थान कहाँ होगा?",
+   "en": "He will cross the earth with one step and heaven with the second, and fill the sky with his vast body. Where will there be room for the third?"
+  },
+  {
+   "n": 35,
+   "sa": "निष्ठां ते नरके मन्ये ह्यप्रदातुः प्रतिश्रुतम् ।\nप्रतिश्रुतस्य योऽनीशः प्रतिपादयितुं भवान् ॥",
+   "hi": "जो वचन तुमने दिया है, उसे पूरा करने में तुम समर्थ नहीं हो। वचन देकर न देने से मुझे लगता है कि तुम्हारा स्थान नरक में होगा।",
+   "en": "You are not able to fulfil what you have promised, and I think that hell will be your place, as one who promised and did not give."
+  },
+  {
+   "n": 36,
+   "sa": "न तद्दानं प्रशंसन्ति येन वृत्तिर्विपद्यते ।\nदानं यज्ञस्तपः कर्म लोके वृत्तिमतो यतः ॥",
+   "hi": "जिस दान से जीविका ही नष्ट हो जाए, उसकी प्रशंसा नहीं की जाती। संसार में दान, यज्ञ, तप और कर्म वही कर सकता है जिसकी जीविका हो।",
+   "en": "A gift that destroys one's livelihood is not praised, for in this world gifts, sacrifice, penance and good works belong to one who has the means to live."
+  },
+  {
+   "n": 37,
+   "sa": "धर्माय यशसेऽर्थाय कामाय स्वजनाय च ।\nपञ्चधा विभजन्वित्तमिहामुत्र च मोदते ॥",
+   "hi": "जो अपने धन को धर्म, यश, धन की वृद्धि, भोग और स्वजन, इन पाँच भागों में बाँटता है, वह इस लोक और परलोक में सुखी होता है।",
+   "en": "One who divides his wealth in five, for dharma, for fame, for gaining more, for pleasure and for his own people, is happy here and hereafter."
+  },
+  {
+   "n": 38,
+   "sa": "अत्रापि बह्वृचैर्गीतं शृणु मेऽसुरसत्तम ।\nसत्यमोमिति यत्प्रोक्तं यन्नेत्याहानृतं हि तत् ॥",
+   "hi": "हे असुरश्रेष्ठ! इस विषय में ऋग्वेद के ज्ञाताओं का गाया हुआ मुझसे सुनो। ‘ॐ’, अर्थात ‘हाँ’, कहना सत्य है, और ‘नहीं’ कहना असत्य।",
+   "en": "Best of asuras, hear from me what is sung on this by those of the Rig Veda. To say ‘Om’, yes, is truth, and to say ‘no’ is untruth."
+  },
+  {
+   "n": 39,
+   "sa": "सत्यं पुष्पफलं विद्यादात्मवृक्षस्य गीयते ।\nवृक्षेऽजीवति तन्न स्यादनृतं मूलमात्मनः ॥",
+   "hi": "सत्य को शरीर रूपी वृक्ष का फूल और फल जानो। वृक्ष ही न रहे तो वे भी नहीं होंगे। असत्य शरीर की जड़ है।",
+   "en": "Know truth to be the flower and fruit of the tree that is the body, as it is sung. If the tree does not live, they will not be. Untruth is the root of the body."
+  },
+  {
+   "n": 40,
+   "sa": "तद्यथा वृक्ष उन्मूलः शुष्यत्युद्वर्ततेऽचिरात् ।\nएवं नष्टानृतः सद्य आत्मा शुष्येन्न संशयः ॥",
+   "hi": "जैसे जड़ उखड़ने पर वृक्ष सूखकर शीघ्र गिर जाता है, वैसे ही असत्य के पूरी तरह नष्ट होने पर शरीर तुरंत सूख जाता है, इसमें संदेह नहीं।",
+   "en": "As a tree torn from its roots soon dries up and falls, so, when untruth is wholly gone, the body at once withers, there is no doubt."
+  },
+  {
+   "n": 41,
+   "sa": "पराग्रिक्तमपूर्णं वा अक्षरं यत्तदोमिति ।\nयत्किञ्चिदोमिति ब्रूयात्तेन रिच्येत वै पुमान् ।\nभिक्षवे सर्वमों कुर्वन्नालं कामेन चात्मने ॥",
+   "hi": "‘ॐ’ अक्षर धन को दूर करने वाला, खाली और अधूरा करने वाला है। मनुष्य जिसके लिए ‘ॐ’ कहता है, उतने से खाली हो जाता है। याचक को सब कुछ ‘हाँ’ कहने वाला अपने भोग के लिए कुछ नहीं बचा पाता।",
+   "en": "The syllable ‘Om’ sends wealth away, and leaves one empty and unfilled. Whatever a man says ‘Om’ to, of that he is emptied. If he says yes to a beggar in everything, he will not have enough for his own needs."
+  },
+  {
+   "n": 42,
+   "sa": "अथैतत्पूर्णमभ्यात्मं यच्च नेत्यनृतं वचः ।\nसर्वं नेत्यनृतं ब्रूयात्स दुष्कीर्तिः श्वसन्मृतः ॥",
+   "hi": "‘नहीं’, यह असत्य वचन मनुष्य को भरा रखता है। पर जो हर बात में ‘नहीं’ ही कहता है, वह बदनाम होता है और साँस लेते हुए भी मरा हुआ है।",
+   "en": "The untrue word ‘no’ keeps a man full in himself. Yet one who says this untrue ‘no’ to everything has an evil name, and is dead though he breathes."
+  },
+  {
+   "n": 43,
+   "sa": "स्त्रीषु नर्मविवाहे च वृत्त्यर्थे प्राणसङ्कटे ।\nगोब्राह्मणार्थे हिंसायां नानृतं स्याज्जुगुप्सितम् ॥",
+   "hi": "स्त्रियों से, हँसी में, विवाह में, जीविका के लिए, प्राणों के संकट में, और गाय या ब्राह्मण के हित में या किसी की हत्या रोकने के लिए असत्य बोलना निंदनीय नहीं है।”",
+   "en": "With women, in jest, at a marriage, for one's living, when life is in danger, for the sake of cows and brahmins, or when someone would be killed, an untruth is not to be condemned.”"
+  }
+ ]
+}

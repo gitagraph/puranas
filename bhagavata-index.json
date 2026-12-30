@@ -863,7 +863,8 @@
     {
      "n": 5,
      "title_hi": "देवताओं की हार और ब्रह्मा की स्तुति",
-     "title_en": "The gods' defeat and Brahma's prayer"
+     "title_en": "The gods' defeat and Brahma's prayer",
+     "ready": true
     },
     {
      "n": 6,
@@ -917,47 +918,56 @@
     {
      "n": 15,
      "title_hi": "बलि का स्वर्ग जीतना",
-     "title_en": "Bali conquers heaven"
+     "title_en": "Bali conquers heaven",
+     "ready": true
     },
     {
      "n": 16,
      "title_hi": "अदिति का पयोव्रत",
-     "title_en": "Aditi's Payovrata vow"
+     "title_en": "Aditi's Payovrata vow",
+     "ready": true
     },
     {
      "n": 17,
      "title_hi": "अदिति को भगवान का वर",
-     "title_en": "The Lord's boon to Aditi"
+     "title_en": "The Lord's boon to Aditi",
+     "ready": true
     },
     {
      "n": 18,
      "title_hi": "वामन का जन्म और बलि के यज्ञ में आगमन",
-     "title_en": "Vamana is born and comes to Bali's sacrifice"
+     "title_en": "Vamana is born and comes to Bali's sacrifice",
+     "ready": true
     },
     {
      "n": 19,
      "title_hi": "तीन पग भूमि की याचना",
-     "title_en": "The request for three paces of land"
+     "title_en": "The request for three paces of land",
+     "ready": true
     },
     {
      "n": 20,
      "title_hi": "वामन का विराट रूप",
-     "title_en": "Vamana takes his cosmic form"
+     "title_en": "Vamana takes his cosmic form",
+     "ready": true
     },
     {
      "n": 21,
      "title_hi": "बलि का बाँधा जाना",
-     "title_en": "Bali is bound"
+     "title_en": "Bali is bound",
+     "ready": true
     },
     {
      "n": 22,
      "title_hi": "बलि का आत्म-समर्पण",
-     "title_en": "Bali offers himself"
+     "title_en": "Bali offers himself",
+     "ready": true
     },
     {
      "n": 23,
      "title_hi": "बलि का सुतल जाना",
-     "title_en": "Bali goes to Sutala"
+     "title_en": "Bali goes to Sutala",
+     "ready": true
     },
     {
      "n": 24,
