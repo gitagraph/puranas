@@ -1,0 +1,295 @@
+{
+ "skandha": 8,
+ "chapter": 8,
+ "title_hi": "लक्ष्मी, धन्वंतरि और मोहिनी",
+ "title_en": "Lakshmi, Dhanvantari and Mohini",
+ "summary_hi": "समुद्र से कामधेनु, उच्चैःश्रवा, ऐरावत, कौस्तुभ, पारिजात, अप्सराएँ और फिर लक्ष्मी प्रकट होती हैं। लक्ष्मी सबको देखकर मुकुंद को वर चुनती हैं। वारुणी के बाद धन्वंतरि अमृत का कलश लेकर निकलते हैं, जिसे असुर छीन लेते हैं। उनमें झगड़ा होता है, और भगवान मोहिनी का अद्भुत रूप धारण करते हैं।",
+ "summary_en": "From the ocean come the cow of plenty, Uchchaihshravas, Airavata, the Kaustubha, the parijata, the apsaras, and then Lakshmi. She looks at everyone and chooses Mukunda. After Varuni comes Dhanvantari with the jar of amrita, which the asuras snatch. They quarrel over it, and the Lord takes the wondrous form of Mohini.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "पीते गरे वृषाङ्केण प्रीतास्तेऽमरदानवाः ।\nममन्थुस्तरसा सिन्धुं हविर्धानी ततोऽभवत् ॥",
+   "hi": "शिव के विष पी लेने पर देवता और दानव प्रसन्न होकर वेग से समुद्र मथने लगे। तब उससे यज्ञ की हवि देने वाली कामधेनु निकली।",
+   "en": "When Shiva had drunk the poison, the immortals and danavas were glad and churned the ocean vigorously. Then came Havirdhani, the cow of plenty who gives the offerings.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 2,
+   "sa": "तामग्निहोत्रीमृषयो जगृहुर्ब्रह्मवादिनः ।\nयज्ञस्य देवयानस्य मेध्याय हविषे नृप ॥",
+   "hi": "हे राजन्! देवयान मार्ग देने वाले यज्ञ की पवित्र हवि के लिए ब्रह्मवादी ऋषियों ने उस अग्निहोत्र की गाय को लिया।",
+   "en": "O king, the sages who speak of Brahman took her, the cow of the fire offering, for the pure oblations of the sacrifice that leads along the path of the gods."
+  },
+  {
+   "n": 3,
+   "sa": "तत उच्चैःश्रवा नाम हयोऽभूच्चन्द्रपाण्डुरः ।\nतस्मिन्बलिः स्पृहां चक्रे नेन्द्र ईश्वरशिक्षया ॥",
+   "hi": "फिर चंद्रमा जैसा श्वेत उच्चैःश्रवा नामक घोड़ा निकला। बलि ने उसे लेना चाहा, पर ईश्वर की सीख के कारण इंद्र ने नहीं।",
+   "en": "Then came the horse named Uchchaihshravas, white as the moon. Bali wished for it. Indra did not, for the Lord had so instructed him."
+  },
+  {
+   "n": 4,
+   "sa": "तत ऐरावतो नाम वारणेन्द्रो विनिर्गतः ।\nदन्तैश्चतुर्भिः श्वेताद्रेर्हरन्भगवतो महिम् ॥",
+   "hi": "फिर ऐरावत नामक गजराज निकला, जिसके चार दाँत भगवान शिव के श्वेत पर्वत कैलास की शोभा को भी हरते थे।",
+   "en": "Then the king of elephants, Airavata, came out. With his four tusks he stole the glory of the Lord Shiva's white mountain."
+  },
+  {
+   "n": 5,
+   "sa": "ऐरावणादयस्त्वष्टौ दिग्गजा अभवंस्ततः ।\nअभ्रमुप्रभृतयोऽष्टौ च करिण्यस्त्वभवन्नृप ॥",
+   "hi": "हे राजन्! फिर ऐरावण आदि आठ दिग्गज और अभ्रमु आदि आठ हथिनियाँ निकलीं।",
+   "en": "After that, O king, came the eight elephants of the quarters, Airavana and the others, and eight cow elephants, Abhramu and the rest."
+  },
+  {
+   "n": 6,
+   "sa": "कौस्तुभाख्यमभूद्रत्नं पद्मरागो महोदधेः ।\nतस्मिन्मणौ स्पृहां चक्रे वक्षोऽलङ्करणे हरिः ॥",
+   "hi": "महासागर से कौस्तुभ नामक पद्मराग मणि निकली। वक्ष का आभूषण बनाने के लिए हरि ने उस मणि को चाहा।",
+   "en": "From the great ocean came the jewel called Kaustubha, a ruby. Hari wished for that gem, to adorn his chest."
+  },
+  {
+   "n": 7,
+   "sa": "ततोऽभवत्पारिजातः सुरलोकविभूषणम् ।\nपूरयत्यर्थिनो योऽर्थैः शश्वद्भुवि यथा भवान् ॥",
+   "hi": "फिर स्वर्गलोक का आभूषण पारिजात निकला, जो माँगने वालों की इच्छाएँ सदा पूरी करता है, जैसे पृथ्वी पर आप करते हैं।",
+   "en": "Then came the parijata, the ornament of heaven, which always grants what is asked of it, as you do, king, on earth."
+  },
+  {
+   "n": 8,
+   "sa": "ततश्चाप्सरसो जाता निष्ककण्ठ्यः सुवाससः ।\nरमण्यः स्वर्गिणां वल्गु गतिलीलावलोकनैः ॥",
+   "hi": "फिर सोने के हार और सुंदर वस्त्र पहने अप्सराएँ निकलीं, जो मनोहर चाल और लीला भरी चितवन से स्वर्गवासियों को आनंद देती हैं।",
+   "en": "Then the apsaras were born, with gold at their necks and in fine clothes, who delight those in heaven with their lovely walk and playful glances."
+  },
+  {
+   "n": 9,
+   "sa": "ततश्चाविरभूत्साक्षाच्छ्री रमा भगवत्परा ।\nरञ्जयन्ती दिशः कान्त्या विद्युत्सौदामनी यथा ॥",
+   "hi": "फिर साक्षात् लक्ष्मी, रमा, प्रकट हुईं, जो भगवान की अनन्य हैं। वे अपनी कांति से बिजली की तरह दिशाओं को चमका रही थीं।",
+   "en": "Then Shri herself appeared, Rama, devoted to the Lord, lighting up the directions with her radiance like a flash of lightning."
+  },
+  {
+   "n": 10,
+   "sa": "तस्यां चक्रुः स्पृहां सर्वे ससुरासुरमानवाः ।\nरूपौदार्यवयोवर्ण महिमाक्षिप्तचेतसः ॥",
+   "hi": "उनके रूप, उदारता, यौवन, वर्ण और महिमा से देवता, असुर और मनुष्य, सबका मन खिंच गया और सबने उन्हें चाहा।",
+   "en": "All of them, gods, asuras and men, longed for her, their hearts drawn by her beauty, grace, youth, colour and glory."
+  },
+  {
+   "n": 11,
+   "sa": "तस्या आसनमानिन्ये महेन्द्रो महदद्भुतम् ।\nमूर्तिमत्यः सरिच्छ्रेष्ठा हेमकुम्भैर्जलं शुचि ॥",
+   "hi": "इंद्र उनके लिए अत्यंत अद्भुत आसन लाए, और श्रेष्ठ नदियाँ साकार होकर सोने के कलशों में पवित्र जल लाईं।",
+   "en": "Great Indra brought her a most wonderful seat, and the best of rivers, in bodily form, brought pure water in golden pots."
+  },
+  {
+   "n": 12,
+   "sa": "आभिषेचनिका भूमिराहरत्सकलौषधीः ।\nगावः पञ्च पवित्राणि वसन्तो मधुमाधवौ ॥",
+   "hi": "पृथ्वी अभिषेक की सब औषधियाँ लाई, गायें पाँच पवित्र वस्तुएँ, और वसंत चैत्र-वैशाख के फूल-फल लाया।",
+   "en": "The earth brought all the herbs for the anointing, cows the five pure things, and spring the gifts of its two months."
+  },
+  {
+   "n": 13,
+   "sa": "ऋषयः कल्पयां चक्रुराभिषेकं यथाविधि ।\nजगुर्भद्राणि गन्धर्वा नट्यश्च ननृतुर्जगुः ॥",
+   "hi": "ऋषियों ने विधिपूर्वक अभिषेक की व्यवस्था की, गंधर्वों ने मंगल गीत गाए और नर्तकियाँ नाचने-गाने लगीं।",
+   "en": "The sages arranged the anointing as is prescribed. Gandharvas sang blessings, and dancers danced and sang."
+  },
+  {
+   "n": 14,
+   "sa": "मेघा मृदङ्गपणव मुरजानकगोमुखान् ।\nव्यनादयन्शङ्खवेणु वीणास्तुमुलनिःस्वनान् ॥",
+   "hi": "मेघ मृदंग, पणव, मुरज, ढोल, गोमुख, शंख, बाँसुरी और वीणा गंभीर ध्वनि से बजाने लगे।",
+   "en": "The clouds sounded drums of every kind, horns, conches, flutes and vinas with a great noise."
+  },
+  {
+   "n": 15,
+   "sa": "ततोऽभिषिषिचुर्देवीं श्रियं पद्मकरां सतीम् ।\nदिगिभाः पूर्णकलशैः सूक्तवाक्यैर्द्विजेरितैः ॥",
+   "hi": "फिर दिग्गजों ने भरे कलशों से, ब्राह्मणों के वेद-सूक्तों के साथ, हाथ में कमल लिए सती देवी लक्ष्मी का अभिषेक किया।",
+   "en": "Then, as the twice-born recited hymns, the elephants of the quarters bathed the goddess Shri, the chaste one with a lotus in her hand, from full jars."
+  },
+  {
+   "n": 16,
+   "sa": "समुद्रः पीतकौशेय वाससी समुपाहरत् ।\nवरुणः स्रजं वैजयन्तीं मधुना मत्तषट्पदाम् ॥",
+   "hi": "समुद्र ने पीले रेशमी वस्त्रों का जोड़ा दिया, और वरुण ने वैजयंती माला, जिस पर मधु से मतवाले भौंरे मँडराते थे।",
+   "en": "The ocean presented a pair of yellow silk garments, and Varuna the garland Vaijayanti, round which bees hummed, drunk on its honey."
+  },
+  {
+   "n": 17,
+   "sa": "भूषणानि विचित्राणि विश्वकर्मा प्रजापतिः ।\nहारं सरस्वती पद्ममजो नागाश्च कुण्डले ॥",
+   "hi": "प्रजापति विश्वकर्मा ने विचित्र आभूषण, सरस्वती ने हार, ब्रह्मा ने कमल और नागों ने कुंडल दिए।",
+   "en": "The Prajapati Vishvakarma gave ornaments of many kinds, Sarasvati a necklace, Brahma a lotus, and the serpents a pair of earrings."
+  },
+  {
+   "n": 18,
+   "sa": "ततः कृतस्वस्त्ययनोत्पलस्रजं नदद्द्विरेफां परिगृह्य पाणिना ।\nचचाल वक्त्रं सुकपोलकुण्डलं सव्रीडहासं दधती सुशोभनम् ॥",
+   "hi": "मंगल-पाठ के बाद, गूँजते भौंरों वाली कमल की माला हाथ में लेकर वे चलीं। सुंदर कपोलों पर कुंडल झलकते थे, और लजीली मुस्कान से उनका मुख बहुत शोभित था।",
+   "en": "When the blessings had been said, she took in her hand a garland of lotuses humming with bees, and moved forward. Earrings played on her lovely cheeks, and with a shy smile her face was most beautiful."
+  },
+  {
+   "n": 19,
+   "sa": "स्तनद्वयं चातिकृशोदरी समं निरन्तरं चन्दनकुङ्कुमोक्षितम् ।\nततस्ततो नूपुरवल्गु शिञ्जितैर्विसर्पती हेमलतेव सा बभौ ॥",
+   "hi": "उनकी कमर अत्यंत पतली थी, और समान वक्ष पर चंदन और कुमकुम लगा था। पायल की मधुर झनकार के साथ इधर-उधर चलती वे सोने की लता जैसी शोभित हुईं।",
+   "en": "Her waist was very slender, her full and even breasts touched with sandal and kumkum. Moving here and there to the sweet ring of her anklets, she looked like a creeper of gold."
+  },
+  {
+   "n": 20,
+   "sa": "विलोकयन्ती निरवद्यमात्मनः पदं ध्रुवं चाव्यभिचारिसद्गुणम् ।\nगन्धर्वसिद्धासुरयक्षचारण त्रैपिष्टपेयादिषु नान्वविन्दत ॥",
+   "hi": "वे अपने लिए निर्दोष, अटल और सदा गुणवान आश्रय खोज रही थीं, पर गंधर्व, सिद्ध, असुर, यक्ष, चारण और देवताओं में उन्हें वैसा कोई नहीं मिला।",
+   "en": "She was looking for a home without fault, lasting, with virtues that never fail. Among gandharvas, siddhas, asuras, yakshas, charanas and those who live in heaven she did not find it."
+  },
+  {
+   "n": 21,
+   "sa": "नूनं तपो यस्य न मन्युनिर्जयो ज्ञानं क्वचित्तच्च न सङ्गवर्जितम् ।\nकश्चिन्महांस्तस्य न कामनिर्जयः स ईश्वरः किं परतो व्यपाश्रयः ॥",
+   "hi": "“किसी में तप है, पर क्रोध पर विजय नहीं। किसी में ज्ञान है, पर वह आसक्ति रहित नहीं। कोई महान है, पर उसने काम नहीं जीता। जो दूसरे के आश्रय पर रहे, वह स्वामी कैसा?",
+   "en": "“One has penance, but has not conquered anger. One has knowledge, but it is not free of attachment. One is great, but has not conquered desire. Is he a lord who depends on another?"
+  },
+  {
+   "n": 22,
+   "sa": "धर्मः क्वचित्तत्र न भूतसौहृदं त्यागः क्वचित्तत्र न मुक्तिकारणम् ।\nवीर्यं न पुंसोऽस्त्यजवेगनिष्कृतं न हि द्वितीयो गुणसङ्गवर्जितः ॥",
+   "hi": "किसी में धर्म है, पर प्राणियों से मित्रता नहीं। किसी में त्याग है, पर वह मुक्ति का कारण नहीं। किसी में पराक्रम है, पर काल के वेग से छुटकारा नहीं। और जो गुणों की आसक्ति से रहित है, वह किसी का साथी नहीं बनता।",
+   "en": "One has dharma, but no friendship for living beings. One gives things up, but it does not lead to freedom. One has valour, but it is not safe from the rush of time. And one who is free of all ties to the qualities will take no companion."
+  },
+  {
+   "n": 23,
+   "sa": "क्वचिच्चिरायुर्न हि शीलमङ्गलं क्वचित्तदप्यस्ति न वेद्यमायुषः ।\nयत्रोभयं कुत्र च सोऽप्यमङ्गलः सुमङ्गलः कश्च न काङ्क्षते हि माम् ॥",
+   "hi": "किसी की आयु लंबी है, पर शील और मंगल नहीं। किसी में शील है, पर आयु का भरोसा नहीं। जिसमें दोनों हैं, उसका वेश अमंगल है। और जो सब प्रकार से मंगल है, वह मुझे चाहता ही नहीं।”",
+   "en": "One lives long, but has no pleasing nature. One has that, but how long he will live cannot be known. Where there are both, there is something inauspicious about him. And the one who is wholly auspicious does not want me.”"
+  },
+  {
+   "n": 24,
+   "sa": "एवं विमृश्याव्यभिचारिसद्गुणैर्वरं निजैकाश्रयतयागुणाश्रयम् ।\nवव्रे वरं सर्वगुणैरपेक्षितं रमा मुकुन्दं निरपेक्षमीप्सितम् ॥",
+   "hi": "इस प्रकार विचार करके रमा ने सदा रहने वाले सद्गुणों से श्रेष्ठ, स्वयं अपने आश्रय, गुणों से परे और सब गुणों के वांछित मुकुंद को वर चुना, जो स्वयं किसी की चाह नहीं रखते पर जिन्हें वे चाहती थीं।",
+   "en": "Weighing it like this, Rama chose as her husband Mukunda, best in virtues that never fail, his own sole support, beyond the qualities yet sought by all virtues. He wanted nothing, and he was the one she wanted."
+  },
+  {
+   "n": 25,
+   "sa": "तस्यांसदेश उशतीं नवकञ्जमालां\nमाद्यन्मधुव्रतवरूथगिरोपघुष्टाम् ।\nतस्थौ निधाय निकटे तदुरः स्वधाम\nसव्रीडहासविकसन्नयनेन याता ॥",
+   "hi": "उन्होंने मतवाले भौंरों की गूँज वाली नए कमलों की सुंदर माला उनके कंधों पर डाली, और लजीली मुस्कान से खिले नेत्रों से अपने निवास उनके वक्ष को देखती हुई पास खड़ी हो गईं।",
+   "en": "On his shoulders she laid the lovely garland of fresh lotuses, loud with the hum of swarms of drunken bees. Then she stood close by, looking, with eyes that opened in a shy smile, at his breast, her own home."
+  },
+  {
+   "n": 26,
+   "sa": "तस्याः श्रियस्त्रिजगतो जनको जनन्या\nवक्षो निवासमकरोत्परमं विभूतेः ।\nश्रीः स्वाः प्रजाः सकरुणेन निरीक्षणेन\nयत्र स्थितैधयत साधिपतींस्त्रिलोकान् ॥",
+   "hi": "तीनों लोकों के पिता ने जगत की माता, ऐश्वर्य की देवी लक्ष्मी को अपने वक्ष पर परम निवास दिया। वहाँ रहकर लक्ष्मी ने करुणा भरी दृष्टि से अपनी प्रजा, तीनों लोकों और लोकपालों की वृद्धि की।",
+   "en": "The father of the three worlds gave his breast as the highest dwelling to the mother of the world, Shri, the treasure of all glory. From there, with a glance full of compassion, she made her children prosper, the three worlds with their rulers."
+  },
+  {
+   "n": 27,
+   "sa": "शङ्खतूर्यमृदङ्गानां वादित्राणां पृथुः स्वनः ।\nदेवानुगानां सस्त्रीणां नृत्यतां गायतामभूत् ॥",
+   "hi": "शंख, तुरही, मृदंग आदि बाजों की, और स्त्रियों सहित नाचते-गाते देवताओं के अनुचरों की बड़ी ध्वनि हुई।",
+   "en": "There was a great sound of conches, horns, drums and other instruments, as the followers of the gods danced and sang with their women."
+  },
+  {
+   "n": 28,
+   "sa": "ब्रह्मरुद्राङ्गिरोमुख्याः सर्वे विश्वसृजो विभुम् ।\nईडिरेऽवितथैर्मन्त्रैस्तल्लिङ्गैः पुष्पवर्षिणः ॥",
+   "hi": "ब्रह्मा, रुद्र और अंगिरा आदि विश्व के रचयिता फूल बरसाते हुए, उनके स्वरूप को बताने वाले सत्य मंत्रों से प्रभु की स्तुति करने लगे।",
+   "en": "Brahma, Rudra, Angiras and the rest, all the makers of the universe, showered flowers and praised the Lord with true mantras that spoke of him."
+  },
+  {
+   "n": 29,
+   "sa": "श्रियावलोकिता देवाः सप्रजापतयः प्रजाः ।\nशीलादिगुणसम्पन्ना लेभिरे निर्वृतिं पराम् ॥",
+   "hi": "लक्ष्मी की दृष्टि पाकर देवता, प्रजापति और प्रजा शील आदि गुणों से संपन्न होकर परम सुखी हुए।",
+   "en": "Looked on by Shri, the gods, the lords of creatures and the creatures gained good character and other virtues, and found the greatest happiness."
+  },
+  {
+   "n": 30,
+   "sa": "निःसत्त्वा लोलुपा राजन्निरुद्योगा गतत्रपाः ।\nयदा चोपेक्षिता लक्ष्म्या बभूवुर्दैत्यदानवाः ॥",
+   "hi": "हे राजन्! जब लक्ष्मी ने दैत्यों और दानवों की उपेक्षा की, तब वे बलहीन, लोभी, उद्योगहीन और निर्लज्ज हो गए।",
+   "en": "But when Lakshmi passed over the daityas and danavas, O king, they became weak, greedy, without energy, and shameless."
+  },
+  {
+   "n": 31,
+   "sa": "अथासीद्वारुणी देवी कन्या कमललोचना ।\nअसुरा जगृहुस्तां वै हरेरनुमतेन ते ॥",
+   "hi": "फिर कमल जैसे नेत्रों वाली कन्या रूप में वारुणी देवी निकलीं। हरि की अनुमति से असुरों ने उन्हें ले लिया।",
+   "en": "Then came the goddess Varuni, wine, as a lotus-eyed maiden. With Hari's consent the asuras took her."
+  },
+  {
+   "n": 32,
+   "sa": "अथोदधेर्मथ्यमानात्काश्यपैरमृतार्थिभिः ।\nउदतिष्ठन्महाराज पुरुषः परमाद्भुतः ॥",
+   "hi": "हे महाराज! फिर अमृत चाहने वाले कश्यप-पुत्र समुद्र मथते रहे, तो एक परम अद्भुत पुरुष निकले।",
+   "en": "Great king, the sons of Kashyapa went on churning the ocean for amrita, and there rose a most wonderful man."
+  },
+  {
+   "n": 33,
+   "sa": "दीर्घपीवरदोर्दण्डः कम्बुग्रीवोऽरुणेक्षणः ।\nश्यामलस्तरुणः स्रग्वी सर्वाभरणभूषितः ॥",
+   "hi": "उनकी भुजाएँ लंबी और पुष्ट, गर्दन शंख जैसी और नेत्र लाल थे। वे साँवले, तरुण, माला पहने और सब आभूषणों से सजे थे।",
+   "en": "His arms were long and strong, his neck like a conch, his eyes red. He was dark and young, garlanded, and adorned with every ornament."
+  },
+  {
+   "n": 34,
+   "sa": "पीतवासा महोरस्कः सुमृष्टमणिकुण्डलः ।\nस्निग्धकुञ्चितकेशान्त सुभगः सिंहविक्रमः ॥",
+   "hi": "वस्त्र पीले, छाती चौड़ी, कुंडल चमकती मणियों के, और केशों के छोर चिकने और घुँघराले थे। वे सुंदर थे और सिंह जैसा उनका पराक्रम था।",
+   "en": "He wore yellow robes and earrings of polished gems. His chest was broad, the ends of his hair glossy and curling. He was handsome, with the stride of a lion."
+  },
+  {
+   "n": 35,
+   "sa": "अमृतापूर्णकलसं बिभ्रद्वलयभूषितः ।\nस वै भगवतः साक्षाद्विष्णोरंशांशसम्भवः ॥",
+   "hi": "वे कंगन पहने, अमृत से भरा कलश लिए हुए थे। वे साक्षात् भगवान विष्णु के अंश के अंश से उत्पन्न थे।",
+   "en": "He wore bracelets and carried a jar filled with amrita. He was born of a part of a part of Lord Vishnu himself."
+  },
+  {
+   "n": 36,
+   "sa": "धन्वन्तरिरिति ख्यात आयुर्वेददृगिज्यभाक् ।\nतमालोक्यासुराः सर्वे कलसं चामृताभृतम् ॥",
+   "hi": "वे धन्वंतरि नाम से प्रसिद्ध, आयुर्वेद के द्रष्टा और यज्ञ में भाग पाने वाले हैं। उन्हें और अमृत से भरे कलश को देखकर सब असुरों ने,",
+   "en": "He is known as Dhanvantari, the seer of the science of life, who has a share in the sacrifice. When all the asuras saw him, and the jar filled with amrita,"
+  },
+  {
+   "n": 37,
+   "sa": "लिप्सन्तः सर्ववस्तूनि कलसं तरसाहरन् ।\nनीयमानेऽसुरैस्तस्मिन्कलसेऽमृतभाजने ॥",
+   "hi": "जो सब वस्तुएँ चाहते थे, कलश को वेग से छीन लिया। जब असुर अमृत का वह पात्र ले जाने लगे,",
+   "en": "they wanted everything, and quickly snatched the jar. As the asuras were carrying off that vessel of amrita,"
+  },
+  {
+   "n": 38,
+   "sa": "विषण्णमनसो देवा हरिं शरणमाययुः ।\nइति तद्दैन्यमालोक्य भगवान्भृत्यकामकृत् ।\nमा खिद्यत मिथोऽर्थं वः साधयिष्ये स्वमायया ॥",
+   "hi": "तब दुखी मन वाले देवता हरि की शरण गए। उनकी यह दीनता देखकर, भक्तों की इच्छा पूरी करने वाले भगवान ने कहा, “दुखी मत हो। मैं अपनी माया से उनमें आपसी झगड़ा कराकर तुम्हारा काम सिद्ध करूँगा।”",
+   "en": "the gods, sad at heart, went to Hari for refuge. The Lord, who fulfils his servants' wishes, saw how wretched they were. “Do not grieve,” he said. “By my own maya I will set them against each other, and gain your end.”"
+  },
+  {
+   "n": 39,
+   "sa": "मिथः कलिरभूत्तेषां तदर्थे तर्षचेतसाम् ।\nअहं पूर्वमहं पूर्वं न त्वं न त्वमिति प्रभो ॥",
+   "hi": "हे राजन्! अमृत के लिए लालायित असुरों में आपस में कलह हुआ, “पहले मैं, पहले मैं! तुम नहीं, तुम नहीं!”",
+   "en": "O king, a quarrel broke out among them, their hearts thirsting for it. “I first, I first! Not you, not you!”"
+  },
+  {
+   "n": 40,
+   "sa": "देवाः स्वं भागमर्हन्ति ये तुल्यायासहेतवः ।\nसत्रयाग इवैतस्मिन्नेष धर्मः सनातनः ॥",
+   "hi": "“देवताओं ने भी समान परिश्रम किया है। जैसे सत्र-यज्ञ में, वैसे ही इसमें भी वे अपना भाग पाने योग्य हैं। यही सनातन धर्म है।”",
+   "en": "“The gods deserve their share, for they laboured just as we did. It is as in a sacrifice held together. That is the eternal dharma.”"
+  },
+  {
+   "n": 41,
+   "sa": "इति स्वान्प्रत्यषेधन्वै दैतेया जातमत्सराः ।\nदुर्बलाः प्रबलान्राजन्गृहीतकलसान्मुहुः ॥",
+   "hi": "हे राजन्! इस प्रकार ईर्ष्या से भरे दुर्बल दैत्य, कलश लिए हुए अपने बलवान साथियों को बार-बार रोकने लगे।",
+   "en": "So, O king, the weaker daityas, full of envy, tried again and again to stop the strong ones of their own side, who had seized the jar."
+  },
+  {
+   "n": 42,
+   "sa": "एतस्मिन्नन्तरे विष्णुः सर्वोपायविदीश्वरः ।\nयोषिद्रूपमनिर्देश्यं दधार परमाद्भुतम् ॥",
+   "hi": "इसी बीच सब उपाय जानने वाले ईश्वर विष्णु ने स्त्री का परम अद्भुत, अवर्णनीय रूप धारण किया।",
+   "en": "Meanwhile Vishnu, the Lord, who knows every means, took the form of a woman, most wonderful and beyond description."
+  },
+  {
+   "n": 43,
+   "sa": "प्रेक्षणीयोत्पलश्यामं सर्वावयवसुन्दरम् ।\nसमानकर्णाभरणं सुकपोलोन्नसाननम् ॥",
+   "hi": "वह नील कमल जैसा साँवला, देखने योग्य और सब अंगों से सुंदर था। कानों में समान आभूषण, सुंदर कपोल और उठी हुई नासिका वाला मुख था।",
+   "en": "It was dark as a blue lotus, a delight to see, lovely in every limb. The ears were alike and adorned, the face had fair cheeks and a fine high nose."
+  },
+  {
+   "n": 44,
+   "sa": "नवयौवननिर्वृत्त स्तनभारकृशोदरम् ।\nमुखामोदानुरक्तालि झङ्कारोद्विग्नलोचनम् ॥",
+   "hi": "नए यौवन से वक्ष भरा और कटि पतली थी। मुख की सुगंध से खिंचे भौंरों की गूँज से नेत्र चंचल हो रहे थे।",
+   "en": "In the fullness of new youth the breasts were heavy and the waist slim. The eyes were restless at the hum of bees drawn by the fragrance of the mouth."
+  },
+  {
+   "n": 45,
+   "sa": "बिभ्रत्सुकेशभारेण मालामुत्फुल्लमल्लिकाम् ।\nसुग्रीवकण्ठाभरणं सुभुजाङ्गदभूषितम् ॥",
+   "hi": "सुंदर केशों में खिली मल्लिका की माला, सुंदर गले में आभूषण और सुंदर भुजाओं में बाजूबंद थे।",
+   "en": "A garland of open jasmine lay in the mass of beautiful hair. The graceful neck had its ornament, and the shapely arms their armlets."
+  },
+  {
+   "n": 46,
+   "sa": "विरजाम्बरसंवीत नितम्बद्वीपशोभया ।\nकाञ्च्या प्रविलसद्वल्गु चलच्चरणनूपुरम् ॥",
+   "hi": "निर्मल वस्त्र से ढके नितंबों पर करधनी शोभा दे रही थी, और चलते हुए चरणों में सुंदर पायल थी।",
+   "en": "Spotless cloth covered the broad hips, on which a girdle gleamed, and fine anklets moved on the walking feet."
+  },
+  {
+   "n": 47,
+   "sa": "सव्रीडस्मितविक्षिप्त भ्रूविलासावलोकनैः ।\nदैत्ययूथपचेतःसु काममुद्दीपयन्मुहुः ॥",
+   "hi": "लजीली मुस्कान, भौंहों के विलास और चितवन से वह रूप दैत्य-सेनापतियों के मन में बार-बार कामना जगाने लगा।",
+   "en": "With shy smiles, playful brows and glances, she again and again kindled desire in the hearts of the daitya captains."
+  }
+ ]
+}
