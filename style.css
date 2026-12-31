@@ -22,6 +22,11 @@ a{color:var(--teal);text-decoration:none}
 .brand{display:flex;align-items:center;gap:9px;color:var(--ink);font-weight:700;font-size:17px}
 .mark{width:30px;height:30px;border-radius:8px;background:var(--ink);color:var(--bg);display:grid;place-items:center;
   font-family:var(--sa);font-size:17px;line-height:1;padding-top:3px}
+/* book header: the Gitagraph mark leads back to the Library, the name to the Puranas home */
+.top .gg{display:flex;align-items:center;flex:none;height:44px;padding-right:12px;margin-right:12px;border-right:1px solid var(--line)}
+.top .gg svg{display:block;width:28px;height:28px}
+.gg .bk{fill:var(--ink)}.gg .ct{fill:var(--bg)}.gg .nd{fill:#c2570c}
+.top .brand{margin-right:auto}
 .ctrl{display:flex;gap:8px}
 .ctrl button{width:34px;height:34px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);
   font:600 13px var(--ui);cursor:pointer;display:grid;place-items:center}

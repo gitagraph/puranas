@@ -6,7 +6,7 @@ Reads shiv-index.json and shiv-<khanda>-NN.json and writes one plain HTML page p
 in Hindi (/puranas/shiv-purana/...) and English (/puranas/en/shiv-purana/...), plus a page per
 khanda, two home pages, sitemap.xml and 404.html. Run: python3 build.py
 """
-import json, html, re, time
+import hashlib, json, html, re, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -65,6 +65,11 @@ def rel(lang, *parts):
     return ("" if lang == "hi" else "en/") + "".join(p + "/" for p in parts)
 
 
+# Book header (31 Dec): the Gitagraph mark is the one way back to the Library; the name beside it goes to the book's own home.
+GG = ('<svg viewBox="0 0 120 120" width="28" height="28" aria-hidden="true" focusable="false"><rect class="bk" x="6" y="6" width="108" height="108" rx="26"/>'
+      '<path class="ct" d="M87.49 38.1H74.86L75.07 98H73.99L65.47 92.5L65.9 38.1H45.82L46.04 75.87Q46.04 78.57 43.56 78.57Q41.83 78.57 39.08 76.84Q36.32 75.12 33.63 72.47Q30.93 69.83 29.09 66.97'
+      'Q27.26 64.11 27.26 61.95Q27.26 60.98 27.9 60.22Q28.55 59.47 29.96 59.47H36.86L36.97 38.1H22.18L18.51 31.08V30H83.82L87.49 37.02Z"/><circle class="nd" cx="88.5" cy="33.6" r="11.5"/></svg>')
+CSS_V = hashlib.md5((ROOT / "style.css").read_bytes()).hexdigest()[:10]   # the stylesheet link changes only when the file does
 ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>'
 
 
@@ -101,11 +106,12 @@ def page(lang, path, other_path, title, desc, body, crumbs, extra_ld=None):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&family=Literata:opsz,wght@7..72,400;7..72,500&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{up}style.css">
+<link rel="stylesheet" href="{up}style.css?v={CSS_V}">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
 <body>
 <header class="top">
+  <a class="gg" href="{up}../library/" aria-label="Gitagraph Library" title="Gitagraph Library">{GG}</a>
   <a class="brand" href="{up}{rel(lang)}"><span class="mark">पु</span>Puranas</a>
   <div class="ctrl">
     <a class="btn" id="lang" href="{up}{other_path}" hreflang="{'en' if lang == 'hi' else 'hi'}" aria-label="Language">{UI[lang]['other']}</a>
@@ -119,7 +125,7 @@ def page(lang, path, other_path, title, desc, body, crumbs, extra_ld=None):
 (function(){{var S={{get:function(k,d){{try{{return localStorage.getItem(k)||d}}catch(e){{return d}}}},set:function(k,v){{try{{localStorage.setItem(k,v)}}catch(e){{}}}}}};
 document.getElementById('theme').onclick=function(){{var t=S.get('theme','light')==='light'?'dark':'light';S.set('theme',t);document.documentElement.dataset.theme=t}};
 document.getElementById('lang').onclick=function(){{S.set('gg-lang','{'en' if lang == 'hi' else 'hi'}')}};
-try{{if(sessionStorage.getItem('gg-app')){{var b=document.querySelector('.brand');b.href='https://localhost/library/';b.insertAdjacentHTML('afterbegin','<span aria-hidden="true" style="margin-right:4px">‹</span>')}}}}catch(e){{}}
+try{{if(sessionStorage.getItem('gg-app'))document.querySelector('.gg').href='https://localhost/library/'}}catch(e){{}}
 var here=document.body.getAttribute('data-last');if(here)S.set('last2',here);
 var c=document.getElementById('cont');if(c){{var l=S.get('last2','');if(l){{c.href='{up}'+('{lang}'==='hi'?'':'en/')+l;c.textContent=c.getAttribute('data-cont')}}}}
 }})();
