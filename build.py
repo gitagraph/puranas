@@ -73,6 +73,13 @@ CSS_V = hashlib.md5((ROOT / "style.css").read_bytes()).hexdigest()[:10]   # the 
 ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>'
 
 
+
+def _in_app(extra=""):
+    """The script the online books carry for the Android app (granth-library/in_app.js)."""
+    spec = __import__("importlib.util").util.spec_from_file_location("in_app", Path.home() / "Documents/gitagraph/granth-library/in_app.py")
+    mod = __import__("importlib.util").util.module_from_spec(spec); spec.loader.exec_module(mod)
+    return mod.tag(extra)
+
 def page(lang, path, other_path, title, desc, body, crumbs, extra_ld=None):
     if len(desc) < 110 and "bhagavata" not in path:   # short search snippets get one sentence about the text (Bing, 28 Dec)
         desc = desc.rstrip(" .।") + ("। शिव पुराण, संस्कृत श्लोक और हिंदी अर्थ के साथ।" if lang == "hi" else ". The Shiv Purana in Sanskrit with English meaning.")
@@ -84,6 +91,10 @@ def page(lang, path, other_path, title, desc, body, crumbs, extra_ld=None):
     # first-time visitors get English on hub pages; chapter/story pages from search keep their language
     hub = not re.search(r"/(\d+|katha/[^/]+)/$", "/" + path) or path.endswith("katha/")
     pref = f"""<script>(function(){{try{{var q=location.search;if(/[?&]app=1/.test(q))sessionStorage.setItem('gg-app','1');var m=q.match(/[?&]lang=(hi|en)/);if(m)localStorage.setItem('gg-lang',m[1]);var g=localStorage.getItem('gg-lang'),w=g||({'"en"' if hub else 'null'});if(w&&w!=='{lang}'&&!/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent))location.replace('{up}{other_path}'+location.hash)}}catch(e){{}}}})();</script>"""
+    # inside the Android app: its theme as well (this reader keeps its own theme setting), and links back to its offline pages
+    # (app 1.8 sends app=1 and does not carry the Puranas main page: for it the closing script points the mark to its Library and the name to this Purana's first page)
+    inapp = _in_app("if(a=q.match(/[?&]theme=(dark|light)(&|$)/))L.setItem('theme',a[1]);")
+    home18 = (up if lang == "hi" else up + "en/") or "./"   # this Purana's first page in this language
     ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "name": n, "item": SITE + p} for i, (n, p) in enumerate(crumbs)]}]
     if extra_ld:
@@ -92,7 +103,7 @@ def page(lang, path, other_path, title, desc, body, crumbs, extra_ld=None):
 <html lang="{lang}" data-theme="light">
 <head>
 <meta charset="utf-8">
-{pref}
+{inapp}{pref}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
@@ -123,7 +134,7 @@ def page(lang, path, other_path, title, desc, body, crumbs, extra_ld=None):
 (function(){{var S={{get:function(k,d){{try{{return localStorage.getItem(k)||d}}catch(e){{return d}}}},set:function(k,v){{try{{localStorage.setItem(k,v)}}catch(e){{}}}}}};
 document.getElementById('theme').onclick=function(){{var t=S.get('theme','light')==='light'?'dark':'light';S.set('theme',t);document.documentElement.dataset.theme=t}};
 document.getElementById('lang').onclick=function(){{S.set('gg-lang','{'en' if lang == 'hi' else 'hi'}')}};
-try{{if(sessionStorage.getItem('gg-app')){{document.querySelector('.gg').href='https://localhost/library/';document.querySelector('.brand').href='https://localhost/library/puranas/'}}}}catch(e){{}}
+try{{if(sessionStorage.getItem('gg-app')==='1'){{document.querySelector('.gg').href='https://localhost/library/';document.querySelector('.brand').href='{home18}'}}}}catch(e){{}}
 var here=document.body.getAttribute('data-last');if(here)S.set('last2',here);
 var c=document.getElementById('cont');if(c){{var l=S.get('last2','');if(l){{c.href='{up}'+('{lang}'==='hi'?'':'en/')+l;c.textContent=c.getAttribute('data-cont')}}}}
 }})();

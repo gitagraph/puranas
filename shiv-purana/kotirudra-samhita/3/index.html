@@ -2,7 +2,7 @@
 <html lang="hi" data-theme="light">
 <head>
 <meta charset="utf-8">
-<script>(function(){try{var q=location.search;if(/[?&]app=1/.test(q))sessionStorage.setItem('gg-app','1');var m=q.match(/[?&]lang=(hi|en)/);if(m)localStorage.setItem('gg-lang',m[1]);var g=localStorage.getItem('gg-lang'),w=g||(null);if(w&&w!=='hi'&&!/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent))location.replace('../../../en/shiv-purana/kotirudra-samhita/3/'+location.hash)}catch(e){}})();</script>
+<script>(function(){try{var q=location.search,S=sessionStorage,L=localStorage,m=q.match(/[?&]app=(\d)/),a;if(m){S.setItem('gg-app',m[1]);if(a=q.match(/[?&]lang=(hi|en)(&|$)/))L.setItem('gg-lang',a[1]);if(a=q.match(/[?&]theme=(dark|light)(&|$)/))L.setItem('gg-theme',a[1]);if(a=q.match(/[?&]size=([\d.]{1,4})(&|$)/))L.setItem('gg-size',a[1]);if(a=q.match(/[?&]theme=(dark|light)(&|$)/))L.setItem('theme',a[1]);history.replaceState(null,'',location.pathname+location.hash);}if(S.getItem('gg-app')==='2'){var OFF=' gita upanishads ashtavakra panchatantra library explore saved search paths topic chapter people-and-ideas about privacy how-its-made universe ';document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('a[href]');if(!t||t.target==='_blank'||e.defaultPrevented)return;var u=new URL(t.href,location.href);if(u.origin!==location.origin)return;var p=u.pathname.replace(/^\/hi(?=\/)/,''),s=p.split('/')[1]||'';if(p==='/'||OFF.indexOf(' '+s+' ')>=0){e.preventDefault();location.href='https://localhost'+p+u.hash;}});}}catch(e){}})();</script><script>(function(){try{var q=location.search;if(/[?&]app=1/.test(q))sessionStorage.setItem('gg-app','1');var m=q.match(/[?&]lang=(hi|en)/);if(m)localStorage.setItem('gg-lang',m[1]);var g=localStorage.getItem('gg-lang'),w=g||(null);if(w&&w!=='hi'&&!/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent))location.replace('../../../en/shiv-purana/kotirudra-samhita/3/'+location.hash)}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>शिव पुराण कोटिरुद्र संहिता अध्याय 3: अत्रि और अनसूया का तप | संस्कृत श्लोक और हिंदी अर्थ</title>
 <meta name="description" content="सूत चित्रकूट के मत्तगजेंद्र, कोटीश और पशुपति लिंगों का नाम लेकर अत्रीश्वर की उत्पत्ति की कथा आरंभ करते हैं। कामद वन में सौ वर्ष के अकाल में, जब शिष्य भी…">
@@ -72,7 +72,7 @@
 (function(){var S={get:function(k,d){try{return localStorage.getItem(k)||d}catch(e){return d}},set:function(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 document.getElementById('theme').onclick=function(){var t=S.get('theme','light')==='light'?'dark':'light';S.set('theme',t);document.documentElement.dataset.theme=t};
 document.getElementById('lang').onclick=function(){S.set('gg-lang','en')};
-try{if(sessionStorage.getItem('gg-app')){document.querySelector('.gg').href='https://localhost/library/';document.querySelector('.brand').href='https://localhost/library/puranas/'}}catch(e){}
+try{if(sessionStorage.getItem('gg-app')==='1'){document.querySelector('.gg').href='https://localhost/library/';document.querySelector('.brand').href='../../../'}}catch(e){}
 var here=document.body.getAttribute('data-last');if(here)S.set('last2',here);
 var c=document.getElementById('cont');if(c){var l=S.get('last2','');if(l){c.href='../../../'+('hi'==='hi'?'':'en/')+l;c.textContent=c.getAttribute('data-cont')}}
 })();
