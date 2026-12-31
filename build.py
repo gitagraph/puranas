@@ -381,6 +381,7 @@ def main():
                                       + "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
     (ROOT / "robots.txt").write_text("User-agent: *\nAllow: /\n", encoding="utf-8")
     print(f"{n_ch} chapter pages, {len(urls)} URLs in sitemap.xml")
+    __import__("subprocess").run([__import__("sys").executable, str(Path.home() / "Documents/gitagraph/granth-library/sitemap_dates.py")], check=False)   # real dates in the sitemaps
 
 
 if __name__ == "__main__":
