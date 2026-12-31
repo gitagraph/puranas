@@ -103,9 +103,7 @@ def page(lang, path, other_path, title, desc, body, crumbs, extra_ld=None):
 <meta property="og:type" content="article"><meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:site_name" content="Gitagraph">
 <script>try{{document.documentElement.dataset.theme=localStorage.getItem('theme')||'light'}}catch(e){{}}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&family=Literata:opsz,wght@7..72,400;7..72,500&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{up}fonts.css">
 <link rel="stylesheet" href="{up}style.css?v={CSS_V}">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
