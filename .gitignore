@@ -2,3 +2,4 @@ Claude outputs/
 .DS_Store
 tirth-src/*.zip
 tirth-src/img/
+__pycache__/
