@@ -110,7 +110,7 @@ def page(lang, path, other_path, title, desc, body, crumbs, extra_ld=None):
 <body>
 <header class="top">
   <a class="gg" href="{up}../library/" aria-label="Gitagraph Library" title="Gitagraph Library">{GG}</a>
-  <a class="brand" href="{up}{rel(lang)}"><span class="mark">पु</span>Puranas</a>
+  <a class="brand" href="{up}../library/puranas/"><span class="mark">पु</span>Puranas</a>
   <div class="ctrl">
     <a class="btn" id="lang" href="{up}{other_path}" hreflang="{'en' if lang == 'hi' else 'hi'}" aria-label="Language">{UI[lang]['other']}</a>
     <button id="theme" aria-label="Theme">{ICON}</button>
@@ -123,7 +123,7 @@ def page(lang, path, other_path, title, desc, body, crumbs, extra_ld=None):
 (function(){{var S={{get:function(k,d){{try{{return localStorage.getItem(k)||d}}catch(e){{return d}}}},set:function(k,v){{try{{localStorage.setItem(k,v)}}catch(e){{}}}}}};
 document.getElementById('theme').onclick=function(){{var t=S.get('theme','light')==='light'?'dark':'light';S.set('theme',t);document.documentElement.dataset.theme=t}};
 document.getElementById('lang').onclick=function(){{S.set('gg-lang','{'en' if lang == 'hi' else 'hi'}')}};
-try{{if(sessionStorage.getItem('gg-app'))document.querySelector('.gg').href='https://localhost/library/'}}catch(e){{}}
+try{{if(sessionStorage.getItem('gg-app')){{document.querySelector('.gg').href='https://localhost/library/';document.querySelector('.brand').href='https://localhost/library/puranas/'}}}}catch(e){{}}
 var here=document.body.getAttribute('data-last');if(here)S.set('last2',here);
 var c=document.getElementById('cont');if(c){{var l=S.get('last2','');if(l){{c.href='{up}'+('{lang}'==='hi'?'':'en/')+l;c.textContent=c.getAttribute('data-cont')}}}}
 }})();
