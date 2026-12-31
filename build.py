@@ -110,7 +110,7 @@ def page(lang, path, other_path, title, desc, body, crumbs, extra_ld=None):
 <body>
 <header class="top">
   <a class="gg" href="{up}../library/" aria-label="Gitagraph Library" title="Gitagraph Library">{GG}</a>
-  <a class="brand" href="{up}../library/puranas/"><span class="mark">पु</span>Puranas</a>
+  <a class="brand" href="{up}../library/puranas/">Puranas</a>
   <div class="ctrl">
     <a class="btn" id="lang" href="{up}{other_path}" hreflang="{'en' if lang == 'hi' else 'hi'}" aria-label="Language">{UI[lang]['other']}</a>
     <button id="theme" aria-label="Theme">{ICON}</button>
