@@ -158,6 +158,15 @@ MAP_DOTS = ("<svg viewBox=\"0 0 100 100\" fill=\"currentColor\" aria-hidden=\"tr
     (21, 45), (54, 67), (42, 36), (43, 40), (55, 5), (33, 53), (70, 28), (33, 50), (84, 31), (16, 39), (55, 95), (39, 50)]) + "</svg>")
 
 
+def fest(st, lang):
+    """A link from a story to its festival page on the main site (festivals-reader), when katha.json names one (1 Jan 2027)."""
+    f = st.get("festival")
+    if not f:
+        return ""
+    site = "../../../../" if lang == "hi" else "../../../../../"      # from <book>/katha/<slug>/ up to gitagraph.com/
+    return f'<p><a class="pill ghost" href="{site}{"hi/" if lang == "hi" else ""}{f["path"]}">{e(f[lang])} →</a></p>'
+
+
 def kcard(st, lang, href):
     svg = f'<svg viewBox="0 0 200 120" fill="currentColor" aria-hidden="true">{st["art"]}</svg>'
     return f'<a class="kcard" href="{href}" style="--c:{st["color"]}"><span class="kart">{svg}</span><b>{e(T(st, "title", lang))}</b></a>'
@@ -187,7 +196,7 @@ def katha_pages(idx, urls):
             t, alt = T(st, "title", lang), T(st, "alt", lang)
             svg = f'<svg viewBox="0 0 200 120" fill="currentColor" aria-hidden="true">{st["art"]}</svg>'
             body = (f'<div class="crumb"><a href="../">{"शिव पुराण की कथाएँ" if lang == "hi" else "Stories of the Shiv Purana"}</a><span>{n_ch} {L["ch"]}</span></div>'
-                    f'<div class="khero" style="--c:{st["color"]}">{svg}</div><p class="eyebrow">{e(L["name"])}</p><h1>{e(t)}</h1><p class="lede">{e(T(st, "intro", lang))}</p>'
+                    f'<div class="khero" style="--c:{st["color"]}">{svg}</div><p class="eyebrow">{e(L["name"])}</p><h1>{e(t)}</h1><p class="lede">{e(T(st, "intro", lang))}</p>{fest(st, lang)}'
                     + (f'<p><a class="pill" href="{"../../../" if lang == "hi" else "../../../../"}tirth/">{"मानचित्र पर देखें →" if lang == "hi" else "See them on the map →"}</a></p>' if st["slug"] == "12-jyotirlinga" else "")
                     + f'<p class="label">{"इस कथा के अध्याय, श्लोक दर श्लोक" if lang == "hi" else "The chapters that tell it, shloka by shloka"}</p><div class="toc">{items}</div>')
             title = (f"{t}: शिव पुराण से ({alt}) | संस्कृत श्लोक और हिंदी अर्थ" if lang == "hi"
@@ -236,7 +245,7 @@ def bhagavata_pages(urls):
                         tag, small = (f'a href="../../skandha-{s}/{c["n"]}/"', "") if c.get("ready") else ('a class="soon"', f" · {soon}")
                         items += f'<{tag}><span class="num">{c["n"]}</span><span class="t">{e(T(c, "title", lang))}</span><span></span><small>{e(T(sk[s], "title", lang))}{small}</small></a>'
             body = (f'<div class="crumb"><a href="../../">{name}</a></div><div class="khero" style="--c:{st["color"]}">{svg}</div><p class="eyebrow">{name}</p>'
-                    f'<h1>{e(t)}</h1><p class="lede">{e(T(st, "intro", lang))}</p>'
+                    f'<h1>{e(t)}</h1><p class="lede">{e(T(st, "intro", lang))}</p>{fest(st, lang)}'
                     f'<p class="label">{"मुख्य श्लोक" if hi else "Key verses"}</p>{verses}'
                     f'<p class="label">{"यह कथा इन अध्यायों में है" if hi else "The chapters that tell it"}</p><div class="toc">{items}</div>')
             (ROOT / sp).mkdir(parents=True, exist_ok=True)

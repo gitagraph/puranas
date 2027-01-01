@@ -151,7 +151,7 @@
    "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3.5\" opacity=\".6\"><path d=\"M50 104V52l50-30 50 30v52\"/></g><path d=\"M80 92c0 8 40 8 40 0l-4-8H84z\"/><path d=\"M100 82c-8-6-6-18 0-26c0 8 8 10 6 18c-1 5-3 7-6 8z\"/>"
   },
   {
-   "slug": "jyoti-stambh",
+   "slug": "jyoti-stambh", "festival": {"path": "festivals/maha-shivratri/", "en": "Maha Shivratri: why it is kept, the katha and the vow", "hi": "महाशिवरात्रि: क्यों मनाई जाती है, व्रत कथा और विधि"},
    "title_hi": "अनंत ज्योति-स्तंभ की कथा (शिवलिंग का प्राकट्य)",
    "title_en": "The Pillar of Light: How the Shiva Linga Appeared",
    "alt_hi": "ब्रह्मा-विष्णु विवाद और शिवरात्रि का आरंभ",
@@ -369,7 +369,7 @@
    "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><path d=\"M40 38l16 18l-16 18l16 18\" opacity=\"0\"/><path d=\"M36 30l28 0l-14 22zM36 92l28 0l-14-22z\" opacity=\".85\"/><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"5\"><path d=\"M110 104V40\"/></g><path d=\"M100 26h20v20h-20z\" rx=\"4\"/><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M150 22q30 40 0 82\" stroke-width=\"5\"/><path d=\"M150 22v82\" stroke-width=\"1.8\"/></g>"
   },
   {
-   "slug": "shivratri-vrat-katha",
+   "slug": "shivratri-vrat-katha", "festival": {"path": "festivals/maha-shivratri/", "en": "Maha Shivratri: why it is kept, the katha and the vow", "hi": "महाशिवरात्रि: क्यों मनाई जाती है, व्रत कथा और विधि"},
    "title_hi": "महाशिवरात्रि व्रत कथा",
    "title_en": "The Mahashivratri Vow Story",
    "alt_hi": "शिकारी गुरुद्रुह और बेल पत्र की कथा",
