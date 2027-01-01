@@ -2,7 +2,7 @@
  "note": "Famous Shiv Purana stories, each a page that names the story the way people search for it and links to the chapters that tell it (28 Dec 2026). Chapters: [khanda id, first, last] ranges, or [khanda id, n, n] for one.",
  "stories": [
   {
-   "slug": "ganesh-janm",
+   "slug": "ganesh-janm", "festival": {"path": "festivals/ganesh-chaturthi/", "en": "Ganesh Chaturthi 2027: date, meaning and how it is kept", "hi": "गणेश चतुर्थी 2027: तिथि, महत्व और विधि"},
    "title_hi": "गणेश जन्म की कथा",
    "title_en": "The Birth of Ganesha",
    "alt_hi": "गणेश जी का जन्म और हाथी का सिर",
@@ -210,7 +210,7 @@
    "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><path d=\"M100 20c14 14 14 34 0 48c-14-14-14-34 0-48z\"/><circle cx=\"100\" cy=\"44\" r=\"5\" fill=\"var(--c)\"/><path d=\"M100 104c-22-8-16-28-2-40c0 12 14 14 12 26c6-4 6-10 4-16c12 12 8 26-14 30z\" opacity=\".75\"/><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" opacity=\".6\"><path d=\"M150 30q22 34 0 68M150 30v68\"/></g>"
   },
   {
-   "slug": "parvati-tapasya",
+   "slug": "parvati-tapasya", "festival": {"path": "festivals/teej/", "en": "Teej 2027: date, meaning and how it is kept", "hi": "तीज 2027: तिथि, महत्व और विधि"},
    "title_hi": "पार्वती की तपस्या",
    "title_en": "Parvati's Penance",
    "alt_hi": "शिव को पाने के लिए पार्वती का तप और सप्तर्षियों की परीक्षा",
@@ -282,7 +282,7 @@
    "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><g transform=\"translate(66 50) scale(0.3)\"><path d=\"M80 76C58 76 50 90 48 108L41 130C22 134 12 146 16 160H144C148 146 138 134 119 130L112 108C110 90 102 76 80 76Z\"/><circle cx=\"80\" cy=\"54\" r=\"18\"/></g><g transform=\"translate(96 52) scale(0.28)\"><path d=\"M80 76C58 76 50 90 48 108L41 130C22 134 12 146 16 160H144C148 146 138 134 119 130L112 108C110 90 102 76 80 76Z\"/><circle cx=\"80\" cy=\"54\" r=\"18\"/></g><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" stroke-dasharray=\"6 7\" opacity=\".75\"><ellipse cx=\"100\" cy=\"74\" rx=\"66\" ry=\"34\"/></g><circle cx=\"166\" cy=\"74\" r=\"8\"/>"
   },
   {
-   "slug": "tripurasur-vadh",
+   "slug": "tripurasur-vadh", "festival": {"path": "festivals/dev-deepawali/", "en": "Kartik Purnima and Dev Deepawali 2027: date, meaning and how it is kept", "hi": "कार्तिक पूर्णिमा और देव दीपावली 2027: तिथि, महत्व और विधि"},
    "title_hi": "त्रिपुरासुर वध की कथा",
    "title_en": "The Burning of Tripura",
    "alt_hi": "त्रिपुर दहन: शिव का एक बाण",
@@ -318,7 +318,7 @@
    "art": "<path d=\"M10 112H190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".4\" fill=\"none\"/><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"><path d=\"M10 92q15-10 30 0t30 0t30 0t30 0t30 0t30 0\"/><path d=\"M10 106q15-10 30 0t30 0t30 0t30 0t30 0t30 0\" opacity=\".6\"/></g><path d=\"M100 76c-20-10-14-36 0-56c2 14 14 16 14 30c6-6 6-12 4-18c14 16 10 36-18 44z\"/>"
   },
   {
-   "slug": "shankhachud-tulsi",
+   "slug": "shankhachud-tulsi", "festival": {"path": "festivals/tulsi-vivah/", "en": "Tulsi Vivah 2027: date, meaning and how it is kept", "hi": "तुलसी विवाह 2027: तिथि, महत्व और विधि"},
    "title_hi": "शंखचूड़ वध, तुलसी का शाप और शालिग्राम",
    "title_en": "Shankhachuda, Tulsi's Curse and the Shaligram",
    "alt_hi": "तुलसी और शालिग्राम की कथा",

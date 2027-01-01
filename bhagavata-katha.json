@@ -2,7 +2,7 @@
  "note": "Bhagavata Purana story pages (29 Dec 2026). chapters: [skandha, first, last]. Sanskrit checked against GRETIL and the sanskritdocuments.org text. art: our own drawings.",
  "stories": [
   {
-   "slug": "krishna-janm",
+   "slug": "krishna-janm", "festival": {"path": "festivals/janmashtami/", "en": "Janmashtami 2027: date, meaning and how it is kept", "hi": "जन्माष्टमी 2027: तिथि, महत्व और विधि"},
    "title_hi": "श्रीकृष्ण जन्म कथा",
    "title_en": "Krishna Janm: The Birth of Krishna",
    "seo_hi": "श्रीकृष्ण जन्म कथा",
@@ -242,7 +242,7 @@
    ]
   },
   {
-   "slug": "kaliya-daman",
+   "slug": "kaliya-daman", "festival": {"path": "festivals/nag-panchami/", "en": "Nag Panchami 2027: date, meaning and how it is kept", "hi": "नाग पंचमी 2027: तिथि, महत्व और विधि"},
    "title_hi": "कालिय दमन की कथा",
    "title_en": "Kaliya Daman: Krishna Dances on the Serpent",
    "seo_hi": "कालिया नाग दमन कथा",
@@ -322,7 +322,7 @@
    ]
   },
   {
-   "slug": "govardhan-dharan",
+   "slug": "govardhan-dharan", "festival": {"path": "festivals/govardhan-puja/", "en": "Govardhan Puja 2027: date, meaning and how it is kept", "hi": "गोवर्धन पूजा 2027: तिथि, महत्व और विधि"},
    "title_hi": "गोवर्धन धारण की कथा",
    "title_en": "Govardhan Dharan: Krishna Lifts the Hill",
    "seo_hi": "गोवर्धन पर्वत कथा",
@@ -1122,7 +1122,7 @@
    ]
   },
   {
-   "slug": "vamana-bali",
+   "slug": "vamana-bali", "festival": {"path": "festivals/onam/", "en": "Onam 2027: date, meaning and how it is kept", "hi": "ओणम 2027: तिथि, महत्व और विधि"},
    "title_hi": "वामन अवतार और राजा बलि की कथा",
    "title_en": "Vamana Avatar and King Bali",
    "seo_hi": "वामन अवतार और राजा बलि कथा",
