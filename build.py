@@ -150,6 +150,7 @@ var c=document.getElementById('cont');if(c){{var l=S.get('last2','');if(l){{c.hr
 }})();
 </script>
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "5852937eae214157a2270e532146efed"}}'></script>
+<script src="{up}../shared/share.js" defer></script>
 </body>
 </html>
 """

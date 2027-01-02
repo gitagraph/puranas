@@ -152,4 +152,5 @@ document.getElementById('lang').onclick=()=>setLang(lang==='hi'?'en':'hi',true);
 
 document.addEventListener('keydown',e=>{if(e.key==='Escape')close();if(cur>=0&&e.key==='ArrowRight')go((cur+1)%12);if(cur>=0&&e.key==='ArrowLeft')go((cur+11)%12)});
 const h=location.hash.slice(1),hi=JL.findIndex(p=>p.id===h);if(hi>=0)setTimeout(()=>go(hi),600);
-</script><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5852937eae214157a2270e532146efed"}'></script></body></html>
+</script><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5852937eae214157a2270e532146efed"}'></script><script src="/shared/share.js" defer></script>
+</body></html>
