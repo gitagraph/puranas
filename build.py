@@ -80,6 +80,16 @@ def _in_app(extra=""):
     mod = __import__("importlib.util").util.module_from_spec(spec); spec.loader.exec_module(mod)
     return mod.tag(extra)
 
+def og_image(path):
+    """The share picture: a story's own, else its Purana's. Drawn by granth-library/og_cards.py into og/ (2 Jan 2027)."""
+    bh, m = "bhagavata-purana" in path, re.search(r"/katha/([^/]+)/$", "/" + path)
+    f = ROOT / "og" / (f"{'bhagavata' if bh else 'shiv'}-{m.group(1)}.jpg" if m else "x")
+    if not f.exists():
+        f = ROOT / "og" / ("bhagavata-purana.jpg" if bh else "shiv-purana.jpg")
+    return (f'<meta property="og:image" content="{SITE}og/{f.name}?v={hashlib.md5(f.read_bytes()).hexdigest()[:10]}"><meta property="og:image:width" content="1200">'
+            '<meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">')
+
+
 def page(lang, path, other_path, title, desc, body, crumbs, extra_ld=None):
     if len(desc) < 110 and "bhagavata" not in path:   # short search snippets get one sentence about the text (Bing, 28 Dec)
         desc = desc.rstrip(" .।") + ("। शिव पुराण, संस्कृत श्लोक और हिंदी अर्थ के साथ।" if lang == "hi" else ". The Shiv Purana in Sanskrit with English meaning.")
@@ -112,7 +122,7 @@ def page(lang, path, other_path, title, desc, body, crumbs, extra_ld=None):
 <link rel="alternate" hreflang="en" href="{en_url}">
 <link rel="alternate" hreflang="x-default" href="{hi_url}">
 <meta property="og:type" content="article"><meta property="og:title" content="{e(title)}">
-<meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:site_name" content="Gitagraph">
+<meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:site_name" content="Gitagraph">{og_image(path)}
 <script>try{{document.documentElement.dataset.theme=localStorage.getItem('theme')||'light'}}catch(e){{}}</script>
 <link rel="stylesheet" href="{up}fonts.css">
 <link rel="stylesheet" href="{up}style.css?v={CSS_V}">
