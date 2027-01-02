@@ -283,7 +283,7 @@ def bhagavata_pages(urls):
                 d = json.loads((ROOT / f"bhagavata-{sn:02d}-{n:02d}.json").read_text(encoding="utf-8"))
                 t, cp = T(d, "title", lang), rel(lang, BP, seg, str(n))
                 vs = "".join((f'<span class="speaker">{e(T(v, "speaker", lang))}</span>' if v.get("speaker_en") else "")
-                             + f'<div class="v"><div class="no">{v["n"]}</div><div class="sa" lang="sa">{e(v["sa"]).replace(" ॥", NB + "॥").replace(" ।", NB + "।")}</div><div class="tr">{e(v[lang])}</div></div>' for v in d["verses"])
+                             + f'<div class="v" id="v{v["n"]}"><div class="no">{v["n"]}</div><div class="sa" lang="sa">{e(v["sa"]).replace(" ॥", NB + "॥").replace(" ।", NB + "।")}</div><div class="tr">{e(v[lang])}</div></div>' for v in d["verses"])
                 pa = f'<a href="../{n - 1}/">{UI[lang]["prev"]}</a>' if n - 1 in ready else ""
                 na = f'<a class="next" href="../{n + 1}/">{UI[lang]["next"]}</a>' if n + 1 in ready else ""
                 body = (f'<div class="crumb"><a href="../">{name} · {e(kt)}</a><span>{ch_w} {n} / {len(k["chapters"])}</span></div><p class="chnum">{sn}.{n}</p><h1>{e(t)}</h1>'
