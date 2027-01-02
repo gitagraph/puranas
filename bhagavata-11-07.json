@@ -1,0 +1,475 @@
+{
+ "skandha": 11,
+ "chapter": 7,
+ "title_hi": "अवधूत और उसके गुरु",
+ "title_en": "The avadhuta and his gurus",
+ "summary_hi": "कृष्ण उद्धव से कहते हैं कि उनके जाने के बाद वह सब मोह छोड़कर पृथ्वी पर समदृष्टि से विचरे। उद्धव त्याग का मार्ग पूछते हैं। कृष्ण राजा यदु और एक अवधूत का पुराना संवाद सुनाते हैं। अवधूत अपने चौबीस गुरुओं के नाम गिनाता है और बताता है कि पृथ्वी, वायु, आकाश, जल, अग्नि, चंद्रमा, सूर्य और कबूतर से उसने क्या सीखा।",
+ "summary_en": "Krishna tells Uddhava to let go of all attachment after he himself has left, and to walk the earth seeing everything alike. Uddhava asks how to let go. Krishna tells him an old conversation between King Yadu and a wandering avadhuta, who names his twenty-four gurus and says what he learned from the earth, the wind, the sky, water, fire, the moon, the sun and the pigeon.",
+ "verses": [
+  {
+   "n": 1,
+   "sa": "यदात्थ मां महाभाग तच्चिकीर्षितमेव मे ।\nब्रह्मा भवो लोकपालाः स्वर्वासं मेऽभिकाङ्क्षिणः ॥",
+   "hi": "“हे महाभाग! तुमने मुझसे जो कहा, वही मैं करना चाहता हूँ। ब्रह्मा, शिव और लोकपाल चाहते हैं कि मैं अपने धाम लौट आऊँ।",
+   "en": "“Most fortunate one, what you have said is just what I intend to do. Brahma, Shiva and the guardians of the worlds wish me to return to my own abode.",
+   "speaker_sa": "श्रीभगवानुवाच",
+   "speaker_hi": "भगवान ने कहा",
+   "speaker_en": "The Lord said"
+  },
+  {
+   "n": 2,
+   "sa": "मया निष्पादितं ह्यत्र देवकार्यमशेषतः ।\nयदर्थमवतीर्णोऽहमंशेन ब्रह्मणार्थितः ॥",
+   "hi": "जिस काम के लिए ब्रह्मा की प्रार्थना पर मैं अपने अंश सहित उतरा था, देवताओं का वह काम मैंने यहाँ पूरा कर दिया है।",
+   "en": "The work of the gods, for which I came down with my portion at Brahma's request, I have completed here in full."
+  },
+  {
+   "n": 3,
+   "sa": "कुलं वै शापनिर्दग्धं नङ्क्ष्यत्यन्योन्यविग्रहात् ।\nसमुद्रः सप्तमे ह्येनां पुरीं च प्लावयिष्यति ॥",
+   "hi": "यह कुल शाप से जल चुका है और आपसी लड़ाई में नष्ट हो जाएगा। सातवें दिन समुद्र इस नगरी को डुबो देगा।",
+   "en": "This clan, already burned by a curse, will perish in a quarrel among themselves. On the seventh day the sea will flood this city."
+  },
+  {
+   "n": 4,
+   "sa": "यर्ह्येवायं मया त्यक्तो लोकोऽयं नष्टमङ्गलः ।\nभविष्यत्यचिरात्साधो कलिनापि निराकृतः ॥",
+   "hi": "हे साधु! जैसे ही मैं इस लोक को छोड़ूँगा, इसका मंगल चला जाएगा और शीघ्र ही कलि इसे दबा लेगा।",
+   "en": "Good man, as soon as I leave this world its good fortune will be lost, and before long Kali will overpower it."
+  },
+  {
+   "n": 5,
+   "sa": "न वस्तव्यं त्वयैवेह मया त्यक्ते महीतले ।\nजनोऽभद्ररुचिर्भद्र भविष्यति कलौ युगे ॥",
+   "hi": "हे भद्र! मेरे पृथ्वी छोड़ने के बाद तुम यहाँ मत रहना। कलियुग में लोगों की रुचि अमंगल में होगी।",
+   "en": "Gentle one, you should not stay here once I have left the earth. In the age of Kali people will delight in what is not good."
+  },
+  {
+   "n": 6,
+   "sa": "त्वं तु सर्वं परित्यज्य स्नेहं स्वजनबन्धुषु ।\nमय्यावेश्य मनः संयक्समदृग्विचरस्व गाम् ॥",
+   "hi": "तुम अपने लोगों और संबंधियों का सारा मोह छोड़कर, मन को पूरी तरह मुझमें लगाकर, सबको समान देखते हुए पृथ्वी पर विचरो।",
+   "en": "Give up all attachment to your own people and kin, fix your mind wholly on me, and wander the earth seeing everything alike."
+  },
+  {
+   "n": 7,
+   "sa": "यदिदं मनसा वाचा चक्षुर्भ्यां श्रवणादिभिः ।\nनश्वरं गृह्यमाणं च विद्धि मायामनोमयम् ॥",
+   "hi": "मन, वाणी, आँखों, कानों और अन्य इंद्रियों से जो कुछ ग्रहण होता है, उसे नश्वर जानो, माया और मन से बना हुआ।",
+   "en": "Whatever is grasped by the mind, by speech, by the eyes, the ears and the rest, know it to be passing, made of maya and of mind."
+  },
+  {
+   "n": 8,
+   "sa": "पुंसोऽयुक्तस्य नानार्थो भ्रमः स गुणदोषभाक् ।\nकर्माकर्मविकर्मेति गुणदोषधियो भिदा ॥",
+   "hi": "जिसका मन एकाग्र नहीं, उसे भेद का भ्रम होता है, और वह गुण और दोष में पड़ता है। जिसकी बुद्धि गुण-दोष में उलझी है, उसी के लिए कर्म, अकर्म और विकर्म का भेद है।",
+   "en": "One whose mind is not collected is deluded by difference and falls into good and bad. For one who thinks in terms of good and bad there is the division into action, inaction and wrong action."
+  },
+  {
+   "n": 9,
+   "sa": "तस्माद्युक्तेन्द्रियग्रामो युक्तचित्त इदम्जगत् ।\nआत्मनीक्षस्व विततमात्मानं मय्यधीश्वरे ॥",
+   "hi": "इसलिए इंद्रियों और मन को वश में करके इस जगत को अपने आत्मा में फैला हुआ देखो, और आत्मा को मुझ परमेश्वर में।",
+   "en": "Therefore, with senses and mind under control, see this world spread out in the Self, and see the Self in me, the supreme Lord."
+  },
+  {
+   "n": 10,
+   "sa": "ज्ञानविज्ञानसंयुक्त आत्मभूतः शरीरिणाम् ।\nअत्मानुभवतुष्टात्मा नान्तरायैर्विहन्यसे ॥",
+   "hi": "ज्ञान और अनुभव से युक्त होकर, सब देहधारियों का आत्मा बनकर, आत्मा के अनुभव से तृप्त मन वाले तुम विघ्नों से नहीं रुकोगे।",
+   "en": "Joined with knowledge and realisation, having become the self of all who have bodies, your mind content in the experience of the Self, you will not be stopped by obstacles."
+  },
+  {
+   "n": 11,
+   "sa": "दोषबुद्ध्योभयातीतो निषेधान्न निवर्तते ।\nगुणबुद्ध्या च विहितं न करोति यथार्भकः ॥",
+   "hi": "जो दोनों से परे है, वह दोष समझकर निषिद्ध कर्म से नहीं हटता और गुण समझकर विहित कर्म नहीं करता। वह बालक जैसा होता है।",
+   "en": "One who is beyond both does not turn from what is forbidden by thinking it a fault, nor do what is enjoined by thinking it a merit. He is like a child."
+  },
+  {
+   "n": 12,
+   "sa": "सर्वभूतसुहृच्छान्तो ज्ञानविज्ञाननिश्चयः ।\nपश्यन्मदात्मकं विश्वं न विपद्येत वै पुनः ॥",
+   "hi": "वह सब प्राणियों का मित्र और शांत होता है, ज्ञान और अनुभव में दृढ़। विश्व को मेरा ही रूप देखता हुआ वह फिर कभी विपत्ति में नहीं पड़ता।”",
+   "en": "A friend to all beings, at peace, firm in knowledge and realisation, he sees the universe as made of me, and does not come to grief again.”"
+  },
+  {
+   "n": 13,
+   "sa": "इत्यादिष्टो भगवता महाभागवतो नृप ।\nउद्धवः प्रणिपत्याह तत्त्वं जिज्ञासुरच्युतम् ॥",
+   "hi": "हे राजन्! भगवान से यह आदेश पाकर महान भक्त उद्धव ने तत्त्व जानने की इच्छा से अच्युत को प्रणाम करके कहा।",
+   "en": "O king, instructed in this way by the Lord, the great devotee Uddhava, wishing to know the truth, bowed to Achyuta and spoke.",
+   "speaker_sa": "श्रीशुक उवाच",
+   "speaker_hi": "शुकदेव ने कहा",
+   "speaker_en": "Shukadeva said"
+  },
+  {
+   "n": 14,
+   "sa": "योगेश योगविन्यास योगात्मन्योगसम्भव ।\nनिःश्रेयसाय मे प्रोक्तस्त्यागः सन्न्यासलक्षणः ॥",
+   "hi": "“हे योगेश्वर! हे योग के आधार, योगस्वरूप, योग के उद्गम! मेरे परम कल्याण के लिए आपने संन्यास रूपी त्याग बताया।",
+   "en": "“Lord of yoga, ground of yoga, whose very self is yoga, from whom yoga arises: for my highest good you have spoken of letting go, the mark of renunciation.",
+   "speaker_sa": "श्रीउद्धव उवाच",
+   "speaker_hi": "उद्धव ने कहा",
+   "speaker_en": "Uddhava said"
+  },
+  {
+   "n": 15,
+   "sa": "त्यागोऽयं दुष्करो भूमन्कामानां विषयात्मभिः ।\nसुतरां त्वयि सर्वात्मन्नभक्तैरिति मे मतिः ॥",
+   "hi": "हे भूमन्! जिनका मन विषयों में लगा है, उनके लिए कामनाओं का यह त्याग कठिन है। हे सर्वात्मन्! जो आपके भक्त नहीं, उनके लिए तो और भी कठिन है, ऐसा मैं मानता हूँ।",
+   "en": "Great one, for those whose minds are set on the objects of sense, this giving up of desires is hard. For those without devotion to you, Self of all, it is harder still. That is what I think."
+  },
+  {
+   "n": 16,
+   "sa": "सोऽहं ममाहमिति मूढमतिर्विगाढस्\nत्वन्मायया विरचितात्मनि सानुबन्धे ।\nतत्त्वञ्जसा निगदितं भवता यथाहं\nसंसाधयामि भगवन्ननुशाधि भृत्यम् ॥",
+   "hi": "मैं भी वैसा ही मूढ़बुद्धि हूँ। आपकी माया से रचे इस शरीर और उससे जुड़े लोगों में ‘मैं’ और ‘मेरा’ कहता डूबा हूँ। हे भगवन्! अपने सेवक को ऐसे समझाइए कि आपकी कही बात मैं सहज ही साध सकूँ।",
+   "en": "I too am of such clouded mind, sunk in ‘I’ and ‘mine’ over this body made by your maya and all that goes with it. Lord, teach your servant so that I may easily carry out what you have said."
+  },
+  {
+   "n": 17,
+   "sa": "सत्यस्य ते स्वदृश आत्मन आत्मनोऽन्यं\nवक्तारमीश विबुधेष्वपि नानुचक्षे ।\nसर्वे विमोहितधियस्तव माययेमे\nब्रह्मादयस्तनुभृतो बहिरर्थभावाः ॥",
+   "hi": "हे ईश! आप सत्य हैं, स्वयंप्रकाश आत्मा हैं। आत्मा का उपदेश देने वाला आपके सिवा मुझे देवताओं में भी कोई नहीं दिखता। ब्रह्मा आदि सभी देहधारी आपकी माया से मोहित हैं और बाहरी वस्तुओं को ही सच मानते हैं।",
+   "en": "Lord, you are the truth, the Self that shines by its own light. Even among the gods I see no one but you who can speak of the Self. Brahma and all who wear bodies are deluded by your maya and take outer things to be real."
+  },
+  {
+   "n": 18,
+   "sa": "तस्माद्भवन्तमनवद्यमनन्तपारं\nसर्वज्ञमीश्वरमकुण्ठविकुण्ठधिष्ण्यम् ।\nनिर्विण्णधीरहमु हे वृजिनाभितप्तो\nनारायणं नरसखं शरणं प्रपद्ये ॥",
+   "hi": "इसलिए दुखों से तपा और विरक्त हुआ मैं आपकी शरण लेता हूँ: आप निर्दोष, अनंत, सर्वज्ञ ईश्वर हैं, वैकुंठ आपका अक्षय धाम है, आप नर के सखा नारायण हैं।”",
+   "en": "So, burned by sorrows and weary of them, I take refuge in you: faultless, endless, all-knowing Lord, whose abode is the undecaying Vaikuntha, Narayana, the friend of man.”"
+  },
+  {
+   "n": 19,
+   "sa": "प्रायेण मनुजा लोके लोकतत्त्वविचक्षणाः ।\nसमुद्धरन्ति ह्यात्मानमात्मनैवाशुभाशयात् ॥",
+   "hi": "“इस लोक में जो मनुष्य संसार का सत्य परखते हैं, वे प्रायः अपने ही द्वारा अपने को अशुभ वासनाओं से उबार लेते हैं।",
+   "en": "“In this world, people who look closely into the truth of things mostly lift themselves, by themselves, out of their unwholesome leanings.",
+   "speaker_sa": "श्रीभगवानुवाच",
+   "speaker_hi": "भगवान ने कहा",
+   "speaker_en": "The Lord said"
+  },
+  {
+   "n": 20,
+   "sa": "आत्मनो गुरुरात्मैव पुरुषस्य विशेषतः ।\nयत्प्रत्यक्षानुमानाभ्यां श्रेयोऽसावनुविन्दते ॥",
+   "hi": "अपना गुरु अपना आत्मा ही है, विशेषकर मनुष्य के लिए, क्योंकि प्रत्यक्ष और अनुमान से वह अपना कल्याण स्वयं पा सकता है।",
+   "en": "One's own self is one's guru, above all for a human being, since by seeing and by reasoning he can find his own good."
+  },
+  {
+   "n": 21,
+   "sa": "पुरुषत्वे च मां धीराः साङ्ख्ययोगविशारदाः ।\nआविस्तरां प्रपश्यन्ति सर्वशक्त्युपबृंहितम् ॥",
+   "hi": "सांख्य और योग में निपुण धीर पुरुष मनुष्य-जन्म में ही मुझे सब शक्तियों सहित प्रकट रूप में देखते हैं।",
+   "en": "It is in human birth that the wise, skilled in Sankhya and yoga, see me clearly, complete with all my powers."
+  },
+  {
+   "n": 22,
+   "sa": "एकद्वित्रिचतुस्पादो बहुपादस्तथापदः ।\nबह्व्यः सन्ति पुरः सृष्टास्तासां मे पौरुषी प्रिया ॥",
+   "hi": "एक, दो, तीन, चार, अनेक और बिना पैरों वाले बहुत-से शरीर रचे गए हैं। उनमें मनुष्य का शरीर मुझे प्रिय है।",
+   "en": "Many bodies have been made, with one foot, two, three, four, many feet or none. Among them the human body is dear to me."
+  },
+  {
+   "n": 23,
+   "sa": "अत्र मां मृगयन्त्यद्धा युक्ता हेतुभिरीश्वरम् ।\nगृह्यमाणैर्गुणैर्लिङ्गैरग्राह्यमनुमानतः ॥",
+   "hi": "यहीं एकाग्र मन वाले लोग कारणों और दिखने वाले गुणों व चिह्नों के सहारे अनुमान से मुझ ईश्वर को खोजते हैं, जो इंद्रियों की पकड़ में नहीं आता।",
+   "en": "Here those of collected mind seek me, the Lord, directly, by reasons and by the qualities and signs that can be grasped, inferring the one who cannot be grasped."
+  },
+  {
+   "n": 24,
+   "sa": "अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।\nअवधूतस्य संवादं यदोरमिततेजसः ॥",
+   "hi": "इस विषय में एक पुराना इतिहास सुनाया जाता है: अपार तेज वाले यदु और एक अवधूत का संवाद।",
+   "en": "On this they tell an old story, the conversation of an avadhuta with Yadu of boundless energy."
+  },
+  {
+   "n": 25,
+   "sa": "अवधूतं द्वियं कञ्चिच्चरन्तमकुतोभयम् ।\nकविं निरीक्ष्य तरुणं यदुः पप्रच्छ धर्मवित् ॥",
+   "hi": "धर्म जानने वाले यदु ने एक युवा, विद्वान ब्राह्मण अवधूत को कहीं से भी भय न रखते हुए विचरते देखा और उससे पूछा।”",
+   "en": "Yadu, who knew dharma, saw a young and learned brahmin, an avadhuta, wandering without fear of anything, and questioned him.”"
+  },
+  {
+   "n": 26,
+   "sa": "कुतो बुद्धिरियं ब्रह्मन्नकर्तुः सुविशारदा ।\nयामासाद्य भवाल्लोकं विद्वांश्चरति बालवत् ॥",
+   "hi": "“हे ब्राह्मण! आप कोई कर्म नहीं करते, फिर यह अत्यंत निपुण बुद्धि आपको कहाँ से मिली, जिसे पाकर विद्वान होते हुए भी आप बालक की तरह संसार में विचरते हैं?",
+   "en": "“Brahmin, you do no work, so where did you get this very clear understanding, with which you wander the world like a child though you are wise?",
+   "speaker_sa": "श्रीयदुरुवाच",
+   "speaker_hi": "राजा यदु ने कहा",
+   "speaker_en": "King Yadu said"
+  },
+  {
+   "n": 27,
+   "sa": "प्रायो धर्मार्थकामेषु विवित्सायां च मानवाः ।\nहेतुनैव समीहन्त आयुषो यशसः श्रियः ॥",
+   "hi": "मनुष्य धर्म, अर्थ, काम और जिज्ञासा में भी प्रायः किसी कारण से ही लगते हैं: आयु, यश या संपत्ति के लिए।",
+   "en": "People mostly strive for dharma, wealth, pleasure and even knowledge for some reason: for long life, fame or fortune."
+  },
+  {
+   "n": 28,
+   "sa": "त्वं तु कल्पः कविर्दक्षः सुभगोऽमृतभाषणः ।\nन कर्ता नेहसे किञ्चिज्जडोन्मत्तपिशाचवत् ॥",
+   "hi": "आप समर्थ, विद्वान, चतुर और सुंदर हैं, आपकी वाणी अमृत जैसी है। फिर भी आप न कुछ करते हैं, न चाहते हैं, जैसे कोई जड़, उन्मत्त या पिशाच हो।",
+   "en": "You are able, learned, skilful and handsome, and your speech is like nectar. Yet you do nothing and want nothing, as if you were dull, mad or possessed."
+  },
+  {
+   "n": 29,
+   "sa": "जनेषु दह्यमानेषु कामलोभदवाग्निना ।\nन तप्यसेऽग्निना मुक्तो गङ्गाम्भःस्थ इव द्विपः ॥",
+   "hi": "लोग काम और लोभ की दावाग्नि में जल रहे हैं, पर आप उस आग से नहीं तपते, जैसे गंगा के जल में खड़ा हाथी।",
+   "en": "People are burning in the forest fire of desire and greed, but you are free of that fire and not scorched, like an elephant standing in the water of the Ganga."
+  },
+  {
+   "n": 30,
+   "sa": "त्वं हि नः पृच्छतां ब्रह्मन्नात्मन्यानन्दकारणम् ।\nब्रूहि स्पर्शविहीनस्य भवतः केवलात्मनः ॥",
+   "hi": "हे ब्राह्मण! हम पूछते हैं: आप विषयों के स्पर्श से रहित, अकेले रहते हैं; आपके भीतर इस आनंद का कारण क्या है? हमें बताइए।”",
+   "en": "We ask you, brahmin: you live alone, untouched by the objects of sense. Tell us the cause of the joy within you.”"
+  },
+  {
+   "n": 31,
+   "sa": "यदुनैवं महाभागो ब्रह्मण्येन सुमेधसा ।\nपृष्टः सभाजितः प्राह प्रश्रयावनतं द्विजः ॥",
+   "hi": "“ब्राह्मणों का आदर करने वाले बुद्धिमान यदु ने जब सम्मान करके ऐसे पूछा, तब महाभाग ब्राह्मण ने विनय से झुके राजा से कहा।”",
+   "en": "“Honoured and questioned in this way by the wise Yadu, who respected brahmins, the fortunate brahmin spoke to the king, who stood bowed in humility.”",
+   "speaker_sa": "श्रीभगवानुवाच",
+   "speaker_hi": "भगवान ने कहा",
+   "speaker_en": "The Lord said"
+  },
+  {
+   "n": 32,
+   "sa": "सन्ति मे गुरवो राजन्बहवो बुद्ध्युपश्रिताः ।\nयतो बुद्धिमुपादाय मुक्तोऽटामीह तान्शृणु ॥",
+   "hi": "“हे राजन्! मेरे बहुत-से गुरु हैं, जिन्हें मैंने अपनी बुद्धि से अपनाया है। उनसे समझ पाकर मैं मुक्त होकर यहाँ विचरता हूँ। उनके नाम सुनिए।",
+   "en": "“O king, I have many gurus, whom I took by my own understanding. Having gained insight from them I wander here free. Hear who they are.",
+   "speaker_sa": "श्रीब्राह्मण उवाच",
+   "speaker_hi": "ब्राह्मण ने कहा",
+   "speaker_en": "The brahmin said"
+  },
+  {
+   "n": 33,
+   "sa": "पृथिवी वायुराकाशमापोऽग्निश्चन्द्रमा रविः ।\nकपोतोऽजगरः सिन्धुः पतङ्गो मधुकृद्गजः ॥",
+   "hi": "पृथ्वी, वायु, आकाश, जल, अग्नि, चंद्रमा, सूर्य, कबूतर, अजगर, समुद्र, पतंगा, भौंरा, हाथी,",
+   "en": "The earth, the wind, the sky, water, fire, the moon, the sun, the pigeon, the python, the sea, the moth, the bee, the elephant,"
+  },
+  {
+   "n": 34,
+   "sa": "मधुहा हरिणो मीनः पिङ्गला कुररोऽर्भकः ।\nकुमारी शरकृत्सर्प ऊर्णनाभिः सुपेशकृत् ॥",
+   "hi": "शहद निकालने वाला, हिरन, मछली, पिंगला, कुरर पक्षी, बालक, कुमारी, बाण बनाने वाला, साँप, मकड़ी और भृंगी कीट।",
+   "en": "the honey-gatherer, the deer, the fish, Pingala, the osprey, the child, the young girl, the arrow-maker, the snake, the spider and the wasp."
+  },
+  {
+   "n": 35,
+   "sa": "एते मे गुरवो राजञ्चतुर्विंशतिराश्रिताः ।\nशिक्षा वृत्तिभिरेतेषामन्वशिक्षमिहात्मनः ॥",
+   "hi": "हे राजन्! ये चौबीस मेरे गुरु हैं, जिनका मैंने सहारा लिया। इनके आचरण देखकर मैंने यहाँ अपने लिए शिक्षा ली।",
+   "en": "These, O king, are the twenty-four gurus I have relied on. By watching how they live I have learned here for myself."
+  },
+  {
+   "n": 36,
+   "sa": "यतो यदनुशिक्षामि यथा वा नाहुषात्मज ।\nतत्तथा पुरुषव्याघ्र निबोध कथयामि ते ॥",
+   "hi": "हे नहुष के वंशज! हे पुरुषों में सिंह! मैंने जिससे जो और जैसे सीखा, वह वैसा ही आपको बताता हूँ। सुनिए।",
+   "en": "Descendant of Nahusha, tiger among men, listen: I will tell you what I learned, from whom, and how."
+  },
+  {
+   "n": 37,
+   "sa": "भूतैराक्रम्यमाणोऽपि धीरो दैववशानुगैः ।\nतद्विद्वान्न चलेन्मार्गादन्वशिक्षं क्षितेर्व्रतम् ॥",
+   "hi": "धीर पुरुष प्राणियों से सताए जाने पर भी यह समझे कि वे दैव के वश में हैं, और अपने मार्ग से न हटे। यह व्रत मैंने पृथ्वी से सीखा।",
+   "en": "A steady person, even when trampled by other beings, should understand that they act under the force of destiny, and should not stray from his path. This vow I learned from the earth."
+  },
+  {
+   "n": 38,
+   "sa": "शश्वत्परार्थसर्वेहः परार्थैकान्तसम्भवः ।\nसाधुः शिक्षेत भूभृत्तो नगशिष्यः परात्मताम् ॥",
+   "hi": "जिसकी हर चेष्टा सदा दूसरों के लिए हो और जिसका होना ही दूसरों के लिए हो, साधु यह बात पर्वत से सीखे, और वृक्ष का शिष्य बनकर दूसरों का होना सीखे।",
+   "en": "A good person should learn from the mountain to have every effort always for others, and his very existence for others alone; and, as a pupil of the tree, to belong to others."
+  },
+  {
+   "n": 39,
+   "sa": "प्राणवृत्त्यैव सन्तुष्येन्मुनिर्नैवेन्द्रियप्रियैः ।\nज्ञानं यथा न नश्येत नावकीर्येत वाङ्मनः ॥",
+   "hi": "मुनि केवल प्राण की वृत्ति से संतुष्ट रहे, इंद्रियों को प्रिय चीज़ों से नहीं, जिससे ज्ञान नष्ट न हो और वाणी व मन बिखरें नहीं।",
+   "en": "A sage should be content with just what keeps the breath going, not with what pleases the senses, so that knowledge is not lost and speech and mind are not scattered."
+  },
+  {
+   "n": 40,
+   "sa": "विषयेष्वाविशन्योगी नानाधर्मेषु सर्वतः ।\nगुणदोषव्यपेतात्मा न विषज्जेत वायुवत् ॥",
+   "hi": "योगी अनेक गुणों वाले विषयों के बीच सब ओर जाए, पर मन को गुण और दोष से अलग रखे और वायु की तरह कहीं न चिपके।",
+   "en": "A yogi may move everywhere among things of many kinds, but with his mind apart from good and bad he should not cling to them, like the wind."
+  },
+  {
+   "n": 41,
+   "sa": "पार्थिवेष्विह देहेषु प्रविष्टस्तद्गुणाश्रयः ।\nगुणैर्न युज्यते योगी गन्धैर्वायुरिवात्मदृक् ॥",
+   "hi": "आत्मदर्शी योगी पृथ्वी से बने शरीरों में रहकर उनके गुणों का आश्रय लेता है, पर उन गुणों से जुड़ता नहीं, जैसे वायु गंध से नहीं जुड़ती।",
+   "en": "The yogi who sees the Self enters earthly bodies here and takes on their qualities, but is not joined to them, as the wind is not joined to scents."
+  },
+  {
+   "n": 42,
+   "sa": "अन्तर्हितश्च स्थिरजङ्गमेषु ब्रह्मात्मभावेन समन्वयेन ।\nव्याप्त्याव्यवच्छेदमसङ्गमात्मनो मुनिर्नभस्त्वं विततस्य भावयेत् ॥",
+   "hi": "मुनि शरीर में रहते हुए भी आत्मा को ब्रह्म रूप से सब चर और अचर में व्याप्त, अखंड और असंग समझे, और उस फैले हुए आत्मा की आकाश जैसी दशा का ध्यान करे।",
+   "en": "Though he dwells in a body, the sage should reflect that the Self, as Brahman, runs through all that moves and does not move, unbroken and unattached, and that in its vastness it is like the sky."
+  },
+  {
+   "n": 43,
+   "sa": "तेजोऽबन्नमयैर्भावैर्मेघाद्यैर्वायुनेरितैः ।\nन स्पृश्यते नभस्तद्वत्कालसृष्टैर्गुणैः पुमान् ॥",
+   "hi": "वायु से चलाए बादल और अग्नि, जल व अन्न से बनी वस्तुएँ आकाश को नहीं छूतीं। वैसे ही काल के रचे गुण पुरुष को नहीं छूते।",
+   "en": "The sky is not touched by clouds and other things of fire, water and earth that the wind drives along. In the same way a person is not touched by the qualities that time creates."
+  },
+  {
+   "n": 44,
+   "sa": "स्वच्छः प्रकृतितः स्निग्धो माधुर्यस्तीर्थभूर्नृणाम् ।\nमुनिः पुनात्यपां मित्रमीक्षोपस्पर्शकीर्तनैः ॥",
+   "hi": "मुनि स्वभाव से स्वच्छ, स्नेहमय और मधुर होता है, मनुष्यों के लिए तीर्थ जैसा। जल की तरह वह देखने, छूने और नाम लेने से पवित्र करता है।",
+   "en": "By nature clear, gentle and sweet, a place of pilgrimage for people, the sage purifies as water does, by being seen, touched and spoken of."
+  },
+  {
+   "n": 45,
+   "sa": "तेजस्वी तपसा दीप्तो दुर्धर्षोदरभाजनः ।\nसर्वभक्ष्योऽपि युक्तात्मा नादत्ते मलमग्निवत् ॥",
+   "hi": "तेजस्वी, तप से दीप्त, किसी से न दबने वाला, पेट ही जिसका पात्र है, ऐसा संयमी सब कुछ खाकर भी अग्नि की तरह मल ग्रहण नहीं करता।",
+   "en": "Radiant, glowing with austerity, not to be overpowered, with his stomach for his only vessel, the self-controlled one, like fire, takes on no stain even if he eats anything."
+  },
+  {
+   "n": 46,
+   "sa": "क्वचिच्छन्नः क्वचित्स्पष्ट उपास्यः श्रेय इच्छताम् ।\nभुङ्क्ते सर्वत्र दातृणां दहन्प्रागुत्तराशुभम् ॥",
+   "hi": "कहीं छिपा, कहीं प्रकट, कल्याण चाहने वालों का पूज्य, वह दाताओं का दिया हर जगह खाता है और उनके बीते और आने वाले अशुभ को जला देता है।",
+   "en": "Sometimes hidden, sometimes visible, worthy of worship by those who seek their good, he eats everywhere what givers offer, and burns away their wrongs, past and to come."
+  },
+  {
+   "n": 47,
+   "sa": "स्वमायया सृष्टमिदं सदसल्लक्षणं विभुः ।\nप्रविष्ट ईयते तत्तत्स्वरूपोऽग्निरिवैधसि ॥",
+   "hi": "सर्वव्यापी प्रभु अपनी माया से रचे इस सत् और असत् रूप जगत में प्रवेश करके उसी-उसी रूप का दिखता है, जैसे लकड़ी में अग्नि।",
+   "en": "The all-pervading Lord enters this world of being and non-being, made by his own maya, and appears in the form of each thing, as fire does in wood."
+  },
+  {
+   "n": 48,
+   "sa": "विसर्गाद्याः श्मशानान्ता भावा देहस्य नात्मनः ।\nकलानामिव चन्द्रस्य कालेनाव्यक्तवर्त्मना ॥",
+   "hi": "जन्म से लेकर श्मशान तक की अवस्थाएँ शरीर की हैं, आत्मा की नहीं, जैसे अदृश्य गति वाले काल से घटती-बढ़ती कलाएँ चंद्रमा की अपनी नहीं।",
+   "en": "The states from birth to the burning ground belong to the body, not to the Self, as the phases that time brings, moving unseen, do not belong to the moon itself."
+  },
+  {
+   "n": 49,
+   "sa": "कालेन ह्योघवेगेन भूतानां प्रभवाप्ययौ ।\nनित्यावपि न दृश्येते आत्मनोऽग्नेर्यथार्चिषाम् ॥",
+   "hi": "काल की धारा के वेग से प्राणियों का जन्म और मृत्यु नित्य होता रहता है, पर अपने में दिखता नहीं, जैसे अग्नि की लपटों का उठना और मिटना।",
+   "en": "By time, which rushes like a flood, the birth and death of beings go on constantly, yet are not noticed in oneself, like the rising and dying of a fire's flames."
+  },
+  {
+   "n": 50,
+   "sa": "गुणैर्गुणानुपादत्ते यथाकालं विमुञ्चति ।\nन तेषु युज्यते योगी गोभिर्गा इव गोपतिः ॥",
+   "hi": "योगी इंद्रियों से विषयों को लेता है और समय पर छोड़ देता है, उनमें बँधता नहीं, जैसे सूर्य किरणों से जल लेता और लौटाता है।",
+   "en": "The yogi takes in objects through the senses and lets them go at the right time, and is not bound to them, as the sun takes up water with its rays and gives it back."
+  },
+  {
+   "n": 51,
+   "sa": "बुध्यते स्वे न भेदेन व्यक्तिस्थ इव तद्गतः ।\nलक्ष्यते स्थूलमतिभिरात्मा चावस्थितोऽर्कवत् ॥",
+   "hi": "सूर्य अपने में एक है, पर अलग-अलग पात्रों के जल में बँटा हुआ लगता है। मोटी बुद्धि वालों को आत्मा भी शरीरों में वैसे ही अलग-अलग दिखता है।",
+   "en": "The sun is not divided in itself, but seems to enter each vessel in which it is reflected. So the Self, to those of dull understanding, appears separate in separate bodies."
+  },
+  {
+   "n": 52,
+   "sa": "नातिस्नेहः प्रसङ्गो वा कर्तव्यः क्वापि केनचित् ।\nकुर्वन्विन्देत सन्तापं कपोत इव दीनधीः ॥",
+   "hi": "किसी से कहीं भी बहुत अधिक स्नेह या आसक्ति नहीं करनी चाहिए। जो करता है, वह दीन-बुद्धि कबूतर की तरह संताप पाता है।",
+   "en": "One should not have too much affection or attachment for anyone, anywhere. Whoever does finds anguish, like the poor-witted pigeon."
+  },
+  {
+   "n": 53,
+   "sa": "कपोतः कश्चनारण्ये कृतनीडो वनस्पतौ ।\nकपोत्या भार्यया सार्धमुवास कतिचित्समाः ॥",
+   "hi": "किसी वन में एक कबूतर ने पेड़ पर घोंसला बनाया और अपनी पत्नी कबूतरी के साथ कई वर्ष रहा।",
+   "en": "A certain pigeon made his nest in a tree in the forest and lived there some years with his mate."
+  },
+  {
+   "n": 54,
+   "sa": "कपोतौ स्नेहगुणितहृदयौ गृहधर्मिणौ ।\nदृष्टिं दृष्ट्याङ्गमङ्गेन बुद्धिं बुद्ध्या बबन्धतुः ॥",
+   "hi": "दोनों गृहस्थी में रहे। स्नेह से बँधे हृदय वाले उन दोनों ने दृष्टि से दृष्टि, अंग से अंग और मन से मन को बाँध लिया था।",
+   "en": "The two lived as householders, their hearts tied by affection. They bound glance with glance, body with body and mind with mind."
+  },
+  {
+   "n": 55,
+   "sa": "शय्यासनाटनस्थान वार्ताक्रीडाशनादिकम् ।\nमिथुनीभूय विश्रब्धौ चेरतुर्वनराजिषु ॥",
+   "hi": "वे निःशंक होकर जोड़े में वन की पंक्तियों में सोते, बैठते, घूमते, ठहरते, बातें करते, खेलते और खाते थे।",
+   "en": "Trustingly, as a pair, they slept, sat, roamed, rested, talked, played and ate among the lines of trees."
+  },
+  {
+   "n": 56,
+   "sa": "यं यं वाञ्छति सा राजन्तर्पयन्त्यनुकम्पिता ।\nतं तं समनयत्कामं कृच्छ्रेणाप्यजितेन्द्रियः ॥",
+   "hi": "हे राजन्! वह जो-जो चाहती, उसे प्रसन्न करने वाली उस प्यारी कबूतरी के लिए वह इंद्रियों के वश में हुआ कबूतर कष्ट उठाकर भी ला देता।",
+   "en": "Whatever she wished for, O king, she who pleased him and was cherished by him, he brought, even with difficulty, for he had not mastered his senses."
+  },
+  {
+   "n": 57,
+   "sa": "कपोती प्रथमं गर्भं गृह्णन्ती काल आगते ।\nअण्डानि सुषुवे नीडे स्तपत्युः सन्निधौ सती ॥",
+   "hi": "समय आने पर कबूतरी ने पहली बार गर्भ धारण किया और पति के पास घोंसले में अंडे दिए।",
+   "en": "In time the hen conceived for the first time, and laid her eggs in the nest beside her mate."
+  },
+  {
+   "n": 58,
+   "sa": "तेषु काले व्यजायन्त रचितावयवा हरेः ।\nशक्तिभिर्दुर्विभाव्याभिः कोमलाङ्गतनूरुहाः ॥",
+   "hi": "समय पर हरि की अचिंत्य शक्तियों से बने अंगों वाले बच्चे उनमें से निकले, जिनके शरीर और रोएँ कोमल थे।",
+   "en": "In due time the young were hatched, their limbs formed by the inconceivable powers of Hari, with soft bodies and down."
+  },
+  {
+   "n": 59,
+   "sa": "प्रजाः पुपुषतुः प्रीतौ दम्पती पुत्रवत्सलौ ।\nशृण्वन्तौ कूजितं तासां निर्वृतौ कलभाषितैः ॥",
+   "hi": "बच्चों से प्रेम करने वाले उस जोड़े ने प्रसन्न होकर उन्हें पाला। उनकी कूजन और मीठी बोली सुनकर वे सुखी होते।",
+   "en": "The couple, fond of their little ones, raised them with joy, and were happy listening to their cooing and their sweet sounds."
+  },
+  {
+   "n": 60,
+   "sa": "तासां पतत्रैः सुस्पर्शैः कूजितैर्मुग्धचेष्टितैः ।\nप्रत्युद्गमैरदीनानां पितरौ मुदमापतुः ॥",
+   "hi": "प्रसन्न बच्चों के कोमल पंखों के स्पर्श, कूजन, भोली चेष्टाओं और उनके उछलकर पास आने से माता-पिता को आनंद मिलता।",
+   "en": "The soft touch of their wings, their cooing, their artless ways and the way the happy chicks came hopping to meet them gave the parents delight."
+  },
+  {
+   "n": 61,
+   "sa": "स्नेहानुबद्धहृदयावन्योन्यं विष्णुमायया ।\nविमोहितौ दीनधियौ शिशून्पुपुषतुः प्रजाः ॥",
+   "hi": "विष्णु की माया से मोहित, स्नेह से एक-दूसरे में बँधे हृदय वाले वे दोनों दीन-बुद्धि अपने बच्चों को पालते रहे।",
+   "en": "Deluded by Vishnu's maya, their hearts bound to each other by affection, the two went on raising their children, anxious in mind."
+  },
+  {
+   "n": 62,
+   "sa": "एकदा जग्मतुस्तासामन्नार्थं तौ कुटुम्बिनौ ।\nपरितः कानने तस्मिन्नर्थिनौ चेरतुश्चिरम् ॥",
+   "hi": "एक दिन वे दोनों बच्चों के लिए भोजन लाने गए और उस वन में चारों ओर देर तक ढूँढ़ते रहे।",
+   "en": "One day the two parents went out to find food for them, and searched the forest all around for a long time."
+  },
+  {
+   "n": 63,
+   "sa": "दृष्ट्वा तान्लुब्धकः कश्चिद्यदृच्छातो वनेचरः ।\nजगृहे जालमातत्य चरतः स्वालयान्तिके ॥",
+   "hi": "संयोग से वन में घूमते एक बहेलिये ने घोंसले के पास उन बच्चों को चलते देखा और जाल फैलाकर पकड़ लिया।",
+   "en": "A hunter who happened to be roaming the forest saw the young ones moving about near their nest, spread his net, and caught them."
+  },
+  {
+   "n": 64,
+   "sa": "कपोतश्च कपोती च प्रजापोषे सदोत्सुकौ ।\nगतौ पोषणमादाय स्वनीडमुपजग्मतुः ॥",
+   "hi": "बच्चों को पालने के लिए सदा उत्सुक कबूतर और कबूतरी भोजन लेकर अपने घोंसले के पास लौटे।",
+   "en": "The pigeon and his mate, always eager to feed their young, came back to their nest with food."
+  },
+  {
+   "n": 65,
+   "sa": "कपोती स्वात्मजान्वीक्ष्य बालकान्जालसंवृतान् ।\nतानभ्यधावत्क्रोशन्ती क्रोशतो भृशदुःखिता ॥",
+   "hi": "कबूतरी ने अपने बच्चों को जाल में फँसा और चिल्लाते देखा। अत्यंत दुखी होकर वह रोती हुई उनकी ओर दौड़ी।",
+   "en": "The hen saw her children caught in the net and crying out. In great pain she rushed toward them, crying herself."
+  },
+  {
+   "n": 66,
+   "sa": "सासकृत्स्नेहगुणिता दीनचित्ताजमायया ।\nस्वयं चाबध्यत शिचा बद्धान्पश्यन्त्यपस्मृतिः ॥",
+   "hi": "भगवान की माया से बार-बार स्नेह में बँधी वह दीन कबूतरी बच्चों को बँधा देखकर सुध खो बैठी और स्वयं भी जाल में फँस गई।",
+   "en": "Bound again and again by affection through the unborn Lord's maya, wretched at heart, she forgot herself at the sight of them bound, and was caught in the net too."
+  },
+  {
+   "n": 67,
+   "sa": "कपोतः स्वात्मजान्बद्धानात्मनोऽप्यधिकान्प्रियान् ।\nभार्यां चात्मसमां दीनो विललापातिदुःखितः ॥",
+   "hi": "प्राणों से प्यारे बच्चों को और अपने समान पत्नी को बँधा देखकर दीन कबूतर बहुत दुखी होकर विलाप करने लगा।",
+   "en": "Seeing his children, dearer to him than himself, and his wife, his equal, all bound, the poor pigeon lamented in deep sorrow."
+  },
+  {
+   "n": 68,
+   "sa": "अहो मे पश्यतापायमल्पपुण्यस्य दुर्मतेः ।\nअतृप्तस्याकृतार्थस्य गृहस्त्रैवर्गिको हतः ॥",
+   "hi": "‘हाय! मुझ अल्प पुण्य वाले मूर्ख का विनाश देखो। मैं न तृप्त हुआ, न कृतार्थ, और धर्म, अर्थ व काम का आधार मेरा घर उजड़ गया।",
+   "en": "‘Ah, look at my ruin, a fool of little merit! I was not yet satisfied, my purpose not yet fulfilled, and my home, the ground of dharma, wealth and love, is destroyed."
+  },
+  {
+   "n": 69,
+   "sa": "अनुरूपानुकूला च यस्य मे पतिदेवता ।\nशून्ये गृहे मां सन्त्यज्य पुत्रैः स्वर्याति साधुभिः ॥",
+   "hi": "जो मेरे अनुरूप और अनुकूल थी, जिसके लिए पति ही देवता था, वह मुझे सूने घर में छोड़कर अच्छे बच्चों के साथ स्वर्ग जा रही है।",
+   "en": "She who suited me and was kind to me, to whom her husband was a god, is going to heaven with our good children, leaving me in an empty house."
+  },
+  {
+   "n": 70,
+   "sa": "सोऽहं शून्ये गृहे दीनो मृतदारो मृतप्रजः ।\nजिजीविषे किमर्थं वा विधुरो दुःखजीवितः ॥",
+   "hi": "पत्नी मर रही है, बच्चे मर रहे हैं। सूने घर में दीन और विरही मैं यह दुख भरा जीवन किसलिए जीना चाहूँ?’",
+   "en": "My wife dead, my children dead, alone and wretched in an empty house, why should I wish to go on with this life of sorrow?’"
+  },
+  {
+   "n": 71,
+   "sa": "तांस्तथैवावृतान्शिग्भिर्मृत्युग्रस्तान्विचेष्टतः ।\nस्वयं च कृपणः शिक्षु पश्यन्नप्यबुधोऽपतत् ॥",
+   "hi": "उन्हें जाल में घिरे, मृत्यु के मुख में छटपटाते देखकर भी वह दीन, नासमझ कबूतर स्वयं जाल में जा गिरा।",
+   "en": "Though he saw them wrapped in the net, struggling in the grip of death, the wretched, unwise bird fell into the net himself."
+  },
+  {
+   "n": 72,
+   "sa": "तं लब्ध्वा लुब्धकः क्रूरः कपोतं गृहमेधिनम् ।\nकपोतकान्कपोतीं च सिद्धार्थः प्रययौ गृहम् ॥",
+   "hi": "क्रूर बहेलिया उस गृहस्थ कबूतर को, उसके बच्चों को और कबूतरी को पाकर, काम पूरा करके घर चला गया।",
+   "en": "The cruel hunter, having got the householder pigeon, his young and his mate, went home with his purpose achieved."
+  },
+  {
+   "n": 73,
+   "sa": "एवं कुटुम्ब्यशान्तात्मा द्वन्द्वारामः पतत्रिवत् ।\nपुष्णन्कुटुम्बं कृपणः सानुबन्धोऽवसीदति ॥",
+   "hi": "इसी तरह अशांत मन वाला जो गृहस्थ द्वंद्वों में ही रमता है, वह दीन होकर परिवार पालते-पालते सबके साथ दुख में डूबता है, उस पक्षी की तरह।",
+   "en": "In the same way a family man with no peace of mind, who delights in the pairs of opposites, wretchedly supports his family and sinks with all of them, like that bird."
+  },
+  {
+   "n": 74,
+   "sa": "यः प्राप्य मानुषं लोकं मुक्तिद्वारमपावृतम् ।\nगृहेषु खगवत्सक्तस्तमारूढच्युतं विदुः ॥",
+   "hi": "मनुष्य-जन्म मुक्ति का खुला द्वार है। उसे पाकर भी जो उस पक्षी की तरह घर में ही आसक्त रहता है, उसे ज्ञानी ऊपर चढ़कर गिरा हुआ मानते हैं।”",
+   "en": "Human birth is an open door to freedom. One who gains it and still clings to his house like that bird is known by the wise as one who climbed up and fell.”"
+  }
+ ]
+}

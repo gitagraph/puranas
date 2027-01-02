@@ -1635,17 +1635,20 @@
     {
      "n": 7,
      "title_hi": "अवधूत और उसके गुरु",
-     "title_en": "The avadhuta and his gurus"
+     "title_en": "The avadhuta and his gurus",
+     "ready": true
     },
     {
      "n": 8,
      "title_hi": "अजगर से पिंगला तक के गुरु",
-     "title_en": "The gurus from the python to Pingala"
+     "title_en": "The gurus from the python to Pingala",
+     "ready": true
     },
     {
      "n": 9,
      "title_hi": "कुरर से भृंगी तक के गुरु",
-     "title_en": "The gurus from the osprey to the wasp"
+     "title_en": "The gurus from the osprey to the wasp",
+     "ready": true
     },
     {
      "n": 10,
